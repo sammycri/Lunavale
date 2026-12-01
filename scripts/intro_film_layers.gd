@@ -147,18 +147,18 @@ func _movement(motion: StringName, f: Vector2, pixel: Vector2, t: float) -> Vect
 			return free*Vector2(dx,dy)
 		&"fountain":
 			return Vector2(1.7*sin(t*2.15+pixel.y*0.32),0.65*sin(t*1.78+pixel.x*0.16))
-		&"phone_wire",&"jack_wire",&"plug_in":
-			var reach := smoothstep(235,552,pixel.x)
-			if motion == &"phone_wire":
-				reach = smoothstep(343,459,pixel.x)*0.54
-			elif motion == &"jack_wire":
-				reach = smoothstep(486,552,pixel.x)
+		&"telephone_cable", &"plug_in":
+			# Both sides of the RJ11 collar follow this exact displacement.
+			# The portion resting at the edge of the table keeps its slack.
 			var insert := smoothstep(0.32,1.2,t)
-			var recoil := sin(clampf((t-1.2)/0.35,0,1)*PI)
-			var finger := 1.0-smoothstep(537,554,pixel.x)
-			var tension := (1.0-smoothstep(1.1,1.4,t))*0.5*sin(t*3.8)
-			return Vector2(reach*(18.2*insert-1.2*recoil),
-				reach*(-1.5*insert+tension)+finger*reach*0.62*sin(t*1.25))
+			var latch := sin(clampf((t-1.2)/0.35,0,1)*PI)
+			var socket := Vector2(18.2*insert-0.85*latch,-1.5*insert)
+			if motion == &"telephone_cable":
+				var tension := 1.0-smoothstep(275,402,pixel.y)
+				return socket*tension
+			var reach := smoothstep(235,548,pixel.x)
+			var finger := 1.0-smoothstep(520,545,pixel.x)
+			return socket*reach+Vector2(0,finger*reach*0.38*sin(t*1.25))
 		&"reflect":
 			var neck := smoothstep(137,219,pixel.x)*(1.0-smoothstep(188,290,pixel.y))
 			var nod := smoothstep(4.4,5.9,t)-smoothstep(6.1,7.65,t)

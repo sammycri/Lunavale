@@ -94,9 +94,8 @@ SCENES["yard"] = [
     Layer("teclado","yard_keys","521,246 520,236 524,222 530,211 536,207 548,207 556,215 562,222 573,220 584,217 591,218 601,215 612,215 620,218 625,223 622,226 609,227 592,229 579,235 564,239 553,246 539,251 524,251", (2,9), 2),
 ]
 SCENES["modem"] = [
-    Layer("fio","phone_wire","199,407 305,386 363,377 394,374 407,369 420,356 432,339 440,329 449,324 454,324 457,328 446,335 439,347 426,365 413,375 397,381 366,385 310,393 216,410 199,412", (0,10), 2),
-    Layer("fio_do_plugue","jack_wire","487,334 495,328 505,317 516,299 530,281 539,274 553,268 556,271 544,277 534,286 520,305 510,323 498,337 490,343 486,341", (-7,1), 1),
     Layer("mao_e_conector","plug_in","169,258 179,241 192,226 212,217 227,215 251,219 267,226 282,239 292,252 303,260 329,265 364,272 394,278 412,278 427,259 444,239 461,222 476,215 487,220 499,223 514,229 528,239 542,248 551,255 554,260 578,256 584,259 585,271 557,276 552,277 543,277 535,284 526,289 509,309 499,316 489,319 478,324 465,327 449,328 431,335 396,341 350,346 295,350 267,346 241,339 225,331 212,326 200,330 188,322 178,320 169,307", (-5,19), 2),
+    Layer("fio","telephone_cable","", (0,0)),
     Layer("boca_da_tomada","socket_lip","594,252 605,252 606,255 606,271 603,274 595,274 595,271 601,270 601,255 594,255", (4,0), 1, "exact"),
 ]
 SCENES["study"] = [
@@ -114,6 +113,18 @@ def trace_mask(rgb, layer):
     image = Image.new("1", (rgb.shape[1], rgb.shape[0]))
     ImageDraw.Draw(image).polygon(points(layer.contour), fill=1)
     rough = np.asarray(image, dtype=bool)
+    if layer.motion == "open_palm":
+        # Separate the raised arm from the similarly shaped paving lines.
+        # The other forearm rests on the knee and belongs to the base painting.
+        hsv = np.asarray(Image.fromarray(rgb).convert("HSV"))
+        nearby = ndimage.binary_dilation(rough, iterations=10)
+        skin = nearby & (hsv[:,:,0] <= 25) & (hsv[:,:,1] >= 108)
+        skin[:, :269] = False
+        labels, _ = ndimage.label(skin)
+        palm = labels[222,315]
+        assert palm != 0, "Lost the palm in the traveler painting"
+        hand = ndimage.binary_fill_holes(labels == palm)
+        return ndimage.binary_dilation(hand, iterations=1)
     if layer.mode == "graphite":
         return rough & (rgb[:,:,0]<222)
     if layer.mode == "glints":
@@ -253,12 +264,69 @@ def save_layer(image,path):
     write_if_changed(path,encoded.getvalue())
 
 
+def modem_cable():
+    """A single tapered telephone lead, from below the table to the RJ11 crimp."""
+    from scipy.spatial import cKDTree
+
+    # Consecutive cubic curves share their knots and tangent directions.
+    # The lead rests on the desk, lifts before the child's hands, and feeds
+    # directly into the left end of the transparent modular plug.
+    spans = [
+        [(161,441),(207,411),(256,404),(315,404)],
+        [(315,404),(371,404),(426,404),(462,382)],
+        [(462,382),(493,363),(511,350),(527,327)],
+        [(527,327),(539,310),(545,296),(547,282)],
+        [(547,282),(548,275),(549.5,271.0),(555,269.7)],
+        [(555,269.7),(556,269.4),(556.7,269.3),(557.5,269.2)],
+    ]
+    t = np.linspace(0.0,1.0,701)[:,None]
+    parts = []
+    for i,span in enumerate(spans):
+        a,b,c,d=np.array(span,dtype=float)
+        points=(1-t)**3*a + 3*(1-t)**2*t*b + 3*(1-t)*t*t*c + t**3*d
+        parts.append(points if i==0 else points[1:])
+    path=np.concatenate(parts)
+    cumulative=np.r_[0.0,np.cumsum(np.linalg.norm(np.diff(path,axis=0),axis=1))]
+    fraction=cumulative/cumulative[-1]
+    yy,xx=np.indices((432,768))
+    pixels=np.c_[xx.ravel()+0.5,yy.ravel()+0.5]
+    distance,index=cKDTree(path).query(pixels)
+    r=3.75-1.8*fraction[index]
+    coverage=np.clip(r+0.5-distance,0,1)
+    tangent=np.gradient(path,axis=0)[index]
+    tangent/=np.maximum(1e-7,np.linalg.norm(tangent,axis=1)[:,None])
+    normal=np.c_[tangent[:,1],-tangent[:,0]]
+    offset=((pixels-path[index])*normal).sum(axis=1)/r
+    # One narrow satin highlight above a continuous graphite underside.
+    # Distance-based colour stops follow the bend instead of painting a
+    # second parallel line. Ground contact darkens the lower edge.
+    shade=np.array([[-1.0,47,42,45],[-0.65,70,71,71],[-0.12,104,112,110],
+                    [0.43,155,163,154],[0.73,173,171,153],[1.0,103,99,88]])
+    rgb=np.stack([np.interp(offset,shade[:,0],shade[:,i]) for i in (1,2,3)],axis=1)
+    grain=((xx.ravel()*17+yy.ravel()*13)%7-3)*0.65
+    rgb=np.clip(np.rint(rgb+grain[:,None]),0,255).astype(np.uint8)
+    result=np.dstack((rgb.reshape(432,768,3),np.rint(coverage.reshape(432,768)*255).astype(np.uint8)))
+    result[result[:,:,3]==0,:3]=0
+    alpha=result[:,:,3]>95
+    assert ndimage.label(alpha)[1]==1
+    assert alpha[-1].any() and alpha[269,557]
+    image=Image.fromarray(result)
+    box=image.getbbox()
+    return box[0],box[1],image.crop(box)
+
+
 def build(name,layers):
-    source = np.asarray(Image.open(ART/(name+".png")).convert("RGB"))
+    plate = ROOT/"tools/art/modem_mesa_limpa.png" if name=="modem" else ART/(name+".png")
+    source = np.asarray(Image.open(plate).convert("RGB"))
     assert source.shape == (432,768,3), (name, source.shape)
     painted = source.copy()
     registrations = []
     for layer in reversed(layers):
+        if layer.motion == "telephone_cable":
+            x,y,wire=modem_cable()
+            save_layer(wire,OUT/(name+"_"+layer.name+".png"))
+            registrations.insert(0,(layer,x,y,wire))
+            continue
         mask = trace_mask(source,layer)
         if layer.motion == "hopscotch":
             colors = source.astype(int)
@@ -342,6 +410,14 @@ def build(name,layers):
             filled = repair(painted,guard,layer.donor)
             cleaned = painted.copy()
             cleaned[mask] = filled[mask]
+            if layer.motion == "open_palm":
+                # Reveal the adjacent cobbles as the fingers lift. Sampling
+                # outside the painted outline also clears its dark antialias.
+                guard = ndimage.binary_dilation(mask, iterations=3)
+                donors = ndimage.distance_transform_edt(guard, return_distances=False, return_indices=True)
+                moving = guard.copy()
+                moving[:, :275] = False
+                cleaned[moving] = painted[donors[0][moving], donors[1][moving]]
             if layer.motion == "hopscotch":
                 # The skirt, hands and shoes uncover different surfaces on a
                 # hop. Sample the garden at the same native height: trees,
@@ -437,6 +513,15 @@ def build(name,layers):
         save_layer(rest_image,OUT/(name+"_registro.png"))
         registrations.append((rest,x0,y0,rest_image))
         painted = rebuilt
+    if name == "modem":
+        # The insulation runs on the near side of the fingers and enters
+        # the transparent collar. The jack lip stays in front of the plug.
+        baked = Image.fromarray(source).copy()
+        for layer,x,y,cutout in registrations:
+            if layer.motion in ("telephone_cable","socket_lip"):
+                baked.paste(cutout,(int(x),int(y)),cutout)
+        save_layer(baked,ART/"modem.png")
+        source=np.asarray(baked)
     if name in ("modem","yard","traveler"):
         # The exact still restores any nearby envelope, cabinet and chalk
         # detail replaced by a clean working background during movement.

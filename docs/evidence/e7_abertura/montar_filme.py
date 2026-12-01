@@ -26,6 +26,12 @@ def write_animation(paths, destination, duration):
 
 
 if __name__ == "__main__":
+    if sys.argv[1] == "--modem":
+        source,target = map(Path,sys.argv[2:4])
+        frames = list(source.glob("wire-*.webp"))
+        assert len(frames) == 15
+        write_animation(frames,target/"modem-cabo-unico.webp",240)
+        sys.exit(0)
     source,target = map(Path,sys.argv[1:3])
     groups = sorted({int(path.stem.split("-")[1]) for path in source.glob("group-*-*.webp")})
     assert groups and groups == list(range(len(groups)))

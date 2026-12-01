@@ -7,6 +7,7 @@ test -s scripts/intro_film.gd
 case "${1:-galeria}" in
     galeria) LUNAVALE_OPENING_SCENE=capturar ;;
     titulo) LUNAVALE_OPENING_SCENE=animar_titulo ;;
+    modem) LUNAVALE_OPENING_SCENE=validar_modem ;;
     *) exit 2 ;;
 esac
 export LUNAVALE_OPENING_SCENE
@@ -34,6 +35,8 @@ unshare --user --map-root-user --mount --net --propagation private sh -eu -c '
     "$LUNAVALE_CAPTURE_GODOT" --path . --display-driver x11 --rendering-method gl_compatibility --audio-driver Dummy --script "res://docs/evidence/e7_abertura/$LUNAVALE_OPENING_SCENE.gd"
     if [ "$LUNAVALE_OPENING_SCENE" = animar_titulo ]; then
         python3 docs/evidence/e7_abertura/montar_titulo.py "$XDG_DATA_HOME/quadros" docs/evidence/e7_abertura/capturas/titulo-animado.webp
+    elif [ "$LUNAVALE_OPENING_SCENE" = validar_modem ]; then
+        python3 docs/evidence/e7_abertura/montar_filme.py --modem "$XDG_DATA_HOME/frames-modem" docs/evidence/e7_abertura/capturas
     elif [ "$LUNAVALE_OPENING_SCENE" = capturar ]; then
         python3 docs/evidence/e7_abertura/montar_filme.py "$XDG_DATA_HOME/montagem" docs/evidence/e7_abertura/capturas
     fi

@@ -137,8 +137,7 @@ phrase("wonder",[(.51,64,.093,3.2),(1.98,66,.092,3.7),(4.56,69,.105,3.3)])
 phrase("stranger",[(.96,60,.098,3.0),(2.23,64,.095,3.5),(4.27,67,.11,3.2),(6.15,69,.09,3.1)],"strings")
 harmony("stranger",[(.31,41,7.2,.045,.56)])
 phrase("world",[(.39,71,.102,3.3),(2.04,74,.11,3.6),(4.65,76,.092,2.2)])
-# Let the modem perform the cue itself: the score returns only once the line connects.
-phrase("dial",[(8.15,62,.083,3.0),(9.25,69,.073,3.4)],"strings")
+# The modem has the room to itself, until the score returns in the learning scene.
 phrase("learning",[(.54,66,.118,2.9),(1.69,69,.10,3.0),(3.10,71,.116,3.4),(4.66,74,.117,3.5),(6.00,69,.10,3.5)])
 harmony("learning",[(.13,43,7.6,.052,.35),(.77,59,6.5,.03,.66)])
 phrase("notebooks",[(.58,62,.106,3.1),(2.12,66,.102,3.0),(3.64,69,.091,2.8)],"strings")
@@ -175,13 +174,27 @@ def steps(cue, offsets, floor):
             chirp(cue,after+.045,330,260,.125,.023,pan)
 
 
-# An acoustic memory of a dial-up modem. Mechanical plug, steady line tone,
-# dual-tone number, ringback, answer carrier and a band-limited data handshake.
-def line_tone(after, duration, hz, gain, pan=.53):
-    t = t_for(duration)
-    attack = np.minimum(t/.013,1) * np.minimum((duration-t)/.017,1)
-    wave = sum(np.sin(2*np.pi*p*t) for p in hz)/len(hz)
-    add(room,CUES["dial"]+after, gain*attack*wave,pan)
+def dial_up_connection():
+    """A normal-speed edit of William Termini's actual telephone modem recording."""
+    source = ROOT / "tools/art/dial_up_modem_noises.ogg"
+    decoded = subprocess.check_output([
+        "ffmpeg", "-v", "error", "-i", str(source), "-ac", "1", "-ar", str(SR), "-f", "f32le", "-",
+    ])
+    recording = np.frombuffer(decoded, dtype="<f4")
+    # The supplied MP3 matches this recording at the same timestamps.
+    # Start on the far modem's answer carrier, after every DTMF digit and
+    # call-progress tone. Keep the conversation between both machines and
+    # their final speaker cutoff continuous, at the recording's natural speed.
+    connection = recording[round(9.975*SR):round(26.720*SR)].copy()
+    fade = np.linspace(0, 1, round(0.008*SR), dtype=np.float32)
+    connection[:len(fade)] *= fade
+    connection[-len(fade):] *= fade[::-1]
+    # Keep the louder finish in proportion to the room and preserve the
+    # short switches between modems. All foley retains its existing bus level.
+    pan = 0.54
+    ceiling = 0.282 / np.sin(pan*np.pi/2)
+    connection *= ceiling / np.max(np.abs(connection))
+    add(room, CUES["dial"]+1.32, connection, pan)
 
 rustle("cables",1.1,.72,190,1850,.035,.44)
 tap("cables",2.14,340,.052,.41)
@@ -202,23 +215,7 @@ tap("world",1.20,760,.022,.57)
 rustle("world",1.25,.61,970,3150,.014,.57)
 rustle("world",1.94,.77,820,3200,.016,.58)
 rustle("world",3.35,.18,340,1270,.012,.54)
-tap("dial",.43,260,.045,.31)
-rustle("dial",.69,.46,270,2200,.032,.51)
-tap("dial",1.20,595,.075,.55)
-line_tone(1.40,.67,[421],.055)
-digits=[(770,1336),(697,1477),(852,1209),(770,1477),(697,1336),(941,1336),(852,1336)]
-for index,pair in enumerate(digits):
-    line_tone(2.15+index*.23,.14,pair,.075)
-line_tone(3.99,.47,[405,458],.055)
-line_tone(5.00,.62,[1950],.056)
-for i in range(12):
-    line_tone(5.64+i*.065,.062,[1220,1810] if i%3 else [1650,2090],.048)
-t=t_for(1.33)
-data=(np.sign(np.sin(t*2*np.pi*19))*np.sin(2*np.pi*1450*t)+.47*np.sin(2*np.pi*1940*t))
-grain=hiss(1.33,680,2650)
-envelope=np.minimum(t/.085,1)*np.minimum((1.33-t)/.18,1)
-add(room,CUES["dial"]+6.45,(data*.023+grain*.023)*envelope,.53)
-tap("dial",7.89,370,.030,.56)
+dial_up_connection()
 breeze(CUES["learning"],7.85,.005,.66,130,1250)
 rustle("learning",.69,.70,370,1840,.026,.45)
 chirp("learning",5.79,506,509,.13,.028,.55)

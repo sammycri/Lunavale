@@ -41,7 +41,7 @@ const SHOTS := [
 	 "line":"Um dia, puxei conversa com um viajante que passava pela vila.|Quando dei por mim, já estava contando do computador."},
 	{"cue":"world","plate":"traveler","seconds":7.0,"lead":0.35,"top_caption":true,"a":Vector2(0.52,0.50),"b":Vector2(0.55,0.55),"zoom":Vector2(1.12,1.24),
 	 "line":"Ele desenhou a ligação no verso de um envelope.|“Com a internet, dá pra conhecer o mundo sem sair de casa.”"},
-	{"cue":"dial","plate":"modem","seconds":10.0,"lead":0.85,"a":Vector2(0.50,0.5),"b":Vector2(0.64,0.53),"zoom":Vector2(1,1.19),
+	{"cue":"dial","plate":"modem","seconds":19.0,"lead":0.70,"listen":Vector2(6.45,11.50),"top_caption":true,"a":Vector2(0.50,0.5),"b":Vector2(0.64,0.53),"zoom":Vector2(1,1.19),
 	 "line":"Meu pai seguiu o desenho. Tirou o cabo do telefone e ligou no modem do computador.|Ainda hoje sinto saudade desse barulho."},
 	{"cue":"learning","plate":"learning","seconds":8.0,"lead":0.55,"top_caption":true,"a":Vector2(0.5,0.5),"b":Vector2(0.59,0.52),"zoom":Vector2(1,1.12),
 	 "line":"Na internet, aprendi com gente de longe e comecei a criar.|Consegui fazer a casinha do meu caderno aparecer na tela."},
@@ -69,7 +69,7 @@ const SHOTS := [
 	 "line":"Recebi uma mensagem de dona Célia, nossa vizinha.|Ela sempre foi uma segunda mãe pra mim."},
 	{"cue":"key","plate":"message","seconds":8.0,"lead":0.55,"a":Vector2(0.53,0.5),"b":Vector2(0.54,0.51),"zoom":Vector2(1.09,1.12),
 	 "line":"“A chave continua no mesmo lugar.|Não precisa explicar nada, só volta pra casa”."},
-	{"cue":"glass","plate":"window","seconds":9.0,"lead":0.9,"a":Vector2(0.37,0.45),"b":Vector2(0.65,0.46),"zoom":Vector2(1.4,1.4),
+	{"cue":"glass","plate":"window","seconds":9.0,"lead":0.9,"a":Vector2(0.345,0.325),"b":Vector2(0.52,0.565),"zoom":Vector2(1.55,1.98),
 	 "line":"Na viagem, tentei responder. Escrevi que estava tudo bem, mas não tive coragem de enviar.|Achei melhor só ir."},
 	{"cue":"boards","plate":"bridge","seconds":8.0,"lead":0.7,"a":Vector2(0.43,0.49),"b":Vector2(0.53,0.49),"zoom":Vector2(1.13,1.03),
 	 "line":"Ali estava a ponte. Uma tábua bateu debaixo do meu sapato.|O caminho de casa ia me devolvendo as lembranças."},
@@ -127,7 +127,7 @@ var _caption_at_top := false
 var _caption_parts := PackedStringArray()
 var _full_caption := ""
 var _caption_boundary := 0.0
-var _compact_captions := false
+var _split_captions := false
 var _second_caption := false
 var _duration := 0.0
 
@@ -283,9 +283,9 @@ func _elapsed() -> float:
 
 func _layout() -> void:
 	var safe := Rect2(Vector2(_insets.x,_insets.y),Vector2(maxf(1.0,size.x-_insets.x-_insets.z),maxf(1.0,size.y-_insets.y-_insets.w)))
-	_compact_captions = safe.size.x < 450.0 and text_scale > 1.2 and _caption_parts.size() == 2
-	_second_caption = _compact_captions and shot_time >= _caption_boundary
-	if _compact_captions:
+	_split_captions = _caption_parts.size() == 2 and (SHOTS[shot_index].has("listen") or (safe.size.x < 450.0 and text_scale > 1.2))
+	_second_caption = _split_captions and shot_time >= _caption_boundary
+	if _split_captions:
 		_caption.text = _caption_parts[1 if _second_caption else 0]
 	else:
 		_caption.text = _full_caption
@@ -308,7 +308,7 @@ func _layout() -> void:
 	var bounds := _caption.get_theme_font("font").get_multiline_string_size(_caption.text, HORIZONTAL_ALIGNMENT_CENTER, w-2.0, caption_font, -1, TextServer.BREAK_MANDATORY | TextServer.BREAK_WORD_BOUND | TextServer.BREAK_ADAPTIVE)
 	var h := maxf(caption_font*2.9,bounds.y+8.0)
 	if safe.size.x < 450.0:
-		h += caption_font*(0.80 if _compact_captions else 1.30)
+		h += caption_font*(0.80 if _split_captions else 1.30)
 	_caption.grow_vertical = Control.GROW_DIRECTION_BEGIN
 	_caption.size = Vector2(w,h).round()
 	var caption_margin := roundf(18.0*base) if presentation_only else 8.0
@@ -318,15 +318,20 @@ func _layout() -> void:
 	var stage := Vector2(size.x, maxf(1.0,_footer_y))
 	var frame := Vector2(minf(stage.x,stage.y*16/9),minf(stage.y,stage.x*9/16))
 	_screen = Rect2(((stage-frame)*0.5).round(),frame.round())
-	_caption_at_top = SHOTS[shot_index].get("top_caption",false) and safe.size.y >= 300.0
+	var top_y := maxf(safe.position.y,_screen.position.y)+caption_margin
+	_caption_at_top = SHOTS[shot_index].get("top_caption",false) and top_y+_caption.size.y <= _screen.end.y
 	if _caption_at_top:
-		_caption.position.y = maxf(safe.position.y,_screen.position.y)+caption_margin
+		_caption.position.y = top_y
 	queue_redraw()
 
 func _update_caption_exposure() -> void:
 	var shot: Dictionary = SHOTS[shot_index]
 	var opacity := smoothstep(float(shot.lead)-0.3,float(shot.lead),shot_time)
 	opacity *= 1.0-smoothstep(float(shot.seconds)-0.75,float(shot.seconds)-0.42,shot_time)
+	if shot.has("listen"):
+		var quiet: Vector2 = shot.listen
+		var resume := smoothstep(quiet.y,quiet.y+0.30,shot_time)
+		opacity *= 1.0-smoothstep(quiet.x-0.30,quiet.x,shot_time)+resume
 	_caption.modulate.a = 1.0 if playback_paused else opacity
 
 func _show_caption() -> void:
@@ -337,6 +342,8 @@ func _show_caption() -> void:
 	_caption.text = _full_caption
 	var fraction := float(_caption_parts[0].length()) / maxi(1,_full_caption.length())
 	_caption_boundary = float(shot.lead)+(float(shot.seconds)-float(shot.lead)-0.63)*fraction
+	if shot.has("listen"):
+		_caption_boundary = Vector2(shot.listen).y
 	_update_caption_exposure()
 	_next.text = "Concluir filme" if shot_index == SHOTS.size()-1 else "Avançar"
 
@@ -403,7 +410,7 @@ func _process(delta: float) -> void:
 		shot_index += 1
 		_show_caption()
 		_layout()
-	if _compact_captions and not _second_caption and shot_time >= _caption_boundary:
+	if _split_captions and not _second_caption and shot_time >= _caption_boundary:
 		_layout()
 	_update_caption_exposure()
 	queue_redraw()
@@ -438,6 +445,10 @@ func _draw() -> void:
 	var shot: Dictionary = SHOTS[shot_index]
 	var phase := clampf(shot_time/float(shot.seconds),0.0,1.0)
 	var travel := 0.45 if reduced_motion else smoothstep(0.0,1.0,phase)
+	if shot.plate == "window":
+		# Travel from the ridgeline to the houses in a single, uninterrupted view.
+		# With reduced motion, hold the destination where the village is already visible.
+		travel = 1.0 if reduced_motion else phase
 	var pixels := TitleLandscape.NATIVE if shot.plate == "window" else PAINTING_SIZE
 	var zoom := lerpf(shot.zoom.x,shot.zoom.y,travel)
 	var peak := Vector2(shot.a).lerp(shot.b,travel)
@@ -483,7 +494,7 @@ func _map_point(uv: Vector2, crop: Rect2) -> Vector2:
 
 func _draw_atmosphere(plate: String, clock: float, crop: Rect2) -> void:
 	if plate == "window":
-		_draw_window(clock)
+		_draw_window_frame()
 		return
 	if reduced_motion:
 		return
@@ -508,17 +519,8 @@ func _draw_atmosphere(plate: String, clock: float, crop: Rect2) -> void:
 		"absence":
 			draw_rect(_screen,Color(0.2,0.55,0.70,0.015+0.012*sin(clock*1.14)))
 
-func _draw_window(clock: float) -> void:
+func _draw_window_frame() -> void:
 	draw_set_transform(_screen.position,0,_screen.size/Vector2(480,270))
-	var pole := 472.0-fposmod(clock*115.0,676.0)
-	if pole > 7.0 and pole < 473.0:
-		draw_rect(Rect2(roundf(pole),41,4,200),Color("#52534b"))
-		draw_rect(Rect2(roundf(pole)+3,41,1,200),Color("#929078"))
-		draw_rect(Rect2(roundf(pole)-7,49,17,3),Color("#55554e"))
-	for i in range(20):
-		var x := fposmod(i*27.0-clock*89.0,480.0)
-		var h := 3.0+fposmod(i*2.3,7.0)
-		draw_rect(Rect2(roundf(x),244-h,2,h),Color("#565d49"))
 	draw_rect(Rect2(0,236,480,13),Color("#273438"))
 	draw_rect(Rect2(0,235,480,2),Color("#ab9a77"))
 	draw_rect(Rect2(0,246,480,3),Color("#18262a"))
