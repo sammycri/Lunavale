@@ -182,18 +182,15 @@ def dial_up_connection():
     ])
     recording = np.frombuffer(decoded, dtype="<f4")
     # The supplied MP3 matches this recording at the same timestamps.
-    # Start on the far modem's answer carrier, after every DTMF digit and
-    # call-progress tone. Keep the conversation between both machines and
-    # their final speaker cutoff continuous, at the recording's natural speed.
-    connection = recording[round(9.975*SR):round(26.720*SR)].copy()
+    # Keep the gain calibrated against the full connection, even in the short edit.
+    take = recording[round(9.975*SR):round(26.720*SR)]
+    connection = take[:5*SR].copy()
     fade = np.linspace(0, 1, round(0.008*SR), dtype=np.float32)
     connection[:len(fade)] *= fade
     connection[-len(fade):] *= fade[::-1]
-    # Keep the louder finish in proportion to the room and preserve the
-    # short switches between modems. All foley retains its existing bus level.
     pan = 0.54
     ceiling = 0.282 / np.sin(pan*np.pi/2)
-    connection *= ceiling / np.max(np.abs(connection))
+    connection *= ceiling / np.max(np.abs(take))
     add(room, CUES["dial"]+1.32, connection, pan)
 
 rustle("cables",1.1,.72,190,1850,.035,.44)

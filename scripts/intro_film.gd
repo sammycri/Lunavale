@@ -41,7 +41,7 @@ const SHOTS := [
 	 "line":"Um dia, puxei conversa com um viajante que passava pela vila.|Quando dei por mim, já estava contando do computador."},
 	{"cue":"world","plate":"traveler","seconds":7.0,"lead":0.35,"top_caption":true,"a":Vector2(0.52,0.50),"b":Vector2(0.55,0.55),"zoom":Vector2(1.12,1.24),
 	 "line":"Ele desenhou a ligação no verso de um envelope.|“Com a internet, dá pra conhecer o mundo sem sair de casa.”"},
-	{"cue":"dial","plate":"modem","seconds":19.0,"lead":0.70,"listen":Vector2(6.45,11.50),"top_caption":true,"a":Vector2(0.50,0.5),"b":Vector2(0.64,0.53),"zoom":Vector2(1,1.19),
+	{"cue":"dial","plate":"modem","seconds":10.0,"lead":0.55,"listen":Vector2(5.4,6.32),"top_caption":true,"a":Vector2(0.50,0.5),"b":Vector2(0.64,0.53),"zoom":Vector2(1,1.19),
 	 "line":"Meu pai seguiu o desenho. Tirou o cabo do telefone e ligou no modem do computador.|Ainda hoje sinto saudade desse barulho."},
 	{"cue":"learning","plate":"learning","seconds":8.0,"lead":0.55,"top_caption":true,"a":Vector2(0.5,0.5),"b":Vector2(0.59,0.52),"zoom":Vector2(1,1.12),
 	 "line":"Na internet, aprendi com gente de longe e comecei a criar.|Consegui fazer a casinha do meu caderno aparecer na tela."},

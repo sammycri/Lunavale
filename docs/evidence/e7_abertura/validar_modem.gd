@@ -4,7 +4,7 @@ extends SceneTree
 const Film := preload("res://scripts/intro_film.gd")
 const Shutdown := preload("res://tests/scene_shutdown.gd")
 const OUT := "res://docs/evidence/e7_abertura/capturas/"
-const TIMES := [0.15,0.32,0.55,0.78,0.93,1.08,1.20,1.28,1.55,2.5,5.0,8.8,11.4,14.5,18.6]
+const TIMES := [0.15,0.32,0.55,0.78,0.93,1.08,1.20,1.28,1.55,2.5,4.0,5.4,6.32,7.9,9.4]
 var film: Control
 var failures := PackedStringArray()
 
