@@ -1,0 +1,341 @@
+[
+  {
+    "action": "screenshot",
+    "name": "titulo-960"
+  },
+  {
+    "action": "resize",
+    "width": 640,
+    "height": 360
+  },
+  {
+    "action": "screenshot",
+    "name": "titulo-640"
+  },
+  {
+    "action": "resize",
+    "width": 1280,
+    "height": 800,
+    "scale": 1.25
+  },
+  {
+    "action": "screenshot",
+    "name": "titulo-1280-dpi125"
+  },
+  {
+    "action": "resize",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "action": "fullscreen",
+    "name": "titulo-tela-cheia"
+  },
+  {
+    "action": "resize",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "action": "click",
+    "x": 677,
+    "y": 203
+  },
+  {
+    "action": "save",
+    "name": "nova-historia",
+    "expect": {
+      "version": 5,
+      "region": "farm",
+      "chapter": 0
+    },
+    "timeout": 30000
+  },
+  {
+    "action": "screenshot",
+    "name": "prologo"
+  },
+  {
+    "action": "click",
+    "x": 480,
+    "y": 442
+  },
+  {
+    "action": "audio"
+  },
+  {
+    "action": "key",
+    "code": "KeyS",
+    "ms": 350
+  },
+  {
+    "action": "key",
+    "code": "Escape"
+  },
+  {
+    "action": "screenshot",
+    "name": "menu-salvar"
+  },
+  {
+    "action": "click",
+    "x": 623,
+    "y": 353
+  },
+  {
+    "action": "save",
+    "name": "deslocamento-gravado",
+    "expect": {
+      "version": 5,
+      "region": "farm",
+      "chapter": 0
+    },
+    "moved": 12,
+    "timeout": 30000
+  },
+  {
+    "action": "reload"
+  },
+  {
+    "action": "screenshot",
+    "name": "titulo-continuar"
+  },
+  {
+    "action": "click",
+    "x": 677,
+    "y": 155
+  },
+  {
+    "action": "screenshot",
+    "name": "fazenda-retomada"
+  },
+  {
+    "action": "key",
+    "code": "KeyS",
+    "ms": 400
+  },
+  {
+    "action": "key",
+    "code": "Escape"
+  },
+  {
+    "action": "click",
+    "x": 623,
+    "y": 353
+  },
+  {
+    "action": "save",
+    "name": "gravacao-apos-continuar",
+    "expect": {
+      "version": 5,
+      "region": "farm",
+      "chapter": 0
+    },
+    "moved": 12,
+    "timeout": 30000
+  },
+  {
+    "action": "fixture"
+  },
+  {
+    "action": "click",
+    "x": 677,
+    "y": 155
+  },
+  {
+    "action": "screenshot",
+    "name": "entrada-aurora"
+  },
+  {
+    "action": "key",
+    "code": "KeyW",
+    "ms": 510
+  },
+  {
+    "action": "save",
+    "name": "entrada-no-piso-1",
+    "expect": {
+      "version": 5,
+      "region": "mine",
+      "floor": 1,
+      "chapter": 4
+    },
+    "timeout": 30000
+  },
+  {
+    "action": "screenshot",
+    "name": "aurora-piso-1"
+  },
+  {
+    "action": "reload"
+  },
+  {
+    "action": "click",
+    "x": 677,
+    "y": 155
+  },
+  {
+    "action": "screenshot",
+    "name": "aurora-retomada"
+  },
+  {
+    "action": "frames",
+    "name": "aurora-960x540"
+  },
+  {
+    "action": "audio",
+    "name": "audio-aurora"
+  },
+  {
+    "action": "key",
+    "code": [
+      "KeyW",
+      "KeyD"
+    ],
+    "ms": 398
+  },
+  {
+    "action": "key",
+    "code": "KeyW",
+    "ms": 385
+  },
+  {
+    "action": "screenshot",
+    "name": "confirmacao-retorno"
+  },
+  {
+    "action": "click",
+    "x": 480,
+    "y": 330
+  },
+  {
+    "action": "save",
+    "name": "superficie",
+    "expect": {
+      "version": 5,
+      "region": "stone",
+      "chapter": 5,
+      "money": 340,
+      "auroraReturned": true
+    },
+    "receipt": "quest:4",
+    "timeout": 30000
+  },
+  {
+    "action": "screenshot",
+    "name": "retorno-a-pedra-clara"
+  },
+  {
+    "action": "resize",
+    "width": 1280,
+    "height": 720
+  },
+  {
+    "action": "screenshot",
+    "name": "pedra-clara-1280"
+  },
+  {
+    "action": "frames",
+    "name": "pedra-clara-1280x720"
+  },
+  {
+    "action": "resize",
+    "width": 960,
+    "height": 540
+  },
+  {
+    "action": "key",
+    "code": "Digit4"
+  },
+  {
+    "action": "screenshot",
+    "name": "picareta-antes"
+  },
+  {
+    "action": "key",
+    "code": "Space",
+    "ms": 20,
+    "settle": 100
+  },
+  {
+    "action": "screenshot",
+    "name": "picareta-durante"
+  },
+  {
+    "action": "delay",
+    "ms": 500
+  },
+  {
+    "action": "screenshot",
+    "name": "picareta-depois"
+  },
+  {
+    "action": "key",
+    "code": "KeyS",
+    "ms": 1070
+  },
+  {
+    "action": "key",
+    "code": "KeyA",
+    "ms": 1190
+  },
+  {
+    "action": "screenshot",
+    "name": "oficina-de-mara-fora"
+  },
+  {
+    "action": "key",
+    "code": "KeyW",
+    "ms": 660
+  },
+  {
+    "action": "save",
+    "name": "oficina-de-mara",
+    "expect": {
+      "version": 5,
+      "region": "mara_workshop",
+      "chapter": 5
+    },
+    "timeout": 12000
+  },
+  {
+    "action": "screenshot",
+    "name": "oficina-de-mara-entrada"
+  },
+  {
+    "action": "delay",
+    "ms": 270
+  },
+  {
+    "action": "screenshot",
+    "name": "mara-trabalho-2"
+  },
+  {
+    "action": "delay",
+    "ms": 220
+  },
+  {
+    "action": "screenshot",
+    "name": "mara-trabalho-3"
+  },
+  {
+    "action": "key",
+    "code": ["KeyA", "KeyW"],
+    "ms": 970
+  },
+  {
+    "action": "key",
+    "code": "KeyE"
+  },
+  {
+    "action": "screenshot",
+    "name": "retrato-de-mara"
+  },
+  {
+    "action": "delay",
+    "ms": 8000
+  },
+  {
+    "action": "audio",
+    "name": "audio-apos-regressar"
+  }
+]

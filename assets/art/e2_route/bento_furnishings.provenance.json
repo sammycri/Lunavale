@@ -1,0 +1,60 @@
+{
+  "review": "BL-015 vertical slice",
+  "method": "OpenAI built-in image generation, transparent output",
+  "style_reference": "res://assets/art/pilot_v1/sources/workshop_01.png",
+  "normalization": "RGBA8 crop, resize nearest-neighbor to the native dimensions, transparent alpha cutoff 0.5. Rendered without in-game scaling.",
+  "entries": {
+    "forge": {
+      "path": "res://assets/art/e2_route/bento_forge.png",
+      "sha256": "490006d375889dfe4cf340816401142dcf8d7aae1cb67e37d6c38ac96ac5dde3",
+      "source_sha256": "59ca7f8fcb108c1f124fcc2ccda32c3d2e73a788e48617311a7f2c954694c637",
+      "source_crop": [
+        255,
+        222,
+        735,
+        852
+      ],
+      "native_size": [
+        86,
+        100
+      ],
+      "feet_pivot": [
+        43,
+        100
+      ],
+      "physics_rect_relative_to_feet": [
+        -36,
+        -25,
+        72,
+        25
+      ],
+      "prompt": "Use case: stylized-concept. Asset: a single standalone stone forge sprite for Bento's small blacksmith workshop in the Godot pixel art game Lunavale. Image 1 is the existing exterior and is only a color, material, pixel scale, and camera angle reference. One freestanding squat masonry blacksmith hearth on a plain rectangular stone pedestal, compact chunky slate-colored stone construction, dark open cavity at top of a front-facing basin with a small vivid cluster of golden-orange glowing coals and a couple red-orange glints, short integrated dark tapered hood behind, a few warm reflections on adjoining stones. Human-made and well used. Camera slightly above and straight in front, an obvious top surface and straight horizontal frontal row, no isometric turn or diagonal face, nor perspective converging. Furnishing should become about 90x93 pixels in game beside a 47px tall player. Deliberate crisp large pixel clusters, restricted earthy slate turquoise-gray and brown-orange palette of about 24 colors with subtle textured clusters, upper-left shading, substantial dark outline for comfortable readability on a gray flagstone floor. Isolated square sprite on genuinely transparent background. No room background, floor tiles, shadow outside the footprint, arbitrary surrounding objects, lettering, huge chimney stack, flame columns, sparks, smoke or halo. The base sits cleanly on one bottom horizontal line. Draw just the forge centered, with breathing room."
+    },
+    "anvil": {
+      "path": "res://assets/art/e2_route/bento_anvil.png",
+      "sha256": "3210b9478095a238627d2e20bd75415a721f7cdb2823d0e303eec526c181ddc3",
+      "source_sha256": "9940812f9a5bf7c0ae2fc1d340f1dc86600552b73e43f054c452e069ab678baa",
+      "source_crop": [
+        153,
+        166,
+        987,
+        952
+      ],
+      "native_size": [
+        56,
+        54
+      ],
+      "feet_pivot": [
+        28,
+        54
+      ],
+      "physics_rect_relative_to_feet": [
+        -16,
+        -14,
+        34,
+        13
+      ],
+      "prompt": "Use case: stylized-concept. Asset: one standalone anvil atop an oak stump, a distinct single pixel art sprite for the blacksmith Bento in Godot game Lunavale. Image 1 is only the palette, edge and camera-angle style reference for the workshop. Big clear classic dark hammered steel blacksmith anvil with one leftward tapering horn and square heel to the right, visible flat top catching cold gray daylight. Authentic rough, squared honey-brown oak stump underneath, two discrete iron bands inset at sides, a strong unified stance. Camera straight in front and slightly above, visible working top plane and a horizontal contact line. About 62x55 pixels in game beside 47px player; hard crisp sparse clusters and readable clear outline to survive scale, no smooth posterization or tiny marks. Limited hand-selected slate and muted ocher colors, lighter upper-left face, subtle restrained amber reflection on one edge. Transparent background, isolated single sprite centered. No floor, outside shadow, text, hammer, nails on the ground, ribbons, tools, decorations or other objects. No isometric perspective."
+    }
+  }
+}

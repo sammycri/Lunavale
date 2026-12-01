@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "dataset_id": "BL01105_NW_Lunavale_starter01",
+  "actor": "hero",
+  "family": "pickaxe",
+  "direction": "up_left",
+  "tier": "starter",
+  "tier_index": 0,
+  "review_status": "pending",
+  "duration_seconds": 0.475,
+  "contact_seconds": 0.14,
+  "idle_path": "res://assets/art/motion_v3/hero/idle/up_left.png",
+  "clip": {
+    "revision": 6,
+    "dataset_id": "BL01105_NW_Lunavale_starter01",
+    "review_status": "pending",
+    "rigid_trajectory": "",
+    "contact_phase": 0.2947368421052632,
+    "contact_frame": 2,
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "scale_height": 56,
+    "contact_native": [
+      10.937244815719861,
+      24.63937247529433
+    ],
+    "frames": [
+      {
+        "start_phase": 0.0,
+        "authored_key": "load",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            18,
+            17
+          ],
+          "secondary_hand": [
+            0,
+            0
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "nw_load",
+          "visible": true,
+          "origin": [
+            18,
+            17
+          ],
+          "rotation": 0.8621700546672263,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              18,
+              17
+            ],
+            "rgba": "#fdb77dff",
+            "observed": true,
+            "note": "Observed LEFT hand skin, linked through cuff/sleeve. Character-left remains the handle-butt hand in every phase and both views."
+          },
+          "secondary": {
+            "pixel": null,
+            "rgba": null,
+            "active": false,
+            "note": "RIGHT hand hidden above/behind hair, guide from the submitted skeleton25,11. Inactive: no visible secondary skin witness. Tool orientation follows the inferred load direction only."
+          },
+          "hidden_primary": false
+        }
+      },
+      {
+        "start_phase": 0.21052631578947367,
+        "authored_key": "advance",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            17,
+            19
+          ],
+          "secondary_hand": [
+            0,
+            0
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "nw_advance",
+          "visible": true,
+          "origin": [
+            17,
+            19
+          ],
+          "rotation": 0.9505468408120751,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              17,
+              19
+            ],
+            "rgba": "#fdb77dff",
+            "observed": true,
+            "note": "Observed LEFT hand skin, linked through cuff/sleeve. Character-left remains the handle-butt hand in every phase and both views."
+          },
+          "secondary": {
+            "pixel": null,
+            "rgba": null,
+            "active": false,
+            "note": "RIGHT hand hidden behind hair, submitted guide24,14. Inactive; not certified by the resulting PNG."
+          },
+          "hidden_primary": false
+        }
+      },
+      {
+        "start_phase": 0.29473684210526313,
+        "authored_key": "contact",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            17,
+            47
+          ],
+          "secondary_hand": [
+            15,
+            40
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "nw_contact",
+          "visible": true,
+          "origin": [
+            17,
+            47
+          ],
+          "rotation": -0.741947174072266,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              17,
+              47
+            ],
+            "rgba": "#fdb77dff",
+            "observed": true,
+            "note": "LEFT near hand at handle butt, continuous to near cuff. Native K3 protects this actual input skin literally."
+          },
+          "secondary": {
+            "pixel": [
+              15,
+              40
+            ],
+            "rgba": "#fea15bff",
+            "active": true,
+            "note": "RIGHT far hand at upper grip, continuous to smaller far cuff; central upper arm partly occluded by torso."
+          },
+          "hidden_primary": false
+        }
+      },
+      {
+        "start_phase": 0.37894736842105264,
+        "authored_key": "followthrough",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            17,
+            47
+          ],
+          "secondary_hand": [
+            15,
+            40
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "nw_settle",
+          "visible": true,
+          "origin": [
+            17,
+            47
+          ],
+          "rotation": -0.741947174072266,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              17,
+              47
+            ],
+            "rgba": "#fdb77dff",
+            "observed": true,
+            "note": "LEFT near hand at handle butt, continuous to near cuff. Native K3 protects this actual input skin literally."
+          },
+          "secondary": {
+            "pixel": [
+              15,
+              40
+            ],
+            "rgba": "#fea15bff",
+            "active": true,
+            "note": "RIGHT far hand at upper grip, continuous to smaller far cuff; central upper arm partly occluded by torso."
+          },
+          "hidden_primary": false
+        }
+      },
+      {
+        "start_phase": 0.8421052631578947,
+        "authored_key": "recover",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            21,
+            45
+          ],
+          "secondary_hand": [
+            0,
+            0
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "nw_recover",
+          "visible": true,
+          "origin": [
+            21,
+            45
+          ],
+          "rotation": -1.5707963267948966,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              21,
+              45
+            ],
+            "rgba": "#fdb77dff",
+            "observed": true,
+            "note": "Observed LEFT hand skin, linked through cuff/sleeve. Character-left remains the handle-butt hand in every phase and both views."
+          },
+          "secondary": {
+            "pixel": null,
+            "rgba": null,
+            "active": false,
+            "note": "Observed RIGHT hand is free/inactive in recovery; no second grip forced."
+          },
+          "hidden_primary": false
+        }
+      }
+    ],
+    "provenance": {
+      "raw_sources": {
+        "assets/art/action_v6/mining_family01/body/up_left/raw01/00.png": "c8c96232146738cf60c6bbf2bb8c1edcc75ba3eb3d3e42f2406cca25be7c4537",
+        "assets/art/action_v6/mining_family01/body/up_left/raw01/01.png": "1de436af54941431ee67d73ffb39843fd62a969fc56c52c3423e47dc7f0e0683",
+        "assets/art/action_v6/mining_family01/body/up_left/raw01/02.png": "898bba1216e1a6825012b05a5d91adf0d873bbd9b44b932e42b07ce70c104b5c",
+        "assets/art/action_v6/mining_family01/body/up_left/raw01/03.png": "d464afd03b191be98c92b21c56775ed0bbdf8768fbb6780037ffa8ffd65be1b9",
+        "assets/art/action_v6/mining_family01/body/up_left/raw01/04.png": "e4d47b74f329f72995789edbd69a38012b236f8f5dfc3570e33fcddfc7bd09d2"
+      },
+      "palm_observations": "palm_observations.json",
+      "body_QA": "docs/evidence/e1_mining_family_20261021/qa_raw01.md",
+      "phase": "experimental assembly, awaiting composition and Main gates",
+      "nw_contact_integration01": {
+        "basis_profile_sha256": "ee1f568d33f54f604706c5166a4db2dd8d72247128293ba2239be197ef598867",
+        "clip_patch_sha256": "02bd10c96f7fc3acec366940f98f09265f79b87b3ab52a6a6b4b0456d84e37c2",
+        "partition_rig_QA": {
+          "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NW_partition_rig02_review.json",
+          "sha256": "ecb65a80a1d9bf5ae838fc127feeb0f664c8128aaecd78dcf40fdee6e2206457"
+        },
+        "role_change": "OldK3 visual becomesK2 at the originalK2 slot; new authored distinct settlement becomesK3",
+        "prior_clip_review_status": "approved",
+        "new_contact_cycle_approved": false,
+        "dataset_binding_preserved": true
+      },
+      "back_repair01": {
+        "base": {
+          "path": "res://assets/art/action_v6/mining_north_body_pilot01/integration01/profile_pending01.json",
+          "sha256": "ff61821116622e4f3cb682b4813ea37626f238a997ae27ecf16dd4c4e197ebea"
+        },
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_northwest_body_pilot01/source_handoff01.json",
+          "sha256": "eb486190c4bf436a3be45cb3d753ea0869d974fcfbdc83a4b76546a7bc32c7fd"
+        },
+        "clip_fragment": {
+          "path": "res://assets/art/action_v6/mining_northwest_body_pilot01/clip_patch_handoff01.json",
+          "sha256": "7cb90907898abdb9f94a13d9971126d8e936dfcf008f9ba05a99338d58c09c82"
+        },
+        "observations": {
+          "path": "res://assets/art/action_v6/mining_northwest_body_pilot01/observations01.json",
+          "sha256": "775d12c47d7200f9b91edb56efe5cecbd16c62526222e3f162aaa1758d4fb5aa"
+        },
+        "source_layers_rig_QA": {
+          "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_NW_atlas_rig01_review.json",
+          "sha256": "eb56612df1aa7ca9d21d397ca84adfb333770fc5ef2f330ed6aea4f3567793e4"
+        },
+        "old_dataset_id": "BL01105_family01_up_left_raw01",
+        "new_dataset_id": "BL01105_northwest_body_pilot01",
+        "inherited_review_metadata_is_historical": true,
+        "source_layout": "One literal native320x64fullbody atlas; no artificial front layer",
+        "hidden_guides_are_not_certified_palms": true,
+        "rendered_contact_cycle_approved": false,
+        "normal_publication": false
+      },
+      "northwest_lowered01": {
+        "base": {
+          "path": "res://assets/art/action_v6/mining_back_repair01/integration01/profile_pending01.json",
+          "sha256": "96716c61638458261826074b4e9139d07ecc29d39ba42037db21b9a8a3801c36"
+        },
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/source_handoff01.json",
+          "sha256": "c3744c5ec3318e9b1a1ff6d3536b05bf6566b9da06bc8606681ca56992a416ed"
+        },
+        "clip_fragment": {
+          "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/clip_patch_handoff01.json",
+          "sha256": "093852a7bcbd88ca89634b6e7142789a8398d9e7647b989a4aa0410f748ca66b"
+        },
+        "observations": {
+          "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/observations01.json",
+          "sha256": "17a3ed1348be8c1c1ac80b3167fcccef80022334c06c5efb7c6759de9758f7a1"
+        },
+        "source_layers_rig_QA": {
+          "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NW_native_atlas_rig01_review.json",
+          "sha256": "384c3a2c72f37fa83befb2d7a78f22555c4d04d8badc2443af5884db6f0704d3"
+        },
+        "old_dataset_id": "BL01105_northwest_body_pilot01",
+        "new_dataset_id": "BL01105_northwest_lowered_pilot01",
+        "locked_keys": [
+          0,
+          1,
+          4
+        ],
+        "new_source_keys": [
+          2,
+          3
+        ],
+        "source_lineage_contract": {
+          "path": "res://docs/evidence/e1_tile_alignment_20261022/nw_native_settle_plan01/source_lineage_proposed03.json",
+          "sha256": "6452a4731b3cba806331e4213881d5578eb72694ac42c7a7155768cea0747d6a"
+        },
+        "first_job_id": "8e45b334-ee06-4307-966e-7c0140f3f22e",
+        "first_job_control0_and_retained1_not_integrated": true,
+        "K2_historical_role": "First-job output2 was candidateK3; now explicitly proposed as new experimental K2",
+        "K3_native_operation_type": "pixelart_workbench.draw",
+        "K3_native_source_operation_id": "60513e20-2418-4124-8780-913b99721a6a",
+        "K3_native_output_index": 0,
+        "K3_native_recipe": {
+          "path": "res://docs/evidence/e1_tile_alignment_20261022/nw_native_settle_plan01/recipe_proposed01.json",
+          "sha256": "9a31056dc8c83970c466e12f4c1ea2ac086ef76e727921cffdb9abf178bf3ead"
+        },
+        "K3_native_operation_receipt": {
+          "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/settle03_native01/receipt_draw01.json",
+          "sha256": "2b944d05babf584255d4ce1bfada7a85a46c58d77144109fec6110099088d853"
+        },
+        "native_operation_is_not_AI_generation_job": true,
+        "inherited_review_metadata_is_historical": true,
+        "rendered_contact_cycle_approved": false,
+        "normal_publication": false
+      }
+    }
+  },
+  "equipment": {
+    "nw_load": {
+      "id": "BL01105_NW_Lunavale_starter01_load",
+      "dataset_id": "BL01105_NW_Lunavale_starter01",
+      "review_status": "pending",
+      "path": "res://assets/art/action_v6/mining_northwest_projection01/tool01/source02.png",
+      "rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        7,
+        5
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "nw_advance": {
+      "id": "BL01105_NW_Lunavale_starter01_advance",
+      "dataset_id": "BL01105_NW_Lunavale_starter01",
+      "review_status": "pending",
+      "path": "res://assets/art/action_v6/mining_northwest_projection01/tool01/source02.png",
+      "rect": [
+        40,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        8,
+        7
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "nw_contact": {
+      "id": "BL01105_NW_Lunavale_starter01_contact",
+      "dataset_id": "BL01105_NW_Lunavale_starter01",
+      "review_status": "pending",
+      "path": "res://assets/art/action_v6/mining_northwest_projection01/tool01/source02.png",
+      "rect": [
+        80,
+        0,
+        40,
+        44
+      ],
+      "grip_primary": [
+        17,
+        29
+      ],
+      "grip_secondary": [
+        20,
+        23
+      ],
+      "working_edge": [
+        20,
+        6
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            30
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            30,
+            40,
+            14
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "nw_settle": {
+      "id": "BL01105_NW_Lunavale_starter01_settle",
+      "dataset_id": "BL01105_NW_Lunavale_starter01",
+      "review_status": "pending",
+      "path": "res://assets/art/action_v6/mining_northwest_projection01/tool01/source02.png",
+      "rect": [
+        120,
+        0,
+        40,
+        44
+      ],
+      "grip_primary": [
+        17,
+        29
+      ],
+      "grip_secondary": [
+        20,
+        23
+      ],
+      "working_edge": [
+        20,
+        6
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            30
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            30,
+            40,
+            14
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "nw_recover": {
+      "id": "BL01105_NW_Lunavale_starter01_recover",
+      "dataset_id": "BL01105_NW_Lunavale_starter01",
+      "review_status": "pending",
+      "path": "res://assets/art/action_v6/mining_northwest_projection01/tool01/source02.png",
+      "rect": [
+        160,
+        0,
+        40,
+        40
+      ],
+      "grip_primary": [
+        14,
+        22
+      ],
+      "grip_secondary": [
+        17,
+        18
+      ],
+      "working_edge": [
+        18,
+        6
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            23
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            23,
+            40,
+            17
+          ],
+          "depth_offset": -20
+        }
+      ]
+    }
+  },
+  "source_hashes": {
+    "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png": "0ced263a807ca2f043888117481cd015408ab95ff9dc32156464b8c73306a7a8",
+    "res://assets/art/action_v6/mining_northwest_projection01/tool01/source02.png": "b17b0e62732ba2e138b5cd5afb3bfb5c9d74a0b32354094112723287984b15ed",
+    "res://assets/art/motion_v3/hero/idle/up_left.png": "70542a9ef8b0b7efecded80455e3c86a75b600ac67fd608451f84f13802f36a7"
+  },
+  "provenance": {
+    "body_profile_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration03/profile_pending01.json",
+    "body_profile_sha256": "59858d453d49fc41a59b4ff92dd54a82de9588cc57995f20daac1102683687ec",
+    "tool_receipt_path": "res://assets/art/action_v6/mining_northwest_projection01/tool01/receipt02.json",
+    "tool_receipt_sha256": "19b00129b340a11a6237eb75db2fd0d526b5d2f421d9e7b43bce2537f5ed6e18"
+  },
+  "scope": "One own remaining starter projection; literal body, rig, per-key grips and segments. No production changes.",
+  "artistic_cycle_approval": false,
+  "rig_approval": false,
+  "approved_contact": false,
+  "approved_for_isolated_Main_playtest": false,
+  "approved_complete_family": false,
+  "publication": false
+}

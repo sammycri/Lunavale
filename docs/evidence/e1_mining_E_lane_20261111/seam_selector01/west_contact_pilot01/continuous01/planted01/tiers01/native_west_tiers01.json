@@ -1,0 +1,738 @@
+{
+  "schema": "lv_west_tiers_headless_native01",
+  "scope": "Private planted West cycles at 60 Hz; native input and upgrade APIs, no viewport capture.",
+  "passed": true,
+  "runs": 12,
+  "cases": 36,
+  "checks": 13320,
+  "headless_states": 1116,
+  "hit_count": 24,
+  "free_miss_count": 12,
+  "paid_depletions": 18,
+  "total_energy_debit": 96.0,
+  "total_mining_xp": 144,
+  "archive_sha256": "0cf0246c3077ba09275bcfef7aab3bf597eeb59b68425ca11ba0dcde2829071c",
+  "reports": [
+    {
+      "material": "starter",
+      "route": "single",
+      "gear_source": "res://assets/art/action_v6/mining_west_projection01/tool01/source01.png",
+      "report_sha256": "4042969422f3274cc1a71b8e17aacf4d4288e1a939561e6bd9ca250296cc7897",
+      "checks": 1091,
+      "cases": [
+        {
+          "case": "west_single_starter_center",
+          "feet": "(467.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 1,
+          "debit": 4.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": -1.0,
+          "hit": true,
+          "sole": {
+            "left_x": 465.046875,
+            "right_x": 469.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_starter_first_R2_eligible",
+          "feet": "(466.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 1,
+          "debit": 4.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 464.046875,
+            "right_x": 468.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_starter_first_collision",
+          "feet": "(468.9508, 213.8366)",
+          "cell": "(14, 6)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 466.046875,
+            "right_x": 470.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "starter",
+      "route": "top",
+      "gear_source": "res://assets/art/action_v6/mining_west_projection01/tool01/source01.png",
+      "report_sha256": "b5ce7a573b2bedb0f2a2e1cb2cce3d363ef7e6e56b74da89a1e773fd29458316",
+      "checks": 1097,
+      "cases": [
+        {
+          "case": "west_top_starter_center",
+          "feet": "(1010.133, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 1,
+          "debit": 4.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_starter_first_R2_eligible",
+          "feet": "(1002.667, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 1,
+          "debit": 4.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_starter_first_collision",
+          "feet": "(1012.0, 369.0665)",
+          "cell": "(31, 11)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "starter",
+      "route": "bottom",
+      "gear_source": "res://assets/art/action_v6/mining_west_projection01/tool01/source01.png",
+      "report_sha256": "b27cefe8f479691de39b1c8f6b8f0caa060636a6162da660ed06968cdcae424f",
+      "checks": 1097,
+      "cases": [
+        {
+          "case": "west_bottom_starter_center",
+          "feet": "(1010.133, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 1,
+          "debit": 4.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_starter_first_R2_eligible",
+          "feet": "(1002.667, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 1,
+          "debit": 4.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_starter_first_collision",
+          "feet": "(1012.0, 393.3332)",
+          "cell": "(31, 12)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "copper",
+      "route": "single",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-copper03/full.png",
+      "report_sha256": "be5cc592a8abf2304681a0789e0703b7dd865e640f1e56c707ee8022fc7caff5",
+      "checks": 1102,
+      "cases": [
+        {
+          "case": "west_single_copper_center",
+          "feet": "(467.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": -1.0,
+          "hit": true,
+          "sole": {
+            "left_x": 465.046875,
+            "right_x": 469.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_copper_first_R2_eligible",
+          "feet": "(466.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 464.046875,
+            "right_x": 468.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_copper_first_collision",
+          "feet": "(468.9508, 213.8366)",
+          "cell": "(14, 6)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 466.046875,
+            "right_x": 470.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "copper",
+      "route": "top",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-copper03/full.png",
+      "report_sha256": "8e426d3189a70d48bbba81eb93b794adfa62d0719d005ba9df8f9a6243d78562",
+      "checks": 1108,
+      "cases": [
+        {
+          "case": "west_top_copper_center",
+          "feet": "(1010.133, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_copper_first_R2_eligible",
+          "feet": "(1002.667, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_copper_first_collision",
+          "feet": "(1012.0, 369.0665)",
+          "cell": "(31, 11)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "copper",
+      "route": "bottom",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-copper03/full.png",
+      "report_sha256": "c7c566b56beb855786564507ccc8733b6bc5da775d98e8f6594ab8a459421024",
+      "checks": 1108,
+      "cases": [
+        {
+          "case": "west_bottom_copper_center",
+          "feet": "(1010.133, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_copper_first_R2_eligible",
+          "feet": "(1002.667, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_copper_first_collision",
+          "feet": "(1012.0, 393.3332)",
+          "cell": "(31, 12)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "iron",
+      "route": "single",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-iron03/full.png",
+      "report_sha256": "ec8b42ba0e03cba594bd17826bea4ca185f00d233c8e331a295f8d9d221ff51d",
+      "checks": 1111,
+      "cases": [
+        {
+          "case": "west_single_iron_center",
+          "feet": "(467.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": -1.0,
+          "hit": true,
+          "sole": {
+            "left_x": 465.046875,
+            "right_x": 469.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_iron_first_R2_eligible",
+          "feet": "(466.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 464.046875,
+            "right_x": 468.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_iron_first_collision",
+          "feet": "(468.9508, 213.8366)",
+          "cell": "(14, 6)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 466.046875,
+            "right_x": 470.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "iron",
+      "route": "top",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-iron03/full.png",
+      "report_sha256": "0fbe207de62612a8912f82741ed2a09c663eed674c9a64c971c0c19cbdbf9d28",
+      "checks": 1117,
+      "cases": [
+        {
+          "case": "west_top_iron_center",
+          "feet": "(1010.133, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_iron_first_R2_eligible",
+          "feet": "(1002.667, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_iron_first_collision",
+          "feet": "(1012.0, 369.0665)",
+          "cell": "(31, 11)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "iron",
+      "route": "bottom",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-iron03/full.png",
+      "report_sha256": "600c93c1cf9bedaf6ad378f29fa7ff8acd6bb809bf7f9171835206124bb37226",
+      "checks": 1117,
+      "cases": [
+        {
+          "case": "west_bottom_iron_center",
+          "feet": "(1010.133, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_iron_first_R2_eligible",
+          "feet": "(1002.667, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_iron_first_collision",
+          "feet": "(1012.0, 393.3332)",
+          "cell": "(31, 12)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "lunar",
+      "route": "single",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-lunar03/full.png",
+      "report_sha256": "f46cb17f0f666c0bc75f931e70b5dcff3de1ef8f78a79081a1d19a1fc3a32ff2",
+      "checks": 1120,
+      "cases": [
+        {
+          "case": "west_single_lunar_center",
+          "feet": "(467.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": -1.0,
+          "hit": true,
+          "sole": {
+            "left_x": 465.046875,
+            "right_x": 469.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_lunar_first_R2_eligible",
+          "feet": "(466.9508, 213.8366)",
+          "cell": "(13, 6)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 464.046875,
+            "right_x": 468.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_single_lunar_first_collision",
+          "feet": "(468.9508, 213.8366)",
+          "cell": "(14, 6)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 466.046875,
+            "right_x": 470.265625,
+            "y": 213.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "lunar",
+      "route": "top",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-lunar03/full.png",
+      "report_sha256": "37f172d44e2c5333b97e34447320ddf33aeacb5630a2e4d4b8dc9e5392a55607",
+      "checks": 1126,
+      "cases": [
+        {
+          "case": "west_top_lunar_center",
+          "feet": "(1010.133, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_lunar_first_R2_eligible",
+          "feet": "(1002.667, 369.0665)",
+          "cell": "(30, 11)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_top_lunar_first_collision",
+          "feet": "(1012.0, 369.0665)",
+          "cell": "(31, 11)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 369.203125
+          },
+          "original_states": 31
+        }
+      ]
+    },
+    {
+      "material": "lunar",
+      "route": "bottom",
+      "gear_source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/W/native_sources01/w-lunar03/full.png",
+      "report_sha256": "8cfbaba6cb191c0a51f1f9c96d75e2f27d4375cde163a054cd14f3a2ffbf4e1b",
+      "checks": 1126,
+      "cases": [
+        {
+          "case": "west_bottom_lunar_center",
+          "feet": "(1010.133, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1007.046875,
+            "right_x": 1011.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_lunar_first_R2_eligible",
+          "feet": "(1002.667, 393.3332)",
+          "cell": "(30, 12)",
+          "hp": 0,
+          "debit": 4.0,
+          "copper": 1,
+          "xp": 8,
+          "shift": 0.0,
+          "hit": true,
+          "sole": {
+            "left_x": 1000.046875,
+            "right_x": 1004.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        },
+        {
+          "case": "west_bottom_lunar_first_collision",
+          "feet": "(1012.0, 393.3332)",
+          "cell": "(31, 12)",
+          "hp": 2,
+          "debit": 0.0,
+          "copper": 0,
+          "xp": 0,
+          "shift": 0.0,
+          "hit": false,
+          "sole": {
+            "left_x": 1009.046875,
+            "right_x": 1013.265625,
+            "y": 393.203125
+          },
+          "original_states": 31
+        }
+      ]
+    }
+  ],
+  "normal_publication": false
+}

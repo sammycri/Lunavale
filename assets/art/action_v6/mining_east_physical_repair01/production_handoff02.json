@@ -1,0 +1,120 @@
+{
+  "scope": "Supplement to production_handoff01: retained historical guard attempts and actual optical retention; no change to fixture, art, rig, clock, logical contact or original handoff",
+  "previous_handoff": {
+    "path": "res://assets/art/action_v6/mining_east_physical_repair01/production_handoff01.json",
+    "sha256": "0a2e9149aca2d5bc5cbccbae6787cc025529a4390949b588a49c6cc587491014"
+  },
+  "fixture": {
+    "path": "res://assets/art/action_v6/mining_east_physical_repair01/fixture_pending01.json",
+    "sha256": "2297d5aeaaf35f405daa487a9d5f475d3dff4fa06f3afd2a8dd28ce0dcbf7f02"
+  },
+  "native_witness": {
+    "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/native_witness03.json",
+    "sha256": "7774871f9c38330fd52bcf5e8be08280cbf73a19a63e23159d72b77a10b7b162"
+  },
+  "guard_history": [
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/native_witness01.json",
+      "status": "retained",
+      "passed": 87,
+      "failed": 4,
+      "limitation": "Rows17+ overincluded the lower part of the reduced eye: five old metal/ink pixels become revealed own wood; steel-neighbour distance2 excluded the three-ink-pixel terminal at20,6. No raster changed.",
+      "sha256": "ce01964b4ce7c2bc9022fa2cd7004abf794c507e88d15cd670ca2723862cb7e5"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/native_witness02.json",
+      "status": "retained",
+      "passed": 98,
+      "failed": 2,
+      "limitation": "All-visible-old-wood guard also included the local eye-front reprojection already declared in preparation: old wood13,13 and14,13 becomes a two-pixel bevel. No shaft or grip changes.",
+      "sha256": "6b644d421c7cd6b7603ca264a9d9dc0fbefb356bee60c596d3c2ac9f8d5d8e9e"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/native_witness03.json",
+      "status": "technical_bytes_only",
+      "passed": 100,
+      "failed": 0,
+      "limitation": "Checks explicitly pin the two eye-front replacements, five revealed wood pixels, shaft19+ literal, P/S literal and contiguous ink18/19/20 ending after steel17,6. Connectivity/allowed palette does not prove solid optical volume, downward contact or artistic identity.",
+      "sha256": "7774871f9c38330fd52bcf5e8be08280cbf73a19a63e23159d72b77a10b7b162"
+    }
+  ],
+  "local_eye_deltas": {
+    "old_wood_changed_to_bevel": [
+      [
+        13,
+        13
+      ],
+      [
+        14,
+        13
+      ]
+    ],
+    "old_metal_or_ink_reveals_wood": [
+      [
+        13,
+        17
+      ],
+      [
+        14,
+        17
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        13,
+        18
+      ],
+      [
+        14,
+        18
+      ]
+    ],
+    "literal_shaft_rows_inclusive": [
+      19,
+      55
+    ],
+    "P": [
+      14,
+      32
+    ],
+    "S": [
+      14,
+      24
+    ]
+  },
+  "production": {
+    "actual_native_operations": 1,
+    "actual_AI_generations": 0,
+    "USD": 0,
+    "source_png_modified": false
+  },
+  "optical_status": "retained_after_real_body_cycle: descending terminal improved, head reads thin prongs/claws instead of a continuous solid pickaxe head",
+  "independent_QA_pending": true,
+  "Main_allowed_by_this_handoff": false,
+  "family_or_material_expansion": false,
+  "publication": false,
+  "refs": [
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/audit_and_fixture01.py",
+      "sha256": "48a97b646bf3a02ceac30d334c7404b6abfd938206bcb2dac6099f5ad7f0e9ab"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/audit_and_fixture02.py",
+      "sha256": "63bf333419f2260fe05ee8582bd75cd7ef72852099793f95d5e8a3cc233220fe"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/audit_and_fixture03.py",
+      "sha256": "371366fb9eb0543c6c6ce15327dc426d7fb0e52277ff60f9e75384a94e13eb59"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/download_receipt01.json",
+      "sha256": "aec2f82bae93b68221aed3e9cdf2192a8925e8eec79e259642916a64dc363290"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261023/E_physical_cycle01_author/boards_receipt01.json",
+      "sha256": "0c5dd76238005a9a1301bf29b82dfe4a4d0717668d96da2c54833e17946161d4"
+    }
+  ]
+}

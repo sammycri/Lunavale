@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "scope": "One layered Ephase.20 static body only. Actual palms in rear PNGs, occluded by unmodified base head. Whole exact tool atdepth-20 between arms-30 and grips-10; body0. No new normal contract, intermediate phases or cycle approval.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "hero_pickaxe_e_phase020_rear_hands_single_free_candidate",
+              "review_status": "one_layered_phase020_pose_pending_independent_review",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                45.70212765957447
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/preparation_phase020/rear_arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -30
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/preparation_phase020/rear_grips.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -10
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/preparation_phase020/body_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      28.06382978723404,
+                      17.829787234042556
+                    ],
+                    "secondary_hand": [
+                      36.06382978723404,
+                      17.829787234042556
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      28.06382978723404,
+                      17.829787234042556
+                    ],
+                    "rotation": 1.5707963267948966,
+                    "depth": -20
+                  }
+                }
+              ],
+              "intended_static_phase": 0.2
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "east": {
+          "id": "pickaxe_starter",
+          "dataset_id": "hero_pickaxe_e_phase020_rear_hands_single_free_candidate",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56
+        }
+      }
+    }
+  }
+}

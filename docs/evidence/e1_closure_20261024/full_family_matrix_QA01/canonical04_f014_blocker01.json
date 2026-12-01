@@ -1,0 +1,23 @@
+{
+  "schema": "canonical04_f014_independent_blocker01",
+  "scope": "Retained actual failed native Python protocol and exact draft source; no reviewer engine/GUI or top-level wrapper execution.",
+  "retained": [
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/canonical04_f014_retained01.ps1.txt",
+      "sha256": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/canonical04_failed_protocol01.json",
+      "sha256": "086055c11e3c06aa60c72c89c987a6eac9f48a1d441b6b0e1a9baf408e28353f"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/canonical04_failed_python_stderr01.txt",
+      "sha256": "52b4cda61257b38b2a865a278c49b5ab39865eeb02f9d8ae9d6ddc2b56dbaedf"
+    }
+  ],
+  "finding": "Default Python command resolution returned Python312 and WindowsApps executables. Array.Source became a space-joined invalid ProcessStartInfo.FileName; native expected-success case actually exited-1 before any worker/import.",
+  "severity": "P1 canonical command cannot execute on this actual workstation without disambiguating executable selection.",
+  "required_delta": "Select a single executable in Python/Godot command resolution; preserve draft and prove native Python success/diagnostic/failure with corrected function.",
+  "allow_install_f014": false,
+  "publication": false
+}

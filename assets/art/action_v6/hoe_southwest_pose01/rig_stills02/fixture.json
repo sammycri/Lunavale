@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "scope": "Two original SW static preparation/contact poses on own SW idle and separately authored SW hoe projection. Not NE mirror, cycle, tiers, Main or normal publication.",
+  "authoring_clock": {
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "executed": false
+  },
+  "actors": {
+    "hero": {
+      "families": {
+        "hoe": {
+          "directions": {
+            "down_left": {
+              "revision": 1,
+              "dataset_id": "hero_hoe_southwest_two_stills02",
+              "review_status": "pending_SW_two_still_raster_and_visual_review",
+              "contact_phase": 0.5,
+              "contact_frame": 1,
+              "canvas": [
+                80,
+                96
+              ],
+              "pivot": [
+                40,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                18.93724481571986,
+                81.06275518428014
+              ],
+              "frames": [
+                {
+                  "start_phase": 0.0,
+                  "authored_key": "preparation",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/hoe_southwest_pose01/rig_stills02/body_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        96
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_southwest_pose01/rig_stills02/near_arm_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        96
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_southwest_pose01/rig_stills02/hands_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        96
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      41,
+                      37
+                    ],
+                    "secondary_hand": [
+                      50,
+                      43
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "southwest_own01",
+                    "visible": true,
+                    "origin": [
+                      41,
+                      37
+                    ],
+                    "rotation": 1.8325957145940461,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "authored_key": "contact",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/hoe_southwest_pose01/rig_stills02/body_atlas.png",
+                      "rect": [
+                        80,
+                        0,
+                        80,
+                        96
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_southwest_pose01/rig_stills02/near_arm_atlas.png",
+                      "rect": [
+                        80,
+                        0,
+                        80,
+                        96
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_southwest_pose01/rig_stills02/hands_atlas.png",
+                      "rect": [
+                        80,
+                        0,
+                        80,
+                        96
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      32,
+                      45
+                    ],
+                    "secondary_hand": [
+                      36,
+                      35
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "southwest_own01",
+                    "visible": true,
+                    "origin": [
+                      31.93724481571986,
+                      45.062755184280135
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "hoe": {
+      "starter": {
+        "southwest_own01": {
+          "id": "hoe_starter_southwest_own01",
+          "dataset_id": "hero_hoe_southwest_two_stills02",
+          "path": "res://assets/art/action_v6/hoe_southwest_pose01/tool01/full.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            34,
+            24
+          ],
+          "grip_secondary": [
+            38,
+            14
+          ],
+          "working_edge": [
+            21,
+            60
+          ],
+          "working_polygon": [
+            [
+              20,
+              60
+            ],
+            [
+              21,
+              60
+            ],
+            [
+              22,
+              60
+            ],
+            [
+              21,
+              59
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

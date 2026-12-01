@@ -1,0 +1,1456 @@
+{
+  "schema": "lv_independent_melee_native_oracles03",
+  "semantics": "Closed Euclidean capsule of radius3 at the public F32 endpoints, versus public F32 Rect2 bounds. Oracle uses exact rational arithmetic; no added epsilon or grown shape.",
+  "oracle_source_sha256": "99697b26d0e6bb2bc833b1242a0e01bae12739cb4a310c0be0856f2af61dd33a",
+  "cases": [
+    {
+      "id": 0,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        4.0,
+        -9.000000953674316
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        24.0,
+        6.999999046325684
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999995422363863,
+      "exact_fraction": "15461874401281/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        14.0,
+        8.999999046325684
+      ]
+    },
+    {
+      "id": 1,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        4.0,
+        -9.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        24.0,
+        7.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        14.0,
+        9.0
+      ]
+    },
+    {
+      "id": 2,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        4.0,
+        -8.999999046325684
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        24.0,
+        7.000000953674316
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.0000045776373,
+      "exact_fraction": "15461890129921/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        14.0,
+        9.000000953674316
+      ]
+    },
+    {
+      "id": 3,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        5.5,
+        -7.875000953674316
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        25.5,
+        8.124999046325684
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999995422363863,
+      "exact_fraction": "15461874401281/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        15.5,
+        10.124999046325684
+      ]
+    },
+    {
+      "id": 4,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        5.5,
+        -7.875
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        25.5,
+        8.125
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        15.5,
+        10.125
+      ]
+    },
+    {
+      "id": 5,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        5.5,
+        -7.874999046325684
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        25.5,
+        8.125000953674316
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.0000045776373,
+      "exact_fraction": "15461890129921/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        15.5,
+        10.125000953674316
+      ]
+    },
+    {
+      "id": 6,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        8.0,
+        -6.000000953674316
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        28.0,
+        9.999999046325684
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999995422363863,
+      "exact_fraction": "15461874401281/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        18.0,
+        11.999999046325684
+      ]
+    },
+    {
+      "id": 7,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        8.0,
+        -6.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        28.0,
+        10.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        18.0,
+        12.0
+      ]
+    },
+    {
+      "id": 8,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        8.0,
+        -5.999999046325684
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        28.0,
+        10.000000953674316
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.0000045776373,
+      "exact_fraction": "15461890129921/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        18.0,
+        12.000000953674316
+      ]
+    },
+    {
+      "id": 9,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        10.75,
+        -3.9375009536743164
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        30.75,
+        12.062499046325684
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999995422363863,
+      "exact_fraction": "15461874401281/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        20.75,
+        14.062499046325684
+      ]
+    },
+    {
+      "id": 10,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        10.75,
+        -3.9375
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        30.75,
+        12.0625
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        20.75,
+        14.0625
+      ]
+    },
+    {
+      "id": 11,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        10.75,
+        -3.9374990463256836
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        30.75,
+        12.062500953674316
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.0000045776373,
+      "exact_fraction": "15461890129921/1717986918400",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "enemy_feet": [
+        20.75,
+        14.062500953674316
+      ]
+    },
+    {
+      "id": 12,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        604.0,
+        630.9999389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        624.0,
+        646.9999389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999707033634186,
+      "exact_fraction": "3774750721/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        614.0,
+        648.9999389648438
+      ]
+    },
+    {
+      "id": 13,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        604.0,
+        631.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        624.0,
+        647.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        614.0,
+        649.0
+      ]
+    },
+    {
+      "id": 14,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        604.0,
+        631.0000610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        624.0,
+        647.0000610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000292971134186,
+      "exact_fraction": "3774996481/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        614.0,
+        649.0000610351562
+      ]
+    },
+    {
+      "id": 15,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        605.5,
+        632.1249389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        625.5,
+        648.1249389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999707033634186,
+      "exact_fraction": "3774750721/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        615.5,
+        650.1249389648438
+      ]
+    },
+    {
+      "id": 16,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        605.5,
+        632.125
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        625.5,
+        648.125
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        615.5,
+        650.125
+      ]
+    },
+    {
+      "id": 17,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        605.5,
+        632.1250610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        625.5,
+        648.1250610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000292971134186,
+      "exact_fraction": "3774996481/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        615.5,
+        650.1250610351562
+      ]
+    },
+    {
+      "id": 18,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        608.0,
+        633.9999389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        628.0,
+        649.9999389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999707033634186,
+      "exact_fraction": "3774750721/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        618.0,
+        651.9999389648438
+      ]
+    },
+    {
+      "id": 19,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        608.0,
+        634.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        628.0,
+        650.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        618.0,
+        652.0
+      ]
+    },
+    {
+      "id": 20,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        608.0,
+        634.0000610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        628.0,
+        650.0000610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000292971134186,
+      "exact_fraction": "3774996481/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        618.0,
+        652.0000610351562
+      ]
+    },
+    {
+      "id": 21,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        610.75,
+        636.0624389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        630.75,
+        652.0624389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999707033634186,
+      "exact_fraction": "3774750721/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        620.75,
+        654.0624389648438
+      ]
+    },
+    {
+      "id": 22,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        610.75,
+        636.0625
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        630.75,
+        652.0625
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        620.75,
+        654.0625
+      ]
+    },
+    {
+      "id": 23,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        617.0,
+        622.0
+      ],
+      "b": [
+        633.0,
+        634.0
+      ],
+      "rect_min": [
+        610.75,
+        636.0625610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        630.75,
+        652.0625610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000292971134186,
+      "exact_fraction": "3774996481/419430400",
+      "origin": [
+        600.0,
+        640.0
+      ],
+      "enemy_feet": [
+        620.75,
+        654.0625610351562
+      ]
+    },
+    {
+      "id": 24,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1004.0001831054688,
+        630.9999389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1024.000244140625,
+        646.9999389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999608158370858,
+      "exact_fraction": "259397311055188819969/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1014.0001831054688,
+        648.9999389648438
+      ]
+    },
+    {
+      "id": 25,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1004.0001831054688,
+        631.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1024.000244140625,
+        647.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999901123529671,
+      "exact_fraction": "966361743369/107374706689",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1014.0001831054688,
+        649.0
+      ]
+    },
+    {
+      "id": 26,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1004.0001831054688,
+        631.0000610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1024.000244140625,
+        647.0000610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.00019409345687,
+      "exact_fraction": "259414199566676164609/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1014.0001831054688,
+        649.0000610351562
+      ]
+    },
+    {
+      "id": 27,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1005.5001831054688,
+        632.1249389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1025.500244140625,
+        648.1249389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999628757249157,
+      "exact_fraction": "259397904780331905025/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1015.5001831054688,
+        650.1249389648438
+      ]
+    },
+    {
+      "id": 28,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1005.5001831054688,
+        632.125
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1025.500244140625,
+        648.125
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999921722743245,
+      "exact_fraction": "61847293133025/6871981228096",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1015.5001831054688,
+        650.125
+      ]
+    },
+    {
+      "id": 29,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1005.5001831054688,
+        632.1250610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1025.500244140625,
+        648.1250610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.00021469300572,
+      "exact_fraction": "259414793311146676225/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1015.5001831054688,
+        650.1250610351562
+      ]
+    },
+    {
+      "id": 30,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1008.0001831054688,
+        633.9999389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1028.000244140625,
+        649.9999389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999663088765375,
+      "exact_fraction": "259398894323746996225/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1018.0001831054688,
+        651.9999389648438
+      ]
+    },
+    {
+      "id": 31,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1008.0001831054688,
+        634.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1028.000244140625,
+        650.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999956054818258,
+      "exact_fraction": "966367641600/107374706689",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1018.0001831054688,
+        652.0
+      ]
+    },
+    {
+      "id": 32,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1008.0001831054688,
+        634.0000610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1028.000244140625,
+        650.0000610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000249025639524,
+      "exact_fraction": "259415782886774145025/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1018.0001831054688,
+        652.0000610351562
+      ]
+    },
+    {
+      "id": 33,
+      "label": "slime_foot_ULP_-1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1010.7501831054688,
+        636.0624389648438
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1030.750244140625,
+        652.0624389648438
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999700853508848,
+      "exact_fraction": "259399982823683586049/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1020.7501831054688,
+        654.0624389648438
+      ]
+    },
+    {
+      "id": 34,
+      "label": "slime_foot_ULP_0",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1010.7501831054688,
+        636.0625
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1030.750244140625,
+        652.0625
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 8.999993820176403,
+      "exact_fraction": "247391154340929/27487924912384",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1020.7501831054688,
+        654.0625
+      ]
+    },
+    {
+      "id": 35,
+      "label": "slime_foot_ULP_1",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1010.7501831054688,
+        636.0625610351562
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1030.750244140625,
+        652.0625610351562
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000286791612343,
+      "exact_fraction": "259416871422144350209/28823178352927965184",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1020.7501831054688,
+        654.0625610351562
+      ]
+    },
+    {
+      "id": 36,
+      "label": "QA01_generic_representable_Rect2",
+      "kind": "generic_rect_not_all_reachable_from_slime_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        4.0,
+        -8.999999046325684
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        24.0,
+        7.000000953674316
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.0000045776373,
+      "exact_fraction": "15461890129921/1717986918400"
+    },
+    {
+      "id": 37,
+      "label": "QA01_generic_representable_Rect2",
+      "kind": "generic_rect_not_all_reachable_from_slime_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        5.5,
+        -7.874999523162842
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        25.5,
+        8.125
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000002288818505,
+      "exact_fraction": "61847544791041/6871947673600"
+    },
+    {
+      "id": 38,
+      "label": "QA01_generic_representable_Rect2",
+      "kind": "generic_rect_not_all_reachable_from_slime_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        8.0,
+        -5.999999523162842
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        28.0,
+        10.0
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000002288818505,
+      "exact_fraction": "61847544791041/6871947673600"
+    },
+    {
+      "id": 39,
+      "label": "QA01_generic_representable_Rect2",
+      "kind": "generic_rect_not_all_reachable_from_slime_feet",
+      "a": [
+        17.0,
+        -18.0
+      ],
+      "b": [
+        33.0,
+        -6.0
+      ],
+      "rect_min": [
+        10.75,
+        -3.937499761581421
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        30.75,
+        12.0625
+      ],
+      "expected_closed_hit": false,
+      "exact_d2": 9.000001144409216,
+      "exact_fraction": "247390147706881/27487790694400"
+    },
+    {
+      "id": 40,
+      "label": "public_world_endpoint_tangent_vs_old_relative_refusal",
+      "kind": "real_slime_body_from_feet",
+      "a": [
+        1017.0001831054688,
+        622.0
+      ],
+      "b": [
+        1033.000244140625,
+        634.0
+      ],
+      "rect_min": [
+        1036.000244140625,
+        622.0
+      ],
+      "rect_size": [
+        20.0,
+        16.0
+      ],
+      "rect_end": [
+        1056.000244140625,
+        638.0
+      ],
+      "expected_closed_hit": true,
+      "exact_d2": 9.0,
+      "exact_fraction": "9",
+      "origin": [
+        1000.0001831054688,
+        640.0
+      ],
+      "enemy_feet": [
+        1046.000244140625,
+        640.0
+      ]
+    }
+  ],
+  "case_count": 41,
+  "real_slime_cases": 37,
+  "generic_rect_cases": 4,
+  "F32_native_results_not_claimed": true,
+  "correction": "Stored Rect2.size is20x16, not F32(end-position). All public min/end coordinates and exact Fraction expectations remain literal02."
+}

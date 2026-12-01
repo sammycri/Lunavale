@@ -1,0 +1,109 @@
+{
+  "schema": "lv_NE_remaining4_authoring_session36_coordination_acceptance01",
+  "status": "four_exact_candidates_accepted_for_authoring_session_integration_native_session_verification_pending",
+  "scope": "Add NE0/1/4/5 only to separate animation review session following existing NE2/6 pattern. Preserve previous32 definitions, parser, progress isolation, normal/candidate restore and normal catalogs.",
+  "before_source_sha256": "c5f48a064275fe7f696c2a4667363da8828982dcae5394aaf098463c9ffc7679",
+  "after_source_sha256": "b056b6b20e92c13d8a94d18263cecfe108eb8bbd76175a9e950f0d87404b2270",
+  "previous_definitions_literal": 32,
+  "new_entries": [
+    {
+      "state": "run_stop_ne0",
+      "direction": "up_right",
+      "source": 0,
+      "candidate_path": "res://assets/art/motion_v5/stop_northeast/remaining4_proposals02/source0/candidate.json",
+      "sha256": "f4679b43167b4f761d3060a4b64c0f739e2f948d5c459c98d13f03790d937907",
+      "headless_checks": 319,
+      "GPU_checks": 660,
+      "independent_verdict": "accepted_for_exact_source_controller_candidate",
+      "acceptance_scope": "exact entry in authoring session only; no normal publication"
+    },
+    {
+      "state": "run_stop_ne1",
+      "direction": "up_right",
+      "source": 1,
+      "candidate_path": "res://assets/art/motion_v5/stop_northeast/remaining4_proposals02/source1/candidate.json",
+      "sha256": "e90f13ac09e7555aea9b268cd0901f2a1311c0d2e2f86bc7858c9f77ac1080a3",
+      "headless_checks": 333,
+      "GPU_checks": 540,
+      "independent_verdict": "accepted_for_exact_source_controller_candidate",
+      "acceptance_scope": "exact entry in authoring session only; no normal publication"
+    },
+    {
+      "state": "run_stop_ne4",
+      "direction": "up_right",
+      "source": 4,
+      "candidate_path": "res://assets/art/motion_v5/stop_northeast/remaining4_proposals02/source4/candidate.json",
+      "sha256": "2d1271144043308b332294070fedb0ee5eedbb20c463a7416ac002c89b9e34e4",
+      "headless_checks": 319,
+      "GPU_checks": 581,
+      "independent_verdict": "accepted_for_exact_source_controller_candidate",
+      "acceptance_scope": "exact entry in authoring session only; no normal publication"
+    },
+    {
+      "state": "run_stop_ne5",
+      "direction": "up_right",
+      "source": 5,
+      "candidate_path": "res://assets/art/motion_v5/stop_northeast/remaining4_proposals02/source5/candidate.json",
+      "sha256": "af4a65da9fef0ebb0ed46989ccdc0713615f964ac8f285ede8c5931a7589494a",
+      "headless_checks": 333,
+      "GPU_checks": 619,
+      "independent_verdict": "accepted_for_exact_source_controller_candidate",
+      "acceptance_scope": "exact entry in authoring session only; no normal publication"
+    }
+  ],
+  "new_stop_count": 36,
+  "reported_stop_coverage": "36/64",
+  "northeast_authoring_entry_coverage": "8/8; exact source controllers only, not all actions/normal gameplay approval",
+  "independent_art_gate": {
+    "path": "docs/evidence/e1_ne_remaining4_20261029/independent_visual_QA01/review01.json",
+    "sha256": "6a2542e9005f453023854a9587e3fc581a8558e93510992ece2a1b0deab7e59e",
+    "exact_candidates_only": true,
+    "normal_publication_approved": false
+  },
+  "unchanged_methods": [
+    "_initialize",
+    "_read",
+    "_matches_stop_source",
+    "_prepare",
+    "_install",
+    "_verify_options",
+    "_start",
+    "_can_switch"
+  ],
+  "changed_methods": {
+    "_tick": "Only coverage label NE0..7.",
+    "_smoke": "Only expected count36 and summary NE0..7."
+  },
+  "parser_gates_added": false,
+  "generated_pixels_or_sources": false,
+  "engine_or_window_run_by_integrator": false,
+  "normal_catalog_changed_by_integrator": false,
+  "backlog_changed_by_integrator": false,
+  "protected_NW_sources_changed_by_integrator": false,
+  "next_native_checks": [
+    "Root headless --verify-session with fresh --verify-output=res://test-results/.../report.json",
+    "Root Windows --verify-session with separate fresh output; verify actual title/prologue input,36states, normal/candidate restore, separate save and teardown"
+  ],
+  "limits": [
+    "Existing independent visual approval is referenced, not reissued from static counts.",
+    "This handoff accepts only inclusion of these exact four controllers in the separate authoring session.",
+    "No normal manifest publication or64/64 family/E1 completion is asserted. Native session verification remains to be executed by root."
+  ],
+  "input_pins": {
+    "docs/evidence/e1_ne_remaining4_20261029/independent_visual_QA01/review01.json": "6a2542e9005f453023854a9587e3fc581a8558e93510992ece2a1b0deab7e59e",
+    "tests/playtest_animation.gd": "b056b6b20e92c13d8a94d18263cecfe108eb8bbd76175a9e950f0d87404b2270",
+    "assets/art/motion_v5/stop_northeast/remaining4_proposals02/source0/candidate.json": "f4679b43167b4f761d3060a4b64c0f739e2f948d5c459c98d13f03790d937907",
+    "assets/art/motion_v3/hero/dash/up_right/00.png": "891aaeff85d2cfae10d02b967114b804a878c446ca84ddb4d83000b501307e26",
+    "assets/art/motion_v3/hero/walk/up_right/00.png": "43528cf9766ff78ca5b0213d9b8cf1703b14b15dcbb9a5702b189702356dd5f0",
+    "assets/art/motion_v3/hero/idle/up_right/00.png": "506329335fc53c0d7464e34167c3c2d82c0ffdaaf55165a43392b1f87cf93240",
+    "assets/art/motion_v5/stop_northeast/remaining4_proposals02/source1/candidate.json": "e90f13ac09e7555aea9b268cd0901f2a1311c0d2e2f86bc7858c9f77ac1080a3",
+    "assets/art/motion_v3/hero/dash/up_right/01.png": "54cdd8fb7fdc4295bd5161a3660b7af9d310fc6f86ec65c525d0666d639e99f4",
+    "assets/art/motion_v3/hero/walk/up_right/01.png": "7a4f941ef6fe99798b91beeaaeb347315214013ea55ed1974be647c9f7fa1cc6",
+    "assets/art/motion_v5/stop_northeast/remaining4_proposals02/source4/candidate.json": "2d1271144043308b332294070fedb0ee5eedbb20c463a7416ac002c89b9e34e4",
+    "assets/art/motion_v3/hero/dash/up_right/04.png": "a95115e98ae81cbc39d0507899aad54ed0647b5c10c93ffe07c6256baef00a28",
+    "assets/art/motion_v3/hero/walk/up_right/04.png": "5691a2da3feb70d8b66b3ab7500a8ad003c8dd757d93660d28edce0b241cf481",
+    "assets/art/motion_v5/stop_northeast/remaining4_proposals02/source5/candidate.json": "af4a65da9fef0ebb0ed46989ccdc0713615f964ac8f285ede8c5931a7589494a",
+    "assets/art/motion_v3/hero/dash/up_right/05.png": "59e777310bab3d211a4f08f92982b6f571a554af90a0f158d84ca5b48e793ece",
+    "assets/art/motion_v3/hero/walk/up_right/05.png": "8f229a0fc3712669b600fcb8f8a51f11151c145dfa5a96f4cde1655cc9244695"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_southwest_source3_CPU_proposal01",
+  "direction": "down_left",
+  "source_frame": 3,
+  "duration_seconds": 0.185,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down_left/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/down_left/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.21621621621621623,
+      0.5945945945945946
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        3
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R3",
+      "W3",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      70,
+      75
+    ],
+    "reason": "R3 SW já recebe apoio baixo e recolhe a perna livre com braços em contraposição. W3 SW abaixa os braços e abre uma postura de recepção própria sem a extensão da próxima corridaR4; idle encerra a extensão do tronco. W4/W0 inseridas depois podem acrescentar transferência de apoio, e não foram impostas por analogia aSE/NW.",
+    "open_visual_gate": "Topo de alpha−50→−53→−55px com apoio0px nas três fontes; extensão de5px e mudança de olhos/franja exigem leitura de volume/identidade. Ver se W3 recebe o joelho sem trocar de perna ou iniciar outro passo. Se parecer crescimento e não extensão, reter para ponte própria, sem offset ou hold maior.",
+    "scope": "Own SW3 hypothesis only, no self-approval/controller or SE/NE/NW acceptance transfer.",
+    "clock_authored_not_reference_measured": true,
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

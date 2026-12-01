@@ -1,0 +1,103 @@
+extends RefCounted
+## Additional NW registration for one-cell reaches exposed by fractional routes.
+const Grid = preload("res://scripts/world_grid.gd")
+const Northwest = preload("res://scripts/mining_frame_northwest.gd")
+const Small = preload("res://tests/mining_northwest_combined04.gd")
+const FamilySource = preload("res://scripts/review/mining_family.gd")
+const PREFIX := "res://docs/evidence/e1_mining_frame_integration_20261112/northwest01/rates02/"
+const ATLAS := {
+	140:{ "path":PREFIX+"reach_140.png","size":Vector2i(68,64),
+		"sha":"2ea9fde58216fc46ef5c5578ed1560bef36084e7b2d6953c8b76de85bcc7c2b8",
+		"pixels":"3f2d05741fa14b694e3fd89b2af57d25da8cb54dcbbcbb9db3e00c6caab5a158",
+		"slots":{"-3,-6":0} },
+	180:{ "path":PREFIX+"reach_180.png","size":Vector2i(340,64),
+		"sha":"e84367b5d310c8eb669425ae6d995a60dae810cf1c2d9c065fa368bb0d22dc7c",
+		"pixels":"d656feff180444e646a9d91faee4bf079fdd23e166288c216c68e78fef4cd55b",
+		"slots":{"-3,-6":0,"-3,-5":1,"-2,-5":2,"-2,-4":3,"-1,-3":4} },
+}
+const FIXED := [
+	Vector3i(0,-1,-4), Vector3i(0,-1,4), Vector3i(0,-2,-3), Vector3i(0,1,11), Vector3i(0,0,16),
+]
+const REACH_FAR := Vector3i(0,-2,-3)
+const REACH_NEAR := Vector3i(1,0,2)
+
+static func load_textures(resolver: Callable) -> Dictionary:
+	var result := {}
+	for key: int in ATLAS:
+		var item: Dictionary = ATLAS[key]
+		var texture: Variant = resolver.call(item.path)
+		var checked := FamilySource.canonical_texture_hash(texture)
+		if FileAccess.get_sha256(item.path)!=item.sha or not checked.valid or checked.sha256!=item.pixels \
+			or texture.get_size()!=Vector2(item.size):
+			return {}
+		result[item.path] = texture
+	return result
+
+static func choose(pose: Dictionary, geometry: Dictionary, cell: Vector2i, grip: Dictionary, plan: Dictionary,
+	variants: Dictionary, observer: RefCounted, resolver: Callable, atlas_ready: bool) -> Dictionary:
+	if not geometry.get("valid",false) or geometry.get("tile_size")!=Vector2i.ONE \
+		or geometry.get("footprint")!=Rect2i(cell,Vector2i.ONE):
+		return {}
+	var feet: Vector2 = pose.feet
+	var head: Dictionary = pose.get("contact_head",{})
+	var before: Dictionary = observer.evaluate(pose,head,geometry,feet.y,resolver)
+	if before.get("reason_code")!="PresentationRefused:no_closed_pixel_contact":
+		return {}
+	for correction: Vector3i in FIXED:
+		var fixed := {"correction":correction,"sleeve":false}
+		if _trial(pose,geometry,cell,grip,plan,variants,observer,resolver,fixed):
+			return fixed
+	var base: Vector2 = plan.shift
+	if base==Vector2.ZERO or (base==Vector2(-3,-4) and atlas_ready):
+		var reach := REACH_NEAR if base==Vector2.ZERO else REACH_FAR
+		var arms := {"correction":reach,"sleeve":true}
+		if _trial(pose,geometry,cell,grip,plan,variants,observer,resolver,arms):
+			return arms
+	return {}
+
+static func _trial(pose: Dictionary, geometry: Dictionary, cell: Vector2i, grip: Dictionary, plan: Dictionary,
+	variants: Dictionary, observer: RefCounted, resolver: Callable, choice: Dictionary) -> bool:
+	if not grips_fit(pose,grip,plan,.14,choice):
+		return false
+	var trial := pose.duplicate(true)
+	if not apply(trial,grip,plan,.14,choice,Grid.rect(cell),variants):
+		return false
+	var witness: Dictionary = observer.evaluate(trial,trial.contact_head,geometry,Vector2(pose.feet).y,resolver)
+	return witness.get("kind","")=="edge" and int(witness.get("visible_head_pixels",0))>=20
+
+static func grips_fit(pose: Dictionary, grip: Dictionary, plan: Dictionary, age: float, choice: Dictionary) -> bool:
+	var offset := Small.correction_at(age,pose.start_ms,choice.correction)
+	if choice.sleeve:
+		offset.x=0
+		offset.y=0
+	return Small.grips_fit(pose,grip,plan,age,offset)
+
+static func apply(pose: Dictionary, grip: Dictionary, plan: Dictionary, age: float, choice: Dictionary,
+	bounds: Rect2, variants: Dictionary) -> bool:
+	var offset := Small.correction_at(age,pose.start_ms,choice.correction)
+	if offset==Vector3i.ZERO:
+		return true
+	var delta := Vector2(offset.x,offset.y)
+	if choice.sleeve and delta!=Vector2.ZERO:
+		var shift: Vector2 = Northwest.at_time(plan,age).shift
+		var total := shift+delta
+		var index := "%d,%d" % [int(total.x),int(total.y)]
+		var item: Dictionary = variants.get(index,{})
+		if item.is_empty():
+			var atlas: Dictionary = ATLAS.get(pose.start_ms,{})
+			var slot: int = atlas.get("slots",{}).get(index,-1)
+			if slot<0:
+				return false
+			item = {"path":atlas.path,"source":Rect2(Vector2(68*slot,0),Vector2(68,64)),"post_snap":Vector2(-7,-8)}
+		for command: Dictionary in pose.commands:
+			if command.kind=="body":
+				var base: Vector2 = command.destination.position
+				if shift!=Vector2.ZERO:
+					base += Vector2(5,5)
+				command.path = item.path
+				command.source = item.source
+				command.destination = Rect2(base+Vector2(item.post_snap),Rect2(item.source).size)
+				break
+	Small.apply(pose,grip,age,choice.correction,bounds)
+	return true
+

@@ -1,0 +1,85 @@
+{
+  "status": "INERT_AWAITING_BODY_QA_AND_ROOT_AUTHORIZATION",
+  "operation": "one native literal join,320x64,5columns",
+  "sources": [
+    {
+      "logical_key": 0,
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "path": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/00.png",
+      "sha256": "032ac50879be0628345d388ca33649c67fce7be70966593da04b5ac226402c02"
+    },
+    {
+      "logical_key": 1,
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "path": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/01.png",
+      "sha256": "fbb8a1c4bc6d88dfadabadafdfc341e159115596e68c4d072de984848d084028"
+    },
+    {
+      "logical_key": 2,
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/01.png",
+      "sha256": "d8df743321a3625ded795fbb22dad52fc1fd2861877249d2ea80db6751c2dfc3"
+    },
+    {
+      "logical_key": 3,
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+      "sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b"
+    },
+    {
+      "logical_key": 4,
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "path": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/04.png",
+      "sha256": "b4fccd0003c34515b43f0daa78cf433311bca7f0adc81bfc610db114817c9bf7"
+    }
+  ],
+  "request": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/request_proposed01.json",
+    "sha256": "21a6179906f47006c8599df15c0d9160de5807925b40f181a918faf8908c8f87"
+  },
+  "job_lineage": {
+    "job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+    "K2_source_output_index": 1,
+    "K3_source_output_index": 2,
+    "output0_control_never_integrated": true,
+    "old_K0_K1_K4_source_literal": true
+  },
+  "free_operations_cap_proposed": 1,
+  "AI": 0,
+  "included_generations": 0,
+  "USD": 0,
+  "retry": false,
+  "not_authorized_yet": [
+    "join execution",
+    "descriptor creation",
+    "runtime profile",
+    "engine",
+    "publication"
+  ],
+  "postcondition": "Five64x64crops RGBAexact vs explicit originals;5distinctrasters; no source altered"
+}

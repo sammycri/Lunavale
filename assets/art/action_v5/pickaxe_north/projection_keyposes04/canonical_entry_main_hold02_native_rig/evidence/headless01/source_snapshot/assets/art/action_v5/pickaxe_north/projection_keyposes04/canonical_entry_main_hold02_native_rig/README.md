@@ -1,0 +1,13 @@
+# D norte — retake com rig nativo local
+
+Pacote novo, separado do hold01 retido. A coordenação liberou em 21/10/2026 a execução sequencial: helper real em 438 origens, headless do Main e, somente se ambos passarem, holds gráficos nos três contextos. Os resultados terão pastas novas e snapshots antes/depois. Esta preparação Python não compila GDScript nem comprova desenho.
+
+`fixture.json` é cópia byte a byte do adapter fechado `canonical_entry_main_hold01/diagnostic_local_vector32_adapter03/fixture_normalized_N.json`, SHA256 `7d36542d4ab431a79f3c6ec15a12944ba6c353449b82001af061451608bc1b2b`. Sua origem nativa fixa é (32.03748321533203, 24.960193634033203), calculada uma única vez em origem zero. A normalização explícita foi de um ULP em Y relativo ao Vector2 analítico anterior; o diagnóstico histórico contou 15 destinos raster diferentes em 438 origens. Esses resultados não são apagados nem reclassificados, e a normalização não altera PNG, sockets, registro, perfil ou ponta física. A proveniência interna do adapter continua literal, inclusive o rótulo diagnóstico histórico.
+
+O primeiro gate usa `MiningVisual.configure` e `resolve` reais, com importação Texture2D nativa. A grade de 438 posições é reproduzida a partir da fixture **original**, para não mudar os limiares da comparação. Cada origem numérica fica registrada como dois floats completos. As palmas medidas permanecem P(32,25)/S(35,21), canvas64, pivô(32,60), registro(0,2) e escala47/56. Não se recalcula autoria em função dos pés. Este conjunto tem feet igual à origem capturada; offsets válidos de até0,01 pertencem às suítes independentes e não são inferidos destas 438 posições.
+
+O segundo gate começa a ação por `begin_free_tool_action(3)` do Main, com o N03 literal e o tier0 real. O probe chama `super.motion_snapshot()` e substitui **somente phase por .2**; registra o valor original, exige `canonical_stroke` e confere os snapshots visual/active/pending. D repetida em0/.1/.2 fornece somente a ponte exata do contrato e não representa preparo ou animação. Nenhum relógio ou passo de dano é executado.
+
+Os três holds usam os contextos limpo, cobre à frente e cobre atrás. Ferramenta e braços ficam atrás do núcleo no plano dos pés, sem promover peças sobre o minério. A origem é (700.25,696.25); os recursos estão em offsets(0,+6)/(0,-8), com fila derivada de ResourceGeometry. Slots temporários isolados, runtime e fontes fechadas são conferidos antes/snapshot/depois. Falha de fonte impede a captura.
+
+Limite: integração e aparência de um endpoint estático. Não aprova relógio, input normal, gesto, projeção B→D, retirada, contato, ciclo, outro tier/direção ou publicação. Nenhuma arte nova, geração ou alteração de runtime/testes/catálogos é autorizada por este pacote.

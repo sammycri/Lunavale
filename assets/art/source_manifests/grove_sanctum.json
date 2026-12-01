@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "asset_id": "phase_grove_sanctum_modular",
+  "display_name": "Santuário das Sete Raízes",
+  "parent_phase_id": "seven_tails_grove",
+  "selectable_phase": false,
+  "date": "2026-09-10",
+  "provider": "OpenAI built-in imagegen (no PixelLab)",
+  "reference": "res://art/generated/grove_sanctum/reference_v01.png",
+  "main_scene": "res://scenes/world/grove_sanctum/grove_sanctum_v01.tscn",
+  "event_scene": "res://scenes/world/grove_sanctum/secret_event.tscn",
+  "assets": [
+    {
+      "key": "floor",
+      "version": 2,
+      "tool": "OpenAI built-in imagegen",
+      "seed": null,
+      "source_path": "C:/Users/Sammy/.codex/generated_images/01a081c5-96c4-7853-8a06-f975f6757d2f/exec-45489bc4-a08e-4ff9-a404-8987dc9e006f.png",
+      "runtime_path": "res://art/generated/grove_sanctum/floor_v02.png",
+      "prompt": "Production FLOOR LAYER ONLY for a 2D top-down secret boss arena inside an enormous ancient tree, fine detailed pixel art. Wide landscape 16:9. Fill the entire opaque canvas edge-to-edge with warm subdued ochre-brown worn wood mixed with earth and a little patchy moss, fine grain. Concentric enormous natural tree growth rings gently radiate from the exact center across the entire floor. At exact center, a SUBTLE DARK LOW-CONTRAST engraved cat face and four small leaf motifs, occupying only 20% width. No raised disc or platform, no distinct border around emblem: engraving is part of the continuous floor. Outer 15% of canvas darker brown with small scattered moss flecks, center lighter, delicate clusters of tiny grass and white flowers sparse near edges only. EMPTY WALKABLE GROUND everywhere. No walls, roots, furniture, candles, trees, props, waterfall, characters, text, checkerboard or transparency. High-quality restrained handcrafted pixelart, not noisy, not blurry.",
+      "source_dimensions": [
+        1672,
+        941
+      ],
+      "transparency": "opaque",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_floor",
+      "scene": "res://scenes/world/grove_sanctum/features/floor_v01.tscn",
+      "generation_id": "exec-45489bc4-a08e-4ff9-a404-8987dc9e006f",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 0
+    },
+    {
+      "key": "library",
+      "prompt": "Use case: stylized-concept. Game asset for Miaupocalipse secret sanctuary inside an enormous tree, based on attached interior reference (style only, not whole composition). ONE isolated complete library alcove carved into giant tree roots: arching twisted bark wall, ivy, amber hanging lantern, carved bookshelf filled tiny books and bottles, candles, circular burgundy cat rug, wooden balcony deck and low rope railing. Three-quarter top-down RPG front view, centered cutout on TRUE TRANSPARENT background. Entire object visible, no surrounding ground. Rich fine pixel art brown wood gold lights teal shadows. Wide composition. Match the reference's handcrafted high-detail pixel clusters, no blur or 3D render, no text/watermark. This is a separate reusable Godot asset, NOT a whole map.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-5528f4c0-de9f-4f3d-865e-39e2389a138b.png",
+      "runtime_path": "res://art/generated/grove_sanctum/library_v01.png",
+      "seed": null,
+      "tool": "OpenAI built-in imagegen",
+      "version": 1,
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_library",
+      "scene": "res://scenes/world/grove_sanctum/features/library_v01.tscn",
+      "generation_id": "exec-5528f4c0-de9f-4f3d-865e-39e2389a138b",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 1024
+    },
+    {
+      "key": "study",
+      "prompt": "Use case: stylized-concept. Game asset for Miaupocalipse secret sanctuary inside an enormous tree, based on attached interior reference (style only, not whole composition). ONE isolated cozy study and sleeping alcove carved in giant tree roots, massive curved bark backdrop and ivy, small bed with teal blanket, side table with candles, old books, burgundy rug with simple gold cat emblem, wooden balcony floor and rope handrail, amber hanging lantern. TRUE TRANSPARENT background, no surrounding floor or sky. Fine detailed pixelart elevated top-down RPG front view. Match the reference's handcrafted high-detail pixel clusters, no blur or 3D render, no text/watermark. This is a separate reusable Godot asset, NOT a whole map.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-bfda106a-3428-4f57-8990-0d37cf26916b.png",
+      "runtime_path": "res://art/generated/grove_sanctum/study_v01.png",
+      "seed": null,
+      "tool": "OpenAI built-in imagegen",
+      "version": 1,
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_study",
+      "scene": "res://scenes/world/grove_sanctum/features/study_v01.tscn",
+      "generation_id": "exec-bfda106a-3428-4f57-8990-0d37cf26916b",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 1024
+    },
+    {
+      "key": "spring",
+      "prompt": "Use case: stylized-concept. Game asset for Miaupocalipse secret sanctuary inside an enormous tree, based on attached interior reference (style only, not whole composition). ONE isolated wall alcove spring carved into massive twisted tree roots, curved bark frame covered ivy and tiny flowers, turquoise glowing crystals, short waterfall pouring into small teal pool surrounded broken mossy stone with feline carved pillar, small wooden footbridge in foreground, hanging amber lantern. TRUE TRANSPARENT background entire object visible, no exterior floor. Same high detail top-down pixelart RPG, frontal elevated view. Vertical composition. Match the reference's handcrafted high-detail pixel clusters, no blur or 3D render, no text/watermark. This is a separate reusable Godot asset, NOT a whole map.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-3a3c20a2-afb2-4c8f-99ed-6eee4b713b3e.png",
+      "runtime_path": "res://art/generated/grove_sanctum/spring_v01.png",
+      "seed": null,
+      "tool": "OpenAI built-in imagegen",
+      "version": 1,
+      "source_dimensions": [
+        1024,
+        1536
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_spring",
+      "scene": "res://scenes/world/grove_sanctum/features/spring_v01.tscn",
+      "generation_id": "exec-3a3c20a2-afb2-4c8f-99ed-6eee4b713b3e",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 1024
+    },
+    {
+      "key": "roots",
+      "prompt": "Create a brand NEW standalone horizontal ancient tree root prop for a fine pixelart top-down game. Thick dark brown interwoven roots form a broad gently arched wall, ivy and tiny flowers, two small upright amber hanging lanterns, teal crystal in a hollow. Full prop centered in landscape 1536x1024 canvas with generous empty margins. Isolated sprite cutout, TRANSPARENT BACKGROUND with real alpha channel. No checkerboard, no pattern, no floor, no scene or sky. Crisp detailed handcrafted pixelart, warm amber brown and deep green forest palette. The sprite will be composited over a game floor.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-9ffd1fb1-450d-4547-8499-6362682184ac.png",
+      "runtime_path": "res://art/generated/grove_sanctum/roots_v03.png",
+      "seed": null,
+      "version": 3,
+      "tool": "OpenAI built-in imagegen",
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_roots",
+      "scene": "res://scenes/world/grove_sanctum/features/roots_v01.tscn",
+      "generation_id": "exec-9ffd1fb1-450d-4547-8499-6362682184ac",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 1024
+    },
+    {
+      "key": "door",
+      "prompt": "Use case: stylized-concept. Game asset for Miaupocalipse secret sanctuary inside an enormous tree, based on attached interior reference (style only, not whole composition). ONE giant tree interior north doorway landmark, huge twisted bark arch framing a warm golden glowing passage, roots with ivy, amber lantern on either side, two small carved stone cat statues and candles at feet. Center passage visibly open. Entire cutout on TRUE TRANSPARENT background, no surroundings, elevated top-down RPG fine pixelart, front facing symmetrical composition. Match the reference's handcrafted high-detail pixel clusters, no blur or 3D render, no text/watermark. This is a separate reusable Godot asset, NOT a whole map.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-86536056-4608-4550-a97d-4fcbbae72019.png",
+      "runtime_path": "res://art/generated/grove_sanctum/door_v01.png",
+      "seed": null,
+      "tool": "OpenAI built-in imagegen",
+      "version": 1,
+      "source_dimensions": [
+        1536,
+        1024
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_door",
+      "scene": "res://scenes/world/grove_sanctum/features/door_v01.tscn",
+      "generation_id": "exec-86536056-4608-4550-a97d-4fcbbae72019",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 1024
+    },
+    {
+      "key": "root_column",
+      "prompt": "Use case: stylized-concept. Production isolated vertical boundary prop for the secret tree interior in attached image, reference for style only. ONE tall narrow entangled root wall segment, giant dark brown ancient trunks arching together vertically in the image, warm amber bark highlights, hanging ivy, tiny white flowers and a few small amber lanterns in hollows, very subtle turquoise crystals. Elevated top-down 2D RPG pixel art, same fine detailed crisp clusters as reference. Entire organically shaped cutout on TRUE TRANSPARENT background. No floor no sky no rectangular panel. Portrait shape, used at left/right side of a map, not a whole scene.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-8454f0db-8d83-40c7-b04b-710adc318352.png",
+      "runtime_path": "res://art/generated/grove_sanctum/root_column_v01.png",
+      "seed": null,
+      "tool": "OpenAI built-in imagegen",
+      "version": 1,
+      "source_dimensions": [
+        1024,
+        1536
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_root_column",
+      "scene": "res://scenes/world/grove_sanctum/features/root_column_v01.tscn",
+      "generation_id": "exec-8454f0db-8d83-40c7-b04b-710adc318352",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 1024
+    },
+    {
+      "key": "guardian",
+      "prompt": "Production character sprite for a 2D top-down pixelart RPG: one colossal ancient feline guardian of a hollow tree sanctuary, awake seated sentinel pose facing south toward viewer, gigantic cat sculpted from dark ancient bark and mossy stone, seven thick root-like tails fanning behind, bright turquoise crystal eyes and heart, leaf mane and small amber rune carvings. Powerful intimidating boss, feline anatomy, four sturdy paws, NOT humanoid. Full body isolated centered on TRUE TRANSPARENT RGBA background, all tails and feet inside canvas, no ground, no shadow backdrop, no text or checkerboard. Rich fine crisp pixelart clusters matching amber wood and teal crystal fantasy environment. Elevated orthographic RPG camera. Square image, readable silhouette at 240px in game.",
+      "source_path": "C:\\Users\\Sammy\\.codex\\generated_images\\01a081c5-96c4-7853-8a06-f975f6757d2f\\exec-c404e83a-765a-4395-b12d-547ca1a87863.png",
+      "runtime_path": "res://art/generated/grove_sanctum/guardian_v01.png",
+      "seed": null,
+      "version": 1,
+      "tool": "OpenAI built-in imagegen",
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "transparency": "RGBA",
+      "source_matches_runtime_sha256": true,
+      "id": "phase_grove_sanctum_guardian",
+      "scene": "res://scenes/world/grove_sanctum/guardian.tscn",
+      "generation_id": "exec-c404e83a-765a-4395-b12d-547ca1a87863",
+      "remote_job_id": null,
+      "license_review": "pending reference provenance and output terms review",
+      "import_max_edge": 384
+    }
+  ],
+  "rejected": [
+    {
+      "path": "roots_v01.png",
+      "reason": "RGB fake checkerboard"
+    },
+    {
+      "path": "roots_v02.png",
+      "reason": "imagegen transparency correction remained RGB"
+    },
+    {
+      "path": "emblem_v01.png",
+      "reason": "RGB checkerboard; replaced by integrated floor engraving"
+    },
+    {
+      "path": "floor_v01.png",
+      "reason": "superseded by nonrepeating arena floor_v02"
+    }
+  ],
+  "gameplay": {
+    "world": [
+      2560,
+      1440
+    ],
+    "player_spawn": [
+      1280,
+      1150
+    ],
+    "boss_spawn": [
+      1280,
+      590
+    ],
+    "entry": [
+      2160,
+      335
+    ],
+    "return": [
+      2160,
+      425
+    ],
+    "appears_after_seconds": 10,
+    "exit": "only after guardian killed",
+    "outside": "actors retained hidden/process-disabled; elapsed/wave clocks frozen; restored on exit",
+    "boss": {
+      "health": 4500,
+      "contact_damage": 45,
+      "speed": 52,
+      "radius": 64,
+      "wake_distance": 400,
+      "root_pulse": {
+        "radius": 540,
+        "damage": 76,
+        "interval": 2.4,
+        "telegraph": 0.72
+      },
+      "line_attack": {
+        "length": 1250,
+        "width": 42,
+        "damage": 128,
+        "charge_seconds": 2.0,
+        "locks_direction_and_movement": true
+      },
+      "summon": {
+        "styles": ["cristal_raiz", "guardiao_galho", "fungo_ancestral"],
+        "count_per_cast": 3,
+        "maximum_active": 9,
+        "cooldown": 9.0,
+        "animation": "8 directions x4 progressive walk frames"
+      },
+      "xp": 480,
+      "gem_nodes": 12,
+      "animation": "8 directions x8 progressive walk frames; frame 1/8 loop; directional idle; alpha collision follows displayed frame; AtlasTextures in memory, no .tres",
+      "animation_runtime": "res://art/generated/grove_sanctum/guardian_walk_v04_final/",
+      "animation_sources": "res://art/generated/grove_sanctum/guardian_walk_v04_source/",
+      "animation_backup": "res://art/generated/grove_sanctum/guardian_walk_backup_v02/"
+    },
+    "minions": {
+      "scene": "res://scenes/world/grove_sanctum/sanctum_minion.tscn",
+      "asset_manifest": "res://art/generated/grove_sanctum/minions_v01/manifest.json",
+      "collision": "inherits alpha-contour collision from HordeEnemy and uses the displayed 4-frame directional art"
+    },
+    "collision": "alpha contours cached once; CollisionPolygon2D segments avoid convex decomposition; navigation still checks polygon interiors and swept circles"
+  },
+  "verification": {
+    "map": "GROVE_SANCTUM_OK assets=7 giant_clearance=true routes=8",
+    "event": "GROVE_SECRET_EVENT_OK enter=true frozen_hordes=true animation=true attacks=pulse3x+line2s summons=3styles exit_locked=true boss_reward=480 restore=true",
+    "clean_copy": "fresh no .godot before import; isolated user directory; menu/map/event tests passed",
+    "gpu": "Final overview/detail/portal/animated guardian and four directional montages inspected; 64-pose capture stderr empty",
+    "suite": "Data, smoke, alpha regression, gallery, menu/import safety, map, event, guardian animation and minion asset QA passed.",
+    "benchmark": "Grove benchmark: 506 enemies, 300 frames/5.075 seconds, 59.1 headless throughput FPS, 155.2 MB; desktop only; ObjectDB/resource leak warnings on test shutdown remain informational."
+  },
+  "pending": [
+    "Formal artistic approval",
+    "Reference/output license review",
+    "Android device QA"
+  ]
+}

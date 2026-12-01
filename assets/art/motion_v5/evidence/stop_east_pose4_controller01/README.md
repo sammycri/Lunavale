@@ -1,0 +1,9 @@
+# Controlador da parada E/source4
+
+21/10/2026. 339 verificações headless e610 gráficas, sem falhas. São271quadros/30fps,42PNGs pontuais,96eventos e688updates em30/60/144. Os32arquivos acompanhados coincidem antes/depois e estão preservados em `source_snapshot/`. Não é revisão de todo o repositório nem aceite artístico independente do controlador.
+
+O harness parametrizado `tests/review_east_run_stop.gd` instala a candidata `stop_east/pose4/candidate.json` só em memória. Exige frame4 real após observar outra pose da corrida, entrada com dicionário/registro exatos, posição mundial constante a cada update e interrupção por movimento, dash ou mudança de mapa. Título, prólogo, pausa e retomada usam input normal; há um único spawn de calibração por taxa, sem reposição durante as rotas. A transferência final de mapa é chamada pela API para testar limpeza, sem alegar navegação.
+
+`audit_evidence.py` conferiu15pares de emenda com recortes ocupados do corpo, todos com zero pixels diferentes, além de pausa, posição, cadência e estados. As sete poses candidatas aparecem nas três taxas do filme30fps. Câmara continua suavizando separadamente; os screenshots completos não são declarados iguais. `audit.json` registra ocupação/crops/tempos e o SHA do filme `880f2e06ecada2de0a2082613d60547a67dd0257c86417da2db9551f05570627`.
+
+A seleção artística recebeu parecer favorável nos dois primeiros loops da bancada anterior; o terceiro corte com erro de relógio continua excluído daquela prova. Esta captura usa a soltura real do Main. O [parecer independente do controlador](../../stop_east/pose4/independent_controller_review.md) foi favorável; a coordenação aceitou esta entrada, elevando a cobertura então a4/64. O catálogo normal permanece sem parada parcial. Nenhuma exportação ou gravação no progresso pessoal.

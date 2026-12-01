@@ -1,0 +1,136 @@
+{
+  "status": "awaiting_coordination_artistic_static_review",
+  "scope": "A/B literal, C1/D2 arms only; no temporal/collision/controller/curve/publication gate",
+  "new_body_poses": 2,
+  "total_keys_presented": 4,
+  "workbench_outputs": 8,
+  "new_generation_jobs": 0,
+  "included_charged": 0,
+  "usd": 0,
+  "original_E_budget": {
+    "cap": 6,
+    "already_charged": 4,
+    "reserved": 0,
+    "unspent_not_authorized": 2
+  },
+  "gpu_or_Main_used": false,
+  "CPU47_only": true,
+  "source_freeze": "../freeze_index.json",
+  "audit": "audit.json",
+  "anatomy": "ANATOMY.md",
+  "boards": "index.json",
+  "A": {
+    "source": "../idle_reference.png",
+    "literal": true,
+    "primary_real": [
+      29,
+      46
+    ],
+    "secondary_active": false,
+    "rotation_deg": -65
+  },
+  "B": {
+    "source": "../source_frames/00.png",
+    "literal": true,
+    "primary_real": [
+      41,
+      23
+    ],
+    "secondary_active": false,
+    "rotation_deg": -20
+  },
+  "C1": {
+    "composite_id": "379ff327-0437-4833-9b58-fbbe86c50fa2",
+    "layers": {
+      "body_base": {
+        "id": "e439bc75-312b-4b86-9c68-21fadaaaec9d",
+        "url": "https://api.pixellab.ai/mcp/pixel-tools/e439bc75-312b-4b86-9c68-21fadaaaec9d/image.png",
+        "sha256": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+        "size": [
+          64,
+          64
+        ]
+      },
+      "arms": {
+        "id": "48dba1f5-e6db-412b-8d24-65bb9f29670e",
+        "url": "https://api.pixellab.ai/mcp/pixel-tools/48dba1f5-e6db-412b-8d24-65bb9f29670e/image.png",
+        "sha256": "7a7f927f7711de9d23d228e05549ab4b9790ca5d3f5dcdd7991cb844d3bb05ab",
+        "size": [
+          64,
+          64
+        ]
+      },
+      "hands_front": {
+        "id": "5cd33d5a-0eec-43af-8925-87da8fcb7b01",
+        "url": "https://api.pixellab.ai/mcp/pixel-tools/5cd33d5a-0eec-43af-8925-87da8fcb7b01/image.png",
+        "sha256": "740c66b0cd772bc3f269a23d24ded2b9a54c28f6828065efd58b78bcd2f8f9dc",
+        "size": [
+          64,
+          64
+        ]
+      }
+    },
+    "primary": [
+      30,
+      37
+    ],
+    "secondary": [
+      37.72740661031255,
+      34.929447639179834
+    ],
+    "rotation_deg": 75,
+    "new_body_drawing": 1,
+    "receipt": "../C1/receipt.json"
+  },
+  "D2": {
+    "composite_id": "7a6d1de0-5d6b-418c-b7f3-99b7a80b00f6",
+    "layers": {
+      "body_base": {
+        "id": "3033e171-de4c-4054-878e-0449bc0883bb",
+        "url": "https://api.pixellab.ai/mcp/pixel-tools/3033e171-de4c-4054-878e-0449bc0883bb/image.png",
+        "sha256": "4e2873e8e2ed261385641bff26089ec7b210f46078a6b5c54dd7c7edca3b1580",
+        "size": [
+          64,
+          64
+        ]
+      },
+      "arms": {
+        "id": "2b0801e9-29a7-4e69-b04a-8d54fd529390",
+        "url": "https://api.pixellab.ai/mcp/pixel-tools/2b0801e9-29a7-4e69-b04a-8d54fd529390/image.png",
+        "sha256": "a6fe747144a27184a6902347f382221b502b2d27e220436f465d07f4232ef2cb",
+        "size": [
+          64,
+          64
+        ]
+      },
+      "hands_front": {
+        "id": "35cca2a5-4e61-4ac4-8161-12ddc8087b05",
+        "url": "https://api.pixellab.ai/mcp/pixel-tools/35cca2a5-4e61-4ac4-8161-12ddc8087b05/image.png",
+        "sha256": "091226807e28c17db524f947bea0a226e7eb187e55049dbacb0e03f2190eda10",
+        "size": [
+          64,
+          64
+        ]
+      }
+    },
+    "primary": [
+      36.982749586879414,
+      41.99570743404176
+    ],
+    "secondary": [
+      44.710156197191964,
+      39.925155073221596
+    ],
+    "rotation_deg": 75,
+    "new_body_drawing": 1,
+    "receipt": "../D2/receipt.json"
+  },
+  "forbidden_followups_without_next_gate": [
+    "C0/50deg first-active pose",
+    "new curve/solver",
+    "cycle fill",
+    "GPU/Main holds before static acceptance",
+    "paid/included job",
+    "production publication"
+  ]
+}

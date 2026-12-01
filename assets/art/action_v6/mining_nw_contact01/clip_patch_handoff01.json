@@ -1,0 +1,163 @@
+{
+  "schema": "mining_NW_contact_settle_art_fragment_v1",
+  "status": "pending_independent_partition_rig_QA_then_root_profile",
+  "profile_source": {
+    "path": "res://assets/art/action_v6/mining_ew_contact01/integration01/profile_approved01.json",
+    "sha256": "ee1f568d33f54f604706c5166a4db2dd8d72247128293ba2239be197ef598867"
+  },
+  "direction_patches": {
+    "up_left": {
+      "source_clip_dataset_id_unchanged": "BL01105_family01_up_left_raw01",
+      "frames": {
+        "2": {
+          "start_phase": 0.29473684210526313,
+          "authored_key": "contact",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_family01/body/up_left/layers/body_base.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "path": "res://assets/art/action_v6/mining_family01/body/up_left/layers/hands_front.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              22,
+              30
+            ],
+            "secondary_hand": [
+              0,
+              0
+            ],
+            "secondary_active": false
+          },
+          "tool": {
+            "view_id": "up_left_north_middle",
+            "visible": true,
+            "origin": [
+              22,
+              30
+            ],
+            "rotation": -0.8726646259971647,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                22,
+                30
+              ],
+              "rgba": "#fea15bff",
+              "observed": true,
+              "note": "Visible palm skin, read from source crop."
+            },
+            "secondary": {
+              "pixel": null,
+              "rgba": null,
+              "active": false,
+              "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+            },
+            "hidden_primary": false
+          }
+        },
+        "3": {
+          "start_phase": 0.37894736842105264,
+          "authored_key": "settle",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/partitions01/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "path": "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/partitions01/hands_front.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              22,
+              32
+            ],
+            "secondary_hand": [
+              0,
+              0
+            ],
+            "secondary_active": false
+          },
+          "tool": {
+            "view_id": "up_left_north_middle",
+            "visible": true,
+            "origin": [
+              22,
+              32
+            ],
+            "rotation": -0.8726646259971647,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                22,
+                32
+              ],
+              "rgba": "#fea15bff",
+              "observed": true,
+              "note": "Reobserved actual whole-body and front-layer skin from native newK3 PNG; source22,30 copied+2Y."
+            },
+            "secondary": {
+              "pixel": null,
+              "rgba": null,
+              "active": false,
+              "note": "Inactive/occluded, no extra palm invented."
+            },
+            "hidden_primary": false,
+            "body_source": "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/candidate01.png",
+            "body_source_sha256": "997643bd6376af3fef39a5fb6c17f6689bbbf6ea2a6d04867dc68ca3b0a371ba",
+            "drawing_id": "5b95c7f5-ce1f-414d-bfad-a5b7bde2cb3c",
+            "source_server_technical_failure_preserved": true
+          }
+        }
+      },
+      "observed_palms": "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/observedpalms01.json",
+      "observed_palms_sha256": "0b9aef8468952e4b0d98254459085786910f506899fefc3b5f22f29d049a7dda"
+    }
+  },
+  "source_hashes_added": {
+    "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/partitions01/body_base.png": "0b64195a75ff91408d12d52858323785b6ee38ef3e8270651d384315c75d8a2b",
+    "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/partitions01/hands_front.png": "af00a8fcc7360fa28b9a3e95d3e30127b5cb226b2d211b4a731281e5e202eb8a"
+  },
+  "source_pixel_hashes_added": {
+    "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/partitions01/body_base.png": "07f7404e32b17a0e3afafafa2990d65605a19912af19f6cb1eecd7d803ab356e",
+    "res://assets/art/action_v6/mining_nw_contact01/body/up_left/settle03/partitions01/hands_front.png": "e77268efed9a302e1eb47e930df8183b02f4d084a0adf62176bc5ffae335e70f"
+  },
+  "scope": "Visual oldK3 becomes K2 in original contact slot; distinct own native settle becomesK3; other7views/0,1,4/equipment/datasets/475,140 unchanged.",
+  "source_service_technical_failure_not_reclassified": true,
+  "AI_included": 0,
+  "usd": 0
+}

@@ -1,0 +1,103 @@
+{
+  "scope": "Three new tests only: real human F-key helper, schema-aware atomic publication, and normal Main production matrix. No publication, normal catalog edit or engine run by author.",
+  "sources": [
+    {
+      "path": "res://tests/test_mining_v3_human_tiers.gd",
+      "sha256": "ce1ee97827655b0c12fe7b831a01395aa355e8cbace392bb549985239968edce"
+    },
+    {
+      "path": "res://tests/test_mining_family_publication_v3.gd",
+      "sha256": "f018e5d4eba68294569fb152f36ff1fbc802cb4afe460f08b39d9fdb5fd4a093"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3_production_flow.gd",
+      "sha256": "c9446cff31fb87306ce325bbfc5b4ab67d77bdd04d0f33243f204f094ed9c6df"
+    }
+  ],
+  "unchanged_sources": [
+    {
+      "path": "res://tests/playtest_mining_family_v3_tiers.gd",
+      "sha256": "e9572a046aee301a04bdf743ad0676cc69c692a4de66c91793182754ec78ca15"
+    },
+    {
+      "path": "res://tests/playtest_mining_family_v3.gd",
+      "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+    },
+    {
+      "path": "res://tests/test_mining_family_publication.gd",
+      "sha256": "854405d68c253af7df3d43e33b9d2e750fc5fd2fd012762239dfefd13115e887"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3_flow.gd",
+      "sha256": "3cdc683810ff8634a2aa6dacd857abaf0b14a401d18c886a2ca326c8937eda94"
+    },
+    {
+      "path": "res://tests/normal_mining_test_contract.gd",
+      "sha256": "fe4f1b22e55b2e12b332765ccd624208218718e9d4ccfae00922da0f86d78aff"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+      "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+    },
+    {
+      "path": "res://scripts/mining_family_catalog.gd",
+      "sha256": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6"
+    },
+    {
+      "path": "res://scripts/review/mining_family.gd",
+      "sha256": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a"
+    },
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+    },
+    {
+      "path": "res://scripts/semantic_renderer.gd",
+      "sha256": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687"
+    },
+    {
+      "path": "res://scenes/main.tscn",
+      "sha256": "184e520204960312e73c7da8115ff8ea34278048ed100e7c219b0b12c9cc3950"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033"
+    }
+  ],
+  "static_source_checks": {
+    "old_atomic_pointer_negative_prefix_byte_text_equal": true,
+    "production_no_review_factory_or_adapter": true,
+    "production_actual_main_scene": true,
+    "production_requires_published_id_path_sha_and_null_review": true
+  },
+  "production_delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_v3_human_and_publication_tests01/production_start_delta01.patch",
+    "sha256": "5c63998df2e7d67373e0774a48fd50a51ffa25a1c1edb5144fcee068ddfbe934"
+  },
+  "human_test": {
+    "entry": "tests/test_mining_v3_human_tiers.gd",
+    "arguments": "Only --family-profile=res://... and --family-profile-sha=... as inherited parent. Auto-generated fresh res://test-results/mining_v3_human_tiers_PID_USEC timeline path is printed.",
+    "proof": "Actual Driver InputEvents and exact inherited F-key polling; title/modal/held-edge checks; all4 tiers capture real strength, active capture remains oldtier while nextFkey changes Game.equipment, following gesture shows new tier; unchanged Main/Renderer/pinned material sources; viewport PNG original/hash/decode equality. Main fixed-step simulation is explicit.",
+    "focus": "Five actual50ms initial samples then sticky focus_exited monitor. No fake focus/headless bypass.",
+    "cleanup": "Driver references released before inherited shutdown. Control timeline points to user exclusive review_session.json, authoritative final source hashes/teardown/save override restoration.",
+    "cpu": "No mirrored headless control test; actual human launcher still refuses headless."
+  },
+  "publication_test": {
+    "entry": "tests/test_mining_family_publication_v3.gd",
+    "proof": "All historical malformed/disabled/atomic-pointer negatives preserved literally. Exact schema/readerdispatch1or3, appropriate publication gate, independently configure_family approved=true then8x4captures.",
+    "optional": "--candidate-profile=res://<actual approved profile> --candidate-profile-sha=<exact SHA>. Identity read from pinned JSON; no legacy family ID hardcoded. Pending review profiles must not be passed as approved."
+  },
+  "production_test": {
+    "entry": "tests/test_mining_family_v3_production_flow.gd",
+    "proof": "Actual PackedScene scenes/main.tscn; no configure_mining_family_review or review adapter/injection. Normal production snapshot must match requested profile family/path/SHA; explicit review remains null, active production reader is V3. Natural _case/_frame inherited; fresh save/freeze/teardown same parent.",
+    "default": "8directions x4tiers x2conditions empty/ore x60Hz=64cases. Old review-only guard functions deliberately not invoked.",
+    "GPU_subset": "--directions=right,down_right,down,down_left,left,up_left,up,up_right --tiers=lunar --rates=60 --conditions=ore --capture (8cases).",
+    "important": "Executable only after root installs actual approved V3 normal catalog/pointer. Uses published profile/pin supplied via existing --family-profile/--family-profile-sha. It cannot promote or inject a pending candidate."
+  },
+  "execution_limit": "Source-only. Not parsed with Godot or executed headless/GPU. Independent source QA then root --check-only and real executions required.",
+  "publication": false
+}

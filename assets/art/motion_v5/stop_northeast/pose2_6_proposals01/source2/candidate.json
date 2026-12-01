@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_northeast_source2_CPU_proposal01",
+  "direction": "up_right",
+  "source_frame": 2,
+  "duration_seconds": 0.215,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up_right/02.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up_right/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.16279069767441862,
+      0.3488372093023256,
+      0.6511627906976745
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        2
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R2",
+      "R3",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      35,
+      40,
+      65,
+      75
+    ],
+    "reason": "R2 já está na extensão da perna livre; a passagem seguinte R3 recolhe essa extensão antes da aterrissagem em W0. A proposta parte de R2 real, sem voltar a uma fase anterior para montar impulso. R1 ampliaria a passada para trás; R4 abre o apoio oposto e não integra esta parada.",
+    "open_visual_gate": "R2→R3 precisa parecer recolha da passada já iniciada, sem telescopar o joelho ou trocar a perna de apoio. R3→W0→idle continua sujeito a revisão nesta sequência inteira: aceite de NE3 não aceita automaticamente a entrada NE2.",
+    "scope": "source metadata proposal only; no controller, raster or artistic acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

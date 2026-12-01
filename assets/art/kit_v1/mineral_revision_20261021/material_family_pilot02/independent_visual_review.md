@@ -1,0 +1,14 @@
+# Família mineral 02 — revisão visual independente
+
+21/10/2026. **Parecer favorável à amostra visual dos quatro materiais para o próximo estudo de geometria.** Inspecionei `family_unlabelled_1x.png` no tamanho real do jogo e `sources_8x.png` para entender os planos. Não encontrei um bloqueador visual que justifique outra geração nesta amostra. Isso não aprova kit, catálogo normal, gerador ou contato dos três perfis novos.
+
+Na prancha sem nomes, as quatro leituras se separam: rocha clara de planos largos; rocha com fraturas alaranjadas; minério escuro de crista quebrada/inclusões compactas; grupo de prismas azulados/arroxeados. O terceiro é identificável como minério escuro/metalizado, sem pretender identificar quimicamente ferro apenas pela imagem. Esta é uma leitura de revisão, não um teste humano cego.
+
+- **Coerência:** a escala 47/56 com herói 47 mantém os volumes no mesmo mundo. Vemos topo e frente/lateral em todos, com apoio baixo e pixels nítidos. Pedra e cobre têm massas distintas; ferro e cristal introduzem contornos próprios, sem parecerem o mesmo molde apenas recolorido.
+- **Pedra/cobre:** os planos largos da pedra continuam claros. As fraturas curtas do cobre mantêm cor e separação do host, sem voltar à cauda líquida frontal. No chão ruidoso o cobre é mais discreto que no neutro, mas ainda se distingue nesta amostra; não se infere reconhecimento em mapas densos ou pequenos dispositivos.
+- **Ferro 02:** a crista irregular e as inclusões interrompidas removem a leitura dominante de torre em U/bacia. Algumas manchas escuras podem ler como pequenas cavidades, mas não formam um anel contínuo ou uma faixa frontal que torne a massa um recipiente. Silhueta e tons frios o distinguem da pedra clara e do cobre.
+- **Cristal 02:** larguras/inclinações diferentes, pontas chanfradas e planos claros fazem os crescimentos lerem como prismas. As raízes entram no host e não parecem linhas soltas coladas sobre ele. O centro exposto integra-se à base; não o aprovo como superfície física de contato só porque está visível.
+
+As imagens não demonstram colliders, LOS, oito aproximações, desgaste, quebra, drops ou integração com pisos gerados. O piloto físico anterior do cobre 03b não se transfere à pedra01/ferro02/cristal02. Nenhuma GPU, geração, edição de PNG, metadata, manifesto ou runtime foi executada nesta revisão; somente este parecer.
+
+Fontes rastreáveis: `family_unlabelled_1x.png` SHA `61ae45667a04516f44dfe27212136ffce4cea298406646e55a7341bd53daf664`; `sources_8x.png` SHA `5b4d5e269ec27e25cca842a140eff2ce7c53631091f5ca7521ea84e8b91b9eea`. As quatro fontes e sua ordem estão em `family_visuals.json`; ferro 02 SHA `cbd719615685c5f92e7dadd6f6be572c89fd78298e4b9515a4c0cdb362b00baa`, cristal 02 SHA `0119cd722b6d24dcca885ef7b1f7a0db117d9171633f09c77c51cb62d5046d53`.

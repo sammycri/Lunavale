@@ -1,0 +1,2299 @@
+extends Node2D
+const Content = preload("res://scripts/content.gd")
+const WorldScript = preload("res://scripts/world.gd")
+const UIScript = preload("res://scripts/interface.gd")
+const FishingScript = preload("res://scripts/fishing_session.gd")
+const PreferencesScript = preload("res://scripts/player_preferences.gd")
+const Crops = preload("res://scripts/crop_catalog.gd")
+const Recipes = preload("res://scripts/recipe_catalog.gd")
+const FarmVisuals = preload("res://scripts/farm_visuals.gd")
+const HouseholdView = preload("res://scripts/household_view.gd")
+const Social = preload("res://scripts/social_catalog.gd")
+const SocialView = preload("res://scripts/social_view.gd")
+const NPCRoutine = preload("res://scripts/npc_routine.gd")
+const ToolRules = preload("res://scripts/tool_action_rules.gd")
+const DungeonLandmarks = preload("res://scripts/dungeon_landmarks.gd")
+const Actions = preload("res://scripts/action_definitions.gd")
+const TouchControlsScript = preload("res://scripts/touch_controls.gd")
+const PixelCameraScript = preload("res://scripts/pixel_camera.gd")
+const VisualGeometry = preload("res://scripts/visual_prop_geometry.gd")
+const VisualSpace = preload("res://scripts/visual_space.gd")
+const ResourceGeometry = preload("res://scripts/resource_geometry.gd")
+const MiningStrokeScript = preload("res://scripts/mining_stroke.gd")
+const MiningPoseScript = preload("res://scripts/mining_pose.gd")
+const WorkIntentScript = preload("res://scripts/work_intent.gd")
+const SemanticMotionScript = preload("res://scripts/semantic_motion.gd")
+const SemanticRendererScript = preload("res://scripts/semantic_renderer.gd")
+const ProductionKitScript = preload("res://scripts/production_kit_catalog.gd")
+const ActorTransitionScript = preload("res://scripts/actor_transitions.gd")
+const TOOL_IDS := ["hoe","seed","watering","pickaxe","sword","rod","net"]
+var preferences := PreferencesScript.new()
+var art: ArtLibrary
+var world: ValeWorld
+var ui: ValeInterface
+var camera: Camera2D
+var pixel_camera := PixelCameraScript.new()
+var music: Node
+var hero := Vector2(800,510)
+var facing := Vector2.DOWN
+var walking: bool = false
+var running: bool = false
+var tool: int = 0
+var elapsed: float = 0.0
+var attack_timer: float = 0.0
+var hurt_timer: float = 0.0
+var damage_flash_timer: float = 0.0
+var dash_timer: float = 0.0
+const DASH_DURATION := 0.24
+const DASH_SPEED := 420.0
+const DASH_COOLDOWN := 0.65
+const WALK_SPEED := 112.0
+const WALK_CYCLE_DISTANCE := 48.0
+const RUN_SPEED := 178.0
+const RUN_CYCLE_DISTANCE := 64.0
+var gait_phase: float = 0.0
+var dash_cooldown: float = 0.0
+var dash_visual_timer: float = 0.0
+var dash_direction := Vector2.DOWN
+var dash_trails: Array[Dictionary] = []
+var trail_clock: float = 0.0
+var walk_distance: float = 0.0
+var motion_idle_time: float = 0.0
+var motion_transition: Dictionary = {}
+var motion_transition_elapsed := 0.0
+var motion_transition_preview := false # explicit authoring fixture opt-in
+var action_equipment_tier: int = 0
+var action_damage: float = 0.0
+var tool_action_target := Vector2.INF
+var started: bool = false
+var enemies: Array = []
+var particles: Array = []
+var contact_marks: Array[Dictionary] = []
+var nearest: Dictionary = {}
+var autosave: float = 0.0
+var music_volume: float = 0.5
+var effects_volume: float = 0.7
+var fishing: ValeFishingSession
+var fishing_species: Dictionary = {}
+var fishing_session_id: String = ""
+var bobber := Vector2.ZERO
+var transition_cooldown: float = 0.0
+var portal_latches: Dictionary = {}
+var denied_portal: String = ""
+var net_timer: float = 0.0
+var net_pending: bool = false
+var net_facing := Vector2.DOWN
+var net_region: String = ""
+var npc_states: Dictionary = {}
+var npc_routine = NPCRoutine.new()
+var hero_animation_time: float = 0.0
+var sword_active: bool = false
+var sword_pending: bool = false
+var sword_facing := Vector2.DOWN
+var tool_action: String = ""
+var tool_action_timer: float = 0.0
+var tool_action_facing := Vector2.DOWN
+var pending_tool_action: Dictionary = {}
+var work_sequence := 0
+var active_work_intent: Dictionary = {}
+var active_mining_contact: Dictionary = {}
+var mining_stroke_review_profile: Dictionary = {} # explicit authoring opt-in; no production profile yet
+var active_mining_stroke: Dictionary = {}
+var mining_stroke_contact_elapsed: float = -1.0 # confirmed touch; preview is not an impact
+var semantic_motion_preview := false # explicit authoring fixture opt-in
+var semantic_render_errors: Dictionary = {}
+var nav_timer: float = 0.0
+var overlay: ColorRect
+var household_view: HouseholdView
+var social_view: ValeSocialView
+var touch_controls: Control
+var _app_interrupted := false
+var _interruption_result: Dictionary = {}
+var mineral_profile_fixture := false # explicit authoring/test profiles, set before entering the tree
+
+func _ready() -> void:
+	if not mineral_profile_fixture:
+		var kit:=ProductionKitScript.mineral_profiles_result()
+		if not kit.success:
+			push_error("Mineral kit unavailable: "+JSON.stringify(kit.errors))
+			get_tree().quit(1)
+			return
+		var installed:=ResourceGeometry.configure_profiles(kit.definitions)
+		if not installed.valid:
+			push_error("Mineral geometry invalid: "+JSON.stringify(installed.errors))
+			get_tree().quit(1)
+			return
+	setup_inputs()
+	preferences.load_from(preferences_path())
+	music_volume = float(preferences.values.music)
+	effects_volume = float(preferences.values.sfx)
+	art = ArtLibrary.new()
+	world = WorldScript.new()
+	world.art = art
+	world.z_index = -5
+	add_child(world)
+	camera = Camera2D.new()
+	camera.position = hero
+	camera.position_smoothing_enabled = false
+	camera.limit_enabled = false
+	add_child(camera)
+	ui = UIScript.new()
+	add_child(ui)
+	ui.on_pause=func():
+		if started and not ui.modal: show_pause()
+	var touch_layer := CanvasLayer.new()
+	touch_layer.layer=6
+	add_child(touch_layer)
+	touch_controls=TouchControlsScript.new()
+	touch_controls.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	touch_layer.add_child(touch_controls)
+	touch_controls.configure({"mode":str(preferences.values.touch_controls)})
+	ui.set_touch_hints(uses_touch_ui())
+	touch_controls.resized.connect(_sync_safe_ui)
+	get_viewport().size_changed.connect(_refresh_touch_layout)
+	_refresh_touch_layout.call_deferred()
+	ui.modal_changed.connect(func(modal: bool):
+		touch_controls.set_gameplay_active(started and not modal))
+	ui.on_tool = func(index: int):
+		if fishing == null:
+			if index==1 and tool==1: show_seeds()
+			else: tool=index
+	Game.notice.connect(ui.toast)
+	Game.milestone.connect(show_milestone)
+	set_region("farm",hero,false)
+	var sound_script = load("res://scripts/soundscape.gd")
+	if sound_script:
+		music = sound_script.new()
+		add_child(music)
+		if_music_volume()
+	if Game.save_override.is_empty() and DisplayServer.get_name()!="headless" and bool(preferences.values.fullscreen):
+		DisplayServer.window_set_mode(fullscreen_mode())
+	overlay = ColorRect.new()
+	overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	overlay.color = Color(0.025,0.05,0.13,0)
+	ui.hud.add_child(overlay)
+	ui.hud.move_child(overlay,0)
+	show_title()
+	if "--smoke" in OS.get_cmdline_user_args(): run_smoke.call_deferred()
+
+func setup_inputs() -> void:
+	var keys := {"move_left":[KEY_A,KEY_LEFT],"move_right":[KEY_D,KEY_RIGHT],"move_up":[KEY_W,KEY_UP],"move_down":[KEY_S,KEY_DOWN],"interact":[KEY_E],"use_tool":[KEY_SPACE],"run":[KEY_SHIFT],"dash":[KEY_CTRL],"inventory":[KEY_I],"seed_menu":[KEY_C],"journal":[KEY_J],"map":[KEY_M],"pause":[KEY_ESCAPE],"eat":[KEY_Q],"next_tool":[KEY_TAB]}
+	for action in keys:
+		if not InputMap.has_action(action): InputMap.add_action(action)
+		if str(action).begins_with("move_"): InputMap.action_set_deadzone(action,0.18)
+		InputMap.action_erase_events(action)
+		for code in keys[action]:
+			var event := InputEventKey.new()
+			event.physical_keycode = code
+			InputMap.action_add_event(action,event)
+	var joy := {"interact":JOY_BUTTON_A,"use_tool":JOY_BUTTON_X,"run":JOY_BUTTON_LEFT_STICK,"dash":JOY_BUTTON_B,"inventory":JOY_BUTTON_Y,"journal":JOY_BUTTON_BACK,"pause":JOY_BUTTON_START,"next_tool":JOY_BUTTON_RIGHT_SHOULDER,"eat":JOY_BUTTON_LEFT_SHOULDER}
+	for action in joy:
+		var event := InputEventJoypadButton.new()
+		event.button_index = joy[action]
+		InputMap.action_add_event(action,event)
+	for axis_config in [["move_left",JOY_AXIS_LEFT_X,-1.0],["move_right",JOY_AXIS_LEFT_X,1.0],["move_up",JOY_AXIS_LEFT_Y,-1.0],["move_down",JOY_AXIS_LEFT_Y,1.0]]:
+		var event := InputEventJoypadMotion.new()
+		event.axis = axis_config[1]
+		event.axis_value = axis_config[2]
+		InputMap.action_add_event(axis_config[0],event)
+
+func show_title() -> void:
+	cancel_fishing()
+	cancel_tool_action()
+	net_timer = 0.0
+	net_pending = false
+	net_region = ""
+	sword_active = false
+	sword_pending = false
+	attack_timer = 0.0
+	dash_timer = 0.0
+	dash_visual_timer = 0.0
+	dash_trails.clear()
+	motion_transition.clear()
+	motion_transition_elapsed=0.0
+	hurt_timer = 0.0
+	damage_flash_timer = 0.0
+	walking = false
+	running = false
+	gait_phase = 0.0
+	ui.hud.hide()
+	ui.show_title_screen({"has_save":Game.has_save(),"save_summary":"Sua jornada está guardada neste dispositivo." if Game.has_save() else "Uma nova história espera por você."}, {
+		"continue":continue_game,"new_game":request_new_game,"settings":func(): show_options(true),
+		"help":func(): show_help(true),"quit":func(): get_tree().quit()})
+
+func request_new_game() -> void:
+	if Game.has_save():
+		ui.open("Um novo começo", "Seu progresso anterior será substituído ao salvar a nova jornada.",show_title)
+		ui.button("Voltar",show_title)
+		ui.button("Iniciar nova jornada",new_game)
+	else: new_game()
+
+func new_game() -> void:
+	npc_states.clear()
+	Game.new_game()
+	started = true
+	ui.hud.show()
+	set_region("farm",Vector2(800,510),false)
+	start_audio()
+	ui.open("Prólogo · O criador substituído", "Uma carta sem remetente. Uma chave que ainda serve.")
+	ui.add_text("Você criou a inteligência que mudou o mundo. Contratos, entrevistas, seu nome por toda parte. Até que sua criação aprendeu a ocupar também o seu lugar.")
+	ui.add_text("Sem dinheiro e sem saber quem era longe do trabalho, você voltou a Lunavale. A casa parece menor. O silêncio, maior.")
+	ui.add_text("Na mesa, o computador velho da infância. Do lado de fora, terra esperando por cuidado. Célia ainda se lembra do menino curioso.")
+	ui.button("Abrir a porta para o amanhã",func(): ui.close(); ui.toast("Vá para leste e converse com Célia em Lunavale. "+("Use Interagir e consulte o Diário." if uses_touch_ui() else "E interage; J abre o diário.")))
+	Game.save_game()
+
+func continue_game() -> void:
+	if not Game.load_game():
+		ui.toast("Não foi possível recuperar o progresso. Sua cópia foi preservada.")
+		return
+	npc_states.clear()
+	started = true
+	ui.hud.show()
+	start_audio()
+	set_region(Game.region,Game.player_pos,false,int(Game.flags.get("current_floor",1)),bool(Game.flags.get("endless_run",false)))
+	ui.close()
+
+func start_audio() -> void:
+	if music:
+		music.start()
+		if_music_volume()
+
+func sfx(kind: String) -> void:
+	if music: music.play_sfx(kind)
+
+func begin_dash(direction: Vector2 = Vector2.ZERO) -> bool:
+	if not started or ui.modal or fishing != null or tool_action_timer>0 or sword_active or attack_timer>0 or dash_cooldown>0:
+		return false
+	var chosen := direction
+	if chosen.length_squared()<0.01: chosen = Input.get_vector("move_left","move_right","move_up","move_down")
+	if chosen.length_squared()<0.01: chosen = facing
+	if not Game.spend_energy(9): return false
+	action_equipment_tier = Game.equipment
+	dash_direction = chosen.normalized()
+	facing = dash_direction
+	dash_timer = DASH_DURATION
+	dash_visual_timer = DASH_DURATION+0.06
+	dash_cooldown = DASH_COOLDOWN
+	hurt_timer = maxf(hurt_timer,DASH_DURATION)
+	trail_clock = 0.0
+	sfx("action")
+	return true
+
+func motion_snapshot() -> Dictionary:
+	var state := ("run" if running else "walk") if walking else "idle"
+	var phase := gait_phase if walking else fposmod(motion_idle_time/2.5,1.0)
+	var look := facing
+	var family := ""
+	if dash_visual_timer>0:
+		state = "dash"
+		phase = clampf(1.0-dash_visual_timer/(DASH_DURATION+0.06),0,1)
+		look = dash_direction
+	elif sword_active:
+		state = "swing"
+		# Contact is halfway through the shared body clip. Keep the sword's
+		# responsive impact timing, followed by its longer recovery.
+		phase = Actions.body_phase("sword",Actions.duration("sword")-attack_timer)
+		look = sword_facing
+		family = "sword"
+	elif tool_action_timer>0:
+		phase = Actions.body_phase(tool_action,Actions.duration(tool_action)-tool_action_timer)
+		look = tool_action_facing
+		family = tool_action.trim_prefix("hero_")
+		if family=="pickaxe" and not active_mining_stroke.is_empty():
+			phase=MiningStrokeScript.visual_time(active_mining_stroke,Actions.duration(tool_action)-tool_action_timer,mining_stroke_contact_elapsed)/float(active_mining_stroke.duration)
+		state = str(Actions.definition(family).get("body_state","swing"))
+	elif net_timer>0:
+		state = "swing"
+		phase = Actions.body_phase("net",Actions.duration("net")-net_timer)
+		look = net_facing
+	elif fishing != null:
+		# Hold the rod with the same low, authored reach used by the watering can.
+		# During the cast the arm extends; the waiting pose does not swing overhead.
+		state = "pour"
+		phase = 0.42
+		if fishing.state=="casting": phase = lerpf(0.0,0.42,float(fishing.snapshot().phase_progress))
+	elif not motion_transition.is_empty():
+		state=str(motion_transition.state)
+		phase=clampf(motion_transition_elapsed/float(motion_transition.duration_seconds),0,1)
+		look=motion_transition.vector
+	var committed := not family.is_empty() or net_timer>0 or fishing!=null or dash_visual_timer>0
+	return {"state":state,"direction":actor_direction(look),"vector":look,"phase":phase,"walk_distance":walk_distance,"running":running,"dash_remaining":dash_timer,"equipment_kind":family,"equipment_tier":action_equipment_tier if committed else Game.equipment}
+
+func _process(delta: float) -> void:
+	if started and not ui.modal:
+		var prior_motion:=motion_snapshot()
+		if not motion_transition.is_empty():
+			motion_transition_elapsed+=delta
+			if motion_transition_elapsed>=float(motion_transition.duration_seconds): motion_transition.clear()
+		elapsed += delta
+		Game.tick(delta)
+		dash_cooldown = maxf(0,dash_cooldown-delta)
+		dash_visual_timer = maxf(0,dash_visual_timer-delta)
+		transition_cooldown = maxf(0,transition_cooldown-delta)
+		net_timer = maxf(0,net_timer-delta)
+		if net_pending and net_timer<=Actions.duration("net")-Actions.contact_time("net"):
+			net_pending = false
+			resolve_net_contact()
+		attack_timer = maxf(0,attack_timer-delta)
+		if tool_action_timer>0:
+			var previous_tool_elapsed:=Actions.duration(tool_action)-tool_action_timer
+			tool_action_timer = maxf(0,tool_action_timer-delta)
+			if pending_tool_action.has("stroke"):
+				advance_mining_stroke(previous_tool_elapsed,Actions.duration(tool_action)-tool_action_timer)
+			elif not pending_tool_action.is_empty() and Actions.contact_time(tool_action)>=0 and tool_action_timer<=Actions.duration(tool_action)-Actions.contact_time(tool_action):
+				resolve_tool_contact()
+			if tool_action_timer<=0:
+				pending_tool_action.clear()
+				tool_action = ""
+				tool_action_target=Vector2.INF
+				active_work_intent.clear()
+				active_mining_contact.clear()
+				active_mining_stroke.clear()
+				mining_stroke_contact_elapsed=-1.0
+		if sword_pending and attack_timer<=Actions.duration("sword")-Actions.contact_time("sword"):
+			sword_pending = false
+			resolve_sword_hit()
+		if attack_timer<=0: sword_active = false
+		hurt_timer = maxf(0,hurt_timer-delta)
+		damage_flash_timer = maxf(0,damage_flash_timer-delta)
+		var direction := Input.get_vector("move_left","move_right","move_up","move_down")
+		if fishing != null:
+			fishing.tick(delta)
+			direction = Vector2.ZERO
+		if tool_action_timer>0 or sword_active or net_timer>0: direction = Vector2.ZERO
+		walking = direction.length()>0.1
+		if walking and dash_timer<=0: facing = direction.normalized()
+		var wants_run := Input.is_action_pressed("run") and walking
+		var speed := RUN_SPEED if wants_run else WALK_SPEED
+		var previous := hero
+		var dash_step := minf(delta,dash_timer)
+		if dash_step>0:
+			hero = world.move_actor(hero,dash_direction*DASH_SPEED*dash_step)
+			facing = dash_direction
+			dash_timer = maxf(0,dash_timer-dash_step)
+			trail_clock += dash_step
+			if trail_clock>=0.035:
+				trail_clock = fmod(trail_clock,0.035)
+				# The afterimage records the displayed pose, whose recovery lasts
+				# longer than the physical impulse. Mixing the two clocks put an
+				# upright recovery ghost behind a still-crouched moving body.
+				dash_trails.append({"pos":hero,"direction":facing,"phase":clampf(1.0-dash_visual_timer/(DASH_DURATION+0.06),0,1),"life":0.13})
+		var normal_step := delta-dash_step
+		if normal_step>0: hero = world.move_actor(hero,direction*speed*normal_step)
+		walking = hero.distance_squared_to(previous)>0.001
+		running = walking and wants_run and dash_step<=0
+		var action_busy: bool=dash_visual_timer>0 or tool_action_timer>0 or sword_active or net_timer>0 or fishing!=null
+		if walking or action_busy:
+			motion_transition.clear()
+		elif prior_motion.state in ["walk","run"]:
+			var prior_sample: Dictionary=art.motion_sample("hero",str(prior_motion.state),str(prior_motion.direction),float(prior_motion.phase))
+			if not prior_sample.is_empty():
+				var choice:=ActorTransitionScript.choose(ActorMotionCatalog.visual("hero"),str(prior_motion.state),str(prior_motion.direction),int(prior_sample.frame),motion_transition_preview)
+				if choice.available:
+					motion_transition=choice
+					motion_transition.vector=prior_motion.vector
+					motion_transition_elapsed=0
+		if walking and dash_step<=0:
+			walk_distance += hero.distance_to(previous)
+			gait_phase = fposmod(gait_phase+hero.distance_to(previous)/(RUN_CYCLE_DISTANCE if running else WALK_CYCLE_DISTANCE),1.0)
+			hero_animation_time = gait_phase
+			motion_idle_time = 0.0
+		elif not walking:
+			hero_animation_time = 0.0
+			gait_phase = 0.0
+			walk_distance = 0.0
+			motion_idle_time += delta
+		for trail in dash_trails: trail.life -= delta
+		dash_trails = dash_trails.filter(func(trail): return trail.life>0)
+		check_map_transition()
+		Game.player_pos = hero
+		update_npcs(delta)
+		update_occlusion(delta)
+		update_enemies(delta)
+		find_nearest()
+		autosave += delta
+		if autosave>60:
+			Game.save_game()
+			autosave=0
+	elif not started:
+		walking = false
+	ui.set_fishing_focus(fishing!=null)
+	update_camera(delta)
+	for p in particles:
+		if started and not ui.modal:
+			p.life -= delta
+			p.pos.y -= delta*22
+	particles = particles.filter(func(p): return p.life>0)
+	if started and not ui.modal:
+		for mark: Dictionary in contact_marks: mark.life-=delta
+		contact_marks=contact_marks.filter(func(mark: Dictionary): return float(mark.life)>0)
+	if started:
+		var touch_active: bool=uses_touch_ui()
+		ui.set_touch_hints(touch_active)
+		var interact_key: String="Interagir" if touch_active else "E"
+		var use_key: String="Usar" if touch_active else "Espaço"
+		var hint := "Analógico mover · segure Correr · Usar: ferramenta · Interagir" if touch_active else "WASD mover · Shift correr · Ctrl esquiva · E interagir · I mochila · J diário"
+		if not nearest.is_empty(): hint = interact_key+"  •  "+str(nearest.label)+"     |     "+use_key+": "+["preparar terra","plantar","regar","minerar","atacar","pescar","capturar"][tool]
+		if nearest.get("kind","")=="resource" and str(nearest.data.kind) in ToolRules.MINERAL_KINDS:
+			hint="%s · %s · %s minerar"%[Game.item_name(nearest.data.kind),"selecione Picareta na barra" if touch_active else "4 selecionar picareta",use_key]
+		if world.region=="farm" and nearest.is_empty():
+			var cell := farm_target_cell()
+			var crop: Dictionary=Game.plot_status(cell)
+			if bool(crop.get("planted",false)):
+				var name: String=str(Crops.definition(crop.crop_id).name)
+				hint=name+" · "+("Pronto · "+interact_key+" colher" if crop.ready else "Em dormência nesta estação" if crop.dormant else "%d dias regados até colher"%int(crop.days_remaining))
+			elif tool==1: hint=Game.item_name(Game.selected_seed)+" ×%d · %s · %s plantar"%[Game.count(Game.selected_seed),"toque Sementes para escolher" if touch_active else "C escolher semente",use_key]
+		if nearest.get("id","") in ["mine","endless"]:
+			var unlocked: bool=Game.flag("talk_rony" if nearest.id=="mine" else "home")
+			hint="Entrada da %s · caminhe pelos trilhos"%("Mina da Aurora" if nearest.id=="mine" else "Abismo") if unlocked else ("Mina fechada · Rony, no Brejo Manso, conhece a entrada" if nearest.id=="mine" else "Abismo selado · reencontre Célia após restaurar a Raiz-Mãe")
+		elif nearest.get("id","") in ["ascend","descend"]:
+			hint=("Caminhe até a escada para voltar à superfície" if nearest.id=="ascend" else "Caminhe até a escada para descer ao próximo piso")
+		if fishing != null: hint = str(fishing.snapshot().hint)+("   •   Usar: recolher   •   Pausa: cancelar" if touch_active else "   •   Espaço / clique / X: recolher   •   Esc: cancelar")
+		ui.update_hud(world,tool,hint)
+		if overlay:
+			overlay.color.a = 0.0 if not world.interior_data.is_empty() else clampf((Game.minutes-1050)/2000,0,0.17) if world.region!="mine" else 0.05
+	queue_redraw()
+
+func _input(event: InputEvent) -> void:
+	# Touch GUI emulation must not turn a virtual button into a second world
+	# click (or aim at that button). Ordinary GUI touches remain available.
+	if event is InputEventMouseButton and is_instance_valid(touch_controls) and touch_controls.suppresses_emulated_mouse(event):
+		get_viewport().set_input_as_handled()
+		return
+	# Releases must reach the fishing latch even when a HUD button consumes them.
+	# Presses stay in _unhandled_input so clicking a toolbar never hooks a fish.
+	if fishing != null and (event.is_action_released("use_tool") or (event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and not event.pressed)):
+		fishing.set_reel_pressed(false)
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventKey and event.echo: return
+	if fishing != null:
+		if event.is_action_released("use_tool") or (event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and not event.pressed):
+			fishing.set_reel_pressed(false)
+		if event.is_action_pressed("pause"):
+			cancel_fishing()
+			get_viewport().set_input_as_handled()
+			return
+	if event.is_action_pressed("pause") or (ui.modal and event.is_action_pressed("ui_cancel")):
+		if ui.modal: ui.cancel_modal()
+		elif not started: show_title()
+		else: show_pause()
+		get_viewport().set_input_as_handled()
+		return
+	if ui.modal and ui.screen_id=="inventory" and event.is_action_pressed("inventory"):
+		ui.cancel_modal()
+		get_viewport().set_input_as_handled()
+		return
+	if not started or ui.modal: return
+	if fishing != null:
+		if event.is_action_pressed("use_tool") or (event is InputEventMouseButton and event.button_index == MOUSE_BUTTON_LEFT and event.pressed):
+			use_tool()
+		return
+	if event is InputEventKey and event.pressed and not event.echo:
+		if event.physical_keycode>=KEY_1 and event.physical_keycode<=KEY_7:
+			tool=event.physical_keycode-KEY_1
+	if event.is_action_pressed("interact"): interact()
+	elif event.is_action_pressed("use_tool"): use_tool()
+	elif event.is_action_pressed("inventory"): show_inventory()
+	elif event.is_action_pressed("seed_menu"): show_seeds()
+	elif event.is_action_pressed("journal"): show_journal()
+	elif event.is_action_pressed("map"): show_map()
+	elif event.is_action_pressed("next_tool"): tool=(tool+1)%7
+	elif event.is_action_pressed("eat"):
+		if not Game.eat(): ui.toast("Sem ensopado. Abra a mochila para comer outros alimentos.")
+	elif event.is_action_pressed("dash"): begin_dash()
+	if event is InputEventMouseButton and event.pressed:
+		if event.button_index==MOUSE_BUTTON_LEFT:
+			var offset := get_global_mouse_position()-hero
+			if offset.length()>4: facing=offset.normalized()
+			use_tool()
+		elif event.button_index==MOUSE_BUTTON_RIGHT: interact()
+		elif event.button_index==MOUSE_BUTTON_WHEEL_UP: tool=posmod(tool-1,7)
+		elif event.button_index==MOUSE_BUTTON_WHEEL_DOWN: tool=(tool+1)%7
+
+func release_gameplay_inputs() -> void:
+	if is_instance_valid(touch_controls): touch_controls.release_all("gameplay_interrupted")
+	for action: String in ["move_left","move_right","move_up","move_down","run","use_tool","dash","interact"]:
+		if InputMap.has_action(action): Input.action_release(action)
+
+func uses_touch_ui() -> bool:
+	if not is_instance_valid(touch_controls): return false
+	return touch_controls.mode=="on" or (touch_controls.mode=="auto" and TouchControlsScript.platform_supported())
+
+func _sync_safe_ui() -> void:
+	if not is_instance_valid(touch_controls) or not is_instance_valid(ui): return
+	ui.set_safe_insets(touch_controls.snapshot().safe_insets)
+
+func _refresh_touch_layout() -> void:
+	if not is_instance_valid(touch_controls): return
+	touch_controls.refresh_safe_area()
+	_sync_safe_ui()
+	update_camera(0.0,true)
+
+func update_camera(delta: float, reset: bool = false) -> void:
+	if not is_instance_valid(camera) or not is_instance_valid(world): return
+	var viewport_size := get_viewport_rect().size
+	var safe := ui.safe_ui_rect() if is_instance_valid(ui) else Rect2(Vector2.ZERO,viewport_size)
+	var frame := pixel_camera.update(hero,delta,viewport_size,safe,world.bounds,reset,fishing_frame_bounds())
+	if not frame.valid: return
+	camera.position=frame.position
+	camera.force_update_scroll()
+
+func fishing_frame_bounds() -> Rect2:
+	if fishing==null: return Rect2()
+	return fishing_scene_bounds(bobber,facing)
+
+func fishing_scene_bounds(target: Vector2, aim: Vector2) -> Rect2:
+	var hand: Vector2=held_hand_pose(hero,motion_snapshot()).position
+	var tip := hand+Vector2(aim.x*28,-35+aim.y*10)
+	var bounds := VisualGeometry.actor_rect(hero,VisualSpace.HERO_HEIGHT,26.0).merge(Rect2(target-Vector2(20,20),Vector2(40,40)))
+	for index in 33:
+		var progress := index/32.0
+		var point := tip.lerp(target,progress)+Vector2(0,-sin(progress*PI)*52)
+		bounds=bounds.expand(point)
+	return bounds.grow(2)
+
+func _notification(what: int) -> void:
+	if what in [NOTIFICATION_APPLICATION_PAUSED,NOTIFICATION_APPLICATION_FOCUS_OUT]:
+		handle_app_interruption("suspend" if what==NOTIFICATION_APPLICATION_PAUSED else "focus_lost")
+	elif what in [NOTIFICATION_APPLICATION_RESUMED,NOTIFICATION_APPLICATION_FOCUS_IN]:
+		_app_interrupted=false
+		if is_instance_valid(touch_controls): touch_controls.set_input_focus(true)
+
+func handle_app_interruption(reason: String) -> Dictionary:
+	if not is_instance_valid(ui) or not started: return {"success":true,"reason_code":"not_playing"}
+	if _app_interrupted:
+		if not bool(_interruption_result.get("success",false)): return _interruption_result.duplicate(true)
+		return {"success":true,"reason_code":"already_interrupted"}
+	_app_interrupted=true
+	if is_instance_valid(touch_controls): touch_controls.set_input_focus(false)
+	release_gameplay_inputs()
+	# Pending contact is not serialized. The loaded scene cancels it; the live
+	# scene keeps it frozen under pause and does not replay any committed effect.
+	Game.region=world.region
+	Game.player_pos=hero
+	var result: Dictionary=Game.checkpoint(reason)
+	_interruption_result=result.duplicate(true)
+	if not ui.modal: show_pause()
+	if not bool(result.success): ui.toast(str(result.message))
+	return result
+
+func set_region(region: String, arrival: Vector2, save: bool = true, floor_index: int = 1, endless: bool = false) -> void:
+	if region=="marsh_house" and not Game.pet:
+		region="marsh"
+		arrival=Vector2(1216,460)
+	cancel_fishing()
+	cancel_tool_action()
+	contact_marks.clear()
+	sword_active = false
+	sword_pending = false
+	attack_timer = 0.0
+	net_timer = 0.0
+	net_pending = false
+	net_region = ""
+	dash_timer = 0.0
+	dash_cooldown = 0.0
+	dash_visual_timer = 0.0
+	dash_trails.clear()
+	motion_transition.clear()
+	motion_transition_elapsed=0.0
+	walk_distance = 0.0
+	gait_phase = 0.0
+	running = false
+	walking = false
+	motion_idle_time = 0.0
+	hero_animation_time = 0.0
+	for state: Dictionary in npc_states.values():
+		state.routine_key=""
+		state.route=PackedVector2Array()
+	transition_cooldown = 0.35
+	Game.region = region
+	Game.set_flag("visited_"+region)
+	Game.flags["current_floor"] = floor_index
+	Game.flags["endless_run"] = endless
+	world.configure(region,floor_index,endless)
+	if not world.configuration_error.is_empty():
+		var reason: String=str(world.configuration_error.get("message","Esta expedição não pôde ser retomada. Você voltou à entrada segura."))
+		set_region("stone",Vector2(1184,312),false)
+		ui.toast(reason)
+		return
+	npc_routine.configure(world)
+	hero = arrival
+	if not world.interior_data.is_empty() and not world.walkable(hero): hero=world.interior_data.spawn
+	enemies.clear()
+	if region=="mine":
+		hero=arrival if arrival.is_finite() and arrival!=Vector2.ZERO else (Vector2(world.data.spawn)+Vector2(0.5,0.5))*32
+		if not endless: Game.flags["deepest"]=maxi(int(Game.flags.get("deepest",0)),floor_index)
+		for i in range(world.data.enemies.size()):
+			var e: Dictionary = world.data.enemies[i]
+			var id := "enemy:%d:%d:%s:%d" % [Game.day,floor_index,str(endless),i]
+			if Game.removed.has(id) or (str(e.kind)=="guardian" and not endless and Game.flag("boss%d" % floor_index)): continue
+			var health := float(e.hp)
+			enemies.append({"id":id,"kind":str(e.kind),"pos":(Vector2(e.cell)+Vector2(0.5,0.5))*32,"hp":health,"max_hp":health,"cooldown":1.1,"windup":0.0,"hurt":0.0,"path":PackedVector2Array()})
+	if not world.walkable(hero):
+		hero = world.nearest_walkable(hero)
+		if not hero.is_finite():
+			started=false
+			show_title()
+			ui.toast("Não foi possível encontrar um ponto seguro neste mapa. Seu arquivo salvo foi preservado.")
+			return
+	Game.player_pos=hero
+	portal_latches.clear()
+	denied_portal=""
+	for portal: Dictionary in world.portals:
+		if (portal.trigger as Rect2).has_point(hero): portal_latches[str(portal.id)]=true
+	var actor_ids: Array = []
+	for npc in available_npcs(): actor_ids.append(str(npc.id))
+	for enemy in enemies:
+		var id: String = "crystal_crab" if enemy.kind=="machine" else str(enemy.kind)
+		if id not in actor_ids: actor_ids.append(id)
+	art.prepare_actors(actor_ids)
+	update_camera(0.0,true)
+	nearest={}
+	if music: music.set_cave(region=="mine")
+	if save: Game.save_game()
+
+func npc_position(npc: Dictionary) -> Vector2:
+	var base := Vector2(float(npc.pos[0]),float(npc.pos[1]))*32
+	return npc_states.get(npc.id,{}).get("pos",base)
+
+func update_npcs(delta: float) -> void:
+	for npc in available_npcs():
+		var base := Vector2(float(npc.pos[0]),float(npc.pos[1]))*32
+		if not npc_states.has(npc.id):
+			npc_states[npc.id]={"pos":base,"facing":Vector2.DOWN,"moving":false,"time":0.0,"idle_time":0.0,"distance":0.0,"route":PackedVector2Array(),"routine_key":"","retry":0.0,"activity":""}
+		var state: Dictionary = npc_states[npc.id]
+		var destination: Dictionary=npc_routine.destination(npc,Game.minutes,Game.is_raining())
+		if npc.id=="clovis" and not Game.clovis: destination={"key":"dormant","target":base,"label":"Aguardando reparo na oficina"}
+		state.activity=destination.label
+		if state.get("routine_key","")!=destination.key:
+			state.routine_key=destination.key
+			state.route=npc_routine.route(state.pos,destination.target)
+			state.retry=0.0
+		var previous: Vector2 = state.pos
+		var route: PackedVector2Array=state.route
+		while not route.is_empty() and previous.distance_to(route[0])<0.05: route.remove_at(0)
+		# Walking remains physical; a timetable changes the destination, never the feet.
+		if hero.distance_to(previous)>65 and not route.is_empty() and (npc.id!="clovis" or Game.clovis):
+			state.pos=world.move_actor(previous,previous.direction_to(route[0])*minf(26*delta,previous.distance_to(route[0])))
+			if state.pos.distance_squared_to(previous)<0.001:
+				state.retry=float(state.retry)+delta
+				if float(state.retry)>1:
+					route=npc_routine.route(state.pos,destination.target)
+					state.retry=0.0
+			else: state.retry=0.0
+		state.route=route
+		var velocity: Vector2 = state.pos-previous
+		state.moving = velocity.length_squared()>0.001
+		if state.moving:
+			state.facing = velocity.normalized()
+			state.distance = float(state.get("distance",0.0))+velocity.length()
+			state.time = float(state.distance)/30.0
+			state.idle_time = 0.0
+		else:
+			state.time = 0.0
+			state.distance = 0.0
+			state.idle_time = float(state.get("idle_time",0.0))+delta
+			if hero.distance_to(previous)<100: state.facing = previous.direction_to(hero)
+
+func check_map_transition() -> bool:
+	for portal: Dictionary in world.portals:
+		if not (portal.trigger as Rect2).has_point(hero): portal_latches.erase(str(portal.id))
+	if transition_cooldown>0 or fishing!=null: return false
+	var route := world.boundary_transition(hero)
+	if route.is_empty():
+		denied_portal=""
+		return false
+	if portal_latches.has(str(route.get("id",""))): return false
+	var reason:=dungeon_gate_reason(route)
+	if not reason.is_empty():
+		if denied_portal!=str(route.id): ui.toast(reason)
+		denied_portal=str(route.id)
+		return false
+	set_region(str(route.target),route.arrival,true,int(route.get("floor",1)),bool(route.get("endless",false)))
+	sfx("action")
+	return true
+
+func dungeon_gate_reason(route: Dictionary) -> String:
+	var requirement: String=str(route.get("requires",""))
+	if not requirement.is_empty() and not Game.flag(requirement): return str(route.get("locked_reason","O caminho ainda está fechado."))
+	if route.get("gate","")=="descend": return descend_block_reason()
+	return ""
+
+func descend_block_reason() -> String:
+	for enemy: Dictionary in enemies:
+		if enemy.kind=="guardian": return "O guardião precisa repousar antes de descer."
+	if world.floor_index==8 and not world.endless and (not Game.clovis or not Game.flag("community")):
+		return "A porta pede Clóvis restaurado, os três santuários e uma comunidade reunida."
+	return ""
+
+func update_occlusion(delta: float) -> void:
+	for object in world.props:
+		var obscures := false
+		if object.has("native_visual"):
+			obscures=VisualGeometry.should_occlude(object.native_visual,object.pos,VisualSpace.WORLD_SCALE,hero,VisualSpace.HERO_HEIGHT,26.0)
+		elif object.get("asset","") in ["house","home_0","home_1","home_2","greenhouse","oak","apple_tree","treehouse"] or (bool(object.get("interior_prop",false)) and not bool(object.get("ground",false)) and object.size.y>=47):
+			var rect := Rect2(object.pos-Vector2(object.size.x/2,object.size.y),object.size)
+			obscures = hero.y<float(object.sort_y) and rect.intersects(VisualGeometry.actor_rect(hero,VisualSpace.HERO_HEIGHT,26.0))
+		# Reveal immediately when the head enters a volume; recover gently after
+		# leaving it. A fade-in delay previously hid the player for several frames.
+		object["occlusion_alpha"] = VisualSpace.OCCLUSION_ALPHA if obscures else move_toward(float(object.get("occlusion_alpha",1.0)),1.0,delta*3)
+
+func available_npcs() -> Array:
+	var result := []
+	for npc in Content.NPCS:
+		if str(npc.region)!=world.region: continue
+		if npc.id=="clovis" and not Game.flag("boss8"): continue
+		result.append(npc)
+	return result
+
+func find_nearest() -> void:
+	nearest={}
+	var best := 66.0
+	for npc in available_npcs():
+		var distance := hero.distance_to(npc_position(npc))
+		if distance<best:
+			best=distance
+			nearest={"kind":"npc","id":npc.id,"label":npc.name,"data":npc}
+	for marker in world.interactions:
+		var distance := hero.distance_to(marker.pos)
+		if distance<best:
+			best=distance
+			nearest=marker
+	for resource in world.resources:
+		if Game.removed.has(resource.id): continue
+		var distance := hero.distance_to(resource.pos)
+		if distance<48 and (distance<best or (is_equal_approx(distance,best) and nearest.get("kind","")=="npc")):
+			if not world.has_line_of_sight(hero,resource.pos,str(resource.id)): continue
+			best=distance
+			nearest={"kind":"resource","id":resource.id,"label":"Coletar "+Game.item_name(resource.kind),"data":resource}
+
+func interact() -> void:
+	if dash_timer>0 or tool_action_timer>0 or sword_active or net_timer>0: return
+	if fishing != null: return
+	var cell:=farm_target_cell()
+	if is_farm_cell(cell) and bool(Game.plot_status(cell).get("ready",false)):
+		apply_farm_action(cell,0)
+		attack_timer=0.22
+		return
+	find_nearest()
+	if nearest.is_empty():
+		return
+	match str(nearest.kind):
+		"npc": show_npc(nearest.data)
+		"travel":
+			var route: Dictionary=nearest.data
+			set_region(route.target,route.arrival)
+			sfx("action")
+		"resource": collect_resource(nearest.data,true)
+		_:
+			match str(nearest.id):
+				"house": enter_house("farm_house")
+				"bed": show_bed()
+				"kitchen": show_kitchen()
+				"storage": show_storage()
+				"pet_bed":
+					ui.open("O canto de Lume","Um companheiro também precisa de um lugar para descansar.")
+					ui.add_text("Depois do descanso, Lume encontra duas ervas e, a cada três dias, uma relíquia pelos caminhos do brejo.")
+					ui.button("Ficar por perto",ui.close)
+				"house_upgrade": show_house()
+				"computer": show_computer()
+				"shipping": show_inventory(true)
+				"board": show_sides()
+				"community":
+					ui.open("Uma mesa para todos", "Três ensopados para quem mantém os caminhos vivos.")
+					ui.add_text("Depois de ouvir Clóvis sobre os zeladores, prepare 3 ensopados na cozinha de casa. Esta é uma responsabilidade compartilhada.")
+					ui.button("Compartilhar 3 ensopados",func(): feedback(Game.donate_meals(),"A comunidade está pronta para ajudar."); ui.close(),Game.flag("community"))
+				"chicken": show_chicken()
+				"fishing": start_fishing()
+				"pet": show_pet()
+				"mine": show_mine_entry(false)
+				"endless": show_mine_entry(true)
+				"ascend": show_mine_entry(world.endless)
+				"descend": descend()
+				"core": show_core()
+				"shrine_water": show_shrine("water")
+				"shrine_leaves": show_shrine("leaves")
+				"shrine_echoes": show_shrine("echoes")
+
+func farm_target_cell() -> Vector2i:
+	var preview:=WorkIntentScript.preview(hero,facing)
+	return preview.get("cell",Vector2i(-1,-1))
+
+func work_intent(family: String) -> Dictionary:
+	return WorkIntentScript.capture(hero,facing,world.region,family,Game.equipment,work_sequence+1)
+
+func mining_preview(intent: Dictionary = {}) -> Dictionary:
+	# The head volume chooses an exposed face; never auto-turn toward a resource
+	# center or change reach to make a distant rock appear reachable.
+	var captured:=work_intent("pickaxe") if intent.is_empty() else intent
+	if not WorkIntentScript.validate(captured) or captured.family!="pickaxe": return {}
+	if not active_mining_stroke.is_empty():
+		if pending_tool_action.is_empty(): return active_mining_contact if mining_stroke_contact_elapsed>=0 else {}
+		return mining_stroke_contact(active_mining_stroke,Actions.duration(tool_action)-tool_action_timer,MiningStrokeScript.end_time(active_mining_stroke))
+	if not mining_stroke_review_profile.is_empty():
+		var stroke:=MiningStrokeScript.capture(mining_stroke_review_profile,captured)
+		if stroke.is_empty(): return {}
+		return mining_stroke_contact(stroke,0,MiningStrokeScript.end_time(stroke))
+	var best: Dictionary={}
+	var best_distance:=INF
+	for resource: Dictionary in world.resources:
+		if Game.removed.has(resource.id) or not ResourceGeometry.supports(str(resource.kind)): continue
+		if Vector2(resource.pos).distance_squared_to(captured.work_point)>4096.0: continue # conservative broad phase for this small mineral profile
+		var candidate:=ResourceGeometry.contact_candidate(resource,captured.origin,captured.heading)
+		if not candidate.allowed or not world.has_line_of_sight(candidate.los_from,candidate.los_to,str(resource.id)): continue
+		var distance: float=Vector2(candidate.impact_point).distance_squared_to(candidate.head_center)
+		if distance<best_distance-0.0001 or (absf(distance-best_distance)<=0.0001 and str(resource.id)<str(best.get("resource_id","~"))):
+			best=candidate
+			best_distance=distance
+	return best
+
+func mining_stroke_contact(stroke: Dictionary, previous_elapsed: float, current_elapsed: float) -> Dictionary:
+	# Candidate contract shared by preview and effect. Neither chooses a trajectory
+	# from a target. Segments are authored, ordered and clipped to unprocessed time.
+	var probes:=MiningStrokeScript.visibility_probes(stroke,previous_elapsed,current_elapsed)
+	for segment: Dictionary in MiningStrokeScript.intervals(stroke,previous_elapsed,current_elapsed):
+		var best: Dictionary={}
+		var first:=INF
+		for resource: Dictionary in world.resources:
+			if Game.removed.has(resource.id) or float(resource.get("hp",1))<=0 or not ResourceGeometry.supports(str(resource.kind)): continue
+			if Vector2(resource.pos).distance_squared_to(stroke.origin)>6400: continue
+			# Compute the physical entry from the immutable full authored segment.
+			# Starting an update already inside a face must not invent a new entry
+			# at that frame's boundary (which made partial LOS frame-dependent).
+			var entry:=ResourceGeometry.swept_head_contact(resource,stroke.origin,stroke.heading,segment.full_head_from,segment.full_head_to)
+			if not entry.allowed: continue
+			var entry_time:=lerpf(float(segment.full_from_time),float(segment.full_to_time),float(entry.sweep_fraction))
+			var candidate: Dictionary={}
+			var time:=INF
+			if entry_time>previous_elapsed+0.00000001 and entry_time<=current_elapsed+0.00000001 and world.has_line_of_sight(entry.los_from,entry.los_to,str(resource.id)):
+				candidate=entry;time=entry_time
+			else:
+				for probe: Dictionary in probes:
+					if int(probe.index)!=int(segment.index) or float(probe.time)<entry_time-0.00000001: continue
+					var point_contact:=ResourceGeometry.swept_head_contact(resource,stroke.origin,stroke.heading,probe.head,probe.head)
+					if not point_contact.allowed or not world.has_line_of_sight(point_contact.los_from,point_contact.los_to,str(resource.id)): continue
+					candidate=point_contact;time=float(probe.time);break
+			if candidate.is_empty(): continue
+			if time<first-0.0000001 or (absf(time-first)<=0.0000001 and str(resource.id)<str(best.get("resource_id","~"))):
+				candidate.contact_elapsed=time;best=candidate;first=time
+		if not best.is_empty(): return best
+	return {}
+
+func advance_mining_stroke(previous_elapsed: float, current_elapsed: float) -> void:
+	var contact: Dictionary=pending_tool_action
+	if not contact.has("stroke"): return
+	if str(contact.get("region",""))!=world.region or not WorkIntentScript.revalidate(contact.get("intent",{}),hero,world.region).allowed or contact.intent.family!="pickaxe" or int(contact.get("tool",-1))!=3:
+		pending_tool_action.clear();active_mining_contact.clear();return
+	var stroke: Dictionary=contact.stroke
+	var geometry:=mining_stroke_contact(stroke,previous_elapsed,current_elapsed)
+	if geometry.is_empty():
+		if current_elapsed>=MiningStrokeScript.end_time(stroke):
+			pending_tool_action.clear();active_mining_contact.clear()
+		return
+	# Consume at first physical touch BEFORE any eligibility/transaction callback.
+	# Energy/capacity refusal cannot try another ore or retry during recovery.
+	pending_tool_action={}
+	active_mining_contact=geometry
+	mining_stroke_contact_elapsed=float(geometry.contact_elapsed)
+	for resource: Dictionary in world.resources:
+		if str(resource.id)!=str(geometry.resource_id): continue
+		var request: Dictionary=ToolRules.resource_request(resource,3,false)
+		if request.allowed: resolve_resource_hit(resource,int(contact.get("strength",1)),float(request.energy_cost),geometry.impact_point)
+		break
+
+func is_farm_cell(cell: Vector2i) -> bool:
+	return world.region=="farm" and cell.x>=16 and cell.x<24 and cell.y>=18 and cell.y<24
+
+func use_tool() -> void:
+	if not started or ui.modal: return
+	if tool<0 or tool>=TOOL_IDS.size(): return
+	if dash_timer>0 or dash_visual_timer>0: return
+	if fishing != null:
+		fishing.set_reel_pressed(true)
+		return
+	if attack_timer>0: return
+	if tool==4:
+		attack()
+		return
+	if tool==5:
+		start_fishing()
+		return
+	if tool==6:
+		swing_net()
+		return
+	begin_free_tool_action(tool)
+
+func begin_free_tool_action(slot: int) -> bool:
+	if slot not in [0,1,2,3,5]: return false
+	var family: String=TOOL_IDS[slot]
+	var intent:=work_intent(family)
+	# No entity/soil lookup authorizes this gesture. The selected seed is a
+	# value snapshot too; changing the pouch during windup affects the next use.
+	return begin_tool_action("hero_"+family,{"kind":"work","tool":slot,"cell":intent.get("cell"),"intent":intent,"seed_id":Game.selected_seed,"strength":1+Game.equipment+int(Game.level("mining")/3.0)})
+
+func collect_resource(resource: Dictionary, interaction: bool = false) -> void:
+	if attack_timer>0 or tool_action_timer>0 or Game.removed.has(resource.id): return
+	if not world.resources.has(resource): return
+	var request: Dictionary=ToolRules.resource_request(resource,tool,interaction)
+	if not request.allowed:
+		ui.toast(request.reason)
+		return
+	# Mining owns an elevated face and its projected LOS endpoint. A preliminary
+	# ray to resource.pos can disagree with a valid preview beside a wall/rock.
+	if request.operation!="mine":
+		if hero.distance_to(resource.pos)>48: return
+		if not world.has_line_of_sight(hero,resource.pos,str(resource.id)):
+			ui.toast("Aproxime-se por um caminho livre para alcançar este recurso.")
+			return
+	if Game.energy<float(request.energy_cost):
+		ui.toast("Sem energia. Aguarde um pouco.")
+		return
+	if request.operation=="mine":
+		begin_free_tool_action(3)
+		return
+	if resolve_resource_hit(resource,-1,float(request.energy_cost)):
+		attack_timer=0.24
+
+func begin_tool_action(action_name: String, pending: Dictionary) -> bool:
+	if not started or ui.modal or tool_action_timer>0 or attack_timer>0 or fishing!=null or dash_visual_timer>0 or net_timer>0: return false
+	var family:=action_name.trim_prefix("hero_")
+	var intent: Dictionary=pending.get("intent",work_intent(family))
+	if not WorkIntentScript.revalidate(intent,hero,world.region).allowed or str(intent.family)!=family: return false
+	if int(intent.sequence)!=work_sequence+1: return false
+	var kind:=str(pending.get("kind",""))
+	if kind=="work":
+		var expected_slot: int={"hoe":0,"seed":1,"watering":2,"pickaxe":3,"rod":5}.get(family,-1)
+		if expected_slot<0 or int(pending.get("tool",-1))!=expected_slot or pending.get("cell")!=intent.cell: return false
+	elif kind=="farm":
+		if family not in ["hoe","watering"] or pending.get("cell")!=intent.cell or int(pending.get("tool",-1))!=(0 if family=="hoe" else 2): return false
+	elif kind=="resource":
+		var geometry: Dictionary=pending.get("geometry",{})
+		if family!="pickaxe" or int(pending.get("tool",-1))!=3 or not bool(geometry.get("allowed",false)): return false
+		if str(geometry.get("resource_id",""))!=str(pending.get("resource_id","")) or str(geometry.get("revision",""))!=ResourceGeometry.revision(str(geometry.get("resource_kind",""))): return false
+		if not geometry.get("origin") is Vector2 or Vector2(geometry.origin).distance_squared_to(intent.origin)>0.00000001: return false
+		if not geometry.get("heading") is Vector2 or Vector2(geometry.heading).distance_squared_to(intent.heading)>0.00000001: return false
+		if not geometry.get("ground_work_point") is Vector2 or Vector2(geometry.ground_work_point).distance_squared_to(intent.work_point)>0.00000001: return false
+	else: return false
+	var stroke: Dictionary={}
+	if kind=="work" and family=="pickaxe" and not mining_stroke_review_profile.is_empty():
+		stroke=MiningStrokeScript.capture(mining_stroke_review_profile,intent)
+		if stroke.is_empty() or absf(float(stroke.duration)-Actions.duration(action_name))>0.000001: return false
+	action_equipment_tier = int(intent.tier)
+	work_sequence=int(intent.sequence)
+	tool_action_target = intent.work_point
+	if family=="pickaxe": tool_action_target-=Vector2(0,12)
+	if pending.get("kind","")=="resource": tool_action_target = pending.geometry.head_center
+	tool_action=action_name
+	tool_action_timer=Actions.duration(action_name)
+	tool_action_facing=intent.heading
+	pending_tool_action=pending.duplicate(true)
+	pending_tool_action.intent=intent.duplicate(true)
+	active_work_intent=intent.duplicate(true)
+	active_mining_stroke=stroke.duplicate(true)
+	mining_stroke_contact_elapsed=-1.0
+	if not stroke.is_empty(): pending_tool_action.stroke=stroke.duplicate(true)
+	active_mining_contact=pending.get("geometry",{}).duplicate(true)
+	# Optional presentation data supplies an occlusion plane only. Contact
+	# queries the current scene independently, never a captured target ID.
+	if kind=="work" and family=="pickaxe": active_mining_contact=mining_preview(intent)
+	pending_tool_action.region=world.region
+	attack_timer=tool_action_timer
+	return true
+
+func cancel_tool_action() -> void:
+	if tool_action_timer>0: attack_timer=0.0
+	tool_action=""
+	tool_action_timer=0.0
+	tool_action_target=Vector2.INF
+	pending_tool_action.clear()
+	active_work_intent.clear()
+	active_mining_contact.clear()
+	active_mining_stroke.clear()
+	mining_stroke_contact_elapsed=-1.0
+
+func resolve_tool_contact() -> void:
+	if pending_tool_action.has("stroke"): return # candidate uses its own swept window
+	var contact: Dictionary=pending_tool_action
+	pending_tool_action={} # Consume before callbacks to prevent duplicate effects.
+	if contact.get("region","")!=world.region: return
+	if not WorkIntentScript.revalidate(contact.get("intent",{}),hero,world.region).allowed: return
+	if contact.get("kind","")=="work":
+		var slot: int=int(contact.tool)
+		if slot in [0,1,2]:
+			if not is_farm_cell(contact.intent.cell) or not world.has_line_of_sight(contact.intent.origin,contact.intent.work_point): return
+			apply_farm_action(contact.intent.cell,slot,contact.intent.work_point,str(contact.get("seed_id","")))
+		elif slot==3:
+			# Resolve a compatible intersection at the impact time. A miss is a
+			# completed gesture; it cannot redirect toward a merely nearby ore.
+			var geometry:=mining_preview(contact.intent)
+			active_mining_contact=geometry
+			if geometry.is_empty(): return
+			for resource: Dictionary in world.resources:
+				if str(resource.id)!=str(geometry.resource_id): continue
+				var request: Dictionary=ToolRules.resource_request(resource,3,false)
+				if request.allowed: resolve_resource_hit(resource,int(contact.get("strength",1)),float(request.energy_cost),geometry.impact_point)
+				break
+	elif contact.get("kind","")=="farm" and world.region=="farm":
+		if contact.cell!=contact.intent.cell: return
+		apply_farm_action(contact.cell,int(contact.tool),contact.intent.work_point)
+	elif contact.get("kind","")=="resource":
+		var resource: Dictionary={}
+		for candidate: Dictionary in world.resources:
+			if str(candidate.id)==str(contact.get("resource_id","")):
+				resource=candidate
+				break
+		if resource.is_empty(): return
+		var request: Dictionary=ToolRules.resource_request(resource,int(contact.get("tool",3)),false)
+		var geometry:=ResourceGeometry.revalidate_contact(resource,contact.get("geometry",{}),hero)
+		if request.allowed and world.resources.has(resource) and not Game.removed.has(resource.id) and geometry.allowed and world.has_line_of_sight(geometry.los_from,geometry.los_to,str(resource.id)):
+			resolve_resource_hit(resource,int(contact.get("strength",1)),float(request.energy_cost),geometry.impact_point)
+
+func apply_farm_action(cell: Vector2i, selected_tool: int, work_point: Vector2 = Vector2.INF, seed_id: String = "") -> void:
+	var result: Dictionary=Game.farm_action_result(cell,selected_tool,seed_id)
+	ui.toast(result.message)
+	if result.success:
+		sfx("harvest" if result.operation=="harvest" else "action")
+		if work_point.is_finite(): contact_marks.append({"position":work_point,"kind":"water" if selected_tool==2 else "soil","life":0.18})
+
+func resolve_resource_hit(resource: Dictionary, strength: int = -1, energy_cost: float = 4.0, impact_point: Vector2 = Vector2.INF) -> bool:
+	var force := strength if strength>=0 else 1+Game.equipment+int(Game.level("mining")/3.0)
+	var result: Dictionary=Game.resource_action_result(resource,force,energy_cost)
+	if not bool(result.success):
+		ui.toast(str(result.message))
+		return false
+	var kind: String=resource.kind
+	if ResourceGeometry.supports(kind) and impact_point.is_finite():
+		contact_marks.append({"position":impact_point,"kind":"mineral","life":0.18})
+	if resource.has("hp"):
+		resource.hp=int(result.remaining_hp)
+		if not bool(result.depleted):
+			float_text(resource.pos,"tic",Color("e6cca0"))
+			sfx("action")
+			return true
+	if ResourceGeometry.supports(kind): world.refresh_resource_navigation()
+	if kind=="chest":
+		ui.toast("Baú antigo • relíquia, ensopado e 30 ouros")
+	else:
+		var amount:=2 if kind in ["wood","stone","fiber"] else 1
+		float_text(resource.pos,"+%d %s" % [amount,Game.item_name(kind)],Color("e6cca0"))
+		sfx("action")
+	return true
+
+func attack() -> void:
+	if not Game.spend_energy(5): return
+	attack_timer=Actions.duration("sword")
+	action_equipment_tier = Game.equipment
+	action_damage = Game.damage()
+	sword_facing = facing
+	sword_active = true
+	sword_pending = true
+
+func resolve_sword_hit() -> void:
+	var hit_any:=false
+	for enemy in enemies:
+		var offset: Vector2=enemy.pos-hero
+		if offset.length()<75 and (offset.length()<30 or sword_facing.dot(offset.normalized())>0.05) and world.has_line_of_sight(hero,enemy.pos):
+			hit_any=true
+			enemy.hp-=action_damage
+			enemy.hurt=0.18
+			enemy.pos=world.move_actor(enemy.pos,offset.normalized()*12)
+			float_text(enemy.pos,str(int(action_damage)),Color("f7e1a0"))
+	if hit_any: sfx("hit")
+	for enemy in enemies:
+		if float(enemy.hp)<=0:
+			var guardian: bool=enemy.kind=="guardian"
+			var item: String="crystal" if world.floor_index>=5 else "copper"
+			var rewards := {item:1}
+			var flags := {}
+			if guardian:
+				rewards["crystal"]=int(rewards.get("crystal",0))+3
+				rewards["stew"]=2
+				if not world.endless: flags["boss%d"%world.floor_index]=true
+			var receipt: String="combat:"+Game.current_dungeon_namespace()+":"+str(enemy.id)
+			var result: Dictionary=Game.grant_reward(receipt,{"source":"combat","items":rewards,"money":25 if guardian else 5,"removed_id":str(enemy.id),"xp":{"combat":45 if guardian else 10},"flags":flags},true)
+			if not bool(result.success):
+				# Keep the creature eligible for another hit if validation ever fails;
+				# do not disappear with an uncommitted reward or a story flag missing.
+				enemy.hp=1.0
+				ui.toast(str(result.message))
+				continue
+			if bool(result.get("pending",false)):
+				ui.toast("Recompensa guardada. Libere espaço e recolha pela mochila.")
+			if guardian:
+				ui.toast("O guardião repousa. O caminho está aberto."+(" Recompensa guardada na mochila." if bool(result.get("pending",false)) else ""))
+				Game.save_game()
+	enemies=enemies.filter(func(e): return float(e.hp)>0)
+
+func update_enemies(delta: float) -> void:
+	if world.region!="mine": return
+	nav_timer-=delta
+	var refresh:=nav_timer<=0
+	if refresh: nav_timer=0.5
+	for enemy in enemies:
+		enemy.moving=false
+		enemy.hurt=maxf(0,float(enemy.hurt)-delta)
+		enemy.cooldown=maxf(0,float(enemy.cooldown)-delta)
+		var distance: float=hero.distance_to(enemy.pos)
+		var boss: bool=enemy.kind=="guardian"
+		if float(enemy.windup)>0:
+			enemy.windup-=delta
+			if enemy.windup<=0:
+				if distance<(90 if boss else 40) and world.has_line_of_sight(enemy.pos,hero): hurt(18 if boss else 8)
+				enemy.cooldown=1.7 if boss else 1.2
+			continue
+		if distance<(82 if boss else 33) and float(enemy.cooldown)<=0:
+			enemy.windup=0.85 if boss else 0.42
+			continue
+		if distance>330 or distance<25: continue
+		if refresh:
+			var from:=Vector2i(Vector2(enemy.pos)/32)
+			var to:=Vector2i(hero/32)
+			if world.navigation.is_in_boundsv(from) and world.navigation.is_in_boundsv(to): enemy.path=world.navigation.get_point_path(from,to)
+		var path: PackedVector2Array=enemy.path
+		if path.size()>1:
+			var goal: Vector2=path[1]
+			if Vector2(enemy.pos).distance_to(goal)<6:
+				path.remove_at(0)
+				enemy.path=path
+			var velocity: Vector2=(goal-Vector2(enemy.pos)).normalized()*(49 if boss else 63)*delta
+			var previous: Vector2=enemy.pos
+			enemy.pos=world.move_actor(enemy.pos,velocity)
+			enemy.moving=Vector2(enemy.pos).distance_squared_to(previous)>0.001
+			if enemy.moving:
+				enemy.anim_time=float(enemy.get("anim_time",0.0))+delta
+
+func hurt(amount: float) -> void:
+	if hurt_timer>0: return
+	Game.hp-=maxf(2,amount-Game.equipment*2)
+	hurt_timer=0.85
+	damage_flash_timer=0.85
+	float_text(hero,"−%d" % int(amount),Color("ef958d"))
+	if Game.hp<=0:
+		Game.money-=mini(50,int(Game.money*0.1))
+		Game.hp=Game.max_hp()*0.65
+		Game.energy=Game.max_energy()
+		set_region("farm",Vector2(800,700))
+		ui.open("Você voltou para casa", "Rony encontrou você antes que a mina pudesse cobrar mais.")
+		ui.add_text("Seus itens estão seguros. Uma pequena parte dos ouros pagou os cuidados. Prepare comida e melhore os equipamentos antes de voltar.")
+		ui.button("Respirar e continuar",ui.close)
+
+func float_text(at: Vector2, value: String, color: Color) -> void:
+	particles.append({"pos":at-Vector2(0,42),"text":value,"color":color,"life":1.2})
+
+func show_milestone(title: String, lines: Array) -> void:
+	sfx("quest")
+	ui.open("Uma nova página · "+title,"Missão concluída • +40 ouros")
+	for line in lines: ui.add_text(str(line))
+	if lines.is_empty(): ui.add_text("A cada pequeno gesto, Lunavale volta a fazer parte de você.")
+	ui.button("Continuar a jornada",ui.close)
+
+func show_journal(on_back: Callable = Callable()) -> void:
+	var q: Dictionary=Game.current_quest()
+	ui.open("Diário de um recomeço", "Capítulo %d de %d" % [mini(Game.quest_index+1,18),18],on_back)
+	ui.add_text(str(q.title),22,ui.GOLD)
+	ui.add_text(str(q.get("description","")))
+	ui.add_text("Objetivo: "+str(q.get("objective","")),16,ui.MUTED)
+	if Game.quest_ready(): ui.button("Concluir missão e ler a próxima página",func(): Game.complete_quest())
+	else: ui.add_text(quest_hint(),14,ui.MUTED)
+	ui.button("Pedidos dos moradores",func(): show_sides("",func(): show_journal(on_back)))
+	var birthdays: Array[String]=[]
+	for npc: Dictionary in Content.NPCS:
+		if (npc.id!="clovis" or Game.clovis) and Game.birthday(npc.id): birthdays.append(npc.name)
+	if not birthdays.is_empty(): ui.add_text("Aniversários de hoje · "+", ".join(birthdays),14,ui.GOLD)
+	ui.button("Moradores e aniversários",func(): show_people("celia",func(): show_journal(on_back)))
+	ui.button("Mapa e caminhos",func(): show_map(func(): show_journal(on_back)))
+	ui.button("Voltar" if on_back.is_valid() else "Voltar ao mundo",ui.cancel_modal)
+
+func quest_hint() -> String:
+	return {"return":"Célia está na praça de Lunavale. Saia da fazenda pelo leste.","harvest":"Canteiro da fazenda: 1 prepara, 2 planta, 3 rega. Durma em casa. Regue e durma novamente; E ou Espaço colhe. Colhidos: %d/3." % int(Game.flags.get("harvests",0)),"rumors":"Bento está em Lunavale; Iara, no Lago Sereno, a leste. Aproxime-se e pressione E.","rony":"Lunavale → sul: Bosque → leste: Brejo Manso. Converse com Rony.","mine1":"Pedra Clara fica ao norte de Lunavale. A mina está no nordeste.","mine4":"Derrote o guardião no piso 4. Espada: 5 + Espaço. Esquiva: Ctrl. Refeição: Q.","pet":"Casa no leste do Brejo: 6 madeiras e 1 peixe. O pet encontra a peça da casa.","mine8":"Use o elevador da mina para retomar um marco já alcançado.","parts":"Clóvis, em Pedra Clara: 4 cristais, 4 ferros, 6 fibras, 1 engrenagem, peça de Lume e chip do computador da fazenda.","clovis":"Converse novamente com Clóvis em Pedra Clara após o reparo.","leaves":"Santuário de Verdelume: 3 nabos e 2 flores. Clóvis precisa estar ativo.","water":"Santuário no Lago Sereno: 2 peixes.","echoes":"Santuário em Pedra Clara: 1 engrenagem e 2 cristais.","lineage":"Converse com Clóvis após restaurar os três santuários.","meals":"Mesa comunitária na praça: 3 ensopados. Cada ensopado leva 1 nabo e 1 erva.","mine12":"A porta após o piso 8 pede Clóvis restaurado e a comunidade reunida.","restore":"Derrote o guardião do piso 12 e interaja com a Raiz-Mãe, junto da escada final.","home":"Converse com Célia na praça e conclua este capítulo no diário."}.get(str(Game.current_quest().get("condition","")),"A história terminou. Continue explorando, cultivando e colecionando.")
+
+func inventory_snapshot(selling: bool = false, selected_id: String = "") -> Dictionary:
+	var items: Array[Dictionary] = []
+	for item: String in Game.inventory:
+		if Game.count(item)>0: items.append({"id":item,"quantity":Game.count(item)})
+	var skills: Array[Dictionary] = []
+	for skill: String in Game.skills:
+		var level: int = Game.level(skill)
+		skills.append({"name":Game.skill_name(skill),"level":level,"xp":int(Game.skills[skill]),"next_xp":15*(level+1)*(level+1) if level<10 else 0})
+	var tools: Array[Dictionary] = []
+	for index in range(TOOL_IDS.size()): tools.append({"id":Game.selected_seed if index==1 else TOOL_IDS[index],"index":index,"tier":Game.equipment})
+	var catalog: Script = load("res://scripts/item_catalog.gd")
+	var equipment: Array[Dictionary] = [
+		{"name":"Espada","value":"%.0f de dano" % Game.damage(),"description":"Dano atual com habilidade e refeição.","icon":catalog.texture("sword",Game.equipment)},
+		{"name":"Picareta","value":"Força %d" % (1+Game.equipment+int(Game.level("mining")/3.0)),"description":"Força atual com equipamento e mineração.","icon":catalog.texture("pickaxe",Game.equipment)},
+		{"name":"Proteção","value":"%.0f de vida máxima" % Game.max_hp(),"description":"Bento melhora o conjunto de equipamentos."}]
+	return {"money":Game.money,"selling":selling,"selected_id":selected_id,"selected_tool":tool,"equipment_tier":Game.equipment,"items":items,"tools":tools,"equipment":equipment,"skills":skills,"pending_reward_count":Game.pending_rewards.size()}
+
+func show_inventory(selling: bool = false, selected_id: String = "", from_pause: bool = false) -> void:
+	ui.show_inventory(inventory_snapshot(selling,selected_id),{
+		"eat":func(item: String): inventory_eat(item,selling,from_pause),
+		"sell":func(item: String, amount: int): inventory_sell(item,amount,selling,from_pause),
+		"select_tool":select_inventory_tool,"select_seed":select_inventory_seed,"collection":func(): show_collection(selling,ui.inventory_view.selected_id,from_pause),"pending_rewards":func(): show_pending_rewards(selling,ui.inventory_view.selected_id,from_pause),"close":show_pause if from_pause else ui.close})
+
+func show_pending_rewards(selling: bool = false, selected_id: String = "", from_pause: bool = false) -> void:
+	var back := func(): show_inventory(selling,selected_id,from_pause)
+	ui.open("Recompensas guardadas","Seu saque e os agradecimentos dos moradores continuam aqui.",back)
+	var items := {}
+	var coins := 0
+	for saved: Dictionary in Game.pending_rewards.values():
+		coins+=int(saved.get("money",0))
+		for id: String in saved.get("items",{}): items[id]=int(items.get(id,0))+int(saved.items[id])
+	for id: String in items: ui.add_text("%d × %s"%[items[id],Game.item_name(id)],16,ui.GOLD)
+	if coins>0: ui.add_text("%d ouros"%coins,16,ui.GOLD)
+	if Game.pending_rewards.is_empty(): ui.add_text("Todas as recompensas já foram recebidas.")
+	else: ui.add_text("Venda ou guarde os itens necessários para liberar espaço. O que ainda não couber continuará guardado.",14,ui.MUTED)
+	ui.button("Recolher recompensas",func():
+		var result: Dictionary=Game.claim_pending_rewards()
+		if bool(result.get("success",false)) and not Game.save_game(): result.message=Game.last_save_result.message
+		show_pending_rewards(selling,selected_id,from_pause)
+		ui.toast(str(result.get("message","Recompensas conferidas."))),Game.pending_rewards.is_empty())
+	ui.button("Voltar à mochila",back)
+
+func inventory_eat(item: String, selling: bool = false, from_pause: bool = false) -> void:
+	if Game.eat(item):
+		sfx("harvest")
+		Game.save_game()
+	show_inventory(selling,item,from_pause)
+
+func inventory_sell(item: String, amount: int, selling: bool, from_pause: bool = false) -> void:
+	if not selling: return
+	if Game.sell(item,amount):
+		sfx("coin")
+		if Game.save_game(): ui.toast("%d × %s vendidos." % [amount,Game.item_name(item)])
+	else: ui.toast("Essa quantidade não pode ser vendida.")
+	show_inventory(true,item,from_pause)
+
+func select_inventory_tool(index: int) -> void:
+	if index<0 or index>=TOOL_IDS.size() or fishing!=null: return
+	tool = index
+	ui.close()
+
+func select_inventory_seed(item: String) -> void:
+	if not Game.select_seed(item): return
+	tool=1
+	Game.save_game()
+	ui.close()
+	ui.toast("Selecionado: "+Game.item_name(item)+". Use no solo preparado.")
+
+func show_collection(selling: bool = false, selected_id: String = "", from_pause: bool = false) -> void:
+	ui.open("Pequenas descobertas", "Cada encontro deixa uma lembrança. Coleções registram tudo que você já encontrou.",func(): show_inventory(selling,selected_id,from_pause))
+	var known:=0
+	for species in Content.SPECIES:
+		if int(Game.collection.get(species.id,0))>0: known+=1
+	ui.add_text("Caderno de campo  ·  %d / %d espécies" % [known,Content.SPECIES.size()],21,ui.GOLD)
+	for species in Content.SPECIES:
+		var amount:=int(Game.collection.get(species.id,0))
+		ui.add_text((str(species.name)+"  ·  %d encontros" % amount) if amount>0 else "Uma descoberta à sua espera",17,ui.GOLD if amount>0 else ui.MUTED)
+		var habitat: String=ValeWorld.NAMES.get(species.region,"Todo o vale")
+		var schedule: String={"any":"qualquer horário","night":"depois das 18h","day":"antes das 18h"}.get(species.time,"")
+		ui.add_text("%s • %s%s" % [habitat,schedule," • chuva" if species.weather=="rain" else ""],13,ui.MUTED)
+		if amount>0: ui.add_text(str(species.note),14)
+	ui.add_text("Relíquias encontradas: %d" % int(Game.collection.get("relic",0)),16)
+	ui.button("Voltar à mochila",func(): show_inventory(selling,selected_id,from_pause))
+
+func show_sides(npc_id: String = "", on_back: Callable = Callable()) -> void:
+	ui.open("Pedidos da comunidade", "Entregas opcionais aproximam moradores e melhoram suas habilidades.",on_back)
+	for q in Content.SIDE_QUESTS:
+		if not npc_id.is_empty() and q.npc!=npc_id: continue
+		var complete:=Game.completed_sides.has(q.id)
+		ui.add_text(("Concluído · " if complete else "• ")+str(q.title),18,ui.GOLD)
+		ui.add_text(str(q.description),14)
+		ui.button("%s %d %s • %d ouros" % ["Entregue:" if complete else "Entregar",int(q.amount),Game.item_name(q.item),int(q.reward)],func(): feedback(Game.deliver_side(q),"Pedido concluído. Obrigado por cuidar de Lunavale!"); show_sides(npc_id,on_back),complete or Game.count(q.item)<int(q.amount))
+	ui.button("Voltar" if on_back.is_valid() else "Voltar ao mundo",ui.cancel_modal)
+
+func show_npc(npc: Dictionary) -> void:
+	Game.talk(npc.id)
+	ui.open(npc.name,str(npc.role)+" • amizade %d/100" % int(Game.relations.get(npc.id,0)))
+	ui.add_portrait(npc_portrait(str(npc.id)))
+	var lines: Array=npc.get("lines",[])
+	if not Game.clovis and npc.has("lines_early"): lines=npc.lines_early
+	if Game.flag("restored") and npc.has("lines_late"): lines=npc.lines_late
+	if not lines.is_empty(): ui.add_text(str(lines[(Game.day+Game.quest_index)%lines.size()]),20)
+	if npc.id=="rony" and not Game.flag("boss4"): ui.add_text("Rony aponta para o norte de Lunavale. A Mina da Aurora fica em Pedra Clara. O primeiro guardião protege o quarto piso.",14,ui.MUTED)
+	if npc.id=="celia" and Game.flag("restored"): ui.add_text("Você não voltou menor. Só aprendeu a caber onde o carinho já estava esperando.",20,ui.GOLD)
+	if npc.id=="clovis":
+		if not Game.clovis:
+			ui.add_text("O corpo encontrado na câmara azul foi levado para a oficina. Para despertá-lo: 4 cristais, 4 ferros, 6 fibras, 1 engrenagem, peça de Lume e chip do computador.",14)
+			ui.button("Restaurar Clóvis",func(): feedback(Game.repair_clovis(),"Clóvis: Olá. Eu estava esperando por alguém que quisesse cuidar."); show_npc(npc))
+		elif Game.flag("lineage"): ui.add_text("Sua família mantinha os caminhos abertos. Nunca foi dona da rede. Ser mediador era uma escolha renovada todos os dias.",17,ui.GOLD)
+	if npc.id in ["nilo","bento","dora","flora","iara","mara"]: ui.button("Ver mercadorias e serviços",func(): show_shop(npc))
+	if npc.id!="clovis" or Game.clovis:
+		if Game.birthday(npc.id): ui.add_text("Hoje é meu aniversário. Que bom ter uma visita!",16,ui.GOLD)
+		var memory: Dictionary=Game.available_social_event(npc.id)
+		if not memory.is_empty(): ui.button("Uma conversa · "+str(memory.title),func(): show_social_scene(npc,memory))
+		ui.button("Escolher um presente" if not Game.gifted_today.has(npc.id) else "Presente de hoje já entregue",func(): show_gifts(npc),Game.gifted_today.has(npc.id))
+		ui.button("Gostos e lembranças",func(): show_people(npc.id,func(): show_npc(npc)))
+	ui.button("Pedidos deste morador",func(): show_sides(npc.id))
+	ui.button("Até logo",ui.close)
+
+func npc_portrait(id: String) -> Texture2D:
+	var neutral: Dictionary=art.motion_sample(id,"idle","down",0)
+	if not neutral.is_empty():
+		var portrait:=AtlasTexture.new()
+		portrait.atlas=art.motion_texture(str(neutral.path))
+		portrait.region=neutral.rect
+		portrait.filter_clip=true
+		return portrait
+	var catalog:=art.actor_catalog(id)
+	return art.actor_texture(id,catalog.animation_frame(id,"down",0,false))
+
+func _person(id: String) -> Dictionary:
+	for npc: Dictionary in Content.NPCS:
+		if npc.id==id: return npc
+	return {}
+
+func show_people(selected_id: String = "celia", on_back: Callable = Callable()) -> void:
+	var people: Array=[]
+	for npc: Dictionary in Content.NPCS:
+		if npc.id=="clovis" and not Game.clovis: continue
+		var profile: Dictionary=Social.profile(npc.id)
+		if profile.is_empty(): continue
+		var memories: Array=[]
+		var available: Dictionary=Game.available_social_event(npc.id)
+		for event: Dictionary in Social.events(npc.id):
+			memories.append({"id":event.id,"title":event.title,"friendship":event.friendship,"seen":Game.social_events.has(event.id),"available":available.get("id","")==event.id})
+		var today: String="Conversou hoje" if Game.talked_today.has(npc.id) else "Ainda não conversaram hoje"
+		today+=" · presente entregue" if Game.gifted_today.has(npc.id) else " · pode receber um presente"
+		people.append({"id":npc.id,"name":npc.name,"role":npc.role,"portrait":npc_portrait(npc.id),"friendship":int(Game.relations.get(npc.id,0)),"location":WorldScript.NAMES.get(npc.region,npc.region),"activity":str(NPCRoutine.schedule(npc,Game.minutes,Game.is_raining()).label),"birthday":"%d de %s%s"%[int(profile.birthday_day),Game.SEASONS[int(profile.birthday_season)]," · hoje!" if Game.birthday(npc.id) else ""],"today":today,"loved":profile.loved,"liked":profile.liked,"disliked":profile.disliked,"memories":memories})
+	var back: Callable=on_back if on_back.is_valid() else ui.close
+	social_view=SocialView.new()
+	social_view.show_directory(ui,{"people":people,"selected_id":selected_id},{"close":back,"calendar":func():
+		var origin: String=social_view.selected
+		show_social_calendar(Game.season_index(),func(): show_people(origin,back)),
+	"replay":func(id: String,event_id: String):
+		for event: Dictionary in Social.events(id):
+			if event.id==event_id and Game.social_events.has(event_id): show_social_scene(_person(id),event,true,0,func(): show_people(id,back)); return
+	})
+
+func show_social_calendar(season: int = -1, on_back: Callable = Callable()) -> void:
+	if season<0: season=Game.season_index()
+	var people: Array=[]
+	for npc: Dictionary in Content.NPCS:
+		if npc.id=="clovis" and not Game.clovis: continue
+		var profile: Dictionary=Social.profile(npc.id)
+		if int(profile.get("birthday_season",-1))==season:
+			people.append({"id":npc.id,"name":npc.name,"day":profile.birthday_day,"location":WorldScript.NAMES.get(npc.region,npc.region)})
+	var back: Callable=on_back if on_back.is_valid() else ui.close
+	social_view=SocialView.new()
+	social_view.show_calendar(ui,{"season":season,"season_name":Game.SEASONS[season],"today":posmod(Game.day-1,14)+1 if season==Game.season_index() else 0,"people":people},{"close":back,"season":func(next: int): show_social_calendar(next,back),"person":func(id: String): show_people(id,func(): show_social_calendar(season,back))})
+
+func show_gifts(npc: Dictionary) -> void:
+	var items: Array=[]
+	for item: String in Content.ITEMS:
+		if Game.count(item)<1 or item in ["old_chip","pet_token"]: continue
+		items.append({"id":item,"count":Game.count(item),"status":Game.gift_status(npc.id,item)})
+	social_view=SocialView.new()
+	social_view.show_gifts(ui,{"name":npc.name,"items":items},{"close":func(): show_npc(npc),"give":func(item: String): give_present(npc,item)})
+
+func give_present(npc: Dictionary, item: String) -> void:
+	var status: Dictionary=Game.gift_status(npc.id,item)
+	if not Game.gift(npc.id,item):
+		ui.toast(str(status.reason))
+		show_gifts(npc)
+		return
+	# The reaction has its own screen; avoid repeating it over the dialogue.
+	ui.toast_timer=0
+	ui.toast_label.hide()
+	Game.save_game()
+	sfx("quest")
+	ui.open(npc.name,"Presente entregue · amizade +%d"%int(status.points),func(): show_npc(npc))
+	ui.screen_id="social_reaction"
+	ui.add_portrait(npc_portrait(npc.id))
+	ui.add_text(str(status.reaction),20)
+	ui.button("Continuar a conversa",func(): show_npc(npc))
+
+func show_social_scene(npc: Dictionary, event: Dictionary, replay: bool = false, page: int = 0, on_back: Callable = Callable()) -> void:
+	if replay and not Game.social_events.has(event.id): return
+	if not replay and Game.available_social_event(npc.id).get("id","")!=event.id: return
+	var back: Callable=on_back if on_back.is_valid() else func(): show_npc(npc)
+	ui.open(str(event.title),("Lembrança · " if replay else "Uma conversa com ")+str(npc.name),back)
+	ui.screen_id="social_scene"
+	ui.add_portrait(npc_portrait(npc.id))
+	if page<event.lines.size():
+		ui.add_text(str(event.lines[page]),20)
+		ui.add_text("%d / %d"%[page+1,event.lines.size()],12,ui.MUTED)
+		ui.button("Continuar",func(): show_social_scene(npc,event,replay,page+1,back))
+	elif replay:
+		var choice: Dictionary=event.choices[int(Game.social_events[event.id])]
+		ui.add_text("Você: "+str(choice.label),18,ui.GOLD)
+		ui.add_text(str(choice.response),20)
+		ui.button("Voltar às lembranças",back)
+	else:
+		ui.add_text("O que você quer dizer?",20,ui.GOLD)
+		for index: int in range(event.choices.size()):
+			var choice: Dictionary=event.choices[index]
+			ui.button(str(choice.label),func():
+				if not Game.complete_social_event(npc.id,event.id,index): back.call(); return
+				Game.save_game()
+				ui.open(str(event.title),"Uma lembrança compartilhada",back)
+				ui.screen_id="social_scene_response"
+				ui.add_portrait(npc_portrait(npc.id))
+				ui.add_text(str(choice.response),20)
+				ui.button("Guardar esta lembrança",back)
+			)
+
+func show_shop(npc: Dictionary) -> void:
+	ui.open("Comércio · "+str(npc.name),"Saldo: %d ouros" % Game.money)
+	var offers: Array=[ ["seed",4,48],["herb",2,36],["stew",1,98] ]
+	if npc.id=="nilo": offers.append(["milk",1,42])
+	if npc.id in ["nilo","flora"]:
+		for crop_id: String in Crops.ids():
+			if crop_id=="turnip": continue
+			var crop: Dictionary=Crops.definition(crop_id)
+			offers.append([crop.seed_item,1,crop.seed_buy_price])
+	if npc.id in ["bento","mara"]: offers=[["copper",1,18],["iron",1,28],["wood",4,16],["stone",4,16]]
+	if npc.id=="iara": offers=[["fish",1,80],["herb",2,36]]
+	for offer in offers:
+		offer[2]=maxi(int(offer[2]),ceili(float(Content.ITEMS.get(offer[0],{}).get("price",0))*float(offer[1])*1.5))
+		var purchase := ui.button("%d × %s — %d ouros" % [offer[1],Game.item_name(offer[0]),offer[2]],func(): feedback(Game.buy(offer[0],offer[1],offer[2]),"Compra guardada na mochila."); show_shop(npc),Game.money<int(offer[2]))
+		purchase.icon = ui.item_metadata(offer[0]).get("icon",null)
+		purchase.add_theme_constant_override("icon_max_width",32)
+		purchase.icon_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	if npc.id=="bento":
+		var cost_text: Array=["5 cobres + 4 madeiras + 100 ouros","6 ferros + 6 madeiras + 200 ouros","8 cristais + 2 engrenagens + 300 ouros","Melhoria máxima alcançada"]
+		ui.add_text("Bento melhora espada, picareta e proteção em conjunto. "+cost_text[Game.equipment],15,ui.MUTED)
+		ui.button("Melhorar equipamentos",func(): feedback(Game.upgrade(),"Equipamentos aprimorados."); show_shop(npc),Game.equipment>=3)
+		ui.button("Criar engrenagem • 3 ferros + 2 madeiras",func(): feedback(Game.craft("gear"),"Engrenagem pronta."); show_shop(npc))
+	ui.button("Vender produtos",func(): show_inventory(true))
+	ui.button("Até logo",ui.close)
+
+func feedback(success: bool, message: String) -> void:
+	ui.toast(message if success else "Ainda faltam recursos ou um passo da história. Consulte o diário.")
+	if success: sfx("coin"); Game.save_game()
+
+func save_manually() -> void:
+	# Game emits the exact failure notice. Do not overwrite it with a success or
+	# a missing-materials message, and do not write the same save twice.
+	if Game.save_game():
+		sfx("coin")
+		ui.toast("Jornada salva.")
+
+func show_house() -> void:
+	ui.open("Planos para a casa", "Sua casa • nível %d • espaço para um novo começo" % Game.house_level)
+	ui.add_text("A primeira reforma amplia a sala. A segunda abre um escritório ao norte. Cada melhoria acrescenta 15 de energia máxima.",15)
+	ui.button("Separar sementes • 1 nabo → 3 sementes",func(): feedback(Game.craft("seed"),"Três novas possibilidades de crescer."); show_house())
+	ui.button("Reformar casa • 150 ouros + 10 madeiras + 6 pedras",func():
+		feedback(Game.upgrade_house(),"Sua casa está mais acolhedora. Energia máxima aumentou.")
+		set_region(world.region,hero,false)
+		show_house(),Game.house_level>=2)
+	ui.button("Calendário dos cultivos",show_seeds)
+	ui.button("Salvar jornada",save_manually)
+	ui.button("Voltar ao cômodo",ui.close)
+
+func enter_house(id: String) -> void:
+	if id=="marsh_house" and not Game.pet:
+		show_pet()
+		return
+	var house: Dictionary=ValeWorld.Interiors.build(id,Game.house_level)
+	ui.close()
+	set_region(id,house.spawn)
+	sfx("action")
+
+func show_bed() -> void:
+	ui.open("Uma noite de descanso","Durma para recuperar as forças e cuidar de um novo dia.")
+	ui.add_text("Os cultivos regados avançam durante a noite, enquanto estiverem na estação adequada. Plantas fora de estação aguardam sem morrer.",15)
+	ui.button("Descansar até amanhã",func():
+		ui.close()
+		Game.sleep_day()
+		set_region(world.region,hero)
+		sfx("quest"))
+	ui.button("Ainda não",ui.close)
+
+func show_seeds() -> void:
+	ui.open("Sementes e estações",Game.season_name()+" · selecione uma semente da sua mochila.")
+	ui.add_text("Crescimento exige dias regados. A chuva também conta. Fora da estação, a planta fica em dormência; uma colheita madura pode ser recolhida a qualquer momento.",14,ui.MUTED)
+	for crop_id: String in Crops.ids():
+		var crop: Dictionary=Crops.definition(crop_id)
+		var seasons: Array[String]=[]
+		for season: int in crop.seasons: seasons.append(Game.SEASONS[season])
+		ui.add_text("%s · %s\n%d dias%s"%[crop.name,", ".join(seasons),int(crop.growth_days)," · rebrote em %d dias"%int(crop.regrow_days) if int(crop.regrow_days)>0 else ""],15,ui.GOLD)
+		var id: String=crop.seed_item
+		var select := ui.button("Selecionar %s · ×%d"%[Game.item_name(id),Game.count(id)],func(): select_inventory_seed(id),Game.count(id)<1)
+		select.icon=ui.item_metadata(id).get("icon",null)
+	ui.button("Voltar",ui.close)
+
+func show_kitchen(selected_id: String = "stew") -> void:
+	var recipes: Array[Dictionary]=[]
+	for id: String in Recipes.ids():
+		var recipe: Dictionary=Recipes.definition(id).duplicate(true)
+		var food: Dictionary=Recipes.food(recipe.output_item)
+		if food.is_empty(): continue
+		var ingredients: Array[Dictionary]=[]
+		var available: int=mini(99,Game.craftable_batches(id))
+		for item: String in recipe.ingredients:
+			var amount: int=recipe.ingredients[item]
+			ingredients.append({"id":item,"name":Game.item_name(item),"amount":amount,"owned":Game.count(item)})
+		recipe.ingredients=ingredients
+		recipe.available=available
+		recipe.description=Content.ITEMS[recipe.output_item].description
+		recipe.effect="Vida +%d · Energia +%d · Saciedade +%d%s"%[food.health,food.energy,food.hunger,"\nVigor por %d s"%int(food.buff_seconds) if int(food.get("buff_seconds",0))>0 else ""]
+		recipes.append(recipe)
+	household_view=HouseholdView.new()
+	household_view.show_kitchen(ui,{"recipes":recipes,"selected_id":selected_id},{"craft":func(id: String,amount: int):
+		feedback(Game.craft(id,amount),"Refeição preparada e guardada na mochila.")
+		show_kitchen(id),"close":ui.close})
+
+func show_storage(selected_id: String = "", deposit: bool = true) -> void:
+	var house: String=world.region
+	if house not in ["farm_house","marsh_house"]: return
+	var bag: Array[Dictionary]=[]
+	var stored: Array[Dictionary]=[]
+	for id: String in Game.inventory:
+		if Game.count(id)>0: bag.append({"id":id,"quantity":Game.count(id)})
+	for id: String in Game.storage[house]:
+		if int(Game.storage[house][id])>0: stored.append({"id":id,"quantity":Game.storage[house][id]})
+	household_view=HouseholdView.new()
+	household_view.show_storage(ui,{"house_name":ValeWorld.NAMES[house],"inventory":bag,"stored":stored,"selected_id":selected_id,"deposit":deposit},{"transfer":func(id: String,amount: int,from_bag: bool):
+		feedback(Game.transfer_storage(house,id,amount,from_bag),"Itens guardados." if from_bag else "Itens retirados.")
+		show_storage(id,from_bag),"close":ui.close})
+
+func show_computer() -> void:
+	ui.open("O computador antigo", "Antes de mudar o mundo, você queria entender uma pequena máquina.")
+	ui.add_text("O gabinete está riscado. Uma etiqueta com sua letra de criança diz: NÃO DESLIGAR, ESTOU CRIANDO. A lembrança faz você sorrir pela primeira vez em muito tempo.")
+	if Game.flag("boss8") and not Game.clovis and Game.count("old_chip")==0:
+		ui.button("Reaproveitar o circuito para Clóvis",func():
+			var result: Dictionary=Game.take_computer_chip_result()
+			if bool(result.success):
+				if not Game.save_game(): result.message=Game.last_save_result.message
+				ui.close()
+			ui.toast(str(result.message)))
+	else: ui.add_text("Algumas peças ainda funcionam. Talvez um dia ajudem outra criação a encontrar propósito.",14,ui.MUTED)
+	ui.button("Guardar a lembrança",ui.close)
+
+func show_chicken() -> void:
+	ui.open("O pequeno galinheiro", "Alimente sua galinha com uma semente; pela manhã ela deixa dois ovos.")
+	if not Game.animal:
+		ui.button("Acolher uma galinha • 90 ouros",func():
+			var result: Dictionary=Game.buy_chicken_result()
+			if bool(result.success):
+				world.configure("farm")
+				if not Game.save_game(): result.message=Game.last_save_result.message
+			show_chicken()
+			ui.toast(str(result.message)),Game.money<90)
+	else:
+		ui.button("Alimentar • 1 semente",func():
+			var result: Dictionary=Game.feed_chicken_result()
+			if bool(result.success) and not Game.save_game(): result.message=Game.last_save_result.message
+			show_chicken()
+			ui.toast(str(result.message)),Game.animal_fed or Game.count("seed")<1)
+	ui.button("Voltar",ui.close)
+
+func show_pet() -> void:
+	ui.open("Casa das Marés", "No batente, um pequeno companheiro espera. Seu nome é Lume.")
+	if not Game.pet:
+		ui.add_text("Ema pediu ajuda. Repare o abrigo com 6 madeiras e ofereça 1 peixe. Investigue primeiro o guardião do piso 4.")
+		ui.button("Reparar o abrigo e acolher Lume",func(): feedback(Game.adopt_pet(),"Lume encontrou uma peça antiga sob o assoalho. Agora vocês têm outra casa."); world.configure(world.region); show_pet())
+	else:
+		ui.add_text("Lume traz ervas depois do descanso e, às vezes, uma relíquia. A casa agora é uma base segura no brejo.")
+		ui.button("Entrar na Casa das Marés",func(): enter_house("marsh_house"))
+	ui.button("Continuar explorando",ui.close)
+
+func show_shrine(kind: String) -> void:
+	var names: Dictionary={"leaves":"Folhas","water":"Águas","echoes":"Ecos"}
+	ui.open("Santuário das "+str(names[kind]), "Raízes, água e memória se reconhecem.")
+	ui.add_text({"leaves":"Cultive vida: 3 nabos + 2 flores.","water":"Devolva cuidado ao lago: 2 peixes.","echoes":"Repare o que escuta a montanha: 1 engrenagem + 2 cristais."}[kind])
+	if not Game.clovis: ui.add_text("Clóvis precisa despertar para interpretar este mecanismo.",16,ui.GOLD)
+	ui.button("Escutar a memória do santuário",func(): shrine_puzzle(kind,0),not Game.clovis or Game.flag("shrine_"+kind))
+	ui.button("Voltar",ui.close)
+
+func shrine_puzzle(kind: String, step: int) -> void:
+	var sequences: Dictionary={"leaves":["Semente","Raiz","Folha"],"water":["Nascente","Corrente","Retorno"],"echoes":["Escutar","Aguardar","Responder"]}
+	var clues: Dictionary={"leaves":"Primeiro a promessa sob a terra. Depois o caminho para a água. Por fim, a luz.","water":"De onde vem. Por onde passa. Para onde deve poder voltar.","echoes":"Uma conversa começa antes da sua voz. Há espaço entre ouvir e falar."}
+	ui.open("Clóvis · A ordem do cuidado", "Conexão %d de 3" % (step+1))
+	ui.add_text(str(clues[kind]),21)
+	ui.add_text("Toque os três símbolos na ordem que a memória sugere. Errar não consome seus materiais.",14,ui.MUTED)
+	var sequence: Array=sequences[kind]
+	for index in [2,0,1]:
+		ui.button(sequence[index],func():
+			if index!=step:
+				ui.toast("Clóvis: Vamos escutar mais uma vez, sem pressa."); shrine_puzzle(kind,0)
+			elif step<2: shrine_puzzle(kind,step+1)
+			else: feedback(Game.shrine(kind),"Uma lembrança da terra voltou a respirar."); ui.close())
+	ui.button("Deixar para depois",ui.close)
+
+func show_mine_entry(endless: bool) -> void:
+	ui.open("Abismo das Memórias" if endless else "Mina da Aurora", "Leve comida. A energia regenera; a coragem também precisa de descanso.")
+	if endless:
+		ui.add_text("Uma descida procedural sem último piso. Novos mapas, minérios e guardiões a cada dia. Retorne pelo elevador de qualquer andar.")
+		ui.button("Começar expedição",func(): set_region("mine",Vector2.ZERO,true,1,true); ui.close(),not Game.flag("home"))
+		if not Game.flag("home"): ui.add_text("Conclua o reencontro final com Célia para abrir este caminho.")
+	else:
+		if not Game.flag("talk_rony"): ui.add_text("O caminho está selado. Rony, no Brejo Manso, conhece a entrada.")
+		ui.button("Entrar no piso 1",func(): set_region("mine",Vector2.ZERO); ui.close(),not Game.flag("talk_rony"))
+		for floor_number in [4,8,12]:
+			ui.button("Elevador → piso %d" % floor_number,func(): set_region("mine",Vector2.ZERO,true,floor_number); ui.close(),int(Game.flags.get("deepest",0))<floor_number)
+	ui.button("Voltar à vila",ui.close)
+
+func descend() -> void:
+	var reason:=descend_block_reason()
+	if not reason.is_empty():
+		ui.toast(reason)
+		return
+	set_region("mine",Vector2.ZERO,true,world.floor_index+1,world.endless)
+
+func show_core() -> void:
+	ui.open("O Núcleo Azul", "A Raiz-Mãe não é sua inimiga. Ela precisa de quem escute.")
+	var guarded:=false
+	for e in enemies:
+		if e.kind=="guardian": guarded=true
+	ui.add_text("Rony abaixa a lança. Clóvis estende a mão. Você poderia tentar controlar tudo de novo. Em vez disso, escolhe manter os caminhos abertos.")
+	ui.button("Estabilizar · escolher cuidar",func():
+		Game.set_flag("restored"); Game.save_game(); sfx("quest")
+		ui.open("A terra respira", "O equilíbrio não é uma ordem. É uma relação.")
+		ui.add_text("A luz azul deixa de pulsar como um alarme. Pela primeira vez, parece uma manhã. A voz de Clóvis é quase um sussurro: ‘Não precisamos ser indispensáveis. Podemos estar presentes.’")
+		ui.add_text("Volte a Lunavale, converse com Célia e conclua as últimas páginas do diário.")
+		ui.button("Voltar para casa",func(): set_region("farm",Vector2(800,700)); ui.close()),guarded or not Game.flag("community") or Game.flag("restored"))
+	if guarded: ui.add_text("O guardião corrompido ainda protege a conexão.",14,ui.GOLD)
+	ui.button("Continuar",ui.close)
+
+func start_fishing() -> void:
+	if fishing != null or not started or ui.modal or dash_visual_timer>0 or sword_active or tool_action_timer>0 or net_timer>0 or attack_timer>0: return
+	var target := fishing_target()
+	if not target.is_finite():
+		begin_free_tool_action(5)
+		ui.toast("Aproxime-se da margem ou do píer para lançar a linha.")
+		return
+	var frame_bounds := fishing_scene_bounds(target,hero.direction_to(target))
+	var frame_area := PixelCameraScript.play_rect(ui.safe_ui_rect(),true)
+	if frame_bounds.size.x>frame_area.size.x or frame_bounds.size.y>frame_area.size.y:
+		begin_free_tool_action(5)
+		ui.toast("Escolha um trecho mais próximo da margem para lançar.")
+		return
+	var pool := eligible_species(true)
+	if pool.is_empty():
+		begin_free_tool_action(5)
+		return
+	var status: Dictionary=Game.fishing_status()
+	if not bool(status.success):
+		begin_free_tool_action(5)
+		ui.toast(str(status.message))
+		return
+	if not Game.spend_energy(3): return
+	action_equipment_tier = Game.equipment
+	cancel_tool_action()
+	tool = 5
+	facing = (target-hero).normalized()
+	fishing_session_id="d%d:r%s"%[Game.day,str(Game.rng.state)]
+	fishing_species = pool[Game.rng.randi_range(0,pool.size()-1)]
+	bobber = target
+	var session := FishingScript.new()
+	fishing = session
+	# A session must not own a closure that strongly captures itself.
+	var session_ref: WeakRef = weakref(session)
+	session.finished.connect(func(success: bool, reason: String):
+		var completed := session_ref.get_ref() as ValeFishingSession
+		if completed != null: finish_fishing(completed,success,reason))
+	session.state_changed.connect(func(state: String):
+		if state == "bite": sfx("action"))
+	session.start(Game.rng.randi(),Game.level("fishing"),int(fishing_species.rarity))
+	ui.set_fishing_focus(true)
+	update_camera(0.0,true)
+	# Interacting with the shore marker casts without holding the tool button.
+	if not Input.is_action_pressed("use_tool") and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
+		session.set_reel_pressed(false)
+	sfx("action")
+
+func fishing_target() -> Vector2:
+	# Rendering, movement and fishing share the actual shoreline. A rectangular
+	# approximation could cast onto a bank after an art/layout change.
+	if world.region not in ["lake","marsh"] or not world.walkable(hero): return Vector2.INF
+	for distance: float in [96.0,120.0,144.0,160.0]:
+		for turn: int in [0,1,-1,2,-2,3,-3,4,-4,5,-5,6,-6,7,-7,8]:
+			var target := hero+facing.rotated(float(turn)*PI/8.0)*distance
+			var clear := true
+			for offset: Vector2 in [Vector2.ZERO,Vector2(8,0),Vector2(-8,0),Vector2(0,8),Vector2(0,-8)]:
+				if not world.water_at(target+offset): clear=false
+			for deck: Rect2 in world.decks:
+				if deck.grow(8).has_point(target): clear=false
+			if not clear: continue
+			for obstacle: Rect2 in world.obstacles:
+				if Geometry2D.segment_intersects_segment(hero,target,obstacle.position,obstacle.end) != null or Geometry2D.segment_intersects_segment(hero,target,Vector2(obstacle.position.x,obstacle.end.y),Vector2(obstacle.end.x,obstacle.position.y)) != null:
+					clear=false
+			if clear: return target
+	return Vector2.INF
+
+func finish_fishing(session: ValeFishingSession, success: bool, reason: String) -> void:
+	if fishing != session: return
+	fishing = null
+	attack_timer = 0.35
+	if success:
+		var result: Dictionary=Game.fishing_result(str(fishing_species.id),fishing_session_id)
+		if bool(result.success):
+			float_text(bobber,str(fishing_species.name),Color("f5dfa0"))
+			ui.toast(str(fishing_species.name)+("! Peixes guardados nas recompensas da mochila." if bool(result.get("pending",false)) else "! Dois peixes na mochila; espécie registrada."))
+			sfx("fish")
+		else: ui.toast(str(result.message))
+	elif reason == "early": ui.toast("Cedo demais! Espere a boia afundar por completo.")
+	elif reason == "late": ui.toast("O peixe escapou. Recolha assim que a boia afundar.")
+	else: ui.toast("Linha recolhida.")
+	fishing_species = {}
+	fishing_session_id=""
+
+func cancel_fishing() -> void:
+	if fishing != null: fishing.cancel()
+
+func swing_net() -> bool:
+	if not started or ui.modal or fishing != null or dash_visual_timer>0 or tool_action_timer>0 or net_timer>0 or attack_timer>0: return false
+	if Game.energy<3:
+		ui.toast("Sem energia. Aguarde um pouco.")
+		return false
+	net_timer = Actions.duration("net")
+	action_equipment_tier = Game.equipment
+	net_pending = true
+	net_facing = facing.normalized()
+	net_region = world.region
+	attack_timer = Actions.lock_duration("net")
+	sfx("action")
+	return true
+
+func resolve_net_contact() -> bool:
+	# The active sweep, rather than its windup, chooses the living target.
+	# Consume the pending event before this callback; pause and map cancellation
+	# use the same lifecycle as the other committed actions.
+	if not started or ui.modal or fishing!=null or world.region!=net_region: return false
+	var closest: Dictionary = {}
+	var best := 68.0
+	for bug in world.bugs:
+		if Game.removed.has(bug.id): continue
+		var position := bug_position(bug)
+		var offset := position-hero
+		var distance := offset.length()
+		if distance>=best or (distance>12 and net_facing.dot(offset.normalized())<0.5): continue
+		if not world.has_line_of_sight(hero,position): continue
+		closest = bug
+		best = distance
+	if closest.is_empty(): return false
+	var species := bug_species(closest)
+	var result: Dictionary=Game.catch_insect_result(str(closest.id),str(species.id))
+	if not bool(result.success):
+		ui.toast(str(result.message))
+		return false
+	float_text(bug_position(closest),str(species.name),Color("e3d3fa"))
+	ui.toast(str(species.name)+" registrado no caderno de campo.")
+	sfx("fish")
+	return true
+
+func eligible_species(fish_only: bool) -> Array:
+	var result:=[]
+	var night:=Game.minutes>=1080 or Game.minutes<360
+	for species in Content.SPECIES:
+		if (species.category=="fish")!=fish_only: continue
+		if species.region!="any" and species.region!=world.region: continue
+		if (species.time=="night" and not night) or (species.time=="day" and night): continue
+		if species.weather=="rain" and not Game.is_raining(): continue
+		for i in range(4-int(species.rarity)): result.append(species)
+	return result
+
+func bug_species(bug: Dictionary) -> Dictionary:
+	var pool:=eligible_species(false)
+	if pool.is_empty(): return {"id":"bug_common","name":"Borboleta do vale","category":"butterfly"}
+	return pool[posmod(str(bug.id).hash(),pool.size())]
+
+func show_map(on_back: Callable = Callable()) -> void:
+	ui.open("Caminhos de Lunavale", "Caminhe até a borda das estradas para mudar de mapa. Viagem rápida abaixo.",on_back)
+	ui.add_text("Mina da Aurora · nordeste de Pedra Clara, ao norte de Lunavale. Procure a caverna com trilhos e lanternas; entre caminhando. Se estiver fechada, Rony explica o caminho no Brejo Manso, a leste do Bosque.",15,ui.GOLD)
+	ui.add_text("                       PEDRA CLARA\n                                 ↑\nFAZENDA  ↔  LUNAVALE  ↔  LAGO SERENO\n                                 ↓\nVERDELUME  ↔  BOSQUE  ↔  BREJO MANSO",16,ui.GOLD)
+	for region in ["farm","town","stone","lake","forest","grove","marsh"]:
+		ui.button(str(ValeWorld.NAMES[region])+("  ·  descoberto" if Game.flag("visited_"+region) else "  ·  a descobrir"),func(): set_region(region,Vector2(800,800)); ui.close(),not Game.flag("visited_"+region))
+	ui.button("Voltar",ui.cancel_modal)
+
+func show_pause() -> void:
+	cancel_fishing()
+	var quest: Dictionary = Game.current_quest()
+	ui.show_pause_screen({"location":ValeWorld.NAMES.get(world.region,"Mina da Aurora"),"day_label":"%s · dia %d · %s" % [Game.season_name(),Game.day,Game.time_text()],"money":Game.money,"quest_title":quest.title,"quest_objective":quest.get("objective","")},{
+		"resume":ui.close,"inventory":func(): show_inventory(false,"",true),
+		"journal":func(): show_journal(show_pause),
+		"map":func(): show_map(show_pause),
+		"save":save_manually,"settings":func(): show_options(false),"title":save_and_title})
+
+func save_and_title() -> void:
+	if not Game.save_game():
+		ui.toast("Não foi possível salvar. Sua jornada continua aberta.")
+		return
+	started = false
+	show_title()
+
+func preferences_path() -> String:
+	return "user://preferences.cfg" if Game.save_override.is_empty() else Game.save_override.get_base_dir()+"/preferences.cfg"
+
+func show_options(from_title: bool = false) -> void:
+	ui.show_settings_screen(preferences.values.duplicate(),{
+		"music":func(value: float): change_preference("music",value),
+		"sfx":func(value: float): change_preference("sfx",value),
+		"fullscreen":func(value: bool): change_preference("fullscreen",value),
+		"touch_controls":func(value: String): change_preference("touch_controls",value),
+		"back":show_title if from_title else show_pause})
+
+func change_preference(key: String, value: Variant) -> void:
+	if not preferences.set_value(key,value): return
+	music_volume = float(preferences.values.music)
+	effects_volume = float(preferences.values.sfx)
+	if key=="touch_controls" and is_instance_valid(touch_controls):
+		touch_controls.configure({"mode":str(value)})
+		touch_controls.set_gameplay_active(started and not ui.modal)
+		ui.set_touch_hints(uses_touch_ui())
+	if_music_volume()
+	if key=="fullscreen" and Game.save_override.is_empty() and DisplayServer.get_name()!="headless":
+		DisplayServer.window_set_mode(fullscreen_mode() if bool(value) else DisplayServer.WINDOW_MODE_WINDOWED)
+	if not preferences.save_to(preferences_path()): ui.toast("Não foi possível guardar esta preferência.")
+
+func fullscreen_mode() -> int:
+	# Windows borderless fullscreen can reserve one physical pixel, dropping
+	# integer scale from2x to1x. Exclusive fullscreen uses the actual dimensions.
+	return DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN if OS.get_name()=="Windows" else DisplayServer.WINDOW_MODE_FULLSCREEN
+
+func if_music_volume() -> void:
+	if music:
+		music.set_channel_volumes(music_volume,effects_volume)
+		music.set_volume(1.0)
+
+func show_help(from_title: bool) -> void:
+	ui.open("Primeiros passos", "Teclado e mouse / controle",show_title if from_title else show_pause)
+	ui.add_text("Mover: WASD ou setas / analógico\nInteragir: E ou botão direito / A\nUsar ferramenta: Espaço ou clique / X\nTrocar: 1–7, Tab ou roda / RB\nSementes e estações: C / escolha pela mochila\nCorrer: segure Shift / segure L3\nEsquivar: Ctrl / B\nComer ensopado: Q / LB\nMochila: I / Y   Diário: J / Select\nMapa: M   Pausa: Esc / Start",16)
+	ui.add_text("No toque: deslize o analógico e use os botões Usar, Interagir e Esquiva. Segure Correr para aumentar o passo. Escolha ferramentas na barra; Mochila, Diário e Pausa ficam no alto. Na pesca, solte Usar depois do lançamento e toque novamente quando a boia afundar. Os controles de toque podem ser exibidos em Opções.",14,ui.MUTED)
+	ui.add_text("Na fazenda, prepare os canteiros com a enxada, escolha sementes na mochila ou em C, plante e regue. Nabos crescem após dois descansos regados; outros cultivos têm estações e prazos próprios. A chuva também rega. Não há prazo para missões.")
+	ui.add_text("Entre nas casas caminhando até a porta. Use a cama para dormir, o fogão para cozinhar e o baú para guardar itens. Cada casa tem seu próprio baú; os objetos importantes para a história ficam na mochila.")
+	ui.add_text("Use o diário para concluir cada capítulo. Melhore equipamento com Bento, leve ensopados à mina e desvie das áreas marcadas antes do golpe do guardião. Escadas e elevadores sempre têm uma rota livre.")
+	ui.add_text("Mapas: siga a estrada até a borda, sem apertar E. Pesca: lance junto à margem ou ao píer, solte o botão e recolha quando a boia afundar. Rede: aponte para o inseto e use de perto; a captura é direta.")
+	ui.button("Voltar",show_title if from_title else show_pause)
+
+func bug_position(bug: Dictionary) -> Vector2:
+	return Vector2(bug.pos)+Vector2(sin(elapsed*0.8+float(bug.phase))*20,cos(elapsed+float(bug.phase))*9)
+
+func draw_sprite(key: String, at: Vector2, size: Vector2, tint: Color = Color.WHITE) -> void:
+	var texture: Texture2D=art.get_texture(key)
+	if texture: draw_texture_rect(texture,Rect2(at-Vector2(size.x/2,size.y),size),false,tint)
+
+func draw_visual_prop(object: Dictionary) -> void:
+	var entry: Dictionary=object.native_visual
+	var texture := art.motion_texture(str(entry.path))
+	if texture==null: return
+	var pivot := Vector2(entry.pivot_native[0],entry.pivot_native[1])*VisualSpace.WORLD_SCALE
+	var size := Vector2(entry.native_canvas[0],entry.native_canvas[1])*VisualSpace.WORLD_SCALE
+	draw_texture_rect(texture,Rect2((Vector2(object.pos)-pivot).round(),size.round()),false,Color(1,1,1,float(object.get("occlusion_alpha",1.0))))
+
+func draw_mineral(resource: Dictionary) -> void:
+	var data:=ResourceGeometry.render_profile(str(resource.kind))
+	if data.is_empty(): return
+	var texture:=art.motion_texture(str(data.source))
+	if texture==null: return
+	var tint:=Color.WHITE
+	if not data.native:
+		# Explicit provisional profile only. Native material variants own their
+		# palette/veins and are never recoloured by an unrelated world tint.
+		tint={"stone":Color.WHITE,"copper":Color("daa173"),"iron":Color("b1cbce"),"crystal":Color("6ddbf2")}[str(resource.kind)]
+	draw_texture_rect(texture,Rect2((Vector2(resource.pos)-Vector2(data.draw_pivot)).round(),Vector2(data.draw_size).round()),false,tint)
+
+func actor_direction(direction: Vector2) -> String:
+	if direction.length_squared()<0.001: return "down"
+	return ["right","down_right","down","down_left","left","up_left","up","up_right"][posmod(roundi(direction.angle()/(PI/4.0)),8)]
+
+func draw_semantic_action(id: String, at: Vector2, direction: Vector2, family: String, phase: float, height: float = 47.0, tint: Color = Color.WHITE, tier: int = 0, allow_pending: bool = false) -> bool:
+	var pose:=semantic_action_pose(id,at,direction,family,phase,height,tier,allow_pending)
+	if pose.is_empty(): return false
+	return SemanticRendererScript.draw(self,pose.sample,pose.equipment,at,height,tint,Callable(art,"motion_texture"))
+
+func semantic_action_pose(id: String, at: Vector2, direction: Vector2, family: String, phase: float, height: float = 47.0, tier: int = 0, allow_pending: bool = false) -> Dictionary:
+	var sample:=SemanticMotionScript.sample(id,family,actor_direction(direction),phase)
+	if sample.is_empty() or (sample.get("review_status","")!="approved" and not allow_pending): return {}
+	var equipment:=SemanticMotionScript.equipment(family,tier,str(sample.tool.view_id))
+	if not str(sample.rigid_trajectory).is_empty():
+		if height!=47.0: return {}
+		var bound:=MiningPoseScript.bind(sample,equipment,active_mining_stroke,phase,at)
+		if not bound.valid: return {}
+		sample=bound.sample
+	return {"sample":sample,"equipment":equipment}
+
+func semantic_mining_layers(motion: Dictionary) -> Dictionary:
+	# World ordering uses only the committed target's plane. It never changes a
+	# pose, grip, rotation or reach to make the art fit that target.
+	if motion.get("equipment_kind","")!="pickaxe" or not active_mining_contact.get("allowed",false): return {}
+	var target: Dictionary={}
+	for resource: Dictionary in world.resources:
+		if str(resource.id)==str(active_mining_contact.get("resource_id","")):
+			target=resource; break
+	if target.is_empty() or Game.removed.has(target.id): return {}
+	if Vector2(target.pos)!=Vector2(active_mining_contact.resource_position): return {}
+	var target_y:=ResourceGeometry.sort_position(target).y
+	if target_y<=hero.y: return {}
+	var direction_index: int=SemanticRendererScript.DIRECTIONS.find(str(motion.direction))
+	if direction_index<0: return {}
+	var authored:=semantic_action_pose("hero",hero,WorkIntentScript.DIRECTIONS[direction_index],"pickaxe",float(motion.phase),47,int(motion.equipment_tier),semantic_motion_preview)
+	if authored.is_empty(): return {}
+	var pose:=SemanticRendererScript.prepare(authored.sample,authored.equipment,hero,47)
+	if not pose.valid: return {}
+	var commands:=SemanticRendererScript.resolve_commands(pose.commands,Callable(art,"motion_texture"))
+	if commands.is_empty(): return {}
+	var partition:=SemanticRendererScript.world_partition(commands,hero.y,target_y)
+	return partition if partition.split else {}
+
+func draw_character(id: String, at: Vector2, direction: Vector2, state: String, phase: float, height: float = 47.0, tint: Color = Color.WHITE, equipment_kind: String = "", tier: int = 0, action_target: Vector2 = Vector2.INF) -> void:
+	var look := actor_direction(direction)
+	if not equipment_kind.is_empty():
+		var semantic:=SemanticMotionScript.sample(id,equipment_kind,look,phase)
+		if SemanticMotionScript.is_selected(id,equipment_kind,look,semantic_motion_preview):
+			if not draw_semantic_action(id,at,direction,equipment_kind,phase,height,tint,tier,semantic_motion_preview):
+				var key: String=str(semantic.get("dataset_id",id+":"+equipment_kind+":"+look))+":"+str(tier)+":"+str(semantic.get("frame",-1))
+				if not semantic_render_errors.has(key):
+					semantic_render_errors[key]=true
+					push_error("Semantic pose unavailable/invalid: "+key)
+				draw_rect(Rect2(at-Vector2(9,height),Vector2(18,height)),Color("d24d95"),false,1)
+			return # selected datasets never silently recover the legacy tool rig
+	var sample := art.motion_sample(id,state,look,phase)
+	var grip := EquipmentVisuals.grip_pose(direction,phase,equipment_kind)
+	grip.hand *= height/47.0
+	if sample.get("hand_authored",false) and sample.get("state","")==state:
+		grip.hand = (Vector2(sample.hand)-Vector2(sample.pivot)+Vector2(sample.get("registration_offset",Vector2.ZERO)))*height/float(sample.scale_height)
+		grip.angle = float(sample.get("hand_angle",grip.angle))
+		grip.behind = bool(sample.get("equipment_behind",grip.behind))
+	if equipment_kind=="watering":
+		grip.angle = sin(clampf(phase,0,1)*PI)*0.55*(1 if direction.x>=0 else -1)
+		grip.mirror = direction.x<0
+		grip.pour_phase = phase
+		grip.pour_target = action_target if action_target.is_finite() else at+direction.normalized()*25*height/47.0
+	elif equipment_kind in ["hoe","pickaxe"]:
+		# Reuse the arm clip, aim the replaceable tool head at the ground contact.
+		var ground_contact := action_target-at if action_target.is_finite() else (direction.normalized()*25+Vector2(0,-3))*height/47.0
+		var ground_angle := (ground_contact-Vector2(grip.hand)).angle()+PI/2.0
+		var contact_weight := smoothstep(0.30,0.49,phase)*(1.0-smoothstep(0.58,0.85,phase))
+		grip.angle = lerp_angle(float(grip.angle),ground_angle,contact_weight)
+		var item := art.equipment.item(equipment_kind,tier)
+		if not item.is_empty():
+			var reach := (float(item.grip[1])-float(item.rect[3])*0.1)*float(item.draw_height)/float(item.rect[3])*height/47.0
+			# A shaft angled away from the camera foreshortens. Its screen length
+			# must reach the target without detaching the grip from the hand.
+			grip.projected_length = lerpf(1.0,clampf(ground_contact.distance_to(Vector2(grip.hand))/maxf(1,reach),0.25,1.0),contact_weight)
+	if not equipment_kind.is_empty() and grip.behind: draw_equipment(at,grip,equipment_kind,tier,tint,height/47.0)
+	if not sample.is_empty():
+		var scale_factor := height/float(sample.scale_height)
+		var rect: Rect2 = sample.rect
+		var size := rect.size*scale_factor
+		var pivot := Vector2(sample.pivot)*scale_factor
+		var texture := art.motion_texture(str(sample.path))
+		var offset := Vector2(sample.get("registration_offset",Vector2.ZERO))*scale_factor
+		draw_texture_rect_region(texture,Rect2((at-pivot+offset).round(),size.round()),rect,tint)
+	else:
+		# Original residents remain available until their directed clips are authored.
+		# Equipment always remains a separate layer, even in this compatibility path.
+		var catalog := art.actor_catalog(id)
+		if catalog != null and not catalog.visual(id).is_empty():
+			var cardinal := look
+			if "_" in cardinal: cardinal = "up" if direction.y<0 else "down"
+			var data: Dictionary = catalog.visual(id)
+			var indices: Array = catalog.frame_indices(id,cardinal)
+			var index: int = indices[mini(int(phase*indices.size()),indices.size()-1)] if state=="walk" else catalog.idle_index(id,cardinal)
+			var size: Vector2 = catalog.draw_size(id,index,height)
+			var anchor := Vector2(size.x/2,size.y)
+			if data.has("pivots"):
+				var source: Array = data.pivots[index]
+				anchor = Vector2(source[0],source[1])*height/float(data.source_height)
+			draw_texture_rect(art.actor_texture(id,index),Rect2((at-anchor).round(),size.round()),false,tint)
+	if not equipment_kind.is_empty() and not grip.behind: draw_equipment(at,grip,equipment_kind,tier,tint,height/47.0)
+
+func draw_equipment(at: Vector2, grip: Dictionary, kind: String, tier: int, tint: Color, body_scale: float = 1.0) -> void:
+	var data := art.equipment.item(kind,tier)
+	var texture := art.equipment.texture(kind,tier)
+	if data.is_empty() or texture==null: return
+	var source_grip: Array = data.grip
+	var scale_factor := float(data.draw_height)/float(data.rect[3])*body_scale
+	var offset := Vector2(source_grip[0],source_grip[1])*scale_factor
+	var size := Vector2(data.rect[2],data.rect[3])*scale_factor
+	var mirror := -1.0 if grip.get("mirror",false) else 1.0
+	draw_set_transform((at+Vector2(grip.hand)).round(),float(grip.angle),Vector2(mirror,float(grip.get("projected_length",1.0))))
+	draw_texture_rect(texture,Rect2(-offset,size),false,tint)
+	draw_set_transform(Vector2.ZERO)
+	if kind=="watering" and float(grip.get("pour_phase",0))>0.2 and float(grip.get("pour_phase",0))<0.75:
+		var spout := (Vector2(size.x*0.92,size.y*0.30)-offset)*Vector2(mirror,1)
+		var origin := at+Vector2(grip.hand)+spout.rotated(float(grip.angle))
+		var destination: Vector2 = grip.get("pour_target",origin+Vector2(0,15*body_scale))
+		for drop in range(3):
+			var flow := fposmod(float(grip.pour_phase)*4.0+drop/3.0,1.0)
+			var drop_at := origin.lerp(destination,flow)+Vector2(0,-sin(flow*PI)*3*body_scale)
+			draw_rect(Rect2(drop_at.round(),Vector2(1,2)*body_scale),Color("81d5e3"))
+
+func draw_actor(id: String, at: Vector2, direction: Vector2, time: float, moving: bool, height: float, tint: Color = Color.WHITE) -> void:
+	var catalog := art.actor_catalog(id)
+	if catalog == null or catalog.visual(id).is_empty():
+		draw_sprite(id,at,Vector2(height*0.8,height),tint)
+		return
+	# Enemy catalog still uses four authored directions. Do not feed diagonal
+	# names into its default-down fallback after the player gains eight facings.
+	var cardinal := "left" if direction.x<0 else "right"
+	if absf(direction.y)>=absf(direction.x): cardinal="up" if direction.y<0 else "down"
+	var frame: int = catalog.animation_frame(id,cardinal,time,moving)
+	var size: Vector2 = catalog.draw_size(id,frame,height)
+	var texture := art.actor_texture(id,frame)
+	var pivot := Vector2(size.x/2,size.y)
+	var data: Dictionary = catalog.visual(id)
+	if data.has("pivots"):
+		var anchor: Array = data.pivots[frame]
+		pivot = Vector2(anchor[0],anchor[1])*height/float(data.source_height)
+	if texture: draw_texture_rect(texture,Rect2((at-pivot).round(),size.round()),false,tint)
+
+func held_hand_pose(at: Vector2, motion: Dictionary) -> Dictionary:
+	var pose := art.motion_sample("hero",str(motion.state),str(motion.direction),float(motion.phase))
+	if pose.get("hand_authored",false):
+		return {"position":at+(Vector2(pose.hand)-Vector2(pose.pivot)+Vector2(pose.registration_offset))*47.0/float(pose.scale_height),"behind":bool(pose.equipment_behind)}
+	var direction: Vector2=motion.get("vector",facing)
+	return {"position":at+Vector2(direction.x*9,-24+direction.y*3),"behind":direction.y<0}
+
+func draw_fishing() -> void:
+	var empty_cast: bool=tool_action=="hero_rod" and tool_action_timer>0
+	if fishing == null and not empty_cast: return
+	var motion:=motion_snapshot()
+	var direction: Vector2=motion.vector
+	var hand: Vector2 = held_hand_pose(hero,motion).position
+	var tip := hand+Vector2(direction.x*28,-35+direction.y*10)
+	draw_line(hand,tip,Color("5c402e"),3)
+	draw_line(hand+Vector2(0,-1),tip+Vector2(0,-1),Color("d8b17e"),1)
+	if empty_cast:
+		var reach:=sin(float(motion.phase)*PI)*22
+		draw_line(tip,tip+direction*reach+Vector2(0,reach*0.3),Color("deebde"),1)
+		return
+	var float_pos := bobber
+	if fishing.state == "casting":
+		var phase := float(fishing.snapshot().phase_progress)
+		float_pos = tip.lerp(bobber,phase)+Vector2(0,-sin(phase*PI)*52)
+	var line := PackedVector2Array()
+	for i in range(17):
+		var t := i/16.0
+		line.append(tip.lerp(float_pos,t)+Vector2(0,sin(t*PI)*10))
+	draw_polyline(line,Color(0.87,0.94,0.87,0.85),1)
+	if fishing.state != "casting":
+		for i in range(2):
+			var phase := fposmod(elapsed*1.2+i*0.5,1.0)
+			draw_set_transform(float_pos,0,Vector2(1,0.4))
+			draw_arc(Vector2.ZERO,4+phase*18,0,TAU,24,Color(0.7,0.93,1,(1-phase)*(0.25+fishing.ripple_strength*0.5)),1)
+			draw_set_transform(Vector2.ZERO)
+	if fishing.bobber_depth<0.9:
+		var p := float_pos+Vector2(0,fishing.bobber_depth*9)
+		draw_line(p-Vector2(0,10),p,Color("fff2ca"),3)
+		draw_circle(p-Vector2(0,3),3,Color("ee7567"))
+	else:
+		draw_string(ThemeDB.fallback_font,float_pos+Vector2(-42,-22),"AFUNDOU!",HORIZONTAL_ALIGNMENT_CENTER,90,16,Color("fff4bd"))
+
+func draw_net(at: Vector2) -> void:
+	if net_timer<=0: return
+	var progress := 1.0-net_timer/0.32
+	var angle := net_facing.angle()-0.7+progress*1.4
+	var end := at+Vector2.from_angle(angle)*51+Vector2(0,-9)
+	var hand: Vector2 = held_hand_pose(at,motion_snapshot()).position
+	draw_line(hand,end,Color("98764e"),3)
+	draw_set_transform(end,angle,Vector2(1,0.72))
+	draw_circle(Vector2.ZERO,15,Color(0.82,0.95,0.91,0.16))
+	draw_arc(Vector2.ZERO,15,0,TAU,24,Color("e5dcc3"),2)
+	for x in [-8,0,8]:
+		draw_line(Vector2(x,-11),Vector2(x,11),Color(0.82,0.93,0.88,0.6),1)
+		draw_line(Vector2(-11,x),Vector2(11,x),Color(0.82,0.93,0.88,0.6),1)
+	draw_set_transform(Vector2.ZERO)
+
+func _draw() -> void:
+	if art==null or world==null: return
+	var font:=ThemeDB.fallback_font
+	if world.region=="farm":
+		for key in Game.plots:
+			var xy: PackedStringArray=str(key).split(",")
+			var p:=Vector2(int(xy[0])*32,int(xy[1])*32)
+			var plot: Dictionary=Game.plots[key]
+			draw_rect(Rect2(p,Vector2(30,30)),Color("584b3a") if plot.watered else Color("7a5438"))
+			for j in range(3): draw_line(p+Vector2(3,6+j*8),p+Vector2(27,6+j*8),Color("342c2a"),1)
+		if started and not ui.modal and (active_work_intent.get("family","") in ["hoe","seed","watering"] or (active_work_intent.is_empty() and tool in [0,1,2])):
+			var aimed: Vector2i=active_work_intent.get("cell",farm_target_cell())
+			if is_farm_cell(aimed):
+				var selected: int={"hoe":0,"seed":1,"watering":2}.get(str(active_work_intent.get("family","")),tool)
+				var request: Dictionary=ToolRules.farm_request(Game,aimed,selected,false,str(pending_tool_action.get("seed_id","")))
+				draw_rect(Rect2(Vector2(aimed)*32+Vector2.ONE,Vector2(29,29)),Color("b9d990") if request.allowed else Color("ae976e"),false,1)
+				var point: Vector2=active_work_intent.get("work_point",WorkIntentScript.preview(hero,facing).get("work_point",hero))
+				draw_circle(point.round(),2,Color("e7ce9d"))
+	for marker in world.interactions:
+		var p: Vector2=marker.pos
+		var shrine: bool=str(marker.id).begins_with("shrine") or marker.id=="core"
+		if shrine:
+			draw_circle(p,25,Color(0.27,0.8,0.85,0.10))
+			draw_arc(p,22,0,TAU,24,Color("85dadd"),2)
+			draw_colored_polygon(PackedVector2Array([p+Vector2(0,-32),p+Vector2(10,-15),p+Vector2(0,0),p+Vector2(-10,-15)]),Color("92e4ef"))
+		elif marker.id in ["descend","ascend"]:
+			draw_rect(Rect2(p-Vector2(13,15),Vector2(26,26)),Color("274957"))
+			for i in range(4): draw_line(p+Vector2(-10,-10+i*6),p+Vector2(10,-10+i*6),Color("e6ca85"),2)
+		elif p.distance_to(hero)<86:
+			draw_circle(p+Vector2(0,-10),5,Color("ebcb84"))
+	for route in world.exits:
+		var p: Vector2=route.pos
+		draw_rect(Rect2(p-Vector2(3,24),Vector2(6,25)),Color("665640"))
+		draw_style_box(sign_box(),Rect2(p-Vector2(64,45),Vector2(128,25)))
+		draw_string(font,p+Vector2(-60,-27),route.label,HORIZONTAL_ALIGNMENT_CENTER,120,12,Color("f3dfb4"))
+		if route.target=="stone": DungeonLandmarks.draw_sign(self,p+Vector2(0,30),"Mina da Aurora ↑")
+	if world.region=="stone":
+		DungeonLandmarks.draw_sign(self,Vector2(846,640),"Mina da Aurora ↗")
+		DungeonLandmarks.draw_sign(self,Vector2(1164,338),"Mina · siga os trilhos ↑")
+	for resource in world.resources:
+		if Game.removed.has(resource.id): continue
+		if ResourceGeometry.supports(str(resource.kind)): continue
+		var p: Vector2=resource.pos
+		if resource.kind=="wood":
+			draw_line(p-Vector2(12,6),p+Vector2(10,0),Color("54392b"),8)
+			draw_line(p-Vector2(12,8),p+Vector2(10,-2),Color("ae8351"),3)
+		elif resource.kind=="chest":
+			draw_rect(Rect2(p-Vector2(12,20),Vector2(24,20)),Color("b57f45"))
+			draw_rect(Rect2(p-Vector2(3,20),Vector2(6,20)),Color("e0bc73"))
+		else:
+			draw_sprite("shrub",p,Vector2(31,32),Color("ecc79f") if resource.kind=="flower" else Color.WHITE)
+	var ordered: Array=world.props.duplicate()
+	for resource: Dictionary in world.resources:
+		if Game.removed.has(resource.id) or not ResourceGeometry.supports(str(resource.kind)): continue
+		ordered.append({"mineral":resource,"pos":resource.pos,"sort_y":ResourceGeometry.sort_position(resource).y})
+	if world.region=="farm":
+		for key: String in Game.plots:
+			var plot: Dictionary=Game.plots[key]
+			if not bool(plot.get("planted",false)): continue
+			var xy := key.split(",")
+			ordered.append({"crop":plot,"cell":Vector2i(int(xy[0]),int(xy[1])),"pos":Vector2(int(xy[0])*32+16,int(xy[1])*32+25)})
+	for npc in available_npcs(): ordered.append({"npc":npc,"pos":npc_position(npc)})
+	for enemy in enemies: ordered.append({"enemy":enemy,"pos":enemy.pos})
+	var hero_motion:=motion_snapshot()
+	var hero_tint:=Color(1,0.65,0.6) if damage_flash_timer>0 and int(elapsed*15)%2==0 else Color.WHITE
+	var mining_layers:=semantic_mining_layers(hero_motion)
+	ordered.append({"hero":true,"pos":hero})
+	if not mining_layers.is_empty():
+		ordered.append({"semantic_foreground":mining_layers.foreground,"pos":hero,"sort_y":mining_layers.sort_y,"sort_phase":1})
+	if Game.pet and world.region!="mine": ordered.append({"pet":true,"pos":world.move_actor(hero,Vector2(-32,18)) if not world.interior_data.is_empty() else hero+Vector2(-32,18)})
+	for index: int in ordered.size(): ordered[index]["stable_index"]=index
+	ordered.sort_custom(func(a,b):
+		var ay:=float(a.get("sort_y",a.pos.y)); var by:=float(b.get("sort_y",b.pos.y))
+		if ay!=by: return ay<by
+		var ap:=int(a.get("sort_phase",0)); var bp:=int(b.get("sort_phase",0))
+		return ap<bp if ap!=bp else int(a.stable_index)<int(b.stable_index))
+	for object in ordered:
+		var p: Vector2=object.pos
+		if object.has("semantic_foreground"):
+			SemanticRendererScript.draw_commands(self,object.semantic_foreground,hero_tint)
+		elif object.has("native_visual"):
+			draw_visual_prop(object)
+		elif object.has("mineral"):
+			draw_mineral(object.mineral)
+		elif object.has("crop"):
+			var status: Dictionary=Game.plot_status(object.cell)
+			var stage: String="mature" if status.ready else "regrowing" if status.regrowing else "sprout" if int(object.crop.age)==0 else "growing"
+			var visual: Dictionary=FarmVisuals.stage(status.crop_id,stage)
+			if not visual.is_empty():
+				draw_texture_rect(visual.texture,Rect2(p-Vector2(visual.pivot),Vector2(visual.size)),false,Color("b3b8aa") if status.dormant else Color.WHITE)
+		elif object.get("asset","")=="dungeon_entry":
+			DungeonLandmarks.draw_entry(self,p,bool(object.endless),Game.flag("home" if object.endless else "talk_rony"))
+		elif object.has("asset") and not world.interior_data.is_empty():
+			world.interior_renderer.draw_prop(self,object,art)
+		elif object.has("furnishing"):
+			world.draw_furnishing(self,object.furnishing,p)
+		elif object.has("asset"):
+			var object_tint: Color = object.get("tint",Color.WHITE)
+			object_tint.a *= float(object.get("occlusion_alpha",1.0))
+			draw_sprite(object.asset,p,object.size,object_tint)
+		elif object.has("hero"):
+			draw_set_transform(p,0,Vector2(1,0.35)); draw_circle(Vector2.ZERO,13,Color(0.06,0.13,0.13,0.35)); draw_set_transform(Vector2.ZERO)
+			var tint:=hero_tint
+			for trail in dash_trails:
+				draw_character("hero",trail.pos,trail.direction,"dash",float(trail.phase),47,Color(0.55,0.83,0.9,float(trail.life)*2))
+			var motion := hero_motion
+			var held_behind: bool = bool(held_hand_pose(p,motion).behind) if net_timer>0 or fishing!=null or motion.equipment_kind=="rod" else false
+			if held_behind:
+				draw_net(p)
+				draw_fishing()
+			if not mining_layers.is_empty():
+				SemanticRendererScript.draw_commands(self,mining_layers.behind,tint)
+			else:
+				draw_character("hero",p,motion.vector,str(motion.state),float(motion.phase),47,tint,str(motion.equipment_kind),int(motion.equipment_tier),tool_action_target)
+			if not held_behind:
+				draw_net(p)
+				draw_fishing()
+			if sword_active and attack_timer<0.23 and attack_timer>0.08:
+				var center:=sword_facing.angle()
+				var sweep:=1.0-attack_timer/0.34
+				draw_arc(p,48,center-0.9+sweep,center+0.2+sweep,16,Color(0.97,0.9,0.65,attack_timer*2),3)
+		elif object.has("npc"):
+			var npc: Dictionary=object.npc
+			var state: Dictionary = npc_states.get(npc.id,{"facing":Vector2.DOWN,"time":0.0,"moving":false})
+			var npc_phase := fposmod(float(state.time),1.0) if state.moving else fposmod(float(state.get("idle_time",0.0))/2.5,1.0)
+			draw_character(str(npc.id),p,state.facing,"walk" if state.moving else "idle",npc_phase,52 if npc.id in ["rony","clovis"] else 48)
+			if p.distance_to(hero)<150:
+				draw_string(font,p+Vector2(-60,-59),npc.name,HORIZONTAL_ALIGNMENT_CENTER,120,13,Color("fff1c9"))
+		elif object.has("enemy"):
+			var enemy: Dictionary=object.enemy
+			var boss: bool=enemy.kind=="guardian"
+			if float(enemy.windup)>0:
+				draw_circle(p,90 if boss else 38,Color(0.9,0.32,0.25,0.15))
+				draw_arc(p,90 if boss else 38,0,TAU,32,Color("ef9679"),2)
+			var frame: String="crystal_crab" if enemy.kind=="machine" else str(enemy.kind)
+			var animation_time: float=elapsed+posmod(str(enemy.id).hash(),13) if enemy.kind=="bat" else float(enemy.get("anim_time",0.0))
+			draw_actor(frame,p,p.direction_to(hero),animation_time,bool(enemy.get("moving",false)),72 if boss else 36,Color("ffb5a1") if enemy.hurt>0 else Color.WHITE)
+			draw_rect(Rect2(p-Vector2(18,81 if boss else 45),Vector2(36,4)),Color("223d3e"))
+			draw_rect(Rect2(p-Vector2(18,81 if boss else 45),Vector2(36*maxf(0,float(enemy.hp)/float(enemy.max_hp)),4)),Color("e39c81"))
+		elif object.has("pet"):
+			draw_sprite("lume",p,Vector2(19,31))
+	if started and not ui.modal and (active_work_intent.get("family","")=="pickaxe" or (active_work_intent.is_empty() and tool==3)):
+		var candidate:=mining_preview(active_work_intent)
+		if not candidate.is_empty():
+			if candidate.intersection.size()>=3: draw_colored_polygon(candidate.intersection,Color(0.95,0.79,0.42,0.35))
+			else: draw_circle(candidate.impact_point,1,Color(0.95,0.79,0.42,0.6))
+			draw_arc(Vector2(candidate.head_center).round(),3,0,TAU,12,Color("e7ce9d"),1)
+	for bug in world.bugs:
+		if Game.removed.has(bug.id): continue
+		var p:=bug_position(bug)
+		var firefly: bool=bug_species(bug).category=="firefly"
+		var color:=Color("e9e895") if firefly else Color("d3b1e2")
+		if firefly: draw_circle(p,10,Color(0.8,0.9,0.3,0.12))
+		var wings := 2.0+absf(sin(elapsed*18+float(bug.phase)))*4
+		draw_rect(Rect2(p-Vector2(wings,2),Vector2(wings-1,4)),color)
+		draw_rect(Rect2(p+Vector2(1,-3),Vector2(wings-1,4)),color)
+		draw_line(p-Vector2(0,2),p+Vector2(0,3),Color("545642"),1)
+	if world.region=="mine":
+		for i in range(14):
+			var p:=hero+Vector2(sin(elapsed*0.1+i*7)*350,cos(elapsed*0.15+i*3)*240)
+			draw_circle(p,1.5,Color(0.5,0.9,1,0.3))
+	elif Game.is_raining():
+		for i in range(90):
+			var p:=hero+Vector2(posmod(i*127,1050)-525,fposmod(elapsed*210+i*39,640)-320)
+			draw_line(p,p+Vector2(-4,13),Color(0.7,0.85,0.9,0.32),1)
+	for mark: Dictionary in contact_marks:
+		var point: Vector2=mark.position
+		var color:=Color("85d2dc") if mark.kind=="water" else Color("dfc189")
+		color.a=clampf(float(mark.life)/0.18,0,1)
+		for side in [-1,1]:
+			draw_line((point+Vector2(side*2,-2)).round(),(point+Vector2(side*4,-4)).round(),color,1)
+	for p in particles:
+		var text_size: Vector2=font.get_string_size(str(p.text),HORIZONTAL_ALIGNMENT_LEFT,-1,14)
+		draw_string(font,Vector2(p.pos)-Vector2(text_size.x*0.5,0),p.text,HORIZONTAL_ALIGNMENT_LEFT,-1,14,p.color)
+
+func sign_box() -> StyleBoxFlat:
+	var b:=StyleBoxFlat.new()
+	b.bg_color=Color("314d3d")
+	b.border_color=Color("c5b47e")
+	b.set_border_width_all(1)
+	return b
+
+func run_smoke() -> void:
+	# Dedicated render smoke path; never loads or writes a player's save.
+	started=true
+	ui.close()
+	ui.hud.show()
+	await get_tree().process_frame
+	await get_tree().process_frame
+	var dir:="res://test-results"
+	DirAccess.make_dir_recursive_absolute(dir)
+	get_viewport().get_texture().get_image().save_png(dir+"/farm.png")
+	set_region("town",Vector2(800,600),false)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	get_viewport().get_texture().get_image().save_png(dir+"/town.png")
+	show_journal()
+	await get_tree().process_frame
+	await get_tree().process_frame
+	get_viewport().get_texture().get_image().save_png(dir+"/journal.png")
+	ui.close()
+	set_region("mine",Vector2.ZERO,false,4)
+	await get_tree().process_frame
+	await get_tree().process_frame
+	get_viewport().get_texture().get_image().save_png(dir+"/mine.png")
+	print("RENDER_SMOKE_OK")
+	get_tree().quit()
+

@@ -1,0 +1,11 @@
+# Retângulos no Main — dados válidos, costas ainda retidas
+
+**Resultado parcial:** aceito geometria/material/interação finita dos dois retângulos com baseline6f953; **retenho a qualidade do conjunto e a publicação** pelas vistas de costas reabertas.2×1 e1×2 têm10 posições, dois ciclos cada. Li as20 pranchas completas (300 células únicas) e20 painéis K2/K3 a4×. A auditoria própria passou8.195 checks/0 em cada forma, incluindo1.760 originais/pré-encoder,240 pares, fontes, relógio, custos e alvos/reservas inteiros.
+
+As massas leem como pedras irregulares baixas no chão, com reservas64×32 e32×64. Não identifiquei novo defeito de minério/escala/apoio nestas amostras. Nos17 casos com lâmina visível o contato de K2/K3 é legível, inclusiveNW: um diagnóstico de pixels originais, restrito à ferramenta starter e paletas disjuntas, encontrou adjacência de1pixel em68 amostras dos dois ciclos. Ele confirma a leitura manual, sem substituir arte/aresta/faísca ou certificar lâmina oculta. Os13 casos não traseiros tiveram aceite visual limitado, sem defeito novo de cuff/pega/cauda/retorno.
+
+Os sete casos N/NE/NW não recebem aceite final de animação. N repete ferramenta desligada em K2–4 e a alteração visual de roupa no K3; NE repete o painel claro/dourado no baixo das costas;NW chega à pedra, mas seu contato corrigido não prova atuação/recuperação plenamente fluida. A referência e o diagnóstico `qa_back_mining_diagnosis01` continuam valendo: oclusão pode ser legítima, porém não serve como justificativa automática para uma ação ilegível.
+
+São40 efeitos artísticos, não as oito consultas puras de marcador. As depleções lógicas da mina, HP2→1→0 por células opostas, vizinho intacto, recompensa única e gesto vazio posterior são separadas dos ciclos artísticosHP20. Não alego PNG de morte ou trilha detalhada de cada célula caminhável. O2×1 usa o retry02 válido; os testes rejeitados808/629 permanecem arquivados. O1×2 tem sua própria captura válida.
+
+As fontes/minérios e dados de contato podem avançar documentalmente, mas não fecham a família de mineração, outros tiers/taxas visuais, gerador/save, desempenho, publicação ouE1. Não houve motor, arte ou fonte alterados pelaQA. O JSON irmão traz decisões por caso, hashes e todos os limites.

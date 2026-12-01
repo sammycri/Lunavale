@@ -1,0 +1,1 @@
+Pré-coleta CPU inválida: read_text sem encoding tentou cp1252 sobre launcher UTF-8 e lançou UnicodeDecodeError (byte0x81). Nenhum Godot/smoke foi aberto nem baseline coletado. Ajuste apenas leitura explícita UTF-8 no helper; fonte do launcher não mudou.

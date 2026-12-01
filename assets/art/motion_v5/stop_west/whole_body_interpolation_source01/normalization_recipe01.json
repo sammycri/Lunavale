@@ -1,0 +1,60 @@
+{
+  "job": {
+    "canvas": [
+      64,
+      64
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "west-registered",
+        "offset": [
+          0,
+          1
+        ]
+      }
+    ],
+    "source_bookends_exact": true,
+    "body_palette_exact": true,
+    "require_clear_border": true,
+    "body_prefix": "Body",
+    "overview_scale": 6
+  },
+  "scene": {
+    "version": 1,
+    "template": "layered-drawing-v1",
+    "palette": {},
+    "layers": [
+      {
+        "id": "body",
+        "name": "Body - literal registration conversion"
+      }
+    ],
+    "views": {
+      "west-registered": {
+        "selections": {
+          "whole": {}
+        },
+        "nodes": {
+          "body": {
+            "layer": "body",
+            "at": [
+              0,
+              1
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "whole",
+                "method": "nearest"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

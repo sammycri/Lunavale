@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "status": "SUBMITTED_RECOVER_SAME_JOB_NO_RETRY",
+  "authorization": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/coordination_NE_lowered_job01.json",
+    "sha256": "d7387be033850e89c11c69f6f33e75422d9f056eb5078aa028847978319d35e6"
+  },
+  "QA": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_plan01_review.json",
+    "sha256": "dc9c78a8d94f3851a5357fa89e3f4be69271f01a0c7b58aee63ca0669b8945ee"
+  },
+  "request": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/request_proposed01.json",
+    "sha256": "2ca4269195ebda546e7524578cea55fabf18bc2b0c240f269cadc7612f024d4b"
+  },
+  "plan_freeze": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/freeze01.json",
+    "sha256": "eec582d5641657c0c5347575d69d9ee483c41e297b532475e9a38a3f3db200ed"
+  },
+  "maximum_generation_calls": 1,
+  "maximum_included_generations": 2,
+  "maximum_USD": 0,
+  "expected_outputs": 3,
+  "retry_allowed": false,
+  "paid_fallback_allowed": false,
+  "generation_calls_submitted": 1,
+  "balance_before_observed": {
+    "generations_remaining": 800,
+    "generations_used": 1200,
+    "credits_USD": 0,
+    "raw_receipt": {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_before01.json",
+      "sha256": "df681c5b297e0187581fae34af0ad369bdea9a197437708362b58755b8893037"
+    }
+  },
+  "output_policy": {
+    "0": "CONTROL_NOT_INTEGRATED",
+    "1": "CANDIDATE_K2_REQUIRES_REAL_BODY_QA",
+    "2": "CANDIDATE_K3_REQUIRES_REAL_BODY_QA",
+    "no_silent_promotion_or_duplicate_raster": true
+  },
+  "not_authorized": [
+    "atlas",
+    "rig",
+    "new_middle_descriptors",
+    "profile",
+    "engine",
+    "publication"
+  ],
+  "job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+  "asset_id": "00783273-10d0-5f0d-ba70-1742175552fe",
+  "cost_declared_by_receipt": {
+    "included_generations": 2,
+    "frames": 3,
+    "canvas": [
+      64,
+      64
+    ],
+    "USD": 0
+  },
+  "submission_receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_submit01.json",
+    "sha256": "d7319cc410394ca0d0e6791554f8908ad39d5504af21363970781b8f34b282d0"
+  },
+  "authorized_snapshot": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_authorized01.json",
+    "sha256": "8fba22b4ea3c0c258fb8249cc9cf7cd5f4b290e1951d0318d11a84be5e639e7a"
+  }
+}

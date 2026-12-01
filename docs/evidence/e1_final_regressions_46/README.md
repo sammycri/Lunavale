@@ -1,0 +1,13 @@
+# Regressão integral de E1: 46 suítes
+
+Rodada de 20/10/2026, 22:23–22:30 (America/Sao_Paulo), Godot 4.7.2. **As 46 suítes terminaram com êxito**, com 45 rodapés `PASS:` e o rodapé positivo próprio das 5.267 verificações de regras de ferramentas. O console contém os 46 cabeçalhos e a conclusão do runner. Não foram encontrados `SCRIPT ERROR:`, `ERROR:`, `FAIL:` ou `WARNING:` no consolidado nem nos logs individuais.
+
+Esta rodada acrescenta à execução anterior de 43 suítes o leitor de texturas importadas, a ordenação semântica no Main e as transições autorais de locomoção. Inclui movimento com 958 verificações, transições com 157, integração com 646, campanha 18/18 com 1.046 ações, mineração dos 12 pisos e acesso por eventos normais. As fixtures e limites específicos continuam nos respectivos testes; por exemplo, campanha programada não é descoberta humana e a ordenação semântica sintética não é arte de picareta aprovada.
+
+`capture_run.py` copiou 154 fontes de scripts/cenas/configuração/runner antes da execução. `sources_before.json` e `sources_after.json` coincidem integralmente. `source_snapshot/` preserva esses bytes; `result.json` identifica horários, código de saída, resultado, logs e hash do console. A estabilidade se aplica exatamente a esses 154 arquivos, sem alegar um baseline global de todos os PNGs e dados do projeto. As evidências gráficas possuem seus próprios hashes antes/depois.
+
+O runner importa o projeto e falha se houver erro de importação; sua saída de importação bem-sucedida não é impressa integralmente. Não se infere ausência de avisos nessa saída não preservada. A ausência de erros/avisos declarada acima corresponde aos consoles efetivamente arquivados.
+
+Após a rodada, somente o launcher de revisão `tests/playtest_animation.gd` recebeu ajuste adicional: verificações automáticas agora usam um subdiretório único e não reencontram o progresso da sessão humana. A versão final desse launcher passou separadamente em headless e no backend gráfico Windows, com título/prólogo, eventos de teclado, restauração dos catálogos, hashes de manifestos e liberação da cena/áudio. Seus bytes e resultados estão em `../e1_animation_session/`. Não se atribui esse ajuste posterior ao snapshot anterior e não se repete toda a campanha para verificar essa montagem isolada.
+
+Não houve exportação, teste em dispositivo móvel ou aprovação visual por esta rodada. E1 continua aberta pelos cartões de animação/pipeline e descoberta humana. A revisão independente dos novos ciclos permanece pendente; este relatório é uma consolidação técnica feita pela coordenação, sem atribuir parecer aos agentes indisponíveis.

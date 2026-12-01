@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "scope": "Four isolated static keys selected by phase index only. No animation/continuity/physical contact/trajectory/profile is declared. rigid_trajectory empty uses existing static API without MiningPose.bind.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "pickaxe_E_body_keyposes02_A_B_C1_D2_static_review",
+              "review_status": "static_keyposes_coordination_accepted_pending_Main_holds",
+              "rigid_trajectory": "",
+              "contact_phase": 0.5,
+              "contact_frame": 2,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                45.70212765957447
+              ],
+              "canonical_contact_note": "Required reference metadata only. Each key keeps its own static working edge; canonical error is not a collision or reach claim.",
+              "frames": [
+                {
+                  "start_phase": 0.0,
+                  "static_key": "A",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/idle_reference.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      29,
+                      46
+                    ],
+                    "secondary_hand": [
+                      29,
+                      46
+                    ],
+                    "secondary_active": false
+                  },
+                  "secondary_inactive_note": "S=P is an inert schema placeholder, not location/art/certification of a second palm. B is one-handed only.",
+                  "tool": {
+                    "view_id": "carry_whole",
+                    "visible": true,
+                    "origin": [
+                      29,
+                      46
+                    ],
+                    "rotation": -1.1344640137963142,
+                    "depth": -10
+                  }
+                },
+                {
+                  "start_phase": 0.25,
+                  "static_key": "B",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/source_frames/00.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      41,
+                      23
+                    ],
+                    "secondary_hand": [
+                      41,
+                      23
+                    ],
+                    "secondary_active": false
+                  },
+                  "secondary_inactive_note": "S=P is an inert schema placeholder, not location/art/certification of a second palm. B is one-handed only.",
+                  "tool": {
+                    "view_id": "windup_whole",
+                    "visible": true,
+                    "origin": [
+                      41,
+                      23
+                    ],
+                    "rotation": -0.3490658503988659,
+                    "depth": -10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "static_key": "C1",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/C1/body_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -1
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/C1/arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/C1/hands_front.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      30,
+                      37
+                    ],
+                    "secondary_hand": [
+                      37.72740661031255,
+                      34.929447639179834
+                    ],
+                    "secondary_active": true
+                  },
+                  "secondary_inactive_note": null,
+                  "tool": {
+                    "view_id": "low_split",
+                    "visible": true,
+                    "origin": [
+                      30,
+                      37
+                    ],
+                    "rotation": 1.3089969389957472,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.75,
+                  "static_key": "D2",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/D2/body_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -1
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/D2/arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/D2/hands_front.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      36.982749586879414,
+                      41.99570743404176
+                    ],
+                    "secondary_hand": [
+                      44.710156197191964,
+                      39.925155073221596
+                    ],
+                    "secondary_active": true
+                  },
+                  "secondary_inactive_note": null,
+                  "tool": {
+                    "view_id": "low_split",
+                    "visible": true,
+                    "origin": [
+                      36.982749586879414,
+                      41.99570743404176
+                    ],
+                    "rotation": 1.3089969389957472,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "carry_whole": {
+          "id": "pickaxe_starter",
+          "dataset_id": "pickaxe_E_body_keyposes02_A_B_C1_D2_static_review",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56
+        },
+        "windup_whole": {
+          "id": "pickaxe_starter",
+          "dataset_id": "pickaxe_E_body_keyposes02_A_B_C1_D2_static_review",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56
+        },
+        "low_split": {
+          "id": "pickaxe_starter",
+          "dataset_id": "pickaxe_E_body_keyposes02_A_B_C1_D2_static_review",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  }
+}

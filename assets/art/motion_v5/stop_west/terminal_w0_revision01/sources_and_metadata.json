@@ -1,0 +1,122 @@
+{
+  "scope": "CPU-only terminal of three keys. No W4/prefix/candidate run_stop.",
+  "resolved_metadata_source": "assets/art/motion_v5/stop_west/diagnostic01/resolved.json",
+  "resolved_metadata_sha256": "3d84e7e2dbb6bc9114a8a1bf7c49e122097e4b5965d2e92eb48e8468dd49df1c",
+  "keys": [
+    {
+      "key": "W0",
+      "source": "assets/art/motion_v3/hero/walk/left/00.png",
+      "source_sha256": "eb110ff7f3d6d0840431f346a0151c8b86b79611bfc185e017121462b081bc76",
+      "local_literal": "W0_literal.png",
+      "local_sha256": "eb110ff7f3d6d0840431f346a0151c8b86b79611bfc185e017121462b081bc76",
+      "duration_ms": 45,
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32.0,
+        60.0
+      ],
+      "registration_offset": [
+        0,
+        1.0
+      ],
+      "scale_height": 56,
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "metadata_note": "Revision inherits only the exact W0 canvas/pivot/registration. It is not selected from or installed into a runtime catalog."
+    },
+    {
+      "key": "revision",
+      "source": "assets/art/motion_v5/stop_west/bridge_w0_revision01/revision_original.png",
+      "source_sha256": "5206fd130bcafbe85ec8db789d26783689ebcd10a24fc1a3af928ce41a6f057a",
+      "local_literal": "revision_literal.png",
+      "local_sha256": "5206fd130bcafbe85ec8db789d26783689ebcd10a24fc1a3af928ce41a6f057a",
+      "duration_ms": 45,
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32.0,
+        60.0
+      ],
+      "registration_offset": [
+        0,
+        1.0
+      ],
+      "scale_height": 56,
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "metadata_note": "Revision inherits only the exact W0 canvas/pivot/registration. It is not selected from or installed into a runtime catalog."
+    },
+    {
+      "key": "idle",
+      "source": "assets/art/motion_v3/hero/idle/left/00.png",
+      "source_sha256": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e",
+      "local_literal": "idle_literal.png",
+      "local_sha256": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e",
+      "duration_ms": 75,
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32.0,
+        60.0
+      ],
+      "registration_offset": [
+        0,
+        0.0
+      ],
+      "scale_height": 56,
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "metadata_note": "Revision inherits only the exact W0 canvas/pivot/registration. It is not selected from or installed into a runtime catalog."
+    }
+  ],
+  "duration_ms": 165,
+  "boundaries_ms": [
+    0,
+    45,
+    90,
+    165
+  ],
+  "interpolation": "None; exact step selection; no per-frame offset",
+  "native_calibration": {
+    "feet": [
+      48,
+      100
+    ],
+    "cell": [
+      96,
+      112
+    ],
+    "scale": 1
+  },
+  "CPU47_calibration": {
+    "feet": [
+      48.25,
+      100.25
+    ],
+    "cell": [
+      96,
+      112
+    ],
+    "scale": 0.8392857142857143
+  },
+  "sampling": "Inverse pixel-centre nearest sample using native=(output+.5-feet)/scale+pivot-registration. Native integer calibration preserves literal pixel arrays. CPU47 is a labelled software reference, not Godot/Main raster certification."
+}

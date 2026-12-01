@@ -1,0 +1,460 @@
+{
+  "scope": "PROPOSAL ONLY. No body PNG/job, no newtimeline/clip/profile/solver/runtime/GPU. New source actualpalms+anatomy mustbejudged beforeanydensebatch.",
+  "idle_source": "assets/art/motion_v3/hero/idle/up/00.png",
+  "idle_sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    2
+  ],
+  "joints18_reference_native": {
+    "head_center": [
+      31,
+      15
+    ],
+    "neck": [
+      32,
+      27
+    ],
+    "thorax": [
+      32,
+      33
+    ],
+    "pelvis": [
+      31,
+      44
+    ],
+    "shoulder_L": [
+      24,
+      31
+    ],
+    "shoulder_R": [
+      40,
+      31
+    ],
+    "elbow_L": [
+      20,
+      36.5
+    ],
+    "elbow_R": [
+      44,
+      36
+    ],
+    "wrist_L": [
+      18,
+      42
+    ],
+    "wrist_R": [
+      44,
+      40
+    ],
+    "hip_L": [
+      27,
+      44
+    ],
+    "hip_R": [
+      35,
+      44
+    ],
+    "knee_L": [
+      26,
+      50
+    ],
+    "knee_R": [
+      36,
+      50
+    ],
+    "ankle_L": [
+      26,
+      55
+    ],
+    "ankle_R": [
+      36,
+      55
+    ],
+    "sole_L": [
+      26.5,
+      57
+    ],
+    "sole_R": [
+      35.5,
+      57
+    ]
+  },
+  "joint_meaning": "Manual screen-space anatomical guides from actual idle; head/neck/torso/joints under clothes are inferred, not machine-detected/visiblebones. Wrists actualskin, sole guidepointson opaque boots. Not OpenPose nose/eyes invented on a backview.",
+  "observed_reference_palms": {
+    "wrist_L": {
+      "point": [
+        18,
+        42
+      ],
+      "rgba": [
+        243,
+        144,
+        80,
+        255
+      ]
+    },
+    "wrist_R": {
+      "point": [
+        44,
+        40
+      ],
+      "rgba": [
+        253,
+        183,
+        125,
+        255
+      ]
+    }
+  },
+  "sole_contacts_fixed_world": {
+    "sole_L": [
+      -4.616071428571429,
+      -0.8392857142857143
+    ],
+    "sole_R": [
+      2.9375,
+      -0.8392857142857143
+    ]
+  },
+  "poses": [
+    {
+      "id": "high_load",
+      "tool_view": "long",
+      "tool_primary_world": [
+        12,
+        -28
+      ],
+      "tool_rotation_degrees": 0,
+      "secondary_active": false,
+      "secondary_free_native": [
+        20,
+        32
+      ],
+      "acting": "Weight loads one leg, knees articulate over fixed soles; pelvis and ribcage counterrotate, right elbow opens outside silhouette, shoulder raises through anatomy. Left palm is free beside chest. This is not translated idle or existing frozen torso.",
+      "joints18_native_proposed": {
+        "head_center": [
+          35,
+          15
+        ],
+        "neck": [
+          35.5,
+          27
+        ],
+        "thorax": [
+          34.5,
+          32
+        ],
+        "pelvis": [
+          32,
+          45
+        ],
+        "shoulder_L": [
+          27,
+          29
+        ],
+        "shoulder_R": [
+          43,
+          29
+        ],
+        "elbow_L": [
+          22.59265686787666,
+          23.538743137726883
+        ],
+        "elbow_R": [
+          39.63813807964648,
+          21.672115965131752
+        ],
+        "wrist_L": [
+          20,
+          32
+        ],
+        "wrist_R": [
+          46.29787234042553,
+          24.638297872340424
+        ],
+        "hip_L": [
+          28,
+          45
+        ],
+        "hip_R": [
+          36,
+          45
+        ],
+        "knee_L": [
+          25,
+          50
+        ],
+        "knee_R": [
+          38,
+          50
+        ],
+        "ankle_L": [
+          26,
+          55
+        ],
+        "ankle_R": [
+          36,
+          55
+        ],
+        "sole_L": [
+          26.5,
+          57
+        ],
+        "sole_R": [
+          35.5,
+          57
+        ]
+      },
+      "tip_world_reference": [
+        12.0,
+        -48.98214285714286
+      ],
+      "tool_rotation_degrees_reference": 0,
+      "arm_hypothesis_only": {
+        "right": {
+          "upper_length_native": 8.06225774829855,
+          "forearm_length_native": 7.290424921144606,
+          "nominal_feasible": true,
+          "extension_margin_native": 9.88455616906171,
+          "fold_margin_native": 4.696293673227501
+        },
+        "left": {
+          "upper_length_native": 7.0178344238090995,
+          "forearm_length_native": 8.84956141986211,
+          "nominal_feasible": true,
+          "extension_margin_native": 8.251622737807303,
+          "fold_margin_native": 5.784046109810897
+        }
+      },
+      "body_not_drawn": true
+    },
+    {
+      "id": "canonical_bridge",
+      "tool_view": "short_literal_N03",
+      "reference_phase_only": 0.2,
+      "secondary_active": true,
+      "acting": "Shoulders oppose and transfer the load toward N, with real left palm arriving on upper shaft. Canonical tool + exact transform on both sides of future active boundary; no view swap inside physicalwindow.",
+      "joints18_native_proposed": {
+        "head_center": [
+          32.5,
+          15
+        ],
+        "neck": [
+          32.5,
+          27
+        ],
+        "thorax": [
+          33,
+          32.5
+        ],
+        "pelvis": [
+          31.5,
+          44.5
+        ],
+        "shoulder_L": [
+          24.5,
+          29
+        ],
+        "shoulder_R": [
+          40.5,
+          31
+        ],
+        "elbow_L": [
+          31.514973130760247,
+          29.200379576583533
+        ],
+        "elbow_R": [
+          32.53270467151019,
+          32.233776782333166
+        ],
+        "wrist_L": [
+          35.37468859313338,
+          21.236879474654124
+        ],
+        "wrist_R": [
+          32.037481527867506,
+          24.960191038778134
+        ],
+        "hip_L": [
+          27.5,
+          44.5
+        ],
+        "hip_R": [
+          35.5,
+          44.5
+        ],
+        "knee_L": [
+          25,
+          50
+        ],
+        "knee_R": [
+          37,
+          50
+        ],
+        "ankle_L": [
+          26,
+          55
+        ],
+        "ankle_R": [
+          36,
+          55
+        ],
+        "sole_L": [
+          26.5,
+          57
+        ],
+        "sole_R": [
+          35.5,
+          57
+        ]
+      },
+      "tip_world_reference": [
+        0.0,
+        -37.0
+      ],
+      "tool_rotation_degrees_reference": 5.0,
+      "arm_hypothesis_only": {
+        "right": {
+          "upper_length_native": 8.06225774829855,
+          "forearm_length_native": 7.290424921144606,
+          "nominal_feasible": true,
+          "extension_margin_native": 4.955879738770687,
+          "fold_margin_native": 9.624970103518525
+        },
+        "left": {
+          "upper_length_native": 7.0178344238090995,
+          "forearm_length_native": 8.84956141986211,
+          "nominal_feasible": true,
+          "extension_margin_native": 2.5060750897684887,
+          "fold_margin_native": 11.52959375784971
+        }
+      },
+      "body_not_drawn": true
+    },
+    {
+      "id": "drive",
+      "tool_view": "short_literal_N03",
+      "reference_phase_only": 0.45,
+      "secondary_active": true,
+      "acting": "Knees/hips compress and torso follows the downstroke, head reacts with the neck; soles unchanged. A global close key, not an exact contact pose chosen permineral. Natural earlyhit mayhold an earlierphase; no claim thissource would alwaysbe reached.",
+      "joints18_native_proposed": {
+        "head_center": [
+          31.5,
+          17
+        ],
+        "neck": [
+          32,
+          29
+        ],
+        "thorax": [
+          31.5,
+          35
+        ],
+        "pelvis": [
+          31,
+          45.5
+        ],
+        "shoulder_L": [
+          24,
+          32.5
+        ],
+        "shoulder_R": [
+          39,
+          33
+        ],
+        "elbow_L": [
+          27.40473507161148,
+          38.63659344360849
+        ],
+        "elbow_R": [
+          40.560128288423684,
+          40.90986723805527
+        ],
+        "wrist_L": [
+          36.20190083153058,
+          37.67502601673771
+        ],
+        "wrist_R": [
+          33.31950885625643,
+          41.76058797329584
+        ],
+        "hip_L": [
+          27,
+          45.5
+        ],
+        "hip_R": [
+          35,
+          45.5
+        ],
+        "knee_L": [
+          24.5,
+          51
+        ],
+        "knee_R": [
+          38,
+          51
+        ],
+        "ankle_L": [
+          26,
+          55
+        ],
+        "ankle_R": [
+          36,
+          55
+        ],
+        "sole_L": [
+          26.5,
+          57
+        ],
+        "sole_R": [
+          35.5,
+          57
+        ]
+      },
+      "tip_world_reference": [
+        0.0,
+        -22.833333333333336
+      ],
+      "tool_rotation_degrees_reference": -1.6666666666666676,
+      "arm_hypothesis_only": {
+        "right": {
+          "upper_length_native": 8.06225774829855,
+          "forearm_length_native": 7.290424921144606,
+          "nominal_feasible": true,
+          "extension_margin_native": 4.911615613246029,
+          "fold_margin_native": 9.669234229043182
+        },
+        "left": {
+          "upper_length_native": 7.0178344238090995,
+          "forearm_length_native": 8.84956141986211,
+          "nominal_feasible": true,
+          "extension_margin_native": 2.6134425399803156,
+          "fold_margin_native": 11.422226307637885
+        }
+      },
+      "body_not_drawn": true
+    }
+  ],
+  "limits": [
+    "3staticmoments only; no motion/catch-speed/phase-window/anatomy certification.",
+    "Arm length check only endpoints of nominal2Dchains; elbowpositions are drawingguides, not runtimeIK or sourcepalms.",
+    "Leg/hip points are screen-space guides and require actual kneeflexion/volume, not stretchysegments or entirebitmaptranslate.",
+    "Current shorttool geometry only reference for canonicalbridge/drive; timingN04 and inertadapter notimplemented.",
+    "Preparo and physicalactive tool semantics remain separate as reviewed; no freeviewchosenfromtarget.",
+    "Canonicalbridge shouldarrivebeforeactivewindow; exactfutureboundary stillcoordinationdecision.",
+    "Do not preserve frozen47poselegs/torso asrequirement: only supportworld/identity/scale/contact stayfixed."
+  ],
+  "cost": {
+    "included": 0,
+    "usd": 0
+  }
+}

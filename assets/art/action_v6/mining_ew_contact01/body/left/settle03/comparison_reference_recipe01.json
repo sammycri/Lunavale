@@ -1,0 +1,66 @@
+{
+  "job": {
+    "canvas": [
+      192,
+      64
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "south",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": true,
+    "overview_scale": 1
+  },
+  "scene": {
+    "palette": {},
+    "layers": [
+      {
+        "id": "reference",
+        "name": "Body - literal native control settle recovery"
+      }
+    ],
+    "views": {
+      "south": {
+        "selections": {
+          "historical_stray_omitted": {
+            "regions": [
+              [
+                58,
+                35,
+                58,
+                35
+              ]
+            ]
+          },
+          "visible_references": {}
+        },
+        "nodes": {
+          "literal_reference": {
+            "layer": "reference",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "visible_references",
+                "method": "nearest"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

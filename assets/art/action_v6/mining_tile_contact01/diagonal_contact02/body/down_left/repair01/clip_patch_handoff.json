@@ -1,0 +1,139 @@
+{
+  "kind": "nonruntime_clip_fragment_for_designer_only",
+  "direction": "down_left",
+  "review_status": "pending native rigid QA and Main tile contact",
+  "observations_path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/palm_observations02.json",
+  "observations_sha256": "2bc20b22676e580a2d9184bc0e59cc524a4814c2c3a1dbffb3bb9030205523ec",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "duration_ms": 475,
+  "contact_ms": 190,
+  "key_starts_ms": [
+    0,
+    150,
+    190,
+    230,
+    400
+  ],
+  "replace_only_poses": [
+    2,
+    3
+  ],
+  "updates": [
+    {
+      "pose": 2,
+      "body_source": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/candidate.png",
+      "source_sha256": "c9e66616c4155fc6a60f5870fc31ce2c58ed37ca6f989cf54d2450aa7c0f50c1",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/body_base.png",
+          "sha256": "263673dec5fc5efa27f81c53caf246aeb1b8dc86b23913cc4ec4d54b290fd806",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/hands_front.png",
+          "sha256": "1907d7893adb65f688ec9a672af2865f57241fca7d95a5ac78d65e9ea0d8f0a9",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          24,
+          51
+        ],
+        "secondary_hand": [
+          19,
+          56
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "down_left_north_long",
+        "origin": [
+          24,
+          51
+        ],
+        "rotation": -2.6,
+        "depth": 10,
+        "visible": true
+      },
+      "source_workbench_id": "9d5263bb-a8ab-412d-acc5-62c7a8aeb616"
+    },
+    {
+      "pose": 3,
+      "body_source": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/candidate.png",
+      "source_sha256": "e8fa8ebd550b8540c979107a0f5282bac4676fb8a17df12debc5d1d298181364",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/body_base.png",
+          "sha256": "5a35a4f41ba2d5206bc47a7e8de74d6739cb53d9e56bfe718bc2c275d40ac1bc",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/hands_front.png",
+          "sha256": "f20722da77fd7008515d6e0324b6bfde9f6051d8830bec46a8daff8bd0cbd806",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          24,
+          52
+        ],
+        "secondary_hand": [
+          19,
+          57
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "down_left_north_long",
+        "origin": [
+          24,
+          52
+        ],
+        "rotation": -2.6,
+        "depth": 10,
+        "visible": true
+      },
+      "source_workbench_id": "a9673054-bdb2-4556-b565-db1d8502b548"
+    }
+  ],
+  "unchanged": "Canonical clip.contact_native stays source-original (presentation contract only, no target fit). Other three keys/views, all four original tool tiers, geometry, clock, source profiles and normal pointer remain unchanged. Only the designer builds the full atomic profile after QA.",
+  "scope": "Authored body fragments and actual palm observations only; cannot configure a runtime family by itself, no art publication."
+}

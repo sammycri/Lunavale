@@ -1,0 +1,134 @@
+{
+  "scope": "Historical inventory for root BL01102 planning; no second backlog or generation authorization",
+  "historical_ledger": {
+    "path": "res://assets/art/action_v5/ledger.json",
+    "sha256": "685fd0033f64324eab0724d7aef17eadbd6dd412702d61f7bdfc06584d075ae7",
+    "totals": {
+      "included_reserved": 0,
+      "included_charged": 21,
+      "usd": 0
+    },
+    "unused_authorization_not_transferred": 3,
+    "jobs": [
+      {
+        "job_id": "a28f50b8-d45a-45e9-b071-8e038306e901",
+        "name": "hoe_east_v5_pilot_01",
+        "status": "completed_rejected",
+        "included_charged": 1,
+        "usd": 0,
+        "request": "hoe_east/source/request_04.json",
+        "receipt": "hoe_east/source/receipt_04.json"
+      },
+      {
+        "job_id": "44de3a4c-74d2-45fa-a5e4-798ce7a0cbe8",
+        "name": "hoe_east_v5_skeleton_01",
+        "status": "completed_rejected",
+        "included_charged": 4,
+        "usd": 0,
+        "request": "hoe_east/skeleton_01/request.json",
+        "receipt": "hoe_east/skeleton_01/receipt.json"
+      },
+      {
+        "job_id": "50baadab-159b-4292-924f-d212c3065d84",
+        "name": "hoe_east_v5_skeleton_02_empty_hands",
+        "status": "completed_e_starter_pilot_accepted",
+        "included_charged": 4,
+        "usd": 0,
+        "request": "hoe_east/skeleton_02/request.json",
+        "receipt": "hoe_east/skeleton_02/receipt.json"
+      },
+      {
+        "job_id": "55b90f62-39e2-4358-a5d7-7ed84f09605e",
+        "name": "hoe_south_contact_probe_01",
+        "status": "completed_contact_probe_accepted_for_cardinal_cycle",
+        "included_charged": 2,
+        "usd": 0,
+        "request": "hoe_south_north/south/contact_probe_01/request.json",
+        "receipt": "hoe_south_north/south/contact_probe_01/receipt.json"
+      },
+      {
+        "job_id": "c32d9c4c-3952-4d43-8c38-3ba86ab3db77",
+        "name": "hoe_north_contact_probe_01",
+        "status": "completed_contact_probe_accepted_for_cardinal_cycle",
+        "included_charged": 2,
+        "usd": 0,
+        "request": "hoe_south_north/north/contact_probe_01/request.json",
+        "receipt": "hoe_south_north/north/contact_probe_01/receipt.json"
+      },
+      {
+        "job_id": "c287ea38-ffbb-4e07-b38f-14d80169810f",
+        "name": "hoe_south_cycle_01",
+        "status": "completed_starter_pilot_independently_accepted",
+        "included_charged": 4,
+        "usd": 0,
+        "request": "hoe_south_north/south/cycle_01/request.json",
+        "receipt": "hoe_south_north/south/cycle_01/receipt.json"
+      },
+      {
+        "job_id": "212f1769-c5f6-4c39-adef-c595444a0bab",
+        "name": "hoe_north_cycle_01",
+        "status": "completed_starter_pilot_independently_accepted",
+        "included_charged": 4,
+        "usd": 0,
+        "request": "hoe_south_north/north/cycle_01/request.json",
+        "receipt": "hoe_south_north/north/cycle_01/receipt.json"
+      }
+    ]
+  },
+  "original_free_tools": [
+    {
+      "view": "south",
+      "workbench_id": "a96da200-84dc-422e-8ef8-7dd7aee4c603",
+      "included_generations": 0,
+      "usd": 0
+    },
+    {
+      "view": "north",
+      "workbench_id": "1789f9f9-8483-4399-9bfc-4171aadaffca",
+      "included_generations": 0,
+      "usd": 0
+    }
+  ],
+  "hoe_support_now": {
+    "directions": [
+      "right",
+      "down",
+      "up"
+    ],
+    "frames_per_clip": 15,
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "equipment_projections": 3,
+    "equipment_tiers": [
+      "starter",
+      "copper",
+      "iron",
+      "lunar"
+    ],
+    "current_Main_tile_free_use_gate": "pending",
+    "publication": "pending; no normal catalog"
+  },
+  "hoe_missing_views": [
+    "left",
+    "up_right",
+    "up_left",
+    "down_right",
+    "down_left"
+  ],
+  "remaining_families": {
+    "sword": "Legacy four-cardinal six-pose sheet exists; no complete eight-view semantic split-equipment family",
+    "watering_can": "Legacy action/atlas; complete authored eight-view semantic equipment/body set remains",
+    "fishing_rod": "Cast/hold/reel sequence needs own full-direction semantic production",
+    "net": "Sweep/capture needs own full-direction semantic production"
+  },
+  "next_execution_order": [
+    "Root validates E/S/N transferred input against current tile/free-use controller and all4materials",
+    "Only after that gate, root fixes five-view body source/pose/tool projection scope and new generation ledger",
+    "Preflight actual idle identity/orientation, skeleton anatomy and rigid reach before jobs",
+    "Independent raw body gate before exact hand partition, then composition, precision and real-input sequence",
+    "Publish only complete8view4tier hoe family after gates; keep mining immutable"
+  ],
+  "new_AI_requests_authorized_or_sent": 0,
+  "new_included_generations_spent": 0,
+  "new_usd_spent": 0
+}

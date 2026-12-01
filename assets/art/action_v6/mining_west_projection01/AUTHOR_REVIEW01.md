@@ -1,0 +1,13 @@
+# W starter — primeira fonte nativa real
+
+23/10/2026. Drawing `284b955b-cf52-4310-a425-68a3a17a9956`; `tool01/source01.png` SHA `9eba619b8e14238a734fea7bdef5c003ecd8baaa44b89f4bc651e5834ddc6743`. Li o PNG real, ampliação8× e comparação lateral com nosso piloto E, mantendo pixels/registro de cada fonte. A comparação não transforma o E em aceite da W.
+
+Nas poses erguidas a cabeça W mantém leitura lateral: arco com ponta curva maior à esquerda e contraponta menor à direita, encaixe compacto e madeira que termina próxima da pega. K1 tem profundidade ligeiramente mais fechada. Contato e assentamento mostram uma face oblíqua, com curva superior/esquerda e contraponta inferior/direita; o recolhimento tem projeção própria com cabo mais curto. Reconheço a mesma família de material/identidade e não vi uma cabeça órfã, duplicação de cabo ou extensão longa abaixo da mão. Nenhum bitmap foi espelhado, pintado ou recolorido localmente.
+
+Não posso aprovar perspectiva/ação só pela fonte da ferramenta. A passagem lateralK1→oblíquaK2 e o recolhimentoK4 devem ser vistos com os corpos e giros literais, especialmente a leitura do aço e a ponta efetivamente trabalhando no contato. Os endpoints escolhidos são pixels factuais, não prova de acerto no minério. O desenho idêntico em K2/K3 foi intencional: geometria local, giro e profundidade iguais, enquanto o corpo/origem assentam. Isso deverá permanecer natural no ciclo.
+
+O witness real confirmou atlas200×56, NPZ de uma camada5×56×40×4 que recompõe exatamente os cinco slots, quatro desenhos diferentes, sete cores próprias exatas e alpha binário. Cada ferramenta tem um componente8conexo e ambos os pontos locais P/S ficam em `wood_mid` opaco. A flag corporal da secundária permanece ativa nos quatro primeiros e inativa no último; a guia local opaca não inventa uma mão no corpo.
+
+Os crops40×56/56/48/48/44 contêm todo o RGBA, com padding zero. O último contorno fica em34/34/37/37/31, duas linhas após cada P. A extensão axial da madeira é1/1/2,198/2,198/2,236pixels, medida separadamente, sem alegar dois pixels euclidianos exatos. Os working-edges da ponta longa são [5,15], [5,16], [18,7], [18,7], [18,8], contorno opaco conectado à face de aço em até dois passos8conexos. Não houve cálculo para coincidir com o contato canônico.
+
+Serviço executado pela root, zero créditos AI/US$0 na operação nativa. Transporte soma480ms por exigência de80ms finais; jogo permanece475ms e contato140ms. Esta frente não chamou motor/serviço, não escreveu arte de jogo, não fez testeMain ou QA independente e não alterou os corpos. Próximo gate continua sendo a montagem fiel e avaliação independente do ciclo, antes de Main, tiers ou publicação da família.

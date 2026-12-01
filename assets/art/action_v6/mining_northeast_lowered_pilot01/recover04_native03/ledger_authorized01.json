@@ -1,0 +1,47 @@
+{
+  "status": "AUTHORIZED_THIRD_METADATA_DELTA_NATIVE_CALL_NOT_SENT",
+  "authorization": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/coordination_NE_native_recovery03.json",
+    "sha256": "c00ff0a9638cf4b3c7235095a63e6d377a48d1b4c377890a5174880e907ec5e1"
+  },
+  "request": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native_plan03/request_proposed03.json",
+    "sha256": "6c7002f2445ca64ba4be695987ad4e48cbd5545c51f9383e2114c0fefe5e6615"
+  },
+  "freeze": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native_plan03/freeze03.json",
+    "sha256": "55be9bb60887a764c007395b1dea32fd13f03722a2075206aea3d99eabeed03c"
+  },
+  "source": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+    "sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b"
+  },
+  "deep_recipe_delta_only": "job.durations_ms:[75]→[100] for STATIC nativepreview only",
+  "actual_runtime_K4_ms": 75,
+  "cap": {
+    "free_native_draws": 1,
+    "AI": 0,
+    "included_generations": 0,
+    "USD": 0,
+    "automatic_retry": false
+  },
+  "operations_sent": 0,
+  "failed_attempts_preserved": [
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native01/failure_handoff01.json",
+      "sha256": "717cc7cda37f53c05cfc13df923ae400d3596ac3b77062477f194a14ad61ef99"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native02/failure_handoff01.json",
+      "sha256": "8c7c8e0776a5a050ff2c20224af91ee45efc1323c34dc5808ad733149ebdaaf5"
+    }
+  ],
+  "not_authorized": [
+    "atlas",
+    "rig",
+    "profile",
+    "engine",
+    "GPU",
+    "publication"
+  ]
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        0,
+        0,
+        63,
+        63
+      ]
+    },
+    "reason": "Select background and body outside the two observed hands."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        40,
+        28,
+        45,
+        32
+      ]
+    },
+    "reason": "Keep the retouched far fist and its short sleeve connection."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          49,
+          32
+        ],
+        [
+          54,
+          33
+        ],
+        [
+          56,
+          36
+        ],
+        [
+          54,
+          40
+        ],
+        [
+          50,
+          39
+        ],
+        [
+          47,
+          36
+        ],
+        [
+          47,
+          34
+        ]
+      ]
+    },
+    "reason": "Keep the observed near fingers and cuff, with original transparency."
+  },
+  {
+    "operation": "brush",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "mask": "outside_hands",
+    "points": [
+      [
+        31,
+        31
+      ]
+    ],
+    "size": 64,
+    "shape": "square",
+    "mode": "erase",
+    "reason": "Exact overlay extraction only; no source pixels moved, rescaled or painted."
+  }
+]

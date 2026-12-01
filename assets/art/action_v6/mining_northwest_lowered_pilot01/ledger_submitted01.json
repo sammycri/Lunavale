@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "status": "SUBMITTED_PROCESSING_RECOVER_SAME_JOB_ONLY",
+  "recorded_UTC": "2026-10-22T15:35:57.010302+00:00",
+  "authorization": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/coordination_NW_lowered_job01.json",
+    "sha256": "df012aca227793b2578d1d2f6fc33248dd1094957bb21ec00a85f739f71a2f1c"
+  },
+  "QA": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_lowered_pilot02_preflight01_review.json",
+    "sha256": "ca7c0cd1dc4f3bc27683038cb98fc36339b0fe627b9309c2a2c6fc70a99df17e"
+  },
+  "request": {
+    "path": "assets/art/action_v6/mining_northwest_lowered_pilot01/request_proposed02.json",
+    "sha256": "ed47713069ac05a3e8b92bed456876d4988fe5636393cfaff0aba3dd0159cd04"
+  },
+  "plan_freeze": {
+    "path": "assets/art/action_v6/mining_northwest_lowered_pilot01/freeze03.json",
+    "sha256": "6b59b1b196688cb0b0e007cddf39c61ef0392458c260e92e431476c656cc90c1"
+  },
+  "maximum_generation_calls": 1,
+  "expected_outputs": 3,
+  "maximum_included_generations": 2,
+  "maximum_USD": 0,
+  "retry_allowed": false,
+  "paid_fallback_allowed": false,
+  "generation_calls_submitted": 1,
+  "included_cost_observed": 0,
+  "balance_before_observed": {
+    "generations_remaining": 803,
+    "generations_used": 1197,
+    "credits_USD": 0,
+    "raw_receipt": "assets/art/action_v6/mining_northwest_lowered_pilot01/balance_before01.json",
+    "raw_receipt_sha256": "ffd922397f5a8abd88943a7c5c8886821f3bffafe61136f3f214b3f65ea6e179"
+  },
+  "output_policy": {
+    "0": "K1 continuity control only; never integrate",
+    "1": "candidate K2 only, anatomy/palms unapproved",
+    "2": "candidate K3 only, anatomy/palms unapproved"
+  },
+  "not_authorized": [
+    "atlas",
+    "partitions",
+    "profile",
+    "engine",
+    "publication"
+  ],
+  "job_id": "8e45b334-ee06-4307-966e-7c0140f3f22e",
+  "asset_id": "a35e718b-8718-58a3-aa2d-96543d41a574",
+  "cost_declared_by_receipt": {
+    "included_generations": 2,
+    "frames": 3,
+    "canvas": [
+      64,
+      64
+    ],
+    "USD": 0
+  },
+  "submission_receipt": {
+    "path": "assets/art/action_v6/mining_northwest_lowered_pilot01/receipt_submit01.json",
+    "sha256": "47a2ebc4b9adebd4b0e614043b6437139877a9780d49f29ca7c3a81e528c95e2"
+  },
+  "authorized_snapshot": {
+    "path": "assets/art/action_v6/mining_northwest_lowered_pilot01/ledger_authorized01.json",
+    "sha256": "e4a3d70810dcad4933479db27afd05b29c277e11f747c74ebaca07f7abee955e"
+  },
+  "balance_after_submit_receipt": {
+    "path": "assets/art/action_v6/mining_northwest_lowered_pilot01/balance_after_submit01.json",
+    "sha256": "ffd922397f5a8abd88943a7c5c8886821f3bffafe61136f3f214b3f65ea6e179"
+  },
+  "balance_after_submit_policy": "Read the raw snapshot; it may not yet reflect async debit. No inferred balance or refund."
+}

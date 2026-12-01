@@ -1,0 +1,56 @@
+{
+  "schema": "lv_independent_contact_mark_planes_default_review01",
+  "verdict": "FAVORABLE_DEFAULT_NEUTRAL_HOOK_ONLY",
+  "checks": 49,
+  "failures": [],
+  "engine_executed_by_reviewer": false,
+  "before_Main_sha256": "5321d2abbfba1fdb11ea51ffdba8efbac57e73d258d406841d0c860f810e4ae6",
+  "after_Main_sha256": "966649bce2c94cbde57d2c0d30f556a5a74e0e6b25ec10661a9c2f8a0f6ca9da",
+  "independent_raw_inverse_exact": true,
+  "CRLF_preserved": true,
+  "old_methods_literal_except_draw": 142,
+  "old_draw_change": "Only old contact_marks loop moved verbatim into draw_contact_marks and replaced by foreground call at exactly the old late point; earlier ground call emits nothing under the unconditional default selector.",
+  "default_behavior_reason": "contact_mark_plane always returns foreground without mutation. Ground pass therefore draws zero marks. Foreground pass draws each mark once at the old relative point with the literal old line geometry, color, alpha/lifetime and order. No save/input/target/action/event changes.",
+  "native": [
+    {
+      "suite": "test_native_kit_startup",
+      "checks": 28,
+      "record_sha256": "d7a0f193e65483d55a8ad8966edc60ce9815e7124ec0ffa804d3bc65916a781c",
+      "new_report": "test-results/e1_contact_mark_planes_20261030/focused01/test_native_kit_startup/test_native_kit_startup/fixed_reports/new/native_kit_startup.json",
+      "new_report_sha256": "2195f62413bbd63f280d82af8c9b2ecdd54e64203323b8c52d18f6d53648b0f4"
+    },
+    {
+      "suite": "test_visual_space_flow",
+      "checks": 2937,
+      "record_sha256": "73ee139bcb43806a08492fbcd01a80981311698f089752a732d4dedb4bb30dad",
+      "new_report": "test-results/e1_contact_mark_planes_20261030/focused01/test_visual_space_flow/test_visual_space_flow/fixed_reports/new/visual_space_flow.json",
+      "new_report_sha256": "817d5aa48d69c31e0b5e7ebde112f429766b4d751ec0040fd51a5dd00d080101"
+    },
+    {
+      "suite": "test_tools_input_flow",
+      "checks": 205,
+      "record_sha256": "cd2ee147bdbe6a1de38b967c335a74380fcfcb47ddb3a6cf0d6a14f508262b69",
+      "new_report": "test-results/e1_contact_mark_planes_20261030/focused01/test_tools_input_flow/test_tools_input_flow/fixed_reports/new/tools_input_flow.json",
+      "new_report_sha256": "33a52179615fb579398ababe1b5e945aea540cdd4b078ab9539cfb292a201d94"
+    }
+  ],
+  "native_check_total": 3170,
+  "fixed_report_integrity": "All three focused tests used the standard detach/backup/new-copy/restore journals. Each before backup and current fixed report hash/byte length equal the original; every new result remains preserved. This is not the earlier startup exception with empty definitions.",
+  "protected": "Game c7, Renderer cdce, SemanticMotion7bc4, normal hoe manifest a859 and personal project5bb current unchanged. Main snapshot is actual new9666; old5321 preserved as literal bytes in source01.",
+  "technical_sha256": "c9df5d31177171258e1139c2ec86fc6240e094e475f96b62b679b044d74b7e76",
+  "source_pins": {
+    "res://docs/evidence/e1_contact_mark_planes_20261030/source01/main.before.gd.txt": "5321d2abbfba1fdb11ea51ffdba8efbac57e73d258d406841d0c860f810e4ae6",
+    "res://docs/evidence/e1_contact_mark_planes_20261030/source01/main.after.gd.txt": "966649bce2c94cbde57d2c0d30f556a5a74e0e6b25ec10661a9c2f8a0f6ca9da",
+    "res://docs/evidence/e1_contact_mark_planes_20261030/source01/receipt01.json": "a95de2f20406f86776ffbe9e27d65bf124706e199fe2cdbacbd8235f5e6f3ea4",
+    "res://docs/evidence/e1_contact_mark_planes_20261030/source01/main_mark_planes01.diff.txt": "897f672d371ac9e5b3eb10b349ee6ef7a23fcf88990f45dc04eae0734f28f133",
+    "res://scripts/main.gd": "966649bce2c94cbde57d2c0d30f556a5a74e0e6b25ec10661a9c2f8a0f6ca9da"
+  },
+  "limits": [
+    "Approves only the default-neutral Main extraction and its extensibility.",
+    "No approval of a water-to-ground override: N review successor02 is not part of this gate and must be reviewed/executed separately.",
+    "Main N01 remains RETAINED for cyan contact feedback over opaque hair; no new Main N/material/family/publication/E1 acceptance.",
+    "Three focused native headless tests are bounded regression evidence, not a new80-suite campaign, GPU visual proof or realtime benchmark.",
+    "Reviewer made no source/Core/normal changes and ran no engine."
+  ],
+  "next_gate": "Author opt-in N review successor02 may override only water-contact plane to ground, preserving primitives/world position/lifetime/event/cost and normal default. Then rerun own headless/GPU gate and independently inspect the original contact-hair counterexample, soil, body/can and bookends."
+}

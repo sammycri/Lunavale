@@ -1,0 +1,42 @@
+{
+  "scope": "Scalar64 inversion comparison only; not a runtime fix or endpoint/cycle approval",
+  "technical_run_valid": true,
+  "exit_code": 0,
+  "sources_stable": true,
+  "source_count": 71,
+  "issues": [],
+  "checkpoint": "321d3ceebf2071bd9030fb110bd94d0e074449b3",
+  "sets": [
+    {
+      "cases": 438,
+      "current_command_divergences": 10,
+      "current_configure_refusals": 10,
+      "exact_native_origin_matches": 438,
+      "expected_origins": 438,
+      "improved_cases": 10,
+      "input_mutations": 0,
+      "name": "north_D",
+      "new_scalar_divergences": 0,
+      "phase": 0.2,
+      "preparation_failures": 0,
+      "scalar_command_divergences": 0,
+      "world_tip_changed": 0
+    },
+    {
+      "cases": 403,
+      "current_command_divergences": 0,
+      "current_configure_refusals": 0,
+      "exact_native_origin_matches": 0,
+      "expected_origins": 403,
+      "improved_cases": 0,
+      "input_mutations": 0,
+      "name": "east_C1",
+      "new_scalar_divergences": 7,
+      "phase": 0.4,
+      "preparation_failures": 0,
+      "scalar_command_divergences": 7,
+      "world_tip_changed": 0
+    }
+  ],
+  "scalar64_removes_all_seam_divergences_in_both_sets": false
+}

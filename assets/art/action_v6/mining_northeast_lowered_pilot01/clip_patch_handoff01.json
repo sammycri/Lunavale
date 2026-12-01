@@ -1,0 +1,310 @@
+{
+  "profile_source": {
+    "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/integration01/profile_pending01.json",
+    "sha256": "de2391c0ca3c9fe1ae1103ddc8b07bb4f1da03c9ef01bc07a84dfd1040622ae7"
+  },
+  "dataset_id": "BL01105_northeast_lowered_pilot01",
+  "direction_patches": {
+    "up_right": {
+      "frames": {
+        "0": {
+          "start_phase": 0.0,
+          "authored_key": "load",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              41,
+              23
+            ],
+            "secondary_hand": [
+              46,
+              17
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "up_right_canonical_east",
+            "visible": true,
+            "origin": [
+              41,
+              23
+            ],
+            "rotation": 0.6947382761967031,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                41,
+                23
+              ],
+              "rgba": null,
+              "observed": false,
+              "note": "NEW authored occluded LEFT-butt guide under the right side of the hair/neck, not observed skin and not the original AI wrist40,12. The visible RIGHT hand is the upper grip. A possible far chain26,25 ->33,26 ->41,23 fits arm reach behind the head; hidden joints remain uncertified. This load-only inference uses body/tool geometry, no target."
+            },
+            "secondary": {
+              "pixel": [
+                46,
+                17
+              ],
+              "rgba": "#fac891ff",
+              "active": true,
+              "note": "Observed RIGHT hand skin, upper grip toward the head."
+            },
+            "hidden_primary": true
+          }
+        },
+        "1": {
+          "start_phase": 0.21052631578947367,
+          "authored_key": "advance",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              42,
+              24
+            ],
+            "secondary_hand": [
+              48,
+              18
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "up_right_canonical_east",
+            "visible": true,
+            "origin": [
+              42,
+              24
+            ],
+            "rotation": 0.7853981633974483,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                42,
+                24
+              ],
+              "rgba": null,
+              "observed": false,
+              "note": "NEW authored occluded LEFT-butt guide behind hair/torso, not observed skin and not original AI wrist41,15. Visible RIGHT48,18 remains upper grip. Possible far chain27,25 ->34,27 ->42,24 is only a reach hypothesis; no body pixel moved."
+            },
+            "secondary": {
+              "pixel": [
+                48,
+                18
+              ],
+              "rgba": "#fac891ff",
+              "active": true,
+              "note": "Observed RIGHT hand skin, upper grip toward the head."
+            },
+            "hidden_primary": true
+          }
+        },
+        "2": {
+          "start_phase": 0.29473684210526313,
+          "authored_key": "contact",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              44,
+              47
+            ],
+            "secondary_hand": [
+              50,
+              44
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "up_right_north_middle",
+            "visible": true,
+            "origin": [
+              44,
+              47
+            ],
+            "rotation": 0.6435011087932843,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                44,
+                47
+              ],
+              "rgba": "#fea15bff",
+              "observed": true,
+              "note": "LEFT far lower hand at handle butt. Real skin linked to its own cuff below/left of near forearm; proximal chain partly behind torso."
+            },
+            "secondary": {
+              "pixel": [
+                50,
+                44
+              ],
+              "rgba": "#f8c17dff",
+              "active": true,
+              "note": "RIGHT near upper hand, connected through visible near sleeve and cuff."
+            },
+            "hidden_primary": false
+          }
+        },
+        "3": {
+          "start_phase": 0.37894736842105264,
+          "authored_key": "followthrough",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              44,
+              48
+            ],
+            "secondary_hand": [
+              50,
+              44
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "up_right_north_middle",
+            "visible": true,
+            "origin": [
+              44,
+              48
+            ],
+            "rotation": 0.5191461142465229,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                44,
+                48
+              ],
+              "rgba": "#fea15bff",
+              "observed": true,
+              "note": "LEFT far lower hand at handle butt. Real skin linked to its own cuff below/left of near forearm; proximal chain partly behind torso."
+            },
+            "secondary": {
+              "pixel": [
+                50,
+                44
+              ],
+              "rgba": "#f8c17dff",
+              "active": true,
+              "note": "RIGHT near upper hand, connected through visible near sleeve and cuff."
+            },
+            "hidden_primary": false
+          }
+        },
+        "4": {
+          "start_phase": 0.8421052631578947,
+          "authored_key": "recover",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              22,
+              38
+            ],
+            "secondary_hand": [
+              0,
+              0
+            ],
+            "secondary_active": false
+          },
+          "tool": {
+            "view_id": "up_right_north_short",
+            "visible": true,
+            "origin": [
+              22,
+              38
+            ],
+            "rotation": -0.3490658503988659,
+            "depth": -10
+          },
+          "palm_provenance": {
+            "primary": {
+              "pixel": [
+                22,
+                38
+              ],
+              "rgba": null,
+              "observed": false,
+              "note": "LEFT hand is hidden beside the far hip/bag, authored guide22,38. RIGHT hand is visibly free. No skin or two-handed recovery is certified."
+            },
+            "secondary": {
+              "pixel": null,
+              "rgba": null,
+              "active": false,
+              "note": "Observed RIGHT hand is free/inactive in recovery; no second grip forced."
+            },
+            "hidden_primary": true
+          }
+        }
+      },
+      "observations": {
+        "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/observations01.json",
+        "sha256": "5d1a901525bd22c7fa8bd255c0640048509b8bd08b567c524099b168326c1853"
+      }
+    }
+  },
+  "source_hashes_added": {
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png": "0fa5613c1f42e8ff2e0df2a97b205b35b58d03085429bb6a8e0f72145b5da889"
+  },
+  "source_pixel_hashes_added": {
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png": "657fc04046682af53d4123bbe2adc14f0217e5fb6bd434e2e7d340937f87a519"
+  }
+}

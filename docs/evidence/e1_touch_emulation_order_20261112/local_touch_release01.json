@@ -1,0 +1,85 @@
+{
+  "schema": "lv_touch_promotion01",
+  "state": "activated",
+  "before": {
+    "adapter": "fd781b80fcc9530b2db8a76fffce70ce5570c28c7978b77d4c6ace844bc31124",
+    "forwarder": "9f562e1cabec60ddab42109310ceef9859b46ae514f4c779c9d61240e4238436"
+  },
+  "after_expected": {
+    "adapter": "4b791647913919c06180e8ec6495218511f190fc2506b6aedf0d3d22dc3d6d7c",
+    "forwarder": "82a6fbbcd5e96e493c4a59cd0a95d50e33ca3afba7e72e45678c4d1547441a46"
+  },
+  "preserved_before": {
+    "scripts/main.gd": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+    "scripts/game_state.gd": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "assets/art/rod_actions_v1/publication.json": "c29b80a90ae559dc29dd72c61dd12022d85c98ba4f3a3dd304e36a8edcf8dad7",
+    "tools/test-rod-net-release-v11.ps1": "8b76df76738bcf82c3682efac9761b26c164b609665accb2b0644a1a113e9a6b",
+    "net": "3723cd9f4c0697f8de064d37dbae8388a1c3bcc8665ca6007ef42b61f30c27de"
+  },
+  "proof": {
+    "schema": "lv_touch_default_inactive_proposal01",
+    "ready": true,
+    "product_written": false,
+    "engine_started": false,
+    "adapter_inverse_exact": true,
+    "forwarder_inverse_exact": true,
+    "protected": {
+      "scripts/main.gd": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+      "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "assets/art/rod_actions_v1/publication.json": "c29b80a90ae559dc29dd72c61dd12022d85c98ba4f3a3dd304e36a8edcf8dad7",
+      "assets/art/net_actions_v1/publication.json": "3723cd9f4c0697f8de064d37dbae8388a1c3bcc8665ca6007ef42b61f30c27de",
+      "tools/test-rod-net-release-v12.ps1": "1163e45c0e31b20656ee09436edb3a58f687857e95cd2cf4c93ba887d7b9331d"
+    },
+    "transitions": {
+      "scripts/touch_controls.gd": {
+        "before": "fd781b80fcc9530b2db8a76fffce70ce5570c28c7978b77d4c6ace844bc31124",
+        "after": "4b791647913919c06180e8ec6495218511f190fc2506b6aedf0d3d22dc3d6d7c"
+      },
+      "tools/test.ps1": {
+        "before": "9f562e1cabec60ddab42109310ceef9859b46ae514f4c779c9d61240e4238436",
+        "after": "82a6fbbcd5e96e493c4a59cd0a95d50e33ca3afba7e72e45678c4d1547441a46"
+      },
+      "tools/test-touch-net-release84-candidate01.ps1": {
+        "before": "722652cb5f5c7be233f30aacae7e37df07c1f2b68fffc1aa7d0cd336781c8435",
+        "after": "722652cb5f5c7be233f30aacae7e37df07c1f2b68fffc1aa7d0cd336781c8435"
+      },
+      "tests/test_seed_family8_normal_water02_touch84_bridge01.gd": {
+        "before": "03219f38bf879810018d8d1ef68593ea7e4c6bea0d1dd5e6305e1001d73af38c",
+        "after": "03219f38bf879810018d8d1ef68593ea7e4c6bea0d1dd5e6305e1001d73af38c"
+      },
+      "tests/test_watering_family32_normal01_touch84_bridge01.gd": {
+        "before": "4f9db8de2c51c8ebb3f29d0a51bbaf3dc2ddbada4fcbec65a879fec5dd7b18d2",
+        "after": "4f9db8de2c51c8ebb3f29d0a51bbaf3dc2ddbada4fcbec65a879fec5dd7b18d2"
+      }
+    },
+    "focal": {
+      "path": "test-results\\e1_touch_normal_net03_tx01\\touch_transaction01.json",
+      "sha256": "0a073357681a37bfc7f217fe66c6f383ddfe6c1389adaee047670220bd27a5ac"
+    },
+    "full84": {
+      "wrapper_sha256": "50accd26e96fcc1fdf4ea03740bb3e3f5ab8bee10898725256ffcd2c4de340b8",
+      "worker_report_sha256": "cc29e73fe29068717b77a0c11f9e77c77f766c717d822d5f32ef23bec7b89dd0",
+      "suites": 84,
+      "fixed": 31
+    }
+  },
+  "passed": true,
+  "build_exported": false,
+  "normal": {
+    "sha256": "a649c742f5057296ca2636f90002a049d17d1c97e7c013e3a5f7bd22a29ff2a3",
+    "checks": 27,
+    "images": 3
+  },
+  "preflight_sha256": "be7d56dd939995794a39c5a0c35fd61af6676f624ce989ac6e990ac56940c3c8",
+  "preserved_after": {
+    "scripts/main.gd": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+    "scripts/game_state.gd": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "assets/art/rod_actions_v1/publication.json": "c29b80a90ae559dc29dd72c61dd12022d85c98ba4f3a3dd304e36a8edcf8dad7",
+    "tools/test-rod-net-release-v11.ps1": "8b76df76738bcf82c3682efac9761b26c164b609665accb2b0644a1a113e9a6b",
+    "net": "3723cd9f4c0697f8de064d37dbae8388a1c3bcc8665ca6007ef42b61f30c27de"
+  },
+  "archive_sha256": "fe63fab1900d2956965f38c82dc0fdbcda1ecc6118151fe8024cc4ff699629cf",
+  "archive_entries": 303
+}

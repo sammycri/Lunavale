@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/first_game_fundo.png" id="Base"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/first_game_dedos.png" id="L0"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/first_game_jogador.png" id="L1"]
+
+[resource]
+metadata/base = ExtResource("Base")
+metadata/layers = [{"motion": &"keyboard", "at": Vector2(116, 278), "texture": ExtResource("L0")}, {"motion": &"platformer", "at": Vector2(358, 144), "texture": ExtResource("L1")}]

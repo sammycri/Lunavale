@@ -1,0 +1,256 @@
+{
+  "status": "EXPERIMENTAL_RIG_PROPOSAL_ONLY_NO_ATLAS_OR_RUNTIME_PROFILE",
+  "profile_source": {
+    "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/integration01/profile_pending01.json",
+    "sha256": "de2391c0ca3c9fe1ae1103ddc8b07bb4f1da03c9ef01bc07a84dfd1040622ae7"
+  },
+  "dataset_id_proposed": "BL01105_northeast_lowered_pilot01",
+  "direction": "up_right",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "locked_keys": [
+    0,
+    1,
+    4
+  ],
+  "locked_policy": "Copy originalNEframes/observations literal; only future atlas layer path/hash differs",
+  "new_key_frames": {
+    "2": {
+      "start_phase": 0.29473684210526313,
+      "authored_key": "contact",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          44,
+          47
+        ],
+        "secondary_hand": [
+          50,
+          44
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "up_right_north_middle",
+        "visible": true,
+        "origin": [
+          44,
+          47
+        ],
+        "rotation": 0.6435011087932843,
+        "depth": -10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            44,
+            47
+          ],
+          "rgba": "#fea15bff",
+          "observed": true,
+          "note": "LEFT far lower hand at handle butt. Real skin linked to its own cuff below/left of near forearm; proximal chain partly behind torso."
+        },
+        "secondary": {
+          "pixel": [
+            50,
+            44
+          ],
+          "rgba": "#f8c17dff",
+          "active": true,
+          "note": "RIGHT near upper hand, connected through visible near sleeve and cuff."
+        },
+        "hidden_primary": false
+      }
+    },
+    "3": {
+      "start_phase": 0.37894736842105264,
+      "authored_key": "followthrough",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          44,
+          48
+        ],
+        "secondary_hand": [
+          50,
+          44
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "up_right_north_middle",
+        "visible": true,
+        "origin": [
+          44,
+          48
+        ],
+        "rotation": 0.5191461142465229,
+        "depth": -10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            44,
+            48
+          ],
+          "rgba": "#fea15bff",
+          "observed": true,
+          "note": "LEFT far lower hand at handle butt. Real skin linked to its own cuff below/left of near forearm; proximal chain partly behind torso."
+        },
+        "secondary": {
+          "pixel": [
+            50,
+            44
+          ],
+          "rgba": "#f8c17dff",
+          "active": true,
+          "note": "RIGHT near upper hand, connected through visible near sleeve and cuff."
+        },
+        "hidden_primary": false
+      }
+    }
+  },
+  "actual_source_observations": [
+    {
+      "index": 2,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/01.png",
+      "whole_source_sha256": "d8df743321a3625ded795fbb22dad52fc1fd2861877249d2ea80db6751c2dfc3",
+      "source_job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+      "source_output_index": 1,
+      "observed_actual_palms": [
+        {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            44,
+            47
+          ],
+          "actual_rgba": "#fea15bff",
+          "visible": true,
+          "active": true
+        },
+        {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            50,
+            44
+          ],
+          "actual_rgba": "#f8c17dff",
+          "visible": true,
+          "active": true
+        }
+      ],
+      "frame_tool": {
+        "view_id": "up_right_north_middle",
+        "visible": true,
+        "origin": [
+          44,
+          47
+        ],
+        "rotation": 0.6435011087932843,
+        "depth": -10
+      },
+      "rotation_degrees": 36.86989764584401,
+      "grip_distance": 6.708203932499369,
+      "ideal_secondary_length_error": 0.0
+    },
+    {
+      "index": 3,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+      "whole_source_sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b",
+      "source_job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+      "source_output_index": 2,
+      "observed_actual_palms": [
+        {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            44,
+            48
+          ],
+          "actual_rgba": "#fea15bff",
+          "visible": true,
+          "active": true
+        },
+        {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            50,
+            44
+          ],
+          "actual_rgba": "#f8c17dff",
+          "visible": true,
+          "active": true
+        }
+      ],
+      "frame_tool": {
+        "view_id": "up_right_north_middle",
+        "visible": true,
+        "origin": [
+          44,
+          48
+        ],
+        "rotation": 0.5191461142465229,
+        "depth": -10
+      },
+      "rotation_degrees": 29.74488129694222,
+      "grip_distance": 7.211102550927978,
+      "ideal_secondary_length_error": 0.5028986184286088
+    }
+  ],
+  "tool_geometry_source": "Existing north_middlePNG/anchors/segments in each tier, unmodified; no alias or newtoolraster",
+  "tool_metadata_additions_proposed": {
+    "view_id": "up_right_north_middle",
+    "count": 4,
+    "review_status": "pending",
+    "dataset_id": "BL01105_northeast_lowered_pilot01",
+    "copy_geometric_definition_from": "up_left_north_middle per tier; rename semantic id/view prefix and bind onlyNEdataset",
+    "equipment_definitions_after_proposed": 68,
+    "source_closure_after_proposed": 45
+  },
+  "limits": [
+    "Actual skin is observed; rig silhouette/occlusion/grip quantization are not yet rendered",
+    "K3raw lower wrist changed1pixel; its own angle follows actual palms rather than copyingK2",
+    "No target, feet, camera, tool length, tolerance or clock changed",
+    "No tool/atlas/profile/descriptor has been installed by this proposal"
+  ]
+}

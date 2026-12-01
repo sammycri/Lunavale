@@ -1,0 +1,48 @@
+{
+  "status": "FROZEN_REAL_SOURCE_WITH_SERVICE_TECHNICAL_FAILURE_FOR_BODY_QA",
+  "source_operation_id": "f52dd7e5-0703-4e63-9d20-c33801f2108f",
+  "operation_type": "pixelart_workbench.draw",
+  "source_output_index": 0,
+  "whole_source": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/candidate01.png",
+  "whole_source_sha256": "9e8841fe7dc9a2ab5ed527a17b1db311a5ece245d5da1a443db79c70db9b1ea1",
+  "input_source": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+    "sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b"
+  },
+  "recipe": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native_plan03/recipe_proposed03.json",
+    "sha256": "afd97b1c6721ad65e0e7f833ebef7f008a8bbc786c593aeb256b4e4a14e68631"
+  },
+  "operation_receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/receipt_draw01.json",
+    "sha256": "fd280eb1ec5913dd4f8e33424e892735cbd9d68f4e27eb169fb5acc3b0fcc5a2"
+  },
+  "NPZ": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/layers01.npz",
+    "sha256": "7804f4c3c3ad265fb26bd193496c532dd0f5e5da281b659ab55333d51ca00a77"
+  },
+  "server_recipe": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/recipe_server01.json",
+    "sha256": "ee5628d52136b1c67f3ef13a950a3f415831681d1ccac337191825299e902e5d"
+  },
+  "literal_preview": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/preview_literal01.png",
+    "sha256": "7102fc8cbe2a605c17057458ab8c7db0106e01e628e83457ac4b7119f74d0691"
+  },
+  "actual_guards": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/actual_guards01.json",
+    "sha256": "e92a8f618dc7fe1104ecd60f75e5476824bb144aa60d78121e18bd6e4f6c88e2"
+  },
+  "comparison": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native03_source01/comparison_receipt01.json",
+    "sha256": "00d37335653da51a0188d562077302eb650562735ee73dd30d4b32246b9905d9"
+  },
+  "service_state_preserved": "technical_failure",
+  "classification_issue": "All6actual layernames lack defaultBodyprefix; failedguardIDset exactly matches sourcepixel regions if Body frame is empty. FullPNG/NPZvisible are actual and exact to prediction.",
+  "body_anatomy_QA_pending": true,
+  "atlas_authorized": false,
+  "rig_approved": false,
+  "profile_approved": false,
+  "publication": false,
+  "no_retry_performed": true
+}

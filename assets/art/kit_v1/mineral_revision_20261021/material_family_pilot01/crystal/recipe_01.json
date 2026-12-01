@@ -1,0 +1,1015 @@
+{
+  "job": {
+    "canvas": [
+      40,
+      40
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "south",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": false,
+    "require_clear_border": true,
+    "overview_scale": 8
+  },
+  "scene": {
+    "version": 1,
+    "template": "layered-drawing-v1",
+    "palette": {
+      "ink": "#252b37",
+      "shadow": "#30372f",
+      "host_dark": "#3e474d",
+      "host_mid": "#626e6c",
+      "host_lit": "#8a9385",
+      "crystal_shade": "#3b5b70",
+      "crystal_base": "#527b91",
+      "crystal_mid": "#6ea4ac",
+      "crystal_lit": "#9acdd0",
+      "crystal_glint": "#d4e3d5",
+      "violet": "#736f9c",
+      "violet_lit": "#9f9fc0",
+      "root_dark": "#465d66"
+    },
+    "layers": [
+      {
+        "id": "shadow",
+        "name": "Contact shadow - low crystal host"
+      },
+      {
+        "id": "host",
+        "name": "Body - angular rooted host"
+      },
+      {
+        "id": "terrace",
+        "name": "Body - exposed work terrace"
+      },
+      {
+        "id": "prisms",
+        "name": "Body - three unequal prisms"
+      },
+      {
+        "id": "facets",
+        "name": "Body - coherent crystal facets"
+      },
+      {
+        "id": "roots",
+        "name": "Body - embedded roots and stone lips"
+      },
+      {
+        "id": "light",
+        "name": "Body - sparse facet light"
+      }
+    ],
+    "views": {
+      "south": {
+        "parts": {},
+        "nodes": {
+          "support": {
+            "layer": "shadow",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    9,
+                    30
+                  ],
+                  [
+                    17,
+                    29
+                  ],
+                  [
+                    29,
+                    30
+                  ],
+                  [
+                    34,
+                    32
+                  ],
+                  [
+                    30,
+                    34
+                  ],
+                  [
+                    21,
+                    35
+                  ],
+                  [
+                    12,
+                    33
+                  ]
+                ],
+                "color": "shadow"
+              }
+            ]
+          },
+          "angular_host": {
+            "layer": "host",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    5,
+                    23
+                  ],
+                  [
+                    7,
+                    19
+                  ],
+                  [
+                    11,
+                    17
+                  ],
+                  [
+                    15,
+                    14
+                  ],
+                  [
+                    22,
+                    13
+                  ],
+                  [
+                    28,
+                    15
+                  ],
+                  [
+                    31,
+                    18
+                  ],
+                  [
+                    34,
+                    20
+                  ],
+                  [
+                    36,
+                    24
+                  ],
+                  [
+                    34,
+                    29
+                  ],
+                  [
+                    29,
+                    31
+                  ],
+                  [
+                    24,
+                    33
+                  ],
+                  [
+                    20,
+                    34
+                  ],
+                  [
+                    13,
+                    32
+                  ],
+                  [
+                    9,
+                    29
+                  ],
+                  [
+                    6,
+                    28
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    7,
+                    23
+                  ],
+                  [
+                    9,
+                    20
+                  ],
+                  [
+                    13,
+                    18
+                  ],
+                  [
+                    16,
+                    16
+                  ],
+                  [
+                    22,
+                    15
+                  ],
+                  [
+                    27,
+                    17
+                  ],
+                  [
+                    30,
+                    20
+                  ],
+                  [
+                    33,
+                    22
+                  ],
+                  [
+                    34,
+                    25
+                  ],
+                  [
+                    32,
+                    28
+                  ],
+                  [
+                    27,
+                    30
+                  ],
+                  [
+                    23,
+                    31
+                  ],
+                  [
+                    20,
+                    32
+                  ],
+                  [
+                    14,
+                    30
+                  ],
+                  [
+                    11,
+                    27
+                  ],
+                  [
+                    8,
+                    26
+                  ]
+                ],
+                "color": "host_dark"
+              }
+            ]
+          },
+          "exposed_terrace": {
+            "layer": "terrace",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    7,
+                    23
+                  ],
+                  [
+                    10,
+                    20
+                  ],
+                  [
+                    16,
+                    15
+                  ],
+                  [
+                    22,
+                    14
+                  ],
+                  [
+                    28,
+                    17
+                  ],
+                  [
+                    30,
+                    20
+                  ],
+                  [
+                    33,
+                    23
+                  ],
+                  [
+                    28,
+                    26
+                  ],
+                  [
+                    21,
+                    25
+                  ],
+                  [
+                    16,
+                    27
+                  ],
+                  [
+                    11,
+                    25
+                  ]
+                ],
+                "color": "host_mid"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    16,
+                    16
+                  ],
+                  [
+                    21,
+                    15
+                  ],
+                  [
+                    25,
+                    17
+                  ],
+                  [
+                    24,
+                    20
+                  ],
+                  [
+                    18,
+                    20
+                  ],
+                  [
+                    15,
+                    18
+                  ]
+                ],
+                "color": "host_lit"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    27
+                  ],
+                  [
+                    16,
+                    28
+                  ],
+                  [
+                    20,
+                    27
+                  ],
+                  [
+                    23,
+                    29
+                  ],
+                  [
+                    21,
+                    32
+                  ],
+                  [
+                    15,
+                    30
+                  ]
+                ],
+                "color": "host_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    24
+                  ],
+                  [
+                    24,
+                    27
+                  ],
+                  [
+                    25,
+                    29
+                  ]
+                ],
+                "color": "host_dark",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    11,
+                    25
+                  ],
+                  [
+                    13,
+                    27
+                  ]
+                ],
+                "color": "ink",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "unequal_prisms": {
+            "layer": "prisms",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    7,
+                    13
+                  ],
+                  [
+                    9,
+                    6
+                  ],
+                  [
+                    12,
+                    5
+                  ],
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    15,
+                    20
+                  ],
+                  [
+                    12,
+                    23
+                  ],
+                  [
+                    8,
+                    20
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    9,
+                    13
+                  ],
+                  [
+                    10,
+                    8
+                  ],
+                  [
+                    12,
+                    7
+                  ],
+                  [
+                    13,
+                    12
+                  ],
+                  [
+                    13,
+                    20
+                  ],
+                  [
+                    11,
+                    21
+                  ],
+                  [
+                    9,
+                    19
+                  ]
+                ],
+                "color": "crystal_base"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    14
+                  ],
+                  [
+                    27,
+                    9
+                  ],
+                  [
+                    29,
+                    11
+                  ],
+                  [
+                    31,
+                    16
+                  ],
+                  [
+                    29,
+                    21
+                  ],
+                  [
+                    26,
+                    19
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    27,
+                    14
+                  ],
+                  [
+                    28,
+                    11
+                  ],
+                  [
+                    29,
+                    14
+                  ],
+                  [
+                    29,
+                    18
+                  ],
+                  [
+                    28,
+                    19
+                  ],
+                  [
+                    27,
+                    18
+                  ]
+                ],
+                "color": "violet"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    30,
+                    20
+                  ],
+                  [
+                    33,
+                    16
+                  ],
+                  [
+                    35,
+                    19
+                  ],
+                  [
+                    34,
+                    25
+                  ],
+                  [
+                    31,
+                    27
+                  ],
+                  [
+                    29,
+                    24
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    31,
+                    20
+                  ],
+                  [
+                    33,
+                    18
+                  ],
+                  [
+                    33,
+                    22
+                  ],
+                  [
+                    32,
+                    25
+                  ],
+                  [
+                    31,
+                    24
+                  ]
+                ],
+                "color": "crystal_base"
+              }
+            ]
+          },
+          "coherent_facets": {
+            "layer": "facets",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    10,
+                    9
+                  ],
+                  [
+                    12,
+                    7
+                  ],
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    11,
+                    17
+                  ],
+                  [
+                    11,
+                    20
+                  ],
+                  [
+                    9,
+                    18
+                  ],
+                  [
+                    9,
+                    13
+                  ]
+                ],
+                "color": "crystal_mid"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    8
+                  ],
+                  [
+                    13,
+                    12
+                  ],
+                  [
+                    13,
+                    20
+                  ],
+                  [
+                    12,
+                    21
+                  ],
+                  [
+                    11,
+                    17
+                  ],
+                  [
+                    12,
+                    13
+                  ]
+                ],
+                "color": "crystal_lit"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    8,
+                    14
+                  ],
+                  [
+                    9,
+                    12
+                  ],
+                  [
+                    9,
+                    18
+                  ],
+                  [
+                    11,
+                    21
+                  ],
+                  [
+                    9,
+                    20
+                  ]
+                ],
+                "color": "crystal_shade"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    28,
+                    11
+                  ],
+                  [
+                    29,
+                    14
+                  ],
+                  [
+                    28,
+                    18
+                  ],
+                  [
+                    27,
+                    17
+                  ],
+                  [
+                    27,
+                    14
+                  ]
+                ],
+                "color": "violet_lit"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    29,
+                    14
+                  ],
+                  [
+                    30,
+                    16
+                  ],
+                  [
+                    28,
+                    20
+                  ],
+                  [
+                    28,
+                    18
+                  ]
+                ],
+                "color": "crystal_shade"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    18
+                  ],
+                  [
+                    34,
+                    20
+                  ],
+                  [
+                    33,
+                    24
+                  ],
+                  [
+                    32,
+                    25
+                  ],
+                  [
+                    32,
+                    21
+                  ]
+                ],
+                "color": "crystal_lit"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    30,
+                    21
+                  ],
+                  [
+                    31,
+                    20
+                  ],
+                  [
+                    31,
+                    24
+                  ],
+                  [
+                    32,
+                    25
+                  ],
+                  [
+                    30,
+                    24
+                  ]
+                ],
+                "color": "crystal_shade"
+              }
+            ]
+          },
+          "embedded_roots": {
+            "layer": "roots",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    8,
+                    20
+                  ],
+                  [
+                    10,
+                    21
+                  ],
+                  [
+                    12,
+                    22
+                  ],
+                  [
+                    15,
+                    20
+                  ],
+                  [
+                    16,
+                    22
+                  ],
+                  [
+                    12,
+                    24
+                  ],
+                  [
+                    9,
+                    23
+                  ]
+                ],
+                "color": "host_mid"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    19
+                  ],
+                  [
+                    27,
+                    20
+                  ],
+                  [
+                    29,
+                    20
+                  ],
+                  [
+                    30,
+                    22
+                  ],
+                  [
+                    27,
+                    23
+                  ],
+                  [
+                    24,
+                    21
+                  ]
+                ],
+                "color": "host_mid"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    29,
+                    24
+                  ],
+                  [
+                    31,
+                    25
+                  ],
+                  [
+                    34,
+                    24
+                  ],
+                  [
+                    33,
+                    27
+                  ],
+                  [
+                    30,
+                    28
+                  ],
+                  [
+                    28,
+                    26
+                  ]
+                ],
+                "color": "host_dark"
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    13,
+                    22,
+                    "root_dark"
+                  ],
+                  [
+                    14,
+                    22,
+                    "crystal_base"
+                  ],
+                  [
+                    27,
+                    21,
+                    "root_dark"
+                  ],
+                  [
+                    29,
+                    22,
+                    "violet"
+                  ],
+                  [
+                    31,
+                    26,
+                    "root_dark"
+                  ]
+                ]
+              }
+            ]
+          },
+          "sparse_light": {
+            "layer": "light",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    10,
+                    8
+                  ],
+                  [
+                    11,
+                    7
+                  ]
+                ],
+                "color": "crystal_glint",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    12,
+                    10
+                  ],
+                  [
+                    12,
+                    13
+                  ]
+                ],
+                "color": "crystal_glint",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    28,
+                    12,
+                    "crystal_glint"
+                  ],
+                  [
+                    33,
+                    19,
+                    "crystal_glint"
+                  ],
+                  [
+                    19,
+                    16,
+                    "host_lit"
+                  ],
+                  [
+                    20,
+                    16,
+                    "host_lit"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

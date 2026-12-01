@@ -1,0 +1,13 @@
+# S/run7 — um piloto de continuidade da roupa
+
+21/10/2026. **Candidato aguardando revisão independente da coordenação.** Uma autoria gratuita por PixelLab Workbench,0incluídas/US$0; nenhuma geraçãoAI, importação, GPU ou publicação. Não corrige/empresta cobertura aos outros7quadros.
+
+`source_run7.png` é cópia literal de `motion_v3/hero/dash/down/07.png`, resolvida como **run S/7** após overlays. `source_idle0.png` é o endpoint original. `candidate_run7.png` adiciona a alça sobre a inclinação existente do peito e uma bolsa pequena dentro do contorno da roupa/cintura, sob a posição da mão levantada. Não foi colado torso do idle. As cores vêm da rampa de couro já presente na família original/idle.
+
+Comparar `comparison_native1x.png` primeiro e `comparison_native3x.png` para detalhe: original/piloto/idle com registro aplicado uma vez na prancha. `comparison_cpu47.png` aproxima a escala47/56 em CPU e está marcada assim; **não é screenshot do Main**, prova de importação, emenda temporal ou controlador. Nenhum resultado foi atribuído ao motor com base nessa prévia.
+
+O Workbench importou a fonte no ID `4c6192c0-e4f2-4b03-b29b-a7bdd55ece39`; a única edição válida é `bb7858b3-b9d4-42eb-a9a0-06686904fcc9`. `changes.json` guarda cada RGBA esperado e substituição, e `workbench_receipt.json` preserva o retorno. São **58 pixels alterados**, todos na máscara declarada, nenhuma diferença de alpha nos4096pixels e nenhuma alteração fora da máscara. Cabelo/rosto, mãos/cuffs, silhueta, pernas/botas e apoio não foram redesenhados. Canvas64×64, pivô32,60 e **registro0,4** do frame original permanecem; `candidate_frame.json` é somente uma proposta de referência em memória, não um catálogo.
+
+`contract.json`/`mask_contract.json` definem a proteção; `audit.json` lista todas as diferenças e hashes. As fontes normais continuam byte a byte iguais. `prepare_recipe.py` constrói a receita guardada; a pintura foi executada pelo Workbench, não por um script local de edição de imagem. A primeira preparação local parou na proteção da gola, e a chamada dependente sem JSON válido foi recusada sem desenho. O histórico inválido está em `preparation_history.md`; a máscara foi estreitada, sem relaxar a proteção. Não houve outra candidata gerada ou retryAI.
+
+O índice desta pasta identifica a versão entregue. É um piloto de roupa estático: não aprova animação, Main47, transição7→idle ou sourceS2/3 da parada retida. A coordenação revisará esta arte antes de qualquer ampliação aS0..6 e às derivadas de parada. Publicar só run7 agora faria a alça aparecer/desaparecer dentro da própria corrida, portanto o catálogo normal permanece intacto. E/N continuam em suas frentes próprias.

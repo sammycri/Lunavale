@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/city_fundo.png" id="Base"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/city_apresentador.png" id="L0"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/city_plateia.png" id="L1"]
+
+[resource]
+metadata/base = ExtResource("Base")
+metadata/layers = [{"motion": &"speaker", "at": Vector2(522, 133), "texture": ExtResource("L0")}, {"motion": &"audience", "at": Vector2(0, 199), "texture": ExtResource("L1")}]

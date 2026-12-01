@@ -1,0 +1,221 @@
+{
+  "schema": "unrendered_resource_geometry_design_v1",
+  "kind": "stone",
+  "variant_id": "stone_1x2_large01_prepared",
+  "tile_size": [
+    1,
+    2
+  ],
+  "profile_id": "lv47-pixel-camera1",
+  "planned_source_path": "res://assets/art/tile_resources_v1/large_family01/stone_1x2/take01/source.png",
+  "native_canvas": [
+    40,
+    80
+  ],
+  "planned_draw_size": [
+    34,
+    67
+  ],
+  "nominal_world_scale": 0.8392857142857143,
+  "raster_scale": [
+    0.85,
+    0.8375
+  ],
+  "ground_anchor_native": [
+    20,
+    45
+  ],
+  "support_polygon_native": [
+    [
+      14,
+      21
+    ],
+    [
+      23,
+      20
+    ],
+    [
+      31,
+      29
+    ],
+    [
+      34,
+      41
+    ],
+    [
+      33,
+      54
+    ],
+    [
+      28,
+      64
+    ],
+    [
+      26,
+      69
+    ],
+    [
+      17,
+      70
+    ],
+    [
+      9,
+      61
+    ],
+    [
+      6,
+      49
+    ],
+    [
+      7,
+      36
+    ],
+    [
+      12,
+      26
+    ]
+  ],
+  "face_polygon_native": [
+    [
+      14,
+      17
+    ],
+    [
+      22,
+      15
+    ],
+    [
+      26,
+      23
+    ],
+    [
+      26,
+      29
+    ],
+    [
+      31,
+      35
+    ],
+    [
+      31,
+      43
+    ],
+    [
+      28,
+      49
+    ],
+    [
+      26,
+      55
+    ],
+    [
+      19,
+      57
+    ],
+    [
+      13,
+      51
+    ],
+    [
+      11,
+      42
+    ],
+    [
+      10,
+      33
+    ]
+  ],
+  "face_height_world": 10.05,
+  "sort_anchor_native": [
+    20,
+    69
+  ],
+  "impact_anchor_native": [
+    20,
+    33
+  ],
+  "source_sha256": null,
+  "source_png_exists": false,
+  "drawing_authorized": false,
+  "state": "RECIPE_PREPARED_ONLY_NO_OPERATION",
+  "authorship": "Own long N-S grounded slab/ridge with narrow receding rear shoulder, broken right ledge and forward heavy toe. Mapdepth, not a vertical tower, rotated2x1 or stretched small/bigstone.",
+  "geometry_intent": "Own mass and faceheight from crown-to-support relationship, not global12 or actor/tool fitting. Bothaxes use commonraster rounding; allpoints provisional until actual PNG alpha/surface measured.",
+  "planned_support_centroid": [
+    20.0,
+    45.0
+  ],
+  "planned_face_projection_inside_support": true,
+  "planned_vector_envelope_exclusive": [
+    4,
+    9,
+    37,
+    75
+  ],
+  "four_conservative_rounding_edges": [
+    {
+      "common_rounding_offset_world": [
+        -0.5,
+        -0.5
+      ],
+      "planned_vector_envelope_edges_world": [
+        -14.1,
+        -30.650000000000002,
+        13.95,
+        24.625
+      ],
+      "inside_reservation": true
+    },
+    {
+      "common_rounding_offset_world": [
+        -0.5,
+        0.5
+      ],
+      "planned_vector_envelope_edges_world": [
+        -14.1,
+        -29.650000000000002,
+        13.95,
+        25.625
+      ],
+      "inside_reservation": true
+    },
+    {
+      "common_rounding_offset_world": [
+        0.5,
+        -0.5
+      ],
+      "planned_vector_envelope_edges_world": [
+        -13.1,
+        -30.650000000000002,
+        14.95,
+        24.625
+      ],
+      "inside_reservation": true
+    },
+    {
+      "common_rounding_offset_world": [
+        0.5,
+        0.5
+      ],
+      "planned_vector_envelope_edges_world": [
+        -13.1,
+        -29.650000000000002,
+        14.95,
+        25.625
+      ],
+      "inside_reservation": true
+    }
+  ],
+  "requirements": [
+    "Wait accepted stone2x2 Main12pairs and rootexplicit operation release",
+    "Native single own connected source with real rectangular footprint; no repeated/stretched/rotated/mirrored oldsource",
+    "Measureactualalpha/face/centroid/sort/height and revise metadata ifsourcepointtransparent",
+    "NativeQA then rootcompile/Main eachoccupiedcell/LOS/sort/spark/HPdepletion; no acceptance from vectorchecks",
+    "Generator/save/persistence/distribution/publication and E2states remainseparate backlogdependencies"
+  ],
+  "source_pixels_input": 0,
+  "cost_prepared_exact_operation": {
+    "AI_included": 0,
+    "usd": 0,
+    "not_submitted": true
+  }
+}

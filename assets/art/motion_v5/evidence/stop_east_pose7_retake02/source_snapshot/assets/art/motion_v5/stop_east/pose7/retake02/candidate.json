@@ -1,0 +1,143 @@
+{
+  "dataset_id": "hero_stop_east_source7_own_recovery_retake02",
+  "review_status": "pending_independent_temporal_and_controller_review",
+  "duration_seconds": 0.2,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/right/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose7/retake02/source_frames/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose7/retake02/source_frames/08.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.18,
+      0.4,
+      0.75
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    }
+  },
+  "scope": "Own E7 finite recovery reselection. Raw2..7 run again and are retained/excluded. Original source7 and original idle dictionaries are literal; generated intermediates share the standard native idle registration with no offsets/bbox corrections. Art bench only, controller and independent acceptance pending.",
+  "selection": {
+    "service_frames_kept": [
+      1,
+      8
+    ],
+    "service_frames_omitted": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "labels": [
+      "run7 original",
+      "E7 raw1",
+      "E7 raw8",
+      "idle original"
+    ],
+    "included_cost": 1,
+    "usd": 0,
+    "approval_inherited": false
+  }
+}

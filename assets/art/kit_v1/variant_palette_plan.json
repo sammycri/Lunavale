@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0.0",
+  "status": "planned_not_drawn_or_published",
+  "base_source": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+  "base_sha256": "9bdb16adcbd77c88659a26bcd2d5e5662e4fe3ad898a8e8e5f129546d4ad850c",
+  "geometry": "res://assets/art/kit_v1/geometry/stone_03.json",
+  "gate": "Only draw after root's physical stone03 pilot passes Main and progressive12floor exploration. No generations or variant files created by this plan.",
+  "common_policy": {
+    "native_canvas": [
+      40,
+      40
+    ],
+    "preserve_alpha_exactly": true,
+    "preserve_pivot_and_polygons": true,
+    "global_scale_only": "47/56",
+    "no_world_tint": true,
+    "base_ramp": [
+      "#273e37",
+      "#3c5550",
+      "#566861",
+      "#6e7b70",
+      "#879184",
+      "#a0a58e",
+      "#b8b69a"
+    ],
+    "light_direction": "upper-left",
+    "material_rule": "Native small ore seams integrated into top/front planes, not scattered decals. The stone remains recognisable; materials change selected clusters, not the whole source by a tint."
+  },
+  "variants": {
+    "copper": {
+      "ramp": {
+        "dark": "#754636",
+        "mid": "#ad704c",
+        "light": "#d1a073"
+      },
+      "placement": "Two connected branching seams through upper plane and a small exposed continuation on the front. Upper-left faces catch the warm highlight; retain stone between seams.",
+      "maximum_ore_coverage_fraction": 0.16
+    },
+    "iron": {
+      "ramp": {
+        "dark": "#4b5b61",
+        "mid": "#86999a",
+        "light": "#bec8bc"
+      },
+      "placement": "Compact dense metallic seam with a broad quiet cluster and one narrow break. Cool desaturated steel distinguishes it from warm plain stone without bright blue.",
+      "maximum_ore_coverage_fraction": 0.14
+    },
+    "crystal": {
+      "ramp": {
+        "dark": "#35616b",
+        "mid": "#5c9fa5",
+        "light": "#b0d9cf"
+      },
+      "placement": "Angular cool mineral vein inside the existing silhouette, small facets catching light. No protruding spikes, glow halo or alpha change; those would require a new geometry review.",
+      "maximum_ore_coverage_fraction": 0.18
+    }
+  },
+  "review_required": [
+    "Compare stone/copper/iron/crystal together at logical1x with hero and accepted ground",
+    "Confirm all material variants keep exact alpha and canonical geometry",
+    "Verify legibility without whole-rock tint and at night",
+    "Recheck actual contact/selection and reward IDs through ordinary input; palette is not proof of functionality"
+  ]
+}

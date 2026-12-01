@@ -1,0 +1,30 @@
+{
+  "schema": "lv_exploration_state_source_handoff_6",
+  "date": "2026-10-29",
+  "stage": "test_floor_domain_successor_ready_for_root_execution",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "fa2f05e76bf150631921ab1400c925c27e6cebac3fcb6ab21785b5e759b7c56c",
+      "bytes": 18743
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "ce6dabd18809f0582219980e0e44c9c7702c3f04fd96381e878d0262aac6a35b",
+      "bytes": 19947
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_floor_bound06.gd.txt",
+      "sha256": "ae7c2fe6d970cac9af0f238390e7c8140e7ea80e3ea1edc033545182ee3631b8",
+      "bytes": 19694
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/facade01_failed_report06.json",
+      "sha256": "cbf82304c5a24d3afc63d8d8c4f2c5a91af774722fa1272e314ff4b54a290e05",
+      "bytes": 8457
+    }
+  ],
+  "facade_changed": false,
+  "reason": "Native facade01:313checks19cases1failure. Harness home_endless_million chose index1000001 outside persisted-floor domain; now tests unvisited999999 and explicit refusal1000001. All validation/generator/domain rules unchanged. Failed report preserved byte exact.",
+  "agent_ran_godot": false
+}

@@ -1,0 +1,13 @@
+# Reparo02 — inicialização explícita do leitor semântico normal
+
+O primeiro headless falhou antes de instanciar Main, na linha109: o harness leu `_manifest` imediatamente após `Motion.reload()` e tentou acessar `actors` num cache vazio. O runner encerrou por timeout240s; console e record de `headless01` permanecem intactos. GPU01_valid3 não foi executado. Não é evidência de defeito na arte, transação de água, save ou JSON normal.
+
+O probe nativo02 da coordenação mostrou `_loaded=false` e `_manifest={}` após `Motion.reload()`, o JSON normal integral depois de uma consulta pública `Motion.has_clip(...)`, e o mesmo esvaziamento após outro reload. A introspecção registrou o método nativo `Script.reload(keep_state=false)` e o static homônimo sem argumentos. O console/record do probe02 passou; probe01, que falhou somente na compilação da introspecção, foi preservado pela coordenação. Manifest normal no disco: SHA256 `3d60269f59a20143cda14ea30a4a59d3f4e6edf09124ef0f0b649481e0dbf0f3`.
+
+`tests/test_watering_east_current02.gd` faz a sequência explícita após **cada** reload: observa as chaves iniciais, chama o leitor público `has_clip`, captura o cache e lê o JSON do disco separadamente. Exige schema1, dictionaries `actors`/`equipment` e igualdade integral de chaves/valores/tipos não numéricos com o disco antes de fazer o merge. Não cria defaults silenciosos para mascarar falha. Se esse contrato falhar, grava diagnóstico e encerra antes de Main/merge. A pasta nova de evidência é criada cedo para permitir esse relatório de falha.
+
+O mesmo caminho inicializa e valida o catálogo no encerramento, antes de comparar a restauração contra a produção inicial. Também é usado na recusa de outro dono de override de save. O relatório novo registra ambas as inicializações, as chaves antes/depois do leitor público, hash do disco e igualdade exata. Não altera `SemanticMotion` normal nem o seletor de poses.
+
+O código01, freeze01 e handoff01 foram copiados literalmente para `previous01/`; os originais continuam intactos. Freeze02 preserva **todos os1100pins anteriores**, verificados um a um, e adiciona somente o novo harness02:1101pins. O harness01 permanece no coorte como referência histórica pinada, não como suíte executada. O próprio freeze é guardado separadamente, evitando autorreferência. A subclasse de apresentação, fixture e arte aceitas são as mesmas; casos, oráculos de rega/energia/input, guardas e capturas não mudaram.
+
+O autor não executou Godot. Novo headless02 deve passar antes de qualquer GPU02_valid3. Os dois resultados precisam de diretórios novos; nenhuma tentativa anterior deve ser substituída. A revisão artística Main e a hipótese de raster da troca idle continuam abertas, sem publicação.

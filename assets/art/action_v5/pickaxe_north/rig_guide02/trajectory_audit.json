@@ -1,0 +1,482 @@
+{
+  "scope": "Pure rigid N path plus nominal two-link arms. No target data, solver, contact, painting, body, anatomy or occlusion certification.",
+  "trajectory_sha256": "0f3d5da162d3d5f220fa21c304fa2d0b96edbb1f3ccec9ed3a994efcec15109d",
+  "source_sha256": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4",
+  "dense_samples": 10001,
+  "length_failures": [],
+  "active_ground_distance_max": 25.0,
+  "max25_active_only_pass": true,
+  "minimum_upper_margins": {
+    "left": {
+      "phase": 0.5,
+      "grip": "grip_primary",
+      "wrist_world": [
+        4.662323344833289,
+        -11.987534507211873
+      ],
+      "wrist_native": [
+        37.555108666184346,
+        43.7169801616199
+      ],
+      "shoulder_native_hypothesis": [
+        29.95744680851064,
+        31.0
+      ],
+      "elbow_native_fixed_branch": [
+        30.83135538114436,
+        37.963209303667185
+      ],
+      "branch": 1,
+      "distance_native": 14.813711558369969,
+      "chain_min_native": 1.8317269960530114,
+      "chain_max_native": 15.867395843671211,
+      "upper_margin_native": 1.0536842853012427,
+      "lower_margin_native": 12.981984562316956,
+      "length_feasible": true
+    },
+    "right": {
+      "phase": 0.2,
+      "grip": "grip_secondary",
+      "wrist_world": [
+        2.5068294054920304,
+        -30.714951114348768
+      ],
+      "wrist_native": [
+        34.986860568245824,
+        21.403462502052534
+      ],
+      "shoulder_native_hypothesis": [
+        45.95744680851064,
+        31.0
+      ],
+      "elbow_native_fixed_branch": [
+        38.58082695215731,
+        27.746466613840617
+      ],
+      "branch": -1,
+      "distance_native": 14.575571837996597,
+      "chain_min_native": 0.7718328271539434,
+      "chain_max_native": 15.352682669443155,
+      "upper_margin_native": 0.7771108314465582,
+      "lower_margin_native": 13.803739010842653,
+      "length_feasible": true
+    }
+  },
+  "key_samples": [
+    {
+      "phase": 0.0,
+      "seconds": 0.0,
+      "tip": [
+        2.0,
+        -26.0
+      ],
+      "rotation_degrees": -15.0,
+      "active": false,
+      "ground_relative_feet": [
+        2.0,
+        -14.0
+      ],
+      "ground_distance": 14.142135623730951,
+      "arms": {
+        "left": {
+          "grip": "grip_primary",
+          "wrist_world": [
+            5.200142145599811,
+            -17.299657909435183
+          ],
+          "wrist_native": [
+            38.19591404582105,
+            37.38764163982191
+          ],
+          "shoulder_native_hypothesis": [
+            29.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            29.36707895483648,
+            37.992958300844364
+          ],
+          "branch": 1,
+          "distance_native": 10.424697028644225,
+          "chain_min_native": 1.8317269960530114,
+          "chain_max_native": 15.867395843671211,
+          "upper_margin_native": 5.442698815026986,
+          "lower_margin_native": 8.592970032591214,
+          "length_feasible": true
+        },
+        "right": {
+          "grip": "grip_secondary",
+          "wrist_world": [
+            6.763312878233467,
+            -21.194078279110187
+          ],
+          "wrist_native": [
+            40.058415344278174,
+            32.74748119935808
+          ],
+          "shoulder_native_hypothesis": [
+            45.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            44.066394556547124,
+            38.83734147401679
+          ],
+          "branch": -1,
+          "distance_native": 6.1524192605929064,
+          "chain_min_native": 0.7718328271539434,
+          "chain_max_native": 15.352682669443155,
+          "upper_margin_native": 9.200263408850248,
+          "lower_margin_native": 5.380586433438963,
+          "length_feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.08,
+      "seconds": 0.0336,
+      "tip": [
+        10.0,
+        -35.0
+      ],
+      "rotation_degrees": 20.0,
+      "active": false,
+      "ground_relative_feet": [
+        10.0,
+        -23.0
+      ],
+      "ground_distance": 25.079872407968907,
+      "arms": {
+        "left": {
+          "grip": "grip_primary",
+          "wrist_world": [
+            7.631091769242268,
+            -26.037570862810338
+          ],
+          "wrist_native": [
+            41.09236466122483,
+            26.976511312396195
+          ],
+          "shoulder_native_hypothesis": [
+            29.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            36.14391821083274,
+            34.313241854777715
+          ],
+          "branch": 1,
+          "distance_native": 11.839546309127261,
+          "chain_min_native": 1.8317269960530114,
+          "chain_max_native": 15.867395843671211,
+          "upper_margin_native": 4.02784953454395,
+          "lower_margin_native": 10.00781931307425,
+          "length_feasible": true
+        },
+        "right": {
+          "grip": "grip_secondary",
+          "wrist_world": [
+            11.14531402774296,
+            -28.331095371718042
+          ],
+          "wrist_native": [
+            45.27952309688523,
+            24.243801259229564
+          ],
+          "shoulder_native_hypothesis": [
+            45.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            38.725418608817236,
+            27.436607217995828
+          ],
+          "branch": -1,
+          "distance_native": 6.7901253290032875,
+          "chain_min_native": 0.7718328271539434,
+          "chain_max_native": 15.352682669443155,
+          "upper_margin_native": 8.562557340439866,
+          "lower_margin_native": 6.018292501849344,
+          "length_feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.16,
+      "seconds": 0.0672,
+      "tip": [
+        9.0,
+        -40.5
+      ],
+      "rotation_degrees": 40.0,
+      "active": false,
+      "ground_relative_feet": [
+        9.0,
+        -28.5
+      ],
+      "ground_distance": 29.88728826775691,
+      "arms": {
+        "left": {
+          "grip": "grip_primary",
+          "wrist_world": [
+            3.7086231181902,
+            -32.88828580807537
+          ],
+          "wrist_native": [
+            36.4187849918862,
+            18.81395733505913
+          ],
+          "shoulder_native_hypothesis": [
+            29.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            36.12884596787573,
+            27.658767829708957
+          ],
+          "branch": 1,
+          "distance_native": 13.793060826071427,
+          "chain_min_native": 1.8317269960530114,
+          "chain_max_native": 15.867395843671211,
+          "upper_margin_native": 2.0743350175997843,
+          "lower_margin_native": 11.961333830018415,
+          "length_feasible": true
+        },
+        "right": {
+          "grip": "grip_secondary",
+          "wrist_world": [
+            7.7953434235624375,
+            -33.84155906415691
+          ],
+          "wrist_native": [
+            41.28806875998929,
+            17.67814239164283
+          ],
+          "shoulder_native_hypothesis": [
+            45.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            40.640205437454746,
+            24.939724082029628
+          ],
+          "branch": -1,
+          "distance_native": 14.11647907579496,
+          "chain_min_native": 0.7718328271539434,
+          "chain_max_native": 15.352682669443155,
+          "upper_margin_native": 1.2362035936481952,
+          "lower_margin_native": 13.344646248641016,
+          "length_feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.2,
+      "seconds": 0.084,
+      "tip": [
+        0.0,
+        -37.0
+      ],
+      "rotation_degrees": 8.0,
+      "active": true,
+      "ground_relative_feet": [
+        0.0,
+        -25.0
+      ],
+      "ground_distance": 25.0,
+      "arms": {
+        "left": {
+          "grip": "grip_primary",
+          "wrist_world": [
+            -0.4537481065267861,
+            -27.740897727062233
+          ],
+          "wrist_native": [
+            31.45936395818085,
+            24.947015474138617
+          ],
+          "shoulder_native_hypothesis": [
+            29.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            36.91544026530509,
+            31.91450918814723
+          ],
+          "branch": 1,
+          "distance_native": 6.236535640465053,
+          "chain_min_native": 1.8317269960530114,
+          "chain_max_native": 15.867395843671211,
+          "upper_margin_native": 9.630860203206158,
+          "lower_margin_native": 4.404808644412042,
+          "length_feasible": true
+        },
+        "right": {
+          "grip": "grip_secondary",
+          "wrist_world": [
+            2.5068294054920304,
+            -30.714951114348768
+          ],
+          "wrist_native": [
+            34.986860568245824,
+            21.403462502052534
+          ],
+          "shoulder_native_hypothesis": [
+            45.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            38.58082695215731,
+            27.746466613840617
+          ],
+          "branch": -1,
+          "distance_native": 14.575571837996597,
+          "chain_min_native": 0.7718328271539434,
+          "chain_max_native": 15.352682669443155,
+          "upper_margin_native": 0.7771108314465582,
+          "lower_margin_native": 13.803739010842653,
+          "length_feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.35,
+      "seconds": 0.147,
+      "tip": [
+        0.0,
+        -28.5
+      ],
+      "rotation_degrees": -10.0,
+      "active": true,
+      "ground_relative_feet": [
+        0.0,
+        -16.5
+      ],
+      "ground_distance": 16.5,
+      "arms": {
+        "left": {
+          "grip": "grip_primary",
+          "wrist_world": [
+            2.429679861524585,
+            -19.55385457219704
+          ],
+          "wrist_native": [
+            34.89493770734844,
+            34.701790296956716
+          ],
+          "shoulder_native_hypothesis": [
+            29.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            26.35515472889473,
+            37.022747859003935
+          ],
+          "branch": 1,
+          "distance_native": 6.17106698867781,
+          "chain_min_native": 1.8317269960530114,
+          "chain_max_native": 15.867395843671211,
+          "upper_margin_native": 9.696328854993402,
+          "lower_margin_native": 4.339339992624798,
+          "length_feasible": true
+        },
+        "right": {
+          "grip": "grip_secondary",
+          "wrist_world": [
+            4.326323357477057,
+            -23.297216190363688
+          ],
+          "wrist_native": [
+            37.15476825571734,
+            30.241614751907097
+          ],
+          "shoulder_native_hypothesis": [
+            45.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            40.35119286799897,
+            36.79395519092937
+          ],
+          "branch": -1,
+          "distance_native": 8.835287085790252,
+          "chain_min_native": 0.7718328271539434,
+          "chain_max_native": 15.352682669443155,
+          "upper_margin_native": 6.5173955836529025,
+          "lower_margin_native": 8.063454258636309,
+          "length_feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.5,
+      "seconds": 0.21,
+      "tip": [
+        0.0,
+        -20.0
+      ],
+      "rotation_degrees": -25.0,
+      "active": true,
+      "ground_relative_feet": [
+        0.0,
+        -8.0
+      ],
+      "ground_distance": 8.0,
+      "arms": {
+        "left": {
+          "grip": "grip_primary",
+          "wrist_world": [
+            4.662323344833289,
+            -11.987534507211873
+          ],
+          "wrist_native": [
+            37.555108666184346,
+            43.7169801616199
+          ],
+          "shoulder_native_hypothesis": [
+            29.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            30.83135538114436,
+            37.963209303667185
+          ],
+          "branch": 1,
+          "distance_native": 14.813711558369969,
+          "chain_min_native": 1.8317269960530114,
+          "chain_max_native": 15.867395843671211,
+          "upper_margin_native": 1.0536842853012427,
+          "lower_margin_native": 12.981984562316956,
+          "length_feasible": true
+        },
+        "right": {
+          "grip": "grip_secondary",
+          "wrist_world": [
+            5.525487001349648,
+            -16.0942316298606
+          ],
+          "wrist_native": [
+            38.583558980331496,
+            38.8238942282512
+          ],
+          "shoulder_native_hypothesis": [
+            45.95744680851064,
+            31.0
+          ],
+          "elbow_native_fixed_branch": [
+            45.870101624504834,
+            39.06178459268362
+          ],
+          "branch": -1,
+          "distance_native": 10.751164708878333,
+          "chain_min_native": 0.7718328271539434,
+          "chain_max_native": 15.352682669443155,
+          "upper_margin_native": 4.601517960564822,
+          "lower_margin_native": 9.97933188172439,
+          "length_feasible": true
+        }
+      }
+    }
+  ],
+  "note": "Chosen fixed elbow branches are a line-guide hypothesis. Even length-feasible chains may be anatomically poor or occluded. No optimization of path/shoulders against resources is permitted."
+}

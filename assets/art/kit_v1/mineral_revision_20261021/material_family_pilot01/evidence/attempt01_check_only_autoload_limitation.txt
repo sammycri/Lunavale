@@ -1,0 +1,10 @@
+The headless editor import completed. A standalone --check-only invocation on comparison_gallery.gd was not a valid runtime check for this Main-derived Node2D: it reported Game identifier missing at inherited main.gd:156 because the standalone checker did not initialize the project's autoload. Exit code0 was not treated as success. No runtime code changed to circumvent this command.
+
+Godot Engine v4.7.2.stable.official.ed1daf0bf
+SCRIPT ERROR: Compile Error: Identifier not found: Game
+ at GDScript::reload (res://scripts/main.gd:156)
+SCRIPT ERROR: Compile Error: Failed to compile depended scripts.
+ at GDScript::reload (res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot01/comparison_gallery.gd:0)
+ERROR: Failed to load script comparison_gallery.gd with error Compilation failed.
+
+The SceneTree capture script's standalone parse completed, but actual project launch with autoloads is still required before any capture can count.

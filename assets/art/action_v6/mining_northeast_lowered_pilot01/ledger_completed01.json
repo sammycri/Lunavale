@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETED_ORIGINALS_FOR_BODY_QA_NO_ATLAS_OR_RIG",
+  "authorization": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/coordination_NE_lowered_job01.json",
+    "sha256": "d7387be033850e89c11c69f6f33e75422d9f056eb5078aa028847978319d35e6"
+  },
+  "QA": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_plan01_review.json",
+    "sha256": "dc9c78a8d94f3851a5357fa89e3f4be69271f01a0c7b58aee63ca0669b8945ee"
+  },
+  "request": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/request_proposed01.json",
+    "sha256": "2ca4269195ebda546e7524578cea55fabf18bc2b0c240f269cadc7612f024d4b"
+  },
+  "plan_freeze": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/freeze01.json",
+    "sha256": "eec582d5641657c0c5347575d69d9ee483c41e297b532475e9a38a3f3db200ed"
+  },
+  "maximum_generation_calls": 1,
+  "maximum_included_generations": 2,
+  "maximum_USD": 0,
+  "expected_outputs": 3,
+  "retry_allowed": false,
+  "paid_fallback_allowed": false,
+  "generation_calls_submitted": 1,
+  "balance_before_observed": {
+    "generations_remaining": 800,
+    "generations_used": 1200,
+    "credits_USD": 0,
+    "raw_receipt": {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_before01.json",
+      "sha256": "df681c5b297e0187581fae34af0ad369bdea9a197437708362b58755b8893037"
+    }
+  },
+  "output_policy": {
+    "0": "CONTROL_NOT_INTEGRATED",
+    "1": "CANDIDATE_K2_REQUIRES_REAL_BODY_QA",
+    "2": "CANDIDATE_K3_REQUIRES_REAL_BODY_QA",
+    "no_silent_promotion_or_duplicate_raster": true
+  },
+  "not_authorized": [
+    "atlas",
+    "rig",
+    "new_middle_descriptors",
+    "profile",
+    "engine",
+    "publication"
+  ],
+  "job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+  "asset_id": "00783273-10d0-5f0d-ba70-1742175552fe",
+  "cost_declared_by_receipt": {
+    "included_generations": 2,
+    "frames": 3,
+    "canvas": [
+      64,
+      64
+    ],
+    "USD": 0
+  },
+  "submission_receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_submit01.json",
+    "sha256": "d7319cc410394ca0d0e6791554f8908ad39d5504af21363970781b8f34b282d0"
+  },
+  "authorized_snapshot": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_authorized01.json",
+    "sha256": "8fba22b4ea3c0c258fb8249cc9cf7cd5f4b290e1951d0318d11a84be5e639e7a"
+  },
+  "included_cost_observed": 2,
+  "completion_receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_poll05.json",
+    "sha256": "f518142e390dc84225424cd8ab3d7c41795586c46854a418afc828653dd2a804"
+  },
+  "misnamed_intermediate_receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_completed01.json",
+    "meaning": "Intermediate processing94% only, not completion. Filename retained verbatim."
+  },
+  "balance_completed_observed": {
+    "generations_remaining": 798,
+    "generations_used": 1202,
+    "credits_USD": 0,
+    "raw_receipt": {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_completed01.json",
+      "sha256": "74868c52c4351265e8248f8f92216478dd0beb8ba5aa8b07af6c36b5dba52030"
+    }
+  },
+  "submitted_snapshot": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_submitted01.json",
+    "sha256": "56d3237d7444c7858f619ee768d4c7b74f008b7ac9869e7fa33913b71faa8d2d"
+  },
+  "raw_manifest": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/manifest01.json",
+    "sha256": "6c41bb5af0462fb8c725866de74c61e388f0c6a3321ac29287b5df91bcdfe21c"
+  },
+  "proof": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/comparison_receipt01.json",
+    "sha256": "49f8fb24235c82b395ad84684460227e50f07958796d750720e544aaae9f8766"
+  },
+  "source_guard_after": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_guard_after01.json",
+    "sha256": "d8f01d45eddc963e241d945dd59d9b2a682b532bf40728121bb7f5faeabb927d"
+  },
+  "anatomy_approved": false,
+  "atlas_join_authorized": false,
+  "rig_authorized": false,
+  "profile_authorized": false,
+  "publication_authorized": false
+}

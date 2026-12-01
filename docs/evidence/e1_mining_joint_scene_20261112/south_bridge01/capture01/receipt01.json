@@ -1,0 +1,132 @@
+{
+  "schema": "lv_private_south_bridge_gpu01",
+  "normal_publication": false,
+  "frames": 93,
+  "capture_sha256": "a388c3f331040f9f592a9eadcebac81f231888e30217a2b49cb2d5f38d79d353",
+  "archive_sha256": "2b836a63af3eed8e5226f6ce8a576762c06dfb3e4f52ca4f1dbbd084ca706478",
+  "original_samples_sha256": "689f5daab85093b0ac0e632c36f6d76f8025eb402ce52a9632d6f751d0b735b9",
+  "samples": [
+    {
+      "case": "center",
+      "tick": 9,
+      "sha256": "6e55f2be3c3ede9c886128a65c7a7fe863850e8fe3d15419316b859a14876114"
+    },
+    {
+      "case": "center",
+      "tick": 10,
+      "sha256": "c96805e17eaf0bc63acaa85217efde305d038d504b998ae254bd833b6e0b7a35"
+    },
+    {
+      "case": "center",
+      "tick": 12,
+      "sha256": "b4fb3c3db14ce622e96dc29c257a05a5189201e1ea45ab23c04b890fe9182b56"
+    },
+    {
+      "case": "first_R2_eligible",
+      "tick": 9,
+      "sha256": "ad6e530c9e9043e88ed0c4896b780b31d9382a157a6f9f4e229517a37951f739"
+    },
+    {
+      "case": "first_R2_eligible",
+      "tick": 10,
+      "sha256": "aea3295e5848773c732515de3227fabb149d702a0855ce64c5d28d17ed8efaef"
+    },
+    {
+      "case": "first_R2_eligible",
+      "tick": 12,
+      "sha256": "499c522a157b658d75838dcda8d400edcef0bd3e84d6e6307c63cb48d219d722"
+    },
+    {
+      "case": "first_collision",
+      "tick": 9,
+      "sha256": "34e22598aa4492c84bbca16ff4b51bdfbaa297e2e88ef3f130c147b33efdff5f"
+    },
+    {
+      "case": "first_collision",
+      "tick": 10,
+      "sha256": "146cc4cdd0f922915d6bc0959fcd2e7b2650ab0544bd6f47800984598a5aedc9"
+    },
+    {
+      "case": "first_collision",
+      "tick": 12,
+      "sha256": "7cc6713234e58151c05f29354207b8db2969c452e256825c3ab9aa76055555ed"
+    }
+  ],
+  "cases": [
+    {
+      "case": "center",
+      "feet": [
+        972.6426,
+        338.1387
+      ],
+      "cell": "(30, 10)",
+      "impact": 0,
+      "hp": 2,
+      "debit": 0.0,
+      "findings": [
+        {
+          "tick": 10,
+          "boot_sample_px": 104,
+          "boot_changed_px": 0,
+          "new_steel_on_rock_px": 0
+        },
+        {
+          "tick": 11,
+          "boot_sample_px": 104,
+          "boot_changed_px": 0,
+          "new_steel_on_rock_px": 0
+        }
+      ]
+    },
+    {
+      "case": "first_R2_eligible",
+      "feet": [
+        972.6426,
+        341.872
+      ],
+      "cell": "(30, 11)",
+      "impact": 1,
+      "hp": 1,
+      "debit": 4.0,
+      "findings": [
+        {
+          "tick": 10,
+          "boot_sample_px": 104,
+          "boot_changed_px": 0,
+          "new_steel_on_rock_px": 0
+        },
+        {
+          "tick": 11,
+          "boot_sample_px": 104,
+          "boot_changed_px": 0,
+          "new_steel_on_rock_px": 0
+        }
+      ]
+    },
+    {
+      "case": "first_collision",
+      "feet": [
+        972.6426,
+        346.9981
+      ],
+      "cell": "(30, 11)",
+      "impact": 1,
+      "hp": 1,
+      "debit": 4.0,
+      "findings": [
+        {
+          "tick": 10,
+          "boot_sample_px": 104,
+          "boot_changed_px": 0,
+          "new_steel_on_rock_px": 0
+        },
+        {
+          "tick": 11,
+          "boot_sample_px": 104,
+          "boot_changed_px": 0,
+          "new_steel_on_rock_px": 0
+        }
+      ]
+    }
+  ]
+}

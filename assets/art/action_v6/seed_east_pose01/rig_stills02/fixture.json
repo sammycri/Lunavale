@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "scope": "Two source E seed stills, no cycle/runtime catalog/Main binding",
+  "actors": {
+    "hero": {
+      "families": {
+        "seed": {
+          "directions": {
+            "right": {
+              "dataset_id": "hero_seed_E_stills02_bodyonly",
+              "review_status": "pending",
+              "equipment_mode": "none",
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                60
+              ],
+              "duration_ms": 320,
+              "contact_ms": 160,
+              "clock_scope": "Future action contract only; these are2source stills, not executable cycle",
+              "contact_frame": 1,
+              "contact_phase": 0.5,
+              "frames": [
+                {
+                  "key": "pinch_at_pouch",
+                  "start_phase": 0.0,
+                  "layers": [
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/body_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/near_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 1
+                    },
+                    {
+                      "id": "hands",
+                      "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/hands.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 2
+                    }
+                  ],
+                  "primary_hand": [
+                    31,
+                    43
+                  ],
+                  "secondary_hand": [
+                    37,
+                    36
+                  ],
+                  "release_socket": null,
+                  "held_grain_visible": true,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/held_grain.png",
+                    "rect": [
+                      0,
+                      0,
+                      64,
+                      64
+                    ]
+                  }
+                },
+                {
+                  "key": "open_release",
+                  "start_phase": 0.5,
+                  "layers": [
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/body_base.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/near_arm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 1
+                    },
+                    {
+                      "id": "hands",
+                      "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/hands.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 2
+                    }
+                  ],
+                  "primary_hand": [
+                    43,
+                    39
+                  ],
+                  "secondary_hand": [
+                    37,
+                    36
+                  ],
+                  "release_socket": [
+                    47,
+                    41
+                  ],
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_east_pose01/rig_stills02/held_grain.png",
+                    "rect": [
+                      64,
+                      0,
+                      64,
+                      64
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "seed_vfx": {
+    "authority": "presentation_only",
+    "path": "res://assets/art/action_v6/seed_south_pose01/grain01/full.png",
+    "rect": [
+      0,
+      0,
+      8,
+      8
+    ],
+    "native_pivot": [
+      3,
+      2
+    ],
+    "release_socket": [
+      47,
+      41
+    ],
+    "landing": "clip.contact_native",
+    "grains_require_captured_availability": true,
+    "inventory_event_cost_species": "Native gameplay only; future integration must retain accepted S04 stock/reveal rules"
+  }
+}

@@ -1,0 +1,35 @@
+# Revisão independente — contrato de célula
+
+**Favorável ao incremento funcional BL-007.05, com Full04 e Renderer03 concluídos.** QA `/root/qa_recuperada`,21/10/2026. O aceite cobre seleção/ocupação por célula, efeitos e indicador no escopo verificado abaixo. Não encerra E1, BL-007.04 ou a produção artística. Nesta revisão final não executei Godot nem alterei runtime/testes.
+
+## Código e correções
+
+Li o [contrato25](../../25_grade_e_interacao.md), runner, Main/WorkIntent/WorldGrid/World e as regressões atuais. O caminho normal seleciona o vizinho8 da célula dos pés e consulta seu ocupante no contato. Q25/face fornecem apresentação, sem rejeitar uma célula válida por alcance25 ou interseção pequena. As três falhas de leitura apontadas anteriormente foram tratadas: heading canônica exata com preview vazio recusado; IDs ativos duplicados recusados antes do lookup por ID; slot/família/ação ativa revalidados antes do efeito.
+
+A correção de geração é coerente com o novo footprint: mantém `sampled_positions` originais separadas das posições centradas publicadas. Uma amostra omitida pela nova ocupação continua participando das comparações antigas, preservando a sequência de sorteios/índices. Todos os recursos estáticos exteriores publicados declaram1×1 e centro exclusivo; minerais passam também pela verificação de colocação do tile. A disponibilidade de terreno usa os testes existentes, não modifica obstáculos para acomodar a colocação.
+
+O reparo de base dos insetos é limitado, determinístico e não usa RNG. O sorteio de phase permanece na posição original da sequência, inclusive quando não há spawn publicável. A consulta considera todos os minerais gerados, sem filtrar os removidos; esgotar minério não abre um ramo novo de posicionamento ao reconstruir o mesmo dia. A regressão nova compara IDs/materiais/posições/metadados, bases/phases de insetos e estado RNG nas sete regiões antes/depois da remoção. Isso cobre a seed/dia e os estados exercitados, não todas as combinações futuras nem toda oscilação animada dos insetos.
+
+O flood não começa mais numa célula sólida: escolhe a âncora válida mais próxima na malha16, dentro de96px, com limite explícito e falha se não existir. Não busca uma ilha conveniente no mapa inteiro. O logFocus03 manteve a origem nas outras seis regiões e deslocou marsh de800/800 para800/784,16px; os mesmos objetivos de conectividade/recursos continuam exigidos. Não encontrei bloqueador concreto adicional nessa leitura.
+
+## Gate e tentativas anteriores
+
+Concordo em retirar **somente** `test_mining_stroke_flow` do gate padrão: sua aproximação à base poligonal fina é incompatível com o requisito substituto de footprint inteiro. Conferi o runner:54 anteriores +WorldGrid +TileTool −esse estudo =55. Varredura pura, pose, visual, precisão, persistência e demais suítes continuam. O ramo opt-in de autoria permanece com perfil normal vazio; retirar o estudo não aprova essa integração histórica nem autoriza reativá-la em produção.
+
+O arquivo aposentado permanece SHA256 `e551fec6719333a65c60500cb1b5d98589992a426059e3ad7efc9e6a848957e5`, igual ao baselineFull01. [Full01](full01.log) é tentativa retida com11 falhas, não aprovação. Full02 foi interrompida para a correção real de geração após WorldGeometry apontar43 falhas; não contém gate integral concluído. NativeMaterial01 reteve erro de compilação do helper; NativeMaterial02 passou2294/9856eventos/24minérios/12pisos em sua rodada anterior, sem apagar a primeira tentativa. Renderer01 teve checks técnicos mas READY em cache anterior; sua leitura visual ficou retida. Nenhuma dessas tentativas recebe o rótulo da rodada nova.
+
+**Full03 terminou em falha**, apesar de campanha18/18/1035ações já concluída: ToolsInput reteve quatro checks de mineração. A fixture antiga colocava pés na célula25/21 e minério na25/23, dois tiles abaixo, para o antigo contato visualQ25. A correção seguinte mudou somente a fixture de `_mining_inputs` para pés no centro25/21 e minério explícito1×1 no centro25/22, acrescentando guardas de posição caminhável e de intenção/preview/ID. Força, tier, slots, timing e recompensas não foram afrouxados. O logFull03 permanece preservado como falha.
+
+## Verificação final
+
+**Full04 passou as55 suítes e a importação, sem issues.** Conferi a lista do runner, os56 logs individuais e seus hashes no [gate final](full04_gate.json), o agregado e as347 fontes antes/depois/atuais. Os mapas before/after04 são idênticos, SHA256 `b84fb9ec6cd7cc2c0059813a93a766e3c5f93f1491aee118547884da137dfe8b`. Comparados ao before03, diferem somente em `tests/test_tools_input_flow.gd`, conforme a correção acima. Esse é baseline da rodada, não um before universal de todo o desenvolvimento.
+
+O agregado tem55 banners de execução e54 rodapésPASS; ToolRules usa seu rodapé próprio de5267 checks. Não tem a linha `Todas as suítes passaram`: ela foi emitida no stream de informação por Write-Host e o Tee2>&1 não a reteve. O exit0 e a linha terminal foram observados e informados pela coordenação; não os observei executando o runner nem acrescentei texto artificial ao log. A conclusão independente também se sustenta nos55 logs com sucesso, importação limpa, ausência de issues e hashes coincidentes.
+
+Resultados atuais relevantes: Grid124, Intent2138, Actions4700, TileTool1497/162eventos, WorkContact750/434eventos, FreeTool472; NativeMaterial2294/9856eventos/24minérios em12pisos; WorldGeometry1066, VisualSpace2931, Integration689; campanha18/18/1035ações; ToolsInput204/231eventos, Net792/265eventos e DungeonAccess34/6970eventos. Estes são testes funcionais automatizados com saves isolados, não descoberta humana da mina.
+
+**Renderer03 passou1509 checks/162eventos/0falhas.** Seus sete hashes em `renderer03/gpu.json` coincidem com before04; as347 fontes continuavam iguais após a GPU. Examinei de fato os seis PNGs READY/CONTACT paraE/S/N na escala1×. O quadrado acompanha a célula esperada e permanece associado ao alvo durante a ação; o minério está visível. A invalidação explícita de desenho do harness evita o cache da arena anterior observado emRenderer01; Renderer02 fica preservado como a leitura intermediária.
+
+Os textos residuais “tic” de fixtures anteriores são visíveis, assim como UI/calibração mantidas na arena limpa. Essa limitação não impede ler o indicador, mas **a arena não aprova cenário**. Seis estados estáticos não aprovam ciclo, pegadas, anatomia, fluidez ou encaixe visual da picareta. Nenhum aceite de animação pode ser herdado desses checks. Arte grande/distribuição2×2, composição modular e oito vistas continuam nos cartões próprios; fixtures2×2 não são minerais grandes já gerados/publicados. E1 e BL-007.04 permanecem abertos.
+
+Referências finais: `full04_gate.json` SHA256 `d94fe5ab02e2fba8585475db8eeecf3c3a5732da92744645cdfb629553f95bfc`; `full04.log` `6e8d437030716da325e6a792019edca07ecf2a54af0d610da4995b2608462a8c`; `renderer03/gpu.json` `d19026019997c56e88506f456c68e910d68777528eb17d3111c3a0c5feabccec`. Os relatórios da referência, arquivo aposentado, tentativas retidas e índices anteriores não foram reescritos; nenhuma extração da instalação foi incorporada ao jogo.

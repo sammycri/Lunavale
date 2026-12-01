@@ -1,0 +1,167 @@
+{
+  "dataset_id": "hero_south_source1_cpu_batch01",
+  "direction": "down",
+  "review_status": "cpu_proposal_only_pending_individual_review",
+  "duration_seconds": 0.24,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/run1.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/run2.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.14583333333333334,
+      0.3333333333333333,
+      0.5416666666666666,
+      0.8333333333333334
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        1
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "run1",
+      "run2",
+      "raw2",
+      "raw3",
+      "idle"
+    ],
+    "holds_ms": [
+      35,
+      45,
+      50,
+      70,
+      40
+    ],
+    "rationale": "Right support completes its1px descent in2, then existing raw2 brings the forward arm down with unchanged lower alpha; no reset to the opposite run4.",
+    "approval_inherited": false,
+    "new_pixels": 0,
+    "new_jobs": 0,
+    "included_cost": 0,
+    "usd": 0
+  },
+  "scope": "Only this declared Ssource. CPU literal-source proposal; no actor motion/bbox/offset fix, new bitmap, art/controller/identity acceptance or publication. Prefix compatibility must be reviewed independently even where an accepted recovery body is reused."
+}

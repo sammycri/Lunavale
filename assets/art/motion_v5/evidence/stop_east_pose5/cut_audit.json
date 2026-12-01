@@ -1,0 +1,77 @@
+{
+  "three_cuts_correct": true,
+  "occupied_native_pairs": [
+    {
+      "outgoing": 26,
+      "entry": 27,
+      "source_palette_pixels": 649,
+      "different_pixels": 0
+    },
+    {
+      "outgoing": 80,
+      "entry": 81,
+      "source_palette_pixels": 649,
+      "different_pixels": 0
+    },
+    {
+      "outgoing": 134,
+      "entry": 135,
+      "source_palette_pixels": 649,
+      "different_pixels": 0
+    }
+  ],
+  "timeline": [
+    {
+      "entry": {
+        "frame": 27,
+        "phase": 0.0,
+        "seconds": 0.9,
+        "source_frame": 0,
+        "state": "settle_pose5"
+      },
+      "outgoing": {
+        "frame": 26,
+        "phase": 0.6875,
+        "seconds": 0.866666666666667,
+        "source_frame": 5,
+        "state": "run"
+      },
+      "valid": true
+    },
+    {
+      "entry": {
+        "frame": 81,
+        "phase": 0.0,
+        "seconds": 2.7,
+        "source_frame": 0,
+        "state": "settle_pose5"
+      },
+      "outgoing": {
+        "frame": 80,
+        "phase": 0.6875,
+        "seconds": 2.66666666666667,
+        "source_frame": 5,
+        "state": "run"
+      },
+      "valid": true
+    },
+    {
+      "entry": {
+        "frame": 135,
+        "phase": 0.0,
+        "seconds": 4.5,
+        "source_frame": 0,
+        "state": "settle_pose5"
+      },
+      "outgoing": {
+        "frame": 134,
+        "phase": 0.6875,
+        "seconds": 4.46666666666667,
+        "source_frame": 5,
+        "state": "run"
+      },
+      "valid": true
+    }
+  ],
+  "scope": "Stationary bench only, compatibility is not inherited and controller still pending."
+}

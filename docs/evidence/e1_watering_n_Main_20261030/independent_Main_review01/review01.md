@@ -1,0 +1,13 @@
+# Regador norte no Main: revisão independente01
+
+**Retido por um defeito concreto de oclusão do feedback de contato.** Mecânica, rig, materiais starter e emendas corporais passaram no escopo examinado; o gate não libera avanço para os quatro materiais nem publicação.
+
+As duas marcas cianas de contato são desenhadas sobre o cabelo em `up_starter_60_valid/00019.png` (K7,216,667ms) e durante K8. Nos pixels(478,277)/(483,277), cabelo marrom[90,46,32] vira ciano[129,195,203]. O recorte original ampliado8× em `contact_marks_cross_hair_native_nearest8x.png` mostra antes, contato, voo e cauda. O fluxo do novo subclass está corretamente antes do corpo; a origem do defeito é o laço normal `contact_marks` do Main após os atores, que sobrepõe à cabeça um efeito cuja posição pertence ao chão. Corrigir a ordenação/oclusão deste feedback, conservando posição, vida e transação. Não redesenhar corpo ou regador por este problema.
+
+Os191 controles independentes passaram. Native headless registra19542 controles/9casos/10guardas; GPU13224/3casos/10guardas.133 pins estáveis e atuais, normal restaurado,13 oráculos de E05 literais. Estoque/custo, preparo real com enxada/semente, repetição, alvo vazio/incompatível, captura de slot/tier/ponteiro, pausa, mapa, título, Save5 e confirmação real de novo jogo privado estão cobertos. O erro do resumo Python em CP1252 ocorreu após sucesso headless e está preservado separadamente; não é falha de engine.
+
+Abri três pranchas com54 viewports distintos,18 recortes de solo e seis originais completos. A sequência exibe todos16 quadros reais, com K14 vindo de144Hz porque o intervalo de10ms é pulado em60Hz. Cabeça, roupa e pés preservam identidade; elevação/inclinação/recolhimento do regador e retorno ao idle são legíveis nas três taxas e seis origens caminhadas.66 comparações do interior corporal491pixels têm zero diferenças, sem alegar igualdade de contornos por essa máscara. As bordas foram examinadas visualmente.
+
+O solo muda de marrom seco para escuro molhado em áreas de chão fora do personagem:292 pares por caso principal e274..293 nas origens extras. Os18 recortes são cópias exatas das regiões do viewport original. Isso sustenta feedback visível sem depender da contagem de fluxo. Notificações e HUD não cobrem o alvo. Um pequeno ponto do fluxo também fica fora da borda direita do cabelo; portanto o Main não deve ser descrito como tendo todo o fluido oculto só porque a galeria de fonte teve.
+
+Aprovação futura restrita ao starter norte depende da contraprova de oclusão corrigida. Fontes anatômicas/ciclo e a mecânica já favoráveis não precisam ser reabertas. Não executei engine ou alterei fontes, Core, normal, arte ou backlog.

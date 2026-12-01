@@ -1,0 +1,7 @@
+# S manual03 — galeria isolada de contexto47
+
+Novo harness `tests/review_mining_s_authored_context.gd`, pendente de execução pela coordenação. Mostra duas páginas estacionárias: K2 publicado e contato autoral manual03; cada página tem as duas posições sul reais do probe e quatro ferramentas próprias. O cobre é recompilado da variante exata e reconstruído do piso V2 canônico; pés fracionários, minério e grade permanecem nos registros. Só a translação inteira comum de painel/câmera muda a apresentação. Nenhum ator vivo foi movido.
+
+O helper autoral usa o novo contato declarado sem modificar o renderer normal. Troca-se apenas o namespace de revisão do corpo/ferramentas; bitmap, recorte, rotação, pegas, segmentos e47/56 permanecem rígidos. A galeria usa a mesma partição corporal/ferramental diante do minério e expõe contorno18×10, cruz nos pés e grade32. Não inclui faísca, dano, sombra ou correção para forçar contato. As solas y63 versus pivot60 continuam deliberadamente visíveis para julgamento.
+
+A coordenação deve executar primeiro sem `--capture`, com `--evidence-root=res://test-results/<pasta-nova>`; depois uma execução GPU com `--capture` em outra pasta. PNGs são readbacks completos960×540, sem recorte/reescalonamento; o relatório guarda formato, hashes, foco persistente e roundtrip. Autor não executou motor/janela. `is_gate:false`: fonte, raster, apoio e contato ainda precisam da leitura independente; não demonstra ciclo, elegibilidade/alcance, gameplay ou publicação.

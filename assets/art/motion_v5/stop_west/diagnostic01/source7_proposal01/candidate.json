@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_west_source7_CPU_proposal01",
+  "direction": "left",
+  "source_frame": 7,
+  "duration_seconds": 0.185,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.24324324324324326,
+      0.5945945945945946
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R7",
+      "W4",
+      "Idle"
+    ],
+    "holds_ms": [
+      45,
+      65,
+      75
+    ],
+    "source_keys": [
+      {
+        "state": "run",
+        "index": 7
+      },
+      {
+        "state": "walk",
+        "index": 4
+      },
+      {
+        "state": "idle",
+        "index": 0
+      }
+    ],
+    "reason": "R7 já baixa os braços e recolhe a passada do segundo apoio. W4 é a recolha próxima desta metade, sem voltar a R0; idle é o terminal literal.",
+    "rejected_adjacent": "R6 anterior tem perna dianteira ainda lançada; R0 seguinte recompõe os braços da primeira metade da corrida. Nenhum é inserido por mera adjacência.",
+    "open_visual_gate": "W4→idle eleva o topo da cabeça em três pixels nativos registrados e amplia o rosto. A rapidez dessa mudança é gate explícito, mesmo com botas próximas.",
+    "scope": "CPU literal-source proposal only; no controller/cadence/art acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "flipped": false,
+    "approval_inherited": false
+  }
+}

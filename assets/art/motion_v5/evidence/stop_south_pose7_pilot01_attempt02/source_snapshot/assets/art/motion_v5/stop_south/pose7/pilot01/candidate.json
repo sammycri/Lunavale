@@ -1,0 +1,143 @@
+{
+  "dataset_id": "hero_stop_south_source7_pilot01",
+  "direction": "down",
+  "review_status": "pending_art_and_controller_review",
+  "duration_seconds": 0.2,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_south/pose7/pilot01/source_frames/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_south/pose7/pilot01/source_frames/08.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.18,
+      0.4,
+      0.75
+    ],
+    "phase_intervals": [
+      0,
+      0.18,
+      0.4,
+      0.75,
+      1
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    },
+    "review_status": "pending",
+    "duration_seconds": 0.2
+  },
+  "selection": {
+    "raw_indices": [
+      null,
+      1,
+      8,
+      null
+    ],
+    "labels": [
+      "original run7",
+      "raw1",
+      "raw8",
+      "original idle"
+    ],
+    "excluded": "Raw2..7 lift another knee/stride. Raw0 is service-redrawn input; exact original run7 entry retained. No source pixel, bbox or palette edits."
+  }
+}

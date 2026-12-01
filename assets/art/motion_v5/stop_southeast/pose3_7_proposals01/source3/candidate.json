@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_southeast_source3_CPU_proposal01",
+  "direction": "down_right",
+  "source_frame": 3,
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down_right/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/down_right/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.2222222222222222,
+      0.5833333333333334
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        3
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R3",
+      "W3",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      65,
+      75
+    ],
+    "reason": "R3 SE já recolhe a extensão da primeira metade, com braços ainda em contraposição e botas próximas. W3 SE recebe a bota que desce e aproxima braços sem reabrir a passada. W3 tem registro(0,2) literal igual ao run e extensão intermediária antes do idle(0,0). A alternativa W0 é mais estendida e abre a outra bota; inseri-la depois de W3 pode acrescentar transferência de apoio em vez de encerrar. R4 relança braços/perna e não integra a cauda.",
+    "open_visual_gate": "Run3 possui alpha inferior−3px; W3/idle terminam0px. Cabeça sobe−52→−54→−55px no registro literal. A sequência precisa ler plantada seguida de extensão, sem crescer de tamanho, telescopar joelho ou relançar a perna. Olhos/franja mudam entre fontes e exigem leitura de identidade na escala do jogo. Bbox não prova chão ou anatomia.",
+    "scope": "Own SE source-specific hypothesis only; no artistic/controller acceptance or NE/NW approval transfer.",
+    "clock_authored_not_reference_measured": true,
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

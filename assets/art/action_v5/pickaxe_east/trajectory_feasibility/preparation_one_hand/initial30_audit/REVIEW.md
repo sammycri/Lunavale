@@ -1,0 +1,13 @@
+# Preparação inicial30° — auditoria do bitmap inteiro
+
+21/10/2026. **30° resolve a penetração da cauda como hipótese geométrica. A oclusão ainda exige guia visual.** Mantive ponta`(12,-33)`, grips32/24, fonte40×56 e percurso até`(16,-27)`/90° em0,20. Nenhum perfil compartilhado, bitmap ou runtime foi alterado; nenhuma GPU/geração foi usada nesta auditoria.
+
+O script cobre os **317pixels opacos**, incluindo os403vértices únicos de seus quads completos, não apenas os centros ou um extremo escolhido da cauda. Para cada vértice, avalia extremos da trajetória e todos os zeros analíticos da derivada deY durante30→90°. O maiorY ocorre no início, canto fonte`(16,54)`: fica **3,649px lógicos acima dos pés**. Mesmo somando o pior arredondamento da origem do renderer(+0,5px), sobra **3,149px**. Esse limite vale para qualquer posição fracionária dos pés. Na preparação anterior0°, o quad podia chegar4,768px abaixo da linha, apesar do working-edge estar dentro do raio25.
+
+A primária inicial passa a`(26,138;35,599)` nativo. A cadeia atual com ombro`(34,31)` cabe em129amostras sem alongamento. A mão distante continua livre; aproximações0,16/0,18 ficam a2px/1px do **novo** grip corrente e chegam ao mesmo nó0,20exato. Não mantive números absolutos antigos que corresponderiam à rotação anterior. `result.json` registra os mínimos dos cotovelos e os pontos derivados.
+
+Com a ferramenta inteira atrás do corpo E/11 de referência, o início **oculta quase toda a cabeça metálica**:6dos84centros de pixels de aço ficam fora do alpha corporal; em0,08são30/84, em0,16são82/84 e em0,18/0,20são84/84. Esses são probes na densidade nativa, não contagem de pixels da GPU. A primária começa pouco dentro da borda esquerda do torso; parte da madeira/cauda emerge à esquerda, mas a palma real ainda não existe nessa pose. Há uma possibilidade coerente de preparação por trás do torso/cabeça; a leitura da pegada e o peso do gesto não estão provados.
+
+Não recomendo trazer a lâmina inteira para a frente só para torná-la reconhecível: nessa preparação ela cruza a silhueta da cabeça e poderia ler como adereço no rosto. A guia deverá mostrar a oclusão e a emergência à direita, com partições exatas da mesma PNG e linha de apoio fixa. Se o preparo ficar ilegível em30Hz, rever pose/tempo de preparação; não esconder cauda, mover registro ou acrescentar uma palma sobre o cabelo.
+
+O corpo E/11 permanece referência fixa para silhueta e densidade; seus braços antigos não representam os novos punhos. Esta análise não aprova braço novo, grip visual, partição de profundidade, contato mineral ou família direcional. O próximo gate é a guia03 congelada do root, seguida da bancada própria; não capturei o perfil anterior inteiro.

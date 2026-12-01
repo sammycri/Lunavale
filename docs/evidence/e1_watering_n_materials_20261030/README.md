@@ -1,0 +1,13 @@
+# North watering four materials — source gate01
+
+Native manual Workbench job16afc9c7-dd5e-4de4-9b44-94ba6e91f41f draws3tiers x3projections from literal approved Nstarter pixels, with exact color maps from APPROVED E4 material profile0a4439d7. No other icon palette, paid generation, local raster painting, bitmap rotation/resize or body re-export. Three native120x36 atlases are used directly.54checks0fail: fullalpha/outline identical, all opaque pixels exactly E4 map, native NPZ concatenation equals fullPNG, every real grip/spout stays opaque, metadata other than newtier id/path literal.
+
+family_n01/profile_pending01.json shares the ENTIRE accepted16key actor/rig/clock dictionary, all6bodyPNG paths and starter3views literally.64/P32,60/REG0,2 and420/210 remain fixed, water210..290 behind body/tool/head. Four real tier records reference their own native PNGs and uniqueIDs, same view per-frame semantics.10PNGs total:6body+starter+3newtiers. Nstarter Main02 remains accepted/frozen; no oldN/01/02/E4/normal source changed.
+
+Root source gate FIRST: review_watering_north_materials01.gd validates complete source schema for eachtier before decoder, then384rigid numerical compositions(4tiers x16keys x3fractionalfeet x2heights), capturedQ25 and normal Ncanvas arithmetic, phase clocks30/60/144. GPU1600x720 renders64actual47px cards, and literal nearest2x crops1536x1536. Stream is before body. This SOURCE gallery does not run Main, contactmarks, inventory/equipment upgrading, input/soil/cost/save or hair regression guard; it cannot approve Main by itself.
+
+Root runs fresh:
+- --headless --script res://tests/review_watering_north_materials01.gd -- --evidence-root=res://test-results/e1_watering_n_materials_20261030/headless01/native
+- --script res://tests/review_watering_north_materials01.gd -- --capture --evidence-root=res://test-results/e1_watering_n_materials_20261030/gpu01/native
+
+Main03 is TEMPLATE ONLY: test_watering_north_current03.gd/review_main_watering_north03.gd prepared for36cases(4actual Game.equipment tiers x3rates x3contexts), GPU12valid at3rates,40guards,24walked fractions,3real existing-private-save confirmations.13E05oracles+N02head196pixel/soil functions remain literal. Captured tier/body/source view, ground contactmark classifier, streamplane/pointer/pause/map/title/Save5/cache/schema/lateMain/shutdown protections retained. The new source_freeze03.json is INTENTIONALLY ABSENT; execute Main03 only after independent SOURCE gate and final source freeze. No engine run by author. Do not expand scope/publish normalfamily8 or claim E1 complete from this N4 source package.

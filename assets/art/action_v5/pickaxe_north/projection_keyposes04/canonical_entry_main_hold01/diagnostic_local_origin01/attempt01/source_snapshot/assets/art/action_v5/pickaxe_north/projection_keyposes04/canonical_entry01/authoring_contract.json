@@ -1,0 +1,190 @@
+{
+  "source_core": {
+    "path": "assets/art/action_v5/pickaxe_north/projection_keyposes04/layered_keyposes01/B_bridge_inert/revision01/core_frame.png",
+    "sha256": "34063e55a3fa1b111f11b486053750342ebf5b3e711b6e55cf75ecc7882c2b81"
+  },
+  "core_entire_RGBA_protected": true,
+  "masks": {
+    "core": {
+      "source": "assets/art/action_v5/pickaxe_north/projection_keyposes04/layered_keyposes01/B_bridge_inert/revision01/core_frame.png",
+      "mode": "exact_entire_RGBA64x64",
+      "no_edits": "Head/hair/neck/torso/pelvis/knees/boots/soles and alpha all literal. No hole, moved head, torso lean or actor displacement."
+    },
+    "new_left_arm": {
+      "allowed_polygon_corners_native": [
+        [
+          24,
+          30
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          30,
+          26
+        ],
+        [
+          32,
+          25
+        ],
+        [
+          35,
+          25
+        ],
+        [
+          38,
+          24
+        ],
+        [
+          39,
+          22
+        ],
+        [
+          38,
+          19
+        ],
+        [
+          35,
+          18
+        ],
+        [
+          32,
+          19
+        ],
+        [
+          29,
+          19
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "parts_required": [
+        "shoulder sleeve",
+        "elbow",
+        "cuff",
+        "forearm",
+        "whole palm/thumb at S"
+      ],
+      "empty_outside": true
+    },
+    "new_right_arm": {
+      "allowed_polygon_corners_native": [
+        [
+          38,
+          33
+        ],
+        [
+          44,
+          32
+        ],
+        [
+          44,
+          28
+        ],
+        [
+          43,
+          25
+        ],
+        [
+          42,
+          21
+        ],
+        [
+          40,
+          19
+        ],
+        [
+          37,
+          19
+        ],
+        [
+          35,
+          21
+        ],
+        [
+          34,
+          22
+        ],
+        [
+          31,
+          22
+        ],
+        [
+          29,
+          24
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          32,
+          29
+        ],
+        [
+          35,
+          28
+        ],
+        [
+          37,
+          27
+        ],
+        [
+          38,
+          29
+        ]
+      ],
+      "parts_required": [
+        "shoulder sleeve",
+        "elbow",
+        "cuff",
+        "forearm",
+        "whole palm/thumb at P"
+      ],
+      "empty_outside": true
+    },
+    "composition": {
+      "order_back_to_front": [
+        "short literal whole tool",
+        "full left arm",
+        "full right arm",
+        "literal B core"
+      ],
+      "front_overlay": false,
+      "source_alpha_window": false,
+      "mask_status": "Proposed per-part permission polygons, not rendered/segmented final pixels. Report any fit failure before expanding scope."
+    }
+  },
+  "target_primary_native": [
+    32.037481527867506,
+    24.960191038778134
+  ],
+  "target_secondary_native": [
+    35.37468859313338,
+    21.236879474654128
+  ],
+  "palette_note": "All declared colors are literal idle-N colors. Workbench per-source palette check disabled because B core contains no palm highlight colors; independent audit must verify all arm colors against idle source.",
+  "actual_palm_measurement_required": true,
+  "core_or_shoulder_translation": false,
+  "tool_in_body_png": false,
+  "source_renderer": "PixelLab Workbench only; Python packages explicit commands and source copies, no painted game raster.",
+  "included": 0,
+  "usd": 0,
+  "generation_jobs": 0,
+  "scope": "Only one D static endpoint, no middle-short continuity/curve/interval/Main/catalog."
+}

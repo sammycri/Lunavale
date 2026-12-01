@@ -1,0 +1,126 @@
+{
+	"cases": [
+		{
+			"generator_version": 1,
+			"hit_durations_us": [
+				10311,
+				10505,
+				10626,
+				10737,
+				10792,
+				10904,
+				10922,
+				11067
+			],
+			"max_us": 11067,
+			"median_us": 10764.5,
+			"registered_floors": 1,
+			"setup_us": 42620
+		},
+		{
+			"generator_version": 1,
+			"hit_durations_us": [
+				29127,
+				29458,
+				31133,
+				31768,
+				32676,
+				32770,
+				32772,
+				32871
+			],
+			"max_us": 32871,
+			"median_us": 32222.0,
+			"registered_floors": 6,
+			"setup_us": 283190
+		},
+		{
+			"generator_version": 1,
+			"hit_durations_us": [
+				56550,
+				56608,
+				56784,
+				57532,
+				58515,
+				60305,
+				60935,
+				81385
+			],
+			"max_us": 81385,
+			"median_us": 58023.5,
+			"registered_floors": 12,
+			"setup_us": 910875
+		},
+		{
+			"generator_version": 2,
+			"hit_durations_us": [
+				50810,
+				50973,
+				51023,
+				51106,
+				51868,
+				52542,
+				53189,
+				53379
+			],
+			"max_us": 53379,
+			"median_us": 51487.0,
+			"registered_floors": 1,
+			"setup_us": 238063
+		},
+		{
+			"generator_version": 2,
+			"hit_durations_us": [
+				141719,
+				141776,
+				141814,
+				142012,
+				142854,
+				143245,
+				145429,
+				151063
+			],
+			"max_us": 151063,
+			"median_us": 142433.0,
+			"registered_floors": 6,
+			"setup_us": 1518766
+		},
+		{
+			"generator_version": 2,
+			"hit_durations_us": [
+				278867,
+				283372,
+				284177,
+				285901,
+				286271,
+				286330,
+				288783,
+				296389
+			],
+			"max_us": 296389,
+			"median_us": 286086.0,
+			"registered_floors": 12,
+			"setup_us": 4609748
+		}
+	],
+	"engine": "4.7.2-stable (official)",
+	"failures": [],
+	"passed": true,
+	"scope": "Detached real Game.resource_action_result CPU wall timings after 1/6/12 registered floors, eight different partial ore transactions each. Warm cache, energy10000 fixture; no gameplay input/rendering, real save I/O, mobile or performance universal claim.",
+	"sources_after": {
+		"res://scripts/game_state.gd": "4a6524cb958cc0cdcb770bcb9eeb0c0eedcec6441de105e24eccc0c874fe2375",
+		"res://scripts/generation/dungeon_exploration_state.gd": "a5287051bd7f94b31ecb1e6f355a054db66498d37e653e834e700a45a7188b41",
+		"res://scripts/generation/dungeon_generator_v1.gd": "b72173c91403a7e8e37dd96eaaf4932c6853c5a03d9be00d4e88d6575a2abe9d",
+		"res://scripts/generation/dungeon_generator_v2.gd": "d16e7e6f1a40bb955a186921e43c971a9d8e6b748d51db907976c3253a90799d",
+		"res://scripts/generation/dungeon_layout_codec.gd": "5dde1a34214d327f2720a66546b9087dc3e1766c055662a2235431a47d0ea266",
+		"res://tests/benchmark_dungeon_save5_transactions.gd": "99aa9e2b676f316cc01b206a357da08b3097b5f007afe91cf68bbcef26a19657"
+	},
+	"sources_before": {
+		"res://scripts/game_state.gd": "4a6524cb958cc0cdcb770bcb9eeb0c0eedcec6441de105e24eccc0c874fe2375",
+		"res://scripts/generation/dungeon_exploration_state.gd": "a5287051bd7f94b31ecb1e6f355a054db66498d37e653e834e700a45a7188b41",
+		"res://scripts/generation/dungeon_generator_v1.gd": "b72173c91403a7e8e37dd96eaaf4932c6853c5a03d9be00d4e88d6575a2abe9d",
+		"res://scripts/generation/dungeon_generator_v2.gd": "d16e7e6f1a40bb955a186921e43c971a9d8e6b748d51db907976c3253a90799d",
+		"res://scripts/generation/dungeon_layout_codec.gd": "5dde1a34214d327f2720a66546b9087dc3e1766c055662a2235431a47d0ea266",
+		"res://tests/benchmark_dungeon_save5_transactions.gd": "99aa9e2b676f316cc01b206a357da08b3097b5f007afe91cf68bbcef26a19657"
+	}
+}

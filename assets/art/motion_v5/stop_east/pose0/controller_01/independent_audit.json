@@ -1,0 +1,316 @@
+{
+  "scope": "Independent read-only audit of frozen E0 controller capture; no harness rerun or new runtime claim",
+  "sources": [
+    {
+      "path": "assets/art/motion_v3/catalog.json",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/00.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/01.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/02.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/03.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/04.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/05.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/06.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/07.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/idle/right/00.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v4/catalog.json",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/catalog.json",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose0/controller_01/controller.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose0/revision02/intermediate_0070.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose0/sequence_01/candidate.json",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose0/sequence_01/post.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose0/sequence_01/pre.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose2/source_frames/07.png",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "project.godot",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/actor_motion_catalog.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/actor_transitions.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/art_library.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/main.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/pixel_camera.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/production_kit_catalog.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/semantic_motion.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/semantic_renderer.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "scripts/world.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "tests/real_input_driver.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    },
+    {
+      "path": "tests/scene_shutdown.gd",
+      "snapshot_matches": true,
+      "current_matches": true
+    }
+  ],
+  "entry_pairs": [
+    {
+      "rate": 30,
+      "case": "finite",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-117.0, -38.0)",
+      "camera_entry": "(-121.0, -38.0)"
+    },
+    {
+      "rate": 30,
+      "case": "pause",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-182.0, -38.0)",
+      "camera_entry": "(-187.0, -38.0)"
+    },
+    {
+      "rate": 30,
+      "case": "movement",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-248.0, -38.0)",
+      "camera_entry": "(-252.0, -38.0)"
+    },
+    {
+      "rate": 30,
+      "case": "dash",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-313.0, -34.0)",
+      "camera_entry": "(-317.0, -34.0)"
+    },
+    {
+      "rate": 30,
+      "case": "map",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-479.0, -34.0)",
+      "camera_entry": "(-483.0, -34.0)"
+    },
+    {
+      "rate": 60,
+      "case": "finite",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-116.0, -38.0)",
+      "camera_entry": "(-118.0, -38.0)"
+    },
+    {
+      "rate": 60,
+      "case": "pause",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-181.0, -38.0)",
+      "camera_entry": "(-183.0, -38.0)"
+    },
+    {
+      "rate": 60,
+      "case": "movement",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-246.0, -38.0)",
+      "camera_entry": "(-249.0, -38.0)"
+    },
+    {
+      "rate": 60,
+      "case": "dash",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-311.0, -36.0)",
+      "camera_entry": "(-314.0, -36.0)"
+    },
+    {
+      "rate": 60,
+      "case": "map",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-477.0, -36.0)",
+      "camera_entry": "(-480.0, -36.0)"
+    },
+    {
+      "rate": 144,
+      "case": "finite",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-114.0, -38.0)",
+      "camera_entry": "(-115.0, -38.0)"
+    },
+    {
+      "rate": 144,
+      "case": "pause",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-178.0, -38.0)",
+      "camera_entry": "(-179.0, -38.0)"
+    },
+    {
+      "rate": 144,
+      "case": "movement",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-243.0, -38.0)",
+      "camera_entry": "(-244.0, -38.0)"
+    },
+    {
+      "rate": 144,
+      "case": "dash",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-307.0, -37.0)",
+      "camera_entry": "(-308.0, -37.0)"
+    },
+    {
+      "rate": 144,
+      "case": "map",
+      "occupancy": 576,
+      "difference": 0,
+      "camera_out": "(-472.0, -37.0)",
+      "camera_entry": "(-473.0, -37.0)"
+    }
+  ],
+  "paused_frames": [
+    {
+      "rate": 30,
+      "frames": 9,
+      "phase": 0.185185185185185,
+      "position": "(680.7837, 350.25)"
+    },
+    {
+      "rate": 60,
+      "frames": 9,
+      "phase": 0.185185185185185,
+      "position": "(680.7837, 350.25)"
+    },
+    {
+      "rate": 144,
+      "frames": 9,
+      "phase": 0.192901234567901,
+      "position": "(678.8027, 350.25)"
+    }
+  ],
+  "world_position_fixed_for_all_settling_movie_frames": true,
+  "walk144_movie_frames": 0,
+  "walk144_seam_png_exists": true,
+  "movie": {
+    "width": 960,
+    "height": 540,
+    "r_frame_rate": "30/1",
+    "nb_frames": "341"
+  },
+  "movie_sha256": "d3f48464b922d932917d2baf3e6af5fc8896424eeeeaaa3504f5251fe1c1180d",
+  "frames": 341,
+  "edge_pngs": 42,
+  "input_events": 96,
+  "updates": 878
+}

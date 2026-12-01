@@ -1,0 +1,862 @@
+[
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "name": "erase_body",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        0,
+        0,
+        95,
+        111
+      ]
+    },
+    "reason": "Separate hand-only foreground; keep original body sources intact."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      7
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          42,
+          48
+        ],
+        [
+          46,
+          46
+        ],
+        [
+          49,
+          47
+        ],
+        [
+          49,
+          50
+        ],
+        [
+          47,
+          53
+        ],
+        [
+          44,
+          55
+        ],
+        [
+          41,
+          55
+        ],
+        [
+          40,
+          53
+        ],
+        [
+          42,
+          51
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      7
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          49,
+          57
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          56,
+          55
+        ],
+        [
+          56,
+          59
+        ],
+        [
+          55,
+          61
+        ],
+        [
+          52,
+          63
+        ],
+        [
+          49,
+          63
+        ],
+        [
+          47,
+          60
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      8
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          44,
+          49
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          50,
+          54
+        ],
+        [
+          46,
+          56
+        ],
+        [
+          43,
+          56
+        ],
+        [
+          40,
+          54
+        ],
+        [
+          40,
+          52
+        ],
+        [
+          43,
+          52
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      8
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          46,
+          60
+        ],
+        [
+          51,
+          60
+        ],
+        [
+          53,
+          62
+        ],
+        [
+          51,
+          65
+        ],
+        [
+          49,
+          67
+        ],
+        [
+          45,
+          67
+        ],
+        [
+          43,
+          65
+        ],
+        [
+          43,
+          62
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      9
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          44,
+          46
+        ],
+        [
+          49,
+          46
+        ],
+        [
+          51,
+          49
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          46,
+          53
+        ],
+        [
+          43,
+          53
+        ],
+        [
+          40,
+          51
+        ],
+        [
+          40,
+          49
+        ],
+        [
+          43,
+          49
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      9
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          46,
+          57
+        ],
+        [
+          51,
+          57
+        ],
+        [
+          53,
+          59
+        ],
+        [
+          51,
+          62
+        ],
+        [
+          49,
+          64
+        ],
+        [
+          45,
+          64
+        ],
+        [
+          43,
+          62
+        ],
+        [
+          43,
+          59
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      10
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          44,
+          43
+        ],
+        [
+          49,
+          43
+        ],
+        [
+          51,
+          46
+        ],
+        [
+          50,
+          48
+        ],
+        [
+          46,
+          50
+        ],
+        [
+          43,
+          50
+        ],
+        [
+          40,
+          48
+        ],
+        [
+          40,
+          46
+        ],
+        [
+          43,
+          46
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      10
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          46,
+          54
+        ],
+        [
+          51,
+          54
+        ],
+        [
+          53,
+          56
+        ],
+        [
+          51,
+          59
+        ],
+        [
+          49,
+          61
+        ],
+        [
+          45,
+          61
+        ],
+        [
+          43,
+          59
+        ],
+        [
+          43,
+          56
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      11
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          44,
+          42
+        ],
+        [
+          48,
+          41
+        ],
+        [
+          51,
+          43
+        ],
+        [
+          50,
+          46
+        ],
+        [
+          47,
+          48
+        ],
+        [
+          44,
+          49
+        ],
+        [
+          41,
+          48
+        ],
+        [
+          40,
+          46
+        ],
+        [
+          43,
+          45
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      11
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          48,
+          52
+        ],
+        [
+          53,
+          51
+        ],
+        [
+          55,
+          53
+        ],
+        [
+          54,
+          56
+        ],
+        [
+          52,
+          59
+        ],
+        [
+          48,
+          59
+        ],
+        [
+          46,
+          58
+        ],
+        [
+          45,
+          55
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      12
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          43,
+          41
+        ],
+        [
+          48,
+          39
+        ],
+        [
+          51,
+          41
+        ],
+        [
+          51,
+          43
+        ],
+        [
+          48,
+          47
+        ],
+        [
+          45,
+          48
+        ],
+        [
+          42,
+          48
+        ],
+        [
+          41,
+          46
+        ],
+        [
+          44,
+          44
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      12
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          50,
+          50
+        ],
+        [
+          54,
+          48
+        ],
+        [
+          57,
+          49
+        ],
+        [
+          56,
+          53
+        ],
+        [
+          55,
+          56
+        ],
+        [
+          52,
+          57
+        ],
+        [
+          49,
+          56
+        ],
+        [
+          48,
+          54
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      13
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          43,
+          45
+        ],
+        [
+          47,
+          42
+        ],
+        [
+          50,
+          43
+        ],
+        [
+          51,
+          45
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          47,
+          51
+        ],
+        [
+          43,
+          52
+        ],
+        [
+          42,
+          50
+        ],
+        [
+          44,
+          48
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      13
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          52,
+          52
+        ],
+        [
+          55,
+          49
+        ],
+        [
+          58,
+          49
+        ],
+        [
+          59,
+          52
+        ],
+        [
+          59,
+          55
+        ],
+        [
+          56,
+          58
+        ],
+        [
+          53,
+          58
+        ],
+        [
+          51,
+          55
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      14
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          43,
+          49
+        ],
+        [
+          45,
+          45
+        ],
+        [
+          49,
+          45
+        ],
+        [
+          50,
+          46
+        ],
+        [
+          50,
+          51
+        ],
+        [
+          48,
+          53
+        ],
+        [
+          45,
+          55
+        ],
+        [
+          43,
+          54
+        ],
+        [
+          45,
+          51
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored primary_hand; composition review required."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      14
+    ],
+    "name": "erase_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          53,
+          53
+        ],
+        [
+          56,
+          49
+        ],
+        [
+          59,
+          48
+        ],
+        [
+          60,
+          51
+        ],
+        [
+          61,
+          54
+        ],
+        [
+          59,
+          57
+        ],
+        [
+          56,
+          58
+        ],
+        [
+          54,
+          56
+        ]
+      ]
+    },
+    "reason": "Keep native fist/cuff near authored secondary_hand; composition review required."
+  },
+  {
+    "operation": "brush",
+    "layer": "image",
+    "frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "mask": "erase_body",
+    "points": [
+      [
+        16,
+        16
+      ],
+      [
+        80,
+        16
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        16,
+        80
+      ]
+    ],
+    "size": 64,
+    "shape": "square",
+    "mode": "erase",
+    "reason": "Clear non-hand pixels only; every retained RGBA stays at source coordinates."
+  }
+]

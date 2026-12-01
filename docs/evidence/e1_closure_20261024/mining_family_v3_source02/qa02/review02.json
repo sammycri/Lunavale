@@ -1,0 +1,74 @@
+{
+  "schema": "mining_family_v3_source_qa02",
+  "scope": "Independent source/data review of source02 plus exact type-only delta03 and future board/flow support. No engine/GUI/service or visual acceptance.",
+  "handoff02_sha256": "38249873665ec66e91c46fcb5f58d60962f1815190405e0815fff3f4f539dfa9",
+  "delta03_sha256": "fa1adf036108939f1101d204b51f2d9e52cb94ffbac5196f70d94563cb0a7a3f",
+  "reader_sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34",
+  "approved_for_ROOT_parse_CPU_test_sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2",
+  "profile": {
+    "path": "res://assets/art/action_v6/mining_lunavale_family02/pilots_partial01/profile_pending01.json",
+    "sha256": "bcf2031f2698fefeae1d8b8b0e6acdd0cf2d429e713478dc14dd756ec3d1b1bf",
+    "pairs": 17,
+    "starter_pairs": 8,
+    "diagnostic_material_pairs": 9,
+    "equipment_bindings_and_unique_ids": 85,
+    "complete_four_tiers": false
+  },
+  "integrity": {
+    "source02_pins": 118,
+    "source02_failures": [],
+    "source02_report": {"path": "integrity02.json", "sha256": "ffe39814e4864230825950ea084af04501ec3cda71d795da5a692297d854840d"},
+    "supplement_pins": 16,
+    "supplement_failures": [],
+    "supplement_report": {"path": "support_integrity03.json", "sha256": "cebca49f7e13cc7b6ae5c503ceb2c5a382f66ee5296552bb6a4ad0ba7f59eddc"},
+    "verified": "Profile equals pinned authority; exact manifest04 fixtures/body/clocks;85 unique equipment IDs; all upgrades differ only in equipment path/id; body/compositor dataset unchanged and material dataset separate; real allowed-source/native-contract bindings; nine real full-PNG dimensions and45 per-key RGBA hashes; native PNG bytes and canonical RGBA8 index of every required source; normal/v1/v2/Main/Renderer/catalog/pointer/project pins unchanged."
+  },
+  "original_findings": [
+    {
+      "id": "V3-SOURCE-01",
+      "status": "closed_by_source_revision02_pending_ROOT_runtime",
+      "evidence": "Reader no longer compares atlas canvas to first crop. It requires positive integral full canvas, checks each exact fixture crop within that canvas, and checks resolved Texture2D dimensions against the declaration. E/S200x56 and N240x64 match real PNGs; N48x64 and other per-key local geometry remain literal."
+    },
+    {
+      "id": "V3-SOURCE-02",
+      "status": "closed_by_source_revision02_pending_ROOT_runtime",
+      "evidence": "Expected phase comes from elapsed/independently pinned fixture.duration_seconds; key thresholds and boundaries come from fixture frames. Runtime duration/contact/phase/key are asserted separately. Phase/key/contact/duration mutants are each checked against the independent oracle. Mutation tests are prepared, not executed by this reviewer."
+    }
+  ],
+  "root_parse_followup": {
+    "source": "Root direct report during this review",
+    "source02_test_sha256": "b1080bfefabf5d68012dcd36f049d540b46351ea86727279fdce44dc952868c1",
+    "known_parse_blocker": "RefCounted token.snapshot result could not infer outward type at test line83",
+    "delta03_verified": "Preserved v02 byte snapshot matches original SHA; current test equals snapshot with exactly one var outward:=token.snapshot() replaced by var outward: Dictionary=token.snapshot(). Reader/profile unchanged.",
+    "source02_test_execution_gate": false,
+    "source03_requires_ROOT_parse_again": true
+  },
+  "future_full32_support_source_review": {
+    "board": {"path": "res://tests/playtest_mining_family_v3_board.gd", "sha256": "6e3e5fa3bc858ac48c095118640aba20c343fa4e50c1f21a543c5a7c7c744236"},
+    "flow": {"path": "res://tests/test_mining_family_v3_flow.gd", "sha256": "168e8f2b2e9578ce806c4cee1df11279636616556d12878e7748fa9918a4a449"},
+    "inherited_matrix": {"path": "res://tests/test_mining_family_flow.gd", "sha256": "14c915328f7ac60f0c83fcd4d32c0f5a6d4849d918adaff013166c1ef0004724"},
+    "observations": [
+      "Board requires configure_family before display and refuses partial17. Actors draw actual V3 runtime captures through inherited Renderer. It captures whole960x540 viewport at1x/2x for8directions of one selected tier, with two cycles and idle. Native PNG resolver is a visual diagnostic; Main flow separately uses the imported art resolver.",
+      "Original board51ec03 equipment_ids field held view keys. Current board6e3e5f fixes it to decoded equipment.id values and records current id/path/rect. Source copy of both observed stages is retained in qa02; original field issue is superseded.",
+      "Board verifies pins/bytes, actual viewport size, PNG readback equality, initial focus and sticky focus-exit. It snapshots source JSON/GDScript and does not call Main/progress/catalog mutation.",
+      "Flow subclasses existing matrix and inherits _arena/_case/_oracle/_guard_cases/_literal_boundaries unchanged. Its _frame wrapper delegates actual recording to super. Natural input approach, two cycles, tick/rate keys/contact, HP/energy, frozen-cell occupancy, pause/cancellation and partition observations remain inherited.",
+      "Flow installs exclusive save override before adding Main; uses the V3 factory adapter with imported art.motion_texture; restores prior override after teardown; includes code/material/gates/normal pointer in before/after hashes. Matrix subset is explicit and default conditions are empty/ore. Requested counterplane cases must be included explicitly for their coverage.",
+      "No observed source blocker in these exact support versions. Source review is preparation only: no full32 profile or positive full32 acceptance is present in the reviewed17pair data."
+    ]
+  },
+  "remaining_limits": [
+    "Root must parse test03 and execute CPU17; no engine result is claimed here.",
+    "CPU17 does not execute the complete32/family-gate positive branch or certify actual template/PCK/platform behavior.",
+    "Tests still cover the selected missing-copper negative only when right/copper is absent. With this17pair profile that conditional negative is skipped; source capture nevertheless explicitly checks every available direction/tier pair and refuses absent pairs. Exhaustive absent15 negative coverage can be added in a future test-only revision.",
+    "Full32 authority, real remaining15 materials, complete-family review gate and appropriate CPU/source checks are required before board/flow GPU runs. Final artistic/matrix/device/publication gates remain separate."
+  ],
+  "gate": {
+    "allow_ROOT_parse_then_CPU17_for_exact_reader_test03_profile": true,
+    "future_board_flow_source_no_observed_blocker": true,
+    "allow_full32_board_flow_GPU_on_current17_data": false,
+    "approved_complete_family": false,
+    "approved_material_identity_or_visual_or_Main_or_platform": false,
+    "publication": false
+  },
+  "reviewer_actions": "Source/JSON reads, SHA and exact byte-delta verification, Pillow PNG read-only dimension/crop/canonical-pixel checks, QA scripts/reports/source snapshots only. No Godot, GUI, service, art write, normal save, project.godot, pointer or author-source edit."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "lv_exploration_state_source_handoff_4",
+  "date": "2026-10-29",
+  "stage": "indentation_successor_ready_for_root_parse",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "fd06c047e504a9472bf12b0c848051414fda0848ab8fe63e43f82fda60a6bff8",
+      "bytes": 18765
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "f92e03f95d4b0c2d82f52c72d216836f2d12486dbb52442bfe6fa196a4fdbb6c",
+      "bytes": 19638
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/state_before_indent04.gd.txt",
+      "sha256": "04b9b7aa552a20d0c4e3485472b7756d6b3e5e092be627dced9ff17c685afa99",
+      "bytes": 18764
+    }
+  ],
+  "change": "One tab added to return false inside TYPE_DICTIONARY _same_json branch. Previous04b source fails native parsing and has no execution approval. Test unchanged.",
+  "root_native_failure_log": "docs/evidence/e1_save5_20261029/run_logs/state_parse02.txt",
+  "agent_ran_godot": false
+}

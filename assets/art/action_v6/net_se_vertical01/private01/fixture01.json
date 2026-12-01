@@ -1,0 +1,1445 @@
+{
+  "schema": "lv_net_SE_vertical_source01",
+  "status": "private_candidate_pending_native_and_visual_review",
+  "direction": "down_right",
+  "family": "net",
+  "equipment_id": "net",
+  "art_tier": 0,
+  "native_global_levels_proposed": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "source_authority": {
+    "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png": {
+      "sha256": "509c90eafda3f651418b35816fb371d9376c4783e195e9340f56368415767c0c",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png": {
+      "sha256": "81b3ec845323d8a813d8c96b912c9d6a4469d4ab9a68e09f42bdb0c809983ece",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png": {
+      "sha256": "f4e6a66e105724d5c4000a0e83075bf97777c699354637e149e8fe65e3e08274",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png": {
+      "sha256": "87c4563bfd8a67eac2354e689f1ea3d8bdf663bcbcf32c6d90bd56a7bcd5a784",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png": {
+      "sha256": "df6db0ff52c6f83d403a18bcd24bf3a73f3b129c130586f9d95536931a709480",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/chest.png": {
+      "sha256": "41a1e3a647c01021cd2b0ceff0310eee1d4a81ffa360772f017d70a64925b946",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png": {
+      "sha256": "e454ae0c0bc07fc1930b91d7c0079cfd5f5929b542d40a939da4ce8c6cdc0d1c",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png": {
+      "sha256": "0361767132215bb82ffc4ed68002794bca0d905370eaa4747a332d84264f5bd7",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/head.png": {
+      "sha256": "c300e175dc8af296d0b6701747564cf227998871f72344e9e7046f133ce65f51",
+      "size": [
+        576,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_se_vertical01/private01/gear.png": {
+      "sha256": "f678784f14d83e745e1373b3b5a09c5788c63f8646cd8398f36c7c3b18ef0942",
+      "size": [
+        864,
+        80
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/down_right/00.png": {
+      "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c",
+      "size": [
+        64,
+        64
+      ]
+    }
+  },
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "height": 47,
+  "clock": {
+    "motion_ms": 320,
+    "contact_ms": 160,
+    "reuse_ms": 360
+  },
+  "rows": [
+    {
+      "start_ms": 0,
+      "body_layers": [
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "depth": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "canonical_idle"
+        }
+      ],
+      "hand": [
+        30,
+        42
+      ],
+      "counter_hand": [
+        42,
+        39
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        56,
+        24
+      ],
+      "actor_mouth": [
+        46,
+        27
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        0,
+        0,
+        96,
+        80
+      ],
+      "visible": false
+    },
+    {
+      "start_ms": 16,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        30,
+        42
+      ],
+      "counter_hand": [
+        42,
+        39
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        56,
+        24
+      ],
+      "actor_mouth": [
+        46,
+        27
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        0,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 40,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        38,
+        28
+      ],
+      "counter_hand": [
+        42,
+        38
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        61,
+        43
+      ],
+      "actor_mouth": [
+        59,
+        32
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        96,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 75,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        43,
+        20
+      ],
+      "counter_hand": [
+        43,
+        37
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        62,
+        52
+      ],
+      "actor_mouth": [
+        65,
+        33
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        192,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 105,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        44,
+        29
+      ],
+      "counter_hand": [
+        43,
+        38
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        61,
+        55
+      ],
+      "actor_mouth": [
+        65,
+        45
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        288,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 132,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        45,
+        39
+      ],
+      "counter_hand": [
+        43,
+        38
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        60,
+        56
+      ],
+      "actor_mouth": [
+        65,
+        56
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        384,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 160,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            320,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        46,
+        49
+      ],
+      "counter_hand": [
+        43,
+        39
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        59,
+        59
+      ],
+      "actor_mouth": [
+        65,
+        69
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        480,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 190,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            384,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        47,
+        50
+      ],
+      "counter_hand": [
+        43,
+        40
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        59,
+        59
+      ],
+      "actor_mouth": [
+        66,
+        70
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        576,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 224,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            448,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        43,
+        42
+      ],
+      "counter_hand": [
+        42,
+        39
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        59,
+        59
+      ],
+      "actor_mouth": [
+        62,
+        62
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        672,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 268,
+      "body_layers": [
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_arm.png",
+          "depth": -25,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/counter_hand.png",
+          "depth": -20,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "counter_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/rear_leg.png",
+          "depth": -6,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "rear_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/front_leg.png",
+          "depth": -3,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "front_leg"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/body_base.png",
+          "depth": 0,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "body_base"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/chest.png",
+          "depth": 1,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "chest"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_arm.png",
+          "depth": 5,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "near_arm"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/near_hand.png",
+          "depth": 20,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "near_hand"
+        },
+        {
+          "path": "res://assets/art/action_v6/net_se_vertical01/private01/head.png",
+          "depth": 30,
+          "rect": [
+            512,
+            0,
+            64,
+            64
+          ],
+          "name": "head"
+        }
+      ],
+      "hand": [
+        34,
+        40
+      ],
+      "counter_hand": [
+        42,
+        39
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        56,
+        46
+      ],
+      "actor_mouth": [
+        50,
+        47
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        768,
+        0,
+        96,
+        80
+      ],
+      "visible": true
+    },
+    {
+      "start_ms": 310,
+      "body_layers": [
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "depth": 0,
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "name": "canonical_idle"
+        }
+      ],
+      "hand": [
+        30,
+        42
+      ],
+      "counter_hand": [
+        42,
+        39
+      ],
+      "gear_depth": 10,
+      "grip": [
+        40,
+        39
+      ],
+      "mouth": [
+        56,
+        24
+      ],
+      "actor_mouth": [
+        46,
+        27
+      ],
+      "gear_path": "res://assets/art/action_v6/net_se_vertical01/private01/gear.png",
+      "gear_rect": [
+        0,
+        0,
+        96,
+        80
+      ],
+      "visible": false
+    }
+  ],
+  "contact_proposal": {
+    "actor_native_center": [
+      65,
+      69
+    ],
+    "actor_native_polygon": [
+      [
+        57,
+        69
+      ],
+      [
+        59,
+        66
+      ],
+      [
+        64,
+        65
+      ],
+      [
+        70,
+        66
+      ],
+      [
+        73,
+        69
+      ],
+      [
+        71,
+        72
+      ],
+      [
+        66,
+        73
+      ],
+      [
+        60,
+        72
+      ]
+    ],
+    "insect_radius": 3,
+    "derivation": "author inset rim vectors translated by hand - gear grip",
+    "authoritative": false,
+    "runtime_uses_alpha": false
+  }
+}

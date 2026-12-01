@@ -1,0 +1,97 @@
+{
+  "verdict": "FAVORABLE_SEED_S_MAIN04_PRESENTATION_REPAIRS_ONLY_NO_FAMILY_PUBLICATION",
+  "scope": "Independent incremental SeedS opt-in Main04 correction review. Closes03 ghostgrain and earlysprout blockers for thisS-onlypilot, with actualnativeHUD/pixels. Doesnotapproveother7views ornormalpublication.",
+  "checks": 109,
+  "failures": [],
+  "native": {
+    "headless04": {
+      "checks": 10835,
+      "cases": 24,
+      "guards": 8,
+      "rows": 842,
+      "sources_stable": 72,
+      "PNGcount": 0,
+      "scope": "Logic24cases30/60/144;GPUonly8matrix60Hz+lastseedguard"
+    },
+    "gpu04": {
+      "checks": 11266,
+      "cases": 24,
+      "guards": 8,
+      "rows": 842,
+      "sources_stable": 72,
+      "PNGcount": 215,
+      "scope": "Logic24cases30/60/144;GPUonly8matrix60Hz+lastseedguard"
+    }
+  },
+  "repaired_blockers": [
+    {
+      "id": "SEED-S-MAIN03-GHOST-GRAIN01",
+      "status": "resolved_in_bounded_S04_pilot",
+      "actual_visual_evidence": "Lastseed guard0010HUDshows0whileownseedstillflies. Seedavailableheld/flight vsstock0 differ at2actualgrainpixels each; lastHUD0flight exactlymatchesavailableflight crop, repeatHUD0exactlymatchesgrainlessstock0crop. No reliance only on snapshotflag."
+    },
+    {
+      "id": "SEED-S-MAIN03-EARLY_PLANT_REVEAL",
+      "status": "resolved_in_bounded_S04_pilot",
+      "actual_visual_evidence": "Lastseed nativeplant/costalreadyoccurat160ms, butnewtargethas0visiblegreensuntilgrainarrives. Atguard0020nominal250msgrainstillvisibleatthelandingpointunderoriginalfloatpredicate; firstnextsample0021at266.667msgrainoff and34greensproutpixelsappear. Neighborpreexisting34greenpixels remain inunoccludedframes. Gameeventclockunchanged."
+    }
+  ],
+  "optical_review": {
+    "boards_opened": [
+      "turnip_4contexts_cycle1x.png",
+      "carrot_4contexts_cycle1x.png",
+      "last_seed_and_stock0_actual4x_HUD2x.png"
+    ],
+    "distinct_PNGs_in_opened_boards": 101,
+    "whole_originals_opened": [
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0009.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0010.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0020.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0021.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0036.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/seed_60_no_seed/0010.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/seed_60_valid/0000.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/seed_60_valid/0020.png",
+      "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0012.png"
+    ],
+    "findings": [
+      "At1x two species andfourcontexts retain ownbody/hair/clothing/feet and authoredpinch/open/recovery gesture. Stock0 retainsbodygesture buthasnoheldgrain/flight; all11keysobserved at60Hz.",
+      "Critical nearest4x sourceviewportcrops plus literalHUD2x strips confirm count1→0, lastrealgraincontinuation, newcropafterlanding andgrainlessfollowup. Originalfullviewports corroborate context.",
+      "FinalK10→ordinaryidle fixedbodycrop equals0RGBAchanges acrossall8capturedmatrixcases. InitialK0→end includes1pixelglobalcameraaccommodation: samecomparisonoffset exactlymatchesbody andindependentworldbackground, so not an isolatedbodyseam. Originalcaptures were not moved/resampled.",
+      "Pausemenu fullyoccludesbodyandsoil in5frames; not used as visiblecrop/grainproof. Thoseviewportsareidentical, withnativephase/grain/deferredstatefrozen; afterresumeneighbor/newcropbehavior remainscorrect."
+    ],
+    "limits": "101nativePNGs represented in3boards;9wholeviewports opened, notall215rawframes manually. Green-pixelclassifier is a diagnosticcheckedagainstactualopenedimages, not artisticapprovalauthority. Nativecamera transform is absent; global1pixeldiagnosticisimage-derived only."
+  },
+  "source_integrity": [
+    "Frozen71 andnative72sourceentries arestable/current;47nonMain predecessor48pinsliteral. OldC1literalMain/03retainedQA876ac andoldfailedattemptpaths remainhistorical. Main532hooktransition isexplicit andseparatelyreviewed.",
+    "Presentation reads selectedspecies countbeforecalling actualnativebegin andupdatescaptureonlywhenbegantrue; actualsequence/region/cell freeze availability. Rejectedbegin whilelastgrainconsumed0 preserves priortruecapture. Subsequentstock0 capturesfalse. Noinventoryreservation/consumptionfrompresenter.",
+    "Body02 gatesonlyheldgrainlayer andgrainflightwithcapturedavailability. Original11bodykeys,geometry,320ms/160msclock and160..250msflightpredicate preserved. NoPNG,Core,Motioncatalog orGame changes.",
+    "draw_crop override defersonlycurrentaction newowncellmatchingcapturedspecieswhileactualpresentergrain.visible. Priorplanted,neighbor,unknowncontext,wrongcell/region/direction,settledorcancelledactionsdelegate normalcropdrawing. Actualplant/costremainsnative160ms.",
+    "Bothnative runs pass24cases(twoactualspecies×3rates×4contexts),8guards,842rows; capturedGPU8matrixcases60Hz+lastseedguard215PNGwithverifiedhashes/focus. Stock0/empty/incompatiblehasnofalseplantorcost; validcost3; falsebegin/pause/species-slot/saveload/map-titlecancel guards pass.",
+    "Gamec7,Renderercdce,normalhoe a859 andpersonalproject5bbremainintact. Main532 isrevieweddefault-equivalenthooks. NewQAonly; noengine/normal/sourcewrites byreviewer."
+  ],
+  "next_authorization": "Root may accept boundedSMain04repairs and proceed ownotherseedviewsourcepilots, preservingstatic/cycle/native/integrationgates. Do not publishpartialseedfamily orclaimE1complete.",
+  "limits": [
+    "S-onlyreviewpresentation override, not normalGameSeedpublication orall8views. No genericbody-onlyCoreacceptance.",
+    "24logiccases cover30/60/144; graphicalmatrix is60Hzonly. Not guaranteedreal-timeFPS orhumanplaytest.",
+    "Initialcamera1pixel andoccludingpauseUI areexplicitlyseparated frombody/cropdefectjudgment. No falsezero-first-to-endclaim; rawfixedcropdifference preservedinoptical_selection01.json with cameraexplanation."
+  ],
+  "evidence_hashes": {
+    "docs\\evidence\\e1_seed_s_integration_20261030\\independent_Main_review04\\technical01.json": "830e91d63391ea79204b3905faa6f4756c92deffa4333a9ab5543376773f0714",
+    "docs\\evidence\\e1_seed_s_integration_20261030\\independent_Main_review04\\optical_selection01.json": "b85ed284d7c66a594e70f519e543e789fec65539129c11aa206f4f8c0ec6e268",
+    "docs\\evidence\\e1_seed_s_integration_20261030\\independent_Main_review04\\camera_and_bookend_diagnostic01.json": "df3a33590549baa2fb75120cb76a11983e93f560754223569a5bf242c13457dd",
+    "docs\\evidence\\e1_seed_s_integration_20261030\\independent_Main_review04\\turnip_4contexts_cycle1x.png": "4771d73c4ffb9031660b9d5ea94c1b288dea7431f439f0d68e2ced214f5a2dff",
+    "docs\\evidence\\e1_seed_s_integration_20261030\\independent_Main_review04\\carrot_4contexts_cycle1x.png": "dfc62e91baa3f3ae3f84c000c2f62991a578607a3e0f87386032972590410d6f",
+    "docs\\evidence\\e1_seed_s_integration_20261030\\independent_Main_review04\\last_seed_and_stock0_actual4x_HUD2x.png": "4509e29a64f1ed70683f31483e7496597ed152fcec2e317068172045a0be774a"
+  },
+  "opened_original_hashes": {
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0009.png": "1ffa0aea1fc021faffe10c7fabbe87365eff8cde4f06044ad6a6e2c279b41f47",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0010.png": "19585415e4036dfa1b97723c938fcdc2835573960cb7f4bf08fccd00209db4cd",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0020.png": "7bf723488f95279d7aa440205141e13ce97d6e29d176af76734e668cb73c0772",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0021.png": "85f960b1884ea1bf0154e94aa694fcc6203444a978cf38a77dd3894b4a4dc5ee",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0036.png": "c34c2c1681055cce4a5a6e5a700b5bd57beeb7f0c31fe3a2f731f285040cc341",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/seed_60_no_seed/0010.png": "a40c0976d34d5bc8f73b6d9200ddfae5232bad917220ba4c6794c7f645d4c642",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/seed_60_valid/0000.png": "1ad420d0f6818df7586f209596275119842f678afbcf2db773a1d4ab1c30b2fb",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/seed_60_valid/0020.png": "b7f66b8fc9c83ab47bb37709312bdbd736d124e05d0be6a80c2dbff26db6e6f8",
+    "test-results/e1_seed_s_current_20261030/gpu04/native/frames/guard_last_seed_presence/0012.png": "b9379920294a4b3a9b22727f8481779040267893432455baf5c266f1d90f021e"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "parent_drawing_id": "a0ad0970-1fd3-459c-893e-b59875f69b06",
+  "parent_recipe_sha256": "4b23dcc0f8c774a33d86a0b83eab611c25b232f2ca6ca603afc912bd1d7d0468",
+  "retained_defect": "MINING-SE-GROUND01-FACE01",
+  "source_idle": "assets\\art\\motion_v3\\hero\\idle\\down_right\\00.png",
+  "source_idle_sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c",
+  "head_grid_original_region_xyxy_exclusive": [
+    20,
+    5,
+    45,
+    28
+  ],
+  "head_at": [
+    30,
+    23
+  ],
+  "eye_and_fringe_authored_pixels": [
+    {
+      "original_point": [
+        32,
+        21
+      ],
+      "expected": "#171918ff",
+      "replacement": "#fcf9f4ff",
+      "reason": "Upper eye white over the lowered pupil"
+    },
+    {
+      "original_point": [
+        32,
+        22
+      ],
+      "expected": "#fcf9f4ff",
+      "replacement": "#171918ff",
+      "reason": "Lowered pupil remains joined to eye outline"
+    },
+    {
+      "original_point": [
+        32,
+        23
+      ],
+      "expected": "#fcf9f4ff",
+      "replacement": "#3d1e17ff",
+      "reason": "Lower eye dark cluster, not an isolated dot"
+    },
+    {
+      "original_point": [
+        39,
+        22
+      ],
+      "expected": "#f6a164ff",
+      "replacement": "#171918ff",
+      "reason": "Far eye looks down, adjacent to existing outline"
+    },
+    {
+      "original_point": [
+        34,
+        20
+      ],
+      "expected": "#e37a40ff",
+      "replacement": "#46231bff",
+      "reason": "Small fringe overlap on forehead"
+    },
+    {
+      "original_point": [
+        35,
+        20
+      ],
+      "expected": "#f6a164ff",
+      "replacement": "#5a2e20ff",
+      "reason": "Fringe pitch keeps forehead compact"
+    },
+    {
+      "original_point": [
+        31,
+        21
+      ],
+      "expected": "#f6d19dff",
+      "replacement": "#32150dff",
+      "reason": "Connected brow/fringe over near eye"
+    }
+  ],
+  "unchanged": [
+    "tool PNG/crop/grips/rotation/origin",
+    "hands pixels and both real palms",
+    "Q25 native point",
+    "canvas80x96/pivot40,60/registration0/density56",
+    "legs/pelvis/bag/torso/far_arm nodes",
+    "helpers/normal/S4/source01 and its QA"
+  ],
+  "changed": [
+    "head draw commands, local +1Y head placement inherent in grid origin",
+    "near_arm draw commands only"
+  ],
+  "publication": false,
+  "AI_jobs": 0,
+  "usd": 0
+}

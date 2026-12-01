@@ -1,0 +1,132 @@
+{
+  "scope": "New v3 reader + real8starter partial + isolated fullMain factory, source/data only",
+  "entrypoints": {
+    "partial": "configure_collection/validate_collection_v3/load_collection",
+    "complete": "configure_family/validate_profile_v3 require32+mining_family_review_gate_v3 bound to authoritySHA and32pairs",
+    "publication": "publication_gate_v3 additionally approved_complete_family and publication_ready, never changespointer"
+  },
+  "material_input_schema": {
+    "container": "JSON array passed --materials to builder; one record per real direction/tier, starter not included",
+    "required": [
+      "direction",
+      "tier",
+      "revision",
+      "native_view_id",
+      "equipment_ids[5]",
+      "bytes_gate{path,sha256}",
+      "native_contract{path,sha256}"
+    ],
+    "source": "builder selects exactly one allowed_sources record by direction/tier/revision/native_view; PNG/body/crops native contract remain literal",
+    "gate_schema": "mining_material_bytes_QA01, approved_for_diagnostic_body_composition=true; diagnostic bytes are not finalmaterial approval",
+    "native_contract": "NATIVE_CONTRACT03 direction/fixtureSHA/keys tier+native_view+key body_frame_literal and starter_equipment_literal known subset",
+    "partial": "8starters + any explicitly real/gated diagnostic subset (9pilots gives17pairs); unavailablepair refuses",
+    "full": "all32unique pairs required, no aliaspixels/IDs/crops/dataset substitution"
+  },
+  "future_full_gate_schema": {
+    "schema": "mining_family_review_gate_v3",
+    "family_id": "Lunavale_family_review03",
+    "authority_sha256": "<real complete authority SHA>",
+    "available_pairs": "<all32 exact ordered entries>",
+    "approved_for_full_family_review": true,
+    "approved_complete_family": "false until actual family/matrix QA",
+    "publication_ready": "false until actual publication checks"
+  },
+  "actual_author_checks": [
+    "Python builder assembled8realstarters/40bindings/40unique equipment IDs with nativePNGbyte/canonicalpixel hashes",
+    "Python py_compile of newbuilder only"
+  ],
+  "not_executed": [
+    "Godotparse",
+    "CPU GDScript tests",
+    "imports",
+    "Main/GPU",
+    "negative engine cases",
+    "template/platform/PCK",
+    "full32positive acceptance"
+  ],
+  "native_template_policy": "Legacy source_check uses actual OS.has_feature(template); native PNG canonical index also checked against actual source bytes; starter pixel index separately pinned. Partial upgrade diagnostics require native original bytes, complete templatefamily requires full authority gate. No CLIflag simulates template.",
+  "normal_future_path": [
+    "RootimportnewPNGcontrolled, projectSHAmonitored",
+    "SourceQA then rootparse+CPU actualpairs30/60/144",
+    "Full32authority/sourceQA gate then isolatedMain through newfactory, existingWork/effects/Renderer",
+    "Fullfamilyvisual + affectedmatrix/QA, final compactfamilygate",
+    "Onlythen version-exact catalogdispatchv1/v3 and atomic pointer; preserve existingv1 read_pointer contract tests and add versionedpublication tests, never rewrite oldexpectations"
+  ],
+  "refs": [
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "d0e0363c78c9efa49d1e80008b9d92285ae6f85e1b7f42838e8463c027102ee3"
+    },
+    {
+      "path": "res://tools/build_mining_family_v3.py",
+      "sha256": "64d070da6afb522fd6c0cb0c56adb9e48bbea4ea9c9cbf719a3213fff1e53e47"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3.gd",
+      "sha256": "613d68de0bc4d8f3094a08fdb40083306a4605ea8169397cff5a0e7a8d7cb55d"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+      "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+    },
+    {
+      "path": "res://tests/playtest_mining_family_v3.gd",
+      "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/README.md",
+      "sha256": "ecd421bb90e5a9af5f92a104d50d81d8540209fa83ea16ef97b0aea54cbe3b55"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/starter_partial01/profile_pending01.json",
+      "sha256": "4bbadae3d95f2666ea8bca943893a31b5564f3e61b0a66c67365ee0eeb3efee6"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/starter_partial01/authority01.json",
+      "sha256": "9faab67dc37d089f354edc6d165c829ebc19c15cd861da95621b6174d31e029c"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/starter_partial01/assembly01.json",
+      "sha256": "380e33e6d892f145accfc1784ee2c0812666266eaeb83d02016c348c7bd366ae"
+    }
+  ],
+  "normal_and_baseline_pins": [
+    {
+      "path": "res://scripts/review/mining_family.gd",
+      "sha256": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a"
+    },
+    {
+      "path": "res://scripts/review/mining_family_v2.gd",
+      "sha256": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88"
+    },
+    {
+      "path": "res://scripts/semantic_motion.gd",
+      "sha256": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4"
+    },
+    {
+      "path": "res://scripts/semantic_renderer.gd",
+      "sha256": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687"
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+    },
+    {
+      "path": "res://scripts/mining_family_catalog.gd",
+      "sha256": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033"
+    },
+    {
+      "path": "res://project.godot",
+      "sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06"
+    },
+    {
+      "path": "res://tests/normal_mining_test_contract.gd",
+      "sha256": "fe4f1b22e55b2e12b332765ccd624208218718e9d4ccfae00922da0f86d78aff"
+    }
+  ],
+  "publication": false
+}

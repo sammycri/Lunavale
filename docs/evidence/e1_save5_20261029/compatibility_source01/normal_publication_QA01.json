@@ -1,0 +1,153 @@
+{
+  "schema": "lv_save5_normal_publication_independent_QA_1",
+  "date": "2026-10-29",
+  "approved_normal_release": true,
+  "normal_publication_completed": true,
+  "checks": 1770,
+  "failures": [],
+  "method": "Independent read-only promoted-byte, canonical receipt/log/restore, exact shim protocol and lossless archive-member audit. Reviewer never invokes Godot or changes runtime.",
+  "candidate_gate_sha256": "249a258d76f02c54669c15f33b31b8417f59561ab6ccf51c38e9f5e56b95f8e2",
+  "promotion_sha256": "211469a0c292ac745f025f8acc7155e5c0c5178e41ca695fc2d00007c4a2b3e0",
+  "canonical_wrapper_sha256": "45b9e55900baf1eb83b6fa73e09cde45a12a333b39061821e37b8ef6d38e650b",
+  "canonical_worker_report_sha256": "ddb1b87dedfbb965b06fec7dbefcc356d709b9c89c6d2fbbe2b5aee4dd273bb5",
+  "normal_game_sha256": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+  "current_normal_shim_sha256": "3fe233eda57fffd4269b6d52242436ddeaaca258f899220207a1fbf79dcd65f6",
+  "canonical_executed_shim_sha256": "798a23090662ab8fad790240fe72073af81a302b703f18de89e68f6fb35f62fe",
+  "status_only_bridge_protocol_sha256": "8d5286f8dd10d69ebc4a7a909875ecbe2afe03259504ac06219673c5f72428c5",
+  "suites": 80,
+  "normal_source_count": 755,
+  "fixed_report_states_restored": 25,
+  "generated_pre_restore_receipts": [
+    {
+      "suite": "test_resource_transactions",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_resource_transactions/fixed_reports/new/resource_transactions.json",
+      "sha256": "af2038287320594bd72795408f0056b5938d72c4eacc0848e4a59114215c2063"
+    },
+    {
+      "suite": "test_save_v5",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_save_v5/fixed_reports/new/save_v5_spec.json",
+      "sha256": "119e9520cd7f64fa1112628fd94b21369c1312f7b7a09d7a62a43b9d6278e975"
+    },
+    {
+      "suite": "test_world_feedback_lifecycle",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_world_feedback_lifecycle/fixed_reports/new/world_feedback_lifecycle.json",
+      "sha256": "20e6b916e79c533669c2c30fd43ca60cb0a7253235ac13862f30190e36a32555"
+    },
+    {
+      "suite": "test_work_contact_flow",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_work_contact_flow/fixed_reports/new/work_contact_flow.json",
+      "sha256": "d7367a97afb7021cfe40b324804f1704382db1c5ce4a5cc9c699b5a1ee37ba4d"
+    },
+    {
+      "suite": "test_mining_pose",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_mining_pose/fixed_reports/new/mining_pose.json",
+      "sha256": "02c15c39e0011adf33597b94acf50f97995b8a2f47f672307c0e5cf2c1478536"
+    },
+    {
+      "suite": "test_mining_visual",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_mining_visual/fixed_reports/new/mining_visual.json",
+      "sha256": "32608d246197cbb16d664b348db298ec8f98c8aaa43a0656895326913518def5"
+    },
+    {
+      "suite": "test_semantic_motion",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_semantic_motion/fixed_reports/new/semantic_motion.json",
+      "sha256": "efe800e58cdabb578ffbc7b40265a2c8483c9e3b5fc06f5b6c3e9abbde42afa1"
+    },
+    {
+      "suite": "test_npc_routines",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_npc_routines/fixed_reports/new/npc_routines.json",
+      "sha256": "fa6f467f7a1e094630e5043a0bcb89bfbbcc45964a686efda744194e9a76746c"
+    },
+    {
+      "suite": "test_pixel_camera",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_pixel_camera/fixed_reports/new/pixel_camera.json",
+      "sha256": "158f77e65c8e388ebd429550de22d58b384fd379e2becd026c2c4776af59c866"
+    },
+    {
+      "suite": "test_resource_geometry",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_resource_geometry/fixed_reports/new/resource_geometry.json",
+      "sha256": "bd3e56fee473e294e3a6fbe0a1e8c0dbe701f0460e4007cedbd9177f4a920911"
+    },
+    {
+      "suite": "test_resource_profiles",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_resource_profiles/fixed_reports/new/resource_profiles.json",
+      "sha256": "d18a5f7a423ac6ce90292c2a881487b4fee2b24968ada945baafca67405b469b"
+    },
+    {
+      "suite": "test_imported_texture_reader",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_imported_texture_reader/fixed_reports/new/imported_texture_reader.json",
+      "sha256": "21534d77122bfaf38d08f61abd7d5d7f852c9ac39ac1afe299add7d1b43a2078"
+    },
+    {
+      "suite": "test_native_kit_startup",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_native_kit_startup/fixed_reports/new/native_kit_startup.json",
+      "sha256": "9a66c82e4ac9b9d96dba7cbd602c456cfd440ad3025beb70a08453952ad3816b"
+    },
+    {
+      "suite": "test_visual_space_flow",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_visual_space_flow/fixed_reports/new/visual_space_flow.json",
+      "sha256": "771034f3c76f827522601e31ab0adc27585b59b18318533beadc2a06663a3774"
+    },
+    {
+      "suite": "test_motion",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_motion/fixed_reports/new/motion_report.json",
+      "sha256": "bfcde307e27b0d7a31d1662b8c4bb1c8a64579f8a07108373934dadef8d71f37"
+    },
+    {
+      "suite": "test_motion_transition",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_motion_transition/fixed_reports/new/motion_transition.json",
+      "sha256": "890b77a013dde7f190cdc55a94bc40c3b13c3e34fa65b3eb00ecb1ed7aac5d13"
+    },
+    {
+      "suite": "test_touch_controls",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_touch_controls/fixed_reports/new/touch_controls.json",
+      "sha256": "e33508816e2bc70edb017861f16ba800554f42791f0e96208f045f375c08f717"
+    },
+    {
+      "suite": "test_touch_input_flow",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_touch_input_flow/fixed_reports/new/touch_input_flow.json",
+      "sha256": "48ca6c0ad1c3ec1dac60dcf2ea0c99f1dca0e293fd417eee365b05f50538a036"
+    },
+    {
+      "suite": "test_campaign",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_campaign/fixed_reports/new/campaign_work_report.json",
+      "sha256": "c23203675871e0d1b852f441b64920f1c2bb5a9685e48eaf986f718ccaa4cb2b"
+    },
+    {
+      "suite": "test_tools_input_flow",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_tools_input_flow/fixed_reports/new/tools_input_flow.json",
+      "sha256": "3f61a6b0ed1451d8a4939c651e9acd53278951952e833cd817c89609afe355ab"
+    },
+    {
+      "suite": "test_net_contact",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_net_contact/fixed_reports/new/net_contact.json",
+      "sha256": "579a8abe1b02a18542a3de4214cce1eb14ec431e07dcc931e21ed454ced39232"
+    },
+    {
+      "suite": "test_dungeon_access_flow",
+      "path": "test-results/e1_save5_20261029/normal_release80_01/suites/test_dungeon_access_flow/fixed_reports/new/dungeon_access_input_flow.json",
+      "sha256": "f66c30426e34a2b3889f6e059608e3c88768fb52ee891f42e2d7af3a8f301ff3"
+    }
+  ],
+  "archives": [
+    {
+      "path": "docs/evidence/e1_save5_20261029/archives01/isolated_runtime_all01.zip",
+      "sha256": "7eb1e31a884fb93a22793d1bcaa7d80476c4e0a660a36923962a374d31f11dc5",
+      "members_verified": 492,
+      "original_bytes": 77032448
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/archives01/normal_runtime_all01.zip",
+      "sha256": "98ac8f8292ef168ed61ec48ab6a3b6853e960ae0b6514659048b2a58a06395dd",
+      "members_verified": 268,
+      "original_bytes": 38209667
+    }
+  ],
+  "normal_generation_default": "V1; V2 remains explicit isolated-slot opt-in",
+  "normal_save_version": 5,
+  "not_certified": [
+    "New mineral art, normal V2 distribution, new hoe animation family",
+    "GPU visual review, physical mobile/browser behavior, human discovery, export or E1 completion",
+    "Cryptographic sandbox against arbitrary script execution or OS power-loss durability"
+  ]
+}

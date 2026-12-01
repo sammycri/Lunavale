@@ -1,0 +1,93 @@
+{
+  "scope": "Source predicate/delta review only; independent truth table is not GDScript execution",
+  "baseline_sha256": "168e8f2b2e9578ce806c4cee1df11279636616556d12878e7748fa9918a4a449",
+  "source_sha256": "3cdc683810ff8634a2aa6dacd857abaf0b14a401d18c886a2ca326c8937eda94",
+  "exact_helper_and_one_callsite_only": true,
+  "source_predicate_analysis": "Array required, exactly2components, typeof INT/FLOAT only before float cast, finite required, exact numeric1.0 each. String/Bool/NaN/Inf/wrong length and wrong numeric size are rejected by those explicit branches. JSON numeric ints/floats are both accepted.",
+  "spec_table": [
+    {
+      "input_label": "[1,1]",
+      "required": true,
+      "independent_spec_evaluation": true
+    },
+    {
+      "input_label": "[1.0,1.0]",
+      "required": true,
+      "independent_spec_evaluation": true
+    },
+    {
+      "input_label": "[1,1.0]",
+      "required": true,
+      "independent_spec_evaluation": true
+    },
+    {
+      "input_label": "strings",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "boolean",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "NaN",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "infinity",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "three components",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "one component",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "empty",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "dictionary",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "null",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "zero",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "fraction",
+      "required": false,
+      "independent_spec_evaluation": false
+    },
+    {
+      "input_label": "2x1",
+      "required": false,
+      "independent_spec_evaluation": false
+    }
+  ],
+  "failures": [],
+  "source_gate": {
+    "no_observed_source_blocker_flow3cdc": true,
+    "allow_ROOT_registered_smoke_then_affected_matrix": true,
+    "engine_executed_by_reviewer": false,
+    "approved_complete_family": false,
+    "publication": false
+  },
+  "limits": "Prior168 flow remains the source of the completed normal-catalog jobs; registered branch failed beforeMain there. New3cdc registered runs need their own ROOT receipts. No Main/case/clock/Renderer changes are part of this exact delta."
+}

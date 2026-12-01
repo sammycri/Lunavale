@@ -1,0 +1,10 @@
+"""New proof context; retain four cards literally and replace only held deep source."""
+from pathlib import Path
+import base64,json,hashlib
+R=Path(__file__).resolve().parent;P=R.parents[3];A=R/'rectangular_context01';O=R/'rectangular_context02';assert not O.exists();O.mkdir()
+old=json.loads((A/'request01.json').read_text(encoding='utf-8'));recipe=json.loads(old['argv'][2]);sources=json.loads(old['argv'][4]);refs=json.loads((A/'sources01.json').read_text(encoding='utf-8'));variant=json.loads((R/'stone_1x2/take02/variant_pending02.json').read_text(encoding='utf-8'))
+path=R/'stone_1x2/take02/source.png';sources['deep']='data:image/png;base64,'+base64.b64encode(path.read_bytes()).decode();recipe['scene']['views']['deep']['nodes']['source']['at']=[28,20]
+for row in refs:
+ if row['view']=='deep':row.update({'path':'res://'+path.relative_to(P).as_posix(),'sha256':hashlib.sha256(path.read_bytes()).hexdigest(),'source_ground_or_actor_pivot':variant['ground_anchor_native'],'copy_at':[28,20],'ground_in_card':[28+variant['ground_anchor_native'][0],20+variant['ground_anchor_native'][1]],'grid_note':'Approximate38native analysis grid only. Integer sourcecopy preserves every pixel; new own centroid is fractional and lies~0.18native fromguidecenter, not resampled/fitted.'})
+request={'argv':['draw','--recipe',json.dumps(recipe,separators=(',',':')),'--sources',json.dumps(sources,separators=(',',':'))],'mode':'low','notes':'Context sibling02: small|accepted2x2|accepted2x1|newground-depth1x2take02|hero. Four original cards literal; onlydeep ownnewsource. Allsourcecopiesinteger/unchangedRGBA, no source resize/rotate/mirror/recolor. Approximate38native grid notruntime; newfractionalground19.82086,44.01390 lands47.82086,64.01390 incardwithoutresampling.0AI/0USD, nativeQA beforeMain.'}
+(O/'recipe02.json').write_text(json.dumps(recipe,indent=2)+'\n',encoding='utf-8');(O/'sources02.json').write_text(json.dumps(refs,indent=2)+'\n',encoding='utf-8');(O/'request02.json').write_text(json.dumps(request,indent=2)+'\n',encoding='utf-8');print(json.dumps(request))

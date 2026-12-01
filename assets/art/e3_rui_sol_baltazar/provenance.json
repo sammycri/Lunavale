@@ -1,0 +1,71 @@
+{
+  "service": "OpenAI ImageGen",
+  "references": [
+    "res://assets/art/npcs/rui_directions_v2.png",
+    "res://assets/art/npcs/sol_directions_v2.png",
+    "res://assets/art/npcs/baltazar_directions_v2.png",
+    "res://assets/art/npcs/bento_directions_v3.png"
+  ],
+  "sources": {
+    "../e3_rui/diagonals_source.png": {
+      "file": "exec-9ef02ce8-7ce0-443a-b240-1ce8c4cb39cd.png",
+      "prompt": "Rui, strong short freighter from Lunavale, big russet moustache, olive ribbed knit cap, cream short rolled sleeves, striped rust-brown waistcoat, brown work pants, ochre square-toed boots, a rolled tan lash rope on his usual hip. Original sprite has broad forearms and rounded proportions.  One 2×2 sheet with equally spaced isolated standing whole-body sprites. Top left faces lower right (SE), top right faces lower left (SW), bottom left faces upper right away from camera (NE), bottom right faces upper left away from camera (NW). Each facing must be obvious in the angle of shoulders, hips and both toes, with the two rear head silhouettes showing at most a sliver of cheek on the open side. Both feet resting immediately under the hips, no running pose, stable camera is looking down about 35 degrees. Hard edged handmade retro RPG pixel clusters, final display around 54 px tall, dark warm outline, transparent background, no shadows, no letters, generous padded cells.",
+      "decision": "SE, SO e NO selecionados",
+      "sha256": "c02002dc9bc86e62a93f127abd4226c0a7400080ad33e7a4fc9f4bbeecc5e96d"
+    },
+    "../e3_rui/rope_northeast_source.png": {
+      "file": "exec-0514d506-d681-4f76-b12a-d80ed982f87a.png",
+      "prompt": "One precise top-down RPG pixel art full-body idle of Rui facing northeast, visibly away and toward the upper right, with a sliver of his right cheek on the right. Preserve olive ribbed hat, his big russet mustache partly behind cheek, rust striped vest, rolled cream sleeves, dark tan trousers and boots close and planted. The little roll of tawny rope is tied to his FAR LEFT HIP, on the screen left edge or wholly hidden behind the torso. Right screen edge shows only right sleeve and hand, no coil on that side. Use the reference character accurately, hard chunky native pixels, transparent background, no text, furniture or shadows.",
+      "decision": "NE selecionado",
+      "sha256": "7a85a590fcfb18a7e81e4d49027d5debaddb8e070e47cdd92bacbc6fe2f7f3c7"
+    },
+    "../e3_rui/work_source.png": {
+      "file": "exec-9b0a5174-61e0-4f21-96af-6be6b0f0f3a3.png",
+      "prompt": "Rui, strong short freighter from Lunavale, big russet moustache, olive ribbed knit cap, cream short rolled sleeves, striped rust-brown waistcoat, brown work pants, ochre square-toed boots, a rolled tan lash rope on his usual hip. Original sprite has broad forearms and rounded proportions. Four frame animation artwork, evenly spaced 2×2 exact cells, full body from behind facing north, same feet and shoulders grounded and same canvas scale throughout. Mild sprite proportions, hand-clustered pixel art at 54 px in game. Movement isolated to the arm and small handheld prop on screen right, visible just off his body at waist level. Four readable poses in row-major order. Transparent background. No text, furniture, shadow or other elements. Pose 1 holds a narrow loose tan freight tag and short twine, pose 2 flips the tag over to read it, pose 3 threads twine through the punched hole and holds twine taut, pose 4 holds finished tag in right hand. Cream blank cards with two short strokes, no lettering.",
+      "decision": "selecionado",
+      "sha256": "4256162acff1f62f57a1fe8db5394e320ceaedaae7bdc804304de9fadd447f18"
+    },
+    "../e3_sol/diagonals_source.png": {
+      "file": "exec-dfb45091-233c-431f-af8c-ce0ff9cf0159.png",
+      "prompt": "Sol, agile up-close cartographer with warm tan skin and large spiky red-copper hair, burnt-orange scarf with short tail, dark blue jacket, knee-length charcoal trousers, sable ankle boots, brass cylindrical map tube crossing the back. Keep character's hair silhouette, colors, original lightly androgynous model sheet.  One 2×2 sheet with equally spaced isolated standing whole-body sprites. Top left faces lower right (SE), top right faces lower left (SW), bottom left faces upper right away from camera (NE), bottom right faces upper left away from camera (NW). Each facing must be obvious in the angle of shoulders, hips and both toes, with the two rear head silhouettes showing at most a sliver of cheek on the open side. Both feet resting immediately under the hips, no running pose, stable camera is looking down about 35 degrees. Hard edged handmade retro RPG pixel clusters, final display around 54 px tall, dark warm outline, transparent background, no shadows, no letters, generous padded cells.",
+      "decision": "SO e NE selecionados",
+      "sha256": "0de1a7490000cfc4312d6b471ddaca1c2447abc619b6e64b35f3710cd6548c6a"
+    },
+    "../e3_sol/tube_angles_source.png": {
+      "file": "exec-b9154078-8ac6-43b6-92fe-578ac4876e23.png",
+      "prompt": "Create two replacement full-body idle sprites of Sol using the character sheet reference. EXACT two-column strip, equal space and shared feet baseline. LEFT cell faces lower right toward camera (SE). The ONLY brass tubular map case runs on her far back and its round opening is on upper RIGHT of the image, peeking from behind the far shoulder toward right or hidden by her hair. The LEFT screen edge of the body may show the loose scarf tail, with no brass cylinder there. RIGHT cell faces upper left WNW, true three-quarter BACK with her LEFT cheek a sliver on the left edge and shoulder silhouette turned toward upper left. The ONLY brass tubular map case lies visibly on the LEFT edge of the image with its opening just LEFT of the head; keep the far right shoulder clear. Both boots comfortably near each other, flat and at rest. Spiky copper hair, orange scarf, dark blue jacket, original Sol identity and dark warm pixel clusters. Final use at 52 px, transparent PNG, no background or text.",
+      "decision": "SE e NO selecionados",
+      "sha256": "676ec7c728fc1757993c6faaba96b871731242938eab15463cf73bdf89ae14d7"
+    },
+    "../e3_sol/work_source.png": {
+      "file": "exec-5f709dda-aeed-454e-9678-83c3fe7223dd.png",
+      "prompt": "Sol, agile up-close cartographer with warm tan skin and large spiky red-copper hair, burnt-orange scarf with short tail, dark blue jacket, knee-length charcoal trousers, sable ankle boots, brass cylindrical map tube crossing the back. Keep character's hair silhouette, colors, original lightly androgynous model sheet. Four frame animation artwork, evenly spaced 2×2 exact cells, full body from behind facing north, same feet and shoulders grounded and same canvas scale throughout. Mild sprite proportions, hand-clustered pixel art at 54 px in game. Movement isolated to the arm and small handheld prop on screen right, visible just off his body at waist level. Four readable poses in row-major order. Transparent background. No text, furniture, shadow or other elements. Pose 1 holds a little cream map panel at right hip, pose 2 lifts the map and rests a short dark pencil against the page, pose 3 adds a short curved route mark, pose 4 lowers map slightly. The map's size and color are stable and clearly separate from the muted scarf. No digits no letters.",
+      "decision": "selecionado",
+      "sha256": "b7dee47b1a67421fea1452033f420354cb2cb205a250ed674c3b51470bed357f"
+    },
+    "../e3_baltazar/diagonals_source.png": {
+      "file": "exec-3e65a488-cbeb-4901-a44b-6549cd715a0e.png",
+      "prompt": "Baltazar, elder traveling postman with a broad rust terracotta floppy brim hat with a narrow orange band, gray white side hair, deep muted teal coat, cream shirt, dark brown trousers and boots, and a tan cross-body leather mail satchel on hip. Keep slim long gray-faced original sprite, not a cowboy.  One 2×2 sheet with equally spaced isolated standing whole-body sprites. Top left faces lower right (SE), top right faces lower left (SW), bottom left faces upper right away from camera (NE), bottom right faces upper left away from camera (NW). Each facing must be obvious in the angle of shoulders, hips and both toes, with the two rear head silhouettes showing at most a sliver of cheek on the open side. Both feet resting immediately under the hips, no running pose, stable camera is looking down about 35 degrees. Hard edged handmade retro RPG pixel clusters, final display around 54 px tall, dark warm outline, transparent background, no shadows, no letters, generous padded cells.",
+      "decision": "selecionado",
+      "sha256": "b889505c34ab6737e643b108d590afa7309ef831768c1ed94dbc6b88052eb2a7"
+    },
+    "../e3_baltazar/work_source.png": {
+      "file": "exec-1dffff34-9cd5-4e24-9ed1-0c61f03fed89.png",
+      "prompt": "Baltazar, elder traveling postman with a broad rust terracotta floppy brim hat with a narrow orange band, gray white side hair, deep muted teal coat, cream shirt, dark brown trousers and boots, and a tan cross-body leather mail satchel on hip. Keep slim long gray-faced original sprite, not a cowboy. Four frame animation artwork, evenly spaced 2×2 exact cells, full body from behind facing north, same feet and shoulders grounded and same canvas scale throughout. Mild sprite proportions, hand-clustered pixel art at 54 px in game. Movement isolated to the arm and small handheld prop on screen right, visible just off his body at waist level. Four readable poses in row-major order. Transparent background. No text, furniture, shadow or other elements. Pose 1 holds an ivory sealed mail envelope, pose 2 tilts it in right hand and touches the wax seal with left index, pose 3 takes a second smaller envelope from a small stack to compare addresses, pose 4 settles the sealed mail at waist. Show tiny wax dots and blank cream envelopes, no readable writing.",
+      "decision": "selecionado",
+      "sha256": "5fcd5e3eeaf3701fd87498dea174d4bd47182ccaedcbf0a3ef395d2d7e0e3020"
+    },
+    "dialogue_source.png": {
+      "file": "exec-16ea8dd0-ac6d-4743-9319-6a231c1bbe7e.png",
+      "prompt": "Create one EXACT three-columns by THREE-ROWS sheet of nine original pixel RPG portrait poses with transparent gutters. Top row Rui, strong short freighter from Lunavale, big russet moustache, olive ribbed knit cap, cream short rolled sleeves, striped rust-brown waistcoat, brown work pants, ochre square-toed boots, a rolled tan lash rope on his usual hip. Original sprite has broad forearms and rounded proportions. holds a freight tag, flips it and draws finger along the blue stripe. Middle row Sol, agile up-close cartographer with warm tan skin and large spiky red-copper hair, burnt-orange scarf with short tail, dark blue jacket, knee-length charcoal trousers, sable ankle boots, brass cylindrical map tube crossing the back. Keep character's hair silhouette, colors, original lightly androgynous model sheet. holds a folded field chart, unfolds and points to a two-way fork on the page. Bottom row Baltazar, elder traveling postman with a broad rust terracotta floppy brim hat with a narrow orange band, gray white side hair, deep muted teal coat, cream shirt, dark brown trousers and boots, and a tan cross-body leather mail satchel on hip. Keep slim long gray-faced original sprite, not a cowboy. lifts a small ivory envelope, presents its rust wax seal, then offers the sealed envelope. Waist up only, equal size and head alignment across each row, tight hand-pixel clusters, original Lunavale sprites, no words, no frames, each separate centered in its tile.",
+      "decision": "selecionado",
+      "sha256": "14df9b74394ca6ba93110701292f744f608fa9f6ff1ad330fe524d32adf37c83"
+    },
+    "../e3_bento_review/dialogue_source.png": {
+      "file": "exec-1684c683-23a9-484e-a5a7-ac2739cd8b6b.png",
+      "prompt": "One exact horizontal strip of three transparent original Lunavale dialogue portraits of Bento, a heavy-set dark-brown-skinned bald blacksmith with thick tidy black beard, copper-orange short shirt sleeves, brown leather apron and crossed suspenders with copper buckles, matching the character in the reference. Three portraits at same eye height and head size, waist up with broad shoulders. He greets the player with an open hand, turns one plain iron horseshoe to show its edge, then lowers his hand and holds the horseshoe steady. A simple sure gesture of an artisan. One horseshoe, no hammer, no glowing sparks or text, no background. Warm layered chunky pixel clusters scaled for a portrait in a 90-pixel game dialogue, with transparent and consistent gutters.",
+      "decision": "selecionado",
+      "sha256": "01632ddba6f0816f775367f594b94c72b8842ba134c96b89d049f50d57daef51"
+    }
+  }
+}

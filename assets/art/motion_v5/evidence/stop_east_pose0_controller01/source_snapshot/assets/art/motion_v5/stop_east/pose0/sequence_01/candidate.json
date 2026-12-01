@@ -1,0 +1,175 @@
+{
+  "dataset_id": "hero_stop_east_source0_local_sequence01",
+  "review_status": "pending_native_temporal_and_shared_rest_review",
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose0/sequence_01/pre.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose0/revision02/intermediate_0070.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose0/sequence_01/post.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/07.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.14,
+      0.3,
+      0.5,
+      0.7,
+      0.88
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        0
+      ]
+    }
+  },
+  "scope": "E/source0 only. Exact original entry/idle; local pre/post plus approved02 input. Explicit proposed shared settled E2source7, not its whole recovery. No controller or production publication until temporal compatibility review.",
+  "source_policy": "Local derivative frames inherit source0 canvas/pivot/register0,1; shared rest keeps its exact accepted source dictionary0,0, not an alignment adjustment. No per-frame scaling or offset invented.",
+  "shared_rest": {
+    "source_candidate": "assets/art/motion_v5/stop_east/pose2/candidate.json",
+    "source_frame": 7,
+    "status": "proposed_common_settled_pose_compatibility_requires_review_for_E0",
+    "original_dictionary_unchanged": true
+  },
+  "motion_policy": "One unweighted toe recovery then land at approved02 support; near sole remains exact in post. Far hand lowers behind body rather than vanishing only at idle. No second stride or actor displacement intended."
+}

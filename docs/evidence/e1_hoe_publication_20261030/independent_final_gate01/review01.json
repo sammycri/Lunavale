@@ -1,0 +1,83 @@
+{
+  "verdict": "FAVORABLE_FINAL_GATE_HOE8x4_NORMAL04_INCREMENT_ONLY",
+  "increment": "Complete hoe8directions4materials normal04, with fixed64canvas and separately reviewed bodyorigin order correction",
+  "checks": 1173,
+  "failures": [],
+  "normal_manifest_sha256": "a85903bbda314b23206cf7fb4e06ab010f19857d839d9c38af71a456d96b5efd",
+  "protected_current": {
+    "assets/art/action_v5/manifest.json": "a85903bbda314b23206cf7fb4e06ab010f19857d839d9c38af71a456d96b5efd",
+    "scripts/semantic_renderer.gd": "cdcefc7375a2fa7f14a8a36ba5f3570f50dba8c106c17c16ffe6297d423033a9",
+    "scripts/main.gd": "c1bf94619336548fb499408567947717bb917d7e42f098c4b5a99d748ee8b8b8",
+    "scripts/game_state.gd": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06"
+  },
+  "independent_prior_normal_route": {
+    "path": "docs\\evidence\\e1_hoe_publication_20261030\\independent_production_review01\\review01.json",
+    "sha256": "bee4af7eb8a9d9cc59f0966efb22f82a3d7795784e9a792395b31f3f51ccaabc",
+    "headless_cases": 288,
+    "GPU_cases": 32,
+    "preview": false,
+    "memory_install": false,
+    "selected_fixed_crop_comparisons": 64,
+    "changed_RGBA_pixels": 0
+  },
+  "regression80": {
+    "passed": true,
+    "suites": 80,
+    "sources_stable": 972,
+    "fixed_reports_restored": 27,
+    "77_literal_execution_positions": true,
+    "successor_positions_zero_based": [
+      52,
+      53,
+      54
+    ]
+  },
+  "animation_smoke": {
+    "headless01": {
+      "passed": true,
+      "backend": "headless",
+      "sources_checked": 83,
+      "input_events": 4,
+      "normal_semantic_manifest_restored_from_disk": true,
+      "normal_stop_count": 64,
+      "teardown": {
+        "released": true,
+        "retained": [],
+        "retained_before_free": [],
+        "tracked_resources": 2,
+        "wait_after_free_ms": 350
+      }
+    },
+    "gpu01": {
+      "passed": true,
+      "backend": "Windows",
+      "sources_checked": 83,
+      "input_events": 4,
+      "normal_semantic_manifest_restored_from_disk": true,
+      "normal_stop_count": 64,
+      "teardown": {
+        "released": true,
+        "retained": [],
+        "retained_before_free": [],
+        "tracked_resources": 2,
+        "wait_after_free_ms": 350
+      }
+    }
+  },
+  "attempt01_disposition": "PreservedFAILED:80suitebodies passed but finalsourceguardfailed onfourparallelprototypeedits. Not reclassified or waived. Freshattempt02 passesallguards with972currentstableinputs.",
+  "conclusion": "All required evidence for this hoe increment is favorable: full32artcandidategate, literalmetadata04bridge, normaldiskroute withoutinjection, sourcecurrentstability,80requiredregressions, animationreviewrestore smoke andcleanimport. Root may finalize releasecheckpoint/backlog for this increment.",
+  "limits": [
+    "Only hoe8x4 normal increment. Not E1 completion, other toolfamilies, gamecampaign completion, humanplaytest or platformexport approval.",
+    "No art re-audit duplication: prior524nativePNGopticalgate plus64normalroutecomparison preserved. No new temporalfilm/FPS guarantee.",
+    "No Godot, windows, Core, normalmanifest or source changes by this reviewer. Sources were verified frozen/current before writing only newdocs.",
+    "Exactsourcecohort is972 in finalattempt02 JSON; rootbrief earlier said970, which was attempt01aftercount and is not finalcount."
+  ],
+  "technical_sha256": "18e2844c56f716d5348660d459b6b3fed9781e1a6b139aee4a4e70c837224848",
+  "input_pins": {
+    "test-results\\e1_hoe_release80_20261030\\normal04_attempt02\\report01.json": "2a7815508048cd4cae70f6fc062afd8d0bcf4b067183ece5c29a5880a1d9a1d0",
+    "docs\\evidence\\e1_hoe_publication_20261030\\release80_attempt01\\source_stability_failure01.json": "95d08e9d88a60793aa7269d4a4ce0813059d853cb3e6ae9e377f40f3a7359eec",
+    "docs\\evidence\\e1_hoe_publication_20261030\\independent_production_review01\\review01.json": "bee4af7eb8a9d9cc59f0966efb22f82a3d7795784e9a792395b31f3f51ccaabc",
+    "test-results\\e1_source_import_20261030\\for_toolcycles02\\record01.json": "a51ead49c7de47f16e3604a866da82f329e430ffea4604877d3bb7f4b8e73850"
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "status": "INERT_MINIMAL_NATIVE_CLEANUP_PROPOSAL_NO_AUTHORITY",
+  "source": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/candidate01.png",
+    "sha256": "9e8841fe7dc9a2ab5ed527a17b1db311a5ece245d5da1a443db79c70db9b1ea1"
+  },
+  "source_operation_id": "a77b3bd3-6a14-4111-91cb-9e4c1f8f16e8",
+  "source_RGBA_sha256": "f3455fa567f598c367b7a97a7463156c8b2b1421829a529bd804c2d402e3dc90",
+  "recipe": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_orphan_cleanup_plan01/recipe_proposed01.json",
+    "sha256": "3982639638e24e561288cbac8aa0b0590195ac406a0ffbd6d35f6347be7bb36c"
+  },
+  "request": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_orphan_cleanup_plan01/request_proposed01.json",
+    "sha256": "7e3cf16d5429775b2a694549343fa1ffa5c01ce540c56c2f38bf95602536a3dd"
+  },
+  "method": "New native draw from exact native04PNG, one body part in four disjoint inclusive regions, copy at0,0. This is the root-proposed minimal alternative to an uncertain per-layer erase edit; no new pose is authored.",
+  "removed": [
+    {
+      "native": [
+        42,
+        51
+      ],
+      "before_rgba": [
+        6,
+        3,
+        3,
+        255
+      ],
+      "after_rgba": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "native": [
+        43,
+        51
+      ],
+      "before_rgba": [
+        6,
+        3,
+        3,
+        255
+      ],
+      "after_rgba": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "native": [
+        44,
+        51
+      ],
+      "before_rgba": [
+        6,
+        3,
+        3,
+        255
+      ],
+      "after_rgba": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "protected_inclusive_regions": [
+    [
+      0,
+      0,
+      63,
+      50
+    ],
+    [
+      0,
+      51,
+      41,
+      51
+    ],
+    [
+      45,
+      51,
+      63,
+      51
+    ],
+    [
+      0,
+      52,
+      63,
+      63
+    ]
+  ],
+  "protected_RGBA_count": 4093,
+  "expected_changed_RGBA_count": 3,
+  "expected_RGBA_sha256": "55c046cc6987d2c2fa9ba141c6525ad78c8788a8f634ec08630fcf27a1709cc1",
+  "expected_opaque_count": 1032,
+  "expected_bbox_exclusive": [
+    20,
+    6,
+    50,
+    60
+  ],
+  "expected_floor_inclusive": 59,
+  "body_component_expected": {
+    "before": [
+      1032,
+      3
+    ],
+    "after": [
+      1032
+    ],
+    "connectivity": 8
+  },
+  "actual_palms_literal": [
+    {
+      "role": "primary",
+      "character_side": "LEFT",
+      "camera_relation": "far",
+      "native": [
+        41,
+        47
+      ],
+      "rgba": "#fea15bff"
+    },
+    {
+      "role": "secondary",
+      "character_side": "RIGHT",
+      "camera_relation": "near",
+      "native": [
+        47,
+        43
+      ],
+      "rgba": "#f8c17dff"
+    }
+  ],
+  "only_guard_exceptions": [
+    [
+      42,
+      51
+    ],
+    [
+      43,
+      51
+    ],
+    [
+      44,
+      51
+    ]
+  ],
+  "no_change": [
+    "4093 otherRGBA",
+    "palette",
+    "body posture",
+    "canvas64",
+    "pivot32,60",
+    "registration0,0",
+    "floor59",
+    "equipment68",
+    "tool pixels and anchors",
+    "rig sockets and rotation",
+    "runtime75/475/140",
+    "other sources and frozen receipts"
+  ],
+  "cap_proposed": {
+    "native_free_calls": 1,
+    "AI": 0,
+    "included_generations": 0,
+    "USD": 0,
+    "automatic_retry": false,
+    "authorized": false
+  },
+  "requires": [
+    "Root explicit authorization before operation",
+    "RealPNGandNPZ source-minus3exact; all4093RGBA protected",
+    "Cleanserver Body guards; one visibleBody layer",
+    "QA visual of same body/source after exact cleanup; no cycle approval by counts"
+  ],
+  "API_refs": [
+    {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_orphan_cleanup_plan01/describe_draw01.json",
+      "sha256": "d511893446d713e25f88bd0eb6267c28168bf07d8946972aaa4ff38c54467b8b"
+    },
+    {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_orphan_cleanup_plan01/describe_change_operations01.json",
+      "sha256": "640e069c5b6de3e08204590eef574de141b4efcea7b47f0bb4039c7fb24c91a3"
+    }
+  ],
+  "prior_insufficiency": "My source/static visual review missed three carried ink pixels below the arm; no detached-component test was included in my authorial source/static gate. Existing favorable reviews stay historical and are narrowed by sibling errata."
+}

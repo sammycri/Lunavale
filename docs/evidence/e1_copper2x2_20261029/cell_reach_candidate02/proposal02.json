@@ -1,0 +1,208 @@
+{
+  "schema": "lv_occupant_blind_cell_standoff_R8_candidate02",
+  "status": "concrete_proposal_for_isolated_experiment_not_approved",
+  "is_gate": false,
+  "engine_or_GUI_run_by_author": false,
+  "normal_changes": false,
+  "rule": {
+    "body_half": [
+      9,
+      5
+    ],
+    "tile_size": 32,
+    "standoff": 8,
+    "distance": "Euclidean distance of closed feet support rectangle18x10 to selected closed32x32 cell rectangle",
+    "eligibility": "Current allowed adjacent-cell/pointer domain AND rectangle_distance_squared<=64; no occupation/type/alpha/face/toolpixel query",
+    "free_gesture": "Always starts. Ineligible cell keeps visible out-of-range preview and produces no HP/cost/reward; no nearest/fallback retarget",
+    "pointer": "Same cell range test for every pixel of pointed cell; outside range must not silently fall back to another tile",
+    "authority": "Whole eligible cell/entity through existing ordinary tool/type/LOS/state/cost transaction, not metal/alpha gate"
+  },
+  "six_recorded_conditions": [
+    {
+      "case": "south_right_center",
+      "feet": [
+        976.642578125,
+        338.1375732421875
+      ],
+      "selected_cell": [
+        30,
+        11
+      ],
+      "body_to_cell_gap_xy": [
+        0,
+        8.8624267578125
+      ],
+      "distance": 8.8624267578125,
+      "eligible_R8": false,
+      "observed_real_HP_after": 1,
+      "new_runtime_or_visual_acceptance": false
+    },
+    {
+      "case": "south_right_first_collision",
+      "feet": [
+        976.642578125,
+        345.604248046875
+      ],
+      "selected_cell": [
+        30,
+        11
+      ],
+      "body_to_cell_gap_xy": [
+        0,
+        1.395751953125
+      ],
+      "distance": 1.395751953125,
+      "eligible_R8": true,
+      "observed_real_HP_after": 1,
+      "new_runtime_or_visual_acceptance": false
+    },
+    {
+      "case": "southeast_corner_center",
+      "feet": [
+        913.28515625,
+        338.85614013671875
+      ],
+      "selected_cell": [
+        29,
+        11
+      ],
+      "body_to_cell_gap_xy": [
+        5.71484375,
+        8.14385986328125
+      ],
+      "distance": 9.94896439634183,
+      "eligible_R8": false,
+      "observed_real_HP_after": 1,
+      "new_runtime_or_visual_acceptance": false
+    },
+    {
+      "case": "southeast_corner_first_collision",
+      "feet": [
+        922.5247802734375,
+        346.77581787109375
+      ],
+      "selected_cell": [
+        29,
+        11
+      ],
+      "body_to_cell_gap_xy": [
+        0,
+        0.22418212890625
+      ],
+      "distance": 0.22418212890625,
+      "eligible_R8": true,
+      "observed_real_HP_after": 1,
+      "new_runtime_or_visual_acceptance": false
+    },
+    {
+      "case": "east_bottom_center",
+      "feet": [
+        913.8318481445312,
+        401.0029296875
+      ],
+      "selected_cell": [
+        29,
+        12
+      ],
+      "body_to_cell_gap_xy": [
+        5.16815185546875,
+        0
+      ],
+      "distance": 5.16815185546875,
+      "eligible_R8": true,
+      "observed_real_HP_after": 1,
+      "new_runtime_or_visual_acceptance": false
+    },
+    {
+      "case": "east_bottom_first_collision",
+      "feet": [
+        917.5651245117188,
+        401.0029296875
+      ],
+      "selected_cell": [
+        29,
+        12
+      ],
+      "body_to_cell_gap_xy": [
+        1.43487548828125,
+        0
+      ],
+      "distance": 1.43487548828125,
+      "eligible_R8": true,
+      "observed_real_HP_after": 1,
+      "new_runtime_or_visual_acceptance": false
+    }
+  ],
+  "physics_boundary_argument": {
+    "movement_step": 4,
+    "maximum_first_rejected_step_xy_bound": 5.656854249492381,
+    "range_margin_above_that_bound": 2.3431457505076194,
+    "scope": "At contact with rectangular blocker, some occupied cell is within this support distance. Not every occupied cell or the current blind diagonal Grid selection. No claim of visible contact."
+  },
+  "expected_counterexample": {
+    "feet": [
+      58,
+      26
+    ],
+    "heading": "down_right",
+    "onecell_rock": [
+      32,
+      32,
+      32,
+      32
+    ],
+    "current_cell": [
+      1,
+      0
+    ],
+    "current_grid_target": [
+      2,
+      1
+    ],
+    "blocking_cell": [
+      1,
+      1
+    ],
+    "blocking_cell_distance": 1,
+    "meaning": "Range makes blocking cell eligible for explicit aim/turn, but existing Grid heading may select empty neighbor during glancing slide. Cannot guarantee automatic blocking-entity choice without separately changing selection. No entity-nearest allowed."
+  },
+  "UX": {
+    "cardinal_eligible_center_max_distance_to_cell_edge": {
+      "north_south": 13,
+      "east_west": 17
+    },
+    "band_beyond_skin": 8,
+    "walking_time_to_cross_band_at112_px_s": 0.07142857142857142,
+    "diagonal_shape": "Rounded rectangular corner, not an isolated point; continuous radius8 quarterdisk when both support gaps positive",
+    "cost": "Player must approach beyond some exteriorcell centers. Need indicator before click. Approx4ticks walking60Hz; touch indicator must distinguish outofrange.8 is proposal, not a measured optimum."
+  },
+  "remaining_visual_blocker": "Existing S/SE near captures remain visually disconnected. This proposal improves eligibility/preview but cannot repair old pose or upperfaceFX. Authored wholebody S/diagonal and frontal surface tracks remain separate gates.",
+  "next_experiment": "Opt-in pure range preview/effect decision in isolated six-condition fixture plus just-inside/just-outside boundary, empty/small/large occupant substitutions. No Main/normal patch authorized by this record. Coordination decides experiment; result is no source/art/publication acceptance.",
+  "source_pins": {
+    "test-results/e1_copper2x2_20261029/approach_headless01/native/report01.json": "046092cf51fa3e62e5afcbd7fce7be06f213d50eca7a7b0840babb1ab4857bf7",
+    "scripts/work_intent.gd": "114fcb2661916b03e3110ea7f86eec6ab64c7815705b0961de6f07df59893cec",
+    "scripts/world_grid.gd": "4fac436b8cd9c7d4cb4364069e90dc81a178968b7c6e93879fac37198b5dbffe",
+    "scripts/world.gd": "0afd5a481d0d4021fbdd786acb9180f187056af6e1e3c27d3560b823f4db7f27",
+    "docs/evidence/e1_copper2x2_20261029/interaction_contract_candidate01/decision01.json": "5bef70987e177c950d4c7d814d368ee4aeeaacb5794cd0e8fdfe780899430847",
+    "docs/evidence/e1_copper2x2_20261029/interaction_contract_candidate01/coverage_limits01.py": "cd4c5c367fc0365efc20ec73959bf3cab6941ad3e7d7c2bd48f6947c1fb50476",
+    "docs/evidence/e1_copper2x2_20261029/reference_affordance01/diagnosis01.md": "c7cff82033cddedaa7c21ef12f98ee7686842a8559c3fa0118edfc693cff561d",
+    "docs/evidence/e1_copper2x2_20261029/approach_probe01/GPU_review01/review01.json": "77326b79751418ae53226b3ea468dc002f5742723bb8140813152f71fc6feaa7"
+  },
+  "isolated_Main_experiment_minimal_hooks": {
+    "container": "New review-only subclass of existing Main, no Main copy/normal pointer",
+    "overrides": {
+      "begin_tool_action": "Create frozen sidecar before super, tied to exact canonical native intent/sequence/origin/region and requested pointer cell; do not edit native intent",
+      "mining_preview": "Reject ineligible/mismatched pointer sidecar with empty geometry; otherwise super unchanged. Existing native contact resolver calls this same method",
+      "mining_target_cell_snapshot": "Actual requestedcell rectangle, unavailable grey/red vs eligiblegold independentoccupancy; separate small reviewHUD badge visible for offscreen pointer"
+    },
+    "no_override": [
+      "WorkIntent.capture/validate/revalidate",
+      "resolve_tool_contact",
+      "damage/cost/reward/clock"
+    ],
+    "sidecar_fallback_guard": "Base may retain canonical directional gesture fallback; it cannot become advertised/affected target. Require requestedcell==nativeintent.cell as well asR8. Test remote pointer with valid resource in fallbackneighbor: free empty gesture, zero HP/FX/cost/reward. Expose both nativeintent andsidecar inlogs; never rewritecell or fakevalidate.",
+    "lifecycle": "Use frozen sidecar only while exactmatching nativeactiveintent exists; newsequence/cancel clears binding. Idle preview recomputes.",
+    "production_dependency": "After prototype success, canonical WorkIntent revised contract/version and validation need explicit coordinated integration; review sidecar is not a production workaround",
+    "visual_dependency": "Current nearS/SE gaps remain. AuthoredSmanual03 improved9px but onlynearstill accepted; center stillgap. Complete supported pose/cycle and eventual8x4 gate remain mandatory."
+  }
+}

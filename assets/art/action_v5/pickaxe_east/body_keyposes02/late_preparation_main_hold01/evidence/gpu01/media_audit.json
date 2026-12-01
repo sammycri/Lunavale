@@ -1,0 +1,60 @@
+{
+  "scope": "Static real Main MiningVisual hold only, no action clock/transition/input/contact proof",
+  "checks": 1747,
+  "failures": [],
+  "source_count": 377,
+  "sources_stable_during_capture": true,
+  "snapshots_exact": true,
+  "current_sources_exact_at_media_close_before_document_updates": true,
+  "frame_count": 45,
+  "holds": [
+    {
+      "context": "clean",
+      "frames": 15,
+      "full_viewport_pixels_identical": true
+    },
+    {
+      "context": "ore_front",
+      "frames": 15,
+      "full_viewport_pixels_identical": true
+    },
+    {
+      "context": "ore_behind",
+      "frames": 15,
+      "full_viewport_pixels_identical": true
+    }
+  ],
+  "draw_calls": 30,
+  "world_layer_calls": 49,
+  "movie": {
+    "path": "review.mp4",
+    "sha256": "7a3d7ad954d2bdf9264f00e1081614f3dc34e9fcf59ddb8cc922194cee82251f",
+    "stream": {
+      "width": 960,
+      "height": 540,
+      "r_frame_rate": "30/1",
+      "duration": "1.500000",
+      "nb_frames": "45"
+    },
+    "encoding_command": [
+      "C:\\ffmpeg\\bin\\ffmpeg.exe",
+      "-y",
+      "-framerate",
+      "30",
+      "-i",
+      "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\assets\\art\\action_v5\\pickaxe_east\\body_keyposes02\\late_preparation_main_hold01\\evidence\\gpu01\\frames\\%04d.png",
+      "-c:v",
+      "libx264",
+      "-crf",
+      "16",
+      "-pix_fmt",
+      "yuv420p",
+      "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\assets\\art\\action_v5\\pickaxe_east\\body_keyposes02\\late_preparation_main_hold01\\evidence\\gpu01\\review.mp4"
+    ]
+  },
+  "all_images_are_crops_or_nearest_enlargements_of_captured_PNGs": true,
+  "no_CPU47_composite_substituted_for_Main": true,
+  "new_game_pixels": false,
+  "included": 0,
+  "usd": 0
+}

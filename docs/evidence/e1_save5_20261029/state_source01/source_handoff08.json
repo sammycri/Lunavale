@@ -1,0 +1,40 @@
+{
+  "schema": "lv_exploration_state_source_handoff_8",
+  "date": "2026-10-29",
+  "stage": "private_delta_binding_successor_ready_for_native_validation_and_root_attested_consumer",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "4df5827cf0b8ab06915772efecd133eb39d6ce169f304776d25414310f35c953",
+      "bytes": 27142
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "29d14fc9deb15f81efc5b40c878a37434f6216db30ff58cd7f72ea7d1faf1d76",
+      "bytes": 31100
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/state_before_fast_binding08.gd.txt",
+      "sha256": "a5287051bd7f94b31ecb1e6f355a054db66498d37e653e834e700a45a7188b41",
+      "bytes": 19770
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_fast_binding08.gd.txt",
+      "sha256": "e5371f12177d7ba93f0487ae47118b7eefafee682be6a0d0d49274764a0e5b51",
+      "bytes": 23358
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/benchmark_before_fast08.json",
+      "sha256": "13c2991c63041988ca63138825ac65f98b572a92a267fe87495ad609202cc897",
+      "bytes": 3352
+    }
+  ],
+  "strict_public_apis_changed": false,
+  "new_apis": [
+    "prepare_delta_binding(prepared)->{valid,binding}",
+    "apply_verified_floor_deltas(binding,hp,removed)->{valid,record}"
+  ],
+  "required_trust_boundary": "Binding must remain private cache produced by canonical preparation; Game must attest current state==last fully validated deep snapshot before apply, revalidate and invalidate on divergence. Fast API is not provenance/authentication of arbitrary dictionary. Save/load/pack remain strict.",
+  "performance_claim": "Only pre-fix root benchmark retained. No post-fix timings or Game attestation approval claimed.",
+  "agent_ran_godot": false
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "lv_touch_release84_sources01",
+  "historical_worker_sha256": "c67cd3fa1d0b86033013f3d83329eba189d4831c5a5e15976c07af7b77ff94c0",
+  "historical_wrapper_sha256": "1163e45c0e31b20656ee09436edb3a58f687857e95cd2cf4c93ba887d7b9331d",
+  "worker": "res://docs/evidence/e1_touch_emulation_order_20261112/run_legacy84_touch_candidate01.py",
+  "worker_sha256": "90e8c87f3ee6d16616218688774698b87bc073508db743f8241182c7634b7b47",
+  "wrapper_template": "res://docs/evidence/e1_touch_emulation_order_20261112/test-touch-net-release84-candidate01.ps1.txt",
+  "wrapper_sha256": "722652cb5f5c7be233f30aacae7e37df07c1f2b68fffc1aa7d0cd336781c8435",
+  "touch_old_sha256": "fd781b80fcc9530b2db8a76fffce70ce5570c28c7978b77d4c6ace844bc31124",
+  "touch_new_sha256": "4b791647913919c06180e8ec6495218511f190fc2506b6aedf0d3d22dc3d6d7c",
+  "only_replaced_execution_positions_zero_based": [
+    81,
+    83
+  ],
+  "unchanged_executions": 82,
+  "total_executions": 84,
+  "fixed_reports": 31,
+  "bridges": {
+    "81": {
+      "suite": "test_seed_family8_normal_water02",
+      "old_freeze": "res://docs/evidence/e1_net_normal_support_20261112/net_regression84_freeze_02.json",
+      "old_freeze_sha256": "78cbeb07357e18c9a52a9a229dea4d05015e47c7bb1b68794b596a90c7ff377e",
+      "freeze": "res://docs/evidence/e1_touch_emulation_order_20261112/touch_regression84_freeze_02.json",
+      "freeze_sha256": "7f0c000ee7ff393851eab1356c3daaa7bea5aeaa9a3977928bde6e4ca97e3c12",
+      "old_source": "res://tests/test_seed_family8_normal_water02_net84_bridge01.gd",
+      "old_source_sha256": "12cb2b3bdd6b2d4edcc505203f1ddc2fbd7bff3ab3a5692dd6aad3d51d1955dc",
+      "template": "res://docs/evidence/e1_touch_emulation_order_20261112/test_seed_family8_normal_water02_touch84_bridge01.gd.txt",
+      "source": "res://tests/test_seed_family8_normal_water02_touch84_bridge01.gd",
+      "source_sha256": "03219f38bf879810018d8d1ef68593ea7e4c6bea0d1dd5e6305e1001d73af38c"
+    },
+    "83": {
+      "suite": "test_watering_family32_normal01",
+      "old_freeze": "res://docs/evidence/e1_net_normal_support_20261112/net_regression84_freeze_04.json",
+      "old_freeze_sha256": "a2b252459e9b1c0fa06a4928aad033b7695ae18fc5c0478e7ec26345529aa166",
+      "freeze": "res://docs/evidence/e1_touch_emulation_order_20261112/touch_regression84_freeze_04.json",
+      "freeze_sha256": "adfb4541d161acd4db0e531d8e16f00e483a1a173b17e067efabeec416a7613e",
+      "old_source": "res://tests/test_watering_family32_normal01_net84_bridge01.gd",
+      "old_source_sha256": "8069c613ab2eada91f3631b94577999abf7dbff262ab8165e8609d8cfb6640ce",
+      "template": "res://docs/evidence/e1_touch_emulation_order_20261112/test_watering_family32_normal01_touch84_bridge01.gd.txt",
+      "source": "res://tests/test_watering_family32_normal01_touch84_bridge01.gd",
+      "source_sha256": "4f9db8de2c51c8ebb3f29d0a51bbaf3dc2ddbada4fcbec65a879fec5dd7b18d2"
+    }
+  },
+  "installed": false,
+  "engine_started": false
+}

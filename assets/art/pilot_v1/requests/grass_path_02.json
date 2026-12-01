@@ -1,0 +1,46 @@
+{
+  "task": "BL010 material correction, first standard rejected saturated/noisy/striped",
+  "quoted_cost": 15,
+  "budget_ceiling": 60,
+  "request": {
+    "lower_description": "Quiet matte compacted EARTH, muted ochre clay footpath. Sparse tiny irregular granular clusters, natural dirt. No wooden planks, no horizontal streaks, no bricks, no stripes, no repeating bands. Nearly smooth but softly textured.",
+    "upper_description": "Muted desaturated OLIVE meadow grass seen from above. Quiet broad ground color, only a FEW low contrast short blade clusters in a32pixel tile. Not vivid green, not yellow, no flowers, no hedge. Soft modern cozy pixel art consistent with honey timber cottage and petrol roof.",
+    "transition_description": "Fine irregular soft grass tips overlapping compacted earth, shallow same-height ground, subtle narrow olive border. No raised wall, no dark cliff, no black heavy outline.",
+    "tile_size": {
+      "width": 32,
+      "height": 32
+    },
+    "mode": "pro",
+    "transition_size": 0.25,
+    "view": "low top-down",
+    "outline": "lineless",
+    "shading": "basic shading",
+    "detail": "low detail",
+    "raggedness": 0.2,
+    "roundness": 1,
+    "palette": [
+      "#385442",
+      "#4b6746",
+      "#67834c",
+      "#91a662",
+      "#6a6b41",
+      "#98935c",
+      "#5a4a34",
+      "#7c5b38",
+      "#9d7346",
+      "#bc935c",
+      "#d9b77c"
+    ],
+    "palette_name": "Muted Lunavale olive and earth",
+    "max_colors": 11
+  },
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "id: b9caccd5-95e3-4eea-9e69-9874d0b64853\nterrain: Quiet matte compacted EARTH, muted ochre clay footpath. Sparse tiny irregular granular clusters, natural dirt. No wooden planks, no horizontal streaks, no bricks, no stripes, no repeating bands. Nearly smooth but softly textured. → Muted desaturated OLIVE meadow grass seen from above. Quiet broad ground color, only a FEW low contrast short blade clusters in a32pixel tile. Not vivid green, not yellow, no flowers, no hedge. Soft modern cozy pixel art consistent with honey timber cottage and petrol roof.\ntransition: Fine irregular soft grass tips overlapping compacted earth, shallow same-height ground, subtle narrow olive border. No raised wall, no dark cliff, no black heavy outline. (size=0.25)\ntiles: 16 (generating ~100s)\n\nbase_tile_ids:\n  lower (Quiet matte compacted EARTH, muted ochre clay footpath. Sparse tiny irregular granular clusters, natural dirt. No wooden planks, no horizontal streaks, no bricks, no stripes, no repeating bands. Nearly smooth but softly textured.): d8e21dd4-ab40-4396-9364-0f2dd5bfa65b\n  upper (Muted desaturated OLIVE meadow grass seen from above. Quiet broad ground color, only a FEW low contrast short blade clusters in a32pixel tile. Not vivid green, not yellow, no flowers, no hedge. Soft modern cozy pixel art consistent with honey timber cottage and petrol roof.): ebb2f2d5-4729-4296-947c-007b02ce3b98\n\nhint: get_topdown_tileset(\"b9caccd5-95e3-4eea-9e69-9874d0b64853\")\nresource: pixellab://docs/godot/wang-tilesets"
+      }
+    ],
+    "isError": false
+  }
+}

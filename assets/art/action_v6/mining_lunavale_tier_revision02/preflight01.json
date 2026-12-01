@@ -1,0 +1,4978 @@
+{
+  "scope": "Prepared native commands and in-memory1bit masks only; not raster/art acceptance",
+  "source_refs_stable_before_after": {
+    "docs/evidence/e1_closure_20261023/Tier_iron_lunar_revision_plan02/geometry_constraints01.json": "ef102f639ca99c53c3cd10d1a194df5d66251d3b642b0fcf17426e44217d2ba5",
+    "docs/evidence/e1_closure_20261023/tier_pilot_composition02_GPU_qa/review01.json": "4443ee2c198a5fdbce7b418633f166df195c9a497a5da64350acc77c1023bdf5",
+    "docs/evidence/e1_closure_20261023/Starter_family_tiers_inventory02.json": "220d0fc1089f61acce51647fb6194f382044ebcb70dc61d2605cecbbfb353649",
+    "assets/art/action_v6/mining_east_projection01/fixture_pending01.json": "21dd2049d8c1a1544783e72283d7df16042859de33c97a6cb3a1ba95a51c5cfd",
+    "assets/art/action_v6/mining_east_projection01/tool01/recipe_native01.json": "e42dc0423e461d54d06964710bf0858dd48f8ec7f9d68d6c8185c70ea8d4198d",
+    "res://assets/art/action_v6/mining_east_projection01/tool01/source01.png": "2747b36c27e895ccdd0572be11bcd7b3d68d3708981dd45e916195a6faa25820",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png": "a1ac2ec36ebb605e791bb7f9081da32e0ea50269284b497f4c74e5f88601b84a",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "res://assets/art/motion_v3/hero/idle/right.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+    "assets/art/action_v6/mining_south_projection01/fixture_pending01.json": "f18c4dfdbd7d302f9507e5b08367f5b71565f57bada4d54b4e85400eacfa8734",
+    "assets/art/action_v6/mining_south_projection01/tool01/recipe_native01.json": "60619f441016d4c53e3034531582fbac877fd75bbaedf3e2abd9b2a15ea5947d",
+    "res://assets/art/action_v6/mining_south_projection01/tool01/source01.png": "42a7a93e8987ba4b470f628074a759001ebc2ad5308aa275b1270991f1cdeeae",
+    "res://assets/art/action_v6/mining_family01/body/down/layers01/body_base.png": "485b40b2dd4a14024f7080c58c09737b1a0ae1d4db8a9600f0d36654e3bccf84",
+    "res://assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png": "5903306853277a11f427723b8e837208be6f98c4f763cb327675e2c5e3308528",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/body_base.png": "61e20faff1be4a60c4d4ae1f4b048170ed410020729e3a8e3e60032a2adb08a2",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/hands_front.png": "119137e403f1f741180f15977341a5010cb3995a606c131916041208c90e2daa",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/body_base.png": "08060aef45c1c02c09e534323bfd53b1927dc8db2a027adefe17ec3a8d5dec66",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/hands_front.png": "5c1b001231f0b97c826b6f5cc5ad7e6e57697a24b8d81499a877c15f4cfb9eb8",
+    "res://assets/art/motion_v3/hero/idle/down.png": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+    "assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2",
+    "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/recipe_native01.json": "7573ee4b476628ea937d9620f518bbb64c8c757a32d697cb2ce95118f0188b05",
+    "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png": "891ecb147e5859f75648ff220ae5db65332c10b6387d25db185bdb49cf497b49",
+    "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png": "33b3919a9f9fb1834ccf43e33b871b6b0e2978679711d7bd0dae04828cb31e29",
+    "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png": "c51b7b1136481581dcd0d7defb49f0f1d881983316142182d6410614e0b505bf",
+    "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png": "2b5d7156b310eaf79628718f3dfeceaf532d99c637d170d39f21535375a826ca",
+    "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png": "bb02d662d5a99907daa817af36b0879da4cd557fe50ba876104c579fd1ce1586",
+    "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png": "15099fab73513e1cb9c2eb0c8b015e065c2130955098da5e6cf385b7e907771a",
+    "res://assets/art/motion_v3/hero/idle/up.png": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/PLAN.md": "5876846d375e6b67c55fd8f716593023be94ffc029b166cc6a3255a76b6d0592",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/README.md": "cde2f0ee492655b9c804365c8e9c3d1ac06791ea7c8b8876ecca25449e6f666e",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/AUTHOR_REVIEW01.md": "bec82115c89574c99273479be253ec9a922892069165dd219919b7f2ced2fb69",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/preflight01.json": "72ece135475eb7f7d19bb784eef7ec94d11ee4b795a2e824d8f2cab8bd1c9686",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/source_guard02.json": "bda879e4d4ed09d3d5cc07b41a011f8c03ce651f65ec9a877ad96e3520208a48",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/source_handoff01.json": "4dc2826ebaee5ea465692208f34d9f4d228d817588d6714fff08eee725920f81",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/download_receipt01.json": "b7c91ed585137836016a09c49863dc3e7242cec7bb137ab7ec135ff97098a10a",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/native_witness02.json": "6f3392bd260cfd5d99ed45f9f847523dcc45324c20e7b998a91350c221881e8a",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/production_ledger01.json": "3409249e29f9c6735c85cfeb30f710e360ca2956b8462d01d11fc9ed84298394",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/audit_attempt01.json": "684c019d48673f1bb7c7d1293f417f74bfa47e8fddce481aef6e8e3ddde601f9",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/audit_native01.py": "4a5a1e89186341defe94c6121f0fdef5db7fc79e9bdbebd70e8d1f7ed22b33ce",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/download_native01.py": "8c88374fedb9b8476f369453d0255e789b78e078ad407b38432101111d929577",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-copper/animation.gif": "bb34db436d96ffa02940ec550d05336360002c2775a1fac87d96095d235aa7b6",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-copper/full.png": "5bb8045cb7a8fc4c96af4a84448eacabff164423b05d75a6fdce4be4bd776dc5",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-copper/layers.npz": "5bffb5fedcd62f6dc03c4cde017c844c93a4cc367cc9a9ce9330cf123bff49d4",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-iron/animation.gif": "832550c314dbd078434e5d2e50a238657ff1c280e1d2bb9ad8b9b8b49e1986f5",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-iron/full.png": "8a675827a8e0a6cd8f601e3d5febd1cd52c71d4679c2eadb1f1061b9d509119d",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-iron/layers.npz": "044a6017127cbba1977004816a89b607108f6101a915e859babb9f4fd6fd49e8",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-lunar/animation.gif": "ce793301f1daef70602099697de4c5e0fe637679589b1cf43130788d52a83db5",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-lunar/full.png": "1316385906c2fdbce30774aee0f6a3b005696f569b83604689bc8a40dca58335",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/native_sources01/e-lunar/layers.npz": "be611a41910bd38277f76ea54bca049b590188ffef048a992285312bc8db11cc",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/recipe_native01.json": "911f3b402ceef473961b9322259984e66210c8b0e8b89329fe7d82e60cbb777c",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-copper/animation.gif": "35e91e6c20f34988d194ad937070280ecf650dd84864ae29ee4ec24c8d540b38",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-copper/full.png": "389c84929d338f887fece7c93de8b5776d8c62df2db5b05d62bc27fc7fca0376",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-copper/layers.npz": "5da2940f996cba8148a8a0389611850399cf4f4a315f3e9c908f81c48d53d220",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-iron/animation.gif": "2192a0a5ce3c099202c81879dadea6a3fd8b3419f62dea01c8d8476c1af14af9",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-iron/full.png": "85291e52e7b20494d05252b52b0703fbbbd94674bb9203bdbcab1dc44a3b23a7",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-iron/layers.npz": "8e048ff1458a2c6209f9191d6f13b36acfc75ae658edb20db5aa268edc76cf77",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-lunar/animation.gif": "b52c952532d3b3126426ca6837dc45b60e4be5e95718954c5252ce22004ac30c",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-lunar/full.png": "904f95fd01153cc50cdf63f6154297a3fb435503b94f3f8384dc5db028eaa333",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/native_sources01/n-lunar/layers.npz": "52a797b9bad9d6d5650733a099ed63d0f217a464752ddc714611ada37ec31bb9",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/recipe_native01.json": "5ab7d87f55bf0be29a1107a2865ae8f18c26091d7122855337b5acd027df6b3f",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-copper/animation.gif": "3bd66225939946123412afafb014ea8e6c90b32ed1dc7b00535cad7e83770eb5",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-copper/full.png": "1ae0a8197d4b5ffb6ba78165e06400873b8fe9ebc2cb96a44bde5884033fa492",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-copper/layers.npz": "69592fbcfa47dd69697f3ae055ee214c4efdbe0c2c883077cd8fb11ad6ef0ad2",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-iron/animation.gif": "d7710049ba1b61f6758db30ec861aef004078559ba70cd5a93198302cfce5843",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-iron/full.png": "f9f7d653cf71c55ece23735bbebcaf5db4edfd90d1cdbffad4002835cca8dbf1",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-iron/layers.npz": "8f724c32a279da28f01e9881de25d63fdec973714ffcc67e326612e848c1ab6f",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-lunar/animation.gif": "4f2f4a29a3ca07ee6dc66a38377558566b4fd4515fc6d293f6ee69f7e4227c2a",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-lunar/full.png": "2f4210926191ae4b54b80b0df66637569d3c09574fecc52cbfcb400860e23bfb",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/native_sources01/s-lunar/layers.npz": "c369623090aca0851a9f46c91dad8de0c52a8aa78eabd436e4a10e4b2ac285c5",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/recipe_native01.json": "7fb67a2b81ae0b1a09f7e1d21d7d66021f6ebad9144f370e8e2191831d1bbaef",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/request01.json": "86d9205c45bd25fc47eab889e1b8e2d6c813bc244a59dbb37c445258a262a898",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/service_call01.json": "8a0ffcf2c8cfced9b4d1b7644529a6df0a018f335b5efe353e459ef535ac7f4e",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/contract01.json": "6f468d12f37139d0d853959d4626696a581f21c43382ab336451a248001dd609",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/east01/service_result01.json": "6c53ea134073f9b0a2d1140bdf115714c134da16afa7aa824bd2c2d1c5f260ad",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/request01.json": "5927540ba4a5ff4ad796881abf0b86bd0985511c5cb33bf2587fafd868089b06",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/service_call01.json": "0edcf29dd231bc45378298073717baf5f8fbff2e3efde078a01f9376b1512da8",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/contract01.json": "e9a2e5f17207d0da74b627e46c969722ce26bf0fc43f0c3724eff9536691a375",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/south01/service_result01.json": "b9dc1812dd6bfc6016471496658e2acd3ba4c43ebc5d3368b66984c5f2f0f5ff",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/request01.json": "b6f30d678c9760d6d7126b00820a96aca9d1255608769f55f25636ea53bce171",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/service_call01.json": "2f4f4a02f6582ecf41b9e61ef55c39dd81b80fd37ccb631835b1357a0e5da445",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/contract01.json": "1d0fc4998d1f90c9766d29b3132fb4d0f0d8565f2646238bc821e5db467b151f",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/north01/service_result01.json": "0f719fa10182cfc86b23174b89082eb83e666fea51a11abc69e061cb10773a4c",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/E_materials_CPU47_1x.png": "f23e309da3dd56d043000c951d4f9f4f988eae645f0fce3c5c26007415cb666b",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/E_materials_CPU47_4x.png": "5f784fca93e5023057c340e6da1aa79b8634de41f526bfaaa94a3b3dd61309fe",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/E_materials_native1x.png": "e1b886299b4203e3d59d25363872c8257a266390a6bb08352733c39b2dad150b",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/E_materials_native4x.png": "dca443a5261b8ac0a4d10e382b13748ac4132a4a946d2d0a9e9376c4865dd1d1",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/N_materials_CPU47_1x.png": "c62875489729e3569374e19c3573bd018b776f9124d45128ccffaa3f7c786333",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/N_materials_CPU47_4x.png": "130687a4cb36672a4ea97dc44e2f0b385c646d78162cb8b74c424ad4fdc97cee",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/N_materials_native1x.png": "0a90abf4a1be45bbd1b2c57e1779b292fab7de580db6c35881644cff341bce20",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/N_materials_native4x.png": "34b2287a14666d32b65d6165e342073e7c9f3d0eff6a9d14cfcb3e930adcd414",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/S_materials_CPU47_1x.png": "984308b770ca40ea8ab3214669a789f4663475e968ffc76e9ab822580c101ba1",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/S_materials_CPU47_4x.png": "1741fa664a5773241bd198cd4bec7543e9941dbf9efc2fa6acd47d2937bdf924",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/S_materials_native1x.png": "f25b12fa92ea69d1c3eb66549a594dd0669b64a1ece2a6e91a787a159300b3c6",
+    "assets/art/action_v6/mining_lunavale_tier_pilots01/evidence02/S_materials_native4x.png": "33f4ca97fba76e39c9a8590daf407953e85d2b4b198446a7059496600d6da3fd"
+  },
+  "jobs": [
+    {
+      "folder": "east01",
+      "request01_sha256": "b533f3567267c83929ad2dd64823ad5f1bbc6fc04eaff246f12d82e341e7f3ec",
+      "service_call01_sha256": "b2241e089d2495749a6379454df54c107d7e839856e841682cd7cd444038d268",
+      "contract01_sha256": "9f3d02f5429a721890054141639c8baf34b898f0b15701d874b257b99d10ebbc"
+    },
+    {
+      "folder": "south01",
+      "request01_sha256": "8046986a039482b547ff746d15b1686b1e6dee1453396bdf53e5ca5d80eaa0ea",
+      "service_call01_sha256": "d85c0f8f896596e6707422986e59ee413d5cf542018a901f8255137095173915",
+      "contract01_sha256": "cec685ba03b5c2a883a1b6dcafe553cfc5bc9f35f438c4df5a5f0289d53e5a54"
+    },
+    {
+      "folder": "north01",
+      "request01_sha256": "a62ba7d71c912b0496ddb60b46f8f126bc8a706160a3de3eb532c3b3e38b6db0",
+      "service_call01_sha256": "f43acb2a816603cae8ce9a4ea32fd5889fe94cf34c7d11fc3aa569c9f4cac844",
+      "contract01_sha256": "18f3c684470639499daba1e2d7cb3c733c77fd509aa9cc7c1fee02dcbc62274b"
+    }
+  ],
+  "models": [
+    {
+      "direction": "E",
+      "tier": "iron",
+      "key": 0,
+      "pose": "raised",
+      "new_alpha_pixels_model": 13,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          17,
+          17
+        ]
+      ],
+      "envelope": [
+        10,
+        12,
+        19,
+        18
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              12,
+              16
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              11,
+              14
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              12
+            ],
+            [
+              17,
+              12
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              14
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              12
+            ],
+            [
+              17,
+              14
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "iron",
+      "key": 1,
+      "pose": "advance",
+      "new_alpha_pixels_model": 13,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      "envelope": [
+        10,
+        13,
+        19,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              13
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              16
+            ],
+            [
+              12,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              11,
+              15
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              13
+            ],
+            [
+              17,
+              13
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              16,
+              17
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              13
+            ],
+            [
+              17,
+              15
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "iron",
+      "key": 2,
+      "pose": "contact",
+      "new_alpha_pixels_model": 12,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "envelope": [
+        10,
+        14,
+        19,
+        21
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              17
+            ],
+            [
+              12,
+              18
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              11,
+              16
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              17
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              14
+            ],
+            [
+              17,
+              16
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "iron",
+      "key": 3,
+      "pose": "contact",
+      "new_alpha_pixels_model": 12,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          18,
+          18
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "envelope": [
+        10,
+        14,
+        19,
+        21
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              17
+            ],
+            [
+              12,
+              18
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              11,
+              16
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              17
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              14
+            ],
+            [
+              17,
+              16
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "iron",
+      "key": 4,
+      "pose": "recover",
+      "new_alpha_pixels_model": 7,
+      "collar_mask_pixels_model": 19,
+      "new_alpha_coordinates_model": [
+        [
+          18,
+          19
+        ],
+        [
+          10,
+          20
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          17,
+          21
+        ]
+      ],
+      "envelope": [
+        10,
+        18,
+        19,
+        24
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              18
+            ],
+            [
+              12,
+              18
+            ],
+            [
+              12,
+              20
+            ],
+            [
+              12,
+              21
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              10,
+              20
+            ],
+            [
+              11,
+              20
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              18
+            ],
+            [
+              12,
+              20
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              18
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              16,
+              20
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              18
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "lunar",
+      "key": 0,
+      "pose": "raised",
+      "new_alpha_pixels_model": 10,
+      "collar_mask_pixels_model": 20,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          17,
+          17
+        ]
+      ],
+      "envelope": [
+        10,
+        12,
+        19,
+        18
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              10,
+              14
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              12
+            ],
+            [
+              17,
+              13
+            ],
+            [
+              18,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              16,
+              16
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              13
+            ],
+            [
+              18,
+              14
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "lunar",
+      "key": 1,
+      "pose": "advance",
+      "new_alpha_pixels_model": 10,
+      "collar_mask_pixels_model": 20,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          17,
+          18
+        ]
+      ],
+      "envelope": [
+        10,
+        13,
+        19,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              13
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              15
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              14
+            ],
+            [
+              12,
+              15
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              13
+            ],
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              16,
+              17
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              14
+            ],
+            [
+              18,
+              15
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "lunar",
+      "key": 2,
+      "pose": "contact",
+      "new_alpha_pixels_model": 9,
+      "collar_mask_pixels_model": 20,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "envelope": [
+        10,
+        14,
+        19,
+        21
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              12,
+              16
+            ],
+            [
+              11,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              16
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              15
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              16
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "lunar",
+      "key": 3,
+      "pose": "contact",
+      "new_alpha_pixels_model": 9,
+      "collar_mask_pixels_model": 20,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          17,
+          19
+        ]
+      ],
+      "envelope": [
+        10,
+        14,
+        19,
+        21
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              14
+            ],
+            [
+              12,
+              15
+            ],
+            [
+              12,
+              16
+            ],
+            [
+              11,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              16
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              15
+            ],
+            [
+              12,
+              16
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              14
+            ],
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              15
+            ],
+            [
+              18,
+              16
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "E",
+      "tier": "lunar",
+      "key": 4,
+      "pose": "recover",
+      "new_alpha_pixels_model": 6,
+      "collar_mask_pixels_model": 15,
+      "new_alpha_coordinates_model": [
+        [
+          10,
+          20
+        ],
+        [
+          17,
+          20
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          10,
+          21
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          17,
+          21
+        ]
+      ],
+      "envelope": [
+        10,
+        18,
+        19,
+        24
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              18
+            ],
+            [
+              12,
+              19
+            ],
+            [
+              12,
+              20
+            ],
+            [
+              11,
+              21
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              10,
+              20
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              19
+            ],
+            [
+              12,
+              20
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              18
+            ],
+            [
+              17,
+              19
+            ],
+            [
+              18,
+              20
+            ],
+            [
+              17,
+              21
+            ],
+            [
+              16,
+              20
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              17,
+              19
+            ],
+            [
+              18,
+              20
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "iron",
+      "key": 0,
+      "pose": "raised",
+      "new_alpha_pixels_model": 16,
+      "collar_mask_pixels_model": 32,
+      "new_alpha_coordinates_model": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "envelope": [
+        9,
+        10,
+        20,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              11,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              10,
+              13
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              13
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              13
+            ],
+            [
+              19,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              16
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              13
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "iron",
+      "key": 1,
+      "pose": "advance",
+      "new_alpha_pixels_model": 19,
+      "collar_mask_pixels_model": 30,
+      "new_alpha_coordinates_model": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "envelope": [
+        9,
+        10,
+        20,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              11,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              10,
+              13
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              13
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              13
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              16
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              13
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "iron",
+      "key": 2,
+      "pose": "contact",
+      "new_alpha_pixels_model": 20,
+      "collar_mask_pixels_model": 30,
+      "new_alpha_coordinates_model": [
+        [
+          18,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "envelope": [
+        9,
+        11,
+        20,
+        20
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              14
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              12
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              18,
+              14
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              12
+            ],
+            [
+              18,
+              14
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "iron",
+      "key": 3,
+      "pose": "contact",
+      "new_alpha_pixels_model": 20,
+      "collar_mask_pixels_model": 30,
+      "new_alpha_coordinates_model": [
+        [
+          18,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          11,
+          18
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "envelope": [
+        9,
+        11,
+        20,
+        20
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              11,
+              18
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              14
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              12
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              18,
+              14
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              17,
+              17
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              12
+            ],
+            [
+              18,
+              14
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "iron",
+      "key": 4,
+      "pose": "recover",
+      "new_alpha_pixels_model": 19,
+      "collar_mask_pixels_model": 32,
+      "new_alpha_coordinates_model": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "envelope": [
+        9,
+        10,
+        20,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              11,
+              14
+            ],
+            [
+              11,
+              17
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              10,
+              13
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              13
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              13
+            ],
+            [
+              19,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              16
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              11
+            ],
+            [
+              18,
+              13
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "lunar",
+      "key": 0,
+      "pose": "raised",
+      "new_alpha_pixels_model": 13,
+      "collar_mask_pixels_model": 28,
+      "new_alpha_coordinates_model": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "envelope": [
+        9,
+        10,
+        20,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              13
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              19,
+              15
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              17,
+              14
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "lunar",
+      "key": 1,
+      "pose": "advance",
+      "new_alpha_pixels_model": 17,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          18,
+          13
+        ],
+        [
+          19,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "envelope": [
+        9,
+        10,
+        20,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              13
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              17,
+              14
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "lunar",
+      "key": 2,
+      "pose": "contact",
+      "new_alpha_pixels_model": 17,
+      "collar_mask_pixels_model": 26,
+      "new_alpha_coordinates_model": [
+        [
+          18,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "envelope": [
+        9,
+        11,
+        20,
+        20
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              13
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              12
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              17,
+              15
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              14
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "lunar",
+      "key": 3,
+      "pose": "contact",
+      "new_alpha_pixels_model": 17,
+      "collar_mask_pixels_model": 26,
+      "new_alpha_coordinates_model": [
+        [
+          18,
+          13
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          11,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          10,
+          17
+        ],
+        [
+          17,
+          17
+        ],
+        [
+          18,
+          17
+        ],
+        [
+          18,
+          18
+        ]
+      ],
+      "envelope": [
+        9,
+        11,
+        20,
+        20
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              14
+            ],
+            [
+              11,
+              16
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              9,
+              14
+            ],
+            [
+              10,
+              13
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              13
+            ],
+            [
+              12,
+              14
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              12
+            ],
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              18,
+              16
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              17,
+              17
+            ],
+            [
+              17,
+              15
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              13
+            ],
+            [
+              19,
+              14
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "S",
+      "tier": "lunar",
+      "key": 4,
+      "pose": "recover",
+      "new_alpha_pixels_model": 16,
+      "collar_mask_pixels_model": 28,
+      "new_alpha_coordinates_model": [
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          13
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          11,
+          14
+        ],
+        [
+          17,
+          14
+        ],
+        [
+          18,
+          14
+        ],
+        [
+          19,
+          14
+        ],
+        [
+          10,
+          15
+        ],
+        [
+          11,
+          15
+        ],
+        [
+          17,
+          15
+        ],
+        [
+          18,
+          15
+        ],
+        [
+          19,
+          15
+        ],
+        [
+          10,
+          16
+        ],
+        [
+          17,
+          16
+        ],
+        [
+          18,
+          16
+        ],
+        [
+          18,
+          17
+        ]
+      ],
+      "envelope": [
+        9,
+        10,
+        20,
+        19
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              11,
+              11
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              11,
+              15
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              9,
+              13
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              12,
+              12
+            ],
+            [
+              12,
+              13
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              11
+            ],
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ],
+            [
+              19,
+              15
+            ],
+            [
+              18,
+              17
+            ],
+            [
+              17,
+              16
+            ],
+            [
+              17,
+              14
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              18,
+              12
+            ],
+            [
+              19,
+              14
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "iron",
+      "key": 0,
+      "pose": "raised",
+      "new_alpha_pixels_model": 17,
+      "collar_mask_pixels_model": 35,
+      "new_alpha_coordinates_model": [
+        [
+          21,
+          30
+        ],
+        [
+          20,
+          31
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          20,
+          32
+        ],
+        [
+          30,
+          32
+        ],
+        [
+          20,
+          33
+        ],
+        [
+          21,
+          33
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          20,
+          34
+        ],
+        [
+          21,
+          34
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          21,
+          35
+        ],
+        [
+          29,
+          35
+        ],
+        [
+          30,
+          35
+        ],
+        [
+          29,
+          36
+        ],
+        [
+          29,
+          37
+        ]
+      ],
+      "envelope": [
+        20,
+        28,
+        31,
+        39
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              22,
+              30
+            ],
+            [
+              23,
+              31
+            ],
+            [
+              23,
+              33
+            ],
+            [
+              22,
+              34
+            ],
+            [
+              21,
+              35
+            ],
+            [
+              20,
+              34
+            ],
+            [
+              20,
+              31
+            ],
+            [
+              21,
+              30
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              23,
+              31
+            ],
+            [
+              23,
+              33
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              28,
+              31
+            ],
+            [
+              29,
+              31
+            ],
+            [
+              30,
+              32
+            ],
+            [
+              30,
+              35
+            ],
+            [
+              29,
+              37
+            ],
+            [
+              28,
+              36
+            ],
+            [
+              28,
+              34
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              29,
+              31
+            ],
+            [
+              30,
+              32
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "iron",
+      "key": 1,
+      "pose": "advance",
+      "new_alpha_pixels_model": 12,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          31,
+          38
+        ],
+        [
+          22,
+          39
+        ],
+        [
+          30,
+          39
+        ],
+        [
+          31,
+          39
+        ],
+        [
+          22,
+          40
+        ],
+        [
+          23,
+          40
+        ],
+        [
+          30,
+          40
+        ],
+        [
+          31,
+          40
+        ],
+        [
+          22,
+          41
+        ],
+        [
+          23,
+          41
+        ],
+        [
+          30,
+          41
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "envelope": [
+        21,
+        34,
+        32,
+        43
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              23,
+              36
+            ],
+            [
+              24,
+              37
+            ],
+            [
+              24,
+              39
+            ],
+            [
+              23,
+              40
+            ],
+            [
+              23,
+              41
+            ],
+            [
+              22,
+              41
+            ],
+            [
+              22,
+              38
+            ],
+            [
+              23,
+              37
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              24,
+              37
+            ],
+            [
+              24,
+              39
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              29,
+              37
+            ],
+            [
+              30,
+              37
+            ],
+            [
+              31,
+              38
+            ],
+            [
+              31,
+              40
+            ],
+            [
+              30,
+              42
+            ],
+            [
+              29,
+              41
+            ],
+            [
+              29,
+              39
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              30,
+              37
+            ],
+            [
+              31,
+              38
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "iron",
+      "key": 2,
+      "pose": "contact",
+      "new_alpha_pixels_model": 0,
+      "collar_mask_pixels_model": 0,
+      "new_alpha_coordinates_model": [],
+      "envelope": null,
+      "errors": [],
+      "operations": [],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "iron",
+      "key": 3,
+      "pose": "contact",
+      "new_alpha_pixels_model": 0,
+      "collar_mask_pixels_model": 0,
+      "new_alpha_coordinates_model": [],
+      "envelope": null,
+      "errors": [],
+      "operations": [],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "iron",
+      "key": 4,
+      "pose": "withdraw",
+      "new_alpha_pixels_model": 14,
+      "collar_mask_pixels_model": 30,
+      "new_alpha_coordinates_model": [
+        [
+          21,
+          41
+        ],
+        [
+          20,
+          43
+        ],
+        [
+          30,
+          43
+        ],
+        [
+          21,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          30,
+          44
+        ],
+        [
+          21,
+          45
+        ],
+        [
+          22,
+          45
+        ],
+        [
+          29,
+          45
+        ],
+        [
+          30,
+          45
+        ],
+        [
+          21,
+          46
+        ],
+        [
+          22,
+          46
+        ],
+        [
+          29,
+          46
+        ],
+        [
+          29,
+          47
+        ]
+      ],
+      "envelope": [
+        20,
+        39,
+        31,
+        48
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              22,
+              41
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              44
+            ],
+            [
+              22,
+              45
+            ],
+            [
+              22,
+              46
+            ],
+            [
+              21,
+              46
+            ],
+            [
+              21,
+              43
+            ],
+            [
+              20,
+              43
+            ],
+            [
+              21,
+              41
+            ]
+          ],
+          "color": "iron_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              44
+            ]
+          ],
+          "color": "iron_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              28,
+              42
+            ],
+            [
+              29,
+              42
+            ],
+            [
+              30,
+              43
+            ],
+            [
+              30,
+              45
+            ],
+            [
+              29,
+              47
+            ],
+            [
+              28,
+              46
+            ],
+            [
+              28,
+              44
+            ]
+          ],
+          "color": "iron_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              29,
+              42
+            ],
+            [
+              30,
+              43
+            ]
+          ],
+          "color": "iron_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "lunar",
+      "key": 0,
+      "pose": "raised",
+      "new_alpha_pixels_model": 11,
+      "collar_mask_pixels_model": 28,
+      "new_alpha_coordinates_model": [
+        [
+          20,
+          33
+        ],
+        [
+          21,
+          33
+        ],
+        [
+          30,
+          33
+        ],
+        [
+          21,
+          34
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          30,
+          34
+        ],
+        [
+          21,
+          35
+        ],
+        [
+          22,
+          35
+        ],
+        [
+          29,
+          35
+        ],
+        [
+          30,
+          35
+        ],
+        [
+          29,
+          36
+        ]
+      ],
+      "envelope": [
+        20,
+        28,
+        31,
+        39
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              22,
+              30
+            ],
+            [
+              23,
+              31
+            ],
+            [
+              23,
+              33
+            ],
+            [
+              22,
+              35
+            ],
+            [
+              21,
+              35
+            ],
+            [
+              20,
+              33
+            ],
+            [
+              21,
+              31
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              23,
+              31
+            ],
+            [
+              23,
+              33
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              28,
+              31
+            ],
+            [
+              29,
+              32
+            ],
+            [
+              30,
+              34
+            ],
+            [
+              30,
+              35
+            ],
+            [
+              29,
+              36
+            ],
+            [
+              28,
+              35
+            ],
+            [
+              28,
+              33
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              29,
+              32
+            ],
+            [
+              30,
+              34
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "lunar",
+      "key": 1,
+      "pose": "advance",
+      "new_alpha_pixels_model": 11,
+      "collar_mask_pixels_model": 25,
+      "new_alpha_coordinates_model": [
+        [
+          22,
+          39
+        ],
+        [
+          30,
+          39
+        ],
+        [
+          31,
+          39
+        ],
+        [
+          22,
+          40
+        ],
+        [
+          23,
+          40
+        ],
+        [
+          30,
+          40
+        ],
+        [
+          31,
+          40
+        ],
+        [
+          22,
+          41
+        ],
+        [
+          23,
+          41
+        ],
+        [
+          30,
+          41
+        ],
+        [
+          30,
+          42
+        ]
+      ],
+      "envelope": [
+        21,
+        34,
+        32,
+        43
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              23,
+              36
+            ],
+            [
+              24,
+              37
+            ],
+            [
+              24,
+              39
+            ],
+            [
+              23,
+              41
+            ],
+            [
+              22,
+              41
+            ],
+            [
+              22,
+              38
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              24,
+              37
+            ],
+            [
+              24,
+              39
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              29,
+              37
+            ],
+            [
+              30,
+              38
+            ],
+            [
+              31,
+              39
+            ],
+            [
+              31,
+              40
+            ],
+            [
+              30,
+              42
+            ],
+            [
+              29,
+              41
+            ],
+            [
+              29,
+              39
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              30,
+              38
+            ],
+            [
+              31,
+              39
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "lunar",
+      "key": 2,
+      "pose": "contact",
+      "new_alpha_pixels_model": 0,
+      "collar_mask_pixels_model": 0,
+      "new_alpha_coordinates_model": [],
+      "envelope": null,
+      "errors": [],
+      "operations": [],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "lunar",
+      "key": 3,
+      "pose": "contact",
+      "new_alpha_pixels_model": 0,
+      "collar_mask_pixels_model": 0,
+      "new_alpha_coordinates_model": [],
+      "envelope": null,
+      "errors": [],
+      "operations": [],
+      "actual_native_RGBA_pending": true
+    },
+    {
+      "direction": "N",
+      "tier": "lunar",
+      "key": 4,
+      "pose": "withdraw",
+      "new_alpha_pixels_model": 12,
+      "collar_mask_pixels_model": 27,
+      "new_alpha_coordinates_model": [
+        [
+          20,
+          43
+        ],
+        [
+          21,
+          44
+        ],
+        [
+          29,
+          44
+        ],
+        [
+          30,
+          44
+        ],
+        [
+          21,
+          45
+        ],
+        [
+          22,
+          45
+        ],
+        [
+          29,
+          45
+        ],
+        [
+          30,
+          45
+        ],
+        [
+          21,
+          46
+        ],
+        [
+          22,
+          46
+        ],
+        [
+          29,
+          46
+        ],
+        [
+          29,
+          47
+        ]
+      ],
+      "envelope": [
+        20,
+        39,
+        31,
+        48
+      ],
+      "errors": [],
+      "operations": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              22,
+              41
+            ],
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              44
+            ],
+            [
+              22,
+              46
+            ],
+            [
+              21,
+              46
+            ],
+            [
+              21,
+              44
+            ],
+            [
+              20,
+              43
+            ],
+            [
+              21,
+              42
+            ]
+          ],
+          "color": "lunar_steel_mid",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              23,
+              42
+            ],
+            [
+              23,
+              44
+            ]
+          ],
+          "color": "lunar_steel_light",
+          "stroke_width": 1
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              28,
+              42
+            ],
+            [
+              29,
+              43
+            ],
+            [
+              30,
+              44
+            ],
+            [
+              30,
+              45
+            ],
+            [
+              29,
+              47
+            ],
+            [
+              28,
+              46
+            ],
+            [
+              28,
+              44
+            ]
+          ],
+          "color": "lunar_steel_dark",
+          "outline": "ink",
+          "stroke_width": 1
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              29,
+              43
+            ],
+            [
+              30,
+              44
+            ]
+          ],
+          "color": "lunar_collar",
+          "stroke_width": 1
+        }
+      ],
+      "actual_native_RGBA_pending": true
+    }
+  ],
+  "negative_mask_model_cases": [
+    {
+      "case": "new_pixel_beyond_existing_dot_P_to_edge",
+      "point": [
+        21,
+        10
+      ],
+      "actual_mask_model_errors": [
+        "envelope",
+        "reach_dot_advance"
+      ],
+      "required_rejection": "reach_dot_advance",
+      "not_claimed_to_pass_other_guards": true
+    },
+    {
+      "case": "outside_collar_envelope",
+      "point": [
+        24,
+        16
+      ],
+      "actual_mask_model_errors": [
+        "envelope",
+        "working_edge_guard1"
+      ],
+      "required_rejection": "envelope",
+      "not_claimed_to_pass_other_guards": true
+    },
+    {
+      "case": "wood_overlap",
+      "point": [
+        14,
+        24
+      ],
+      "actual_mask_model_errors": [
+        "envelope",
+        "wood",
+        "grip_secondary_guard2"
+      ],
+      "required_rejection": "wood",
+      "not_claimed_to_pass_other_guards": true
+    },
+    {
+      "case": "primary_guard2",
+      "point": [
+        12,
+        32
+      ],
+      "actual_mask_model_errors": [
+        "envelope",
+        "grip_primary_guard2"
+      ],
+      "required_rejection": "grip_primary_guard2",
+      "not_claimed_to_pass_other_guards": true
+    },
+    {
+      "case": "secondary_guard2",
+      "point": [
+        12,
+        24
+      ],
+      "actual_mask_model_errors": [
+        "envelope",
+        "grip_secondary_guard2"
+      ],
+      "required_rejection": "grip_secondary_guard2",
+      "not_claimed_to_pass_other_guards": true
+    },
+    {
+      "case": "working_edge",
+      "point": [
+        24,
+        16
+      ],
+      "actual_mask_model_errors": [
+        "envelope",
+        "working_edge_guard1"
+      ],
+      "required_rejection": "working_edge_guard1",
+      "not_claimed_to_pass_other_guards": true
+    },
+    {
+      "case": "descriptor_rect",
+      "guard": "Literal descriptor equality",
+      "rejected_by_data_equality": true,
+      "native_or_renderer_test": false
+    },
+    {
+      "case": "descriptor_grip_primary",
+      "guard": "Literal descriptor equality",
+      "rejected_by_data_equality": true,
+      "native_or_renderer_test": false
+    },
+    {
+      "case": "descriptor_working_edge",
+      "guard": "Literal descriptor equality",
+      "rejected_by_data_equality": true,
+      "native_or_renderer_test": false
+    },
+    {
+      "case": "descriptor_segments",
+      "guard": "Literal descriptor equality",
+      "rejected_by_data_equality": true,
+      "native_or_renderer_test": false
+    },
+    {
+      "case": "normal_distance3_inside_envelope",
+      "point": [
+        19,
+        18
+      ],
+      "actual_mask_model_errors": [
+        "normal_distance_over2"
+      ],
+      "required_rejection": "normal_distance_over2"
+    },
+    {
+      "case": "N_K2_new_alpha",
+      "actual_mask_model_errors": [
+        "N_contact_extra_alpha",
+        "envelope"
+      ],
+      "required_rejection": "N_contact_extra_alpha"
+    },
+    {
+      "case": "N_segments_added",
+      "guard": "Literal descriptor equality including absence",
+      "rejected_by_data_equality": true,
+      "native_or_renderer_test": false
+    }
+  ],
+  "negative_Godot_or_native_cases_executed": false,
+  "native_operations_planned": 3,
+  "native_operations_executed": 0,
+  "AI_calls": 0,
+  "USD_expected": 0,
+  "USD_actual": 0,
+  "PNG_written": 0,
+  "engine_calls": 0,
+  "publication": false
+}

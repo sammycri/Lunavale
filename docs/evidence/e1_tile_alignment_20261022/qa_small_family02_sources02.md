@@ -1,0 +1,7 @@
+# QA independente — retorno do cristal take02
+
+**Fonte favorável para seguir à geometria e depois experimentar Main.** Li o PNG nativo e a prancha stone/copper/iron/crystal em 1× e 6×. O take02 resolve QA-SMALL-CRYSTAL-01 no escopo de arte da fonte: a ponta esquerda recua e inclina, a principal inclina no sentido oposto e a emergência frontal é baixa e compacta. As raízes em profundidades distintas e as interseções locais de rocha interrompem a borda contínua que parecia um recipiente. Em 1× leio formação mineral irregular, compatível com o contorno e a luz da família; o elemento frontal funciona como nódulo facetado, sem repetir uma terceira coluna.
+
+As oito camadas do NPZ recompõem exatamente o PNG40×40, alpha binário e cores da paleta declarada. A prancha mantém as três primeiras células RGBA idênticas à anterior e usa o novo cristal literalmente na quarta. Todos os arquivos referenciados no parecer anterior continuam com os mesmos hashes, incluindo take01 retido. Estes controles comprovam integridade, separados do julgamento visual acima.
+
+Não aprovo aqui âncoras, face, altura, sort, impacto, contato ou partículas. O ponto20,27 do plano ainda é intenção a medir. Próximo gate precisa mostrar rasterização, contraste em chão, oclusão e golpe nas oito direções do Main sobre a superfície real. Sem publicação, variantes grandes ou E1 concluída. Sem Godot e sem alteração de arte/runtime/projeto por este revisor. O JSON irmão contém os hashes e limites completos.

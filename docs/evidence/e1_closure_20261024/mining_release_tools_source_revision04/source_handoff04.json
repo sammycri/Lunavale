@@ -1,0 +1,83 @@
+{
+  "scope": "Isolated stage04 only; canonical tools/test.ps1 and active worker03 NOT replaced. Root+independent QA must authorize installation after70_02 completed. No editor/engine/historical suite invoked by author.",
+  "wrapper_candidate": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/test_wrapper04.ps1.txt",
+    "sha256": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141"
+  },
+  "worker_candidate": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/run_mining_release_regressions04.py.txt",
+    "sha256": "2606dd9d1c551a96ded92a845f545355c04ac55ff60ab3a224a683edca012a43"
+  },
+  "inventory04": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/suite_output_inventory04.json",
+    "sha256": "b34efd25ece131564d67346d942a6035e5a417f2d6fbc107c298bbf4263c8b29"
+  },
+  "historical_manifest_cached_verbatim": {
+    "path": "res://tools/fixtures/test_manifest70_v1.ps1.txt",
+    "sha256": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a"
+  },
+  "active_before_and_after": [
+    {
+      "path": "res://tools/test.ps1",
+      "sha256": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a"
+    },
+    {
+      "path": "res://tools/run_mining_release_regressions.py",
+      "sha256": "b7519495cefd4a20573e07c93fad6bf25c2374a6288d0b9df63bd8ca1392ebaf"
+    }
+  ],
+  "preserved_sources": [
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/active_test_before04.ps1.txt",
+      "sha256": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/active_runner03.py.txt",
+      "sha256": "b7519495cefd4a20573e07c93fad6bf25c2374a6288d0b9df63bd8ca1392ebaf"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/test_wrapper04_draft01_retained.ps1.txt",
+      "sha256": "f0149a3613674d14804905b460a978de3a650d3b0d9dd9ad6c57214cbd07fa9f"
+    }
+  ],
+  "changes": {
+    "worker": "Inventory04 default pin; main reads historical_manifest.path via resource; paths.add(manifest) makes freeze include cached manifest as well as canonical wrapper. All12 auxiliary ASTs unchanged03, including report transactions/modes/timeouts. Receipt version04.",
+    "inventory": "Exactly one changed field versus03: historical_manifest.path now tools/fixtures/test_manifest70_v1.ps1.txt. SHA96e394, suite order/oracles/modes/fixed files and two substitutions all literal.",
+    "wrapper": "Legacy-GodotPath/GODOT_BIN, same portable resolution with First1 command selection, optional fresh EvidenceRoot or generated PID/time. ResolvePython PATH/PYTHON_BIN, verify Python3.10+, log full stdout/stderr/import combined receipt, request headless editor import once, refuse any warning/error/nonzero; call worker70 only after source stability with output <outer>/suites. Pins worker/manifest/inventory. No export."
+  },
+  "validation": {
+    "Python_source_checks": {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/python_staging_checks04.json",
+      "sha256": "70748e49b811df14004c9b62fdf506cea85bffc15f1269c21eebddf2c6ce06c3"
+    },
+    "Python_source_checks_passed": 100,
+    "PowerShell_AST_errors": 0,
+    "native_process_protocol": {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/wrapper_protocol_check02.json",
+      "sha256": "033efa970525b6ea5b77c77fdce267116547b990a8801a7011114c2007bec5b1"
+    },
+    "native_protocol_checks_passed": 6,
+    "protocol_scope": "Only extracted recorded-process function invoked with Python children; spaces preserved, stdout/stderr complete, WARNING flagged and missing executable returns nonzero. No top-level wrapper or Godot/worker run.",
+    "retained_first_protocol_failure": {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/wrapper_protocol_check01.json",
+      "sha256": "086055c11e3c06aa60c72c89c987a6eac9f48a1d441b6b0e1a9baf408e28353f"
+    },
+    "first_failure_resolution": "Get-Command returned realPython+WindowsApps as array. Candidate resolver now selects First1 for command lookups; initial draft/hash and failed check/logs preserved."
+  },
+  "install_mapping_for_root_only": [
+    {
+      "source": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/run_mining_release_regressions04.py.txt",
+      "target": "res://tools/run_mining_release_regressions.py",
+      "expected_sha256": "2606dd9d1c551a96ded92a845f545355c04ac55ff60ab3a224a683edca012a43"
+    },
+    {
+      "source": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/test_wrapper04.ps1.txt",
+      "target": "res://tools/test.ps1",
+      "expected_sha256": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141"
+    }
+  ],
+  "post_install_required": "Root must run canonical ./tools/test.ps1 [-GodotPath <actual executable>] [-EvidenceRoot res://test-results/<fresh_outer>] once, validating fresh import logs and actual70suite worker result/restored24fixed reports. Staging checks are not that execution.",
+  "installed": false,
+  "author_approval": false,
+  "publication": false
+}

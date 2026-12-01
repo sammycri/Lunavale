@@ -1,0 +1,65 @@
+{
+  "service": "OpenAI ImageGen",
+  "references": [
+    "res://assets/art/npcs/otavio_directions_v2.png",
+    "res://assets/art/npcs/mara_directions_v2.png"
+  ],
+  "sources": {
+    "../e3_otavio/diagonals_source.png": {
+      "file": "exec-7c4c2be2-8b53-454a-b7ac-f164304fc450.png",
+      "decision": "selecionado",
+      "prompt": "Otávio, broad and stocky old Brazilian mine foreman in original Lunavale sprite style, deep blue work helmet with single warm unlit brass lamp centered directly above forehead, short gray beard, indigo quilted work jacket, rounded tan shoulder guards, thick brown work gloves and boots, black charcoal trousers. Match the reference's proportions. Lamp never visible from rear except slight rim if natural. 2×2 grid four original idle standing whole-body drawings for top-down pixel RPG. Row one character looks lower right then lower left, row two looks away upper right then upper left. Clear shoulder and feet orientation, slight glance but face mostly hidden in both rear diagonals. Rest stance beneath hips and head, generous uniform cell margins, same viewing height and pixel clusters, no text, alpha transparency, no floor or shadows. The final sprite shows at approximately 54px tall.",
+      "sha256": "58d687262c3aa271e9646e9285d3c42fde3f446a0b4c95800d07fdcf7d5359cb"
+    },
+    "../e3_mara/diagonals_source.png": {
+      "file": "exec-ef1a5730-35fe-49bb-b387-81f3e3857883.png",
+      "decision": "referência para as revisões",
+      "prompt": "Mara, young Brazilian lapidary with short asymmetrical silvery lilac hair covering her physical right brow, golden small monocle on physical left eye, dark plum poncho with embroidered copper trim, dark charcoal trousers and brown boots, three small copper and blue crystal pendants on belt. Match this original pixel sprite's identity and shape. 2×2 grid four original idle standing whole-body drawings for top-down pixel RPG. Row one character looks lower right then lower left, row two looks away upper right then upper left. Clear shoulder and feet orientation, slight glance but face mostly hidden in both rear diagonals. Rest stance beneath hips and head, generous uniform cell margins, same viewing height and pixel clusters, no text, alpha transparency, no floor or shadows. The final sprite shows at approximately 54px tall.",
+      "sha256": "5ced786073e240302da870f75dbe372be90994f81723ebcce81e3c5c9e330dbb"
+    },
+    "../e3_otavio/work_source.png": {
+      "file": "exec-2c884289-ac94-4620-a716-9f04b17a350e.png",
+      "decision": "selecionado",
+      "prompt": "Otávio, broad and stocky old Brazilian mine foreman in original Lunavale sprite style, deep blue work helmet with single warm unlit brass lamp centered directly above forehead, short gray beard, indigo quilted work jacket, rounded tan shoulder guards, thick brown work gloves and boots, black charcoal trousers. Match the reference's proportions. Lamp never visible from rear except slight rim if natural. Four evenly spaced 2×2 sequential game sprites, alpha background, full-body stance fixed same feet and baseline. Exact same head, clothes and body in all poses with nuanced arm motion. Dark warm edges and crisp chunky handmade-looking retro RPG pixel clusters downsampled to about 54px. No table, furniture, labels or extra shadows. West-facing profile looking to the left. Small dark tan open survey log held at his waist in front of him to left. First holds open log; then lightly lifts and turns one cream page with right hand; then right index presses a little measuring line on the page; then both hands support the open book. Stable helmet and apron silhouette.",
+      "sha256": "7db860caf95e2ef33d1169753ba4bf196a3ef34bef452b5da70d0fa919d7b70a"
+    },
+    "../e3_mara/work_source.png": {
+      "file": "exec-0842da23-39fe-4483-a919-4b421f9ba5ae.png",
+      "decision": "selecionado",
+      "prompt": "Mara, young Brazilian lapidary with short asymmetrical silvery lilac hair covering her physical right brow, golden small monocle on physical left eye, dark plum poncho with embroidered copper trim, dark charcoal trousers and brown boots, three small copper and blue crystal pendants on belt. Match this original pixel sprite's identity and shape. Four evenly spaced 2×2 sequential game sprites, alpha background, full-body stance fixed same feet and baseline. Exact same head, clothes and body in all poses with nuanced arm motion. Dark warm edges and crisp chunky handmade-looking retro RPG pixel clusters downsampled to about 54px. No table, furniture, labels or extra shadows. Strict NORTH from behind, all four states: holds an opaque rough cyan gem at screen-right side at waist, rotates the gem between her fingers, raises a SMALL round polishing cloth to gently rub the flat facet, lowers the clean gem back to waist at right side. The cloth is pale rose with dark warm outlines, readable 4-6px in game. Cloth and gem keep correct scale relative to her hand.",
+      "sha256": "93d9f263b96f320399aff5efd9b04ae7bbe3655e1a3cd25976b72f4420a82b8f"
+    },
+    "dialogue_source.png": {
+      "file": "exec-01639f77-8924-430f-9d99-f922799de4f2.png",
+      "decision": "selecionado",
+      "prompt": "Exact three columns and two rows dialogue portrait sheet, waists up, alpha PNG. Artwork in original warm clustered Lunavale pixel art. Top row Otávio, broad and stocky old Brazilian mine foreman in original Lunavale sprite style, deep blue work helmet with single warm unlit brass lamp centered directly above forehead, short gray beard, indigo quilted work jacket, rounded tan shoulder guards, thick brown work gloves and boots, black charcoal trousers. Match the reference's proportions. Lamp never visible from rear except slight rim if natural. He raises a worn brown notebook, opens it, points to a three-step route drawn on the page with no lettering. Bottom row Mara, young Brazilian lapidary with short asymmetrical silvery lilac hair covering her physical right brow, golden small monocle on physical left eye, dark plum poncho with embroidered copper trim, dark charcoal trousers and brown boots, three small copper and blue crystal pendants on belt. Match this original pixel sprite's identity and shape. She holds a small irregular cyan crystal, turns it to show the split, uses her index to trace the highlighted fissure. Only subtle hand/arm and face motion; use consistent silhouettes, centers and scale throughout; clear evenly spaced transparent gutters without text or panels.",
+      "sha256": "f43d2e8e948c6e368b8aefd6683653cbe480ce0be474d339e633b63a19f1c21a"
+    },
+    "../e3_mara/front_angles_source.png": {
+      "file": "exec-cbced301-9181-4dd2-98a9-15c51cf41df2.png",
+      "decision": "SE e SO selecionados",
+      "prompt": "Make TWO original Lunavale pixel RPG gameplay sprites of Mara, left and right side-by-side with ample consistent gutters, alpha background, matching proportions of Mara from the reference. Left figure faces lower-right (SE): feet and both shoulders turned 45 degrees toward screen right, cheek foreshortened on screen-right. Right figure faces lower-left (SW): both feet and shoulders turned clearly toward screen-left, her brow partly hidden under silver lilac bangs. Feet close and resting beneath her, NOT walking. Preserve her anatomical LEFT gold monocle and right brow hair sweep. The circle monocle is on the screen right part of face on each front angle, let it disappear in the SW if her brow occludes it. Lean small original somber plum poncho with an embroidered copper border, dark trousers and short brown boots. Same hairstyle and copper crystal pendants, shorter cape. Top-down video game camera showing crown. Crisp deliberate chunky dark outlined pixel art. No letters, stools, floor or shadow.",
+      "sha256": "f825735d7602b509fe8dc503dd3c6118c439a4c38389a823a2ebd7d66ac7dd75"
+    },
+    "../e3_mara/rear_angles_source.png": {
+      "file": "exec-bad7291d-1211-403d-a02c-ea19844dce90.png",
+      "decision": "NE e NO selecionados",
+      "prompt": "Edit this two-column Mara sprite sheet literally. KEEP the two distinct diagonal REAR torsos, hair and costumes exactly as they are. Change ONLY the knees and boots below the belt to a quiet both-feet-planted idle: on both characters the heels are next to each other just below the pelvis, parallel lower legs under shoulders, flat shoes touch the same ground and no boot sole is visible. They are completely stopped at ease. Retain facing upper-right and upper-left respectively. Hands rest near sides under cape. Make the lower legs shorter as needed for the same camera viewing down on the top of the two shoes. Preserve original canvas arrangement with isolated character per half, alpha PNG, dark outlined pixel art, no letters and no ground.",
+      "sha256": "e1ea126d257d27aa0bce076904b13bcf13b22cfa288e9da01b73235141ad6962"
+    }
+  },
+  "candidates": [
+    {
+      "file": "exec-2e001cf3-ca48-4875-aa64-3f62f53d846b.png",
+      "prompt": "Edit the rear views for original Lunavale NPC Mara. Produce exactly TWO evenly spaced side-by-side standing full-body poses on alpha transparency, with identical compact scale and a shared bottom baseline. Keep her lilac asymmetrical hair and aubergine short poncho with copper edging, dark trousers, brown boots and original silhouette. LEFT cell is NE: she faces the UPPER RIGHT corner and her feet and right shoulder clearly turn toward the right edge of the frame, her back still toward us, sliver of the RIGHT side of the head visible. Her monocle is on her FAR side, so no visible monocle in the LEFT cell. RIGHT cell is NW: she faces the UPPER LEFT corner, feet and left shoulder turn toward frame left, her back still toward us, show a sliver of her LEFT cheek with the very little copper rim of her left monocle. Do NOT flip the hair part. Feet idle near each other under body, both flat on ground, no forward stride or crossing legs. Top-down game projection sees top of head and shoulders. Hand-clustered dark-outlined pixel art, no labels or background, generous gutters.",
+      "decision": "retido com ombros alinhados à vista norte",
+      "sha256": "6b39f8415e67ab65b8c3348a8d83b2eb6fb45ddfd539e2b17431f52039d72417"
+    },
+    {
+      "file": "exec-918ab1a4-56c4-46f8-b99d-7c0d39fbe8a1.png",
+      "prompt": "Game sprite design for original character Mara seen in the attached sheet. Two original poses in a horizontal two-column strip, shared scale and baseline. Draw an obvious full three-quarter back angle in each sprite, MIDWAY BETWEEN SIDE PROFILE AND DIRECT BACK. LEFT SPRITE heading northeast: her nose and chin are a little silhouette visible on the RIGHT edge of her head, right side face and sleeve are both visible, rear of her cape is shortened on the right flank and fills the left torso, both toes seen naturally pointing to upper right. Frame is looking at her from behind-left of the direction of her head enough to see her right silhouette, with torso actually rotated. RIGHT SPRITE heading northwest: her nose and chin visible on the LEFT edge, left sleeve shows near camera, back of cape has stronger curvature toward the right half, toes pointing upper left. Black pupils shouldn't look toward camera. A sliver of a round gold monocle for this left-facing silhouette only. Silvery lilac asymmetric bob, violet cape with copper embroidery, dark trousers, tiny brown soft boots. Main job is changing shoulder perspective and exposing side silhouette. Make these genuinely distinct directions from a pure centered rear-view. Small clear chunky pixels. Transparent PNG, no duplicate equipment, no letters or floor.",
+      "decision": "usado como referência do tronco e retido pela postura de marcha",
+      "sha256": "7a41e973aeb5350310c3c81fd0f80f5a2e45a7aa1fc570e04b502fe3d7eeab88"
+    }
+  ]
+}

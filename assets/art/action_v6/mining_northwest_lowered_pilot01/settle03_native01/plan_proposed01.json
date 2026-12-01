@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "status": "INERT_NOT_AUTHORIZED_NOT_RENDERED",
+  "source": {
+    "path": "assets/art/action_v6/mining_northwest_lowered_pilot01/raw01/02.png",
+    "sha256": "abd7cfdbb3cf974174c1941ecb89299ce5d61a3a1e43de64bb33038358946480",
+    "generation_job_id": "8e45b334-ee06-4307-966e-7c0140f3f22e",
+    "source_output_index": 2,
+    "proposed_new_role": "NEW K2 contact, only if final family gates pass"
+  },
+  "future_asset_root": "assets/art/action_v6/mining_northwest_lowered_pilot01/settle03_native01",
+  "future_role": "One distinct native K3 followthrough source",
+  "method": "One-pixel physical compression above fixed lower arm/hip line, not whole-sprite translation, blink or runtime deformation.",
+  "anatomy_policy": {
+    "rigid_head_neck_upper_mass": "All source pixels rows0..33 move together by0,+1; head/neck/shoulder internal relationships remain literal.",
+    "compression_seam": "Old source row34 omitted to absorb the1px descent before fixed lower row35. Source row33 becomes new34.",
+    "manual_join": "Preserve exact old seam outline pixel19,34 to keep the fixed far cuff attached; only own palette ink, no skin invented.",
+    "near_and_far_forearms": "All pixels35..63 protected, including both observed fists and cuffs. Source shoulder/upper sleeve moves down toward fixed elbow/forearm rather than changing ownership.",
+    "strap": "Copied brown strap33→34 remains adjacent to literal35; no hanging disconnected strap or new costume panel.",
+    "hip_boot_support": "Literal entire lower29rows, floor59, hips/legs/soles/pivot fixed.",
+    "risks": [
+      "The shoulder-to-fixed-cuff turn at rows34/35 can look compressed or kinked despite alpha connectivity; actual native candidate must be judged.",
+      "One-pixel displacement must read as body weight settling at47, not a cosmetic blink. If insufficient, retain it rather than increasing scope or changing fists.",
+      "Service may report an error or guard failure; preserve outcome/IDs, no automatic retry or reclassification."
+    ]
+  },
+  "request": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/nw_native_settle_plan01/request_proposed01.json",
+    "sha256": "103a360081480be6b0863cc1f570e45879a70bbd7b4144eef76d576ccdb973c2"
+  },
+  "recipe": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/nw_native_settle_plan01/recipe_proposed01.json",
+    "sha256": "9a31056dc8c83970c466e12f4c1ea2ac086ef76e727921cffdb9abf178bf3ead"
+  },
+  "masks": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/nw_native_settle_plan01/anatomy_masks01.json",
+    "sha256": "656cb3088edec7ca91c4e4e0e75d8ea6f50f3f36ff8c193ada8793a5e531bfec"
+  },
+  "seam": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/nw_native_settle_plan01/seam_observations01.json",
+    "sha256": "3b68b2403389de2ac705ee30f5b1aed19b4b1199fbcf33f96a83fb8aa2d438dc"
+  },
+  "expected_guards": {
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot_future": [
+      32,
+      60
+    ],
+    "registration_future": [
+      0,
+      0
+    ],
+    "scale_height_future": 56,
+    "whole_RGBA_sha256_predicted": "ea68063904242beaeeac19c9957a81a76928460feed324b5ec7b7b677e93dfd4",
+    "opaque_pixels_predicted": 957,
+    "protected_RGBA_sha256": "83473cf413c3f32cf7fbfcfab576afbf98044a2fbecf6ad511bc5f7a77776ea6",
+    "protected_pixels": 1856,
+    "primary": [
+      17,
+      47
+    ],
+    "primary_rgba": [
+      253,
+      183,
+      125,
+      255
+    ],
+    "secondary": [
+      15,
+      40
+    ],
+    "secondary_rgba": [
+      254,
+      161,
+      91,
+      255
+    ],
+    "both_real_hand_witnesses_must_remain_literal": true
+  },
+  "operations_proposed": {
+    "candidate_draws": 1,
+    "included_generations": 0,
+    "USD": 0,
+    "retry": false,
+    "paid_fallback": false,
+    "atlas": false,
+    "profile": false,
+    "Godot": false
+  },
+  "operations_already_taken_for_this_plan": {
+    "read_only_Workbench_describe_draw": 1,
+    "candidate_draws": 0,
+    "AI_generations": 0
+  },
+  "future_provenance": "NEW K2 remains raw02 output2 of generation8e45; NEW K3 would be output0 of a native Workbench drawing operation with real operation ID, not a fake new AI job. Failed Pixen output remains historical rejected, never used.",
+  "source_reference_pixens_rejection": {
+    "path": "docs/evidence/e1_tile_alignment_20261022/design_NW_settle_edit01_rejection.json",
+    "sha256": "aed08f5c88cb6cf6678485aecb6e3573883bda59b80696df0af9ddd4b25438a1"
+  },
+  "gates": [
+    "Root and independent QA preflight exact request/masks/source/cost before any draw.",
+    "One native candidate, save returned ID/receipt before recovery; no extra edits if malformed.",
+    "Inspect native and6x contact|new settle|oldK4, including cuff joint19,34/19,35 and brown strap32..33 rows34/35.",
+    "Confirm1856protectedRGBA pixels, observed hand pixels, support, palette, predicted fullRGBA; counts are not anatomical approval.",
+    "If favorable, actual tool composition47/56 and full source family timing later; no atlas/rig automatic approval."
+  ]
+}

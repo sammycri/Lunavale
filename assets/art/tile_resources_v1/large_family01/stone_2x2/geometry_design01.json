@@ -1,0 +1,251 @@
+{
+  "schema": "unrendered_resource_geometry_design_v1",
+  "kind": "stone",
+  "tile_size": [
+    2,
+    2
+  ],
+  "variant_id": "stone_2x2_large01_take01",
+  "profile_id": "lv47-pixel-camera1",
+  "planned_source_path": "res://assets/art/tile_resources_v1/large_family01/stone_2x2/take01/source.png",
+  "native_canvas": [
+    80,
+    80
+  ],
+  "planned_draw_size": [
+    67,
+    67
+  ],
+  "nominal_world_scale": 0.8392857142857143,
+  "raster_scale": [
+    0.8375,
+    0.8375
+  ],
+  "ground_anchor_native": [
+    40,
+    45
+  ],
+  "support_polygon_native": [
+    [
+      23,
+      22
+    ],
+    [
+      43,
+      21
+    ],
+    [
+      62,
+      27
+    ],
+    [
+      72,
+      38
+    ],
+    [
+      74,
+      50
+    ],
+    [
+      64,
+      62
+    ],
+    [
+      57,
+      68
+    ],
+    [
+      37,
+      69
+    ],
+    [
+      18,
+      63
+    ],
+    [
+      8,
+      52
+    ],
+    [
+      6,
+      40
+    ],
+    [
+      16,
+      28
+    ]
+  ],
+  "face_polygon_native": [
+    [
+      18,
+      15
+    ],
+    [
+      28,
+      12
+    ],
+    [
+      43,
+      13
+    ],
+    [
+      58,
+      14
+    ],
+    [
+      66,
+      22
+    ],
+    [
+      70,
+      33
+    ],
+    [
+      67,
+      43
+    ],
+    [
+      57,
+      51
+    ],
+    [
+      43,
+      54
+    ],
+    [
+      29,
+      52
+    ],
+    [
+      18,
+      47
+    ],
+    [
+      11,
+      36
+    ]
+  ],
+  "face_height_world": 11.725,
+  "sort_anchor_native": [
+    40,
+    68
+  ],
+  "impact_anchor_native": [
+    40,
+    31
+  ],
+  "source_sha256": null,
+  "source_pixel_sha256": null,
+  "source_png_exists": false,
+  "geometry_status": "Planned own connected boulder planes. Not a measured PNG or compileable variant. Actual alpha/surface/height/sort must be checked after root releases drawing.",
+  "height_intent": "Shallow connected oblique crown, authored central plane31 -> ground45:14native at67/80 =11.725world. This is the own boulder design, not a global12 or a fitted actor/tool height.",
+  "feedback_contract": "ResourceCellFeedback.at_cell: only presentation. Per local cell use center + same common raster rounding offset - authored face_height_world, then closest point on actual face; equal distances retain first authored edge. It cannot authorize damage, choose another tile, move actor/tool or target.",
+  "cell_feedback_planned": [
+    {
+      "local_cell": [
+        0,
+        0
+      ],
+      "cell_center_relative_world": [
+        -16,
+        -16
+      ],
+      "projected_native": [
+        20.895522388059703,
+        11.895522388059703
+      ],
+      "clamped_native": [
+        21.510885937286048,
+        13.946734218814186
+      ],
+      "clamped_edge": 0,
+      "clamp_distance_native": 2.141528022778035,
+      "clamp_distance_world": 1.7935297190766044,
+      "feedback_relative_world_without_common_rounding": [
+        -15.484633027522936,
+        -26.00711009174312
+      ]
+    },
+    {
+      "local_cell": [
+        1,
+        0
+      ],
+      "cell_center_relative_world": [
+        16,
+        -16
+      ],
+      "projected_native": [
+        59.1044776119403,
+        11.895522388059703
+      ],
+      "clamped_native": [
+        58,
+        14
+      ],
+      "clamped_edge": 2,
+      "clamp_distance_native": 2.376698721848286,
+      "clamp_distance_world": 1.9904851795479395,
+      "feedback_relative_world_without_common_rounding": [
+        15.075000000000001,
+        -25.962500000000002
+      ]
+    },
+    {
+      "local_cell": [
+        0,
+        1
+      ],
+      "cell_center_relative_world": [
+        -16,
+        16
+      ],
+      "projected_native": [
+        20.895522388059703,
+        50.1044776119403
+      ],
+      "clamped_native": [
+        21.569208750766713,
+        48.62236761398487
+      ],
+      "clamped_edge": 9,
+      "clamp_distance_native": 1.6280366584745056,
+      "clamp_distance_world": 1.3634807014723984,
+      "feedback_relative_world_without_common_rounding": [
+        -15.435787671232879,
+        3.033732876712329
+      ]
+    },
+    {
+      "local_cell": [
+        1,
+        1
+      ],
+      "cell_center_relative_world": [
+        16,
+        16
+      ],
+      "projected_native": [
+        59.1044776119403,
+        50.1044776119403
+      ],
+      "clamped_native": [
+        58.72005824535857,
+        49.623953403713145
+      ],
+      "clamped_edge": 6,
+      "clamp_distance_native": 0.6153712408745029,
+      "clamp_distance_world": 0.5153734142323962,
+      "feedback_relative_world_without_common_rounding": [
+        15.678048780487805,
+        3.8725609756097588
+      ]
+    }
+  ],
+  "actual_RGBA_and_Main_not_checked": true,
+  "cost": {
+    "included_AI_generations": 0,
+    "usd": 0,
+    "paid_fallback": false
+  }
+}

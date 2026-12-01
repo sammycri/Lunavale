@@ -1,0 +1,4585 @@
+{
+  "scope": "Read-only exact profile geometry, no production solver/Godot/Workbench calls or per-target trajectory selection.",
+  "assumptions": {
+    "ray": "Base area centroid plus fixed0 or\u00b12.5 transverse offset; heading stays fixed and never aims at Qsolo.",
+    "Qsolo": "Area centroid of authored face projected by(0,12), local to resource.pos.",
+    "actor": "Axis-aligned halfbody9x5, stopped0.25 logical pixels along ray before exact first base contact.",
+    "head": "Halfextent2 along heading,3 transverse (full4x6); constant orientation/height; straight centerline r>=0.",
+    "range": "Open touch limits for positive-area contact, rounded only in tables. Triangle clipping and interval union handle concave faces.",
+    "no_alignment": "Empty interval means no centered straight longitudinal reach can hit that face from that origin with this transverse halfwidth.",
+    "limits": "No World walls/neighbours/LOS/input/animation/human behavior;32 canonical rays plus64 fixed offset sensitivity cases are not all approaches."
+  },
+  "controls": [
+    "AABB/base exact rectangle approach19+0.25",
+    "Head2x3 reaches face10..14 at r8..16",
+    "Face offset transversely6 has no centered straight contact"
+  ],
+  "sources": {
+    "stone01": {
+      "path": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\assets\\art\\kit_v1\\mineral_revision_20261021\\material_family_pilot02\\geometry_candidates\\analysis\\inputs\\stone01.json",
+      "sha256": "d3c3c13b4bbcec7f5747bbd6bca8b48d0174dc34293f7501c8f22f503d78830c",
+      "revision": "mineral_product_stone_01_20261021_candidate03"
+    },
+    "copper03b": {
+      "path": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\assets\\art\\kit_v1\\mineral_revision_20261021\\material_family_pilot02\\geometry_candidates\\analysis\\inputs\\copper03b.json",
+      "sha256": "ec0553f37c6cf6c5ef58ac5114f6a1d4f1a03281cb8170ff1130e462fb7c7a98",
+      "revision": "copper_product_autoral_03b_20261021"
+    },
+    "iron02": {
+      "path": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\assets\\art\\kit_v1\\mineral_revision_20261021\\material_family_pilot02\\geometry_candidates\\analysis\\inputs\\iron02.json",
+      "sha256": "75495a21934f0cff0bc9833766093f1ad9359ec3a6ec7cfd10636ee872f9dcb5",
+      "revision": "mineral_product_iron_02_20261021_candidate03"
+    },
+    "crystal02": {
+      "path": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\assets\\art\\kit_v1\\mineral_revision_20261021\\material_family_pilot02\\geometry_candidates\\analysis\\inputs\\crystal02.json",
+      "sha256": "f4ec58c205e47c67b9b12bece95052c98dc1bbf6bad2954698efa4fab1341181",
+      "revision": "mineral_product_crystal_02_20261021_candidate01"
+    }
+  },
+  "rows": [
+    {
+      "material": "stone01",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -4.327639216843762
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.06798504525777,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.08661740558292,
+      "Qsolo_transverse": 1.3459068687321039,
+      "face_longitudinal_extent": [
+        13.44642857142857,
+        22.678571428571427
+      ],
+      "face_transverse_extent": [
+        -0.45807506887052263,
+        2.8990677882723332
+      ],
+      "head_center_reach_windows": [
+        [
+          11.44642857142857,
+          24.678571428571427
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        13.44642857142857,
+        22.678571428571427
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -1.0034435261707986,
+        -6.827639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -6.827639216843762
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.06798504525777,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.08661740558292,
+      "Qsolo_transverse": 3.845906868732104,
+      "face_longitudinal_extent": [
+        13.44642857142857,
+        22.678571428571427
+      ],
+      "face_transverse_extent": [
+        2.0419249311294774,
+        5.399067788272333
+      ],
+      "head_center_reach_windows": [
+        [
+          12.166924931129476,
+          23.118789354584806
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.166924931129476,
+        21.118789354584806
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -1.0034435261707986,
+        -1.827639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -1.827639216843762
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.06798504525777,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.08661740558292,
+      "Qsolo_transverse": -1.1540931312678961,
+      "face_longitudinal_extent": [
+        13.44642857142857,
+        22.678571428571427
+      ],
+      "face_transverse_extent": [
+        -2.9580750688705226,
+        0.39906778827233325
+      ],
+      "head_center_reach_windows": [
+        [
+          11.44642857142857,
+          24.678571428571427
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        13.44642857142857,
+        22.678571428571427
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -9.406152433195102,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.633224896986976,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.671323143751788,
+      "Qsolo_transverse": 1.1153015006872353,
+      "face_longitudinal_extent": [
+        9.301535531767128,
+        16.423110970860215
+      ],
+      "face_transverse_extent": [
+        -1.626914329308378,
+        4.307731869935859
+      ],
+      "head_center_reach_windows": [
+        [
+          7.374017109819334,
+          18.423110970860215
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.374017109819334,
+        16.423110970860215
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        0.7643234267955703,
+        -6.095406169810131
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -5.870618527262364,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.133224896986976,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 10.171323143751788,
+      "Qsolo_transverse": 3.6153015006872353,
+      "face_longitudinal_extent": [
+        6.801535531767127,
+        13.923110970860215
+      ],
+      "face_transverse_extent": [
+        0.8730856706916219,
+        6.80773186993586
+      ],
+      "head_center_reach_windows": [
+        [
+          6.374017109819338,
+          15.923110970860215
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.374017109819338,
+        13.923110970860215
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.7712104791371672,
+        -2.559872263877393
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -12.94168633912784,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.133224896986976,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 15.171323143751788,
+      "Qsolo_transverse": -1.3846984993127656,
+      "face_longitudinal_extent": [
+        11.801535531767128,
+        18.923110970860215
+      ],
+      "face_transverse_extent": [
+        -4.126914329308378,
+        1.8077318699358589
+      ],
+      "head_center_reach_windows": [
+        [
+          9.801535531767128,
+          20.359653806206026
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.801535531767128,
+        18.359653806206026
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -1.003443526170799,
+        -12.803571428571429
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.225932211727667,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.821839080459771,
+      "Qsolo_transverse": 0.2313676396748498,
+      "face_longitudinal_extent": [
+        8.017857142857144,
+        11.375
+      ],
+      "face_transverse_extent": [
+        -4.360586383313655,
+        4.871556473829202
+      ],
+      "head_center_reach_windows": [
+        [
+          6.017857142857144,
+          13.375
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.017857142857144,
+        11.375
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.4965564738292014,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        1.496556473829201,
+        -12.803571428571429
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.225932211727667,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.821839080459771,
+      "Qsolo_transverse": 2.7313676396748496,
+      "face_longitudinal_extent": [
+        8.017857142857144,
+        11.375
+      ],
+      "face_transverse_extent": [
+        -1.8605863833136556,
+        7.371556473829202
+      ],
+      "head_center_reach_windows": [
+        [
+          6.061639118457302,
+          13.375
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.061639118457302,
+        11.375
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -3.5034435261707983,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -3.503443526170799,
+        -12.803571428571429
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.225932211727667,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.821839080459771,
+      "Qsolo_transverse": -2.26863236032515,
+      "face_longitudinal_extent": [
+        8.017857142857144,
+        11.375
+      ],
+      "face_transverse_extent": [
+        -6.860586383313655,
+        2.3715564738292017
+      ],
+      "head_center_reach_windows": [
+        [
+          6.017857142857144,
+          13.375
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.017857142857144,
+        11.375
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        7.103065110737946,
+        -12.434147853752508
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.21433445781098,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.579635958498216,
+      "Qsolo_transverse": -0.788098246764811,
+      "face_longitudinal_extent": [
+        9.837420128502602,
+        15.772066327746838
+      ],
+      "face_transverse_extent": [
+        -4.539886073873238,
+        2.58168936521985
+      ],
+      "head_center_reach_windows": [
+        [
+          7.837420128502602,
+          17.77206632774684
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.837420128502602,
+        15.772066327746838
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        0.7643234267955703,
+        -2.559872263877393
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        10.317186843404071,
+        -12.112735680485894
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.259789003265524,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 14.625090503952759,
+      "Qsolo_transverse": 1.7119017532351908,
+      "face_longitudinal_extent": [
+        11.882874673957147,
+        17.817520873201385
+      ],
+      "face_transverse_extent": [
+        -2.0398860738732374,
+        5.081689365219852
+      ],
+      "head_center_reach_windows": [
+        [
+          9.882874673957147,
+          19.1236244181281
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.882874673957147,
+        17.1236244181281
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.7712104791371672,
+        -6.095406169810131
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        3.8637314749207663,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.133224896986976,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 10.49852639767421,
+      "Qsolo_transverse": -3.288098246764811,
+      "face_longitudinal_extent": [
+        7.7563105676785975,
+        13.690956766922834
+      ],
+      "face_transverse_extent": [
+        -7.039886073873237,
+        0.08168936521984893
+      ],
+      "head_center_reach_windows": [
+        [
+          6.755927124183923,
+          15.690956766922834
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.755927124183923,
+        13.690956766922834
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        18.482142857142858,
+        -4.327639216843765
+      ],
+      "distance_from_ray_center_to_first_body_contact": 19.235586383313656,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 19.716954022988507,
+      "Qsolo_transverse": -1.345906868732104,
+      "face_longitudinal_extent": [
+        15.125,
+        24.357142857142858
+      ],
+      "face_transverse_extent": [
+        -2.8990677882723337,
+        0.4580750688705224
+      ],
+      "head_center_reach_windows": [
+        [
+          13.125,
+          26.357142857142858
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        15.125,
+        24.357142857142858
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -1.0034435261707983,
+        -1.827639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        18.482142857142858,
+        -1.8276392168437645
+      ],
+      "distance_from_ray_center_to_first_body_contact": 19.235586383313656,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 19.716954022988507,
+      "Qsolo_transverse": 1.1540931312678961,
+      "face_longitudinal_extent": [
+        15.125,
+        24.357142857142858
+      ],
+      "face_transverse_extent": [
+        -0.3990677882723335,
+        2.9580750688705226
+      ],
+      "head_center_reach_windows": [
+        [
+          13.125,
+          26.357142857142858
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        15.125,
+        24.357142857142858
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -1.0034435261707988,
+        -6.827639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        18.482142857142858,
+        -6.827639216843765
+      ],
+      "distance_from_ray_center_to_first_body_contact": 19.235586383313656,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 19.716954022988507,
+      "Qsolo_transverse": -3.8459068687321043,
+      "face_longitudinal_extent": [
+        15.125,
+        24.357142857142858
+      ],
+      "face_transverse_extent": [
+        -5.399067788272334,
+        -2.0419249311294774
+      ],
+      "head_center_reach_windows": [
+        [
+          14.684782073986621,
+          25.63664649744195
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        16.68478207398662,
+        23.63664649744195
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        8.081329528826748,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.597809265459182,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.059711018694372,
+      "Qsolo_transverse": -1.115301500687237,
+      "face_longitudinal_extent": [
+        8.307923191585946,
+        15.429498630679035
+      ],
+      "face_transverse_extent": [
+        -4.30773186993586,
+        1.626914329308378
+      ],
+      "head_center_reach_windows": [
+        [
+          6.307923191585946,
+          17.35701705262683
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.307923191585946,
+        15.357017052626828
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.7712104791371672,
+        -2.5598722638773928
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        4.545795622894007,
+        4.757133838153779
+      ],
+      "distance_from_ray_center_to_first_body_contact": 10.097809265459178,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.559711018694369,
+      "Qsolo_transverse": 1.3846984993127656,
+      "face_longitudinal_extent": [
+        5.8079231915859415,
+        12.92949863067903
+      ],
+      "face_transverse_extent": [
+        -1.8077318699358589,
+        4.126914329308379
+      ],
+      "head_center_reach_windows": [
+        [
+          4.371380356240131,
+          14.92949863067903
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.371380356240131,
+        12.92949863067903
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        0.7643234267955701,
+        -6.095406169810131
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        11.083263093033773,
+        4.22353349642807
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.343184425303763,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.805086178538955,
+      "Qsolo_transverse": -3.6153015006872353,
+      "face_longitudinal_extent": [
+        10.053298351430527,
+        17.174873790523616
+      ],
+      "face_transverse_extent": [
+        -6.807731869935858,
+        -0.873085670691621
+      ],
+      "head_center_reach_windows": [
+        [
+          8.053298351430527,
+          17.602392212471408
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.053298351430527,
+        15.602392212471406
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -1.0034435261707968,
+        4.830357142857144
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.907996359700906,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.812089490968802,
+      "Qsolo_transverse": -0.23136763967484997,
+      "face_longitudinal_extent": [
+        6.258928571428573,
+        9.616071428571429
+      ],
+      "face_transverse_extent": [
+        -4.871556473829202,
+        4.360586383313655
+      ],
+      "head_center_reach_windows": [
+        [
+          4.258928571428573,
+          11.616071428571429
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.258928571428573,
+        9.616071428571429
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -3.5034435261707983,
+        -4.327639216843761
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -3.5034435261707966,
+        4.830357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.907996359700904,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.812089490968802,
+      "Qsolo_transverse": 2.26863236032515,
+      "face_longitudinal_extent": [
+        6.258928571428571,
+        9.616071428571427
+      ],
+      "face_transverse_extent": [
+        -2.371556473829202,
+        6.860586383313655
+      ],
+      "head_center_reach_windows": [
+        [
+          4.258928571428571,
+          11.616071428571427
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.258928571428571,
+        9.616071428571427
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.4965564738292014,
+        -4.327639216843763
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        1.4965564738292032,
+        4.830357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.907996359700906,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.812089490968803,
+      "Qsolo_transverse": -2.73136763967485,
+      "face_longitudinal_extent": [
+        6.258928571428572,
+        9.616071428571427
+      ],
+      "face_transverse_extent": [
+        -7.371556473829202,
+        1.8605863833136553
+      ],
+      "head_center_reach_windows": [
+        [
+          4.258928571428572,
+          11.572289452971269
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.258928571428572,
+        9.572289452971269
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -10.088216581168338,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.597809265459178,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.732507764771942,
+      "Qsolo_transverse": 0.788098246764811,
+      "face_longitudinal_extent": [
+        8.54007739552332,
+        14.474723594767557
+      ],
+      "face_transverse_extent": [
+        -2.5816893652198494,
+        4.539886073873238
+      ],
+      "head_center_reach_windows": [
+        [
+          6.540077395523319,
+          16.474723594767557
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.54007739552332,
+        14.474723594767557
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.771210479137168,
+        -6.095406169810131
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -12.980711604118643,
+        4.114094955171348
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.188414956012176,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.32311345532494,
+      "Qsolo_transverse": 3.2880982467648128,
+      "face_longitudinal_extent": [
+        10.130683086076317,
+        16.065329285320555
+      ],
+      "face_transverse_extent": [
+        -0.08168936521984893,
+        7.039886073873239
+      ],
+      "head_center_reach_windows": [
+        [
+          8.130683086076317,
+          17.065712728815228
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.130683086076317,
+        15.065712728815228
+      ]
+    },
+    {
+      "material": "stone01",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        0.7643234267955707,
+        -2.5598722638773936
+      ],
+      "base_area_centroid": [
+        -1.0034435261707986,
+        -4.327639216843762
+      ],
+      "Qsolo": [
+        -1.2348111658456482,
+        -2.981732348111658
+      ],
+      "actor_origin": [
+        -6.5526826752356,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 10.097809265459178,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.232507764771944,
+      "Qsolo_transverse": -1.7119017532351886,
+      "face_longitudinal_extent": [
+        6.040077395523319,
+        11.974723594767557
+      ],
+      "face_transverse_extent": [
+        -5.08168936521985,
+        2.0398860738732383
+      ],
+      "head_center_reach_windows": [
+        [
+          4.733973850596602,
+          13.974723594767557
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.733973850596602,
+        11.974723594767557
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -4.209097035040432
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.36093890386343,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.606959706959703,
+      "Qsolo_transverse": 1.2612032621466587,
+      "face_longitudinal_extent": [
+        14.285714285714285,
+        23.51785714285714
+      ],
+      "face_transverse_extent": [
+        -0.5766172506738529,
+        2.780525606469003
+      ],
+      "head_center_reach_windows": [
+        [
+          12.285714285714285,
+          25.51785714285714
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.285714285714285,
+        23.51785714285714
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -0.7104896675651392,
+        -6.709097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -6.709097035040432
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.36093890386343,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.606959706959703,
+      "Qsolo_transverse": 3.7612032621466587,
+      "face_longitudinal_extent": [
+        14.285714285714285,
+        23.51785714285714
+      ],
+      "face_transverse_extent": [
+        1.923382749326147,
+        5.280525606469003
+      ],
+      "head_center_reach_windows": [
+        [
+          12.285714285714285,
+          24.076617250673852
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.285714285714285,
+        22.076617250673852
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -0.7104896675651392,
+        -1.7090970350404318
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -19.317969451931717,
+        -1.7090970350404318
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.35747978436658,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.60350058746285,
+      "Qsolo_transverse": -1.2387967378533413,
+      "face_longitudinal_extent": [
+        14.282255166217432,
+        23.514398023360286
+      ],
+      "face_transverse_extent": [
+        -3.076617250673853,
+        0.28052560646900293
+      ],
+      "head_center_reach_windows": [
+        [
+          12.282255166217432,
+          25.514398023360286
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.282255166217432,
+        23.514398023360286
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -9.231740756392774,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.800868858206544,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.939860520210743,
+      "Qsolo_transverse": 0.8946190962327973,
+      "face_longitudinal_extent": [
+        9.178207852382087,
+        16.893247911399595
+      ],
+      "face_transverse_extent": [
+        -2.0970512698477597,
+        4.431059549320902
+      ],
+      "head_center_reach_windows": [
+        [
+          7.32468603806532,
+          18.893247911399595
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.32468603806532,
+        16.893247911399595
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.0572772854012298,
+        -5.976863988006801
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -5.696206850460035,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.300868858206542,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 10.43986052021074,
+      "Qsolo_transverse": 3.394619096232799,
+      "face_longitudinal_extent": [
+        6.6782078523820845,
+        14.393247911399595
+      ],
+      "face_transverse_extent": [
+        0.4029487301522412,
+        6.931059549320904
+      ],
+      "head_center_reach_windows": [
+        [
+          6.32468603806532,
+          16.393247911399595
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.32468603806532,
+        14.393247911399595
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.478256620531508,
+        -2.441330082074063
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -12.741346316782622,
+        -12.704419778325175
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.264200640289891,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 15.40319230229409,
+      "Qsolo_transverse": -1.6053809037672027,
+      "face_longitudinal_extent": [
+        11.641539634465435,
+        19.356579693482946
+      ],
+      "face_transverse_extent": [
+        -4.597051269847761,
+        1.9310595493209028
+      ],
+      "head_center_reach_windows": [
+        [
+          9.641539634465435,
+          20.82422927020036
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.641539634465435,
+        18.82422927020036
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -0.7104896675651398,
+        -12.80357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.344474393530998,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.855677655677658,
+      "Qsolo_transverse": 0.003979196903725661,
+      "face_longitudinal_extent": [
+        8.017857142857146,
+        11.375000000000002
+      ],
+      "face_transverse_extent": [
+        -4.90691823899371,
+        4.3252246181491465
+      ],
+      "head_center_reach_windows": [
+        [
+          6.017857142857146,
+          13.375000000000002
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.017857142857146,
+        11.375000000000002
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.789510332434861,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        1.7895103324348605,
+        -12.80357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.344474393530998,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.855677655677658,
+      "Qsolo_transverse": 2.503979196903726,
+      "face_longitudinal_extent": [
+        8.017857142857146,
+        11.375000000000002
+      ],
+      "face_transverse_extent": [
+        -2.4069182389937103,
+        6.825224618149147
+      ],
+      "head_center_reach_windows": [
+        [
+          6.111473495058403,
+          13.375000000000002
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.111473495058403,
+        11.375000000000002
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -3.210489667565139,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -3.2104896675651395,
+        -12.80357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.344474393530998,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.855677655677658,
+      "Qsolo_transverse": -2.496020803096274,
+      "face_longitudinal_extent": [
+        8.017857142857146,
+        11.375000000000002
+      ],
+      "face_transverse_extent": [
+        -7.40691823899371,
+        1.8252246181491467
+      ],
+      "head_center_reach_windows": [
+        [
+          6.017857142857146,
+          13.375000000000002
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.017857142857146,
+        11.375000000000002
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        7.629749822798066,
+        -12.549336525403639
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.544879800711316,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.689498896944116,
+      "Qsolo_transverse": -0.8889916620041971,
+      "face_longitudinal_extent": [
+        9.697828530863557,
+        16.22593935003222
+      ],
+      "face_transverse_extent": [
+        -4.842379053193052,
+        2.872661005824458
+      ],
+      "head_center_reach_windows": [
+        [
+          7.697828530863557,
+          18.22593935003222
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.697828530863557,
+        16.22593935003222
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.0572772854012298,
+        -2.441330082074063
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        10.84387155546419,
+        -12.227924352137027
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.59033434616586,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 14.73495344239866,
+      "Qsolo_transverse": 1.6110083379958011,
+      "face_longitudinal_extent": [
+        11.743283076318104,
+        18.271393895486764
+      ],
+      "face_transverse_extent": [
+        -2.342379053193052,
+        5.372661005824457
+      ],
+      "head_center_reach_windows": [
+        [
+          9.743283076318104,
+          19.559954835901397
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.743283076318104,
+        17.559954835901397
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.478256620531508,
+        -5.976863988006801
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        4.275227515329756,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.300868858206542,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 10.44548795443934,
+      "Qsolo_transverse": -3.388991662004196,
+      "face_longitudinal_extent": [
+        7.453817588358784,
+        13.981928407527445
+      ],
+      "face_transverse_extent": [
+        -7.342379053193051,
+        0.37266100582445905
+      ],
+      "head_center_reach_windows": [
+        [
+          6.766164637355688,
+          15.981928407527445
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.766164637355688,
+        13.981928407527445
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        18.482142857142858,
+        -4.209097035040434
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.942632524707996,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 19.196611721611724,
+      "Qsolo_transverse": -1.261203262146659,
+      "face_longitudinal_extent": [
+        14.285714285714286,
+        23.517857142857142
+      ],
+      "face_transverse_extent": [
+        -2.780525606469004,
+        0.5766172506738527
+      ],
+      "head_center_reach_windows": [
+        [
+          12.285714285714286,
+          25.517857142857142
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.285714285714286,
+        23.517857142857142
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -0.7104896675651389,
+        -1.7090970350404318
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        18.482142857142858,
+        -1.7090970350404342
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.942632524707996,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 19.196611721611724,
+      "Qsolo_transverse": 1.2387967378533413,
+      "face_longitudinal_extent": [
+        14.285714285714286,
+        23.517857142857142
+      ],
+      "face_transverse_extent": [
+        -0.28052560646900343,
+        3.076617250673853
+      ],
+      "head_center_reach_windows": [
+        [
+          12.285714285714286,
+          25.517857142857142
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.285714285714286,
+        23.517857142857142
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -0.7104896675651395,
+        -6.709097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        18.482142857142858,
+        -6.709097035040434
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.942632524707996,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 19.196611721611724,
+      "Qsolo_transverse": -3.761203262146659,
+      "face_longitudinal_extent": [
+        14.285714285714286,
+        23.517857142857142
+      ],
+      "face_transverse_extent": [
+        -5.280525606469004,
+        -1.9233827493261473
+      ],
+      "head_center_reach_windows": [
+        [
+          13.726954177897577,
+          25.517857142857142
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        15.726954177897577,
+        23.517857142857142
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        8.507215663336687,
+        5.008608295861392
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.78580389292014,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.146812230915943,
+      "Qsolo_transverse": -0.8946190962327982,
+      "face_longitudinal_extent": [
+        8.193424839727088,
+        15.9084648987446
+      ],
+      "face_transverse_extent": [
+        -4.431059549320903,
+        2.097051269847758
+      ],
+      "head_center_reach_windows": [
+        [
+          6.193424839727088,
+          17.76198671306137
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.193424839727088,
+        15.761986713061367
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.478256620531508,
+        -2.4413300820740624
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        5.139850156839193,
+        5.1767766952966365
+      ],
+      "distance_from_ray_center_to_first_body_contact": 10.523629924164036,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.88463826215984,
+      "Qsolo_transverse": 1.6053809037672018,
+      "face_longitudinal_extent": [
+        5.9312508709709855,
+        13.646290929988496
+      ],
+      "face_transverse_extent": [
+        -1.9310595493209037,
+        4.597051269847759
+      ],
+      "head_center_reach_windows": [
+        [
+          4.463601294253572,
+          15.646290929988496
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.463601294253572,
+        13.646290929988496
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.0572772854012293,
+        -5.9768639880068015
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        11.537673296993319,
+        4.503532023585285
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.571518178634424,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.932526516630228,
+      "Qsolo_transverse": -3.3946190962327982,
+      "face_longitudinal_extent": [
+        9.979139125441371,
+        17.694179184458882
+      ],
+      "face_transverse_extent": [
+        -6.931059549320904,
+        -0.402948730152243
+      ],
+      "head_center_reach_windows": [
+        [
+          7.979139125441371,
+          18.04770099877565
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.979139125441371,
+        16.04770099877565
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -0.7104896675651374,
+        5.250000000000001
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.209097035040433,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 8.197893772893774,
+      "Qsolo_transverse": -0.003979196903725883,
+      "face_longitudinal_extent": [
+        6.678571428571429,
+        10.035714285714285
+      ],
+      "face_transverse_extent": [
+        -4.3252246181491465,
+        4.90691823899371
+      ],
+      "head_center_reach_windows": [
+        [
+          4.678571428571429,
+          12.035714285714285
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.678571428571429,
+        10.035714285714285
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -3.210489667565139,
+        -4.209097035040431
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -3.2104896675651373,
+        5.25
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.20909703504043,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 8.197893772893773,
+      "Qsolo_transverse": 2.496020803096274,
+      "face_longitudinal_extent": [
+        6.678571428571428,
+        10.035714285714285
+      ],
+      "face_transverse_extent": [
+        -1.825224618149147,
+        7.40691823899371
+      ],
+      "head_center_reach_windows": [
+        [
+          4.678571428571429,
+          12.035714285714285
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.678571428571429,
+        10.035714285714285
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.789510332434861,
+        -4.209097035040433
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        1.7895103324348627,
+        5.25
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.209097035040433,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 8.197893772893773,
+      "Qsolo_transverse": -2.503979196903726,
+      "face_longitudinal_extent": [
+        6.678571428571429,
+        10.035714285714285
+      ],
+      "face_transverse_extent": [
+        -6.8252246181491465,
+        2.40691823899371
+      ],
+      "head_center_reach_windows": [
+        [
+          4.678571428571429,
+          11.942097933513027
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.678571428571429,
+        9.942097933513027
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -10.096363397902204,
+        5.176776695296637
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.023629924164034,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.379010827931236,
+      "Qsolo_transverse": 0.8889916620041962,
+      "face_longitudinal_extent": [
+        8.842570374843131,
+        15.370681194011791
+      ],
+      "face_transverse_extent": [
+        -2.8726610058244586,
+        4.842379053193051
+      ],
+      "head_center_reach_windows": [
+        [
+          6.842570374843131,
+          17.37068119401179
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.842570374843131,
+        15.370681194011791
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.4782566205315084,
+        -5.9768639880068
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -12.83859753813012,
+        4.383476929591817
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.401734636476876,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.757115540244078,
+      "Qsolo_transverse": 3.388991662004197,
+      "face_longitudinal_extent": [
+        10.220675087155975,
+        16.748785906324635
+      ],
+      "face_transverse_extent": [
+        -0.37266100582445905,
+        7.342379053193053
+      ],
+      "head_center_reach_windows": [
+        [
+          8.220675087155975,
+          17.43643885732773
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.220675087155975,
+        15.436438857327731
+      ]
+    },
+    {
+      "material": "copper03b",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.0572772854012302,
+        -2.4413300820740633
+      ],
+      "base_area_centroid": [
+        -0.7104896675651392,
+        -4.209097035040432
+      ],
+      "Qsolo": [
+        -0.7144688644688648,
+        -2.947893772893773
+      ],
+      "actor_origin": [
+        -6.560829491969466,
+        5.1767766952966365
+      ],
+      "distance_from_ray_center_to_first_body_contact": 10.523629924164034,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.879010827931236,
+      "Qsolo_transverse": -1.6110083379958038,
+      "face_longitudinal_extent": [
+        6.342570374843131,
+        12.870681194011791
+      ],
+      "face_transverse_extent": [
+        -5.372661005824459,
+        2.342379053193052
+      ],
+      "head_center_reach_windows": [
+        [
+          5.054009434428498,
+          14.870681194011791
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        7.054009434428498,
+        12.870681194011791
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -3.929042547215209
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.328119759901465,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 23.098214285714285,
+      "Qsolo_transverse": 1.6113972687648457,
+      "face_longitudinal_extent": [
+        20.999999999999996,
+        25.19642857142857
+      ],
+      "face_transverse_extent": [
+        -0.017386024213362106,
+        3.3397568329294938
+      ],
+      "head_center_reach_windows": [
+        [
+          19.339756832929492,
+          27.19642857142857
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        21.339756832929492,
+        25.19642857142857
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -0.7433088115271044,
+        -6.429042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -6.429042547215209
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.328119759901465,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 23.098214285714285,
+      "Qsolo_transverse": 4.111397268764845,
+      "face_longitudinal_extent": [
+        20.999999999999996,
+        25.19642857142857
+      ],
+      "face_transverse_extent": [
+        2.482613975786638,
+        5.839756832929494
+      ],
+      "head_center_reach_windows": [
+        [
+          21.32237080871613,
+          27.19642857142857
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        23.32237080871613,
+        25.19642857142857
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -0.7433088115271044,
+        -1.429042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -19.32142857142857,
+        -1.429042547215209
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.328119759901465,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 23.098214285714285,
+      "Qsolo_transverse": -0.8886027312351543,
+      "face_longitudinal_extent": [
+        20.999999999999996,
+        25.19642857142857
+      ],
+      "face_transverse_extent": [
+        -2.517386024213362,
+        0.8397568329294938
+      ],
+      "head_center_reach_windows": [
+        [
+          18.999999999999996,
+          27.19642857142857
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        20.999999999999996,
+        25.19642857142857
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -8.705328673894249,
+        -11.891062409582354
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.009996473243577,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 15.59561589997912,
+      "Qsolo_transverse": -2.056759554877331,
+      "face_longitudinal_extent": [
+        14.740624498393085,
+        16.224286048204146
+      ],
+      "face_transverse_extent": [
+        -4.543778661255531,
+        0.6490367630831759
+      ],
+      "head_center_reach_windows": [
+        [
+          12.740624498393085,
+          18.224286048204146
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.740624498393085,
+        16.224286048204146
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.0244581414392644,
+        -5.696809500181578
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -5.169794767961511,
+        -11.891062409582354
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.509996473243577,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.09561589997912,
+      "Qsolo_transverse": 0.4432404451226688,
+      "face_longitudinal_extent": [
+        12.240624498393085,
+        13.724286048204146
+      ],
+      "face_transverse_extent": [
+        -2.043778661255531,
+        3.149036763083176
+      ],
+      "head_center_reach_windows": [
+        [
+          10.240624498393085,
+          15.724286048204146
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        12.240624498393085,
+        13.724286048204146
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.5110757644934734,
+        -2.16127559424884
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -12.240862579826985,
+        -11.891062409582352
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.509996473243575,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 18.095615899979116,
+      "Qsolo_transverse": -4.556759554877333,
+      "face_longitudinal_extent": [
+        17.240624498393085,
+        18.724286048204146
+      ],
+      "face_transverse_extent": [
+        -7.043778661255533,
+        -1.8509632369168232
+      ],
+      "head_center_reach_windows": [
+        [
+          15.648898403931256,
+          20.61274445262818
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        17.648898403931256,
+        18.61274445262818
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -0.7433088115271048,
+        -11.964285714285715
+      ],
+      "distance_from_ray_center_to_first_body_contact": 7.785243167070506,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.646640435835351,
+      "Qsolo_transverse": -4.520094525812818,
+      "face_longitudinal_extent": [
+        8.017857142857144,
+        11.375
+      ],
+      "face_transverse_extent": [
+        -6.618308811527104,
+        -2.4218802400985324
+      ],
+      "head_center_reach_windows": [
+        [
+          8.638403337339923,
+          13.375
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.638403337339923,
+        11.375
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.7566911884728955,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        1.756691188472895,
+        -11.964285714285715
+      ],
+      "distance_from_ray_center_to_first_body_contact": 7.785243167070506,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.646640435835351,
+      "Qsolo_transverse": -2.0200945258128185,
+      "face_longitudinal_extent": [
+        8.017857142857144,
+        11.375
+      ],
+      "face_transverse_extent": [
+        -4.118308811527104,
+        0.07811975990146716
+      ],
+      "head_center_reach_windows": [
+        [
+          6.1573686914778385,
+          13.375
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.157368691477838,
+        11.375
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -3.2433088115271045,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -3.243308811527105,
+        -11.964285714285715
+      ],
+      "distance_from_ray_center_to_first_body_contact": 7.785243167070506,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.646640435835351,
+      "Qsolo_transverse": -7.0200945258128185,
+      "face_longitudinal_extent": [
+        8.017857142857144,
+        11.375
+      ],
+      "face_transverse_extent": [
+        -9.118308811527104,
+        -4.921880240098533
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "iron02",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        7.218711050840038,
+        -11.891062409582354
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.009996473243577,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 9.203236918366246,
+      "Qsolo_transverse": -4.335619426735541,
+      "face_longitudinal_extent": [
+        6.716217811988047,
+        11.909033236326753
+      ],
+      "face_transverse_extent": [
+        -4.964289574960567,
+        -3.4806280251495063
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "iron02",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.0244581414392644,
+        -2.16127559424884
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        10.754244956772775,
+        -11.891062409582352
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.509996473243575,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.703236918366244,
+      "Qsolo_transverse": -1.8356194267355388,
+      "face_longitudinal_extent": [
+        9.216217811988045,
+        14.409033236326753
+      ],
+      "face_transverse_extent": [
+        -2.464289574960566,
+        -0.9806280251495059
+      ],
+      "head_center_reach_windows": [
+        [
+          7.216217811988045,
+          16.409033236326753
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.216217811988045,
+        14.409033236326753
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.5110757644934734,
+        -5.696809500181578
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        3.6831771449072996,
+        -11.891062409582354
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.509996473243577,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 6.703236918366246,
+      "Qsolo_transverse": -6.8356194267355415,
+      "face_longitudinal_extent": [
+        4.216217811988047,
+        9.409033236326753
+      ],
+      "face_transverse_extent": [
+        -7.464289574960567,
+        -5.980628025149507
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "iron02",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        17.642857142857142,
+        -3.9290425472152113
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.136165954384246,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.866071428571429,
+      "Qsolo_transverse": -1.6113972687648461,
+      "face_longitudinal_extent": [
+        11.767857142857142,
+        15.964285714285714
+      ],
+      "face_transverse_extent": [
+        -3.339756832929494,
+        0.01738602421336143
+      ],
+      "head_center_reach_windows": [
+        [
+          9.767857142857142,
+          17.62452888135622
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.767857142857142,
+        15.62452888135622
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -0.743308811527104,
+        -1.429042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        17.642857142857142,
+        -1.4290425472152113
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.136165954384246,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.866071428571429,
+      "Qsolo_transverse": 0.8886027312351538,
+      "face_longitudinal_extent": [
+        11.767857142857142,
+        15.964285714285714
+      ],
+      "face_transverse_extent": [
+        -0.8397568329294941,
+        2.517386024213361
+      ],
+      "head_center_reach_windows": [
+        [
+          9.767857142857142,
+          17.964285714285715
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.767857142857142,
+        15.964285714285714
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -0.7433088115271047,
+        -6.429042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        17.642857142857142,
+        -6.429042547215212
+      ],
+      "distance_from_ray_center_to_first_body_contact": 18.136165954384246,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.866071428571429,
+      "Qsolo_transverse": -4.111397268764847,
+      "face_longitudinal_extent": [
+        11.767857142857142,
+        15.964285714285714
+      ],
+      "face_transverse_extent": [
+        -5.839756832929495,
+        -2.4826139757866392
+      ],
+      "head_center_reach_windows": [
+        [
+          9.767857142857142,
+          15.64191490556958
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.767857142857142,
+        13.64191490556958
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        7.942867573841889,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.034108449353734,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.9484890226181975,
+      "Qsolo_transverse": 2.0567595548773308,
+      "face_longitudinal_extent": [
+        7.319818874393169,
+        8.80348042420423
+      ],
+      "face_transverse_extent": [
+        -0.6490367630831777,
+        4.54377866125553
+      ],
+      "head_center_reach_windows": [
+        [
+          5.319818874393169,
+          10.80348042420423
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        7.319818874393169,
+        8.80348042420423
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.511075764493473,
+        -2.1612755942488397
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        4.407333667909148,
+        4.757133838153779
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.534108449353731,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 5.448489022618192,
+      "Qsolo_transverse": 4.556759554877332,
+      "face_longitudinal_extent": [
+        4.819818874393166,
+        6.303480424204226
+      ],
+      "face_transverse_extent": [
+        1.8509632369168239,
+        7.043778661255532
+      ],
+      "head_center_reach_windows": [
+        [
+          2.9313604699691265,
+          7.895206518666053
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        4.9313604699691265,
+        5.895206518666053
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.0244581414392644,
+        -5.696809500181578
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        11.478401479774627,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.534108449353734,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 10.448489022618197,
+      "Qsolo_transverse": -0.4432404451226688,
+      "face_longitudinal_extent": [
+        9.819818874393171,
+        11.303480424204231
+      ],
+      "face_transverse_extent": [
+        -3.149036763083177,
+        2.0437786612555304
+      ],
+      "head_center_reach_windows": [
+        [
+          7.819818874393171,
+          13.303480424204231
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.819818874393171,
+        11.303480424204231
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -0.7433088115271028,
+        4.830357142857144
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.509399690072353,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.148002421307507,
+      "Qsolo_transverse": 4.520094525812818,
+      "face_longitudinal_extent": [
+        5.4196428571428585,
+        8.776785714285714
+      ],
+      "face_transverse_extent": [
+        2.4218802400985324,
+        6.618308811527105
+      ],
+      "head_center_reach_windows": [
+        [
+          3.4196428571428585,
+          8.156239519802936
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        5.4196428571428585,
+        6.156239519802936
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -3.2433088115271045,
+        -3.9290425472152086
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -3.2433088115271027,
+        4.830357142857142
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.509399690072351,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.148002421307505,
+      "Qsolo_transverse": 7.020094525812818,
+      "face_longitudinal_extent": [
+        5.419642857142857,
+        8.776785714285712
+      ],
+      "face_transverse_extent": [
+        4.921880240098532,
+        9.118308811527104
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "iron02",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.7566911884728955,
+        -3.9290425472152095
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        1.756691188472897,
+        4.830357142857144
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.509399690072353,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.148002421307508,
+      "Qsolo_transverse": 2.020094525812818,
+      "face_longitudinal_extent": [
+        5.419642857142859,
+        8.776785714285715
+      ],
+      "face_transverse_extent": [
+        -0.07811975990146747,
+        4.118308811527105
+      ],
+      "head_center_reach_windows": [
+        [
+          3.4196428571428594,
+          10.637274165665021
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        5.419642857142859,
+        8.637274165665021
+      ]
+    },
+    {
+      "material": "iron02",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -9.42948519689609,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.034108449353731,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 14.340868004231062,
+      "Qsolo_transverse": 4.33561942673554,
+      "face_longitudinal_extent": [
+        11.635071686270553,
+        16.82788711060926
+      ],
+      "face_transverse_extent": [
+        3.4806280251495068,
+        4.964289574960568
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "iron02",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.511075764493474,
+        -5.696809500181578
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -12.541557347937143,
+        4.333672083262096
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.935243092439599,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 16.24200264731693,
+      "Qsolo_transverse": 6.8356194267355415,
+      "face_longitudinal_extent": [
+        13.536206329356421,
+        18.72902175369513
+      ],
+      "face_transverse_extent": [
+        5.980628025149507,
+        7.464289574960569
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "iron02",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.0244581414392648,
+        -2.1612755942488406
+      ],
+      "base_area_centroid": [
+        -0.7433088115271044,
+        -3.929042547215209
+      ],
+      "Qsolo": [
+        3.776785714285714,
+        -2.3176452784503634
+      ],
+      "actor_origin": [
+        -5.8939512909633525,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.534108449353731,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.840868004231062,
+      "Qsolo_transverse": 1.8356194267355388,
+      "face_longitudinal_extent": [
+        9.135071686270553,
+        14.327887110609261
+      ],
+      "face_transverse_extent": [
+        0.9806280251495059,
+        2.464289574960566
+      ],
+      "head_center_reach_windows": [
+        [
+          7.135071686270553,
+          16.32788711060926
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.135071686270553,
+        14.327887110609261
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -17.642857142857142,
+        -4.187486410089149
+      ],
+      "distance_from_ray_center_to_first_body_contact": 17.22295607740813,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 17.967380952380953,
+      "Qsolo_transverse": 2.702962600565339,
+      "face_longitudinal_extent": [
+        15.125,
+        21.0
+      ],
+      "face_transverse_extent": [
+        1.4999864100891491,
+        3.598200695803434
+      ],
+      "head_center_reach_windows": [
+        [
+          13.125,
+          23.0
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        15.125,
+        21.0
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -0.16990106544901065,
+        -6.687486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -17.642857142857142,
+        -6.687486410089149
+      ],
+      "distance_from_ray_center_to_first_body_contact": 17.22295607740813,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 17.967380952380953,
+      "Qsolo_transverse": 5.202962600565339,
+      "face_longitudinal_extent": [
+        15.125,
+        21.0
+      ],
+      "face_transverse_extent": [
+        3.999986410089149,
+        6.098200695803434
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "crystal02",
+      "direction": "E",
+      "heading": [
+        1.0,
+        0.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -0.16990106544901065,
+        -1.6874864100891491
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -17.624990940059433,
+        -1.6874864100891491
+      ],
+      "distance_from_ray_center_to_first_body_contact": 17.205089874610422,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 17.949514749583244,
+      "Qsolo_transverse": 0.20296260056533932,
+      "face_longitudinal_extent": [
+        15.107133797202291,
+        20.98213379720229
+      ],
+      "face_transverse_extent": [
+        -1.0000135899108509,
+        1.0982006958034338
+      ],
+      "head_center_reach_windows": [
+        [
+          13.107133797202291,
+          22.98213379720229
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        15.107133797202291,
+        20.98213379720229
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -8.712762779227928,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.831430897104005,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 14.342325263137976,
+      "Qsolo_transverse": 1.5616720022727844,
+      "face_longitudinal_extent": [
+        12.372022724988888,
+        16.526275064459856
+      ],
+      "face_transverse_extent": [
+        -0.5431491830591719,
+        3.6111031564117946
+      ],
+      "head_center_reach_windows": [
+        [
+          10.372022724988888,
+          18.526275064459856
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        12.372022724988888,
+        16.526275064459856
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.5978658875173581,
+        -5.955253363055518
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -5.177228873295189,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.331430897104005,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.842325263137976,
+      "Qsolo_transverse": 4.061672002272784,
+      "face_longitudinal_extent": [
+        9.872022724988888,
+        14.026275064459854
+      ],
+      "face_transverse_extent": [
+        1.956850816940829,
+        6.1111031564117955
+      ],
+      "head_center_reach_windows": [
+        [
+          9.246432665390994,
+          16.026275064459853
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.246432665390994,
+        14.026275064459854
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "SE",
+      "heading": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -1.9376680184153796,
+        -2.4197194571227802
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -12.179088829284803,
+        -12.661140267992202
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.233556208701598,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 16.744450574735566,
+      "Qsolo_transverse": -0.9383279977272156,
+      "face_longitudinal_extent": [
+        14.774148036586482,
+        18.928400376057446
+      ],
+      "face_transverse_extent": [
+        -3.043149183059173,
+        1.1111031564117946
+      ],
+      "head_center_reach_windows": [
+        [
+          12.774148036586482,
+          20.928400376057446
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        14.774148036586482,
+        18.928400376057446
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -0.16990106544901118,
+        -12.80357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.36608501848228,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.319047619047621,
+      "Qsolo_transverse": -0.4944248749728202,
+      "face_longitudinal_extent": [
+        10.11607142857143,
+        12.214285714285715
+      ],
+      "face_transverse_extent": [
+        -3.5270439225918677,
+        2.3479560774081323
+      ],
+      "head_center_reach_windows": [
+        [
+          8.11607142857143,
+          14.214285714285715
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.11607142857143,
+        12.214285714285715
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        2.3300989345509895,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        2.330098934550989,
+        -12.80357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.36608501848228,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.319047619047621,
+      "Qsolo_transverse": 2.00557512502718,
+      "face_longitudinal_extent": [
+        10.11607142857143,
+        12.214285714285715
+      ],
+      "face_transverse_extent": [
+        -1.0270439225918675,
+        4.847956077408132
+      ],
+      "head_center_reach_windows": [
+        [
+          8.11607142857143,
+          14.214285714285715
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.11607142857143,
+        12.214285714285715
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "S",
+      "heading": [
+        6.123233995736766e-17,
+        1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -2.6699010654490105,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -2.669901065449011,
+        -12.80357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.36608501848228,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.319047619047621,
+      "Qsolo_transverse": -2.99442487497282,
+      "face_longitudinal_extent": [
+        10.11607142857143,
+        12.214285714285715
+      ],
+      "face_transverse_extent": [
+        -6.027043922591868,
+        -0.15204392259186747
+      ],
+      "head_center_reach_windows": [
+        [
+          8.200935891860551,
+          14.214285714285715
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.200935891860551,
+        12.214285714285715
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        8.182511637675415,
+        -12.539899113213576
+      ],
+      "distance_from_ray_center_to_first_body_contact": 11.562095323295887,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 13.373767325568672,
+      "Qsolo_transverse": -2.2608943660339698,
+      "face_longitudinal_extent": [
+        11.268946140236714,
+        15.423198479707683
+      ],
+      "face_transverse_extent": [
+        -4.444844167355848,
+        -0.2905918278848816
+      ],
+      "head_center_reach_windows": [
+        [
+          9.750560862688664,
+          17.423198479707683
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.750560862688664,
+        15.423198479707683
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        1.5978658875173581,
+        -2.4197194571227802
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        11.32520844294896,
+        -12.147062012554382
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.506539767740332,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 15.318211770013118,
+      "Qsolo_transverse": 0.23910563396603113,
+      "face_longitudinal_extent": [
+        13.21339058468116,
+        17.367642924152126
+      ],
+      "face_transverse_extent": [
+        -1.944844167355848,
+        2.2094081721151184
+      ],
+      "head_center_reach_windows": [
+        [
+          11.21339058468116,
+          19.367642924152126
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        13.21339058468116,
+        17.367642924152126
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "SW",
+      "heading": [
+        -0.7071067811865475,
+        0.7071067811865476
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -1.9376680184153796,
+        -5.955253363055518
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        4.837426742397167,
+        -12.730348123868065
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.331430897104005,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.143102899376789,
+      "Qsolo_transverse": -4.76089436603397,
+      "face_longitudinal_extent": [
+        9.038281714044833,
+        13.1925340535158
+      ],
+      "face_transverse_extent": [
+        -6.944844167355848,
+        -2.7905918278848816
+      ],
+      "head_center_reach_windows": [
+        [
+          9.712433372705787,
+          15.1925340535158
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        11.712433372705787,
+        13.1925340535158
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        16.80357142857143,
+        -4.187486410089151
+      ],
+      "distance_from_ray_center_to_first_body_contact": 16.72347249402044,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 16.47904761904762,
+      "Qsolo_transverse": -2.7029626005653387,
+      "face_longitudinal_extent": [
+        13.446428571428573,
+        19.321428571428573
+      ],
+      "face_transverse_extent": [
+        -3.598200695803434,
+        -1.499986410089149
+      ],
+      "head_center_reach_windows": [
+        [
+          11.446428571428573,
+          21.321428571428573
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        13.446428571428573,
+        19.321428571428573
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -0.16990106544901035,
+        -1.6874864100891491
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        16.80357142857143,
+        -1.6874864100891511
+      ],
+      "distance_from_ray_center_to_first_body_contact": 16.72347249402044,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 16.47904761904762,
+      "Qsolo_transverse": -0.2029626005653393,
+      "face_longitudinal_extent": [
+        13.446428571428573,
+        19.321428571428573
+      ],
+      "face_transverse_extent": [
+        -1.098200695803434,
+        1.0000135899108509
+      ],
+      "head_center_reach_windows": [
+        [
+          11.446428571428573,
+          21.321428571428573
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        13.446428571428573,
+        19.321428571428573
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "W",
+      "heading": [
+        -1.0,
+        1.2246467991473532e-16
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        -0.16990106544901096,
+        -6.687486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        16.80357142857143,
+        -6.687486410089151
+      ],
+      "distance_from_ray_center_to_first_body_contact": 16.72347249402044,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 16.47904761904762,
+      "Qsolo_transverse": -5.202962600565339,
+      "face_longitudinal_extent": [
+        13.446428571428573,
+        19.321428571428573
+      ],
+      "face_transverse_extent": [
+        -6.098200695803434,
+        -3.999986410089149
+      ],
+      "head_center_reach_windows": [],
+      "transversely_aligned": false,
+      "face_longitudinal_extent_inside_transverse_band": null
+    },
+    {
+      "material": "crystal02",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        8.774719182793921,
+        4.7571338381537815
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.399603265342153,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 10.388708899308186,
+      "Qsolo_transverse": -1.5616720022727844,
+      "face_longitudinal_extent": [
+        8.204759097986305,
+        12.359011437457273
+      ],
+      "face_transverse_extent": [
+        -3.6111031564117946,
+        0.5431491830591719
+      ],
+      "head_center_reach_windows": [
+        [
+          6.2047590979863045,
+          14.359011437457273
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        8.204759097986305,
+        12.359011437457273
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -1.9376680184153794,
+        -2.41971945712278
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        5.239185276861182,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.89960326534215,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 7.888708899308183,
+      "Qsolo_transverse": 0.9383279977272165,
+      "face_longitudinal_extent": [
+        5.704759097986303,
+        9.85901143745727
+      ],
+      "face_transverse_extent": [
+        -1.1111031564117937,
+        3.043149183059173
+      ],
+      "head_center_reach_windows": [
+        [
+          3.7047590979863028,
+          11.85901143745727
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        5.704759097986303,
+        9.85901143745727
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "NW",
+      "heading": [
+        -0.7071067811865477,
+        -0.7071067811865475
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.597865887517358,
+        -5.955253363055519
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        12.310253088726661,
+        4.757133838153781
+      ],
+      "distance_from_ray_center_to_first_body_contact": 14.899603265342154,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.888708899308188,
+      "Qsolo_transverse": -4.061672002272787,
+      "face_longitudinal_extent": [
+        10.704759097986306,
+        14.859011437457275
+      ],
+      "face_transverse_extent": [
+        -6.111103156411796,
+        -1.956850816940829
+      ],
+      "head_center_reach_windows": [
+        [
+          8.704759097986306,
+          15.484601497055168
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.704759097986306,
+        13.484601497055168
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -0.169901065449009,
+        4.830357142857143
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.767843552946292,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 6.314880952380953,
+      "Qsolo_transverse": 0.4944248749728199,
+      "face_longitudinal_extent": [
+        5.419642857142858,
+        7.517857142857143
+      ],
+      "face_transverse_extent": [
+        -2.3479560774081323,
+        3.5270439225918677
+      ],
+      "head_center_reach_windows": [
+        [
+          3.4196428571428577,
+          9.517857142857142
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        5.419642857142858,
+        7.517857142857143
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -2.6699010654490105,
+        -4.187486410089148
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -2.6699010654490087,
+        4.830357142857144
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.767843552946292,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 6.314880952380953,
+      "Qsolo_transverse": 2.99442487497282,
+      "face_longitudinal_extent": [
+        5.4196428571428585,
+        7.517857142857143
+      ],
+      "face_transverse_extent": [
+        0.15204392259186708,
+        6.027043922591867
+      ],
+      "head_center_reach_windows": [
+        [
+          3.4196428571428594,
+          9.432992679568024
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        5.419642857142859,
+        7.432992679568023
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "N",
+      "heading": [
+        -1.8369701987210297e-16,
+        -1.0
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        2.3300989345509895,
+        -4.18748641008915
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        2.3300989345509913,
+        4.830357142857142
+      ],
+      "distance_from_ray_center_to_first_body_contact": 8.767843552946292,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 6.314880952380952,
+      "Qsolo_transverse": -2.00557512502718,
+      "face_longitudinal_extent": [
+        5.419642857142858,
+        7.517857142857142
+      ],
+      "face_transverse_extent": [
+        -4.847956077408133,
+        1.027043922591867
+      ],
+      "head_center_reach_windows": [
+        [
+          3.4196428571428577,
+          9.517857142857142
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        5.419642857142858,
+        7.517857142857142
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 0.0,
+      "ray_center": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -9.114521313691936,
+        4.75713383815378
+      ],
+      "distance_from_ray_center_to_first_body_contact": 12.399603265342147,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 11.087931263069361,
+      "Qsolo_transverse": 2.260894366033969,
+      "face_longitudinal_extent": [
+        9.038500108930354,
+        13.192752448401318
+      ],
+      "face_transverse_extent": [
+        0.2905918278848816,
+        4.44484416735585
+      ],
+      "head_center_reach_windows": [
+        [
+          7.038500108930354,
+          14.711137725949369
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        9.038500108930354,
+        12.711137725949369
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": -2.5,
+      "ray_center": [
+        -1.93766801841538,
+        -5.955253363055517
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -11.932172381322028,
+        4.039250999851136
+      ],
+      "distance_from_ray_center_to_first_body_contact": 13.884363619219656,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 12.57269161694687,
+      "Qsolo_transverse": 4.760894366033967,
+      "face_longitudinal_extent": [
+        10.52326046280786,
+        14.677512802278825
+      ],
+      "face_transverse_extent": [
+        2.7905918278848802,
+        6.944844167355848
+      ],
+      "head_center_reach_windows": [
+        [
+          8.52326046280786,
+          14.003361143617873
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        10.52326046280786,
+        12.003361143617873
+      ]
+    },
+    {
+      "material": "crystal02",
+      "direction": "NE",
+      "heading": [
+        0.7071067811865474,
+        -0.7071067811865477
+      ],
+      "lateral_ray_offset": 2.5,
+      "ray_center": [
+        1.5978658875173586,
+        -2.4197194571227807
+      ],
+      "base_area_centroid": [
+        -0.16990106544901065,
+        -4.187486410089149
+      ],
+      "Qsolo": [
+        0.3245238095238097,
+        -1.4845238095238098
+      ],
+      "actor_origin": [
+        -5.578987407759198,
+        4.757133838153779
+      ],
+      "distance_from_ray_center_to_first_body_contact": 9.899603265342147,
+      "stop_gap_along_ray": 0.25,
+      "Qsolo_longitudinal": 8.587931263069361,
+      "Qsolo_transverse": -0.23910563396603113,
+      "face_longitudinal_extent": [
+        6.538500108930352,
+        10.692752448401318
+      ],
+      "face_transverse_extent": [
+        -2.209408172115119,
+        1.9448441673558485
+      ],
+      "head_center_reach_windows": [
+        [
+          4.538500108930352,
+          12.692752448401318
+        ]
+      ],
+      "transversely_aligned": true,
+      "face_longitudinal_extent_inside_transverse_band": [
+        6.538500108930352,
+        10.692752448401318
+      ]
+    }
+  ]
+}

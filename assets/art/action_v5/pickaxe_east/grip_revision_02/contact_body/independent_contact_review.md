@@ -1,0 +1,9 @@
+# Picareta E — revisão independente do contato gratuito
+
+21/10/2026. **Favorável à anatomia desta única composição em M=(25,-12).** Examinei `evidence/grip_revision_02_contact/contact_clean_1x.png` e `contact_guided_1x.png` em 1× e seu painel ampliado, além dos PNGs body/foreground. As duas mãos são distinguíveis sobre o cabo e ligam-se a mangas próprias. O braço próximo desce e dobra para voltar à primeira pegada; o distante chega à segunda sem aparência de membro alongado ou terceiro braço. No cruzamento junto ao peito, o contorno próximo permanece na frente e mantém a leitura dos dois caminhos.
+
+Mandíbula/rosto ficam separados dos punhos; não reaparece o agrupamento junto à face da sonda rejeitada. A faixa clara dos cuffs e as pequenas sombras separam pele, tecido e madeira. A cauda não atravessa a cabeça, e o cabo continua rígido entre as pegadas; a ponta coincide visualmente com o contato guiado. A pose é compacta e plausível como apoio no instante de contato. Sozinha ainda não demonstra peso, descida ou continuidade de um golpe de mineração.
+
+Conferi as 26 fontes atuais contra suas cópias da captura: nenhuma divergência. Body SHA256 `9288728b1e1956a10e102a0e16a46a30c876208de9e8602714de0967fc528474`, foreground `e6efe90f94f8c36828870c11aca514e32cfbc011c27635e418e25c87d9445c69`, captura limpa `8efa5b212a1f0d809e9bcb93d90d49b187c2d22604de60a7c7107a5421199735`. Os 187 pixels locais e a correspondência de sockets sustentam procedência, não substituem essa leitura anatômica.
+
+Aceite restrito ao contato E máximo já mostrado e à sua separação de camadas. Não aprova recolhimento/varredura de BL-007.04, ciclo, novas vistas, input, demais tiers, kit mineral novo ou publicação. A pedra desta composição é a referência aprovada antiga; não é o piloto de aproximação03b. Não autoriza outro job. Nenhuma arte, runtime ou teste normal alterado; nenhuma GPU executada nesta revisão.

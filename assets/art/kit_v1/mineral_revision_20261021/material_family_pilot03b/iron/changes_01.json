@@ -1,0 +1,212 @@
+[
+  {
+    "operation": "set_node",
+    "view": "south",
+    "node": "magnetite",
+    "frames": [
+      1
+    ],
+    "values": {
+      "draw": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              15,
+              17
+            ],
+            [
+              18,
+              15
+            ],
+            [
+              20,
+              15
+            ],
+            [
+              22,
+              16
+            ],
+            [
+              21,
+              17
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "color": "iron_mid"
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              16,
+              18
+            ],
+            [
+              18,
+              18
+            ],
+            [
+              21,
+              16
+            ],
+            [
+              22,
+              16
+            ],
+            [
+              20,
+              18
+            ],
+            [
+              18,
+              19
+            ]
+          ],
+          "color": "iron_dark"
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              21,
+              28
+            ],
+            [
+              23,
+              26
+            ],
+            [
+              26,
+              24
+            ],
+            [
+              27,
+              25
+            ],
+            [
+              26,
+              27
+            ],
+            [
+              23,
+              29
+            ],
+            [
+              21,
+              29
+            ]
+          ],
+          "color": "iron_mid"
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              22,
+              28
+            ],
+            [
+              25,
+              27
+            ],
+            [
+              27,
+              25
+            ],
+            [
+              26,
+              27
+            ],
+            [
+              23,
+              29
+            ],
+            [
+              21,
+              29
+            ]
+          ],
+          "color": "iron_dark"
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              27,
+              14
+            ],
+            [
+              28,
+              13
+            ],
+            [
+              29,
+              14
+            ],
+            [
+              28,
+              16
+            ],
+            [
+              27,
+              16
+            ]
+          ],
+          "color": "iron_mid"
+        }
+      ]
+    },
+    "reason": "Root rejected source03 two ring/cavity patches reading like a face. Replace only ore node with unequal elongated oblique filled magnetite facets; remove closed light rims and recessed dark centers. Original body/top/front/support/fracture layers stay identical."
+  },
+  {
+    "operation": "set_node",
+    "view": "south",
+    "node": "glints",
+    "frames": [
+      1
+    ],
+    "values": {
+      "draw": [
+        {
+          "op": "pixels",
+          "pixels": [
+            [
+              18,
+              15,
+              "iron_lit"
+            ],
+            [
+              17,
+              16,
+              "iron_lit"
+            ],
+            [
+              24,
+              26,
+              "iron_lit"
+            ],
+            [
+              28,
+              13,
+              "iron_lit"
+            ],
+            [
+              28,
+              12,
+              "host_lit"
+            ]
+          ]
+        }
+      ]
+    },
+    "reason": "Break closed rim/washer appearance: tiny restricted glints at one upper-left corner, no long bright outline. Preserve the existing host-light pixel28,12 and ridge inclusion; no alpha/plane/support modification."
+  }
+]

@@ -1,0 +1,328 @@
+{
+  "scope": "Independent E1 controller review only, not other releases/views or production",
+  "headless_checks": 341,
+  "gpu_checks": 552,
+  "frames": 211,
+  "edge_pngs": 42,
+  "events": 96,
+  "updates": 535,
+  "sources": [
+    {
+      "path": "assets/art/motion_v3/catalog.json",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/00.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/01.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/02.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/03.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/04.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/05.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/06.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/dash/right/07.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v3/hero/idle/right/00.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v4/catalog.json",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v5/catalog.json",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose1/retake03/candidate.json",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose2/source_frames/01.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose2/source_frames/02.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "assets/art/motion_v5/stop_east/pose2/source_frames/07.png",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "project.godot",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/actor_motion_catalog.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/actor_transitions.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/art_library.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/main.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/pixel_camera.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/production_kit_catalog.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/semantic_motion.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/semantic_renderer.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "scripts/world.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "tests/real_input_driver.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "tests/review_east_run_stop.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    },
+    {
+      "path": "tests/scene_shutdown.gd",
+      "snapshot_exact": true,
+      "current_exact": true
+    }
+  ],
+  "pairs": [
+    {
+      "rate": 30,
+      "case": "finite",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(562.1167, 350.25)",
+      "camera_outgoing": "(-74.0, -38.0)",
+      "camera_entry": "(-76.0, -38.0)"
+    },
+    {
+      "rate": 30,
+      "case": "pause",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(573.9834, 350.25)",
+      "camera_outgoing": "(-86.0, -38.0)",
+      "camera_entry": "(-88.0, -38.0)"
+    },
+    {
+      "rate": 30,
+      "case": "movement",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(585.8501, 350.25)",
+      "camera_outgoing": "(-98.0, -38.0)",
+      "camera_entry": "(-100.0, -38.0)"
+    },
+    {
+      "rate": 30,
+      "case": "dash",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(597.7168, 346.5167)",
+      "camera_outgoing": "(-109.0, -34.0)",
+      "camera_entry": "(-111.0, -34.0)"
+    },
+    {
+      "rate": 30,
+      "case": "map",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(710.3835, 346.5167)",
+      "camera_outgoing": "(-220.0, -34.0)",
+      "camera_entry": "(-223.0, -34.0)"
+    },
+    {
+      "rate": 60,
+      "case": "finite",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(559.15, 350.25)",
+      "camera_outgoing": "(-72.0, -38.0)",
+      "camera_entry": "(-73.0, -38.0)"
+    },
+    {
+      "rate": 60,
+      "case": "pause",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(568.05, 350.25)",
+      "camera_outgoing": "(-81.0, -38.0)",
+      "camera_entry": "(-82.0, -38.0)"
+    },
+    {
+      "rate": 60,
+      "case": "movement",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(576.9501, 350.25)",
+      "camera_outgoing": "(-90.0, -38.0)",
+      "camera_entry": "(-91.0, -38.0)"
+    },
+    {
+      "rate": 60,
+      "case": "dash",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(585.8501, 348.3833)",
+      "camera_outgoing": "(-98.0, -36.0)",
+      "camera_entry": "(-99.0, -36.0)"
+    },
+    {
+      "rate": 60,
+      "case": "map",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(695.5501, 348.3833)",
+      "camera_outgoing": "(-206.0, -36.0)",
+      "camera_entry": "(-207.0, -36.0)"
+    },
+    {
+      "rate": 144,
+      "case": "finite",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(558.9026, 350.25)",
+      "camera_outgoing": "(-72.0, -38.0)",
+      "camera_entry": "(-72.0, -38.0)"
+    },
+    {
+      "rate": 144,
+      "case": "pause",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(567.5552, 350.25)",
+      "camera_outgoing": "(-80.0, -38.0)",
+      "camera_entry": "(-81.0, -38.0)"
+    },
+    {
+      "rate": 144,
+      "case": "movement",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(576.2078, 350.25)",
+      "camera_outgoing": "(-89.0, -38.0)",
+      "camera_entry": "(-90.0, -38.0)"
+    },
+    {
+      "rate": 144,
+      "case": "dash",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(584.8604, 349.4722)",
+      "camera_outgoing": "(-97.0, -37.0)",
+      "camera_entry": "(-97.0, -37.0)"
+    },
+    {
+      "rate": 144,
+      "case": "map",
+      "difference_pixels": 0,
+      "actor_palette_pixels": 640,
+      "world_position": "(694.3137, 349.4722)",
+      "camera_outgoing": "(-204.0, -37.0)",
+      "camera_entry": "(-204.0, -37.0)"
+    }
+  ],
+  "finite_movie_poses": {
+    "30": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      4
+    ],
+    "60": [
+      0,
+      0,
+      1,
+      2,
+      3,
+      4,
+      4
+    ],
+    "144": [
+      0,
+      1,
+      2,
+      3,
+      3,
+      4,
+      5
+    ]
+  },
+  "movie_sha256": "cf965f2667662bb621a6e47163e7299c2da0af384c367e20ab8ce28da10ad639"
+}

@@ -1,0 +1,11 @@
+# Protótipo puro de seleção pelo ponto de operação
+
+30/10/2026. Aprovar a alternativa2 de `note01.md` **somente para módulo/validador e testes puros opt-in**. As três fontes distantes retidas não provam impossibilidade humana; a auditoria de proporções e o envelope novo justificam testar outra seleção antes de mais arte. Não é uma regra copiada de Stardew.
+
+Direção canônica8 define ponto lógico próprioP=origem+25d. Selecionar a célula32 que contémP e focoF=clamp(P,interior[6,26]²). Não reutilizar o clamp dos pés do planner01. O alvo pode ser a própria célula; o esforço fica16,5147..33,4853 no envelope real e não vira zero. Vista, vazio/ocupado, ID, alfa, espécie, tamanho e tier não alteram a geometria. Cálculo escalar64 a partir da origemF32, com domínio local declarado|eixos|≤4096; fora dele falha explícita do protótipo. Vector2 é representação posterior à seleção.
+
+Para ponteiro, aceitar a célula inteira quando existir testemunha entre os oito pontos25; escolher testemunha mais alinhada ao centro, com desempate fixo declarado. **Modificar a recomendação de fallback da nota:** célula clicada sem testemunha é recusa de efeito. O gesto continua livre pela direção capturada, mas NÃO pode atingir outro bloco escolhido automaticamente. Registrar pedido, recusa e plano visual separadamente; a futura prévia precisa mostrar que o alvo solicitado está fora do alcance. Nenhum redirecionamento silencioso para um minério diferente.
+
+Novo esquema próprio, sem falsificar WorkIntent3 nem alterar o planner01. Testar sem Game/PNG/World/Main: domínio local, oito vistas, limites de célula/negativos/frações/self, testemunhas e empates de ponteiro, recusa sem efeito, invariância de tier/ocupação e mutações/adulterações dos dados capturados. Não provar coordenadas fora dos mapas como se fossem requisito atual.
+
+Depois de revisão, serão necessários preview/input/LOS/evento/custo/transações/cancelamento/Save e fontes de atuação no novo domínio; a aceitação anterior da grade e das famílias agrícolas não é licença para mudar seus consumidores. Não tocar pesca/espada/rede, mover root/recurso, usar alfa no efeito ou publicar mineração parcial. BL-007.08 e E1 permanecem abertos. A regra normal de vizinhança continua vigente até um sucessor completo ser aceito.

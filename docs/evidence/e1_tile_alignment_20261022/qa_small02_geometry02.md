@@ -1,0 +1,7 @@
+# QA independiente — geometria do cristal take02 e bundle
+
+**Favorável para experimentar Main.** Perfil 3682f44e…5dcff6 e PNG 63073664…8025e conferem com a fonte nativa aprovada. As oito camadas do NPZ recompõem o PNG literalmente. O suporte convexo tem centroide (20,27), exatamente a âncora de chão. Impacto (22,17), sort (20,33), vértices e os 26 centros de pixel internos da face são opacos.
+
+A face foi medida no plano oblíquo visível do prisma principal, não na rocha coberta do take01. Com altura própria 8,5, a projeção inteira cabe no suporte. O envelope conservador de arredondamento ±0,5 mantém toda a alpha na reserva 32×32. Para centro lógico (816,688), calculo raster [799,665,34,34], apoio (816.0,687.95), sort.y 693.05 e impacto (817.7,679.45). São cálculos analíticos, não leitura de GPU. A altura não foi inferida como geometria 3D por alpha nem definida para esticar o alcance da ferramenta.
+
+As quatro definições do technical_bundle02 são cópias profundas literais dos respectivos arquivos/SHA: stone, copper, iron e crystal, todos 1×1/pending/fixture false. O bundle não publica nada. Cobre/ferro mantêm o parecer anterior. Próximo gate precisa mostrar apoio, oclusão, cabeçote e partículas nas oito direções do Main sobre o prisma real. Sem Godot ou alteração de fontes pelo revisor, sem promoção normal ou E1 concluída. Hashes, pixels e limites estão no JSON irmão.

@@ -1,0 +1,158 @@
+{
+  "job": {
+    "canvas": [
+      64,
+      64
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "north-east",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_4093_region_0",
+            "region": [
+              0,
+              0,
+              63,
+              50
+            ],
+            "mode": "source_pixels"
+          },
+          {
+            "name": "literal_4093_region_1",
+            "region": [
+              0,
+              51,
+              41,
+              51
+            ],
+            "mode": "source_pixels"
+          },
+          {
+            "name": "literal_4093_region_2",
+            "region": [
+              45,
+              51,
+              63,
+              51
+            ],
+            "mode": "source_pixels"
+          },
+          {
+            "name": "literal_4093_region_3",
+            "region": [
+              0,
+              52,
+              63,
+              63
+            ],
+            "mode": "source_pixels"
+          }
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": true,
+    "body_prefix": "Body",
+    "require_clear_border": true,
+    "overview_scale": 6
+  },
+  "scene": {
+    "palette": {
+      "own_ink": "#060303"
+    },
+    "layers": [
+      {
+        "id": "body",
+        "name": "Body - literal except orphan three"
+      },
+      {
+        "id": "discarded_orphan",
+        "name": "Discarded - orphan three"
+      }
+    ],
+    "views": {
+      "north-east": {
+        "selections": {
+          "body": {
+            "regions": [
+              [
+                0,
+                0,
+                63,
+                50
+              ],
+              [
+                0,
+                51,
+                41,
+                51
+              ],
+              [
+                45,
+                51,
+                63,
+                51
+              ],
+              [
+                0,
+                52,
+                63,
+                63
+              ]
+            ]
+          },
+          "discarded_orphan": {
+            "regions": [
+              [
+                42,
+                51,
+                44,
+                51
+              ]
+            ]
+          }
+        },
+        "nodes": {
+          "body": {
+            "layer": "body",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body",
+                "method": "nearest"
+              }
+            ]
+          },
+          "discarded_orphan": {
+            "layer": "discarded_orphan",
+            "visible": false,
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "discarded_orphan",
+                "method": "nearest"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

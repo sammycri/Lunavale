@@ -1,0 +1,112 @@
+{
+  "scope": "Six CPU proposals only, not coverage acceptance",
+  "entries": [
+    {
+      "source": 0,
+      "route": [
+        "R0",
+        "W0",
+        "Idle"
+      ],
+      "holds_ms": [
+        40,
+        60,
+        70
+      ],
+      "duration_ms": 170,
+      "reason": "Right image boot stays at59; left image boot lowers54 ->56 ->59. R1 would retain the same raised foot and raised counter-arm without settling; no extra run step selected.",
+      "rejected_adjacent": "Previous R7 is the other loading side; next R1 does not reduce the free-foot lift."
+    },
+    {
+      "source": 1,
+      "route": [
+        "R1",
+        "W1",
+        "W0",
+        "Idle"
+      ],
+      "holds_ms": [
+        35,
+        35,
+        55,
+        75
+      ],
+      "duration_ms": 200,
+      "reason": "Raised counter-arm and same right-side support. W1 then W0 lowers the left free boot54 ->55 ->56 before idle59. This short W1 ->W0 reversal is deliberate settling, not the normal walk order.",
+      "rejected_adjacent": "R2 lifts the current right support from59 to57 and leads toward an opposite step; not chosen just for adjacency."
+    },
+    {
+      "source": 2,
+      "route": [
+        "R2",
+        "W0",
+        "Idle"
+      ],
+      "holds_ms": [
+        35,
+        65,
+        70
+      ],
+      "duration_ms": 170,
+      "reason": "R2 registered halves55/57 are between steps. W0 lands the right image boot at59 and lowers left to56, then idle lowers only the remaining left boot3px.",
+      "rejected_adjacent": "R3 would raise the right image boot to53 while changing support; it prolongs running rather than ending this entry."
+    },
+    {
+      "source": 4,
+      "route": [
+        "R4",
+        "W5",
+        "Idle"
+      ],
+      "holds_ms": [
+        40,
+        65,
+        75
+      ],
+      "duration_ms": 180,
+      "reason": "Left image boot already at59; W5 keeps that side down and brings right54 ->56 ->59. No additional R5 push selected.",
+      "rejected_adjacent": "R3 reverses to a lifted support, while R5 lifts both registered lower bounds by1px after R4."
+    },
+    {
+      "source": 5,
+      "route": [
+        "R5",
+        "W5",
+        "Idle"
+      ],
+      "holds_ms": [
+        35,
+        70,
+        75
+      ],
+      "duration_ms": 180,
+      "reason": "Left loading side58 ->59 and right free boot53 ->56 ->59. W5 gives a lower-arm settling source instead of the further R6 recoil.",
+      "rejected_adjacent": "R4 is a previous run contact pose and R6 raises the left support another pixel; neither is inserted automatically."
+    },
+    {
+      "source": 6,
+      "route": [
+        "R6",
+        "W7",
+        "Idle"
+      ],
+      "holds_ms": [
+        45,
+        70,
+        75
+      ],
+      "duration_ms": 190,
+      "reason": "Both registered halves are high57/53. W7 lowers them to59/56 without transferring to the opposite running step; idle completes right landing. W7 was compared with W5 for arm/boot silhouette, not mirrored from another entry.",
+      "rejected_adjacent": "R7 changes support to right and raises the left boot to53. Passing through it would continue the next stride."
+    }
+  ],
+  "all_prior57_files_stable": true,
+  "Godot": false,
+  "GPU": false,
+  "new_art": false,
+  "registration_changes": false,
+  "catalog_launcher_changes": false,
+  "generation_jobs": 0,
+  "included": 0,
+  "usd": 0
+}

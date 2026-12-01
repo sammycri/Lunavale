@@ -1,0 +1,194 @@
+{
+  "schema": "lv_authored_SE_ground_contact_source01",
+  "status": "pending_anatomy_and_actual47_source_compositor",
+  "publication": false,
+  "sample": {
+    "valid": true,
+    "dataset_id": "BL00708_SE_ground_contact01",
+    "family": "pickaxe",
+    "direction": "down_right",
+    "canvas": [
+      80,
+      96
+    ],
+    "pivot": [
+      40,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "contact_native": [
+      61.062755184280135,
+      81.06275518428014
+    ],
+    "scale_height": 56,
+    "layers": [
+      {
+        "path": "res://assets/art/action_v6/mining_reach_pilot01/body/down_right/ground_contact01/native01/body_base.png",
+        "rect": [
+          0,
+          0,
+          80,
+          96
+        ],
+        "depth": 0
+      },
+      {
+        "path": "res://assets/art/action_v6/mining_reach_pilot01/body/down_right/ground_contact01/native01/hands_front.png",
+        "rect": [
+          0,
+          0,
+          80,
+          96
+        ],
+        "depth": 20
+      }
+    ],
+    "sockets": {
+      "primary_hand": [
+        51,
+        65
+      ],
+      "secondary_hand": [
+        57,
+        70
+      ],
+      "secondary_active": true
+    },
+    "tool": {
+      "origin": [
+        51.07587854951425,
+        64.93010831273524
+      ],
+      "rotation": 2.2655346029916,
+      "depth": 10,
+      "visible": true
+    },
+    "key_index": 2
+  },
+  "equipment": {
+    "id": "BL01105_SE_Lunavale_starter01_contact",
+    "dataset_id": "BL00708_SE_ground_contact01",
+    "review_status": "pending",
+    "path": "res://assets/art/action_v6/mining_southeast_projection01/tool01/source01.png",
+    "rect": [
+      80,
+      0,
+      40,
+      56
+    ],
+    "grip_primary": [
+      14,
+      32
+    ],
+    "grip_secondary": [
+      14,
+      24
+    ],
+    "working_edge": [
+      20,
+      14
+    ],
+    "working_polygon": [],
+    "scale_height": 56,
+    "segments": [
+      {
+        "rect": [
+          0,
+          0,
+          40,
+          33
+        ],
+        "depth_offset": 0
+      },
+      {
+        "rect": [
+          0,
+          33,
+          40,
+          23
+        ],
+        "depth_offset": -20
+      }
+    ],
+    "valid": true
+  },
+  "contract": {
+    "schema": "lv_authored_SE_ground_contact_still_review1",
+    "review_id": "SE_ground_contact01",
+    "family": "pickaxe",
+    "direction": "down_right",
+    "dataset_id": "BL00708_SE_ground_contact01",
+    "canvas": [
+      80,
+      96
+    ],
+    "pivot": [
+      40,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "contact_native": [
+      61.062755184280135,
+      81.06275518428014
+    ],
+    "contact_frame": 2,
+    "height": 47,
+    "feet_policy": "fixed",
+    "equipment_policy": "rigid",
+    "publication": false,
+    "projection_basis": "authored_ground_Q25_SE"
+  },
+  "source_authority": {
+    "res://assets/art/action_v6/mining_reach_pilot01/body/down_right/ground_contact01/native01/body_base.png": {
+      "sha256": "52fb6d28c5051f05ec6b4f113b75a16435acf68308b61d2f7a2d778eb82617ea",
+      "size": [
+        80,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_reach_pilot01/body/down_right/ground_contact01/native01/hands_front.png": {
+      "sha256": "d7d7f8da235581361c4fd2f599edc5df0a3604c3be09e8e5e9bd3445122c8283",
+      "size": [
+        80,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southeast_projection01/tool01/source01.png": {
+      "sha256": "e4b3568c7171cad388f346a74dbb139d3b8846b18949203e31b971d8ad72d8ee",
+      "size": [
+        200,
+        56
+      ]
+    }
+  },
+  "source_pins": {
+    "res://scripts/review/authored_se_ground_contact_pose.gd": "82fc035c50ad7affb2f9f6da141111531bfff6dda7674a5be9e8b0d6177d6ce7",
+    "res://scripts/review/authored_contact_pose.gd": "66a7f4cb735f7afe317e390f0d32e509dd429aa3ab2725718cf647158afeba5e",
+    "res://scripts/review/authored_cycle_pose.gd": "7bb3c480f2ac818bc2f48d04852a7149404bbc1ebb677c01875dc9b43f54ea0c",
+    "res://assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+    "res://assets/art/motion_v3/hero/idle/down_right/00.png": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+  },
+  "equipment_provenance": {
+    "profile_sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+    "original_dataset_id": "BL01105_SE_Lunavale_starter01",
+    "changes": "Review dataset identity and valid flag only. Own approved tool file, crop, density, grips, edge, segments and rotation unchanged.",
+    "AI_jobs": 0,
+    "usd": 0
+  },
+  "artistic_projection": {
+    "fixed_world_offset_at47": [
+      17.677669529663685,
+      17.677669529663685
+    ],
+    "basis": "Ground Q25SE, without canonical FACE_HEIGHT12 uplift. ONE fixed source decision, never solved from ore or actor stance.",
+    "normal_renderer_compatible": false,
+    "contact_still_only": true,
+    "cycle_approved": false
+  }
+}

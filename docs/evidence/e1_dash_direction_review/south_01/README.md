@@ -1,0 +1,9 @@
+# Dash S inicial: orientação retida
+
+20/10/2026. **O candidato não foi aceito como dash para baixo.** A sequência mantém roupa, volume e identidade geral, mas nas fontes 3–5 cabeça e rosto passam ao perfil para a direita; peito, quadril e mochila acompanham a vista lateral. O trecho central lê como avanço para direita/sudeste, antes de voltar à vista frontal em 6/7. Não é apenas uma oscilação de braço ou uma escolha isolada de quadro: a rotação persiste na sequência real a 1×.
+
+`rendered_sequence_1x.png` extrai os quadros 10–20 do centro da bancada; os rótulos indicam quadro capturado/pose candidata. O [filme](review.mp4) contém os 90 quadros originais a 30 fps, com referência idle, candidato e corrida atual em paralelo. A orientação incorreta aparece nas poses centrais 3–5, equivalentes aos quadros 14–16 da primeira repetição. Tirar ou acelerar apenas essas poses não produz automaticamente um impulso frontal convincente; o gesto central precisa preservar a leitura frontal/para baixo.
+
+A entrada e o encerramento usam o neutro exato: os recortes reais 10→11 e 19→20 são idênticos em RGBA. O registro constante (0,0), canvas, pivô e escala não apresentam o problema de emenda visto no primeiro lote N. Isso não compensa a orientação errada do impulso. As fontes PNG permanecem intactas; o lote inicial deve continuar como evidência, separado da tentativa frontal autorizada pelo coordenador.
+
+O índice preserva candidato, fontes, relatório, mapas, filme e hashes dos 90 quadros. A captura teve fontes antes/depois iguais. É uma bancada imóvel com `Main.draw_character`, sem input, colisão ou deslocamento real; não aprova o controlador, timing em produção, outras direções ou E1. A tabela final de fases ainda precisa ser autorada, mesmo depois de corrigida a vista. O parecer foi enviado à coordenação e ao artista antes de continuar as outras cinco vistas.

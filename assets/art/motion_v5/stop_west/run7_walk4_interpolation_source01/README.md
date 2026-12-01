@@ -1,0 +1,9 @@
+# W7/Walk4 — primeira chamada preparada, sem geração
+
+Esta pasta pertence somente ao piloto proposto Run7→Walk4→ponte corporal própria→idle. O plano e os bookends medidos estão em `docs/evidence/e1_closure_20261023/West_Run7_Walk4_bridge_plan01`; nenhum W0/AI1/AI4 anterior entra como fonte.
+
+**Primeira operação a revisar/executar pela root:** `normalization_call01.json`, SHA `9382641af769d0e6d06e26b72527b11e667b6d6c3db750aed2848773d282cd51`. Carregar o JSON sem imprimir base64; passar o `argv` literal ao Workbench. Ele contém somente `draw --recipe <JSON> --sources <JSON>`, copiando o PNG próprio Walk4 inteiro por nearest na posição fixa0,2, com canvas64² e layer Body. A fonte dataURL decodifica exatamente para W4 `f614d7d4…514ac9`. Não se move, estica ou pinta o personagem por bbox.
+
+Receita SHA `fc455d7e95e2e21f558d59b13bcd4cce397b4e5e07964bcc04badc6b3bb77881`; bookends SHA `0bfe39654f87be794a0265f4a02b96335c30818e0e0cbbfe8e45d8125b2305d6`. `normalization_preflight01.json` fixa os pins e a fórmulaRGBA em memória, sem PNG local. O output real ainda não existe. Após download original PNG/NPZ, comparar4096RGBA com SHA esperado `2d10359252952954ea681295107fcdff238699b32cdfc6d04fba0b16ee358d32`, confirmar sola y59/x27…31, fonte original intacta e recomposiçãoNPZ. Essa equivalência nativa não certifica costuraGPU/fração.
+
+Somente depois dessa confirmação preparar `AI_request01.json` usando os bytes **reais** da nova fonte nativa e idle literal. Esse request/prompt ainda não foi escrito. Orçamento já autorizado para revisão:1operação nativa gratuita, depois1job AI de quatro gerados/uma geração incluída, US$0 previsto; sem retry automático. Saldo794 foi informado pela root, não consultado por este autor. Nesta preparação: zero chamadas, zero geração, US$0 realizado, sem candidata, timing, cobertura, motor ou PNG escrito.

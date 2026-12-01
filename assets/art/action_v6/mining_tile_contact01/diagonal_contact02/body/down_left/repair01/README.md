@@ -1,0 +1,13 @@
+# SW repair01: back assembly follows the bowed torso
+
+Root and QA localized the retained hook to the old `fixed_satchel` region, with a curved brown base also retained by `lower_body_literal`. The back-coat/satchel interpretation is an authoring hypothesis; the ambiguous shared thigh shadow at38/39,y48 is retained literally. Neither color similarity nor eight-connectedness establishes anatomical correctness.
+
+The exact55-source-pixel mask and every source/destination RGBA are in each `plan.json`. It moves by−3,+7 for contact2 and−3,+8 for settle3.42 literal old remnant pixels are removed,13 current foreground/ambiguous-shadow pixels are protected. The whole translated assembly sits behind the current front:17 pixels become visible and38 are naturally occluded by the unchanged torso/hip/leg. No new cloth stitches were necessary.54/57 pixels change. The complete original head, true palms/cuffs, support rows58+ and every pixel outside this local patch remain literal.
+
+`candidate.png` in each pose folder is the exact returned free Workbench result. Original retained candidates, source PNG, plans, approved profiles and receipts are unchanged. `guards.json` independently compares decoded RGBA to the complete guarded patch; no local raster was painted or saved by the recipe/audit code.
+
+`comparison_native.png` is a literal four-cell join: old contact2, repaired contact2, old settle3, repaired settle3. `comparison_6x.png` is the returned read-only inspection PNG, including its header/background. Every native-cell RGBA value was checked against its original file. `ledger.json` records the two edits, join, inspection, URLs and hashes at0 AI/$0.
+
+The repaired bodies passed the limited independent gate `qa_sw_body03_repair`, permitting experimental partitions and rigid composition. Each pose now has complementary `body_base.png` and `hands_front.png`:768/760 body pixels plus122 real source palm/cuff pixels, with zero overlap, loss or recolor. The source packet retains the original40×48 Nlong tool by literal transparent padding, with no rescaling. `native_rig.png` and the returned `native_rig4x.png` use the fixed−2.6rad angle and P24,51/S19,56, then both palms+1y for settle3; the original tool tail stays behind the body and all real foreground cuff pixels remain present.
+
+`palm_observations02.json` provides explicit final layer paths/hashes for the designer. `clip_patch_handoff.json` is a nonruntime metadata fragment for poses2/3, not a partial published family. Rigid composition, actual Main tile contact, full sequence and publication retain separate pending gates. The normal catalog and gameplay remain untouched.

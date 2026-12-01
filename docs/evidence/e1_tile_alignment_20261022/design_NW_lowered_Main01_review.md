@@ -1,0 +1,7 @@
+Parecer autoral favorável ao piloto NW baixo, limitado a starter, 60 Hz, dois ciclos no vazio e na pedra, nos modos registrado e normal. Li as quatro sequências completas por seus 42 recortes únicos e índices/tempos originais, as duas pranchas com alvo inteiro e 32 quadros críticos ampliados 3×. Não assisti reprodução de vídeo.
+
+K1→K2 agora mostra descida clara das mãos e da picareta da carga alta até o flanco esquerdo. A lâmina chega inteira e ligada à haste durante o impacto, em vez de descer principalmente na recuperação. As duas pegas continuam nos cuffs/pele; não vejo cabo solto, cauda longa ou faixa dorsal. K3 absorve o golpe com pequena compressão da massa superior enquanto o instrumento fica plantado. A alça e a bolsa seguem contínuas.
+
+K4 recolhe ao quadril e o retorno ao idle não apresenta passo falso ou teleporte aparente. A mudança de projeção na retirada lê como recolhimento/encurtamento pela perspectiva. No primeiro K2 a lâmina encontra a superfície visível das duas apresentações da pedra, sem o antigo vão de ar. Não certifico trechos encobertos, cada junta distante nem encaixe exato da faísca por esta leitura.
+
+O aceite é focal: não abrange outros tiers, taxas, materiais, footprints grandes, contraplanos, NE ou publicação. A arte/alinhamento dos minerais normais antigos permanece tarefa separada. Nenhuma fonte, metadado ou consumidor foi alterado, e não executei motor.

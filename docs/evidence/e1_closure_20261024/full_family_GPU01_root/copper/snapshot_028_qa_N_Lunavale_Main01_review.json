@@ -1,0 +1,252 @@
+{
+  "schema": "north_Lunavale_Main_focal_review01",
+  "date": "2026-10-23",
+  "language": "pt-BR",
+  "status": "FAVORÁVEL AO FOCO N/STARTER; PRÓXIMAS FONTES/DIREÇÕES/TIERS COM GATES PRÓPRIOS",
+  "fixture_path": "assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json",
+  "fixture_sha256": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2",
+  "dataset_id": "BL01105_N_Lunavale_starter01",
+  "direction": "up",
+  "tier": "starter",
+  "approved_focal_Main": true,
+  "approved_focal_Main_N_starter": true,
+  "approved_for_next_direction_and_tier_work": true,
+  "approved_other_directions_or_tiers": false,
+  "approved_for_whole_family_matrix": false,
+  "approved_tool_master": false,
+  "approved_rig": false,
+  "approved_optical_contact": false,
+  "approved_complete_family": false,
+  "approved_for_metadata_promotion": false,
+  "publication": false,
+  "approved_next_work_scope": "Planejamento e autoria das projeções próprias restantes e compatibilidade dos4tiers, preservando os corpos já aceitos onde literais. Cada nova fonte precisa de identidade/ângulo/volume, composição47/56 e ciclo focal antes de matriz. Não é aceite antecipado das7vistas ou dos3tiers ainda não vistos.",
+  "actual_visual_method": {
+    "read": "4pranchas críticas2× (14tiles/caso) +4painéis próprios com todos88crops nativos/caso, ordem original +originais completos registeredoreK2seq21 e normaloreidle seq76.",
+    "original_crops_read": 352,
+    "critical_enlarged_tiles_read": 56,
+    "crop": "[416,212,544,328], fixo porcaso, semtracking/fit/retiming.",
+    "human_playback_or_discovery": false,
+    "capture_kind": "Calibração automática com arena/spawn declarados, aproximação por InputDriver e Main real. Não é descoberta livre do usuário."
+  },
+  "integrity": {
+    "original_PNGs": 352,
+    "PNG_SHA_and_RGBA_preencoder_matches": 352,
+    "viewport": [
+      960,
+      540
+    ],
+    "readback_format": 5,
+    "cases": 4,
+    "cycles_per_case": 2,
+    "native_checks_reported": 3374,
+    "native_failures": [],
+    "source_before_after_current_bindings": 40,
+    "executed_driver_sha256": "865e93b197d55f27041f9789e031207b8231b68a6353077793958c26c025ab2c",
+    "source_mode_actual": "isolated_north_starter_review",
+    "action_rows_bound_to_5_body_and_equipment_slots": 232,
+    "teardown_released": true,
+    "teardown_failures": []
+  },
+  "logic_findings": [
+    "Cada caso tem2eventos de contato únicos, observados emtick9=150ms;140ms é o instante lógico declarado, não um PNG exato.",
+    "Emnormal_catalog e registered_review comore: HP20→19→18 e energia100→96→92. Vazios permanecemHP20/energia100, embora consumam os2tokens lógicos de gesto.",
+    "Intenção/célula dos casos visíveis são coerentes:ore seleciona[25,21] após24passos de aproximação e colisão natural;vazio seleciona[25,22] após1passo. Pés/câmera permanecem literais em todos os88quadros de cada caso.",
+    "Todas as232amostras de ação usam os novos5corpos, atlasLunavale e respectivos5slots; fase/keys/custo/HP verificáveis por quadro. Camadas têm profundidades−10/0 e secundária inativa.",
+    "O endpoint de ação libera emtick29; as88imagens porcaso incluem12idleantes,29+29ação,6entre e12depois. Não inferir288ou353quadros ou uma taxa de vídeo a partir das pranchas."
+  ],
+  "artistic_findings": [
+    "Cabeçote próprio estreito e curvo é reconhecível na cargaK0 e entradaK1. A preparação comunica uma ferramenta erguida, sem voltar à adze larga dos estudos provisórios.",
+    "A descida entra na frente oculta do corpo;K3 fornece compressão/reação de pernas. O gesto fica coerente como pilotoN em contexto real, sem novo braço cortado, alça solta ou mudança de identidade identificados neste recorte.",
+    "K4 utiliza recuperação própria e relaxa o corpo para o idle. Nas duas repetições não identifiquei novo fragmento metálico, rasgo de roupa ou estalo aparente de tamanho ao recarregar. Não imponho ferramenta/palmas visíveis em todas as chaves.",
+    "A pedra norte é parcialmente encoberta pelo ator, sobretudo na versão registrada. OsPNGs não demonstram toque óptico de lâmina/rocha nem duas palmas escondidas; o acerto lógico observado não é certificação de contato visual.",
+    "O aspecto/alinhamento do minério antigo não é aprovado por esta compatibilidade corporal. Apenasstone foi amostrado, em duas apresentações; não são4materiais ou4tiers."
+  ],
+  "post_capture_source_correction": {
+    "executed_driver": "865 original ativo/restaurado e snapshotD byteexatos. Proposta5b de hashes extras foi modificada após a execução, guardada inerte e não foi a fonte capturada.",
+    "before_after_claim_limit": "Somente40bindings realmente presentes no before/after são chamados congelados. Os4hashes declock/catalog/profile adicionais foram medidos após captura e comparados aoHEAD, nunca inventados como before.",
+    "recapture_required": false,
+    "reason": "Frames válidos, hashes e comportamento não mudaram. A diferença posterior foi de metadados de congelamento e ficou preservada."
+  },
+  "limits": [
+    "Sem playback humano, aceite final pelo usuário, campanha livre, save de produção, performance ou cobertura30/144visual.",
+    "Sem outras direções/tiers, minerais maiores ou nova família aprovada.",
+    "Rig e palmas ocultas permanecem inferências; contato óptico não observado.",
+    "A próxima autoria não pode herdar aceites de composição de ferramentas antigas só porque os corpos continuam literais."
+  ],
+  "case_results": [
+    {
+      "case": "normal_catalog_up_starter_60_empty",
+      "frames": 88,
+      "actual_action_samples": 58,
+      "contact_events": 2,
+      "ore": false,
+      "HP_after": 20,
+      "energy_after": 100.0,
+      "natural_collision": false,
+      "cell": [
+        25,
+        22
+      ],
+      "panel": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/normal_catalog_up_starter_60_empty_all88_native.png"
+    },
+    {
+      "case": "normal_catalog_up_starter_60_ore",
+      "frames": 88,
+      "actual_action_samples": 58,
+      "contact_events": 2,
+      "ore": true,
+      "HP_after": 18,
+      "energy_after": 92.0,
+      "natural_collision": true,
+      "cell": [
+        25,
+        21
+      ],
+      "panel": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/normal_catalog_up_starter_60_ore_all88_native.png"
+    },
+    {
+      "case": "registered_review_up_starter_60_empty",
+      "frames": 88,
+      "actual_action_samples": 58,
+      "contact_events": 2,
+      "ore": false,
+      "HP_after": 20,
+      "energy_after": 100.0,
+      "natural_collision": false,
+      "cell": [
+        25,
+        22
+      ],
+      "panel": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/registered_review_up_starter_60_empty_all88_native.png"
+    },
+    {
+      "case": "registered_review_up_starter_60_ore",
+      "frames": 88,
+      "actual_action_samples": 58,
+      "contact_events": 2,
+      "ore": true,
+      "HP_after": 18,
+      "energy_after": 92.0,
+      "natural_collision": true,
+      "cell": [
+        25,
+        21
+      ],
+      "panel": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/registered_review_up_starter_60_ore_all88_native.png"
+    }
+  ],
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/timeline.json",
+      "sha256": "a66a987d62fba43fea084e8b76c11bac6360c1c645b4e5e2ab05ddabd03f7e49"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/analysis_receipt01.json",
+      "sha256": "1f2575793f2f997e9f89af584ade0515c625a2f6b8ef81178d3afe3672e7b232"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/audit01.json",
+      "sha256": "87a8c3060d9b3303122743c870571cae51937f79c4f674e172852f9dfb991e77"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/isolated_session_report01.json",
+      "sha256": "7da8997fe0cbcb0b5d591dfd258222f5a0919762b5b9954888738197a885ba66"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json",
+      "sha256": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/capture_north_human_main.gd",
+      "sha256": "865e93b197d55f27041f9789e031207b8231b68a6353077793958c26c025ab2c"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/north_human_playtest_main.gd",
+      "sha256": "4e75dfa281920fb4ad60e9e7a67b1c28b63f87c6b1daa2c6d86e9b63a8ea8bdb"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/north_human_review_source.gd",
+      "sha256": "f811a7635c29f2b0f23910e6ec0a4dc197ee822b68cabd9d131241e1af507f66"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/playtest_north_human_main.gd",
+      "sha256": "6a90a172aaa080c9997857ca92a005abbf7d6fac90960fabee54bda39fc406a1"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/unexecuted_clock_freeze02.gd.inert",
+      "sha256": "5b1bf3fba5bfc8aa106faeaef633e33cc6239a0e1ea1767121a8eb2652198b91"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_cycle01_portable_review.json",
+      "sha256": "90f6f7ac6eb1e4dfc7adc54cdbf56be0d107e7f7e3de17ca1fdea29c1a869e8e"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Main_fixture_adapter_source01.json",
+      "sha256": "2b6464f0901eedae96e7451b887f028397edcc499cf28d4c3de49e6dbe165f3e"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_tool_source01_review.json",
+      "sha256": "f60e28f46bdbcae53fed1f9c199e47832038045164f7bacc2ce97c3a88616af1"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/normal_catalog_up_starter_60_empty_critical2x.png",
+      "sha256": "eccea0b5c081d9545695752aef49703a23faf66d7acdb6dd50ebf7c91594b282"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/normal_catalog_up_starter_60_empty_all88_native.png",
+      "sha256": "318fecbe5499b3eaca98bcf86be79fbe8327039f65399d919d0c49876e471b84"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/normal_catalog_up_starter_60_ore_critical2x.png",
+      "sha256": "ad8c9af6103125dfc798fcbf2e0ceb1d4442a294e497d4f78e2c0984b5fb3241"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/normal_catalog_up_starter_60_ore_all88_native.png",
+      "sha256": "bb1b2be9b7ee5d191977d380490d15ff485b841013893657bf47bbc2cf3f5bad"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/registered_review_up_starter_60_empty_critical2x.png",
+      "sha256": "eccea0b5c081d9545695752aef49703a23faf66d7acdb6dd50ebf7c91594b282"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/registered_review_up_starter_60_empty_all88_native.png",
+      "sha256": "318fecbe5499b3eaca98bcf86be79fbe8327039f65399d919d0c49876e471b84"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/north_lunavale_Main01/registered_review_up_starter_60_ore_critical2x.png",
+      "sha256": "d15577b16fe1639e45a7ef18b3c4f55d6199e29c427ee77eb82d341c6bb8d13a"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_reader/registered_review_up_starter_60_ore_all88_native.png",
+      "sha256": "a356dfcc115853bda81e26db89f85fa6af211e599486a7fd3e4afc3bf905f814"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png",
+      "sha256": "33b3919a9f9fb1834ccf43e33b871b6b0e2978679711d7bd0dae04828cb31e29"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png",
+      "sha256": "c51b7b1136481581dcd0d7defb49f0f1d881983316142182d6410614e0b505bf"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png",
+      "sha256": "2b5d7156b310eaf79628718f3dfeceaf532d99c637d170d39f21535375a826ca"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png",
+      "sha256": "bb02d662d5a99907daa817af36b0879da4cd557fe50ba876104c579fd1ce1586"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png",
+      "sha256": "15099fab73513e1cb9c2eb0c8b015e065c2130955098da5e6cf385b7e907771a"
+    },
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+      "sha256": "891ecb147e5859f75648ff220ae5db65332c10b6387d25db185bdb49cf497b49"
+    },
+    {
+      "path": "assets/art/motion_v3/hero/idle/up.png",
+      "sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6"
+    }
+  ]
+}

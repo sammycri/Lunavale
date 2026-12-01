@@ -1,0 +1,298 @@
+{
+  "scope": "Independent static source review, selected revision01/static_evidence02. No Main/GPU/gesture/trajectory approval.",
+  "sources_before": {
+    "README.md": "3968cdda5da8c66feea17caf4fdf8973bf51f35f2df080a9265d9b63264206b1",
+    "selected_sources.json": "31ca32d87c3e5d8a0648478f337be4b9a343a1384f4d7714db3d2d7e956d89ed",
+    "source_audit_revision01.json": "e713365a31ae2f0b1959f0ba0b4948b1b432a2ef760c3f68aaac903ee6a9449e",
+    "source_idle_literal.png": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+    "segmentation_masks.json": "93db99d4f7d9399f857014b29cdd0d6131f5f6ae403e2d843a5f1eaf4da63027",
+    "audit_and_review.py": "5dea528997b35d131dc2b67e7888389c1c64aee02f5917fa0af9f5c5365b1c87",
+    "static_evidence01\\ABC_tools_native_1x.png": "a0c94e93d057f1cd66fec619b772334bf7355453d364a86dba36715c2c7be81d",
+    "static_evidence01\\ABC_tools_native_4x.png": "79b16021eea3023d6bb547028553adc690ce83add9bcc84231b820fc6862d4c9",
+    "static_evidence01\\ABC_body_native_4x.png": "a3a0f057b9ae0326e9417123bae3de71070014f5910212d9b65a49f32997b6b3",
+    "static_evidence01\\ABC_tools_CPU47_1x.png": "20935b1ccd1a7a4de7bf49b4ba71e79a9e9f6b02666b936f7c759a23b134e37f",
+    "static_evidence01\\ABC_tools_CPU47_4x.png": "7906f9bcbb366d47242f71d83ccc33ef6560bbb21b474d1ad6ee53d9d8e91764",
+    "static_evidence01\\parts_native_4x.png": "fa1787585faac1f59a68b2b98a35e38d97fbdd0ed4b263082845126a7d152b3a",
+    "static_evidence01\\A_load_arms_8x.png": "6e4866946afc26d2292be1f347c4f0d6ac8370b941d053420c35444344c8dacb",
+    "static_evidence01\\B_bridge_inert_arms_8x.png": "73490f203b32f07a3fe0be21b391d1192af65eae75b7e5a2e39e0556c23e3352",
+    "static_evidence01\\C_drive_arms_8x.png": "5cda90a9f5d3d909730e66abd243deaeead466b8fa38e3c10b2dced282a594a8",
+    "static_evidence02\\ABC_tools_native_1x.png": "f55c5a1dede39a98bdfe533c0e3def5f5dd476cece35a1e79cf04572a4739b30",
+    "static_evidence02\\ABC_tools_native_4x.png": "c80866b11b18b28d23b943e15efa663b75cf0c11036f5a6d32e4f6fdfaf39514",
+    "static_evidence02\\ABC_body_native_4x.png": "16aeb52cf6fe815ddddea9137c5f9ea96687ed86b679e21759a13e761244cdf3",
+    "static_evidence02\\ABC_tools_CPU47_1x.png": "8118391718a0d31b18d9f71027bba931842cfcc83b98073e492b2fc4f4d10aea",
+    "static_evidence02\\ABC_tools_CPU47_4x.png": "e35901e2fc00bf8bfe657d0d6108a6eb897451cafa86445dc90c2dab2c4dbfad",
+    "static_evidence02\\parts_native_4x.png": "b986462a40fe8ab2066b76f538f7efb3f06517e85d4d07e48c146e02a4a16256",
+    "static_evidence02\\A_load_arms_8x.png": "6e4866946afc26d2292be1f347c4f0d6ac8370b941d053420c35444344c8dacb",
+    "static_evidence02\\B_bridge_inert_arms_8x.png": "73490f203b32f07a3fe0be21b391d1192af65eae75b7e5a2e39e0556c23e3352",
+    "static_evidence02\\C_drive_arms_8x.png": "5cda90a9f5d3d909730e66abd243deaeead466b8fa38e3c10b2dced282a594a8",
+    "A_load\\revision01\\core_frame.png": "1680964cd8082b8f8d20c3187e0d08ed9ded9e0cfa31bf8df4a3f5e42661c777",
+    "A_load\\revision01\\core_layers_original.npz": "cd6cec20e05242be59ffe65d52fbea0bb44c562c638a06b98b9353fb6135368e",
+    "A_load\\core_frame.png": "46f82d55c268b05712c46572d17a3ed32f8d0f989e241aa7714f1d67d1255a62",
+    "A_load\\revision01\\left_arm_frame.png": "50cca80193d6946b0ee97331aa020eca526ce2f2528ced988be68a27488a3892",
+    "A_load\\revision01\\left_arm_layers_original.npz": "bc14308d92128f172cbcaa23b39143a7924b08d4a94adca6a0f643449bd5ba28",
+    "A_load\\left_arm_frame.png": "50cca80193d6946b0ee97331aa020eca526ce2f2528ced988be68a27488a3892",
+    "A_load\\revision01\\right_arm_frame.png": "c7d18c1f04913f5c4a3f748be893314520ea9aadf715b09033d34ea4b88e8dd8",
+    "A_load\\revision01\\right_arm_layers_original.npz": "14ea09cbe767000cfa74ac97910c31d05fe09e2bd27559617dc4e7cdfdf269b5",
+    "A_load\\right_arm_frame.png": "c7d18c1f04913f5c4a3f748be893314520ea9aadf715b09033d34ea4b88e8dd8",
+    "A_load\\revision01\\arms_frame.png": "918d9a12c52c6fa2dcca44ae811c57290518e4abac12fe8bce6b637c1fcc007f",
+    "A_load\\revision01\\arms_layers_original.npz": "3ba74afaaedd72f8bd4a77ca7c2d3c53a84f995d156ebe3cb635e9bdf547a385",
+    "A_load\\arms_frame.png": "918d9a12c52c6fa2dcca44ae811c57290518e4abac12fe8bce6b637c1fcc007f",
+    "A_load\\revision01\\body_frame.png": "e2dfacad19df18a003d98e697809d9e952a52050f1e7a5daae282f34fcd01781",
+    "A_load\\revision01\\body_layers_original.npz": "6ebf2d61b324de5b179c44751c9f812764b543b345ebaa7a68811ee8338f6465",
+    "A_load\\body_frame.png": "a6ce59ddb79e2fede155fa372287d13b8ee89c707b68314b80c4bc3ba9862f1e",
+    "B_bridge_inert\\revision01\\core_frame.png": "34063e55a3fa1b111f11b486053750342ebf5b3e711b6e55cf75ecc7882c2b81",
+    "B_bridge_inert\\revision01\\core_layers_original.npz": "1003ffe6dd4b585acf3e7a3ac320cdaf487f853ada868b5dfaf551d38fc35f59",
+    "B_bridge_inert\\core_frame.png": "830c23335b5fc2491e1a1587153c334893f8f779f8aa15836d3a3e323487760e",
+    "B_bridge_inert\\revision01\\left_arm_frame.png": "6c0174fcb547703b7ac09819fe1adaf9c020fc95d4a1bc2090408638a90f4b58",
+    "B_bridge_inert\\revision01\\left_arm_layers_original.npz": "4057a0d9fd4430b9ae6e775129660897cc60f016b97a664c4bf68dff5db55e92",
+    "B_bridge_inert\\left_arm_frame.png": "6c0174fcb547703b7ac09819fe1adaf9c020fc95d4a1bc2090408638a90f4b58",
+    "B_bridge_inert\\revision01\\right_arm_frame.png": "adb67e7589b41912a740b60527d5f49e3b3a52124dc72654943180e6d40a1591",
+    "B_bridge_inert\\revision01\\right_arm_layers_original.npz": "e90e55b1543e9c2653eb9994a2587c45b6f2010c8e87e177dc877bef6ef3b5e7",
+    "B_bridge_inert\\right_arm_frame.png": "adb67e7589b41912a740b60527d5f49e3b3a52124dc72654943180e6d40a1591",
+    "B_bridge_inert\\revision01\\arms_frame.png": "a2227bce0a21690d2227002c114e56219ad9783b63a1db219827597db7514c44",
+    "B_bridge_inert\\revision01\\arms_layers_original.npz": "dbb31c571e0be333ed671f1cee4033f181c427fcad10eff662e5ba852bebdedb",
+    "B_bridge_inert\\arms_frame.png": "a2227bce0a21690d2227002c114e56219ad9783b63a1db219827597db7514c44",
+    "B_bridge_inert\\revision01\\body_frame.png": "5fadaef85dc8a3cefc68bb2908ac6b823b62198fe1b468fd651a2f45fe4292ed",
+    "B_bridge_inert\\revision01\\body_layers_original.npz": "e913a94af926e4e8031a219768a676808559e280d48317036151749408f4c63f",
+    "B_bridge_inert\\body_frame.png": "d08f38e8472971722421e2d5831e037e6fe28e70b4d0b5b4b7f02c42e1cb855c",
+    "C_drive\\revision01\\core_frame.png": "1609426e8db7465cef3f6354ef9f4568d911991e73db8a52b3ba0d73fbda4942",
+    "C_drive\\revision01\\core_layers_original.npz": "413e5e553f57d7b39ca2afce06b35935a86937f54f4c7a1f6acb0d2d4ddc6bac",
+    "C_drive\\core_frame.png": "da95408d436fa11a9fd4cd25ce9fed95422185deabf5ab9aaf0a861c1610fc83",
+    "C_drive\\revision01\\left_arm_frame.png": "495533f9ef21da8dec32697eae061c4c51d237b7c27b2a600af677e8877179a5",
+    "C_drive\\revision01\\left_arm_layers_original.npz": "3416783d9d37b8d343daff962adea172c2248174258cdc522d7628bc5c224b50",
+    "C_drive\\left_arm_frame.png": "495533f9ef21da8dec32697eae061c4c51d237b7c27b2a600af677e8877179a5",
+    "C_drive\\revision01\\right_arm_frame.png": "d24d4750146f50bed35b9289b701c7d7595df386eb46d9c6eb22cf5dbc35cdfa",
+    "C_drive\\revision01\\right_arm_layers_original.npz": "099651f80259a0ecfa7207833caa846452e2d47b6551e5ceae8befe3a930a980",
+    "C_drive\\right_arm_frame.png": "d24d4750146f50bed35b9289b701c7d7595df386eb46d9c6eb22cf5dbc35cdfa",
+    "C_drive\\revision01\\arms_frame.png": "ce10c29baadccdfc772b48b5252df21a3e64c4cae072dc3f9a23393e124e9bfb",
+    "C_drive\\revision01\\arms_layers_original.npz": "cd07fde704725c1f388717470ee71d6d294737b97f66f154dab6690e8ddf6615",
+    "C_drive\\arms_frame.png": "ce10c29baadccdfc772b48b5252df21a3e64c4cae072dc3f9a23393e124e9bfb",
+    "C_drive\\revision01\\body_frame.png": "f60d218ff4e111617ef59cb9d152b0841557b579eed700a8bfbafaaef098c27b",
+    "C_drive\\revision01\\body_layers_original.npz": "b661bef6c6abb097c2aebd2a89ba5777109c75d6412588e1259226b841892bec",
+    "C_drive\\body_frame.png": "3d1097c37e92cfdbe2ac1749abc27008d70485751348b7034f3c901a007325e8"
+  },
+  "sources_after": {
+    "README.md": "3968cdda5da8c66feea17caf4fdf8973bf51f35f2df080a9265d9b63264206b1",
+    "selected_sources.json": "31ca32d87c3e5d8a0648478f337be4b9a343a1384f4d7714db3d2d7e956d89ed",
+    "source_audit_revision01.json": "e713365a31ae2f0b1959f0ba0b4948b1b432a2ef760c3f68aaac903ee6a9449e",
+    "source_idle_literal.png": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+    "segmentation_masks.json": "93db99d4f7d9399f857014b29cdd0d6131f5f6ae403e2d843a5f1eaf4da63027",
+    "audit_and_review.py": "5dea528997b35d131dc2b67e7888389c1c64aee02f5917fa0af9f5c5365b1c87",
+    "static_evidence01\\ABC_tools_native_1x.png": "a0c94e93d057f1cd66fec619b772334bf7355453d364a86dba36715c2c7be81d",
+    "static_evidence01\\ABC_tools_native_4x.png": "79b16021eea3023d6bb547028553adc690ce83add9bcc84231b820fc6862d4c9",
+    "static_evidence01\\ABC_body_native_4x.png": "a3a0f057b9ae0326e9417123bae3de71070014f5910212d9b65a49f32997b6b3",
+    "static_evidence01\\ABC_tools_CPU47_1x.png": "20935b1ccd1a7a4de7bf49b4ba71e79a9e9f6b02666b936f7c759a23b134e37f",
+    "static_evidence01\\ABC_tools_CPU47_4x.png": "7906f9bcbb366d47242f71d83ccc33ef6560bbb21b474d1ad6ee53d9d8e91764",
+    "static_evidence01\\parts_native_4x.png": "fa1787585faac1f59a68b2b98a35e38d97fbdd0ed4b263082845126a7d152b3a",
+    "static_evidence01\\A_load_arms_8x.png": "6e4866946afc26d2292be1f347c4f0d6ac8370b941d053420c35444344c8dacb",
+    "static_evidence01\\B_bridge_inert_arms_8x.png": "73490f203b32f07a3fe0be21b391d1192af65eae75b7e5a2e39e0556c23e3352",
+    "static_evidence01\\C_drive_arms_8x.png": "5cda90a9f5d3d909730e66abd243deaeead466b8fa38e3c10b2dced282a594a8",
+    "static_evidence02\\ABC_tools_native_1x.png": "f55c5a1dede39a98bdfe533c0e3def5f5dd476cece35a1e79cf04572a4739b30",
+    "static_evidence02\\ABC_tools_native_4x.png": "c80866b11b18b28d23b943e15efa663b75cf0c11036f5a6d32e4f6fdfaf39514",
+    "static_evidence02\\ABC_body_native_4x.png": "16aeb52cf6fe815ddddea9137c5f9ea96687ed86b679e21759a13e761244cdf3",
+    "static_evidence02\\ABC_tools_CPU47_1x.png": "8118391718a0d31b18d9f71027bba931842cfcc83b98073e492b2fc4f4d10aea",
+    "static_evidence02\\ABC_tools_CPU47_4x.png": "e35901e2fc00bf8bfe657d0d6108a6eb897451cafa86445dc90c2dab2c4dbfad",
+    "static_evidence02\\parts_native_4x.png": "b986462a40fe8ab2066b76f538f7efb3f06517e85d4d07e48c146e02a4a16256",
+    "static_evidence02\\A_load_arms_8x.png": "6e4866946afc26d2292be1f347c4f0d6ac8370b941d053420c35444344c8dacb",
+    "static_evidence02\\B_bridge_inert_arms_8x.png": "73490f203b32f07a3fe0be21b391d1192af65eae75b7e5a2e39e0556c23e3352",
+    "static_evidence02\\C_drive_arms_8x.png": "5cda90a9f5d3d909730e66abd243deaeead466b8fa38e3c10b2dced282a594a8",
+    "A_load\\revision01\\core_frame.png": "1680964cd8082b8f8d20c3187e0d08ed9ded9e0cfa31bf8df4a3f5e42661c777",
+    "A_load\\revision01\\core_layers_original.npz": "cd6cec20e05242be59ffe65d52fbea0bb44c562c638a06b98b9353fb6135368e",
+    "A_load\\core_frame.png": "46f82d55c268b05712c46572d17a3ed32f8d0f989e241aa7714f1d67d1255a62",
+    "A_load\\revision01\\left_arm_frame.png": "50cca80193d6946b0ee97331aa020eca526ce2f2528ced988be68a27488a3892",
+    "A_load\\revision01\\left_arm_layers_original.npz": "bc14308d92128f172cbcaa23b39143a7924b08d4a94adca6a0f643449bd5ba28",
+    "A_load\\left_arm_frame.png": "50cca80193d6946b0ee97331aa020eca526ce2f2528ced988be68a27488a3892",
+    "A_load\\revision01\\right_arm_frame.png": "c7d18c1f04913f5c4a3f748be893314520ea9aadf715b09033d34ea4b88e8dd8",
+    "A_load\\revision01\\right_arm_layers_original.npz": "14ea09cbe767000cfa74ac97910c31d05fe09e2bd27559617dc4e7cdfdf269b5",
+    "A_load\\right_arm_frame.png": "c7d18c1f04913f5c4a3f748be893314520ea9aadf715b09033d34ea4b88e8dd8",
+    "A_load\\revision01\\arms_frame.png": "918d9a12c52c6fa2dcca44ae811c57290518e4abac12fe8bce6b637c1fcc007f",
+    "A_load\\revision01\\arms_layers_original.npz": "3ba74afaaedd72f8bd4a77ca7c2d3c53a84f995d156ebe3cb635e9bdf547a385",
+    "A_load\\arms_frame.png": "918d9a12c52c6fa2dcca44ae811c57290518e4abac12fe8bce6b637c1fcc007f",
+    "A_load\\revision01\\body_frame.png": "e2dfacad19df18a003d98e697809d9e952a52050f1e7a5daae282f34fcd01781",
+    "A_load\\revision01\\body_layers_original.npz": "6ebf2d61b324de5b179c44751c9f812764b543b345ebaa7a68811ee8338f6465",
+    "A_load\\body_frame.png": "a6ce59ddb79e2fede155fa372287d13b8ee89c707b68314b80c4bc3ba9862f1e",
+    "B_bridge_inert\\revision01\\core_frame.png": "34063e55a3fa1b111f11b486053750342ebf5b3e711b6e55cf75ecc7882c2b81",
+    "B_bridge_inert\\revision01\\core_layers_original.npz": "1003ffe6dd4b585acf3e7a3ac320cdaf487f853ada868b5dfaf551d38fc35f59",
+    "B_bridge_inert\\core_frame.png": "830c23335b5fc2491e1a1587153c334893f8f779f8aa15836d3a3e323487760e",
+    "B_bridge_inert\\revision01\\left_arm_frame.png": "6c0174fcb547703b7ac09819fe1adaf9c020fc95d4a1bc2090408638a90f4b58",
+    "B_bridge_inert\\revision01\\left_arm_layers_original.npz": "4057a0d9fd4430b9ae6e775129660897cc60f016b97a664c4bf68dff5db55e92",
+    "B_bridge_inert\\left_arm_frame.png": "6c0174fcb547703b7ac09819fe1adaf9c020fc95d4a1bc2090408638a90f4b58",
+    "B_bridge_inert\\revision01\\right_arm_frame.png": "adb67e7589b41912a740b60527d5f49e3b3a52124dc72654943180e6d40a1591",
+    "B_bridge_inert\\revision01\\right_arm_layers_original.npz": "e90e55b1543e9c2653eb9994a2587c45b6f2010c8e87e177dc877bef6ef3b5e7",
+    "B_bridge_inert\\right_arm_frame.png": "adb67e7589b41912a740b60527d5f49e3b3a52124dc72654943180e6d40a1591",
+    "B_bridge_inert\\revision01\\arms_frame.png": "a2227bce0a21690d2227002c114e56219ad9783b63a1db219827597db7514c44",
+    "B_bridge_inert\\revision01\\arms_layers_original.npz": "dbb31c571e0be333ed671f1cee4033f181c427fcad10eff662e5ba852bebdedb",
+    "B_bridge_inert\\arms_frame.png": "a2227bce0a21690d2227002c114e56219ad9783b63a1db219827597db7514c44",
+    "B_bridge_inert\\revision01\\body_frame.png": "5fadaef85dc8a3cefc68bb2908ac6b823b62198fe1b468fd651a2f45fe4292ed",
+    "B_bridge_inert\\revision01\\body_layers_original.npz": "e913a94af926e4e8031a219768a676808559e280d48317036151749408f4c63f",
+    "B_bridge_inert\\body_frame.png": "d08f38e8472971722421e2d5831e037e6fe28e70b4d0b5b4b7f02c42e1cb855c",
+    "C_drive\\revision01\\core_frame.png": "1609426e8db7465cef3f6354ef9f4568d911991e73db8a52b3ba0d73fbda4942",
+    "C_drive\\revision01\\core_layers_original.npz": "413e5e553f57d7b39ca2afce06b35935a86937f54f4c7a1f6acb0d2d4ddc6bac",
+    "C_drive\\core_frame.png": "da95408d436fa11a9fd4cd25ce9fed95422185deabf5ab9aaf0a861c1610fc83",
+    "C_drive\\revision01\\left_arm_frame.png": "495533f9ef21da8dec32697eae061c4c51d237b7c27b2a600af677e8877179a5",
+    "C_drive\\revision01\\left_arm_layers_original.npz": "3416783d9d37b8d343daff962adea172c2248174258cdc522d7628bc5c224b50",
+    "C_drive\\left_arm_frame.png": "495533f9ef21da8dec32697eae061c4c51d237b7c27b2a600af677e8877179a5",
+    "C_drive\\revision01\\right_arm_frame.png": "d24d4750146f50bed35b9289b701c7d7595df386eb46d9c6eb22cf5dbc35cdfa",
+    "C_drive\\revision01\\right_arm_layers_original.npz": "099651f80259a0ecfa7207833caa846452e2d47b6551e5ceae8befe3a930a980",
+    "C_drive\\right_arm_frame.png": "d24d4750146f50bed35b9289b701c7d7595df386eb46d9c6eb22cf5dbc35cdfa",
+    "C_drive\\revision01\\arms_frame.png": "ce10c29baadccdfc772b48b5252df21a3e64c4cae072dc3f9a23393e124e9bfb",
+    "C_drive\\revision01\\arms_layers_original.npz": "cd07fde704725c1f388717470ee71d6d294737b97f66f154dab6690e8ddf6615",
+    "C_drive\\arms_frame.png": "ce10c29baadccdfc772b48b5252df21a3e64c4cae072dc3f9a23393e124e9bfb",
+    "C_drive\\revision01\\body_frame.png": "f60d218ff4e111617ef59cb9d152b0841557b579eed700a8bfbafaaef098c27b",
+    "C_drive\\revision01\\body_layers_original.npz": "b661bef6c6abb097c2aebd2a89ba5777109c75d6412588e1259226b841892bec",
+    "C_drive\\body_frame.png": "3d1097c37e92cfdbe2ac1749abc27008d70485751348b7034f3c901a007325e8"
+  },
+  "sources_stable": true,
+  "poses": [
+    {
+      "pose": "A_load",
+      "directory": "A_load/revision01",
+      "palms": {
+        "L": {
+          "point": [
+            20,
+            32
+          ],
+          "RGBA": [
+            253,
+            183,
+            125,
+            255
+          ],
+          "core_occludes": false,
+          "components4": [
+            78
+          ],
+          "skin_is_whole_arm_image_not_socket_overlay": true
+        },
+        "R": {
+          "point": [
+            46,
+            25
+          ],
+          "RGBA": [
+            253,
+            183,
+            125,
+            255
+          ],
+          "core_occludes": false,
+          "components4": [
+            77
+          ],
+          "skin_is_whole_arm_image_not_socket_overlay": true
+        }
+      },
+      "body_recomposition_exact": true,
+      "body_components4": [
+        1126
+      ],
+      "sole_rows56_57_exact": true,
+      "changed_rows_initial_to_revision01": [
+        55
+      ],
+      "changed_pixels_boot_revision": 16
+    },
+    {
+      "pose": "B_bridge_inert",
+      "directory": "B_bridge_inert/revision01",
+      "palms": {
+        "L": {
+          "point": [
+            40,
+            21
+          ],
+          "RGBA": [
+            253,
+            183,
+            125,
+            255
+          ],
+          "core_occludes": true,
+          "components4": [
+            93
+          ],
+          "skin_is_whole_arm_image_not_socket_overlay": true
+        },
+        "R": {
+          "point": [
+            38,
+            27
+          ],
+          "RGBA": [
+            253,
+            183,
+            125,
+            255
+          ],
+          "core_occludes": false,
+          "components4": [
+            81
+          ],
+          "skin_is_whole_arm_image_not_socket_overlay": true
+        }
+      },
+      "body_recomposition_exact": true,
+      "body_components4": [
+        1027
+      ],
+      "sole_rows56_57_exact": true,
+      "changed_rows_initial_to_revision01": [
+        55
+      ],
+      "changed_pixels_boot_revision": 16
+    },
+    {
+      "pose": "C_drive",
+      "directory": "C_drive/revision01",
+      "palms": {
+        "L": {
+          "point": [
+            36,
+            38
+          ],
+          "RGBA": [
+            253,
+            183,
+            125,
+            255
+          ],
+          "core_occludes": true,
+          "components4": [
+            79
+          ],
+          "skin_is_whole_arm_image_not_socket_overlay": true
+        },
+        "R": {
+          "point": [
+            33,
+            42
+          ],
+          "RGBA": [
+            253,
+            183,
+            125,
+            255
+          ],
+          "core_occludes": true,
+          "components4": [
+            94
+          ],
+          "skin_is_whole_arm_image_not_socket_overlay": true
+        }
+      },
+      "body_recomposition_exact": true,
+      "body_components4": [
+        952
+      ],
+      "sole_rows56_57_exact": true,
+      "changed_rows_initial_to_revision01": [
+        55
+      ],
+      "changed_pixels_boot_revision": 16
+    }
+  ],
+  "failures": [],
+  "reviewer_wrote_only_this_directory": true,
+  "note": "Skin labels and connectivity were inspected with complete arm PNGs; numerical presence alone does not approve the motion."
+}

@@ -1,0 +1,293 @@
+extends SceneTree
+## Complete S cycle accepted; native Main integration remains pending.
+## Main's native input/action/contact/seed transaction; presentation subclass only.
+const PILOT_PATH="res://scripts/review/main_seed_south01.gd"
+const Body=preload("res://scripts/review/seed_south_body01.gd")
+const Actions=preload("res://scripts/action_definitions.gd")
+const Grid=preload("res://scripts/world_grid.gd")
+const Work=preload("res://scripts/work_intent.gd")
+const Driver=preload("res://tests/real_input_driver.gd")
+const Shutdown=preload("res://tests/scene_shutdown.gd")
+const FREEZE="res://assets/art/action_v6/seed_south_pose01/integration_s03/source_freeze03.json"
+const SEEDS={"seed":"turnip","seed_carrot":"carrot"}
+const MS=[0,20,50,80,120,160,190,220,250,280,300]
+var output_root:=""
+var capture:=false
+var main: Node
+var game: Node
+var driver: RefCounted
+var private_dir:=""
+var old_override:=""
+var checks:=0
+var failures: Array[String]=[]
+var rows: Array[Dictionary]=[]
+var cases: Array[Dictionary]=[]
+var guards: Array[Dictionary]=[]
+var focus_lost:=false
+
+func _initialize() -> void:_run.call_deferred()
+func check(ok: bool,label: String) -> void:
+	checks+=1
+	if not ok:failures.append(label);push_error(label)
+func hashes() -> Dictionary:
+	var result: Dictionary={}
+	var freeze: Dictionary=JSON.parse_string(FileAccess.get_file_as_string(FREEZE))
+	for path: String in freeze.sources:result[path]=FileAccess.get_sha256(path)
+	result[FREEZE]=FileAccess.get_sha256(FREEZE)
+	return result
+
+func abort_setup(reason: String) -> void:
+	check(false,reason)
+	var teardown: Dictionary={"scope":"No scene was instantiated"}
+	if is_instance_valid(main):
+		teardown=await Shutdown.shutdown(self,main);main=null
+	if is_instance_valid(game) and not private_dir.is_empty():game.save_override=old_override
+	if not private_dir.is_empty():
+		for filename: String in DirAccess.get_files_at(private_dir):DirAccess.remove_absolute(private_dir+"/"+filename)
+		DirAccess.remove_absolute(private_dir)
+	var report: Dictionary={"scope":"SETUP ABORT before real input/cases; not a gameplay failure or successful native gate","setup_aborted":true,"reason":reason,"checks":checks,"failures":failures,"cases":[],"rows":[],"personal_save_accessed":false,"private_override_restored":not is_instance_valid(game) or str(game.save_override)==old_override,"teardown":teardown}
+	var file: FileAccess=FileAccess.open(output_root+"/setup_abort03.json",FileAccess.WRITE)
+	if file!=null:file.store_string(JSON.stringify(report,"\t",true,true));file.close()
+	quit(1)
+
+func _run() -> void:
+	for arg: String in OS.get_cmdline_user_args():
+		if arg=="--capture" and not capture:capture=true
+		elif arg.begins_with("--evidence-root=") and output_root.is_empty():output_root=arg.trim_prefix("--evidence-root=")
+		else:push_error("Only --capture/one --evidence-root accepted");quit(2);return
+	if capture and DisplayServer.get_name()=="headless":quit(2);return
+	if output_root.is_empty():output_root="res://test-results/seed_S_current_%d_%d"%[OS.get_process_id(),Time.get_ticks_usec()]
+	if not output_root.begins_with("res://test-results/") or ".." in output_root or "\\" in output_root or DirAccess.dir_exists_absolute(output_root):quit(2);return
+	DirAccess.make_dir_recursive_absolute(output_root)
+	var freeze: Dictionary=JSON.parse_string(FileAccess.get_file_as_string(FREEZE))
+	check(freeze.get("status")=="prepared_after_source_cycle_gate","Source cycle accepted; integration pilot remains pending, not family publication")
+	var before:=hashes()
+	for path: String in freeze.sources:check(before[path]==freeze.sources[path],"Exact pilot source "+path)
+	check(Actions.duration("seed")==0.320 and Actions.contact_time("seed")==0.160,"Native seed clock320/160")
+	root.size=Vector2i(960,540);root.content_scale_size=Vector2i(960,540)
+	root.focus_exited.connect(func():focus_lost=true)
+	game=root.get_node_or_null("Game")
+	if game==null:
+		await abort_setup("Game autoload missing before deferred Main load");return
+	old_override=str(game.save_override)
+	if not old_override.is_empty():
+		await abort_setup("Competing private progress owner");return
+	# Main-derived scripts resolve Game only after autoload registration.
+	var pilot_script: Script=load(PILOT_PATH)
+	if pilot_script==null or not pilot_script.can_instantiate():
+		await abort_setup("Deferred Main-derived Script unavailable or cannot instantiate");return
+	private_dir="user://seed_S_current_%d_%d"%[OS.get_process_id(),Time.get_ticks_usec()]
+	DirAccess.make_dir_recursive_absolute(private_dir);game.save_override=private_dir+"/state.json"
+	var instance: Variant=pilot_script.new()
+	if not instance is Node2D:
+		if instance is Object:instance.free()
+		await abort_setup("Deferred Main-derived instance is not a Node2D");return
+	main=instance;main.seed_review_enabled=true;root.add_child(main);main.set_process(false)
+	if main.world==null or main.ui==null or main.art==null or main.music==null or main.seed_body==null or not main.seed_review_errors.is_empty():
+		await abort_setup("Main/source initialization failed; skip driver and all cases");return
+	driver=Driver.new(main,1.0/60.0)
+	check(await driver.activate_button("Nova história"),"Real title new story input")
+	check(await driver.activate_button("Abrir a porta"),"Real prologue exit input")
+	main.music.set_volume(0)
+	check(main.seed_review_errors.is_empty() and main.seed_body!=null,"Body-only pilot source configured")
+	if capture:root.grab_focus();DisplayServer.window_move_to_foreground();await driver.settle(8)
+	for seed: String in SEEDS:
+		for rate: int in [30,60,144]:
+			for condition: String in ["valid","empty","incompatible","no_seed"]:
+				var state: Dictionary=await arena(seed,rate,condition,"%s_%d_%s"%[seed,rate,condition])
+				await begin(state);await finish(state)
+				cases.append(summary(state))
+	await guard_capture_species()
+	await guard_pause()
+	await guard_boundaries()
+	await guard_no_energy_repeat()
+	await guard_cancel_map()
+	await guard_save()
+	await guard_title()
+	for message: String in driver.failures:check(false,"InputDriver "+message)
+	check(main.seed_review_errors.is_empty(),"No selected body-only rendering error")
+	check(cases.size()==24,"Two species x3rates x4contexts =24 real gestures")
+	if capture:check(main.seed_review_draws>0 and not focus_lost,"Actual subclass drew while viewport stayed focused")
+	var after:=hashes();check(before==after,"Source and every normal baseline unchanged")
+	driver.release_all();driver.main=null;driver.tree=null;driver=null
+	var teardown: Dictionary=await Shutdown.shutdown(self,main);main=null
+	check(teardown.released,"Scene/audio released")
+	var report: Dictionary={"scope":"Pending opt-in seed S native-controller pilot. Presentation subclass only; no Core/Motion manifest injection. Actual InputEvent gestures. No family/art/publication approval.","checks":checks,"failures":failures,"capture":capture,"cases":cases,"guards":guards,"rows":rows,"sources_before":before,"sources_after":after,"focus_lost":focus_lost,"personal_save_accessed":false,"teardown":teardown}
+	var file:=FileAccess.open(output_root+"/report01.json",FileAccess.WRITE);file.store_string(JSON.stringify(report,"\t",true,true));file.close()
+	game.save_override=""
+	for filename: String in DirAccess.get_files_at(private_dir):DirAccess.remove_absolute(private_dir+"/"+filename)
+	DirAccess.remove_absolute(private_dir)
+	print("SEED S CURRENT | checks="+str(checks)+" | failures="+str(failures.size()))
+	quit(0 if failures.is_empty() else 1)
+
+func arena(seed: String,rate: int,condition: String,label: String,energy: float=100.0) -> Dictionary:
+	driver.release_all();main.ui.close();game.new_game();game.energy=energy;game.action_rest=30.0;game.minutes=480
+	game.inventory.seed=8;game.inventory.seed_carrot=8;game.selected_seed=seed
+	if condition=="no_seed":game.inventory[seed]=0
+	driver.dt=1.0/rate
+	var target:=Vector2i(20,21) if condition!="incompatible" else Vector2i(20,15)
+	var offset:=Vector2(0.375,0.4375)
+	var spawn: Vector2=Grid.center(target-Vector2i(0,2))+offset
+	main.set_region("forest" if condition=="incompatible" else "farm",spawn,false)
+	for key: String in ["props","obstacles","decks","resources","bugs","exits","portals","interactions","surface_meshes","ground_details"]:main.world.get(key).clear()
+	main.world.water_polygon=PackedVector2Array();main.enemies.clear()
+	if condition=="incompatible":main.world.resources.append({"id":"seed-incompatible:"+label,"kind":"stone","pos":Grid.center(target),"tile_origin":target,"tile_size":Vector2i.ONE,"hp":20})
+	if condition!="empty":game.plots["%d,%d"%[target.x,target.y]]={"tilled":true,"planted":false,"watered":false,"age":0,"crop_id":"","regrowing":false}
+	main.world.refresh_resource_navigation()
+	check(main.hero==spawn,"Only declared fixture initial spawn "+label)
+	check(await driver.walk_to(Grid.center(target-Vector2i(0,1))+offset),"Real S approach "+label)
+	driver.steer(Vector2.DOWN);driver.step();driver.release_all();await driver.advance(0.25)
+	check(Grid.target_cell(main.hero,Work.heading(main.facing))==target,"Input facing selects intended cell "+label)
+	await driver.tap_key(KEY_2)
+	return {"case":label,"seed":seed,"crop":SEEDS[seed],"rate":rate,"condition":condition,"target":target,"origin":main.hero,"seconds":0.0,"tokens":0,"sequence":0,"effect":false,"initial_energy":float(game.energy),"expected_energy":float(game.energy),"expected_rest":float(game.action_rest),"inventory":game.inventory.duplicate(true),"money":game.money,"skills":game.skills.duplicate(true),"captured":{},"capture":capture and rate==60,"started":false}
+
+func begin(state: Dictionary) -> void:
+	await driver.tap_key(KEY_SPACE)
+	check(main.tool_action_timer==0.320 and main.tool_timeline_contact()==0.160,"Real Space free seed320/160 "+str(state.case))
+	check(main.pending_tool_action.get("seed_id")==state.seed,"Capture selected seed at start")
+	check(main.active_work_intent.get("family")=="seed" and main.active_work_intent.get("cell")==state.target and main.active_work_intent.get("origin")==state.origin,"Capture family/cell/feet through real input")
+	state.captured=main.active_work_intent.duplicate(true);state.started=true
+	await record(state)
+
+func step(state: Dictionary) -> void:
+	var was_pending: bool=not main.pending_tool_action.is_empty()
+	var active: bool=main.started and not main.ui.modal
+	var expected_contact:=false
+	if active:
+		state.seconds+=driver.dt
+		state.expected_rest=maxf(0,float(state.expected_rest)-driver.dt)
+		check(float(state.expected_rest)>0,"Declared rest fixture excludes regeneration ambiguity")
+		expected_contact=was_pending and float(state.seconds)>=0.160-1e-12
+		if expected_contact and state.condition=="valid" and not state.effect and float(state.expected_energy)>=3.0:
+			state.effect=true;state.expected_energy-=3.0;state.expected_rest=0.700
+	driver.step()
+	if was_pending and main.pending_tool_action.is_empty():
+		state.tokens+=1
+		check(expected_contact,"Token consumed only first crossing160ms")
+	check(absf(game.energy-float(state.expected_energy))<1e-5 and absf(game.action_rest-float(state.expected_rest))<1e-9,"Independent per-step energy/rest,3onlyvalid")
+	check(bool(game.plot_status(state.target).planted)==bool(state.effect),"Plant only valid captured target")
+	var expected: Dictionary=state.inventory.duplicate(true)
+	if state.effect:expected[state.seed]=int(expected[state.seed])-1
+	check(same(expected,game.inventory),"Only captured species decremented once, no reward")
+	check(game.money==state.money and same(game.skills,state.skills),"No spurious money/XP reward")
+	if state.effect:check(game.plot_status(state.target).crop_id==state.crop,"Captured species determines actual crop")
+	if main.tool_action_timer>0:
+		check(main.hero==state.origin and main.active_work_intent==state.captured,"No alignment snap, captured work immutable")
+	await record(state)
+
+func record(state: Dictionary) -> void:
+	var motion: Dictionary=main.motion_snapshot()
+	var row: Dictionary={"case":state.case,"seconds":state.seconds,"phase":motion.phase,"family":motion.equipment_kind,"selected_seed":game.selected_seed,"selected_slot":main.tool,"captured_seed":state.seed,"pending":not main.pending_tool_action.is_empty(),"energy":game.energy,"effect":state.effect,"tokens":state.tokens,"key":-1,"body_only":false,"grain":{},"feet":[main.hero.x,main.hero.y]}
+	if main.tool_action_timer>0:
+		var pose: Dictionary=main.seed_review_pose(float(motion.phase),main.hero)
+		check(pose.get("valid",false) and pose.get("equipment_mode")=="none","Actual Main review selects body-only pose")
+		var expected_key:=0
+		for i: int in range(1,11):
+			if float(state.seconds)/.320+1e-12>=MS[i]/320.0:expected_key=i
+		check(absf(float(motion.phase)-float(state.seconds)/.320)<1e-12 and int(pose.get("frame",-1))==expected_key,"Independent clock/key mapping during native action")
+		row.key=pose.get("frame",-1);row.body_only=true;row.grain=pose.get("grain",{})
+	if state.capture:
+		main.queue_redraw();await process_frame;await RenderingServer.frame_post_draw
+		check(DisplayServer.window_is_focused() and not focus_lost and not main._app_interrupted,"Continuous focus during original viewport capture")
+		var folder: String=output_root+"/frames/"+str(state.case);DirAccess.make_dir_recursive_absolute(folder)
+		var path:=folder+"/%04d.png"%int(state.sequence)
+		var image: Image=root.get_texture().get_image();check(image.get_size()==Vector2i(960,540) and image.save_png(path)==OK,"Save original viewport")
+		row.path=path;row.png_sha256=FileAccess.get_sha256(path)
+	state.sequence+=1;rows.append(row)
+
+func finish(state: Dictionary) -> void:
+	while main.tool_action_timer>0 and state.seconds<0.6:await step(state)
+	check(main.tool_action_timer==0 and main.pending_tool_action.is_empty() and main.active_work_intent.is_empty(),"Recovery releases to ordinary idle")
+	check(state.tokens==1 and state.seconds>=.320-1e-12 and state.seconds<.320+driver.dt+1e-12,"Single token and320ms endpoint")
+	check(bool(state.effect)==(state.condition=="valid" and state.initial_energy>=3),"Expected final validity/cost/effect")
+	if state.condition=="incompatible":check(main.world.resources[0].hp==20,"Seed does not damage stone")
+
+func summary(state: Dictionary) -> Dictionary:
+	return {"case":state.case,"seed":state.seed,"condition":state.condition,"rate":state.rate,"tokens":state.tokens,"planted":state.effect,"energy":game.energy,"frames":state.sequence}
+
+func guard_capture_species() -> void:
+	var before:=failures.size();var s: Dictionary=await arena("seed",60,"valid","guard_frozen_species")
+	s.capture=false;await begin(s);await step(s)
+	await driver.tap_key(KEY_C)
+	check(await driver.activate_button("Selecionar Semente de cenoura"),"Actual seed menu changes next selected species")
+	check(game.selected_seed=="seed_carrot" and main.pending_tool_action.seed_id=="seed","Captured species survives selection menu")
+	await driver.tap_key(KEY_3)
+	check(main.tool==2,"Actual slot change during seed action")
+	await finish(s)
+	check(game.plot_status(s.target).crop_id=="turnip" and game.count("seed_carrot")==8,"Current species/slot cannot retarget captured planting")
+	guards.append({"id":"species_slot_frozen","passed":before==failures.size()})
+
+func guard_pause() -> void:
+	var before:=failures.size();var s: Dictionary=await arena("seed",60,"valid","guard_pause");s.capture=false
+	await begin(s);await step(s);await driver.tap_key(KEY_ESCAPE)
+	var timer: float=main.tool_action_timer
+	for i: int in range(20):await step(s)
+	check(main.ui.modal and main.tool_action_timer==timer and s.tokens==0,"Actual pause freezes seed clock/contact/cost")
+	await driver.tap_key(KEY_ESCAPE);await finish(s)
+	guards.append({"id":"pause_freezes","passed":before==failures.size()})
+
+func guard_boundaries() -> void:
+	var before:=failures.size();var s: Dictionary=await arena("seed",60,"valid","guard_boundaries");s.capture=false
+	await begin(s);driver.dt=.159999;await step(s);check(s.tokens==0 and not s.effect,"159999us before contact")
+	driver.dt=.000001;await step(s);check(s.tokens==1 and s.effect,"160000us single contact")
+	driver.dt=.159999;await step(s);check(main.tool_action_timer>0,"319999us active")
+	driver.dt=.000001;await step(s);check(main.tool_action_timer==0 and s.tokens==1,"320000us idle without duplicate")
+	guards.append({"id":"literal_boundaries","passed":before==failures.size()})
+
+func guard_no_energy_repeat() -> void:
+	var before:=failures.size();var low: Dictionary=await arena("seed",60,"valid","guard_no_energy",0.0);low.capture=false
+	await begin(low);await finish(low)
+	check(not low.effect and game.energy==0 and game.count("seed")==8,"No-energy free gesture has no plant or cost")
+	var repeated: Dictionary=await arena("seed",60,"valid","guard_repeat");repeated.capture=false
+	await begin(repeated);await finish(repeated)
+	var plots: Dictionary=game.plots.duplicate(true)
+	repeated.seconds=0.0;repeated.tokens=0
+	await begin(repeated);await finish(repeated)
+	check(same(plots,game.plots) and game.energy==97 and game.count("seed")==7,"Repeated seed gesture cannot plant twice or duplicate cost")
+	guards.append({"id":"no_energy_and_already_planted","passed":before==failures.size()})
+
+func guard_cancel_map() -> void:
+	var before:=failures.size();var s: Dictionary=await arena("seed",60,"valid","guard_map_cancel");s.capture=false
+	await begin(s);await step(s)
+	# External map transition calls the normal public boundary. It is declared
+	# separately from user-driven gesture/approach, not disguised as input.
+	main.set_region("town",Vector2(600,500),false)
+	check(main.tool_action_timer==0 and main.pending_tool_action.is_empty(),"Normal map boundary cancels pending seed")
+	await driver.advance(.4)
+	check(not game.plot_status(s.target).planted and game.count("seed")==8 and game.energy==100,"Cancelled map action cannot commit later")
+	guards.append({"id":"declared_external_map_boundary","passed":before==failures.size()})
+
+func guard_save() -> void:
+	var before:=failures.size();var s: Dictionary=await arena("seed_carrot",60,"valid","guard_save");s.capture=false
+	await begin(s);await finish(s)
+	var inventory: Dictionary=game.inventory.duplicate(true);var plots: Dictionary=game.plots.duplicate(true);var energy: float=game.energy
+	check(game.save_override.begins_with(private_dir+"/"),"Save confined to own run")
+	check(game.save_game(),"Native save after actual seed effect")
+	game.new_game();check(game.load_game(),"Native load own progress")
+	check(same(inventory,game.inventory) and same(plots,game.plots) and game.energy==energy,"Exact JSON numeric inventory/plots/energy roundtrip")
+	check(main.pending_tool_action.is_empty() and main.tool_action_timer==0,"No settled action replay after load")
+	guards.append({"id":"private_native_save_load","passed":before==failures.size()})
+
+func guard_title() -> void:
+	var before:=failures.size();var s: Dictionary=await arena("seed",60,"valid","guard_title_cancel");s.capture=false
+	await begin(s);await step(s);await driver.tap_key(KEY_ESCAPE)
+	check(await driver.activate_button("Menu principal"),"Actual pause-to-title cancellation")
+	await driver.advance(.4)
+	check(not main.started and main.pending_tool_action.is_empty() and main.tool_action_timer==0,"Title clears pending action")
+	check(not game.plot_status(s.target).planted and game.count("seed")==8 and game.energy==100,"Title cancellation gives no delayed plant/reward/cost")
+	guards.append({"id":"actual_title_cancellation","passed":before==failures.size()})
+
+func same(a: Variant,b: Variant) -> bool:
+	if (a is float or a is int) and(b is float or b is int):return is_finite(float(a)) and is_finite(float(b)) and float(a)==float(b)
+	if typeof(a)!=typeof(b):return false
+	if a is Dictionary:
+		if a.size()!=b.size():return false
+		for key: Variant in a:
+			if not b.has(key) or not same(a[key],b[key]):return false
+		return true
+	if a is Array:
+		if a.size()!=b.size():return false
+		for i: int in range(a.size()):
+			if not same(a[i],b[i]):return false
+		return true
+	return a==b

@@ -1,0 +1,918 @@
+{
+  "schema_version": 1,
+  "scope": "Review-only E watering four-material family01. SAME accepted canonical64 source03 body/rig/clock/flow; three native manual material ramps on identical own starter can geometry. Seven PNGs, no body-by-tier generation, no other direction or normal publication.",
+  "authoring_clock": {
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "executed": false
+  },
+  "fluid": {
+    "spout": "equipment.working_edge",
+    "landing": "clip.contact_native",
+    "keys": [
+      6,
+      7
+    ],
+    "start_seconds": 0.21,
+    "end_seconds": 0.29,
+    "authority": "presentation_only; native gameplay event remains separate",
+    "spout_is_not_landing": true
+  },
+  "actors": {
+    "hero": {
+      "families": {
+        "watering": {
+          "directions": {
+            "right": {
+              "revision": 2,
+              "dataset_id": "hero_watering_east_starter_cycle02",
+              "review_status": "pending_rebased_E_starter_cycle_native_and_optical_review",
+              "contact_phase": 0.5,
+              "contact_frame": 6,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32.0,
+                60.0
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.7872314453125,
+                60.0
+              ],
+              "frames": [
+                {
+                  "start_phase": 0.0,
+                  "duration_ms": 20,
+                  "authored_key": "own_idle_start",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        8,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        8,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        8,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      28.0,
+                      47.0
+                    ],
+                    "secondary_hand": [
+                      28.0,
+                      47.0
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": false,
+                    "origin": [
+                      28.0,
+                      47.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.047619047619047616,
+                  "duration_ms": 30,
+                  "authored_key": "reach_before_draw",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        104,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        104,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        104,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      31.0,
+                      43.0
+                    ],
+                    "secondary_hand": [
+                      32.0,
+                      44.0
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": false,
+                    "origin": [
+                      31.0,
+                      43.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.11904761904761904,
+                  "duration_ms": 30,
+                  "authored_key": "draw_can_low",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        200,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        200,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        200,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      34.0,
+                      39.0
+                    ],
+                    "secondary_hand": [
+                      32.0,
+                      44.0
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      34.0,
+                      39.0
+                    ],
+                    "rotation": -0.06981317007977318,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.19047619047619047,
+                  "duration_ms": 40,
+                  "authored_key": "lift_and_support",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        296,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        296,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        296,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      37.0,
+                      36.0
+                    ],
+                    "secondary_hand": [
+                      30.0,
+                      47.0
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      37.0,
+                      36.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.2857142857142857,
+                  "duration_ms": 40,
+                  "authored_key": "rebased_prepare04",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        392,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        392,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        392,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      40.0,
+                      35.0
+                    ],
+                    "secondary_hand": [
+                      33.0,
+                      46.0
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      40.0,
+                      35.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.38095238095238093,
+                  "duration_ms": 50,
+                  "authored_key": "tilt_toward_pour",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        488,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        488,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        488,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      41.0,
+                      35.0
+                    ],
+                    "secondary_hand": [
+                      32.0,
+                      44.0
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      41.0,
+                      35.0
+                    ],
+                    "rotation": 0.20943951023931956,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "duration_ms": 40,
+                  "authored_key": "rebased_pour04",
+                  "flow_on": true,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        584,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        584,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        584,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      41.0,
+                      36.0
+                    ],
+                    "secondary_hand": [
+                      30.0,
+                      43.0
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      41.0,
+                      36.0
+                    ],
+                    "rotation": 0.4363323129985824,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5952380952380952,
+                  "duration_ms": 40,
+                  "authored_key": "flow_hold04",
+                  "flow_on": true,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        680,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        680,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        680,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      41.0,
+                      36.0
+                    ],
+                    "secondary_hand": [
+                      30.0,
+                      43.0
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      41.0,
+                      36.0
+                    ],
+                    "rotation": 0.4363323129985824,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.6904761904761905,
+                  "duration_ms": 40,
+                  "authored_key": "close_flow_and_untilt",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        776,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        776,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        776,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      40.0,
+                      35.0
+                    ],
+                    "secondary_hand": [
+                      31.0,
+                      44.0
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      40.0,
+                      35.0
+                    ],
+                    "rotation": 0.20943951023931956,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.7857142857142857,
+                  "duration_ms": 40,
+                  "authored_key": "lower_and_release_support",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        872,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        872,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        872,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      35.0,
+                      39.0
+                    ],
+                    "secondary_hand": [
+                      32.0,
+                      44.0
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      35.0,
+                      39.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.8809523809523809,
+                  "duration_ms": 30,
+                  "authored_key": "stow_and_lower_hand",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        968,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        968,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        968,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      30.0,
+                      44.0
+                    ],
+                    "secondary_hand": [
+                      32.0,
+                      43.0
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": false,
+                    "origin": [
+                      30.0,
+                      44.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.9523809523809523,
+                  "duration_ms": 20,
+                  "authored_key": "own_idle_end",
+                  "flow_on": false,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png",
+                      "rect": [
+                        1064,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png",
+                      "rect": [
+                        1064,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png",
+                      "rect": [
+                        1064,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      28.0,
+                      47.0
+                    ],
+                    "secondary_hand": [
+                      28.0,
+                      47.0
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": false,
+                    "origin": [
+                      28.0,
+                      47.0
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "watering": {
+      "starter": {
+        "east_can02": {
+          "id": "watering_starter_east_cycle02",
+          "dataset_id": "hero_watering_east_starter_cycle02",
+          "path": "res://assets/art/action_v6/watering_east_pose01/tool02/full.png",
+          "rect": [
+            0,
+            0,
+            44,
+            36
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            14,
+            6
+          ],
+          "grip_secondary": [
+            7,
+            17
+          ],
+          "working_edge": [
+            35,
+            12
+          ],
+          "working_polygon": [
+            [
+              35,
+              12
+            ]
+          ]
+        }
+      },
+      "copper": {
+        "east_can02": {
+          "id": "watering_copper_east_material01",
+          "dataset_id": "hero_watering_east_starter_cycle02",
+          "path": "res://assets/art/action_v6/watering_east_pose01/materials_e01/native_sources01/watering-can-e-copper01/full.png",
+          "rect": [
+            0,
+            0,
+            44,
+            36
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            14,
+            6
+          ],
+          "grip_secondary": [
+            7,
+            17
+          ],
+          "working_edge": [
+            35,
+            12
+          ],
+          "working_polygon": [
+            [
+              35,
+              12
+            ]
+          ]
+        }
+      },
+      "iron": {
+        "east_can02": {
+          "id": "watering_iron_east_material01",
+          "dataset_id": "hero_watering_east_starter_cycle02",
+          "path": "res://assets/art/action_v6/watering_east_pose01/materials_e01/native_sources01/watering-can-e-iron01/full.png",
+          "rect": [
+            0,
+            0,
+            44,
+            36
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            14,
+            6
+          ],
+          "grip_secondary": [
+            7,
+            17
+          ],
+          "working_edge": [
+            35,
+            12
+          ],
+          "working_polygon": [
+            [
+              35,
+              12
+            ]
+          ]
+        }
+      },
+      "lunar": {
+        "east_can02": {
+          "id": "watering_lunar_east_material01",
+          "dataset_id": "hero_watering_east_starter_cycle02",
+          "path": "res://assets/art/action_v6/watering_east_pose01/materials_e01/native_sources01/watering-can-e-lunar01/full.png",
+          "rect": [
+            0,
+            0,
+            44,
+            36
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            14,
+            6
+          ],
+          "grip_secondary": [
+            7,
+            17
+          ],
+          "working_edge": [
+            35,
+            12
+          ],
+          "working_polygon": [
+            [
+              35,
+              12
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "source_hashes": {
+    "res://assets/art/action_v6/watering_east_pose01/materials_e01/native_sources01/watering-can-e-copper01/full.png": "05d77d33cea29061409cae9596ade47a4e25d8a82f37e03bea456a401889c6a1",
+    "res://assets/art/action_v6/watering_east_pose01/materials_e01/native_sources01/watering-can-e-iron01/full.png": "8e332f75e78c2d6412b8910f321c88100728cfd01315923e7928fb436bbce3fb",
+    "res://assets/art/action_v6/watering_east_pose01/materials_e01/native_sources01/watering-can-e-lunar01/full.png": "7f8ea07e09f93799d42822301206bfc1da58b93267576e01939c4eac46736f24",
+    "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/body_atlas.png": "5acd5a5c52808db19bb4c6e1415271fb525a3c06613225daadd6524f84bf219c",
+    "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/hands_atlas.png": "b2890313f0ea3a0c219840b77319443cd98e79447bdb7b5cc327a8de8ccb789d",
+    "res://assets/art/action_v6/watering_east_pose01/rig_cycle02/near_arm_atlas.png": "7e9c6bd2f08d7478502042af4f60282d16167e761e1ff6c945c33b112ca78541",
+    "res://assets/art/action_v6/watering_east_pose01/tool02/full.png": "edd8d35dd7698c49e61906a2677c90915a78e9d05a3084c46d5459a4103ad348"
+  },
+  "family_contract": {
+    "direction": "right",
+    "materials": [
+      "starter",
+      "copper",
+      "iron",
+      "lunar"
+    ],
+    "material_pairs": 4,
+    "all8_views_complete": false,
+    "normal_publication": false
+  }
+}

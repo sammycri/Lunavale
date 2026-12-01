@@ -1,0 +1,77 @@
+{
+  "verdict": "FAVORABLE_NORMAL_ROUTE04_INCREMENTAL_GATE_REGRESSION80_AND_SMOKE_PENDING",
+  "checks": 215,
+  "failures": [],
+  "normal_manifest_sha256": "a85903bbda314b23206cf7fb4e06ab010f19857d839d9c38af71a456d96b5efd",
+  "normal_route": {
+    "memory_install": false,
+    "preview_enabled": false,
+    "mode": "production",
+    "normal_disk_bytes_identical_to_approved04": true
+  },
+  "native": {
+    "release04_production_headless01": {
+      "checks": 326441,
+      "cases": 288,
+      "rows": 29042,
+      "energy_steps": 28515,
+      "contacts": 582,
+      "source_poses": 400,
+      "gameplayPNGs": 0,
+      "decoderPNGs": 0,
+      "max_active_primary": 1.26552855968475,
+      "max_active_secondary": 1.28059577941895
+    },
+    "release04_production_gpu01": {
+      "checks": 33498,
+      "cases": 32,
+      "rows": 2642,
+      "energy_steps": 2627,
+      "contacts": 70,
+      "source_poses": 400,
+      "gameplayPNGs": 952,
+      "decoderPNGs": 32,
+      "max_active_primary": 1.13751721382141,
+      "max_active_secondary": 1.26809060573578
+    }
+  },
+  "selected_comparison": {
+    "count": 64,
+    "changed_RGBA_pixels": 0,
+    "actual_feet_camera_phase_key_timing_identical": true,
+    "fixed_crop": [
+      416,
+      224,
+      544,
+      360
+    ],
+    "sampling": "32contacts across allview/tiers +8views starter ordinarybefore,K0,lastactive,ordinaryendpoint. No tracking, artworkreconstruction or UIequivalence assertion."
+  },
+  "optical_files_opened": {
+    "docs\\evidence\\e1_hoe_publication_20261030\\independent_production_review01\\normal32_contacts_pairs1x.png": "a2eb0517ce702c5d6bf6f525f0e418fd65a9f7d7792b4cb4b1956537feee7439",
+    "docs\\evidence\\e1_hoe_publication_20261030\\independent_production_review01\\normal8_seams_pairs1x.png": "f22feed3fcda82a6fb054df6a85339238223ba103142fc713e61460ec206fd68",
+    "test-results/e1_hoe_full_family_20261030/release04_production_gpu01/native/frames/up_starter_60_valid/00031.png": "d96f540607fbcd5fb6a0a32edbf6fbe8c8fd7079b2cb5327254e7e7ca52c66cb"
+  },
+  "visual_findings": [
+    "Actual normalroute contacts retain the approved hoe rigidshape/materials/handplacement in all32pairs. Candidate and normal pairs are visually identical in fixed native1x crops.",
+    "K0, finalactive and ordinaryidle pairs across eightdirections retain stablebodyplacement; WraisedK0 is intentionallyauthored, Efinalactive equipment is inheritedacceptedtiming. No new normalroute seam or crop displacement observed.",
+    "N finalactive viewed in original960x540 viewport also retains stablehead/feet andordinaryidle body. Metadata/Core correction survives publicnormalreader route."
+  ],
+  "integrity_findings": [
+    "Normal manifest is byte-identical to approved04, read publicly from disk. Harness production branch requires exactprofile equality and has no candidateinstallation branch executed. No hero/facing assignment resets exist in harness.",
+    "Both strict records pin exact harness04 and logs, exit0, no timeout. 108inputs stable/current include correctedCore and52sourcePNGs; all952gameplayPNG and32separateendpoint hashes verified.",
+    "288 logicalcases and32GPUcases retain two contacts percase, one compatible soil effect andcost3 only firstvalidcycle; repeat/empty/incompatible cost0. Seven representativeguards pass, source400poses valid, all applicablegrips≤2, privateprogress/restore/teardown pass.",
+    "Every ledgerentry and activeframe origin/rig contract independentlyaggregated, without re-running engine or duplicating full524PNG artgate."
+  ],
+  "prerequisites_for_final_publication_gate": [
+    "Final80-regression receipt with all80positions passed and source/fixedreports restoration; do not infer from progress.",
+    "Updated animation-review smoke native record, with sourcechange confined to expected normalmanifest disk equality.",
+    "Root final checkpoint/documentation and any other explicitly requiredrelease checks."
+  ],
+  "limits": [
+    "This is favorable production-route evidence only; does not prematurely approve the running80suite, missing animation-review smoke, otheractionfamilies, campaign/E1 completion.",
+    "GPUmatrix32cases is60Hz. Headlessmatrix288covers30/60/144 and threeconditions. Capturesequence is simulation evidence, not realtimeFPS guarantee.",
+    "No Godot/window/normal/Core/source edit performed by reviewer. Only new evidence outputs authored."
+  ],
+  "technical_sha256": "736176d324084c0aa8cbfa8871c5e615b3cf8982b90ad19e47f13eb81e908038"
+}

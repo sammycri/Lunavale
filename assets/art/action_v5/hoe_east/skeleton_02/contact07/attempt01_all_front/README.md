@@ -1,0 +1,1 @@
+Primeira captura preservada: a ferramenta inteira ficava na profundidade10 e a sobra do cabo cruzava o rosto. Root aceitou a anatomia como rascunho, mas rejeitou o quadro final. Fixture arquivada confere byte a byte com o hash registrado, incluindo CRLF original. A revisão seguinte divide regiões da mesma fonte, sem modificar pixels, alcance ou âncoras.

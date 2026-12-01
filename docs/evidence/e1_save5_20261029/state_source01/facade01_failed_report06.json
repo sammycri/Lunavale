@@ -1,0 +1,214 @@
+{
+	"bounded_upgrade_cases": 14,
+	"case_count": 19,
+	"cases": [
+		{
+			"case": "zero_story1",
+			"digest": "0f0088293f5ce22d17beb0111e4b6a4c5cff536a63ef315b6ffe2919b686dec0",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s997:d1:story:f1",
+			"roster_size": 20,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "home_story4",
+			"digest": "d870444bcb37a9197d38d6498e8818d8b875d06e8741349fa5d7a82bfc79b145",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s82424:d1:story:f4",
+			"roster_size": 25,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "home_story5",
+			"digest": "cea0d22075fe57b252cff449d4bf67e009da968bb1c8f7cc3d8f1989cbf3720f",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s98376:d17:story:f5",
+			"roster_size": 25,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "negative_story7",
+			"digest": "207dc2b1999206df14a4b36491116beb464869bc2d5f8bd82a9fdd547b679855",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s-78436:d3:story:f7",
+			"roster_size": 28,
+			"unvisited_floor": 8
+		},
+		{
+			"case": "negative_story8",
+			"digest": "db21210424ec12367c226a60359df2abeab5daae501a9bfb76607456bbd5663b",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s-78436:d3:story:f8",
+			"roster_size": 30,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "modulo_positive_story12",
+			"digest": "b824110d7507054be87ec5659006f2279e12f309ded4e0f6b481cd0d0f22c848",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s2147495611:d12:story:f12",
+			"roster_size": 36,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "modulo_negative_lower_clamp",
+			"digest": "676853963ab28dbcce3186d43c68229fc34be9e97d23f38f91a101202cb1e24a",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s-2147482651:d1:story:f1",
+			"roster_size": 20,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "home_negative_floor_clamp",
+			"digest": "16c44eb947e1508f50fa4456779815f632bdb00c95bffcfffaef11bf2b32de8e",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s83421:d2:story:f1",
+			"roster_size": 20,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "home_upper_clamp",
+			"digest": "f7bbbb7188163c8d6d8c52d81260c54eca7656e91d6322f6eb90adef562a06d3",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s83421:d2:story:f12",
+			"roster_size": 36,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "beyond_double_positive_clamp",
+			"digest": "2d2d7bf9f16297de202b68f1c7d10a4d72870f8e86aadee96c3cbbd4b28df3f5",
+			"game_domain_upgrade_refused": true,
+			"namespace": "g1:s9007199254741990:d1:story:f12",
+			"pure_oracle_passed": true,
+			"reason_code": "invalid_world_context",
+			"world_seed": "9007199254740993"
+		},
+		{
+			"case": "beyond_double_negative_story1",
+			"digest": "833dae15380c536f1da73d0335496cc1ec58f310a6067206fd3eec4af1ec8d58",
+			"game_domain_upgrade_refused": true,
+			"namespace": "g1:s-9007199254377088:d365:story:f1",
+			"pure_oracle_passed": true,
+			"reason_code": "invalid_world_context",
+			"world_seed": "-9007199254740993"
+		},
+		{
+			"case": "near_int64_positive_endless13",
+			"digest": "57e2fabf3050d14d2c1d271a58d45b753cc19814b067ff6e7ade079f6a2564ab",
+			"game_domain_upgrade_refused": true,
+			"namespace": "g1:s9223372036854001994:d2:endless:f13",
+			"pure_oracle_passed": true,
+			"reason_code": "invalid_world_context",
+			"world_seed": "9223372036854000000"
+		},
+		{
+			"case": "near_int64_negative_endless100",
+			"digest": "f764076c41263f42fe83af16778d26f815f1f0e3b177d582dc5bda9b9db4c9f4",
+			"game_domain_upgrade_refused": true,
+			"namespace": "g1:s-9223372036853998006:d2:endless:f100",
+			"pure_oracle_passed": true,
+			"reason_code": "invalid_world_context",
+			"world_seed": "-9223372036854000000"
+		},
+		{
+			"case": "home_endless_lower_clamp",
+			"digest": "336936552a54df1c3434593e9d98d0e2751700babd949f7c8c1cd1de2c28714f",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s93391:d12:endless:f1",
+			"roster_size": 20,
+			"unvisited_floor": 2
+		},
+		{
+			"case": "home_endless12",
+			"digest": "1feb0194d94c4b4373a2176b0b5f279a59dddc92425a675321d1469506faa1c3",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s82424:d1:endless:f12",
+			"roster_size": 36,
+			"unvisited_floor": 13
+		},
+		{
+			"case": "home_endless13",
+			"digest": "8e07329eaa0f8d4773e36986168307309c4305a1e255333ee4960b9581374942",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s82424:d1:endless:f13",
+			"roster_size": 36,
+			"unvisited_floor": 14
+		},
+		{
+			"case": "home_endless_million",
+			"digest": "830094d60d9930e43b82da31e37d2a00b175b8e62139355e852bab4d3738ee8a",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s82424:d1:endless:f1000000",
+			"roster_size": 47,
+			"unvisited_floor": 1000001
+		},
+		{
+			"case": "home_story12",
+			"digest": "a22ef9366eea7fa0db639969008e61fe3d6cd3b14bd5f9d95f10ae0890353060",
+			"legacy_record_fields": 7,
+			"namespace": "g1:s82424:d1:story:f12",
+			"roster_size": 36,
+			"unvisited_floor": 7
+		},
+		{
+			"case": "v2_state",
+			"codec_schema": "lv_dungeon_layout_json_1",
+			"descriptor": {
+				"capability_keys": [
+					"copper/1x1",
+					"copper/2x2"
+				],
+				"day": 1,
+				"effective_seed": "82424",
+				"endless": false,
+				"generator_version": 2,
+				"placement_policy_id": "lv_tiles_v2_access_park_miller_01",
+				"requested_sizes": [
+					[
+						1,
+						1
+					],
+					[
+						2,
+						2
+					]
+				],
+				"terrain_source_sha256": "b72173c91403a7e8e37dd96eaaf4932c6853c5a03d9be00d4e88d6575a2abe9d"
+			},
+			"digest": "2694afa55888d05463fcb2b5c5821a4cb44edb7a41089221082ef1c3fcbe9805",
+			"namespace": "g2:s82424:d1:story:f1",
+			"ore_id": "ore:1:1:false:1"
+		}
+	],
+	"checks": 313,
+	"failures": [
+		"Unvisited floor of migrated exploration remains frozen V1"
+	],
+	"out_of_game_domain_refusals": 4,
+	"passed": false,
+	"pure_reference_cases": 18,
+	"scope": "Pure schema2 exploration/instance facade with 18 preserved pure V1 int64 oracles, 14 Game-domain legacy record upgrades and four correct refusals outside Game world-seed int53 domain. Future unvisited V1 floors, explicit V2 selection, canonical data registration, JSON domain, full-context delta updates and refusal controls. No Game/World/Main consumer, actual Save5/V4 file migration, input, art, distribution, reward, benchmark of 512 floors, export or E1 completion is claimed.",
+	"sources_after": {
+		"res://docs/evidence/e1_tile_alignment_20261022/dungeon_v1_reference01.json": "9b34ff5114bd5a48284c35d6a5cfae3d48942bcb54326d10e5652e1521a8177b",
+		"res://scripts/dungeon_generator.gd": "505e0b88757d8fada44c646f3dcce376c6a6ce1073f9fdef2ce40416efc07b0e",
+		"res://scripts/dungeon_persistence.gd": "e7daea2fc70ad6411593e765a4e84b8490db4c22a8936cdda0db722b6fe41bc5",
+		"res://scripts/generation/dungeon_exploration_state.gd": "fa2f05e76bf150631921ab1400c925c27e6cebac3fcb6ab21785b5e759b7c56c",
+		"res://scripts/generation/dungeon_generator_dispatch.gd": "0eebb1fe33074d0b83ebe7bacf16bd4d7852d1e7dabbc6afdaabde70eeef771c",
+		"res://scripts/generation/dungeon_generator_v1.gd": "b72173c91403a7e8e37dd96eaaf4932c6853c5a03d9be00d4e88d6575a2abe9d",
+		"res://scripts/generation/dungeon_generator_v2.gd": "d16e7e6f1a40bb955a186921e43c971a9d8e6b748d51db907976c3253a90799d",
+		"res://scripts/generation/dungeon_layout_codec.gd": "25aa93b1795fecf73fa4a5827f40383b68c811e33fb2a84d79b2f1088331ba0e",
+		"res://tests/test_dungeon_exploration_state.gd": "ae7c2fe6d970cac9af0f238390e7c8140e7ea80e3ea1edc033545182ee3631b8"
+	},
+	"sources_before": {
+		"res://docs/evidence/e1_tile_alignment_20261022/dungeon_v1_reference01.json": "9b34ff5114bd5a48284c35d6a5cfae3d48942bcb54326d10e5652e1521a8177b",
+		"res://scripts/dungeon_generator.gd": "505e0b88757d8fada44c646f3dcce376c6a6ce1073f9fdef2ce40416efc07b0e",
+		"res://scripts/dungeon_persistence.gd": "e7daea2fc70ad6411593e765a4e84b8490db4c22a8936cdda0db722b6fe41bc5",
+		"res://scripts/generation/dungeon_exploration_state.gd": "fa2f05e76bf150631921ab1400c925c27e6cebac3fcb6ab21785b5e759b7c56c",
+		"res://scripts/generation/dungeon_generator_dispatch.gd": "0eebb1fe33074d0b83ebe7bacf16bd4d7852d1e7dabbc6afdaabde70eeef771c",
+		"res://scripts/generation/dungeon_generator_v1.gd": "b72173c91403a7e8e37dd96eaaf4932c6853c5a03d9be00d4e88d6575a2abe9d",
+		"res://scripts/generation/dungeon_generator_v2.gd": "d16e7e6f1a40bb955a186921e43c971a9d8e6b748d51db907976c3253a90799d",
+		"res://scripts/generation/dungeon_layout_codec.gd": "25aa93b1795fecf73fa4a5827f40383b68c811e33fb2a84d79b2f1088331ba0e",
+		"res://tests/test_dungeon_exploration_state.gd": "ae7c2fe6d970cac9af0f238390e7c8140e7ea80e3ea1edc033545182ee3631b8"
+	},
+	"sources_stable": true
+}

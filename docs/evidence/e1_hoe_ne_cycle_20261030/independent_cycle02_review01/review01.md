@@ -1,0 +1,15 @@
+# NE starter02 — parecer independente do ciclo
+
+**Favorável ao ciclo corporal candidato e à composição47.** Os onze quadros formam uma ação de enxada legível: reunir, preparar/erguer, descer, tocar/puxar e recolher. Não identifiquei defeito que exija reter este corpo antes de preparar os materiais NE e o piloto no Main. A família completa continua necessária antes de publicação normal.
+
+Revisor `/root/hoe_w_cycle_qa`, distinto do autor. Abri a galeriaGPU real `cycle_starter_1x.png`, os onze recortes literais `cycle_actual47_crop2x.png` e a prancha nativa `cycle_ne02/full.png`. Decodifiquei todos os onze quadros do GIF fonte e abri sua prancha auxiliar inteira `source_GIF_all11_nearest3x.png`. A ampliação usa vizinho mais próximo; não é outro render ou filme do Main.
+
+K0 entra pelo idle NE próprio. K1 reúne as mãos, K2 preserva o preparo aceito e K3 ergue com cotovelos ligados ao tronco. Em K4/K5, mãos e cabo acompanham a descida sem atravessar a cabeça; a lâmina conserva a projeção fina de enxada aceita em tool02. K6 conserva o contato aprovado. K7 mantém a lâmina baixa e a traz levemente em direção aos pés; essa puxada curta é perceptível na sequência e na ampliação literal. Cabeça, faixa da bolsa, cintura e botas mantêm identidade e apoio durante a ação.
+
+**Emenda K8→K9→K10:** K8 recolhe a lâmina, K9 a oculta com o braço próximo baixando e a mão secundária explicitamente liberada; K10 completa o retorno ao idle próprio. Não vejo ferramenta órfã, palma solta, perna adicional ou salto da silhueta nessa passagem. A sequência tem uma saída corporal intermediária antes do repouso. Os tempos autorais deixam50ms para K8,40ms para K9 e40ms para K10; a leitura temporal no controlador real será conferida no piloto seguinte.
+
+O compositor47 mantém a lâmina e as duas pegas visíveis nos oito quadros com ferramenta. A atuação preserva uma curvatura curta de trabalho e a puxada no chão; contagem de sockets não foi usada para aprovar o gesto. As sobreposições ordenadas dos layers foram respeitadas, incluindo as fontes estáticas03 aceitas. A recomposição e os atlases são literais; não foi imposta uma partição sem overlap nem reaberta a anatomia dessas fontes sem defeito novo.
+
+A auditoria de leitura passou112 verificações sem falhas,39 pins: os22 arquivos do handoff, atlas/NPZ ordenados, K2/K6 literais dos stills, palmas opacas nos oito quadros ativos, pés e idle visível em K0/K10, GIF de420ms com início de K6 em210ms e recortesGPU2× exatos. Os recibos nativos passaram299 verificações headless e303 GPU, sem falhas e com foco válido. Esses números apoiam procedência e composição; o parecer de atuação vem da observação acima.
+
+**Libera:** materiais cobre/ferro/lunar NE compartilhando este corpo, seguidos da composição dos quatro e do piloto Main/input. **Ainda não aprova:** Main, efeito em solo real, custos, alcance, save, fluidez/FPS em sessão ao vivo, altura56 gráfica, demais vistas ou publicação parcial. Os registros30/60/144 desta galeria são amostragem pura de fase. Nenhum Godot, fonte, runtime, arte, catálogo normal ou backlog foi alterado pelo revisor. E1 continua aberta.

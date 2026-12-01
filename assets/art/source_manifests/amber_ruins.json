@@ -1,0 +1,220 @@
+{
+  "map_id": "amber_ruins",
+  "display_name": "Ruínas do Sol de Âmbar",
+  "version": "v01",
+  "created_at": "2026-09-14",
+  "provider": "OpenAI imagegen built-in",
+  "pixellab_used": false,
+  "reference_images": [
+    "res://art/generated/night_market/gameplay_detail_v02.png",
+    "res://art/generated/ronronopolis/gameplay_overview_v01.png"
+  ],
+  "reference_role": "quality and camera anchors only; no new user reference was supplied",
+  "assets": [
+    {
+      "id": "phase_amber_ruins_observatory",
+      "name": "Observatório do Sol de Âmbar",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v01",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: stylized-concept. Production raster asset for a modular Godot top-down pixel-art survival game. ONE isolated ancient desert astronomical observatory building, squat round ochre sandstone masonry with a weathered turquoise patinated copper dome, small open brass telescope slit pointing upward, a shallow front arched wooden door with tiny cat sun relief above it, a few age cracks and terracotta trim. High overhead ORTHOGRAPHIC view with shallow visible south facade, straight world axes, no isometric diamond or vanishing point. Very detailed deliberate crisp pixel clusters and dark controlled outlines like a refined 2D action RPG, warm upper-left sunlight, muted ochre/terracotta with violet shadow and verdigris accents. Whole building inside canvas, genuinely transparent RGBA background, no floor patch, no external cast shadow, no detached props or people, no text/UI. Readable at 380 pixels wide in game. This is an individual reusable sprite, not a map or sprite sheet.",
+      "runtime_path": "res://art/generated/amber_ruins/observatory_v01.png",
+      "scene": "res://scenes/world/amber_ruins/props/observatory.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 512,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_floor",
+      "name": "Piso de arenito",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v01",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY a seamless square flat floor material: ancient small worn sandstone slabs partly dusted with fine ochre sand, regular restrained texture, subtle variation, thin shallow joints, approximately 12 by 12 small pavers across image. Opaque edge-to-edge, matching opposite edges, uniform ambient lighting, no props, borders, large cracks, dunes, cast shadows, vignette or mosaic. Quiet low contrast combat surface.",
+      "runtime_path": "res://art/generated/amber_ruins/floor_v01.png",
+      "scene": "res://scenes/world/amber_ruins/features/floor.tscn",
+      "transparency": "opaque material",
+      "import_max_edge": 512,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_wall_horizontal",
+      "name": "Muro horizontal",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v01",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1774,
+        887
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY one straight horizontal low ancient sandstone courtyard wall section, long and shallow, exactly east-west, flat weathered coping and shallow south face of brick courses, terracotta narrow trim, tiny carved solar patterns. Complete isolated object, transparent RGBA outside, no floor or cast shadow, ends flat for modular repetition. Wide 5:1 object silhouette.",
+      "runtime_path": "res://art/generated/amber_ruins/wall_horizontal_v01.png",
+      "scene": "res://scenes/world/amber_ruins/props/wall_horizontal.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 1024,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_wall_vertical",
+      "name": "Muro vertical",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v02",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        887,
+        1774
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY one straight vertical low ancient sandstone courtyard wall section running exactly north-south UP THE IMAGE, long vertical coping seen from above, narrow visible side face on its right, same sandstone brick courses and terracotta trim. Whole isolated wall, transparent RGBA outside, no floor or cast shadow, ends flat for modular repetition. Tall narrow 1:5 object silhouette, absolutely NOT horizontal.",
+      "runtime_path": "res://art/generated/amber_ruins/wall_vertical_v02.png",
+      "scene": "res://scenes/world/amber_ruins/props/wall_vertical.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 1024,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_statue",
+      "name": "Sentinela felina",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v02",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY one ancient seated feline guardian sandstone statue on a small worn rounded rectangular plinth, broken one ear, inset turquoise collar and amber sun disk on chest, paws together, dignified eroded archaeological relic. High overhead view seeing top of head and plinth; shallow south-facing front. Genuinely transparent RGBA outside, no floor patch or exterior shadow. Readable at 150 px tall in game.",
+      "runtime_path": "res://art/generated/amber_ruins/statue_v02.png",
+      "scene": "res://scenes/world/amber_ruins/props/statue.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 512,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_rock",
+      "name": "Rochedo",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v04",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY one low irregular layered desert sandstone boulder outcrop, three fused weathered rock lobes, ochre and rust striations, tiny sand crevices and fine chips. Top-down overhead game camera, subdued detailed pixel art. Whole compact isolated silhouette, genuinely transparent RGBA outside, no ground patch, no detached pebbles or exterior shadow. Readable at 160 px wide.",
+      "runtime_path": "res://art/generated/amber_ruins/rock_v04.png",
+      "scene": "res://scenes/world/amber_ruins/props/rock.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 512,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_cactus",
+      "name": "Cacto",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v01",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1244,
+        1264
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY one mature saguaro cactus with two asymmetric arms, dusty sage green ribs, small subtle pale spines and one tiny coral bloom. Top-down overhead view consistent with reference game camera, clear narrow trunk foot, whole prop isolated on genuinely transparent RGBA background, no ground patch, pot, detached objects or exterior shadow. Readable at 140 px tall.",
+      "runtime_path": "res://art/generated/amber_ruins/cactus_v01.png",
+      "scene": "res://scenes/world/amber_ruins/props/cactus.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 512,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_mosaic",
+      "name": "Mosaico solar",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v02",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1254,
+        1254
+      ],
+      "prompt": "Use case: stylized-concept. One production asset for modular top-down Godot pixel-art game Ruins of Amber Sun. Reference image is STYLE/material anchor only, do not reproduce the building. High overhead orthographic camera, straight axes, no isometric diamond. Rich deliberate crisp small pixel clusters, controlled outlines, muted ochre/terracotta sandstone, violet shadows and restrained verdigris, warm upper-left light. No people, text, UI, watermark. ONLY a circular ancient faded sandstone floor mosaic viewed perfectly overhead: stylized feline face enclosed in a sun with sixteen rays, terracotta and muted turquoise stone inlays, worn small tesserae and a few missing edge chips. Flat decal with no thickness, NO pedestal or raised stone, no shadow, no surrounding floor square. Genuinely transparent RGBA outside the circle. Subtle low-contrast colors so it stays beneath combat visually.",
+      "runtime_path": "res://art/generated/amber_ruins/mosaic_v02.png",
+      "scene": "res://scenes/world/amber_ruins/features/mosaic.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 512,
+      "license_review": "pending"
+    },
+    {
+      "id": "phase_amber_ruins_sand",
+      "name": "Mancha de areia",
+      "provider": "OpenAI imagegen built-in",
+      "version": "v01",
+      "generation_id": null,
+      "remote_job_id": null,
+      "seed": null,
+      "source_dimensions": [
+        1774,
+        887
+      ],
+      "prompt": "Generate ONLY one irregular flat windblown SAND PATCH decal for a top-down pixel art desert game. Muted ochre dusty sand, fine deliberate grain clusters, very subtle ripples. Uneven feathered pixel-cluster perimeter, transparent RGBA outside the patch. No rocks, plants, props, shadows, floor tile square, checkerboard or text. Low contrast, flat overhead, wide oval irregular shape, intended to blend into worn ochre paving at game scale.",
+      "runtime_path": "res://art/generated/amber_ruins/sand_v01.png",
+      "scene": "res://scenes/world/amber_ruins/features/sand.tscn",
+      "transparency": "actual RGBA outside object",
+      "import_max_edge": 1024,
+      "license_review": "pending"
+    }
+  ],
+  "main_scene": "res://scenes/world/amber_ruins/amber_ruins.tscn",
+  "gameplay": {
+    "size": [
+      2560,
+      1440
+    ],
+    "player_spawn": [
+      1280,
+      720
+    ],
+    "mob_entries": 12,
+    "entry_sides": [
+      "north",
+      "south",
+      "west",
+      "east"
+    ],
+    "walkable": "sand and mosaic passable; only authored prop bases/walls solid",
+    "navigation": "inherited shared clearance fields, direct continuous steering and sweep motion",
+    "depth": "y_depth_prop anchors on each authored prop; no per-frame processing for static props"
+  },
+  "verification": [
+    "AMBER_RUINS_OK routes=144 detours=2 entries=12 depth=true trunk_only=true no_teleport=true shared_field=true switch=true",
+    "AMBER_CAPTURE_OK overview=true gameplay=true",
+    "DATA_VALIDATION_OK",
+    "ALPHA_REGRESSION_OK phases=11"
+  ],
+  "captures": {
+    "overview": "res://art/generated/amber_ruins/overview_v01.png",
+    "gameplay": "res://art/generated/amber_ruins/gameplay_detail_v01.png",
+    "script": "res://tools/capture_amber_ruins.gd"
+  },
+  "fallback": "res://scripts/world/ronronopolis.gd procedural navigation and roof_sprite fallback",
+  "approval": "local implementation and desktop verification complete; user visual approval, formal license review and Android QA pending"
+}

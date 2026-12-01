@@ -1,0 +1,149 @@
+{
+  "scope": "Nominal CPU diagnostics only; no new body, input, LOS, current-rate or controller acceptance.",
+  "source_hashes": {
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/short_active_feasibility01/result01.json": "3a38b97ce7c6bc2c87f40b5f859ef0d8e9b168d1e5711d24d9deb73d57c854cf",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/short_active_feasibility01/result02.json": "ae7e672b6b4a7468fc15a41477ac6a2f7a56f1202d9225bd6e0f5d7f52b9dd44",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/short_active_feasibility01/screen_bridge.gd": "0665f0cb0b52f1d06c68f758163ee0023464e1e7e1f686a5fd927a78c7a64041",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/short_active_feasibility01/derive_c2_nominal.py": "bf29e59e14926c6dd13ba26ad3ccde59a752bd8da4b975793b803d0c9d37d1ca",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/prepare_static_edits.py": "76ba0c0775a2519614cc86a8e0d3eb2fba9c8345351730488f3e3ec1893981be",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/arms.png": "7a7f927f7711de9d23d228e05549ab4b9790ca5d3f5dcdd7991cb844d3bb05ab",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/arms.png": "a6fe747144a27184a6902347f382221b502b2d27e220436f465d07f4232ef2cb",
+    "assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338"
+  },
+  "contacts": 108,
+  "expected_outside_misses": 36,
+  "disagreements": 0,
+  "recovered_from_screen01": [
+    {
+      "kind": "crystal",
+      "historical_rate_label": 30.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.195439550757408
+    },
+    {
+      "kind": "stone",
+      "historical_rate_label": 60.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.197120895981789
+    },
+    {
+      "kind": "copper",
+      "historical_rate_label": 60.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.197120895981789
+    },
+    {
+      "kind": "iron",
+      "historical_rate_label": 60.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.20132425904274
+    },
+    {
+      "kind": "crystal",
+      "historical_rate_label": 60.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.195439550757408
+    },
+    {
+      "kind": "stone",
+      "historical_rate_label": 144.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.197120895981789
+    },
+    {
+      "kind": "copper",
+      "historical_rate_label": 144.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.197120895981789
+    },
+    {
+      "kind": "iron",
+      "historical_rate_label": 144.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.20132425904274
+    },
+    {
+      "kind": "crystal",
+      "historical_rate_label": 144.0,
+      "lane": -2.5,
+      "case": "natural",
+      "contact_elapsed": 0.195439550757408
+    }
+  ],
+  "contact_elapsed_min": 0.168,
+  "contact_elapsed_max": 0.287496054410934,
+  "primary_native": [
+    26.25934533156026,
+    41.99570743404177
+  ],
+  "secondary_native": [
+    33.98675194187281,
+    39.9251550732216
+  ],
+  "scale": 0.8392857142857143,
+  "rotation_degrees": 75,
+  "arms": {
+    "near": {
+      "shoulder_visual_center": [
+        29,
+        33
+      ],
+      "elbow_visual_center": [
+        27,
+        38.5
+      ],
+      "old_hand": [
+        30,
+        37
+      ],
+      "proposed_hand": [
+        26.25934533156026,
+        41.99570743404177
+      ],
+      "projected_upper": 5.852349955359813,
+      "projected_forearm": 3.3541019662496847,
+      "old_projected_sum": 9.206451921609498,
+      "new_direct_distance": 9.4039321696041,
+      "margin_if_old_projected_lengths_frozen": -0.19748024799460318,
+      "fixed_bone_landmarks": false,
+      "source": "Author message 2026-10-21: centers of raster volumes 5-7px; arms_c in prepare_static_edits.py, not fixed skeletal lengths."
+    },
+    "far": {
+      "shoulder_visual_center": [
+        36,
+        33
+      ],
+      "elbow_visual_center": [
+        40.5,
+        36.5
+      ],
+      "old_hand": [
+        37.7274066,
+        34.9294476
+      ],
+      "proposed_hand": [
+        33.98675194187281,
+        39.9251550732216
+      ],
+      "projected_upper": 5.70087712549569,
+      "projected_forearm": 3.186519888980657,
+      "old_projected_sum": 8.887397014476347,
+      "new_direct_distance": 7.211861100417825,
+      "margin_if_old_projected_lengths_frozen": 1.6755359140585222,
+      "fixed_bone_landmarks": false,
+      "source": "Author message 2026-10-21: centers of raster volumes 5-7px; arms_c in prepare_static_edits.py, not fixed skeletal lengths."
+    }
+  },
+  "tool_opaque_pixel_quad_floor_clearance_world": 8.116996635305188,
+  "floor_clearance_scope": "All four corners of every opaque tool pixel, continuous 75deg transform. Raster snapping and body occlusion not tested.",
+  "anatomical_approval": false,
+  "required": "Own authored C2 arms/body continuity. Near projected chain exceeds old estimated raster chain by about 0.2px: do not stretch an assumed fixed bone rig or treat socket locations as hands."
+}

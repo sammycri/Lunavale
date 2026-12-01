@@ -1,0 +1,320 @@
+"""Build one pending NW sibling after explicit native partition/rig QA.
+
+Preparation is inert until invoked with the exact handoff and QA hashes. This
+builder writes only two new JSON files; no image, old profile, catalog, runtime
+or publication pointer is changed, and no Godot is launched.
+"""
+from __future__ import annotations
+
+import argparse
+import copy
+import hashlib
+import json
+import math
+from pathlib import Path
+
+from PIL import Image
+
+HERE = Path(__file__).resolve().parent
+PROJECT = next(p for p in HERE.parents if (p / "project.godot").is_file())
+BASE = "res://assets/art/action_v6/mining_ew_contact01/integration01/profile_approved01.json"
+BASE_SHA = "ee1f568d33f54f604706c5166a4db2dd8d72247128293ba2239be197ef598867"
+HANDOFF = "res://assets/art/action_v6/mining_nw_contact01/partitions_handoff01.json"
+FAMILY_ID = "BL01105_mining_nw_contact01"
+DIRECTIONS = ("right", "down_right", "down", "down_left", "left", "up_left", "up", "up_right")
+TIERS = ("starter", "copper", "iron", "lunar")
+VISUAL_FIELDS = ("layers", "sockets", "tool", "palm_provenance")
+CLIP_PROTECTED = ("dataset_id", "rigid_trajectory", "contact_phase", "contact_frame", "canvas",
+                  "pivot", "registration_offset", "scale_height", "contact_native")
+
+
+def require(condition: bool, message: object) -> None:
+    if not condition:
+        raise ValueError(str(message))
+
+
+def local(path: str) -> Path:
+    require(isinstance(path, str) and path.startswith("res://") and "\\" not in path,
+            "Expected normalized res:// project path")
+    relative = path.removeprefix("res://")
+    require(relative and ".." not in Path(relative).parts and not Path(relative).is_absolute(), path)
+    result = (PROJECT / relative).resolve()
+    require(result.is_relative_to(PROJECT), path)
+    return result
+
+
+def sha(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def read_json(path: str, expected_sha: str) -> dict:
+    require(isinstance(expected_sha, str) and len(expected_sha) == 64
+            and all(c in "0123456789abcdef" for c in expected_sha), "Explicit lowercase SHA256 required")
+    file = local(path)
+    require(file.is_file() and sha(file) == expected_sha, (path, "missing/hash mismatch"))
+    result = json.loads(file.read_text(encoding="utf-8"))
+    require(isinstance(result, dict), (path, "object required"))
+    return result
+
+
+def image(path: str) -> Image.Image:
+    require(path.startswith("res://assets/art/") and path.endswith(".png")
+            and "/.test-fixtures/" not in path and "/idle/" not in path
+            and "synthetic" not in path.lower(), "Real authored PNG required: " + str(path))
+    with Image.open(local(path)) as opened:
+        return opened.convert("RGBA")
+
+
+def pixel_sha(source: Image.Image) -> str:
+    # Same imported-source contract as MiningFamily.canonical_texture_hash.
+    rgba = bytearray(source.tobytes())
+    for offset in range(0, len(rgba), 4):
+        if rgba[offset + 3] == 0:
+            rgba[offset:offset + 3] = b"\0\0\0"
+    return hashlib.sha256(rgba).hexdigest()
+
+
+def refs(qa: dict) -> dict[str, str]:
+    require(qa.get("approved_partition_and_experimental_rig") is True,
+            "Explicit partition AND experimental-rig QA required; body-only QA is insufficient")
+    entries = qa.get("evidence_refs")
+    require(isinstance(entries, list), "QA evidence_refs required")
+    result: dict[str, str] = {}
+    for entry in entries:
+        require(isinstance(entry, dict), "Invalid QA reference")
+        path, expected = entry.get("path"), entry.get("sha256")
+        require(isinstance(path, str), "QA reference path required")
+        normalized = "res://" + path.removeprefix("res://")
+        require(normalized not in result, (normalized, "duplicate QA reference"))
+        require(local(normalized).is_file() and sha(local(normalized)) == expected,
+                (normalized, "QA evidence changed"))
+        result[normalized] = expected
+    return result
+
+
+def regions(clip: dict) -> list[dict]:
+    # Mirror the independent source-hygiene contract, never relax it to allow a
+    # K2/K3 duplicate. Main/Source/Godot precision gates remain separate.
+    require(len(clip["frames"]) == 5, "Exactly five body frames required")
+    identities, rasters, report = set(), set(), []
+    for index, frame in enumerate(clip["frames"]):
+        bases = [layer for layer in frame["layers"] if layer["depth"] == 0]
+        require(len(bases) == 1, (index, "one body base required"))
+        layer = bases[0]
+        rectangle = layer["rect"]
+        require(len(rectangle) == 4 and all(isinstance(v, (int, float))
+                and not isinstance(v, bool) and math.isfinite(v) and v == int(v) for v in rectangle),
+                (index, "integer finite crop required"))
+        x, y, width, height = map(int, rectangle)
+        source = image(layer["path"])
+        require(width == height == 64 and x >= 0 and y >= 0
+                and x + width <= source.width and y + height <= source.height, (index, "invalid crop"))
+        digest = hashlib.sha256(source.crop((x, y, x + width, y + height)).tobytes()).hexdigest()
+        identities.add((layer["path"], x, y, width, height))
+        rasters.add(digest)
+        report.append({"key": index, "path": layer["path"], "rect": rectangle, "rgba_sha256": digest})
+    require(len(identities) == len(rasters) == 5, "Five distinct real body regions/rasters remain mandatory")
+    return report
+
+
+def exact_partition(observed: dict, patch: dict, evidence: dict[str, str]) -> dict:
+    require(observed.get("direction") == "up_left" and observed.get("canvas") == [64, 64]
+            and observed.get("pivot") == [32, 60] and observed.get("registration_offset") == [0, 0]
+            and observed.get("scale_height") == 56, "Observed NW source geometry must remain literal")
+    whole, whole_sha = observed["whole_source"], observed["whole_source_sha256"]
+    require(evidence.get(whole) == whole_sha and sha(local(whole)) == whole_sha,
+            "New native whole body must be QA-bound")
+    raw = image(whole)
+    require(raw.size == (64, 64), "New K3 body remains native64x64")
+    layers = sorted(observed["layers"], key=lambda layer: layer["depth"])
+    require(len(layers) == 2 and [layer["depth"] for layer in layers] == [0, 20],
+            "Exactly complementary base/front layers required")
+    decoded = []
+    for layer in layers:
+        path = layer["path"]
+        require(path.startswith("res://assets/art/action_v6/mining_nw_contact01/"),
+                "New PNG must be an authored NW sibling")
+        require(evidence.get(path) == observed["layer_sha256"][path]
+                == patch["source_hashes_added"][path] == sha(local(path)), (path, "unbound source"))
+        require(layer["rect"] == [0, 0, 64, 64], "New layers retain their authored native canvas")
+        decoded.append(image(path))
+    require(all(im.size == (64, 64) for im in decoded), "Invalid new layer canvas")
+    base_bytes, front_bytes, body_bytes = [im.tobytes() for im in (*decoded, raw)]
+    overlap = loss = 0
+    for offset in range(0, len(body_bytes), 4):
+        back, front, body = (buffer[offset:offset + 4] for buffer in (base_bytes, front_bytes, body_bytes))
+        overlap += int(back[3] > 0 and front[3] > 0)
+        loss += int((front if front[3] else back) != body)
+    require(overlap == loss == 0, "Partition overlap/loss/recolor")
+    witnesses = observed["observed_actual_palms"]
+    require(isinstance(witnesses, list), "Actual palm observations required")
+    visible, visible_rgba = {}, {}
+    for witness in witnesses:
+        role = witness.get("role")
+        require(role in ("primary", "secondary"), "Named palm role required")
+        if witness.get("visible") is not True:
+            require(role == "secondary" and witness.get("active") is False,
+                    "Only explicitly inactive occluded secondary may lack a pixel witness")
+            continue
+        require(role not in visible, "Duplicate visible palm witness")
+        point = witness["native"]
+        require(isinstance(point, list) and len(point) == 2 and all(type(v) is int and 0 <= v < 64 for v in point),
+                "Observed palm must be an integer native pixel")
+        actual = raw.getpixel(tuple(point))
+        require(actual[3] > 0 and "#" + bytes(actual).hex() == witness["actual_rgba"],
+                "Observed palm RGBA differs from real whole body")
+        visible[role] = point
+        visible_rgba[role] = witness["actual_rgba"]
+    require(set(visible) == {"primary"}, "NW visible primary / inactive secondary remain literal")
+    return {"overlap": overlap, "loss_or_recolor": loss, "whole_body_sha256": whole_sha,
+            "primary_native_observed": visible["primary"], "primary_rgba_observed": visible_rgba["primary"],
+            "secondary_active": False}
+
+
+def build(args: argparse.Namespace) -> None:
+    base = read_json(BASE, BASE_SHA)
+    handoff = read_json(HANDOFF, args.handoff_sha)
+    qa = read_json(args.partition_qa, args.qa_sha)
+    evidence = refs(qa)
+    require(evidence.get(HANDOFF) == args.handoff_sha, "QA must bind the exact partition handoff")
+    patch_ref = handoff["clip_patch"]
+    require(evidence.get(patch_ref["path"]) == patch_ref["sha256"], "QA must bind the exact clip fragment")
+    patch = read_json(patch_ref["path"], patch_ref["sha256"])
+    require(patch["profile_source"] == {"path": BASE, "sha256": BASE_SHA}, "Unexpected fragment basis")
+    require(base["review_status"] == "approved" and base["family_id"] == "BL01105_mining_family01",
+            "Exact approved ee1 basis required, without transferring its cycle approval")
+    require(set(base["directions"]) == set(DIRECTIONS) and set(base["equipment"]) == set(TIERS), "8x4 basis required")
+    require(sum(len(views) for views in base["equipment"].values()) == 64, "64 literal equipment definitions required")
+    require(len(base["source_hashes"]) == len(base["source_pixel_hashes"]) == 48, "48 frozen inherited sources required")
+    require(set(patch["direction_patches"]) == {"up_left"}, "Only NW may change")
+    require(set(patch["source_hashes_added"]) == set(patch["source_pixel_hashes_added"])
+            and len(patch["source_hashes_added"]) == 2
+            and not (set(patch["source_hashes_added"]) & set(base["source_hashes"])),
+            "Exactly two NEW render PNGs required")
+    candidate = copy.deepcopy(base)
+    candidate["family_id"], candidate["review_status"] = FAMILY_ID, "pending"
+    fragment = patch["direction_patches"]["up_left"]
+    clip = candidate["directions"]["up_left"]["clip"]
+    old_clip = base["directions"]["up_left"]["clip"]
+    require(fragment["source_clip_dataset_id_unchanged"] == old_clip["dataset_id"], "NW dataset binding must remain literal")
+    require(set(fragment["frames"]) == {"2", "3"}, "Only contact and settle slots may be replaced")
+    palm_ref, palm_sha = fragment["observed_palms"], fragment["observed_palms_sha256"]
+    require(evidence.get(palm_ref) == palm_sha, "QA must bind exact new palm observations")
+    observed = read_json(palm_ref, palm_sha)
+    partition_audit = exact_partition(observed, patch, evidence)
+    expected_k2 = copy.deepcopy(old_clip["frames"][2])
+    for key in VISUAL_FIELDS:
+        require(key in old_clip["frames"][3], "Literal oldK3 visual/palm provenance missing")
+        expected_k2[key] = copy.deepcopy(old_clip["frames"][3][key])
+    require(fragment["frames"]["2"] == expected_k2,
+            "K2 must replace only oldK3 visual payload; originalK2 start_phase/authored_key stay literal")
+    clip["frames"][2] = expected_k2
+    fragment_k3 = fragment["frames"]["3"]
+    require(isinstance(fragment_k3, dict) and set(fragment_k3) == set(old_clip["frames"][3]),
+            "K3 must preserve the exact original field set")
+    require(all(fragment_k3[key] == value for key, value in old_clip["frames"][3].items()
+                if key not in VISUAL_FIELDS),
+            "All nonvisual K3 fields, including authored_key/start_phase, remain literal")
+    new_k3 = copy.deepcopy(fragment_k3)
+    require(new_k3["start_phase"] == old_clip["frames"][3]["start_phase"], "K3 slot time remains literal180/475")
+    require(new_k3["layers"] == observed["layers"] and new_k3["tool"] == observed["frame_tool"],
+            "K3 must match exact QA-bound observed layers/rig")
+    primary = partition_audit["primary_native_observed"]
+    expected_sockets = copy.deepcopy(old_clip["frames"][3]["sockets"])
+    expected_sockets["primary_hand"] = primary
+    expected_tool = copy.deepcopy(old_clip["frames"][3]["tool"])
+    expected_tool["origin"] = primary
+    require(new_k3["sockets"] == expected_sockets and new_k3["tool"] == expected_tool,
+            "Only observed primary/origin changes in K3; inactive secondary, view, angle, visibility and depth stay literal")
+    provenance = new_k3.get("palm_provenance", {})
+    require(provenance.get("primary", {}).get("pixel") == primary
+            and provenance.get("primary", {}).get("rgba") == partition_audit["primary_rgba_observed"]
+            and provenance.get("primary", {}).get("observed") is True
+            and provenance.get("secondary", {}).get("active") is False,
+            "NewK3 palm provenance must describe observed native skin and inactive secondary")
+    clip["frames"][3] = new_k3
+    clip["review_status"], clip["revision"] = "pending", int(old_clip["revision"]) + 1
+    clip.setdefault("provenance", {})["nw_contact_integration01"] = {
+        "basis_profile_sha256": BASE_SHA, "clip_patch_sha256": patch_ref["sha256"],
+        "partition_rig_QA": {"path": args.partition_qa, "sha256": args.qa_sha},
+        "role_change": "OldK3 visual becomesK2 at the originalK2 slot; new authored distinct settlement becomesK3",
+        "prior_clip_review_status": old_clip["review_status"], "new_contact_cycle_approved": False,
+        "dataset_binding_preserved": True,
+    }
+    for index in (0, 1, 4):
+        require(clip["frames"][index] == old_clip["frames"][index], (index, "protected frame changed"))
+    require(all(clip[key] == old_clip[key] for key in CLIP_PROTECTED), "Protected NW clip geometry/clock changed")
+    require(candidate["directions"]["up_left"]["duration_seconds"] == base["directions"]["up_left"]["duration_seconds"] == 0.475
+            and candidate["directions"]["up_left"]["contact_seconds"] == base["directions"]["up_left"]["contact_seconds"] == 0.14,
+            "NW duration/contact clock changed")
+    require(candidate["equipment"] == base["equipment"], "Every equipment field/source/tier must stay literal")
+    for direction in DIRECTIONS:
+        if direction != "up_left":
+            require(candidate["directions"][direction] == base["directions"][direction], "Other view changed")
+    required = {layer["path"] for entry in candidate["directions"].values()
+                for frame in entry["clip"]["frames"] for layer in frame["layers"]}
+    required.update(view["path"] for tier in candidate["equipment"].values() for view in tier.values())
+    require(required == set(base["source_hashes"]) | set(patch["source_hashes_added"])
+            and len(required) == 50, "Exact50-source set required; no filler/history files in render index")
+    candidate["source_hashes"], candidate["source_pixel_hashes"] = {}, {}
+    for path in sorted(required):
+        actual, pixels = sha(local(path)), pixel_sha(image(path))
+        expected_raw = base["source_hashes"].get(path, patch["source_hashes_added"].get(path))
+        expected_pixels = base["source_pixel_hashes"].get(path, patch["source_pixel_hashes_added"].get(path))
+        require(actual == expected_raw and pixels == expected_pixels, (path, "source bytes/pixels changed"))
+        candidate["source_hashes"][path], candidate["source_pixel_hashes"][path] = actual, pixels
+    body_regions = {direction: regions(candidate["directions"][direction]["clip"]) for direction in DIRECTIONS}
+    candidate.setdefault("provenance", {})["nw_contact_integration01"] = {
+        "base": {"path": BASE, "sha256": BASE_SHA},
+        "handoff": {"path": HANDOFF, "sha256": args.handoff_sha}, "clip_fragment": patch_ref,
+        "partition_rig_QA": {"path": args.partition_qa, "sha256": args.qa_sha},
+        "observations": {"path": palm_ref, "sha256": palm_sha},
+        "scope": "Pending complete8x4 family. Experimental partition/rig QA does not approve rendered tool contact/cycle/publication.",
+        "inherited_review_metadata_is_historical": True,
+        "contact_cycle_approved": False, "normal_publication": False,
+    }
+    encoded = (json.dumps(candidate, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    output = HERE / args.output
+    audit = HERE / (output.stem + "_assembly_audit.json")
+    require(output.parent == HERE and output.name == args.output and output.suffix == ".json", "Plain JSON output name required")
+    require(not output.exists() and not audit.exists(), "Never overwrite an earlier candidate/audit")
+    require(sha(local(BASE)) == BASE_SHA and sha(local(HANDOFF)) == args.handoff_sha
+            and sha(local(args.partition_qa)) == args.qa_sha, "Primary input changed during assembly")
+    for path, expected in evidence.items():
+        require(sha(local(path)) == expected, (path, "QA-bound input changed during assembly"))
+    for path, expected in candidate["source_hashes"].items():
+        require(sha(local(path)) == expected, (path, "Render input changed during assembly"))
+    report = {"scope": "Metadata-only pending NW assembly; no Godot, raster authoring or normal publication",
+              "profile_path": "res://" + output.relative_to(PROJECT).as_posix(),
+              "profile_sha256": hashlib.sha256(encoded).hexdigest(), "builder_sha256": sha(Path(__file__)),
+              "base_sha256": BASE_SHA, "handoff_sha256": args.handoff_sha, "QA_sha256": args.qa_sha,
+              "source_count": len(required), "body_regions": body_regions, "partition_audit": partition_audit,
+              "protected_equipment_exact": True, "equipment_definition_count": 64,
+              "other_seven_views_exact": True, "frames_0_1_4_exact": True,
+              "K2_original_slot_and_authored_key_exact": True, "dataset_ids_preserved": True,
+              "native_primary_origin_coincident": True,
+              "renderer_grip_tolerance": 2.0,
+              "renderer_precision_executed": False,
+              "status": "pending"}
+    # Each new file is exclusively created. No current profile/pointer changes.
+    with audit.open("x", encoding="utf-8", newline="\n") as file:
+        file.write(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    with output.open("xb") as file:
+        file.write(encoded)
+    print(json.dumps(report, ensure_ascii=False))
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--handoff-sha", required=True)
+    parser.add_argument("--partition-qa", required=True)
+    parser.add_argument("--qa-sha", required=True)
+    parser.add_argument("--output", default="profile_pending01.json")
+    try:
+        build(parser.parse_args())
+    except (ValueError, KeyError, TypeError, OSError) as error:
+        raise SystemExit("Refused; no approved profile/publication created: " + str(error)) from error
+
+
+if __name__ == "__main__":
+    main()

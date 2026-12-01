@@ -1,0 +1,664 @@
+{
+  "scope": "CPU read only: real v3/actions/v4/v5 whole state/direction overlay resolution, no Godot or active runtime test.",
+  "actor": {
+    "scale_height": 56,
+    "pivot": [
+      32.0,
+      60.0
+    ],
+    "character_id": "51ec39a9-5a3a-4f37-b30e-6d8c43e55e34",
+    "source_canvas": [
+      64,
+      64
+    ]
+  },
+  "clips": [
+    {
+      "state": "idle",
+      "direction": "left",
+      "owner": "assets/art/motion_v3/catalog.json",
+      "clip": {
+        "fps": 1,
+        "frames": [
+          {
+            "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              0.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          }
+        ]
+      }
+    },
+    {
+      "state": "walk",
+      "direction": "left",
+      "owner": "assets/art/motion_v3/catalog.json",
+      "clip": {
+        "fps": 8,
+        "frames": [
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              1.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/01.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/02.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              3.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/03.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              3.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/04.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/05.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/06.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/walk/left/07.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              1.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          }
+        ]
+      }
+    },
+    {
+      "state": "run",
+      "direction": "left",
+      "owner": "assets/art/motion_v4/catalog.json",
+      "clip": {
+        "fps": 20,
+        "frames": [
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/01.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/02.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/03.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/04.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/05.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/06.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          },
+          {
+            "path": "res://assets/art/motion_v3/hero/dash/left/07.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              2.0
+            ],
+            "hand": [
+              24.0,
+              42.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          }
+        ],
+        "source_animation": "running-8-frames",
+        "loop": true
+      }
+    },
+    {
+      "state": "dash",
+      "direction": "left",
+      "owner": "assets/art/motion_v5/catalog.json",
+      "clip": {
+        "fps": 30,
+        "frames": [
+          {
+            "path": "res://assets/art/motion_v5/directions/west/source_frames/03.png",
+            "rect": [
+              0,
+              10,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0.0,
+              0.0
+            ],
+            "hand": [
+              32,
+              42
+            ],
+            "hand_authored": false
+          },
+          {
+            "path": "res://assets/art/motion_v5/directions/west/source_frames/04.png",
+            "rect": [
+              0,
+              10,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0.0,
+              0.0
+            ],
+            "hand": [
+              32,
+              42
+            ],
+            "hand_authored": false
+          },
+          {
+            "path": "res://assets/art/motion_v5/directions/west/source_frames/05.png",
+            "rect": [
+              0,
+              10,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0.0,
+              0.0
+            ],
+            "hand": [
+              32,
+              42
+            ],
+            "hand_authored": false
+          },
+          {
+            "path": "res://assets/art/motion_v5/directions/west/source_frames/06.png",
+            "rect": [
+              0,
+              10,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0.0,
+              0.0
+            ],
+            "hand": [
+              32,
+              42
+            ],
+            "hand_authored": false
+          },
+          {
+            "path": "res://assets/art/motion_v5/directions/west/source_frames/07.png",
+            "rect": [
+              0,
+              10,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0.0,
+              0.0
+            ],
+            "hand": [
+              32,
+              42
+            ],
+            "hand_authored": false
+          },
+          {
+            "path": "res://assets/art/motion_v5/directions/west/source_frames/00.png",
+            "rect": [
+              0,
+              10,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0.0,
+              0.0
+            ],
+            "hand": [
+              32,
+              42
+            ],
+            "hand_authored": false
+          }
+        ],
+        "phase_starts": [
+          0,
+          0.18,
+          0.48,
+          0.8,
+          0.88,
+          0.96
+        ],
+        "review_status": "approved",
+        "approval_date": "2026-10-21",
+        "dataset_id": "hero_dash_v5_west_01__controller",
+        "source_candidate": "res://assets/art/motion_v5/directions/west/candidate_controller.json",
+        "source_candidate_sha256": "9f78ff160d37377b68d305f5af0ffc70ed86370cf3ce4b6095a54d199b8e304c"
+      }
+    },
+    {
+      "state": "idle",
+      "direction": "down_left",
+      "owner": "assets/art/motion_v3/catalog.json",
+      "clip": {
+        "fps": 1,
+        "frames": [
+          {
+            "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "pivot": [
+              32.0,
+              60.0
+            ],
+            "registration_offset": [
+              0,
+              0.0
+            ],
+            "hand": [
+              24.0,
+              43.0
+            ],
+            "hand_angle": 0,
+            "hand_authored": false,
+            "equipment_behind": false
+          }
+        ]
+      }
+    }
+  ],
+  "watched_before": {
+    "assets/art/motion_v3/catalog.json": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+    "assets/art/motion_v3/actions.json": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+    "assets/art/motion_v4/catalog.json": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+    "assets/art/motion_v5/catalog.json": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+    "scripts/actor_motion_catalog.gd": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f",
+    "assets/art/motion_v5/directions/west/candidate_controller.json": "9f78ff160d37377b68d305f5af0ffc70ed86370cf3ce4b6095a54d199b8e304c"
+  },
+  "watched_after": {
+    "assets/art/motion_v3/catalog.json": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+    "assets/art/motion_v3/actions.json": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+    "assets/art/motion_v4/catalog.json": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+    "assets/art/motion_v5/catalog.json": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+    "scripts/actor_motion_catalog.gd": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f",
+    "assets/art/motion_v5/directions/west/candidate_controller.json": "9f78ff160d37377b68d305f5af0ffc70ed86370cf3ce4b6095a54d199b8e304c"
+  },
+  "source_records": 24,
+  "sources_exact_at_read_end": true
+}

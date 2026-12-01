@@ -1,0 +1,62 @@
+{
+  "scope": "Human F1-F4 tier selection in inherited exclusive V3 campaign review; no new Main adapter or WorkIntent override",
+  "new_sources": [
+    {
+      "path": "res://tests/playtest_mining_family_v3_tiers.gd",
+      "sha256": "e9572a046aee301a04bdf743ad0676cc69c692a4de66c91793182754ec78ca15"
+    },
+    {
+      "path": "res://tools/review-mining-tiers-v3.ps1",
+      "sha256": "551d67118596c2ae27b9ae0d2f2a124500ce45e5d3fa1cce367730551be2a1e8"
+    }
+  ],
+  "unchanged_sources": [
+    {
+      "path": "res://tests/playtest_mining_family_v3.gd",
+      "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+      "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+    },
+    {
+      "path": "res://tools/play.ps1",
+      "sha256": "bd5ec2d883ee31bd894ec53c22f3ed5615cd69f6cfbc03e8ffe0d68459cdb11c"
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+    },
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033"
+    }
+  ],
+  "superseded_proposal": "source_handoff01 and launcher_delta01 were an unexecuted proposal, superseded per root coordination. The helper was removed from tests; both proposal sources survive as .gd.txt snapshots only. Do not use handoff01 as current.",
+  "superseded_snapshots": [
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/superseded_launcher_proposal01.gd.txt",
+      "sha256": "a35848cad5bdd33ec19d520c40b6f51b2fc930177946fc8dbfebe9d2696628ed"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/superseded_main_proposal01.gd.txt",
+      "sha256": "0d68deae5664bbf9c7f4f734cbb5643541a64819692071ad4393da1150c1acb8"
+    }
+  ],
+  "reuse": "_start awaits parent start then adds two own-source pins and a label. _observe calls inherited guard then polls press edges. Parent Main, source verification, full32 gate, exclusive save/preferences and teardown unchanged.",
+  "controls": "F1 starter, F2 copper, F3 iron, F4 lunar. Held state sampled even in title/modal to avoid queued repeats. Require started, nonmodal, focus, live main/game, not closing and exact owned save. Set game.equipment only inside isolated campaign; active captured gesture remains immutable, next capture uses real tier and normal strength.",
+  "baseline_profile": {
+    "path": "res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json",
+    "sha256": "a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e"
+  },
+  "validation_limit": "No Godot, graphical or input test run by author; PowerShell syntax inspection only. Root parse and independent source/runtime QA required.",
+  "publication": false,
+  "PowerShell_AST_parse": {
+    "error_count": 0,
+    "scope": "Parser.ParseFile only; script was not invoked and no game/window started."
+  }
+}

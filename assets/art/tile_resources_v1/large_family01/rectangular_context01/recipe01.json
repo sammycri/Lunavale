@@ -1,0 +1,315 @@
+{
+  "job": {
+    "canvas": [
+      96,
+      112
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "small",
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "large",
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "wide",
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "deep",
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "hero",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "require_clear_border": false,
+    "overview_scale": 4,
+    "body_palette_exact": false
+  },
+  "scene": {
+    "palette": {
+      "grid": "#355848"
+    },
+    "layers": [
+      {
+        "id": "diagram",
+        "name": "Analysis footprint guide only"
+      },
+      {
+        "id": "source",
+        "name": "Body - literal own source no rescale"
+      }
+    ],
+    "views": {
+      "small": {
+        "selections": {
+          "all": {}
+        },
+        "nodes": {
+          "grid": {
+            "layer": "diagram",
+            "draw": [
+              {
+                "op": "rect",
+                "box": [
+                  29,
+                  45,
+                  67,
+                  83
+                ],
+                "fill": false,
+                "color": "grid",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "source": {
+            "layer": "source",
+            "at": [
+              28,
+              38
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "all"
+              }
+            ]
+          }
+        }
+      },
+      "large": {
+        "selections": {
+          "all": {}
+        },
+        "nodes": {
+          "grid": {
+            "layer": "diagram",
+            "draw": [
+              {
+                "op": "rect",
+                "box": [
+                  10,
+                  26,
+                  86,
+                  102
+                ],
+                "fill": false,
+                "color": "grid",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    48,
+                    26
+                  ],
+                  [
+                    48,
+                    102
+                  ]
+                ],
+                "color": "grid",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    10,
+                    64
+                  ],
+                  [
+                    86,
+                    64
+                  ]
+                ],
+                "color": "grid",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "source": {
+            "layer": "source",
+            "at": [
+              8,
+              19
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "all"
+              }
+            ]
+          }
+        }
+      },
+      "wide": {
+        "selections": {
+          "all": {}
+        },
+        "nodes": {
+          "grid": {
+            "layer": "diagram",
+            "draw": [
+              {
+                "op": "rect",
+                "box": [
+                  10,
+                  45,
+                  86,
+                  83
+                ],
+                "fill": false,
+                "color": "grid",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    48,
+                    45
+                  ],
+                  [
+                    48,
+                    83
+                  ]
+                ],
+                "color": "grid",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "source": {
+            "layer": "source",
+            "at": [
+              8,
+              38
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "all"
+              }
+            ]
+          }
+        }
+      },
+      "deep": {
+        "selections": {
+          "all": {}
+        },
+        "nodes": {
+          "grid": {
+            "layer": "diagram",
+            "draw": [
+              {
+                "op": "rect",
+                "box": [
+                  29,
+                  26,
+                  67,
+                  102
+                ],
+                "fill": false,
+                "color": "grid",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    29,
+                    64
+                  ],
+                  [
+                    67,
+                    64
+                  ]
+                ],
+                "color": "grid",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "source": {
+            "layer": "source",
+            "at": [
+              28,
+              19
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "all"
+              }
+            ]
+          }
+        }
+      },
+      "hero": {
+        "selections": {
+          "all": {}
+        },
+        "nodes": {
+          "grid": {
+            "layer": "diagram",
+            "draw": [
+              {
+                "op": "rect",
+                "box": [
+                  29,
+                  45,
+                  67,
+                  83
+                ],
+                "fill": false,
+                "color": "grid",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "source": {
+            "layer": "source",
+            "at": [
+              16,
+              4
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "all"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

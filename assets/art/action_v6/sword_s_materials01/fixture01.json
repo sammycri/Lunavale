@@ -1,0 +1,229 @@
+{
+  "schema": "lv_sword_S_material_source01",
+  "status": "SOURCE_ONLY_PENDING_BATCH_NATIVE_AND_INDEPENDENT_REVIEW",
+  "base_fixture": {
+    "path": "res://assets/art/action_v6/sword_south_cycle01/fixture_source01.json",
+    "sha256": "a635965038323eefeca4560047c97e460c4569b14dec9c2a9c39bad09a96f350"
+  },
+  "base_reader": {
+    "path": "res://scripts/review/sword_south_cycle_source01.gd",
+    "sha256": "4b641595bcaba4e1faedc357be1d462786784049ebd22d073e822428e3dd4cec"
+  },
+  "tiers": [
+    "starter",
+    "copper",
+    "iron",
+    "lunar"
+  ],
+  "projections": [
+    "prepare",
+    "impact",
+    "draw",
+    "brake",
+    "recover"
+  ],
+  "key_views": [
+    "prepare",
+    "draw",
+    "prepare",
+    "prepare",
+    "impact",
+    "impact",
+    "brake",
+    "recover",
+    "prepare"
+  ],
+  "starter_paths": {
+    "prepare": "res://assets/art/action_v6/sword_south_stills01/provenance/sword_s_stills02/source02/sword-s-prepare-tool02.png",
+    "impact": "res://assets/art/action_v6/sword_south_stills01/provenance/sword_s_stills02/source02/sword-s-impact-tool02.png",
+    "draw": "res://assets/art/action_v6/sword_south_cycle01/source01/sword-s-cycle-draw-tool01_sword.png",
+    "brake": "res://assets/art/action_v6/sword_south_cycle01/source01/sword-s-cycle-brake-tool01_sword.png",
+    "recover": "res://assets/art/action_v6/sword_south_cycle01/source01/sword-s-cycle-recover-tool01_sword.png"
+  },
+  "gear_paths": {
+    "copper": {
+      "prepare": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-prepare01.png",
+      "impact": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-impact01.png",
+      "draw": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-draw01.png",
+      "brake": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-brake01.png",
+      "recover": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-recover01.png"
+    },
+    "iron": {
+      "prepare": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-prepare01.png",
+      "impact": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-impact01.png",
+      "draw": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-draw01.png",
+      "brake": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-brake01.png",
+      "recover": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-recover01.png"
+    },
+    "lunar": {
+      "prepare": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-prepare01.png",
+      "impact": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-impact01.png",
+      "draw": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-draw01.png",
+      "brake": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-brake01.png",
+      "recover": "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-recover01.png"
+    }
+  },
+  "sources": {
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-prepare01.png": {
+      "sha256": "0b04a12e5c8dacfc72e834e663a5ef03e59741d655e855272e720b8ffa7386c1",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-impact01.png": {
+      "sha256": "0012bb351d5c54a33c3f192c71680f5740e0e1cd2b746adc83693616e5248aaa",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-draw01.png": {
+      "sha256": "8410788a74d92a2de0c13f00a0cbabefdb578756a05ec998f6c594ea2c18fb53",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-brake01.png": {
+      "sha256": "67ec84f20f8df96ba37a180bc016e85b8a012c6a45351b889639824b7e84b897",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-copper-recover01.png": {
+      "sha256": "ae50d2665ed61b48f1350648779e7f52338d85ecc59432fadd43d4ee52619df8",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-prepare01.png": {
+      "sha256": "607d5c034f2aa99e2ea1f501b8d2a19f7d40a85652a214e36346e148bec66d21",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-impact01.png": {
+      "sha256": "db49d6a912680353f136ef9ba700062d933cf3a058e5adeb506c98fba72463c7",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-draw01.png": {
+      "sha256": "768dd29f9953a964ff118e04cf0093c746d5cc68623e61250a0b27f82cad22fb",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-brake01.png": {
+      "sha256": "1d39e9d8dbfea935aaf3efbf2e5b2200345a2bd1ff0c868447110b7140bf75bf",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-iron-recover01.png": {
+      "sha256": "e7a052de02d31bf3eb7f1d139fb9c40162abe4716fad357fe68ecfde371d93bd",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-prepare01.png": {
+      "sha256": "03af17fa64f18a1268cdd9978f70447574c25afc8293989de85fb2d2fb4ac461",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-impact01.png": {
+      "sha256": "492e6c691e3901a61b8da07cc4d74a98e60a56afec4bdbcd891103d23cda3dc0",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-draw01.png": {
+      "sha256": "6e632220a100e72c7337e2b5ea69090794292b6ab99d86a886b3ca9a4c8ce4cb",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-brake01.png": {
+      "sha256": "b26e3ee6828aa7ef9829b724efbecb2e87f8c4443e8cc0462abf17ef543065c7",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_s_materials01/native01/sword-s-lunar-recover01.png": {
+      "sha256": "49f2519dbf7d6002dafb81ffa4295525227c6b01d7efb99915e2e58daa62acaa",
+      "size": [
+        40,
+        40
+      ]
+    }
+  },
+  "base_palette": {
+    "ink": "#0c1418ff",
+    "metal_dark": "#3e5262ff",
+    "metal_mid": "#718896ff",
+    "metal_light": "#c2d2d7ff",
+    "metal_high": "#f0f5eeff",
+    "fuller": "#255650ff",
+    "brass_shadow": "#624127ff",
+    "brass": "#b9994cff",
+    "brass_high": "#edcfa4ff",
+    "leather_dark": "#331b15ff",
+    "leather": "#6c3620ff"
+  },
+  "styles": {
+    "copper": {
+      "metal_dark": "#6b3829ff",
+      "metal_mid": "#b4613aff",
+      "metal_light": "#e59c60ff",
+      "metal_high": "#ffe0a0ff",
+      "fuller": "#326b60ff",
+      "brass_shadow": "#4e352aff",
+      "brass": "#956a42ff",
+      "brass_high": "#dcb783ff",
+      "leather_dark": "#291c1aff",
+      "leather": "#51352cff"
+    },
+    "iron": {
+      "metal_dark": "#344452ff",
+      "metal_mid": "#748c9aff",
+      "metal_light": "#c5d7dfff",
+      "metal_high": "#f5f8f0ff",
+      "fuller": "#445d77ff",
+      "brass_shadow": "#26363fff",
+      "brass": "#627d88ff",
+      "brass_high": "#b6d0d7ff",
+      "leather_dark": "#172c33ff",
+      "leather": "#2d5965ff"
+    },
+    "lunar": {
+      "metal_dark": "#303b66ff",
+      "metal_mid": "#6179a7ff",
+      "metal_light": "#acc6e3ff",
+      "metal_high": "#e9f7f4ff",
+      "fuller": "#77e6c7ff",
+      "brass_shadow": "#3d3b61ff",
+      "brass": "#9588b5ff",
+      "brass_high": "#e0ccefff",
+      "leather_dark": "#24243cff",
+      "leather": "#514269ff"
+    }
+  },
+  "body_and_grip_alpha_geometry_unchanged": true,
+  "duration_ms": 340,
+  "contact_ms": 120,
+  "new_body_sources": 0,
+  "normal_publication": false
+}

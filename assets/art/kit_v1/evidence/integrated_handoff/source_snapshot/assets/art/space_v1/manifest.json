@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0.0",
+  "profile_id": "lv47-pixel-camera1",
+  "status": "BL013 ground volume review",
+  "source_manifest": "res://assets/art/pilot_v1/manifest.json",
+  "source_manifest_sha256": "330b047c184e7cc860375ac6aee750aed952c2cba9cbea4ff5a0d4b938bc813f",
+  "geometry_revision": "lv47-ground-v1",
+  "world_units_per_source_pixel": 0.8392857142857143,
+  "entries": {
+    "house": {
+      "path": "res://assets/art/pilot_v1/sources/house_02_native.png",
+      "native_canvas": [
+        192,
+        192
+      ],
+      "alpha_bbox": [
+        5,
+        3,
+        175,
+        188
+      ],
+      "pivot_native": [
+        86,
+        188
+      ],
+      "footprints_native": [
+        [
+          -66,
+          -46,
+          142,
+          48
+        ]
+      ],
+      "sort_offset_native": 0,
+      "door_native": [
+        70,
+        104,
+        33,
+        70
+      ],
+      "review": "candidate_pending_integrated_independent",
+      "sha256": "0ecdaee1a34284f176f6b35e12a5d0605c253524b5ae489dd07c57ff9decdb2f",
+      "job_id": "791efefe-f949-4220-8344-95282a9d33c6",
+      "derived_image_id": "5c3ada0f-2980-4708-a89f-00b25c7a7e09",
+      "derivation": "Two PixelArtWorkbench nativegeometry edits; roof pixels unchanged; original source retained",
+      "geometry_note": "Authored ground projection:48 native pixels deep, front edge preserved. Not inferred3D depth; BL013 movement review required."
+    },
+    "workshop": {
+      "path": "res://assets/art/pilot_v1/sources/workshop_01.png",
+      "native_canvas": [
+        192,
+        192
+      ],
+      "alpha_bbox": [
+        2,
+        12,
+        187,
+        174
+      ],
+      "pivot_native": [
+        92,
+        184
+      ],
+      "footprints_native": [
+        [
+          -79,
+          -46,
+          163,
+          48
+        ]
+      ],
+      "sort_offset_native": 0,
+      "door_native": [
+        76,
+        103,
+        32,
+        66
+      ],
+      "door_measurement": "Central inscribed usable rectangle under rounded double doorway; horizontal front",
+      "review": "candidate_pending_integrated_independent",
+      "sha256": "7cbed9e281e1826304859c0ee4360cf26c5585a52633c1ea380a2a7c6bc02c24",
+      "job_id": "3aa5a26c-976d-4a8a-90c4-66afa37ed44b",
+      "geometry_note": "Authored ground projection:48 native pixels deep, front edge preserved. Not inferred3D depth; BL013 movement review required."
+    },
+    "tree": {
+      "path": "res://assets/art/pilot_v1/sources/tree_01_palette.png",
+      "native_canvas": [
+        128,
+        128
+      ],
+      "alpha_bbox": [
+        2,
+        2,
+        123,
+        120
+      ],
+      "pivot_native": [
+        63,
+        119
+      ],
+      "footprints_native": [
+        [
+          -11,
+          -10,
+          22,
+          12
+        ]
+      ],
+      "sort_offset_native": 0,
+      "review": "candidate_ornamental_silhouette_pending_review",
+      "sha256": "b46e0094a6f60916a8f8fd102f7aa8f23db4368363290e0ab7401768cbc82b5d",
+      "job_id": "81d7df53-0cb9-4c4a-8019-9f0591743a29",
+      "derived_image_id": "836dcb6c-8c9e-410a-97d5-9b80a2017b91",
+      "derivation": "Color mapping only, original44color palette to12; silhouette unchanged"
+    },
+    "arch": {
+      "path": "res://assets/art/pilot_v1/sources/arch_02_clean.png",
+      "native_canvas": [
+        128,
+        128
+      ],
+      "alpha_bbox": [
+        7,
+        10,
+        112,
+        109
+      ],
+      "pivot_native": [
+        63,
+        117
+      ],
+      "footprints_native": [
+        [
+          -55,
+          -13,
+          27,
+          15
+        ],
+        [
+          29,
+          -13,
+          27,
+          15
+        ]
+      ],
+      "sort_offset_native": 0,
+      "passage_native": [
+        39,
+        44,
+        50,
+        74
+      ],
+      "review": "candidate_pending_integrated_independent",
+      "sha256": "1f87736cb3fecf4b57001061a2f579e0cf9975b176ab73717a69dbc197476597",
+      "job_id": "201fd6dc-e949-4121-bbfa-4974b471ebaf",
+      "derived_image_id": "7f5dad5c-28bb-48d8-9372-2c1c61e7cdc0",
+      "derivation": "Guarded alpha cleanup of residual black background and36cyan specks; original stone preserved"
+    },
+    "well": {
+      "path": "res://assets/art/pilot_v1/sources/well_06.png",
+      "native_canvas": [
+        64,
+        64
+      ],
+      "alpha_bbox": [
+        3,
+        5,
+        58,
+        56
+      ],
+      "pivot_native": [
+        32,
+        57
+      ],
+      "footprints_native": [
+        [
+          -21,
+          -9,
+          42,
+          11
+        ]
+      ],
+      "sort_offset_native": 0,
+      "review": "candidate_pending_integrated_independent",
+      "sha256": "f67dee053e5012be08c5af846335d3568eabd81e28699fddba47517d199961c7",
+      "job_id": "6001fe6f-d6d1-46a9-88cc-3130965b275b",
+      "deviation": "Generator added horizontal winding beam and posts; no roof, frontal perspective remains coherent"
+    }
+  }
+}

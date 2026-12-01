@@ -1,0 +1,47 @@
+{
+  "scope": "Depletion-only mine1 sibling; no perimeter/pure-query matrix replay claimed",
+  "source": {
+    "path": "res://tests/test_mining_family_v3_large_depletion.gd",
+    "sha256": "9de6dc5d1ce5891dd3563ece0b00684084afcb0b39fe7ff889048f452aee71cc"
+  },
+  "frozen_V3_parent": {
+    "path": "res://tests/test_mining_family_v3_large.gd",
+    "sha256": "cf17ca4cb530daab8f403769499bfe71a4e92013060037168a18a616391bc83b"
+  },
+  "frozen_mine_ledger_parent": {
+    "path": "res://tests/test_large_stone_2x2_flow.gd",
+    "sha256": "48cde8a6850df6dfe2e26d7fa140a4c8b8465d6e2aa51d554a60d75d074e182e"
+  },
+  "mine_observation_delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_guard_successors01/depletion_mine_delta01.patch",
+    "sha256": "2c6afcfdf1295c221fd6acf1cf1bf6b3593f0562812a655ffdd95ecf4027174a"
+  },
+  "Main": {
+    "path": "res://scripts/main.gd",
+    "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+  },
+  "reader": {
+    "path": "res://scripts/review/mining_family_v3.gd",
+    "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  },
+  "runtime": "Existing full32 load, imported Main resolver, declared existing mine floor/placement algorithm and study IDs, two opposite-cell InputEvent hits, independent HP/cost/regeneration ledger, one entity reward, neighbor unchanged, empty-after-break no duplication and actual navigation/collision/real input walking through every released cell. Bodies/clock/rig unchanged.",
+  "capture": "Original full viewport snapshots before each hit, captured state, contact1, break contact, first/break completion, empty before/capture/contact/completion, before/after walking each freed cell. Preencoder RGBA byte hash/format and saved PNG SHA recorded. No image modifications or alternate renderer.",
+  "loop": "Own _run reuses exact profile/setup/focus but calls only _mine_depletion_case. Own finish explicitly requires zero perimeter cases/contacts/pure_queries and mine_depletion passed; no empty _review_pairs trick.",
+  "eligible_sizes": [
+    "2x2",
+    "2x1",
+    "1x2"
+  ],
+  "CLI": "--family-profile=res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json --family-profile-sha=a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e --tile-resource-profile=res://<existing real2x2-or-rectangle profile> --evidence-root=res://test-results/<fresh> [--capture]",
+  "verification_limit": "Code-only author work, no Godot parse/headless/GPU execution. Root/independent QA must confirm source, parse and runtime. Noncapture checks logic only; capture refuses headless. Root can choose1x2 and2x1 for focal GPU.",
+  "publication": false,
+  "preserved_source01": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_guard_successors01/depletion_source01.gd",
+    "sha256": "c5d22fb5d467d6919388bb7304dc7ef9aedf95bdc0ab778883befb739828e498"
+  },
+  "delta02": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_guard_successors01/depletion_delta02.patch",
+    "sha256": "b1a27dcf7422509137191ed4bb324751c565cf548f97eae1f0a07ade2fa7a55f"
+  },
+  "extra_capture_guards": "Require original960x540, actual body/tool command bounds inside viewport, pinned exact starter equipment, savedPNG decode/format-normalized RGBA bytes equal original readback. Decoded evidence copy only; no image authoring."
+}

@@ -1,0 +1,137 @@
+{
+  "schema": "save5_runner06_source_handoff02",
+  "status": "source contract only; no engine/runtime/release approval",
+  "python_ast": true,
+  "historical_rows_and_source_pins_exact": 70,
+  "expected_suites": 80,
+  "explicit_focals": [
+    "test_dungeon_exploration_state",
+    "test_save_v5_compatibility",
+    "test_dungeon_save5_main_flow",
+    "test_save5_cache_guards",
+    "test_dungeon_codec_type_guards",
+    "test_save5_unsupported_write_guards",
+    "test_dungeon_layout_codec",
+    "test_dungeon_proof_session",
+    "test_dungeon_floor_view",
+    "test_dungeon_floor_view_roster"
+  ],
+  "three_new_successor_mappings": {
+    "test_save_v4": "test_save_v5",
+    "test_social_state": "test_social_state_v5",
+    "test_social_flow": "test_social_flow_v5"
+  },
+  "dynamic_pins_pending": 13,
+  "shared_helper_objects_exact": 5,
+  "inventory_mutants_refused": [
+    "state",
+    "expected_suites",
+    "focused_suites",
+    "transaction_helper",
+    "source_successors",
+    "(0, 'suite')",
+    "(0, 'source_sha256')",
+    "(2, 'fixed_files')",
+    "(69, 'source')",
+    "(0, 'suite')",
+    "(2, 'fixed_files')",
+    "(0, 'mode')",
+    "(70, 'source')",
+    "(63, 'suite')",
+    "(74, 'mode')",
+    "(79, 'source_sha256')",
+    "missing_last_focal",
+    "reordered_focals"
+  ],
+  "original_fixed_reports": 24,
+  "executed_fixed_reports": 24,
+  "fixed_report_union": 25,
+  "focal_output_source_inspections": [
+    {
+      "suite": "test_dungeon_exploration_state",
+      "inspected_checkout": "original",
+      "sha256_at_read": "ba69f0b6bbe2dc18a6c623abda989da971dc2fa677d889076a57c3ef79f4dde7",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_save_v5_compatibility",
+      "inspected_checkout": "original",
+      "sha256_at_read": "b63857864fd34e06c3db7a63d3e083114685fc922ad576e2f27a0fd29a859b14",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_dungeon_save5_main_flow",
+      "inspected_checkout": "original",
+      "sha256_at_read": "4196374a36c8a6952e1ce5da5432aa82ce5bfe6b2e920b26536c1f26cac0477d",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_save5_cache_guards",
+      "inspected_checkout": "original",
+      "sha256_at_read": "66ade89b76c021d6a96e101dbe6a3d7d60e90cc16e9c2d6339c1eb1fbfc8aef6",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_dungeon_codec_type_guards",
+      "inspected_checkout": "isolated_worktree_read_only",
+      "sha256_at_read": "2603b27038d2f98803099da5abdb3b51a59ae1c173ef45a6cbf1040079d60045",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_save5_unsupported_write_guards",
+      "inspected_checkout": "original",
+      "sha256_at_read": "a1a7419bea65bd9a915fee81fd5bb35ad7b22b9e0e77ed414dd3f273499dd86a",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_dungeon_layout_codec",
+      "inspected_checkout": "original",
+      "sha256_at_read": "556e5f8d7fbb7f08c97ceae676cbbe60b063b84638e798347b7e6ea74001ddaf",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_dungeon_proof_session",
+      "inspected_checkout": "original",
+      "sha256_at_read": "21f56b4c91f5c380dea499733091b0c484fca2da36784fad0bdf3af4ccaac7c5",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_dungeon_floor_view",
+      "inspected_checkout": "original",
+      "sha256_at_read": "1647a7cb3a9bd2bd02642b4fd4aeea431007eaf1d0ea6e565a1fe236249408d8",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    },
+    {
+      "suite": "test_dungeon_floor_view_roster",
+      "inspected_checkout": "original",
+      "sha256_at_read": "d65276160c9b26bc47e4f9357b2c73596a41dc0f6e993e68d7d3eebf27eda792",
+      "explicit_evidence_root_option_present": true,
+      "scope": "Source inspection only; finalizer must pin actual execution-checkout bytes after fixes."
+    }
+  ],
+  "source_pins": {
+    "tools/run_save5_release_regressions_v6.py": "a627798f1d86f537005c31599cebc3c6c6ddac2dfc8f98fd65a26f6b04914b94",
+    "tools/test-save5-v6.ps1": "e4bd474ba87451aa2604d7d975c42cd4235e6893aa2d7aa20ded65e21ee47529",
+    "docs/evidence/e1_save5_20261029/runner_source02/output_inventory06.json": "43814b883ae7f5507a87274154170c35ce03456b92d06a62f5c7234170932a00",
+    "tools/run_mining_release_regressions.py": "2606dd9d1c551a96ded92a845f545355c04ac55ff60ab3a224a683edca012a43",
+    "tools/test.ps1": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141",
+    "tools/fixtures/test_manifest70_v1.ps1.txt": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a",
+    "docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/suite_output_inventory04.json": "b34efd25ece131564d67346d942a6035e5a417f2d6fbc107c298bbf4263c8b29",
+    "tools/run_save5_release_regressions.py": "8c0e5c9e41b79a6b000c46b514eb064fd532a32a72a1fa95b3af0ed9975ff2de",
+    "tools/test-save5.ps1": "c8902daed4cca6c14f0a109e5564b15f88c805dbf34daaa5a903adc9ba991241",
+    "docs/evidence/e1_save5_20261029/runner_source01/output_inventory05.json": "98b27ebd671d9d982578f69ca093876d5ca2c6347058bbe4d9ed04151982f2ae"
+  },
+  "engine_invocations": 0,
+  "finalized_inventory_emitted": false,
+  "predecessor05_preserved": true,
+  "normal_runner_changed": false
+}

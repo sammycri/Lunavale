@@ -1,0 +1,30 @@
+{
+  "schema": "lv_exploration_state_source_handoff_5",
+  "date": "2026-10-29",
+  "stage": "builtin_function_name_successor_ready_for_root_parse",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "fa2f05e76bf150631921ab1400c925c27e6cebac3fcb6ab21785b5e759b7c56c",
+      "bytes": 18743
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "ae7c2fe6d970cac9af0f238390e7c8140e7ea80e3ea1edc033545182ee3631b8",
+      "bytes": 19694
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/state_before_builtin_floor05.gd.txt",
+      "sha256": "fd06c047e504a9472bf12b0c848051414fda0848ab8fe63e43f82fda60a6bff8",
+      "bytes": 18765
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_builtin_floor05.gd.txt",
+      "sha256": "f92e03f95d4b0c2d82f52c72d216836f2d12486dbb52442bfe6fa196a4fdbb6c",
+      "bytes": 19638
+    }
+  ],
+  "change": "Rename public API floor to resolve_floor, its two internal bare calls and only State.floor calls in test; remove obsolete shadow warning annotation. Dictionary spec.floor fields and private _floor helper unchanged. No validation/domain change.",
+  "root_native_failure_log": "docs/evidence/e1_save5_20261029/run_logs/state_parse03.txt",
+  "agent_ran_godot": false
+}

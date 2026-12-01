@@ -1,0 +1,145 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_down_left_source5_own_reception_prefix01",
+  "direction": "down_left",
+  "source_frame": 5,
+  "duration_seconds": 0.21,
+  "review_status": "pending_independent_prefix_review",
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down_left/05.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.21428571428571427,
+      0.42857142857142855,
+      0.6428571428571429
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        5
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R5",
+      "SW7-AI1",
+      "SW7-AI4",
+      "Idle"
+    ],
+    "holds_ms": [
+      45,
+      45,
+      45,
+      75
+    ],
+    "direction_own": "down_left",
+    "support_bridge": "SW7",
+    "normal_reception_frames_after_entry": 0,
+    "approval_inherited": false,
+    "opposite_support_or_mirrored_source": false,
+    "reason": "Usar a recepção própria da mesma metade sem a caminhada cujo plano facial foi retido. O comando de parada não reproduz uma sequência de corrida.",
+    "open_visual_gate": "Conferir a recolha inicial sem corte dos braços/volume ou troca instantânea da perna de apoio. A ponte desta metade não aprova o prefixo. R5→AI1 encurta a perna livre da passada mais aberta; rejeitar se telescopar ou parecer outro impulso.",
+    "new_jobs": 0,
+    "game_pixel_edits": 0,
+    "registration_changes": 0
+  }
+}

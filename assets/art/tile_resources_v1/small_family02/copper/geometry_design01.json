@@ -1,0 +1,225 @@
+{
+  "schema": "design_preflight_vector_only_v1",
+  "kind": "copper",
+  "native_canvas": [
+    40,
+    40
+  ],
+  "planned_draw_size": [
+    34,
+    34
+  ],
+  "nominal_scale": 0.8392857142857143,
+  "raster_scale": [
+    0.85,
+    0.85
+  ],
+  "world_reservation": [
+    -16,
+    -16,
+    16,
+    16
+  ],
+  "ground_anchor_native": [
+    20,
+    26
+  ],
+  "support_polygon_native": [
+    [
+      8,
+      23
+    ],
+    [
+      28,
+      21
+    ],
+    [
+      34,
+      24
+    ],
+    [
+      32,
+      29
+    ],
+    [
+      12,
+      31
+    ],
+    [
+      6,
+      28
+    ]
+  ],
+  "support_centroid_native": [
+    20,
+    26
+  ],
+  "face_polygon_native": [
+    [
+      11,
+      15
+    ],
+    [
+      18,
+      12
+    ],
+    [
+      25,
+      13
+    ],
+    [
+      29,
+      16
+    ],
+    [
+      27,
+      17
+    ],
+    [
+      19,
+      18
+    ],
+    [
+      12,
+      17
+    ]
+  ],
+  "face_height_world": 10,
+  "projected_face_native": [
+    [
+      11,
+      26.764705882352942
+    ],
+    [
+      18,
+      23.764705882352942
+    ],
+    [
+      25,
+      24.764705882352942
+    ],
+    [
+      29,
+      27.764705882352942
+    ],
+    [
+      27,
+      28.764705882352942
+    ],
+    [
+      19,
+      29.764705882352942
+    ],
+    [
+      12,
+      28.764705882352942
+    ]
+  ],
+  "face_projection_inside_support": true,
+  "minimum_projected_face_to_support_edge_native": 0.5326375547594638,
+  "sort_anchor_native": [
+    20,
+    30
+  ],
+  "sort_inside_support": true,
+  "impact_anchor_native": [
+    20,
+    15
+  ],
+  "impact_inside_face": true,
+  "conservative_recipe_pixel_edge_bounds_native": [
+    4,
+    10,
+    37,
+    36
+  ],
+  "conservative_quantization_edges": [
+    {
+      "rounding_offset_world": [
+        -0.5,
+        -0.5
+      ],
+      "conservative_world_rect": [
+        -14.1,
+        -14.1,
+        13.95,
+        8
+      ],
+      "inside_reservation": true
+    },
+    {
+      "rounding_offset_world": [
+        -0.5,
+        0.5
+      ],
+      "conservative_world_rect": [
+        -14.1,
+        -13.1,
+        13.95,
+        9
+      ],
+      "inside_reservation": true
+    },
+    {
+      "rounding_offset_world": [
+        0.5,
+        -0.5
+      ],
+      "conservative_world_rect": [
+        -13.1,
+        -14.1,
+        14.95,
+        8
+      ],
+      "inside_reservation": true
+    },
+    {
+      "rounding_offset_world": [
+        0.5,
+        0.5
+      ],
+      "conservative_world_rect": [
+        -13.1,
+        -13.1,
+        14.95,
+        9
+      ],
+      "inside_reservation": true
+    }
+  ],
+  "actual_anchor_rounding_offset_for_integral_grid_centers": [
+    0,
+    0.09999999999999787
+  ],
+  "pixel_alpha_measured": false,
+  "source_png_exists": false,
+  "source_sha256": null,
+  "rgba_hash": null,
+  "geometry_status": "Planned absolute-native geometry, calculated from intended planes; must be measured against the actual returned PNG before becoming a compileable variant.",
+  "face_scope": "Useful authored closed top/front plane; own height chosen from its planned projection to ground support.",
+  "artistic_intent": "Host baixo largo e irregular, topo obl\u00edquo com tr\u00eas inclus\u00f5es curtas ramificadas. Veio muda de plano e termina na rocha; sem faixa l\u00edquida, \u00edcone/cubo ou recolor da pedra.",
+  "known_visual_risk": "A leitura da inclus\u00e3o deve ser cobre embutido, nunca l\u00edquido dourado ou uma faixa frontal cont\u00ednua.",
+  "review_status": "awaiting root explicit visual-gate release; no drawing submitted",
+  "fixture": false,
+  "budget": {
+    "included_AI_generations_limit": 0,
+    "included_AI_generations_spent": 0,
+    "usd_spent": 0,
+    "paid_fallback": false
+  },
+  "post_render_guards": [
+    "Measure actual PNG alpha bounds and canonicalRGBA; source hash must replace null before variant compilation.",
+    "Check face/support/impact/sort against real opaque surface; vector success is not art acceptance.",
+    "Re-run common rounded raster containment including both rounding edges and positive/negative placements.",
+    "Native1x and8x, and entire4material comparison with literal preserved stone, before large variants/publication.",
+    "In real Main, actual metal must meet prism/rock at contact and the spark must remain on that same visible surface. Existing accepted body/tool geometry stays frozen; polygon closure alone is insufficient."
+  ],
+  "variant_id": "copper_1x1_small02_take01",
+  "tile_size": [
+    1,
+    1
+  ],
+  "profile_id": "lv47-pixel-camera1",
+  "planned_source_path": "res://assets/art/tile_resources_v1/small_family02/copper/take01/source.png",
+  "compileable_variant": false
+}

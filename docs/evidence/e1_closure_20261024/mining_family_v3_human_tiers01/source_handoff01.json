@@ -1,0 +1,56 @@
+{
+  "scope": "Isolated human campaign session with four next-gesture pickaxe tier choices; no normal publication or progress grant",
+  "new_sources": [
+    {
+      "path": "res://tests/playtest_mining_family_v3_tiers.gd",
+      "sha256": "a35848cad5bdd33ec19d520c40b6f51b2fc930177946fc8dbfebe9d2696628ed"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_tiers_review_main.gd",
+      "sha256": "0d68deae5664bbf9c7f4f734cbb5643541a64819692071ad4393da1150c1acb8"
+    },
+    {
+      "path": "res://tools/review-mining-tiers-v3.ps1",
+      "sha256": "551d67118596c2ae27b9ae0d2f2a124500ce45e5d3fa1cce367730551be2a1e8"
+    }
+  ],
+  "unchanged_sources": [
+    {
+      "path": "res://tests/playtest_mining_family_v3.gd",
+      "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+      "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+    },
+    {
+      "path": "res://tools/play.ps1",
+      "sha256": "bd5ec2d883ee31bd894ec53c22f3ed5615cd69f6cfbc03e8ffe0d68459cdb11c"
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+    },
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033"
+    }
+  ],
+  "startup_delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/launcher_delta01.patch",
+    "sha256": "542cdef783bf29be1eb7de340a0ed28b9781b31bdb3e68750aff209de7e6d7b9"
+  },
+  "parent_reuse": "Child extends frozen V3 launcher. Its single startup method is copied for the hardcoded adapter substitution plus own pins, footer and controls setup; observe remains inherited. finish marks closing then awaits inherited teardown.",
+  "controls": "F1 starter, F2 copper, F3 iron, F4 lunar. Press edge only; UI modal/title/focus/closing/exclusive save guarded. Existing token unchanged; next pickaxe WorkIntent captures chosen tier.",
+  "campaign_effects": "No Game.equipment assignment, resources, upgrades, teleport, forced route or extra strength. Existing normal strength/progress remain. Exclusive save and preferences directory inherited.",
+  "baseline_profile": {
+    "path": "res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json",
+    "sha256": "a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e"
+  },
+  "validation_limit": "Only source inspection and PowerShell AST parse to be recorded separately; no Godot/GUI/engine execution by author. Root parse, independent QA and human input remain required.",
+  "publication": false
+}

@@ -1,0 +1,13 @@
+# QA independente — bytes ferro/lunar02
+
+**Favorável somente à composição corporal diagnóstica dos seis PNGs declarados em `review01.json`.** Identidade final, expansão, Main,8×4 e publicação continuam falsos. Este gate não herda o aceite de receitas como prova dos pixels; os arquivos reais foram auditados separadamente.
+
+Auditoria própria: **1.241 verificações / 0 falhas**, `audit01.json` SHA `c5af0a6694692a51e2b1de225680193e774c3a07a8a7a917b158fc4dd3b7b231`. Conferiu109refs preparatórias e45refs de produção,21downloads verbatim com HTTP200/hash/tamanho, seis PNGs/canvas/paletas,30crops RGBA, layers tool/collar RGBA8 e recomposição exata, corpo/rect/P/S/aresta/segmentos, envelopes, ausência de remoção de alpha, madeira, cauda de2px, centros das pegadas e raio livre da gola. Hashes foram reconferidos ao terminar. Witness autoral928/0 é evidência adicional, não o parecer independente.
+
+Li os seis PNGs originais em escala nativa e as pranchas native1×/CPU47_1×. A revisão acrescenta uma gola construída com volume local; ferro apresenta faixa clara fria e lunar faixa ciano. A diferença merece ser lida com o personagem, sobretudo N contato/recolhimento, onde a expansão foi corretamente proibida. A prancha4× foi reduzida pelo visualizador; não a trato como leitura4× exata. CPU47 é resampling de ferramenta sem ator, não SemanticRenderer ou equivalência de jogo.
+
+Não identifiquei bloqueio de integridade/forma fonte para iniciar essa composição isolada. O gate é deliberadamente limitado: parte da cor metálica perto das pegadas muda conforme o material; apenas centros RGBA e a separação da gola foram verificados. Não afirmo igualdade integral3×3. N K2/K3 conservam alpha original e gola vazia; são dois registros explícitos com crops equivalentes, sem esconder essa limitação de identidade.
+
+O gate usa `mining_material_bytes_QA01`, `approved_for_diagnostic_body_composition:true` e seis `allowed_sources` exatos, cada um com cinco chaves/crops, fixture/datasets separados e canvas nativo. Aponta ao handoff de produção real `58fd60020b761d0a97975b7f6ba635bcb294cc98e246ab298e9413d0fe18c84a`; nenhum gate legacy foi reutilizado para revision2. O recibo de21arquivos cobre GIFs por hash/transporte, sem reivindicar playback ou relógio de gameplay. O serviço acrescentou campos de metadados ao job, mas a scene é literal e o subconjunto solicitado foi conferido; transporte480ms não altera gameplay475ms.
+
+Nenhum PNG alterado, serviço, motor ou desktop executado nesta QA. Próximo passo é montar nova coorte metadata-only com cobre01 e estes seis materiais02, conferir pins/contratos e capturar por root após a revisão correspondente. A captura precisará decidir leitura dos materiais e oclusão; esse resultado ainda não existe neste parecer.

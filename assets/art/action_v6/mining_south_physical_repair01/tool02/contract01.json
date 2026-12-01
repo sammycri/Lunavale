@@ -1,0 +1,171 @@
+{
+  "schema": "south_starter_native_neck_revision02_preparation",
+  "scope": "One own S02 integrated neck revision on S0/S1 only, source recipe not raster/fixture/approval",
+  "baseline_request": {
+    "path": "assets/art/action_v6/mining_south_physical_repair01/tool01/request01.json",
+    "sha256": "8294d45cb4ad283dc73a630b7ef02ba2daf080795b9c2c4088ce53a134bdf3bb"
+  },
+  "baseline_native_recipe": {
+    "path": "assets/art/action_v6/mining_south_physical_repair01/tool01/recipe_native01.json",
+    "sha256": "7ed0c6e1930f688799d01f617982c0e0e8a9d940fb20f124acef366499da97eb"
+  },
+  "baseline_fixture": {
+    "path": "assets/art/action_v6/mining_south_physical_repair01/fixture_pending01.json",
+    "sha256": "9227f797d4bcd67d67d431ecc3aa2b1ccaabee56131d839e7fba6391beb2cd39"
+  },
+  "retained_S01_QA": {
+    "path": "docs/evidence/e1_closure_20261023/S_physical_cycle01_qa/review01.json",
+    "sha256": "97eefd2e7ffd8981fda317a0928749e2a56491f7abdc9e42cc5091b3b3280868"
+  },
+  "native_view_id": "south-physical02",
+  "native_slot": [
+    40,
+    56
+  ],
+  "native_atlas": [
+    200,
+    56
+  ],
+  "frames_literal": [
+    "raised",
+    "advance",
+    "contact",
+    "contact",
+    "recover"
+  ],
+  "native_transport_ms": [
+    150,
+    40,
+    40,
+    170,
+    80
+  ],
+  "gameplay_duration_contact_ms": [
+    475,
+    190
+  ],
+  "changed_pose_operations": {
+    "raised": [
+      11,
+      12,
+      13
+    ],
+    "advance": [
+      11,
+      12,
+      13
+    ]
+  },
+  "default_node_matches_raised": true,
+  "new_eye_operations": [
+    {
+      "op": "polygon",
+      "points": [
+        [
+          12,
+          10
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          14,
+          13
+        ],
+        [
+          12,
+          12
+        ]
+      ],
+      "color": "steel_dark",
+      "outline": "ink",
+      "stroke_width": 1
+    },
+    {
+      "op": "polygon",
+      "points": [
+        [
+          13,
+          10
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          13,
+          11
+        ]
+      ],
+      "color": "steel_mid"
+    },
+    {
+      "op": "path",
+      "points": [
+        [
+          12,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          12
+        ]
+      ],
+      "color": "steel_light",
+      "stroke_width": 1
+    }
+  ],
+  "identity": "Same own Lunavale narrow curved primary and shorter counterpoint; small integrated steel eye with wood through it. Dark/mid planes, short thin bevel; no broad bright plate or U-shaped collar.",
+  "literal_preservation": {
+    "K2_K3_contact_native_ops": true,
+    "K4_recover_native_ops": true,
+    "S0_S1_primary_curve_and_counterpoint": true,
+    "wood_and_short_tail": true,
+    "body_clip_frames_sockets_rotation_depth": true,
+    "P_S_rect_segments_density": true,
+    "gameplay_clock_and_effects": true
+  },
+  "working_edges_are_real_only_after_native_output": true,
+  "working_edge_historical_S01": [
+    [
+      21,
+      8
+    ],
+    [
+      21,
+      9
+    ]
+  ],
+  "small_neck_is_authored_polygon_not_bitmap_cut_or_mask": true,
+  "new_fixture_created": false,
+  "pixels_or_preview_generated": false,
+  "native_operation_executed": false,
+  "native_operations_planned": 1,
+  "AI_generations_planned": 0,
+  "USD_expected": 0,
+  "automatic_retry": false,
+  "approved_artistic": false,
+  "publication": false,
+  "post_native_review": "Download original recipe/PNG/NPZ; verify K2/K3/K4 RGBA literal, actual neck/edges/palette/wood; compose with unchanged body and inspect full S0/S1 head silhouette at1x and cycle before any gate. Neck size and short bevel in recipe do not prove successful appearance."
+}

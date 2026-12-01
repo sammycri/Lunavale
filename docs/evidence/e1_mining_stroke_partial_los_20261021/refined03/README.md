@@ -1,0 +1,15 @@
+# Reteste da malha espacial global — refined03
+
+21/10/2026. **Favorável à correção restrita da reprodução parcial.** Mesmo ator `(777,696)`, cobre `(800,700)`, perfil E16→25 e obstáculo `(787;701,875;0,5;0,25)` da refined02, sem alterar posição durante a ação. Primeiro raio continua realmente obstruído e o posterior livre na auditoria exata do retângulo expandido.
+
+Consulta inteira, partições32/30/60/144 e **Espaço real seguido de dt0,5/30/60/144Hz** agora concordam no tempo absoluto **0,158918918918919s**. Todos os golpes dão HP3→2 e energia100→96, exatamente uma chamada de efeito com o pending já consumido. O ponto lógico da ferramenta no instante do toque coincide com o centro físico (erro0). Não se ampliou caixa ou ignorou LOS para obter acerto.
+
+Observei callbacks através de uma subclass própria que apenas registra e chama `super.resolve_resource_hit` com os mesmos argumentos. Isso preserva o horário mesmo quando um dt0,5 completa o gesto no próprio update. Não modifica seleção, tempo, força, custo ou efeito.
+
+O cálculo de apresentação compartilha `MiningStroke.sample/visual_time` da guia: durante a parte ativa, após o toque confirmado, a fase permanece nesse toque; na recuperação ela percorre o prefixo de volta. Foram12/25/60 amostras lógicas em30/60/144Hz. O dt0,5 não oferece amostra intermediária de apresentação, pois já encerra o gesto; não foi alegado um quadro que não existiu. A reconstrução do working edge com arredondamento da origem da guia dá erro0,229207pixel neste contato. **São cálculos de pose/transform, não imagens renderizadas**; o parecer gráfico de pilot02 continua separado.
+
+`result.json`: zero problemas de setup/verificação, oito eventos,15fontes acompanhadas idênticas antes/depois e respectivas cópias em `source_snapshot/`. Main `b273b40bdb85d0b9983783f343f3b6d8698df7b4b7cb4feb8f392e2a345aff33`; MiningStroke `6c80f7fc73ed4ee0117e0a9659b6018c4c0ac2b2971bc39679e9ce36135d56ce`; Geometry `7927d5ef`. A regressão normal que a coordenação editava em paralelo não é carregada por este harness nem integra essas15fontes. Não se afirma estabilidade da árvore inteira.
+
+A leitura confirma SAT de entrada calculado sobre o nó autoral inteiro, aceito somente se o tempo global entrou no intervalo recém-percorrido. Após LOS bloqueada, as tentativas usam probes espaciais globais, não o começo arbitrário de um update. A precisão de visibilidade é **≤0,25pixel de movimento da ponta**, não LOS analítica contínua; aberturas menores e escolha de ponto representativo na face continuam limites explícitos da proposta. O reteste cobre esta reprodução E e não generaliza automaticamente a todas as vistas, formatos ou mutações de cena.
+
+As recusas antigas/root e refined02, seus fontes e logs permanecem intactos. Nenhuma GPU, teste normal ou runner executado/alterado; nenhuma arte ou catálogo publicado. Save de teste, cena e áudio foram liberados; a modificação local de `project.godot` permaneceu intacta. Este resultado não fecha BL-007.04, kit, anatomia ou oito vistas.

@@ -1,0 +1,65 @@
+{
+  "task": "BL010 alpha cleanup only inside intended opening",
+  "source_job": "201fd6dc-e949-4121-bbfa-4974b471ebaf",
+  "cost": 0,
+  "operation": "PixelLab PixelArtWorkbench color-guarded alpha cleanup; original preserved",
+  "changes": [
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "portal_background",
+      "selector": {
+        "kind": "color",
+        "colors": [
+          "#000000ff",
+          "#040404ff",
+          "#0b0a0aff"
+        ],
+        "region": [
+          30,
+          24,
+          95,
+          118
+        ]
+      },
+      "reason": "Generated black/near-black residual background inside traversable opening; stone joints are warm colors."
+    },
+    {
+      "operation": "brush",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "portal_background",
+      "points": [
+        [
+          63,
+          40
+        ],
+        [
+          63,
+          118
+        ]
+      ],
+      "size": 64,
+      "shape": "square",
+      "mode": "erase",
+      "region": [
+        30,
+        24,
+        95,
+        118
+      ],
+      "reason": "Restore true transparent passage without repainting the stone."
+    }
+  ],
+  "response": [
+    {
+      "type": "text",
+      "text": "image_id: 06c11b13-de8a-4593-b1c9-83336ef05aab  (edited from 9efa2c09-4623-494f-a961-adb4135efacf)\ncanvas: 128x128, 1 frame(s)\n1. select_mask: 0 px changed, 1694 matched\n2. brush: 1694 px changed\nsheet rows: frames [1]\npalette (57): #aa9275ff x392, #84735bff x306, #a68e71ff x230, #ae9679ff x224, #5b462eff x223, #d4bda4ff x204, #cbb39aff x202, #5f4931ff x197, #56412bff x166, #9d8971ff x159, #6e5c46ff x157, #62513cff x156, #433425ff x152, #dcc3a9ff x152, #907a5dff x143, #685741ff x137, … +41 more\ndownload https://api.pixellab.ai/mcp/pixel-tools/06c11b13-de8a-4593-b1c9-83336ef05aab/: image.png, frames.png, animation.gif\nnext: edit 06c11b13-de8a-4593-b1c9-83336ef05aab --changes […]"
+    }
+  ]
+}

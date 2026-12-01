@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_west_source7_own_support_selection02",
+  "direction": "left",
+  "source_frame": 7,
+  "review_status": "pending_independent_source_and_prefix_review",
+  "duration_seconds": 0.205,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_west/run7_walk4_interpolation_source01/raw_frames01/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_west/run7_walk4_interpolation_source01/raw_frames01/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.1951219512195122,
+      0.36585365853658536,
+      0.5609756097560976,
+      0.7073170731707317
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R7",
+      "W4",
+      "A41",
+      "A44",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      35,
+      40,
+      30,
+      60
+    ],
+    "reason": "R7 já recolhe a segunda metade; W4 recebe e sua própria seleção1/4 faz o giro até o idle literal. Não usar a ponteW0 da outra base.",
+    "open_visual_gate": "Primeiro piloto do terminalW4: corpo/cabeça não podem girar mais frontal e voltar, nem trocar a perna de apoio. Seleção1→4 deve ter movimento suficiente.",
+    "new_jobs": 0,
+    "new_game_pixel_edits": 0,
+    "registration_changes": 0,
+    "approval_inherited": false,
+    "full_W4_AI_sequence_retained": true,
+    "W4_AI_selected_indices": [
+      1,
+      4
+    ],
+    "W4_AI_excluded_indices": [
+      2,
+      3
+    ],
+    "scope": "Explicit own-source hypothesis; no temporal acceptance or coverage increase"
+  }
+}

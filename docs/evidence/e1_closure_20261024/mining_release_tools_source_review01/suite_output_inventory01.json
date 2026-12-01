@@ -1,0 +1,1581 @@
+{
+  "schema": "release70_output_inventory01",
+  "historical_manifest": {
+    "path": "res://tools/test.ps1",
+    "sha256": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a"
+  },
+  "scope": "Exact current70suite headless/no capture/no trace/no render invocation; optional writers outside these argv are excluded and explicitly noted. No test/source/runtime execution.",
+  "counts": {
+    "suites": 70,
+    "fixed_report_suites": 22,
+    "fixed_report_files": 24,
+    "persistent_fixed_directories": 0,
+    "modes": {
+      "report_path": 1,
+      "no_persistent_report": 32,
+      "evidence_root": 14,
+      "fixed_reports_transaction": 22,
+      "successor_no_args": 1
+    }
+  },
+  "suites": [
+    {
+      "suite": "test_state",
+      "executed_suite": "test_state",
+      "source": "res://tests/test_state.gd",
+      "source_sha256": "174da0b214f9f496226d906d745faca4c3fb6d4e3f5e172f52ca5f60419a9a78",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/game_state.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_resource_transactions",
+      "executed_suite": "test_resource_transactions",
+      "source": "res://tests/test_resource_transactions.gd",
+      "source_sha256": "e8adbed1c4d1b7df9dc863ef0d00ee0d76d03b92e7db0fcdeb3ab4093f141173",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/resource_transactions.json",
+          "existing": true,
+          "existing_sha256": "2f548fa8dce734efaee3bf598eb2c793b3eaf131db055ffcf3fc9cf719d5bf0d",
+          "source_sites": [
+            {
+              "line": 558,
+              "text": "var file:=FileAccess.open(\"res://test-results/resource_transactions.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_resource_transactions.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd",
+        "res://tests/work_contact_approach.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_save_v4",
+      "executed_suite": "test_save_v4",
+      "source": "res://tests/test_save_v4.gd",
+      "source_sha256": "d6231b0e0e1466afbc9cba886262ce052f2fc5133ecc43913e34fef13af256dd",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/save_v4_spec.json",
+          "existing": true,
+          "existing_sha256": "ff7f9cc2208749605552223f3ffe4e5146efbe0ce26dbebf460e324fa6e612ec",
+          "source_sites": [
+            {
+              "line": 478,
+              "text": "_write(\"res://test-results/save_v4_spec.json\",JSON.stringify(report,\"\\t\"))"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_save_v4.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/dungeon_generator.gd",
+        "res://scripts/game_state.gd",
+        "res://scripts/social_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_agriculture",
+      "executed_suite": "test_agriculture",
+      "source": "res://tests/test_agriculture.gd",
+      "source_sha256": "911117f4958916127b2753fe22dab1b03f04a8165d881cd8837f79ede111db7a",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/crop_catalog.gd",
+        "res://scripts/game_state.gd",
+        "res://scripts/recipe_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_tool_action_rules",
+      "executed_suite": "test_tool_action_rules",
+      "source": "res://tests/test_tool_action_rules.gd",
+      "source_sha256": "a83723310d98fa555f363c738ed8aba107d273082e5a82b1770da3c461e6127e",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/crop_catalog.gd",
+        "res://scripts/tool_action_rules.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_action_contracts",
+      "executed_suite": "test_action_contracts",
+      "source": "res://tests/test_action_contracts.gd",
+      "source_sha256": "4e98e27e688884b9d90be1311ae3d2151731bf63e44578d18fa4bf26d52bd86e",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_world_grid",
+      "executed_suite": "test_world_grid",
+      "source": "res://tests/test_world_grid.gd",
+      "source_sha256": "5ed6d4cdfa2ad50bf724784de15e4cdad4206e500c0cb7fb116820a3de6a1bc4",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/world_grid.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_tile_resource_geometry",
+      "executed_suite": "test_tile_resource_geometry",
+      "source": "res://tests/test_tile_resource_geometry.gd",
+      "source_sha256": "b4fe4899ec2c528a62f035e444354c1e45f5bedea19909fa7d1e3a2ae1a8e082",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/tile_resource_geometry.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_resource_cell_feedback",
+      "executed_suite": "test_resource_cell_feedback",
+      "source": "res://tests/test_resource_cell_feedback.gd",
+      "source_sha256": "8df45c389344a0a4a7755204afd63a0b880ba9db8a87a1024a18ec8acefb2cdf",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/resource_cell_feedback.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_work_intent",
+      "executed_suite": "test_work_intent",
+      "source": "res://tests/test_work_intent.gd",
+      "source_sha256": "02ee04d22cae744b1e0c08218d7ccff28ec8b835ec41605a97a35b9e8810d359",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/work_intent.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_tile_tool_flow",
+      "executed_suite": "test_tile_tool_flow",
+      "source": "res://tests/test_tile_tool_flow.gd",
+      "source_sha256": "e66ddf2eef68bd6958777bc1e1a82f24b24516f017f34c94fde05db19717fce9",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_natural_approach",
+      "executed_suite": "test_mining_natural_approach",
+      "source": "res://tests/test_mining_natural_approach.gd",
+      "source_sha256": "d890502cde653888e5dca8e25e0b3e88727e2d58e9ff3f29341abf39a0816176",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/production_kit_catalog.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_pointer_work_input",
+      "executed_suite": "test_pointer_work_input",
+      "source": "res://tests/test_pointer_work_input.gd",
+      "source_sha256": "a4495d43b97108a384edf04ae2089854bf7333ef0ede3f052ef86a9a69d35703",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/production_kit_catalog.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_world_feedback_lifecycle",
+      "executed_suite": "test_world_feedback_lifecycle",
+      "source": "res://tests/test_world_feedback_lifecycle.gd",
+      "source_sha256": "121213b35619ae1913c946498abe45ff765e54628fd9816d79721e4ff64ae036",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/world_feedback_lifecycle.json",
+          "existing": true,
+          "existing_sha256": "07b746cd1f3312ce040a4b09de8350624a8d8604fd8100f84eaff83c3720d0a9",
+          "source_sites": [
+            {
+              "line": 64,
+              "text": "var output:=FileAccess.open(\"res://test-results/world_feedback_lifecycle.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_world_feedback_lifecycle.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_work_contact_flow",
+      "executed_suite": "test_work_contact_flow",
+      "source": "res://tests/test_work_contact_flow.gd",
+      "source_sha256": "ffb8490ad46a3098bf6088a8a84abceabb29f273ae1be6b570ddec355f010285",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/work_contact_flow.json",
+          "existing": true,
+          "existing_sha256": "e71066d5401b94194c4afcf6668c169e398d903c2dcd2ef783aa312a3ea83040",
+          "source_sites": [
+            {
+              "line": 60,
+              "text": "var output:=FileAccess.open(\"res://test-results/work_contact_flow.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_work_contact_flow.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_resource_cell_feedback_main",
+      "executed_suite": "test_resource_cell_feedback_main",
+      "source": "res://tests/test_resource_cell_feedback_main.gd",
+      "source_sha256": "e5b740a1e302d3692661791ace95c87caf66dfa08dc85722ec8fcab6b0f20325",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/tile_resource_geometry.gd",
+        "res://tests/fixtures/resource_cell_feedback_fault_main.gd",
+        "res://tests/test_tile_resource_footprints_main.gd"
+      ],
+      "notes": [
+        "Own PID-bound assets/art/.test-fixtures/feedback_* temporary .gdignore/PNGs and user slot are created/removed by existing suite. Runner must not back up or delete those broadly; report fixture_cleanup and nonzero/errors remain mandatory."
+      ]
+    },
+    {
+      "suite": "test_free_tool_flow",
+      "executed_suite": "test_free_tool_flow",
+      "source": "res://tests/test_free_tool_flow.gd",
+      "source_sha256": "762650c71e8bd712f80e4f67d811554cce2b409eea0ebde62ad5f423f35755eb",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/actor_motion_catalog.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_sweep",
+      "executed_suite": "test_mining_sweep",
+      "source": "res://tests/test_mining_sweep.gd",
+      "source_sha256": "1b26fc8a8ee56f6ee290592d9602b373f2f1fb7ddad44f32df899347a00606fc",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/mining_stroke.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/visual_space.gd",
+        "res://scripts/work_intent.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_pose",
+      "executed_suite": "test_mining_pose",
+      "source": "res://tests/test_mining_pose.gd",
+      "source_sha256": "cdf4d3e8f8ce8a6bf0add748426bb651f42ea556ec06c7dc08bafdb6f55411ca",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/mining_pose.json",
+          "existing": true,
+          "existing_sha256": "02c15c39e0011adf33597b94acf50f97995b8a2f47f672307c0e5cf2c1478536",
+          "source_sites": [
+            {
+              "line": 125,
+              "text": "var file:=FileAccess.open(\"res://test-results/mining_pose.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_mining_pose.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/main.gd",
+        "res://scripts/mining_pose.gd",
+        "res://scripts/mining_stroke.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/semantic_renderer.gd",
+        "res://scripts/work_intent.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_visual",
+      "executed_suite": "test_mining_visual",
+      "source": "res://tests/test_mining_visual.gd",
+      "source_sha256": "4e80dba69d95bd2b39bb2e3db97a751359d27ce4e24dea5c325a5c2f0de7118d",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/mining_visual.json",
+          "existing": true,
+          "existing_sha256": "32608d246197cbb16d664b348db298ec8f98c8aaa43a0656895326913518def5",
+          "source_sites": [
+            {
+              "line": 358,
+              "text": "var output:=FileAccess.open(\"res://test-results/mining_visual.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_mining_visual.gd"
+          ],
+          "conditional": false
+        },
+        {
+          "path": "res://test-results/mining_visual_json_seam_debug.json",
+          "existing": true,
+          "existing_sha256": "587ee5ae5023c0d80f288c74c0ec6f62fdb3d501326f238a0dc4e0e12b965e2c",
+          "source_sites": [
+            {
+              "line": 218,
+              "text": "var debug:=FileAccess.open(\"res://test-results/mining_visual_json_seam_debug.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_mining_visual.gd"
+          ],
+          "conditional": true
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/mining_pose.gd",
+        "res://scripts/mining_stroke.gd",
+        "res://scripts/mining_visual.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/semantic_renderer.gd",
+        "res://scripts/work_intent.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_visual_integration",
+      "executed_suite": "test_mining_visual_integration",
+      "source": "res://tests/test_mining_visual_integration.gd",
+      "source_sha256": "be188ed96ef147f91975636b40d14f5807fa9548654e98632dc638494a82e2dd",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/mining_stroke.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/work_intent.gd",
+        "res://tests/mining_visual_integration_main.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_visual_precision",
+      "executed_suite": "test_mining_visual_precision",
+      "source": "res://tests/test_mining_visual_precision.gd",
+      "source_sha256": "da5b26416674904f58ed2beaf341e92ce64797b68fe6002acf81a1e44b93e068",
+      "mode": "report_path",
+      "argv_after_separator": [
+        "--report-path={fresh_suite_dir}/result.json"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/mining_pose.gd",
+        "res://scripts/mining_stroke.gd",
+        "res://scripts/mining_visual.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/semantic_renderer.gd",
+        "res://scripts/work_intent.gd"
+      ],
+      "notes": [
+        "Existing --evidence-root is ignored; use its supported --report-path instead. Exact fresh file refusal remains unchanged."
+      ]
+    },
+    {
+      "suite": "test_mining_east_pilot",
+      "executed_suite": "test_mining_east_pilot",
+      "source": "res://tests/test_mining_east_pilot.gd",
+      "source_sha256": "d2d54ae3976b3b5be82ef25327b62bdab8d40c0c7b37bdf84ecbbed63f1f4ee4",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/review/mining_east_pilot.gd",
+        "res://scripts/work_intent.gd",
+        "res://tests/mining_east_pilot_fixture.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_east_pilot_flow",
+      "executed_suite": "test_mining_east_pilot_flow",
+      "source": "res://tests/test_mining_east_pilot_flow.gd",
+      "source_sha256": "264cbf25fd4a258db48c6321dc89e00d8b0d1764a501a8384c45db268a4354a5",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/review/mining_east_pilot.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/mining_east_pilot_fixture.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_east_pilot_boundaries",
+      "executed_suite": "test_mining_east_pilot_boundaries",
+      "source": "res://tests/test_mining_east_pilot_boundaries.gd",
+      "source_sha256": "9752f24a0f7efeae09097dedfa75ee4159b2d4946e78c6692e8cbe78aaa2662d",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/test_mining_east_pilot_flow.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_family",
+      "executed_suite": "test_mining_family",
+      "source": "res://tests/test_mining_family.gd",
+      "source_sha256": "171a1005327a5ef60b8555697cfca33b7903dd345abfb611c68ce2da087801b0",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/review/mining_family.gd",
+        "res://scripts/work_intent.gd",
+        "res://tests/mining_family_fixture.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_family_flow",
+      "executed_suite": "test_mining_family_flow",
+      "source": "res://tests/test_mining_family_flow.gd",
+      "source_sha256": "14c915328f7ac60f0c83fcd4d32c0f5a6d4849d918adaff013166c1ef0004724",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/mining_family_catalog.gd",
+        "res://scripts/production_kit_catalog.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/review/mining_family.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/semantic_renderer.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/mining_family_fixture.gd",
+        "res://tests/mining_family_review_source.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_family_precision",
+      "executed_suite": "test_mining_family_precision",
+      "source": "res://tests/test_mining_family_precision.gd",
+      "source_sha256": "95e85faff11533dcf6f0c3c1918cafe0bcb585c147073c29042717655d46d5ac",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/mining_family_catalog.gd",
+        "res://scripts/review/mining_family.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/semantic_renderer.gd",
+        "res://tests/mining_family_fixture.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_family_source_integrity",
+      "executed_suite": "test_mining_family_source_integrity",
+      "source": "res://tests/test_mining_family_source_integrity.gd",
+      "source_sha256": "0640447800b77ad71accd8ee174930be730fbf7b1209a42b6a65bd3d6ad13b92",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/review/mining_family.gd",
+        "res://tests/mining_family_fixture.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_mining_family_publication",
+      "executed_suite": "test_mining_family_publication_v3",
+      "source": "res://tests/test_mining_family_publication.gd",
+      "source_sha256": "854405d68c253af7df3d43e33b9d2e750fc5fd2fd012762239dfefd13115e887",
+      "mode": "successor_no_args",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/mining_family_catalog.gd",
+        "res://scripts/review/mining_family.gd",
+        "res://scripts/work_intent.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_semantic_motion",
+      "executed_suite": "test_semantic_motion",
+      "source": "res://tests/test_semantic_motion.gd",
+      "source_sha256": "d17dc5f943d292cd9a3f24e48f0e08098d07bb7e0ca3e2f3d95d05392b029099",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/semantic_motion.json",
+          "existing": true,
+          "existing_sha256": "efe800e58cdabb578ffbc7b40265a2c8483c9e3b5fc06f5b6c3e9abbde42afa1",
+          "source_sites": [
+            {
+              "line": 105,
+              "text": "var output:=FileAccess.open(\"res://test-results/semantic_motion.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_semantic_motion.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/action_definitions.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/semantic_renderer.gd",
+        "res://tests/hoe_pilot_gallery.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_semantic_renderer",
+      "executed_suite": "test_semantic_renderer",
+      "source": "res://tests/test_semantic_renderer.gd",
+      "source_sha256": "5814e9be26809a24b52fe5d175c7ee2543b9c6f67fa89ea872530caee4311cd5",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/semantic_renderer.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_semantic_world_order",
+      "executed_suite": "test_semantic_world_order",
+      "source": "res://tests/test_semantic_world_order.gd",
+      "source_sha256": "da2b0ef704265831b6a5c6445e7c2a80cb054cba15ffb8dea83c6dbd3af357cb",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/main.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/semantic_motion.gd",
+        "res://scripts/world.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_social_catalog",
+      "executed_suite": "test_social_catalog",
+      "source": "res://tests/test_social_catalog.gd",
+      "source_sha256": "329abd1f4f6f76100965efa5531d6027740324fd28be7e5043f01c132d8cba7d",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/social_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_social_state",
+      "executed_suite": "test_social_state",
+      "source": "res://tests/test_social_state.gd",
+      "source_sha256": "76dab1d8b79717253e072f931852e785b8f2ed71a5aabe5a869b6cbd789c7ac1",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/game_state.gd",
+        "res://scripts/social_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_npc_routines",
+      "executed_suite": "test_npc_routines",
+      "source": "res://tests/test_npc_routines.gd",
+      "source_sha256": "94cf218fb6e90ce1dca44befa10196aa04e57e9e7852f483c4fdf74f7478744f",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/npc_routines.json",
+          "existing": true,
+          "existing_sha256": "736b7c80972979ba520d37a964f6fcfbc7087073a22b2b9edf9e8c4675fca732",
+          "source_sites": [
+            {
+              "line": 62,
+              "text": "var output := FileAccess.open(\"res://test-results/npc_routines.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_npc_routines.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/npc_routine.gd",
+        "res://scripts/world.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_dungeon",
+      "executed_suite": "test_dungeon",
+      "source": "res://tests/test_dungeon.gd",
+      "source_sha256": "c7a8dde53af8a2b58f62c9022ff127ae703a9f66c34c2a7c6c30a7ee0f21af36",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/dungeon_generator.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_dungeon_v1_compatibility",
+      "executed_suite": "test_dungeon_v1_compatibility",
+      "source": "res://tests/test_dungeon_v1_compatibility.gd",
+      "source_sha256": "0116a56326fe775ffe4389f110f07c8aea52ae984204001cbab3ea235b9e6bc5",
+      "mode": "evidence_root",
+      "argv_after_separator": [
+        "--evidence-root={fresh_suite_dir}"
+      ],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/generation/dungeon_generator_v1.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_pixel_camera",
+      "executed_suite": "test_pixel_camera",
+      "source": "res://tests/test_pixel_camera.gd",
+      "source_sha256": "d2c6501f2dd11ceb44fa5fb19a7da7a59ea4e431bbc4e5ea3b51520a6d61ea87",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/pixel_camera.json",
+          "existing": true,
+          "existing_sha256": "158f77e65c8e388ebd429550de22d58b384fd379e2becd026c2c4776af59c866",
+          "source_sites": [
+            {
+              "line": 33,
+              "text": "var file := FileAccess.open(\"res://test-results/pixel_camera.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_pixel_camera.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/pixel_camera.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_visual_prop_geometry",
+      "executed_suite": "test_visual_prop_geometry",
+      "source": "res://tests/test_visual_prop_geometry.gd",
+      "source_sha256": "34c2d9ad55d963ac2d51f295ccaf3f0f0aba7e8051995b1a4029d87ea5f05551",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/visual_prop_geometry.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_resource_geometry",
+      "executed_suite": "test_resource_geometry",
+      "source": "res://tests/test_resource_geometry.gd",
+      "source_sha256": "e022a27b2d27604d7792742a9dce640adbb3e20642172ec0b0e164085b43c92d",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/resource_geometry.json",
+          "existing": true,
+          "existing_sha256": "bd3e56fee473e294e3a6fbe0a1e8c0dbe701f0460e4007cedbd9177f4a920911",
+          "source_sites": [
+            {
+              "line": 26,
+              "text": "var output:=FileAccess.open(\"res://test-results/resource_geometry.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_resource_geometry.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/resource_geometry.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_resource_profiles",
+      "executed_suite": "test_resource_profiles",
+      "source": "res://tests/test_resource_profiles.gd",
+      "source_sha256": "9ccd68cb8170e9eaa68c6e933e13126e402d71fe91d1ac3564999d0badaa0cc0",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/resource_profiles.json",
+          "existing": true,
+          "existing_sha256": "d18a5f7a423ac6ce90292c2a881487b4fee2b24968ada945baafca67405b469b",
+          "source_sites": [
+            {
+              "line": 28,
+              "text": "var output:=FileAccess.open(\"res://test-results/resource_profiles.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_resource_profiles.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/visual_space.gd",
+        "res://tests/work_contact_approach.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_imported_texture_reader",
+      "executed_suite": "test_imported_texture_reader",
+      "source": "res://tests/test_imported_texture_reader.gd",
+      "source_sha256": "0a3d4bcec39ae39d0d20e997c5b51f30f1ebb7cced8ebb65e446a2704d76ad56",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/imported_texture_reader.json",
+          "existing": true,
+          "existing_sha256": "7537c62575883d0caff24086448c925bb7eb14abaa03af76e237cdf7763dafd9",
+          "source_sites": [
+            {
+              "line": 101,
+              "text": "var output:=FileAccess.open(\"res://test-results/imported_texture_reader.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_imported_texture_reader.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/production_kit_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_native_kit_startup",
+      "executed_suite": "test_native_kit_startup",
+      "source": "res://tests/test_native_kit_startup.gd",
+      "source_sha256": "ac9c9bcde815cd927a6a6ab8ea8b375859bca78c245c0b9e37f6a676d3399782",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/native_kit_startup.json",
+          "existing": true,
+          "existing_sha256": "ef93b02e26eb9971c42d996bd91787979446b5bec4213612c9607b8bf6242b9e",
+          "source_sites": [
+            {
+              "line": 71,
+              "text": "var output:=FileAccess.open(\"res://test-results/native_kit_startup.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_native_kit_startup.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/production_kit_catalog.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_native_material_flow",
+      "executed_suite": "test_native_material_flow",
+      "source": "res://tests/test_native_material_flow.gd",
+      "source_sha256": "6e2767a15c899c5d858a47a9cb4b28cf06d28c64a6d92976305127b5fae5aed4",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/production_kit_catalog.gd",
+        "res://tests/test_native_resource_flow.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_world_geometry",
+      "executed_suite": "test_world_geometry",
+      "source": "res://tests/test_world_geometry.gd",
+      "source_sha256": "3c9ed54610c1bda461b96cefbce9391d7d491f4c15ff1cca90b0f5e59c1f5fb1",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world.gd",
+        "res://scripts/world_grid.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_visual_space_flow",
+      "executed_suite": "test_visual_space_flow",
+      "source": "res://tests/test_visual_space_flow.gd",
+      "source_sha256": "58c47329812c0e35b7bbdcc42225b5d83f14fd68e3cbaeff76b81308a5fe6e8b",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/visual_space_flow.json",
+          "existing": true,
+          "existing_sha256": "af75fca2652e5958ae478bfde6fe51565cec562a42130ef016ba03f885019441",
+          "source_sites": [
+            {
+              "line": 82,
+              "text": "var output:=FileAccess.open(\"res://test-results/visual_space_flow.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_visual_space_flow.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/pixel_camera.gd",
+        "res://scripts/resource_geometry.gd",
+        "res://scripts/visual_prop_catalog.gd",
+        "res://scripts/visual_prop_geometry.gd",
+        "res://scripts/visual_space.gd",
+        "res://scripts/work_intent.gd",
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd",
+        "res://tests/work_contact_approach.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_outdoor_layouts",
+      "executed_suite": "test_outdoor_layouts",
+      "source": "res://tests/test_outdoor_layouts.gd",
+      "source_sha256": "8b0a256429a4e0871599f4a6ddb696c8bff31673deb1dd8e52f31c386718896e",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/world.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_interiors",
+      "executed_suite": "test_interiors",
+      "source": "res://tests/test_interiors.gd",
+      "source_sha256": "0705d23927356e0b28d6a39b0013e27055b5cd7ff2dc42737f52790cae1245b9",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/actor_motion_catalog.gd",
+        "res://scripts/interior_catalog.gd",
+        "res://scripts/interior_renderer.gd",
+        "res://scripts/world.gd"
+      ],
+      "notes": [
+        "Without --render: no persistent output. Flag adds test-results/interiors PNGs; runner does not pass it."
+      ]
+    },
+    {
+      "suite": "test_fishing",
+      "executed_suite": "test_fishing",
+      "source": "res://tests/test_fishing.gd",
+      "source_sha256": "df4cc6eb2977c4c0928d67ef47d34605860e5dfefc7b0e75f740797128f749db",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/fishing_session.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_actor_visuals",
+      "executed_suite": "test_actor_visuals",
+      "source": "res://tests/test_actor_visuals.gd",
+      "source_sha256": "86714f6e12d7e278759a19e68e4edd252a980fbef9b53b13bd1529838b560475",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/actor_motion_catalog.gd",
+        "res://scripts/content.gd",
+        "res://scripts/enemy_visual_catalog.gd",
+        "res://scripts/hero_action_catalog.gd",
+        "res://scripts/hero_tool_catalog.gd",
+        "res://scripts/npc_visual_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_npc_idle_catalog",
+      "executed_suite": "test_npc_idle_catalog",
+      "source": "res://tests/test_npc_idle_catalog.gd",
+      "source_sha256": "61057c9203ef2ec889b2e2eaa94151bb7d17bdb3e5894fe63921e5aefeb8b98f",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/npc_visual_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_motion",
+      "executed_suite": "test_motion",
+      "source": "res://tests/test_motion.gd",
+      "source_sha256": "a271c8763cec58ac1d1adbd362ff4cd6e8dba92a2a836af63e3f772cdc9a555c",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/motion_report.json",
+          "existing": true,
+          "existing_sha256": "87c1cc5e7fbf845ba0ce4d9961bc4b5458e24ff62410d8da6433e46ee442de19",
+          "source_sites": [
+            {
+              "line": 56,
+              "text": "var report := FileAccess.open(\"res://test-results/motion_report.json\", FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_motion.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/actor_motion_catalog.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_dash_publication",
+      "executed_suite": "test_dash_publication",
+      "source": "res://tests/test_dash_publication.gd",
+      "source_sha256": "6a114ae1b8746470c1981b1587c44ba0aded9eeea4445668bce3ca42414a1c37",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/actor_motion_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_motion_transition",
+      "executed_suite": "test_motion_transition",
+      "source": "res://tests/test_motion_transition.gd",
+      "source_sha256": "63e7bfb3c4dd22aff339950de1c4eba06140050f32f1181d535bdf66f0e31f52",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/motion_transition.json",
+          "existing": true,
+          "existing_sha256": "052611c1c250a2d9ede373be76f353a3df436021e0bfc805092c7bf5b21ecb83",
+          "source_sites": [
+            {
+              "line": 172,
+              "text": "var output:=FileAccess.open(\"res://test-results/motion_transition.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_motion_transition.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/actor_motion_catalog.gd",
+        "res://scripts/actor_transitions.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": [
+        "Without --capture: only motion_transition.json. Do NOT pass --capture: that branch writes assets/art/motion_v5/evidence/stop_east/controller02/result.json and frames. Runner headless/default argv never enables it."
+      ]
+    },
+    {
+      "suite": "test_item_catalog",
+      "executed_suite": "test_item_catalog",
+      "source": "res://tests/test_item_catalog.gd",
+      "source_sha256": "a1c91f71fa618d0704f40ff62f41e15619f891b22c8985b59bae923d00b640d0",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/content.gd",
+        "res://scripts/game_state.gd",
+        "res://scripts/item_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_interface",
+      "executed_suite": "test_interface",
+      "source": "res://tests/test_interface.gd",
+      "source_sha256": "7c539007314fb59f7adf75f2b54b1a518855e41adc1a728ba7ba334a0aefced9",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/interface.gd",
+        "res://scripts/item_catalog.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_touch_controls",
+      "executed_suite": "test_touch_controls",
+      "source": "res://tests/test_touch_controls.gd",
+      "source_sha256": "778a0a867557dcd62da4eb5b5af7a6c4b36ef17cdf13a480c782de3ae24b79c2",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/touch_controls.json",
+          "existing": true,
+          "existing_sha256": "e33508816e2bc70edb017861f16ba800554f42791f0e96208f045f375c08f717",
+          "source_sites": [
+            {
+              "line": 68,
+              "text": "var output:=FileAccess.open(\"res://test-results/touch_controls.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_touch_controls.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/touch_controls.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_touch_input_flow",
+      "executed_suite": "test_touch_input_flow",
+      "source": "res://tests/test_touch_input_flow.gd",
+      "source_sha256": "1e7eb697019b6f56065203809703f6bcea918c7148216024e9a43a4993c91237",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/touch_input_flow.json",
+          "existing": true,
+          "existing_sha256": "b75d843e1e4c2a23f2f376ff7bb2fe1074c98bb207c1c99db1619f5c54bba90c",
+          "source_sites": [
+            {
+              "line": 87,
+              "text": "var output:=FileAccess.open(\"res://test-results/touch_input_flow.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_touch_input_flow.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd",
+        "res://tests/touch_input_observer.gd"
+      ],
+      "notes": [
+        "Without --trace-input: only touch_input_flow.json. Trace flag adds touch_input_trace_<DisplayServer>.json; runner does not pass it."
+      ]
+    },
+    {
+      "suite": "test_app_lifecycle",
+      "executed_suite": "test_app_lifecycle",
+      "source": "res://tests/test_app_lifecycle.gd",
+      "source_sha256": "75f9013c09c22f90b512b6b1622e311e69f584fe79827937e7f5e9e5f0a8611d",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/scene_shutdown.gd",
+        "res://tests/work_contact_approach.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_reward_input_flow",
+      "executed_suite": "test_reward_input_flow",
+      "source": "res://tests/test_reward_input_flow.gd",
+      "source_sha256": "be2d00b98d975b0760059557936e9ad730d47bbb88e68ad0488a8a485dece880",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_inventory_flow",
+      "executed_suite": "test_inventory_flow",
+      "source": "res://tests/test_inventory_flow.gd",
+      "source_sha256": "655da7eed739584e7feae5021862ea6888a88c39f81048d858fec36c2b48758a",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/player_preferences.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_homestead_flow",
+      "executed_suite": "test_homestead_flow",
+      "source": "res://tests/test_homestead_flow.gd",
+      "source_sha256": "2fb32c2d77d44053154ad5b1059840e27af05d23eb3fb4d2d2079cd05cc0dab5",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_social_flow",
+      "executed_suite": "test_social_flow",
+      "source": "res://tests/test_social_flow.gd",
+      "source_sha256": "c16f603a7d2ee3aa1377f56602b94f3d5c19146d1260801b3db0a22442859efc",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_npc_flow",
+      "executed_suite": "test_npc_flow",
+      "source": "res://tests/test_npc_flow.gd",
+      "source_sha256": "6feed29e4e8713b3639082d26a168c076f05f8a772a12b0a2b58151cd120ec25",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_integration",
+      "executed_suite": "test_integration",
+      "source": "res://tests/test_integration.gd",
+      "source_sha256": "b5f0516244c656b10742f3b76e3392c9fadbc1006bbc8b59bbee3497e04dc386",
+      "mode": "no_persistent_report",
+      "argv_after_separator": [],
+      "fixed_files": [],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/scene_shutdown.gd",
+        "res://tests/work_contact_approach.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_campaign",
+      "executed_suite": "test_campaign",
+      "source": "res://tests/test_campaign.gd",
+      "source_sha256": "6f7ee9a1243671a437ae1df5f4591c8cff3be71e4bb3cb710be1081dbf3e3959",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/campaign_work_report.json",
+          "existing": true,
+          "existing_sha256": "e4d419327729901736b6df1ff5665694b7d9947707961ae3c4459126a31b6f07",
+          "source_sites": [
+            {
+              "line": 155,
+              "text": "var work_report:=FileAccess.open(\"res://test-results/campaign_work_report.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_campaign.gd"
+          ],
+          "conditional": false
+        },
+        {
+          "path": "res://test-results/campaign_work_failure.json",
+          "existing": true,
+          "existing_sha256": "659b97e61215a256b7ee5966446182c2c8e94161cfe519c203c82d29d61688f9",
+          "source_sites": [
+            {
+              "line": 182,
+              "text": "var diagnostic:=FileAccess.open(\"res://test-results/campaign_work_failure.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_campaign.gd"
+          ],
+          "conditional": true
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/scene_shutdown.gd",
+        "res://tests/work_contact_approach.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_tools_input_flow",
+      "executed_suite": "test_tools_input_flow",
+      "source": "res://tests/test_tools_input_flow.gd",
+      "source_sha256": "936833c44d3420514b6efc875ce91d7148fd30fd7470a8f8d9c4f11e8e44b4be",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/tools_input_flow.json",
+          "existing": true,
+          "existing_sha256": "32e0e117e2b62b8e63ecd6394c1e322dd45088476e5b8ab9225a487feb981ca7",
+          "source_sites": [
+            {
+              "line": 61,
+              "text": "var output := FileAccess.open(\"res://test-results/tools_input_flow.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_tools_input_flow.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://scripts/world_grid.gd",
+        "res://tests/normal_mining_test_contract.gd",
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_net_contact",
+      "executed_suite": "test_net_contact",
+      "source": "res://tests/test_net_contact.gd",
+      "source_sha256": "d2072163e7e047679c6f74668254a9a962fc40451bb9a6c23d692e109ccd7acd",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/net_contact.json",
+          "existing": true,
+          "existing_sha256": "ad5c4a9eab6e9e82e8fb96ab538d6e9268a9db7d4c861015b8228370407acf43",
+          "source_sites": [
+            {
+              "line": 67,
+              "text": "var output:=FileAccess.open(\"res://test-results/net_contact.json\",FileAccess.WRITE)"
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_net_contact.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    },
+    {
+      "suite": "test_dungeon_access_flow",
+      "executed_suite": "test_dungeon_access_flow",
+      "source": "res://tests/test_dungeon_access_flow.gd",
+      "source_sha256": "f233ea5911274746cc9fbf9c6c4ff1dee0037778b763d51e1ced725de698cd34",
+      "mode": "fixed_reports_transaction",
+      "argv_after_separator": [],
+      "fixed_files": [
+        {
+          "path": "res://test-results/dungeon_access_input_flow.json",
+          "existing": true,
+          "existing_sha256": "a94f934864583bec50545616c4c38451bf900a30dd03cdde086e74962edc7c23",
+          "source_sites": [
+            {
+              "line": 7,
+              "text": "const RESULT_PATH := \"res://test-results/dungeon_access_input_flow.json\""
+            }
+          ],
+          "cross_code_references": [
+            "tests/test_dungeon_access_flow.gd"
+          ],
+          "conditional": false
+        }
+      ],
+      "persistent_directories": [],
+      "code_dependencies": [
+        "res://tests/real_input_driver.gd",
+        "res://tests/scene_shutdown.gd"
+      ],
+      "notes": []
+    }
+  ]
+}

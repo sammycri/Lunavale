@@ -1,0 +1,11 @@
+# NW — piloto real Main, starter/60 Hz
+
+O piloto fica **favorável para ampliar a matriz afetada aos quatro tiers**. O aceite visual atual cobre somente NW/starter/60 Hz, pedra 1×1 registrada e vazio, dois ciclos por caso.
+
+Li as duas pranchas completas: 21 recortes únicos representam os 176 originais por mapeamento exato. Ampliei literalmente K1 final, primeiro K2, primeiro K3, recuperação K4 e idle do caso ocupado. No primeiro efeito K2, quadros 21/56, o cabeçote toca a pedra centralizada; não depende mais de K3 encostar depois para esconder o golpe no ar. K3 assenta sem soltar o cuff/cabo ou cortar cintura/bolsa. Apoio e rosto permanecem coerentes; K4 relaxa e o idle retira a ferramenta. O gesto vazio também percorre as cinco poses e retorna ao idle.
+
+Integridade: 176 SHA pré-encoder RGBA8, todos os originais/crops, 21 imagens únicas e 24 pares adjacentes verificados sem falha. O oráculo próprio de passos inteiros/Fraction passou 1.134 verificações, incluindo 76 fontes atuais estáveis, chaves, relógio, HP/custo e seleção. O evento nominal continua 140 ms e o primeiro quadro de efeito observado é 150 ms; K3 começa a 183,333 ms. Pedra: HP 20→19→18, energia 100→96→92, dois impactos e duas tentativas. Vazio: zero impacto/custo, duas tentativas. Todos os ciclos retornam ao idle.
+
+O recorte ocupado [423,224,535,336] inclui o raster e a reserva inteira em todos os 88 quadros. O wrapper antigo recusou o relatório misto por `presentation={}` no vazio; não houve falha ou recaptura nativa. O review OREONLY e wrapper02 vinculam o único caso realmente ocupado, com 105 verificações adicionais dos 88 recortes e 15 células do painel. O vazio permanece separado, sem minério inventado.
+
+Não alego ter visto 176 quadros individualmente nem reproduzido vídeo em tempo real: vi todos os recortes únicos e os limites ampliados, com o restante ligado por igualdade de pixels e timestamps. Faltam os demais tiers, materiais/footprints, controles normais e taxas pertinentes. O piloto não aprova sensação em tempo real, desempenho, publicação, alinhamento geral dos recursos, geração/save ou fechamento da E1. Nenhuma fonte ou motor foi alterado por esta revisão. O JSON irmão fixa o escopo e hashes.

@@ -1,0 +1,11 @@
+# NE — fonte e ciclos liberados somente para Main focal
+
+23/10/2026. Favorável ao próximo Main isoladoNE/starter, fixture297ab11…. Li73 PNGs por recorte nativo fixo,25 críticos2× derivados da cópia1× e quatro originais completos, incluindo o primeiroK2 nativo150ms. Auditoria própria371 verificações/0falhas: três PNGs atuais, três snapshots, baseline corporal/rig, fontes do equipamento, clocks e36 pares idênticos entre ciclos. Não executei engine nem alterei bitmap/runtime.
+
+O cabeçote próprio de duas pontas curvas permanece reconhecível na carga e assume um perfil mais estreito nas chaves baixas. As cinco projeções são distintas e conservam a paleta de sete cores; não identifiquei placa larga, fragmento solto ou metal desconectado. A haste acompanha as mãos/cuffs visíveis e termina perto da pega inferior, sem cauda longa dominante. A carga/descida, mãos baixas no contato/assentamento, retiradaK4 e idle têm leitura distinta; a recarga do segundo ciclo mantém identidade, roupa/bolsa e apoios. Não apareceu defeito concreto na composição vazia que imponha outra autoria antes da cena com minério.
+
+As pegas inclinadas deK2–K4 permanecem literais: P17,29/S20,23 no equipamento, com sockets corporais próprios por chave. Não foram normalizadas para uma haste vertical deS/SE. Rects56/56/44/44/44 e segmentos, `scale_height`56, rotação, origem, depth−10 e secundária ativa nas cinco chaves foram comparados ao59858. O metal parcialmente encoberto pelo corpo/mãos continua uma oclusão autorada; isso não aprova empunhadura ou contato ocultos nem rig global.
+
+Clocks475/140ms e holds100/40/40/220/75 preservados. A capturaGPU nativa é60Hz e mostraK2 primeiro em150ms.30/60/144 no relatório são amostras matemáticas, não filmesGPU nessas três taxas. O endpoint da bancada é limitado a475ms. Não existe hash pré-encoder nesse relatório. Custos registrados da autoria nativa:0incluídas/US$0; QA não gerou arte.
+
+**Gate:** somente próximo MainNE/starter com esta fixture e suas três fontes literais, gesto vazio/alvo real, aproximação física, quatro casos e dois ciclos, evento/custo/clock corretos e revisão própria de oclusão/contato/recolhimento/idle/teardown. O perfil estreito do metal será relido no cenário; não se aceita contato ainda não observado. Não herda MainSW/SE/S/N nem libera outros tiers/vistas, master, rig, família, publicação ouE1.

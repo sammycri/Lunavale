@@ -1,0 +1,50 @@
+# Auditoria de origem:32 entradas históricas de parada
+
+**32/32 origens verificadas;668 verificações, zero falhas.** São os inputs aceitos restritamente antes das32 novas entradas de29/10. Não é nova aprovação visual, execução do controlador ou publicação.
+
+Comparei cada definição ao snapshot executado da sessão32 (`c5f48a…`), aos dois smokes arquivados e ao seu QA176/0. Cada candidata atual bate com o hash gravado na64 e no respectivo resultado GPU aceito. Todos os bitmaps usados têm o mesmo hash entre o resultado antigo, a candidata64 e o disco atual. Os206pins incluem fontes, bitmaps e gates/relatórios efetivamente usados.
+
+Os clips preservam todos os frames, recortes, pivôs, registros, fases e durações. As únicas adições do candidato normal são metadados de seleção: duração, status proposto e, paraE6, `transition_from` restrito à origem6 que já era o alcance explícito do piloto antigo. O JSON E6 antecede esse campo. Isso não amplia sua cobertura.
+
+Os status históricos `pending` das fontes não foram reescritos: seus aceites são os pareceres externos por origem. W2 e W3 possuem gates próprios, e W2 não herda W3. E1 usa retake03, E7 retake02, E6 a reseleção02; S4 usa a proposta direta. GPU02 válidas S3/NE3/NE7 são usadas em vez das capturas sem foco.
+
+| Identidade | Candidata SHA-256 | Gate focal e resultado GPU |
+| --- | --- | --- |
+| right/0 | `7a12a1e94d6ae45ddebdbee0860e20512ce4a82fa4845947494e6a27c7005fd5` | [Parecer](../../../../assets/art/motion_v5/stop_east/pose0/controller_01/independent_review.md); [GPU660/0](../../../../assets/art/motion_v5/evidence/stop_east_pose0_controller01/result.json) |
+| right/1 | `80ea47a8405596d201ad746e4bc19d44b50bfe99ae86501423ae4ec6b23f5cac` | [Parecer](../../../../assets/art/motion_v5/stop_east/pose1/retake03/independent_controller_review.md); [GPU552/0](../../../../assets/art/motion_v5/evidence/stop_east_pose1_controller01/result.json) |
+| right/2 | `1cf9a389bc7a96ca048632e9ae90cb7b9594ab6a7861931a17f326749a8a9c5d` | [Parecer](../../e1_stop_east_pose2_controller_20261021/README.md); [GPU360/0](../../e1_stop_east_pose2_controller_20261021/result.json) |
+| right/3 | `e07d67423ca6c5592c79b3874b3b051d968108e5f6c4569c6e691c86cb8c33f8` | [Parecer](../../../../assets/art/motion_v5/stop_east/pose3/independent_controller_review.md); [GPU625/0](../../../../assets/art/motion_v5/evidence/stop_east_pose3_controller01/result.json) |
+| right/4 | `9f87e512844871c4ea45bcf7d16f01220959c6917f589913ee81fdb6d444e8c8` | [Parecer](../../../../assets/art/motion_v5/stop_east/pose4/independent_controller_review.md); [GPU610/0](../../../../assets/art/motion_v5/evidence/stop_east_pose4_controller01/result.json) |
+| right/5 | `13f22f3f0090d7175c91b4921f047d83f260dabe05f5921bf2abcab60a9e3686` | [Parecer](../../../../assets/art/motion_v5/stop_east/pose5/independent_controller_review.md); [GPU631/0](../../../../assets/art/motion_v5/evidence/stop_east_pose5_controller01/result.json) |
+| right/6 | `48f860f5a33e23768b4294e03fb2cd3ed0c5e44ae2cd7a18d9476f0b1ac2e8cd` | [Parecer](../../e1_motion_independent_20261021/REVIEW_initial.md); [GPU461/0](../../../../assets/art/motion_v5/evidence/stop_east/controller02/result.json) |
+| right/7 | `2a7b0c5fa73e5e352f82934b891ad141f0040e83cc3e1e304cba49251a93b29f` | [Parecer](../../../../assets/art/motion_v5/stop_east/pose7/retake02/independent_controller_review.md); [GPU659/0](../../../../assets/art/motion_v5/evidence/stop_east_pose7_controller02/result.json) |
+| down/7 | `d3f8ee5fb98e94ee2e6d8d4c280b7ebb6da3286afeb1c5e8e3c275589a63d6f2` | [Parecer](../../e1_south_stop7_sequence03_input_20261021/README.md); [GPU671/0](../../e1_south_stop7_sequence03_input_20261021/gpu01/result.json) |
+| down/3 | `c2a7ed2cd22dbf76c421750577c31b687a14254164890b7907d856c142b33fa6` | [Parecer](../../e1_south_stop3_proposal01_input_20261021/README.md); [GPU582/0](../../e1_south_stop3_proposal01_input_20261021/gpu02/result.json) |
+| down/0 | `0d14b406f9618fd583b738cb9f6289f205943f4f641178f88aab62ba69543cae` | [Parecer](../../e1_south_remaining6_input_20261021/README.md); [GPU701/0](../../e1_south_remaining6_input_20261021/source0/gpu01/result.json) |
+| down/1 | `c839dbe31c18bffd607d0307c3acb98f5eb39897d340ec00cf879e74ac3e551f` | [Parecer](../../e1_south_remaining6_input_20261021/README.md); [GPU562/0](../../e1_south_remaining6_input_20261021/source1/gpu01/result.json) |
+| down/2 | `9b1a0f7648184713614c7348a5b55eba163ef69023cbe79078933401b857693a` | [Parecer](../../e1_south_remaining6_input_20261021/README.md); [GPU556/0](../../e1_south_remaining6_input_20261021/source2/gpu01/result.json) |
+| down/4 | `911c8f95a827dbc885583aee3ba335c49d810b7c12abd5075b4021417567daf6` | [Parecer](../../e1_south_remaining6_input_20261021/README.md); [GPU598/0](../../e1_south_remaining6_input_20261021/source4/gpu01/result.json) |
+| down/5 | `83e752792d21e66cff8a86757b1b1bc391e79966f70d0e22d1494089a80229f4` | [Parecer](../../e1_south_remaining6_input_20261021/README.md); [GPU666/0](../../e1_south_remaining6_input_20261021/source5/gpu01/result.json) |
+| down/6 | `5a51882a05268daa1baaed6d93a2ea663863c79f7cf1a49ac147f91cb76cac22` | [Parecer](../../e1_south_remaining6_input_20261021/README.md); [GPU666/0](../../e1_south_remaining6_input_20261021/source6/gpu01/result.json) |
+| up/3 | `b82ad690ec0dea4df065123d675a4fbf61b7ead07775576fa0f5b596c11e6ae7` | [Parecer](../../e1_north_stop3_7_input_20261021/independent_review.md); [GPU594/0](../../e1_north_stop3_7_input_20261021/retake02/source3/gpu01/result.json) |
+| up/7 | `a9c62c19ba7cd23228dc0a1d9b5201432afdaea0eebe71bdc35bad384c789ebd` | [Parecer](../../e1_north_stop3_7_input_20261021/independent_review.md); [GPU671/0](../../e1_north_stop3_7_input_20261021/retake02/source7/gpu01/result.json) |
+| up/0 | `5a85f598830a6f6c2827400d9fd38e985fc530cab9362cac98983496d99ceef7` | [Parecer](../../e1_north_remaining6_input_20261021/independent_review.md); [GPU657/0](../../e1_north_remaining6_input_20261021/source0/gpu01/result.json) |
+| up/1 | `bb790fc8f49bb14516416f359d20724c7294cd996bac209b5f5d68a929136781` | [Parecer](../../e1_north_remaining6_input_20261021/independent_review.md); [GPU538/0](../../e1_north_remaining6_input_20261021/source1/gpu01/result.json) |
+| up/2 | `c5e0e7ce58d45241318dcced910072440ff83302cdfd8e2963b4d72d7361d265` | [Parecer](../../e1_north_remaining6_input_20261021/independent_review.md); [GPU536/0](../../e1_north_remaining6_input_20261021/source2/gpu01/result.json) |
+| up/4 | `b82413658f935390abff3fcf8cb1869e13efbecd8ab59063119bf2792ce4e502` | [Parecer](../../e1_north_remaining6_input_20261021/independent_review.md); [GPU581/0](../../e1_north_remaining6_input_20261021/source4/gpu01/result.json) |
+| up/5 | `7a1c7380f71415750e4a781fb714394ee860d66928a7bb4a4f05759dac09c81e` | [Parecer](../../e1_north_remaining6_input_20261021/independent_review.md); [GPU600/0](../../e1_north_remaining6_input_20261021/source5/gpu01/result.json) |
+| up/6 | `f5d585cd1239028dfb5e519c98546816088013418a5619aad96dbfffcdb35626` | [Parecer](../../e1_north_remaining6_input_20261021/independent_review.md); [GPU634/0](../../e1_north_remaining6_input_20261021/source6/gpu01/result.json) |
+| up_right/3 | `16f109b5b05a4c1929a329a98e7842eb1e4d4a7ae6a09e82fc31b8ad7bd77608` | [Parecer](../../e1_northeast_stop3_7_input_20261021/independent_review.md); [GPU564/0](../../e1_northeast_stop3_7_input_20261021/source3/gpu02/result.json) |
+| up_right/7 | `3eed85ae1192f83d7d0b80570524bbc57497e1a9e34f5d1eb4f42f1c60134f8f` | [Parecer](../../e1_northeast_stop3_7_input_20261021/independent_review.md); [GPU649/0](../../e1_northeast_stop3_7_input_20261021/source7/gpu02/result.json) |
+| up_right/2 | `b27eb02eb6e9e506223273b6c2bc0d2b1d52a08434508882dfd2c27a82a7d002` | [Parecer](../../e1_closure_20261023/NE2_NE6_controller_qa01/review01.json); [GPU564/0](../../e1_closure_20261023/NE2_NE6_controller_qa01/source2/gpu_native_result.json) |
+| up_right/6 | `453a23a0012f1f0c2535548cfe0406298448aa5e13dbd9bd8c0a53a65047c1fe` | [Parecer](../../e1_closure_20261023/NE2_NE6_controller_qa01/review01.json); [GPU653/0](../../e1_closure_20261023/NE2_NE6_controller_qa01/source6/gpu_native_result.json) |
+| up_left/3 | `29f9112e886304fff599926a97a5e070e799c46319b67a00f825694e0cb54ed6` | [Parecer](../../e1_closure_20261023/NW3_NW7_controller_qa01/review01.json); [GPU571/0](../../e1_closure_20261023/NW3_NW7_controller_qa01/source3/gpu_native_result.json) |
+| up_left/7 | `c8ef7106f2b463ddcab8ba3e292948a98e38cf3256030ce7f7d7ea88e0f60afe` | [Parecer](../../e1_closure_20261023/NW3_NW7_controller_qa01/review01.json); [GPU651/0](../../e1_closure_20261023/NW3_NW7_controller_qa01/source7/gpu_native_result.json) |
+| left/3 | `243e5a5ef33a0a96cbf08ced82038455424973a2412c2064af8c5f2ca2d2ee13` | [Parecer](../../e1_closure_20261023/Run3_AI_controller01_qa/review01.json); [GPU584/0](../../e1_closure_20261023/Run3_AI_controller01_root/west_Run3_AI_hypothesis02_controller01_result.json) |
+| left/2 | `d5ba9efad695c0a4c977c80d4044ce4a10a7af379d10b82792bfbb929e72b8ea` | [Parecer](../../e1_closure_20261023/Run2_AI_controller01_qa/review01.json); [GPU578/0](../../e1_closure_20261023/Run2_AI_controller01_root/result.json) |
+
+**Limites:** nenhum PNG foi reavaliado opticamente nesta auditoria; os pareceres artísticos anteriores são vinculados, sem assumir nova leitura. Não executei Godot, janela ou interação. Scripts Main/controlador antigos evoluíram depois e não são recertificados por verificar a arte antiga. Os novos gates da família64 no caminho normal continuam obrigatórios.
+
+A primeira versão do observador acusou uma diferença de metadado emE6 porque esperava apenas duração/status adicionais; o campo `transition_from` foi identificado e limitado à origem6 histórica. `audit_attempt01.json`, `checks_attempt01.json` e o observador inicial foram preservados. Nenhuma candidata ou código de produção foi alterado para obter o resultado final.
+
+[Inventário por32 identidades e pins](audit01.json) · [Verificações](checks01.json) · [Observador](audit01.py).

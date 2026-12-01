@@ -1,0 +1,5 @@
+A integração privada e o gesto E/starter foram aprovados no escopo restrito. A auditoria independente passou 2485controles, com 366fontes literais, 18casos lógicos, 6contextos gráficos e 9guardas. A leitura das 321capturas mostra preparação, corte, retirada e retorno coerentes, sem arma duplicada.
+
+O contato visual do combate continua retido. O alcance nativo 75 e a exceção que acerta inimigos a menos de 30 atrás do herói excedem o que a lâmina e o arco 48 representam. A prancha dos seis contatos registra front60 e near-behind24, sem alterar combate ou alongar arte. O quadro do dano já inclui 12 pixels de recuo do inimigo, portanto não certifica distância de contato antes do impacto.
+
+Esta revisão não publica a espada, não aprova outras vistas/tiers e não conclui BL-011.02 ou E1. Save5 foi escrito em área própria; carregamento completo não foi testado neste piloto. Os resultados de recompensa, IA, morte e título também usam registros nativos, sem alegar capturas de endpoints que o harness não gravou.

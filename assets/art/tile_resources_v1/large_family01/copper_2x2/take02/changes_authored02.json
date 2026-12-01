@@ -1,0 +1,38 @@
+[
+  {
+    "operation": "set_node",
+    "view": "south",
+    "node": "upper_copper",
+    "frames": [1],
+    "values": {
+      "draw": [
+        {"op": "polygon", "color": "ore_deep", "points": [[27,22],[31,20],[35,22],[34,24],[37,25],[35,28],[31,27],[30,29],[27,26]]},
+        {"op": "polygon", "color": "ore_mid", "points": [[28,22],[31,21],[33,22],[32,24],[35,25],[34,27],[31,26],[29,27],[28,25]]},
+        {"op": "polygon", "color": "ore_light", "points": [[29,22],[31,22],[32,23],[31,24],[29,24],[28,23]]},
+        {"op": "polygon", "color": "ore_edge", "points": [[29,22],[30,22],[30,23]]},
+        {"op": "polygon", "color": "ore_deep", "points": [[36,33],[39,32],[43,35],[41,38],[38,37],[35,35]]},
+        {"op": "polygon", "color": "ore_mid", "points": [[37,33],[39,33],[41,35],[40,37],[38,36],[36,35]]},
+        {"op": "polygon", "color": "ore_light", "points": [[37,34],[39,34],[40,35],[38,35]]}
+      ]
+    },
+    "reason": "The real take01 at native1x and4x reads like a copper S painted on rock. Replace the continuous zigzag by two unequal disconnected exposed pockets, with a real host gap and different diagonal orientation. Preserve every host/front/top/detail pixel."
+  },
+  {
+    "operation": "set_node",
+    "view": "south",
+    "node": "right_copper",
+    "frames": [1],
+    "values": {
+      "draw": [
+        {"op": "polygon", "color": "ore_deep", "points": [[51,28],[57,27],[61,30],[62,34],[58,36],[55,34],[52,35],[50,32]]},
+        {"op": "polygon", "color": "ore_mid", "points": [[52,29],[56,28],[60,30],[60,33],[57,34],[55,32],[52,33]]},
+        {"op": "polygon", "color": "ore_light", "points": [[53,29],[56,29],[58,30],[57,32],[55,31],[53,31]]},
+        {"op": "polygon", "color": "ore_edge", "points": [[54,29],[55,29],[55,30]]},
+        {"op": "polygon", "color": "ore_deep", "points": [[20,52],[24,51],[27,54],[26,57],[22,56],[20,55]]},
+        {"op": "polygon", "color": "ore_mid", "points": [[21,53],[24,52],[25,54],[24,56],[22,55]]},
+        {"op": "polygon", "color": "ore_light", "points": [[22,53],[24,53],[24,54],[23,54]]}
+      ]
+    },
+    "reason": "The real right inclusion repeats the same S-shaped vertical symbol. Replace it with a wider short diagonal pocket embedded in its host plane, no trailing orange stripe. Keep the small front inclusion exactly as take01 and preserve body/relevo/canvas."
+  }
+]

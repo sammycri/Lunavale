@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "scope": "Two native stills only: accepted preparation04 and contact02 candidate. NOT a complete420ms cycle, tiers, Main, gameplay or publication.",
+  "authoring_clock": {
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "executed": false
+  },
+  "actors": {
+    "hero": {
+      "families": {
+        "hoe": {
+          "directions": {
+            "left": {
+              "revision": 1,
+              "dataset_id": "hero_hoe_west_two_stills01",
+              "review_status": "pending_two_still_rig_review",
+              "contact_phase": 0.5,
+              "contact_frame": 1,
+              "canvas": [
+                80,
+                64
+              ],
+              "pivot": [
+                40,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                10.212765957446809,
+                60
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "authored_key": "preparation",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/hoe_west_pose01/rig_stills01/preparation_body.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_west_pose01/rig_stills01/preparation_near_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_west_pose01/rig_stills01/preparation_hands.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      29,
+                      43
+                    ],
+                    "secondary_hand": [
+                      26,
+                      31
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "west_low04",
+                    "visible": true,
+                    "origin": [
+                      29,
+                      43
+                    ],
+                    "rotation": -0.2617993877991494,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "authored_key": "ground_contact",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/hoe_west_pose01/rig_stills01/contact_body.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_west_pose01/rig_stills01/contact_near_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_west_pose01/rig_stills01/contact_hands.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      40,
+                      36
+                    ],
+                    "secondary_hand": [
+                      28,
+                      38
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "west_low04",
+                    "visible": true,
+                    "origin": [
+                      40.23766881967918,
+                      35.947864790968964
+                    ],
+                    "rotation": -1.7592918860102842,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "hoe": {
+      "starter": {
+        "west_low04": {
+          "id": "hoe_starter_west_short_tail04",
+          "dataset_id": "hero_hoe_west_two_stills01",
+          "path": "res://assets/art/action_v6/hoe_west_pose01/tool_short_tail04/full.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            30,
+            44
+          ],
+          "grip_secondary": [
+            30,
+            32
+          ],
+          "working_edge": [
+            12,
+            10
+          ],
+          "working_polygon": [
+            [
+              12,
+              9
+            ],
+            [
+              13,
+              10
+            ],
+            [
+              13,
+              11
+            ],
+            [
+              12,
+              10
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

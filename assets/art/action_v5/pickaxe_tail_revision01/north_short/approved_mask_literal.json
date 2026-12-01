@@ -1,0 +1,1210 @@
+{
+  "id": "north_short",
+  "label": "N curta / N03",
+  "source": "assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png",
+  "canvas": [
+    40,
+    40
+  ],
+  "P": [
+    14,
+    22
+  ],
+  "S": [
+    17,
+    18
+  ],
+  "edge": [
+    13,
+    11
+  ],
+  "authority": "assets/art/action_v5/pickaxe_north/static_01/tool_contract.json",
+  "source_sha256": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4",
+  "source_bytes": 551,
+  "authority_sha256": "9e41d9309312c61334c7b260759152ddf87e6dc5c260e7e41d8615eaf528e74c",
+  "scale_height": 56,
+  "scale_world": 0.8392857142857143,
+  "source_alpha_bbox_exclusive": [
+    5,
+    5,
+    37,
+    34
+  ],
+  "source_alpha_values": [
+    0,
+    255
+  ],
+  "palette_rgba": [
+    [
+      36,
+      42,
+      42,
+      255
+    ],
+    [
+      73,
+      88,
+      93,
+      255
+    ],
+    [
+      89,
+      59,
+      41,
+      255
+    ],
+    [
+      120,
+      140,
+      143,
+      255
+    ],
+    [
+      139,
+      91,
+      52,
+      255
+    ],
+    [
+      185,
+      200,
+      189,
+      255
+    ],
+    [
+      189,
+      138,
+      78,
+      255
+    ]
+  ],
+  "axis_primary_away_from_secondary": [
+    -0.6,
+    0.8
+  ],
+  "transverse_axis": [
+    -0.8,
+    -0.6
+  ],
+  "coordinate_contract": "Integer native pixel coordinates and literal anchors; t=dot(q-P,normalize(P-S)). This is an authored 2D tail cut, not a 3D material calibration.",
+  "opaque_count": 207,
+  "tail_halfplane_opaque_count": 51,
+  "old_tail_max_t_native": 13.600000000000001,
+  "old_tail_max_t_world": 11.414285714285716,
+  "old_tail_farthest_projected_pixels": [
+    {
+      "x": 6,
+      "y": 33,
+      "rgba": [
+        36,
+        42,
+        42,
+        255
+      ],
+      "longitudinal_native": 13.600000000000001,
+      "transverse_native": -0.1999999999999993
+    }
+  ],
+  "proposed_butt_center_native": [
+    11.3,
+    25.6
+  ],
+  "proposed_butt_longitudinal_interval_native": [
+    4,
+    5
+  ],
+  "proposed_remaining_max_pixel_center_t_native": 5.0,
+  "raster_limit": "Cutoff tests pixel-centre coordinates, not the entire square support. The outer pixel corner can extend by up to 0.707107 native beyond the 5px centre limit. Shaft width also means radial distance can exceed longitudinal distance.",
+  "planned_mask": {
+    "erase_only_count": 34,
+    "cap_existing_alpha_count": 4,
+    "total_allowed": 38,
+    "protected_full_canvas": 1562,
+    "erase_rule": "Only set these original opaque pixels to RGBA(0,0,0,0). No displacement or replacement with material.",
+    "cap_rule": "Only recolor or bevel-remove these existing opaque pixels with the original seven-color palette. Keep a connected real terminal in the 4..5 longitudinal band. No added alpha anywhere.",
+    "protected_rule": "Every pixel outside the two explicit sets remains RGBA literal, including transparent RGB, head, P/S/edge and the complete working shaft.",
+    "erase_only_pixels": [
+      {
+        "x": 10,
+        "y": 26,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 5.6,
+        "transverse_native": 0.8000000000000003
+      },
+      {
+        "x": 9,
+        "y": 27,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 7.0,
+        "transverse_native": 1.0
+      },
+      {
+        "x": 10,
+        "y": 27,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 6.4,
+        "transverse_native": 0.20000000000000018
+      },
+      {
+        "x": 11,
+        "y": 27,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 5.8,
+        "transverse_native": -0.5999999999999996
+      },
+      {
+        "x": 12,
+        "y": 27,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 5.2,
+        "transverse_native": -1.4
+      },
+      {
+        "x": 8,
+        "y": 28,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 8.4,
+        "transverse_native": 1.200000000000001
+      },
+      {
+        "x": 9,
+        "y": 28,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 7.800000000000001,
+        "transverse_native": 0.40000000000000036
+      },
+      {
+        "x": 10,
+        "y": 28,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 7.200000000000001,
+        "transverse_native": -0.39999999999999947
+      },
+      {
+        "x": 11,
+        "y": 28,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 6.6000000000000005,
+        "transverse_native": -1.1999999999999993
+      },
+      {
+        "x": 12,
+        "y": 28,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 6.000000000000001,
+        "transverse_native": -1.9999999999999996
+      },
+      {
+        "x": 7,
+        "y": 29,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 9.8,
+        "transverse_native": 1.4000000000000004
+      },
+      {
+        "x": 8,
+        "y": 29,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 9.2,
+        "transverse_native": 0.6000000000000005
+      },
+      {
+        "x": 9,
+        "y": 29,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 8.600000000000001,
+        "transverse_native": -0.20000000000000018
+      },
+      {
+        "x": 10,
+        "y": 29,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 8.0,
+        "transverse_native": -1.0
+      },
+      {
+        "x": 11,
+        "y": 29,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 7.4,
+        "transverse_native": -1.7999999999999998
+      },
+      {
+        "x": 6,
+        "y": 30,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 11.2,
+        "transverse_native": 1.6000000000000005
+      },
+      {
+        "x": 7,
+        "y": 30,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 10.600000000000001,
+        "transverse_native": 0.8000000000000007
+      },
+      {
+        "x": 8,
+        "y": 30,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 10.0,
+        "transverse_native": 8.881784197001252e-16
+      },
+      {
+        "x": 9,
+        "y": 30,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 9.4,
+        "transverse_native": -0.7999999999999998
+      },
+      {
+        "x": 10,
+        "y": 30,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 8.8,
+        "transverse_native": -1.5999999999999996
+      },
+      {
+        "x": 5,
+        "y": 31,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 12.6,
+        "transverse_native": 1.8000000000000007
+      },
+      {
+        "x": 6,
+        "y": 31,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 12.0,
+        "transverse_native": 1.0000000000000009
+      },
+      {
+        "x": 7,
+        "y": 31,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 11.4,
+        "transverse_native": 0.20000000000000107
+      },
+      {
+        "x": 8,
+        "y": 31,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 10.8,
+        "transverse_native": -0.5999999999999988
+      },
+      {
+        "x": 9,
+        "y": 31,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 10.2,
+        "transverse_native": -1.3999999999999995
+      },
+      {
+        "x": 10,
+        "y": 31,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 9.6,
+        "transverse_native": -2.1999999999999993
+      },
+      {
+        "x": 5,
+        "y": 32,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 13.399999999999999,
+        "transverse_native": 1.2000000000000002
+      },
+      {
+        "x": 6,
+        "y": 32,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 12.8,
+        "transverse_native": 0.40000000000000036
+      },
+      {
+        "x": 7,
+        "y": 32,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 12.2,
+        "transverse_native": -0.39999999999999947
+      },
+      {
+        "x": 8,
+        "y": 32,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 11.6,
+        "transverse_native": -1.1999999999999993
+      },
+      {
+        "x": 9,
+        "y": 32,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 11.0,
+        "transverse_native": -2.0
+      },
+      {
+        "x": 6,
+        "y": 33,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 13.600000000000001,
+        "transverse_native": -0.1999999999999993
+      },
+      {
+        "x": 7,
+        "y": 33,
+        "rgba": [
+          89,
+          59,
+          41,
+          255
+        ],
+        "longitudinal_native": 13.0,
+        "transverse_native": -0.9999999999999991
+      },
+      {
+        "x": 8,
+        "y": 33,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 12.4,
+        "transverse_native": -1.799999999999999
+      }
+    ],
+    "cap_pixels": [
+      {
+        "x": 10,
+        "y": 25,
+        "rgba": [
+          36,
+          42,
+          42,
+          255
+        ],
+        "longitudinal_native": 4.800000000000001,
+        "transverse_native": 1.4000000000000004
+      },
+      {
+        "x": 11,
+        "y": 25,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 4.2,
+        "transverse_native": 0.6000000000000005
+      },
+      {
+        "x": 11,
+        "y": 26,
+        "rgba": [
+          189,
+          138,
+          78,
+          255
+        ],
+        "longitudinal_native": 5.0,
+        "transverse_native": 4.440892098500626e-16
+      },
+      {
+        "x": 12,
+        "y": 26,
+        "rgba": [
+          139,
+          91,
+          52,
+          255
+        ],
+        "longitudinal_native": 4.4,
+        "transverse_native": -0.7999999999999998
+      }
+    ],
+    "erase_scanlines": [
+      {
+        "y": 26,
+        "x_ranges_inclusive": [
+          [
+            10,
+            10
+          ]
+        ]
+      },
+      {
+        "y": 27,
+        "x_ranges_inclusive": [
+          [
+            9,
+            12
+          ]
+        ]
+      },
+      {
+        "y": 28,
+        "x_ranges_inclusive": [
+          [
+            8,
+            12
+          ]
+        ]
+      },
+      {
+        "y": 29,
+        "x_ranges_inclusive": [
+          [
+            7,
+            11
+          ]
+        ]
+      },
+      {
+        "y": 30,
+        "x_ranges_inclusive": [
+          [
+            6,
+            10
+          ]
+        ]
+      },
+      {
+        "y": 31,
+        "x_ranges_inclusive": [
+          [
+            5,
+            10
+          ]
+        ]
+      },
+      {
+        "y": 32,
+        "x_ranges_inclusive": [
+          [
+            5,
+            9
+          ]
+        ]
+      },
+      {
+        "y": 33,
+        "x_ranges_inclusive": [
+          [
+            6,
+            8
+          ]
+        ]
+      }
+    ],
+    "cap_scanlines": [
+      {
+        "y": 25,
+        "x_ranges_inclusive": [
+          [
+            10,
+            11
+          ]
+        ]
+      },
+      {
+        "y": 26,
+        "x_ranges_inclusive": [
+          [
+            11,
+            12
+          ]
+        ]
+      }
+    ],
+    "protected_scanlines": [
+      {
+        "y": 0,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 1,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 2,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 3,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 4,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 5,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 6,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 7,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 8,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 9,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 10,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 11,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 12,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 13,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 14,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 15,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 16,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 17,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 18,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 19,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 20,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 21,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 22,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 23,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 24,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 25,
+        "x_ranges_inclusive": [
+          [
+            0,
+            9
+          ],
+          [
+            12,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 26,
+        "x_ranges_inclusive": [
+          [
+            0,
+            9
+          ],
+          [
+            13,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 27,
+        "x_ranges_inclusive": [
+          [
+            0,
+            8
+          ],
+          [
+            13,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 28,
+        "x_ranges_inclusive": [
+          [
+            0,
+            7
+          ],
+          [
+            13,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 29,
+        "x_ranges_inclusive": [
+          [
+            0,
+            6
+          ],
+          [
+            12,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 30,
+        "x_ranges_inclusive": [
+          [
+            0,
+            5
+          ],
+          [
+            11,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 31,
+        "x_ranges_inclusive": [
+          [
+            0,
+            4
+          ],
+          [
+            11,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 32,
+        "x_ranges_inclusive": [
+          [
+            0,
+            4
+          ],
+          [
+            10,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 33,
+        "x_ranges_inclusive": [
+          [
+            0,
+            5
+          ],
+          [
+            9,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 34,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 35,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 36,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 37,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 38,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      },
+      {
+        "y": 39,
+        "x_ranges_inclusive": [
+          [
+            0,
+            39
+          ]
+        ]
+      }
+    ]
+  },
+  "tail_halfplane_exact_alpha_scanlines": [
+    {
+      "y": 22,
+      "x_ranges_inclusive": [
+        [
+          13,
+          13
+        ]
+      ]
+    },
+    {
+      "y": 23,
+      "x_ranges_inclusive": [
+        [
+          12,
+          15
+        ]
+      ]
+    },
+    {
+      "y": 24,
+      "x_ranges_inclusive": [
+        [
+          11,
+          14
+        ]
+      ]
+    },
+    {
+      "y": 25,
+      "x_ranges_inclusive": [
+        [
+          10,
+          14
+        ]
+      ]
+    },
+    {
+      "y": 26,
+      "x_ranges_inclusive": [
+        [
+          10,
+          13
+        ]
+      ]
+    },
+    {
+      "y": 27,
+      "x_ranges_inclusive": [
+        [
+          9,
+          12
+        ]
+      ]
+    },
+    {
+      "y": 28,
+      "x_ranges_inclusive": [
+        [
+          8,
+          12
+        ]
+      ]
+    },
+    {
+      "y": 29,
+      "x_ranges_inclusive": [
+        [
+          7,
+          11
+        ]
+      ]
+    },
+    {
+      "y": 30,
+      "x_ranges_inclusive": [
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    {
+      "y": 31,
+      "x_ranges_inclusive": [
+        [
+          5,
+          10
+        ]
+      ]
+    },
+    {
+      "y": 32,
+      "x_ranges_inclusive": [
+        [
+          5,
+          9
+        ]
+      ]
+    },
+    {
+      "y": 33,
+      "x_ranges_inclusive": [
+        [
+          6,
+          8
+        ]
+      ]
+    }
+  ],
+  "immutable_metadata": {
+    "canvas": [
+      40,
+      40
+    ],
+    "grip_primary": [
+      14,
+      22
+    ],
+    "grip_secondary": [
+      17,
+      18
+    ],
+    "working_edge": [
+      13,
+      11
+    ],
+    "scale_height": 56,
+    "palette": "same seven exact RGBA colors; no new colors"
+  },
+  "approval": "proposal only; no art edit or Workbench call authorized/executed by this package"
+}

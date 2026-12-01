@@ -1,0 +1,338 @@
+diff --git a/scripts/mining_frame_family.gd b/scripts/mining_frame_family.gd
+--- a/scripts/mining_frame_family.gd
++++ b/scripts/mining_frame_family.gd
+@@ -11,6 +11,7 @@
+ const NorthwestFront = preload("res://scripts/mining_frame_northwest_front.gd")
+ const NorthwestWindup = preload("res://scripts/mining_frame_northwest_windup.gd")
+ const Northeast = preload("res://scripts/mining_frame_northeast.gd")
++const NortheastWindup = preload("res://scripts/mining_frame_northeast_windup.gd")
+ const NortheastReach = preload("res://scripts/mining_frame_northeast_reach.gd")
+ const NortheastSupplement = preload("res://scripts/mining_frame_northeast_supplement.gd")
+ const Southeast = preload("res://scripts/mining_frame_southeast.gd")
+@@ -60,6 +61,9 @@
+ var _northeast: Dictionary = {}
+ var _northeast_variants: Dictionary = {}
+ var _northeast_plan: Dictionary = {}
++var _northeast_windup: Dictionary = {}
++var _northeast_windup_options: Array[Dictionary] = []
++var _northeast_windup_selected := false
+ var _northeast_reach_ready := false
+ var _northeast_supplement_ready := false
+ var _northeast_reach: Array = []
+@@ -497,6 +501,8 @@
+ 		next._northeast_supplement_ready = _northeast_supplement_ready
+ 		if admitted:
+ 			next._active_head = variant.head
++			if footprint==Vector2i.ONE and not _northeast_windup.is_empty():
++				next._northeast_windup_options=_northeast_windup[TIERS[int(intent.tier)]]
+ 	else:
+ 		next._active_frames = _frame_sets[pair]["admitted" if admitted else "free"]
+ 		next._north_follow_ready = _north_follow_ready and admitted and next._direction == "up"
+@@ -768,6 +774,63 @@
+ 	_northeast_reach_ready = true
+ 	_northeast_supplement_ready = supplements
+ 	return {"valid":true}
++
++func configure_northeast_windup(resolver: Callable) -> Dictionary:
++	if not _family_ready or _captured or _northeast.is_empty() or not _northeast_windup.is_empty():
++		return _invalid("northeast_windup_configuration_conflict")
++	var revised := {}
++	for tier: String in TIERS:
++		var options := NortheastWindup.prepare_options(_northeast[tier].admitted)
++		if options.is_empty():
++			return _invalid("northeast_windup_base_mismatch:" + tier)
++		revised[tier]=options
++	var checked := _read_textures(NortheastWindup.TEXTURES,NortheastWindup.TEXTURE_SIZES,resolver)
++	if not checked.valid:
++		return checked
++	_textures.merge(checked.textures)
++	_northeast_windup=revised
++	return {"valid":true}
++
++func choose_northeast_windup(geometry: Dictionary, observer: Contact, resolver: Callable) -> bool:
++	if _northeast_windup_options.is_empty() or _northeast_windup_selected \
++		or _northeast_plan.get("branch")!="admitted" or _northeast_plan.get("footprint")!=Vector2i.ONE \
++		or not NortheastWindup.supports(geometry):
++		return false
++	var reference: Array[Dictionary] = []
++	var overlaps := false
++	for age: float in NortheastWindup.BASE_AGES:
++		var pose := _northeast_preparation(age)
++		var status := observer.visible_preparation_overlap(pose,geometry,resolver)
++		if status<0:
++			return false
++		overlaps=overlaps or status>0
++		reference.append(pose)
++	if not overlaps:
++		return false
++	var impact := _northeast_preparation(contact_seconds())
++	if impact.is_empty():
++		return false
++	var original := _active_frames
++	for option: Dictionary in _northeast_windup_options:
++		if not option.surface.is_empty() and option.surface!=geometry.variant_id:
++			continue
++		_active_frames=option.frames
++		var prepared: Array[Dictionary] = []
++		for age: float in NortheastWindup.REVISED_AGES:
++			prepared.append(_northeast_preparation(age))
++		if not NortheastWindup.registered_motion(prepared,reference,impact,option.registration):
++			continue
++		if prepared.any(func(pose: Dictionary) -> bool: return observer.visible_preparation_overlap(pose,geometry,resolver)!=0):
++			continue
++		_northeast_windup_selected=true
++		return true
++	_active_frames=original
++	return false
++
++func _northeast_preparation(age: float) -> Dictionary:
++	return resolve(phase_for_elapsed(age),_intent.origin,BODY_HEIGHT,"up_right",_intent.tier,_intent.region).get("prepared",{})
++
++
+ 
+ func choose_northeast_reach(geometry: Dictionary, cell: Vector2i, target: Dictionary,
+ 	observer: RefCounted, resolver: Callable) -> void:
+diff --git a/scripts/mining_frame_contact.gd b/scripts/mining_frame_contact.gd
+--- a/scripts/mining_frame_contact.gd
++++ b/scripts/mining_frame_contact.gd
+@@ -26,19 +26,63 @@
+ 	return true
+ 
+ func evaluate(pose: Dictionary, head: Dictionary, geometry: Dictionary, actor_y: float, resolver: Callable) -> Dictionary:
+-	if not pose.get("valid", false) or head.is_empty() or not geometry.get("valid", false) or not _surfaces.has(geometry.get("source", "")):
++	if not pose.get("valid",false) or head.is_empty() or not _surface_pixels_match(geometry,resolver):
+ 		return {}
+-	var path: String = geometry.source
+-	if not _checked_surface_pixels.has(path):
+-		var digest := Family.canonical_texture_hash(resolver.call(path))
+-		_checked_surface_pixels[path] = digest.get("sha256", "")
+-	if _checked_surface_pixels[path] != geometry.get("source_pixel_sha256") or _checked_surface_pixels[path].is_empty():
+-		return {}
++	var path: String=geometry.source
+ 	var target_y: float = geometry.sort_position.y
+ 	var partition := Renderer.world_partition(pose.commands, actor_y, target_y)
+ 	var target_after_actor: bool = target_y > actor_y and not partition.split
+ 	return _observer.evaluate(pose.commands, geometry, _image.bind(resolver), head.definition,
+ 		_surfaces[geometry.source], pose.working_edge, head.expected_depth, target_after_actor, pose.get("contact_bounds", Rect2()))
++
++## Return 1 for positive-area overlap, 0 for a clear silhouette, and -1
++## when a signed surface or the registered prepared commands cannot be read.
++func visible_preparation_overlap(pose: Dictionary, geometry: Dictionary, resolver: Callable) -> int:
++	if not pose.get("valid",false) or not _surface_pixels_match(geometry,resolver):
++		return -1
++	var stone := _image(geometry.source,resolver)
++	if stone==null:
++		return -1
++	var surface := _observer._surface_mask(geometry.draw_rect,_surfaces[geometry.source],stone)
++	var stone_origin := Vector2i(geometry.draw_rect.position)
++	var target_y: float=geometry.sort_position.y
++	var partition := Renderer.world_partition(pose.commands,pose.feet.y,target_y)
++	var read_image := _image.bind(resolver)
++	var found_tool := false
++	for tool: Dictionary in pose.commands:
++		if tool.kind!="equipment":
++			continue
++		found_tool=true
++		if target_y>pose.feet.y and not (partition.split and tool.depth>0):
++			continue
++		var image := _image(tool.path,resolver)
++		if image==null:
++			return -1
++		var shape := {"head_region":tool.source,"metal_rgba32":_ink_palette(tool.path,tool.source,image),
++			"rotation":tool.rotation,"factor":tool.factor,"command_source":tool.source,
++			"command_destination":tool.destination,"source":tool.path}
++		for local: Vector2i in _observer._head_mask(tool,shape,image):
++			var pixel := local+Vector2i(tool.origin)
++			if not surface.has(pixel-stone_origin):
++				continue
++			var status := _observer._head_visible(pixel,pose.commands,tool,read_image)
++			if not status.get("valid",false):
++				return -1
++			if status.get("visible",false):
++				return 1
++	return 0 if found_tool else -1
++
++func _surface_pixels_match(geometry: Dictionary, resolver: Callable) -> bool:
++	var path: String=geometry.get("source","")
++	if not geometry.get("valid",false) or not _surfaces.has(path):
++		return false
++	if not _checked_surface_pixels.has(path):
++		var digest := Family.canonical_texture_hash(resolver.call(path))
++		_checked_surface_pixels[path]=digest.get("sha256","")
++	var signed: String=_checked_surface_pixels[path]
++	return not signed.is_empty() and signed==geometry.get("source_pixel_sha256")
++
++
+ 
+ func clear_preparation(pose: Dictionary, geometry: Dictionary, resolver: Callable) -> bool:
+ 	if not pose.get("valid",false) or not _surfaces.has(geometry.get("source")) or geometry.sort_position.y > pose.feet.y:
+diff --git a/scripts/mining_frame_northeast_windup.gd b/scripts/mining_frame_northeast_windup.gd
+new file mode 100644
+--- /dev/null
++++ b/scripts/mining_frame_northeast_windup.gd
+@@ -0,0 +1,131 @@
++extends RefCounted
++## Signed NE preparation variants. Each registration is a native gear origin relative to the body.
++const ATLAS := "res://assets/art/action_v6/mining_frame_family_candidate01/northeast_wrist01/windup_stone_corridors.png"
++const ATLAS_COLUMNS := 8
++const STONE_ONLY_FROM := 5
++const TEXTURES := {
++	ATLAS:{"sha256":"7b3f5b60838194f6e23311caf040ff9ff2db8ba9a5edc210b2cd75c4205f65a4",
++		"pixel_sha256":"1af7c0a0d7fcf7b4c10b84a4a4174366ec4abac4a411fd62d5f52cedcaae9c5c"}
++}
++const TEXTURE_SIZES := {ATLAS:Vector2(512,192)}
++const OPTIONS := [
++	[
++		{"slot":0,"degrees":-8,"shift":Vector2(0,0),"grip_origins":[Vector2i(34,19), Vector2i(34,20), Vector2i(35,19), Vector2i(35,20)]},
++		{"slot":1,"degrees":-12,"shift":Vector2(0,0),"grip_origins":[Vector2i(35,20), Vector2i(36,20)]},
++		{"slot":2,"degrees":-12,"shift":Vector2(-4,0),"grip_origins":[Vector2i(31,20), Vector2i(32,20)]},
++	],
++	[
++		{"slot":3,"degrees":-10,"shift":Vector2(0,-1),"grip_origins":[Vector2i(34,18), Vector2i(34,19), Vector2i(35,18), Vector2i(35,19)]},
++		{"slot":4,"degrees":-14,"shift":Vector2(-2,-1),"grip_origins":[Vector2i(33,19), Vector2i(34,19)]},
++		{"slot":5,"degrees":-14,"shift":Vector2(-5,1),"grip_origins":[Vector2i(30,21), Vector2i(31,21)]},
++	],
++	[
++		{"slot":3,"degrees":-10,"shift":Vector2(0,-1),"grip_origins":[Vector2i(34,18), Vector2i(34,19), Vector2i(35,18), Vector2i(35,19)]},
++		{"slot":6,"degrees":-14,"shift":Vector2(-4,-1),"grip_origins":[Vector2i(31,19), Vector2i(31,20), Vector2i(32,19), Vector2i(32,20)]},
++		{"slot":7,"degrees":-14,"shift":Vector2(-6,1),"grip_origins":[Vector2i(29,21), Vector2i(29,22), Vector2i(30,21), Vector2i(30,22)]},
++	],
++	[
++		{"slot":0,"degrees":-4,"shift":Vector2(0,0),"grip_origins":[Vector2i(34,19), Vector2i(34,20), Vector2i(35,19), Vector2i(35,20)]},
++		{"slot":8,"degrees":-12,"shift":Vector2(0,-1),"grip_origins":[Vector2i(35,19), Vector2i(35,20), Vector2i(36,19), Vector2i(36,20)]},
++		{"slot":9,"degrees":-12,"shift":Vector2(-2,0),"grip_origins":[Vector2i(33,20), Vector2i(33,21), Vector2i(34,20), Vector2i(34,21)]},
++	],
++	[
++		{"slot":0,"degrees":-20,"shift":Vector2(0,0),"grip_origins":[Vector2i(35,19), Vector2i(35,20)]},
++		{"slot":10,"degrees":-14,"shift":Vector2(-2,-2),"grip_origins":[Vector2i(33,18), Vector2i(34,18)]},
++		{"slot":11,"degrees":-14,"shift":Vector2(-4,1),"grip_origins":[Vector2i(31,21), Vector2i(32,21)]},
++	],
++	[
++		{"slot":0,"degrees":-20,"shift":Vector2(0,0),"grip_origins":[Vector2i(35,19), Vector2i(35,20)]},
++		{"slot":12,"degrees":-14,"shift":Vector2(-4,-1),"grip_origins":[Vector2i(31,19), Vector2i(32,19)]},
++		{"slot":13,"degrees":-14,"shift":Vector2(-7,1),"grip_origins":[Vector2i(28,21), Vector2i(29,21)]},
++	],
++	[
++		{"slot":0,"degrees":-16,"shift":Vector2(0,0),"grip_origins":[Vector2i(35,19), Vector2i(35,20)]},
++		{"slot":6,"degrees":-20,"shift":Vector2(-4,-1),"grip_origins":[Vector2i(31,19), Vector2i(31,20), Vector2i(32,19), Vector2i(32,20)]},
++		{"slot":14,"degrees":-20,"shift":Vector2(-6,2),"grip_origins":[Vector2i(29,22), Vector2i(29,23), Vector2i(30,22), Vector2i(30,23)]},
++	],
++	[
++		{"slot":15,"degrees":-10,"shift":Vector2(-1,0),"grip_origins":[Vector2i(33,19), Vector2i(33,20), Vector2i(34,19), Vector2i(34,20)]},
++		{"slot":16,"degrees":-14,"shift":Vector2(-5,-1),"grip_origins":[Vector2i(30,19), Vector2i(31,19)]},
++		{"slot":17,"degrees":-14,"shift":Vector2(-7,2),"grip_origins":[Vector2i(28,22), Vector2i(29,22)]},
++	],
++]
++const BASE_BODY := "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png"
++const SURFACE_SHA := {
++	"stone_1x1_tile01":"293cdd956925e1c817d73275271c39cbe2c0ecf02ca01a5a78bd7dae336df300",
++	"copper_1x1_small02_take01":"08a10229373f9d9c94dd103dcbda6834c536ac7a162ffc0a7cc66f06e75f53c2",
++	"iron_1x1_small02_take01":"7bf7aa027f8b394009d13d55917ca784e0e9d48701246c9da105f552bc52975b",
++	"crystal_1x1_small02_take02":"63073664953e32e5cb47bbd6355f7a1929c071ae293d2bd944ba0ab325b8025e",
++}
++const BASE_AGES: Array[float] = [0.0,.100]
++const REVISED_AGES: Array[float] = [0.0,.100,.124]
++const KEY_TIMES := [0,100,124]
++const EDGE_STEP_ALLOWANCE := 2.0
++
++static func supports(geometry: Dictionary) -> bool:
++	var identity: Variant=geometry.get("variant_id")
++	return geometry.get("valid",false) and SURFACE_SHA.has(identity) \
++		and SURFACE_SHA[identity]==geometry.get("source_sha256")
++
++static func prepare_options(base: Array) -> Array[Dictionary]:
++	if base.size()<3 or base[0].start_ms!=0 or base[1].start_ms!=100 or base[2].start_ms!=140:
++		return []
++	for index: int in range(2):
++		var commands: Array=base[index].commands
++		if commands.size()!=3 or commands[0].kind!="equipment" or commands[0].depth!=-30 \
++			or commands[1].kind!="equipment" or commands[1].depth!=-10 or commands[2].kind!="body" \
++			or commands[2].path!=BASE_BODY or commands[2].source!=Rect2(index*64,0,64,64) \
++			or commands[2].destination.size!=Vector2(54,54):
++			return []
++	var options: Array[Dictionary]=[]
++	for option_index: int in range(OPTIONS.size()):
++		var entry: Array=OPTIONS[option_index]
++		var frames: Array[Dictionary]=[]
++		var registration: Array=[]
++		for index: int in range(3):
++			var spec: Dictionary=entry[index]
++			frames.append(_frame(base[mini(index,1)],spec,KEY_TIMES[index]))
++			registration.append(spec.grip_origins)
++		for index: int in range(2,base.size()):
++			frames.append(base[index])
++		var surface := "stone_1x1_tile01" if option_index>=STONE_ONLY_FROM else ""
++		options.append({"frames":frames,"registration":registration,"surface":surface})
++	return options
++
++static func registered_motion(prepared: Array[Dictionary], baseline: Array[Dictionary],
++		impact: Dictionary, registration: Array) -> bool:
++	for index: int in range(3):
++		var pose := prepared[index]
++		if pose.get("start_ms",-1)!=KEY_TIMES[index] or pose.get("commands",[]).size()!=3:
++			return false
++		var tool: Dictionary=pose.commands[0]
++		var body: Dictionary=pose.commands[2]
++		if Vector2i(Vector2(tool.origin)-body.destination.position) not in registration[index]:
++			return false
++	var edge: Vector2=impact.working_edge
++	var first: Vector2=prepared[0].working_edge
++	var second: Vector2=prepared[1].working_edge
++	var bridge: Vector2=prepared[2].working_edge
++	var old_first: Vector2=baseline[0].working_edge
++	var old_second: Vector2=baseline[1].working_edge
++	return first.distance_to(second)<=old_first.distance_to(old_second)+EDGE_STEP_ALLOWANCE \
++		and bridge.distance_to(edge)<=old_second.distance_to(edge)+EDGE_STEP_ALLOWANCE \
++		and first.distance_to(edge)>=second.distance_to(edge) \
++		and second.distance_to(edge)>=bridge.distance_to(edge)
++
++static func _frame(base: Dictionary, spec: Dictionary, start_ms: int) -> Dictionary:
++	var frame := base.duplicate(true)
++	var turn := deg_to_rad(float(spec.degrees))
++	var slot: int=spec.slot
++	var cell := Vector2(slot % ATLAS_COLUMNS, int(slot / float(ATLAS_COLUMNS)))*64.0
++	frame.start_ms=start_ms
++	frame.working_edge=Vector2(frame.working_edge).rotated(turn)
++	for command: Dictionary in frame.commands:
++		if command.kind=="equipment":
++			command.origin+=spec.shift
++			command.rotation+=turn
++		else:
++			command.path=ATLAS
++			command.source=Rect2(cell,Vector2(64,64))
++	return frame
++
+diff --git a/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py b/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py
+--- a/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py
++++ b/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py
+@@ -31,7 +31,7 @@
+     return body[:start] + """func _freeze_mining_follow(family: MiningFrameFamilyScript, admission: Dictionary, view: String) -> void:
+ 	var size: Vector2i = Rect2i(admission.footprint).size
+ 	if view != "left":
+-		var sizes := [Vector2i.ONE,Vector2i(2,2)] if view in ["down","down_right","down_left","up"] else [Vector2i(2,2)]
++		var sizes := [Vector2i.ONE,Vector2i(2,2)] if view in ["down","down_right","down_left","up","up_right"] else [Vector2i(2,2)]
+ 		if view not in ["down","down_right","down_left","up","up_left","up_right"] or size not in sizes:
+ 			return
+ 	for resource: Dictionary in world.resources:
+@@ -54,6 +54,9 @@
+ 				if not family.choose_northwest_w03(geometry,Rect2i(admission.footprint),admission.cell,_mining_frame_contact,resolver):
+ 					family.choose_northwest_authored_follow(geometry,admission.cell,_mining_frame_contact,resolver)
+ 			"up_right":
++				if size==Vector2i.ONE:
++					family.choose_northeast_windup(geometry,_mining_frame_contact,resolver)
++					return
+ 				family.choose_northeast_reach(geometry,admission.cell,_frame_observe_target(resource,geometry),_mining_frame_contact,resolver)
+ 		return
+ 
+@@ -107,6 +110,11 @@
+ \tvar snapshot: Dictionary = main.mining_family_production_snapshot()''')
+         extra = (*extra, ROOT/"scripts/mining_frame_northwest_front.gd", NORTHWEST_FRONT/"body_140ms.png")
+     if directional_finish:
++        fixture = CHANGE(fixture,'\tvar snapshot: Dictionary = main.mining_family_production_snapshot()','''	var wrist: Dictionary = load_fixture.family.configure_northeast_windup(main.art.motion_texture)
++	if not _check(wrist.get("valid",false),"Candidate northeast preparation atlas matches its signed bytes: "+str(wrist)):
++		return false
++	var snapshot: Dictionary = main.mining_family_production_snapshot()''')
++        extra = (*extra, ROOT/"scripts/mining_frame_northeast_windup.gd", CUFF.parent.parent/"northeast_wrist01/windup_stone_corridors.png")
+         for method in ("configure_northwest_w03", "configure_northeast_reach"):
+             fixture = CHANGE(fixture,f"{method}(main.art.motion_texture)",f"{method}(main.art.motion_texture,true)")
+         extra = (*extra, ROOT/"scripts/mining_frame_northwest_windup.gd", ROOT/"scripts/mining_frame_northeast_supplement.gd",

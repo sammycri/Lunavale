@@ -1,0 +1,27 @@
+{
+  "scope": "Only explicit Dictionary type for token.snapshot outward variable; no engine executed by author",
+  "root_actual_parse_failure_report": "Root compile deferred six scripts failed before CPU at tests/test_mining_family_v3.gd line83: type cannot be inferred for outward on RefCounted token. Reported directly by root; root console/README evidence to follow.",
+  "before_test_sha256": "b1080bfefabf5d68012dcd36f049d540b46351ea86727279fdce44dc952868c1",
+  "preserved_v02_snapshot": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source03/test_mining_family_v3_v02.gd",
+    "sha256": "b1080bfefabf5d68012dcd36f049d540b46351ea86727279fdce44dc952868c1"
+  },
+  "source_after": {
+    "path": "res://tests/test_mining_family_v3.gd",
+    "sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2"
+  },
+  "delta": {
+    "before": "var outward:=token.snapshot()",
+    "after": "var outward: Dictionary=token.snapshot()",
+    "occurrences": 1,
+    "reverse_restores_exact_v02_bytes": true
+  },
+  "handoff02_preserved": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/source_handoff02.json",
+    "sha256": "38249873665ec66e91c46fcb5f58d60962f1815190405e0815fff3f4f539dfa9"
+  },
+  "reader_or_profile_changed": false,
+  "engine_executed_by_author": false,
+  "CPU17_not_yet_executed": true,
+  "publication": false
+}

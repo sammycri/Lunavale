@@ -1,0 +1,303 @@
+{
+  "scope": "Source revision02 fixes full-atlas canvas and independent fixture clock oracle; real17pair metadata assembly. No runtime or artistic approval.",
+  "v01_preserved": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_preserved01.json",
+    "sha256": "c9cb57b6155d739774aa0206bf6c1611406f904e639655cdfe5ef29b55bc76ea"
+  },
+  "changed_existing_new_v3_files": [
+    {
+      "old_snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/mining_family_v3.gd",
+        "sha256": "d0e0363c78c9efa49d1e80008b9d92285ae6f85e1b7f42838e8463c027102ee3"
+      },
+      "current": {
+        "path": "res://scripts/review/mining_family_v3.gd",
+        "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+      }
+    },
+    {
+      "old_snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/test_mining_family_v3.gd",
+        "sha256": "613d68de0bc4d8f3094a08fdb40083306a4605ea8169397cff5a0e7a8d7cb55d"
+      },
+      "current": {
+        "path": "res://tests/test_mining_family_v3.gd",
+        "sha256": "b1080bfefabf5d68012dcd36f049d540b46351ea86727279fdce44dc952868c1"
+      }
+    }
+  ],
+  "new_test_mutant": "Only tests/fixtures/mining_family_v3_clock_mutant.gd; not registered in Main/profile",
+  "canvas_fix": "Declared canvas is actual full texture dimensions, not local crop. Every exact crop must fit the declared canvas; resolved texture size must equal canvas. E/S200x56, N240x64; per-key local geometry untouched.",
+  "independent_oracle": "Pinned original fixture duration_seconds/contact_seconds/clip.frames start_phase. Expected phase = elapsed/duration, manual expected key from raw fixture thresholds, no V3.timing or token.phase_for_elapsed used for expected. Actual phase/key/getters and Renderer commands checked against that oracle.",
+  "mutation_proof_prepared_not_executed": [
+    "phase biased+.01",
+    "key shifted+1",
+    "contact getter+.001sec",
+    "duration getter+.001sec"
+  ],
+  "actual_author_checks": [
+    "17pair Python metadata assembly from real9allowed_sources gate638359",
+    "Full9PNG dimension and all45rect containment checks",
+    "normal/v1/v2/baseline file hashes unchanged"
+  ],
+  "actual_canvas_records": [
+    {
+      "pair": "right/copper",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "PNG_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "full_canvas_real": [
+        200,
+        56
+      ],
+      "declared_canvas": [
+        200,
+        56
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "right/iron",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "PNG_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "full_canvas_real": [
+        200,
+        56
+      ],
+      "declared_canvas": [
+        200,
+        56
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "right/lunar",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "PNG_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "full_canvas_real": [
+        200,
+        56
+      ],
+      "declared_canvas": [
+        200,
+        56
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "down/copper",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-copper03/full.png",
+      "PNG_sha256": "db53f4b01f16daee0da56df083ea09c0e33c7b383bbbfeaa80e6874b60bc730e",
+      "full_canvas_real": [
+        200,
+        56
+      ],
+      "declared_canvas": [
+        200,
+        56
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "down/iron",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-iron03/full.png",
+      "PNG_sha256": "adae71fc6c03f8eba3391ed60938f2ac81f2ce016b1e812fa2d17105b1e65798",
+      "full_canvas_real": [
+        200,
+        56
+      ],
+      "declared_canvas": [
+        200,
+        56
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "down/lunar",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-lunar03/full.png",
+      "PNG_sha256": "d0c9451fef7dc58388dbb7a9ca5b6d5fd8642ef7b2bc138e172db25ffad2defc",
+      "full_canvas_real": [
+        200,
+        56
+      ],
+      "declared_canvas": [
+        200,
+        56
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "up/copper",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "PNG_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "full_canvas_real": [
+        240,
+        64
+      ],
+      "declared_canvas": [
+        240,
+        64
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "up/iron",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "PNG_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "full_canvas_real": [
+        240,
+        64
+      ],
+      "declared_canvas": [
+        240,
+        64
+      ],
+      "five_rects_contained": true
+    },
+    {
+      "pair": "up/lunar",
+      "PNG_path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "PNG_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "full_canvas_real": [
+        240,
+        64
+      ],
+      "declared_canvas": [
+        240,
+        64
+      ],
+      "five_rects_contained": true
+    }
+  ],
+  "normal_baseline_unchanged": [
+    {
+      "path": "res://scripts/review/mining_family.gd",
+      "v01_SHA": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a",
+      "current_SHA": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a",
+      "unchanged": true
+    },
+    {
+      "path": "res://scripts/review/mining_family_v2.gd",
+      "v01_SHA": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88",
+      "current_SHA": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88",
+      "unchanged": true
+    },
+    {
+      "path": "res://scripts/semantic_motion.gd",
+      "v01_SHA": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4",
+      "current_SHA": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4",
+      "unchanged": true
+    },
+    {
+      "path": "res://scripts/semantic_renderer.gd",
+      "v01_SHA": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+      "current_SHA": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+      "unchanged": true
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "v01_SHA": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+      "current_SHA": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+      "unchanged": true
+    },
+    {
+      "path": "res://scripts/mining_family_catalog.gd",
+      "v01_SHA": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6",
+      "current_SHA": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6",
+      "unchanged": true
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "v01_SHA": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+      "current_SHA": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+      "unchanged": true
+    },
+    {
+      "path": "res://project.godot",
+      "v01_SHA": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "current_SHA": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "unchanged": true
+    },
+    {
+      "path": "res://tests/normal_mining_test_contract.gd",
+      "v01_SHA": "fe4f1b22e55b2e12b332765ccd624208218718e9d4ccfae00922da0f86d78aff",
+      "current_SHA": "fe4f1b22e55b2e12b332765ccd624208218718e9d4ccfae00922da0f86d78aff",
+      "unchanged": true
+    }
+  ],
+  "profile": {
+    "path": "res://assets/art/action_v6/mining_lunavale_family02/pilots_partial01/profile_pending01.json",
+    "sha256": "bcf2031f2698fefeae1d8b8b0e6acdd0cf2d429e713478dc14dd756ec3d1b1bf"
+  },
+  "profile_pairs": 17,
+  "starter_pairs": 8,
+  "real_upgrade_pairs": 9,
+  "bindings": 85,
+  "complete_four_tiers": false,
+  "source_refs": [
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3.gd",
+      "sha256": "b1080bfefabf5d68012dcd36f049d540b46351ea86727279fdce44dc952868c1"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_clock_mutant.gd",
+      "sha256": "b39bc4ad0c178ee1e6a53de088e36eb64aa2549e743789d50bdc25cc432b90c6"
+    },
+    {
+      "path": "res://tools/build_mining_family_v3.py",
+      "sha256": "64d070da6afb522fd6c0cb0c56adb9e48bbea4ea9c9cbf719a3213fff1e53e47"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+      "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+    },
+    {
+      "path": "res://tests/playtest_mining_family_v3.gd",
+      "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/pilot_materials03.json",
+      "sha256": "87093a01e0055250b37b01019db42e91e729a8fe20b451e3e7a4ec39caa6c84b"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/pilots_partial01/profile_pending01.json",
+      "sha256": "bcf2031f2698fefeae1d8b8b0e6acdd0cf2d429e713478dc14dd756ec3d1b1bf"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/pilots_partial01/authority01.json",
+      "sha256": "73ae441b06b966b12c9223fd97fb8725250c6869a3429451b8fd8cdad6567d69"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/pilots_partial01/assembly01.json",
+      "sha256": "8fc7043088fdf5f1df944d702e73a7135f96c1f03f1f97ad9e8d1c933902f193"
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+      "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/contract01.json",
+      "sha256": "5135b5ac8e118f5307d79848b2d235bb953109501e9b8c253b509679d1c076ad"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/contract01.json",
+      "sha256": "a9f6276a5e26c37e9c2ee9c9d7eea4b9f80061cbf1496c7b49412090171be6c0"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/contract01.json",
+      "sha256": "b63805437e4052cbd08665b7f9a623ecb7d493429eb12ddd7f5e42f06b5d157f"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+      "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+    }
+  ],
+  "engine_parse_or_CPU_tests_executed": false,
+  "GPU_or_services_executed": false,
+  "PNG_modified": false,
+  "approved_family": false,
+  "publication": false
+}

@@ -1,0 +1,728 @@
+{
+  "checks": [
+    {
+      "label": "core/canvas64",
+      "pass": true
+    },
+    {
+      "label": "core/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "core/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "near_arm/canvas64",
+      "pass": true
+    },
+    {
+      "label": "near_arm/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "near_arm/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "far_arm/canvas64",
+      "pass": true
+    },
+    {
+      "label": "far_arm/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "far_arm/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "arms/canvas64",
+      "pass": true
+    },
+    {
+      "label": "arms/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "arms/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "body/canvas64",
+      "pass": true
+    },
+    {
+      "label": "body/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "body/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "primary_front/canvas64",
+      "pass": true
+    },
+    {
+      "label": "primary_front/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "primary_front/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "free_palm/canvas64",
+      "pass": true
+    },
+    {
+      "label": "free_palm/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "free_palm/literal_C1_core_and_composite_palette",
+      "pass": true
+    },
+    {
+      "label": "core_entire_RGBA_literal",
+      "pass": true
+    },
+    {
+      "label": "body_head_y0_29_literal",
+      "pass": true
+    },
+    {
+      "label": "body_lower_y43_63_literal",
+      "pass": true
+    },
+    {
+      "label": "arms_exact_far_then_near",
+      "pass": true
+    },
+    {
+      "label": "body_exact_core_far_near",
+      "pass": true
+    },
+    {
+      "label": "primary_front/exact_RGBA_subset",
+      "pass": true
+    },
+    {
+      "label": "free_palm/exact_RGBA_subset",
+      "pass": true
+    },
+    {
+      "label": "core/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "near_arm/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "far_arm/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "arms/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "body/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "primary_front/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "free_palm/npz_original_core_literal",
+      "pass": true
+    },
+    {
+      "label": "near_arm/within_frozen_mask",
+      "pass": true
+    },
+    {
+      "label": "near_arm/whole_chain_connected",
+      "pass": true
+    },
+    {
+      "label": "far_arm/within_frozen_mask",
+      "pass": true
+    },
+    {
+      "label": "far_arm/whole_chain_connected",
+      "pass": false
+    },
+    {
+      "label": "primary/real_skin",
+      "pass": true
+    },
+    {
+      "label": "free/real_skin",
+      "pass": true
+    },
+    {
+      "label": "free_fingers_shaft_gap/native",
+      "pass": true
+    },
+    {
+      "label": "whole_finger_outline_shaft_gap/native",
+      "pass": true
+    },
+    {
+      "label": "free_fingers_shaft_gap/CPU47",
+      "pass": true
+    },
+    {
+      "label": "whole_finger_outline_shaft_gap/CPU47",
+      "pass": true
+    }
+  ],
+  "passed": 44,
+  "failed": [
+    {
+      "label": "far_arm/whole_chain_connected",
+      "pass": false
+    }
+  ],
+  "palms": {
+    "primary": {
+      "source": "near_arm.png",
+      "actual_pixel": [
+        37,
+        34
+      ],
+      "rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "target_native": [
+        37,
+        34
+      ],
+      "target_error_native": 0,
+      "secondary_active": null,
+      "intended_primary_grip": true,
+      "runtime_bind_verified": false
+    },
+    "free": {
+      "source": "far_arm.png",
+      "actual_pixel": [
+        45,
+        35
+      ],
+      "rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "target_native": [
+        45,
+        35
+      ],
+      "target_error_native": 0,
+      "secondary_active": false,
+      "intended_primary_grip": false,
+      "runtime_bind_verified": false
+    }
+  },
+  "geometric_tool_secondary_not_free_hand": [
+    43.92820323027551,
+    30
+  ],
+  "secondary_active": false,
+  "npz_layers": {
+    "core": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    },
+    "near_arm": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    },
+    "far_arm": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    },
+    "arms": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    },
+    "body": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    },
+    "primary_front": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    },
+    "free_palm": {
+      "core": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "far_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "near_arm": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "primary_front": [
+        1,
+        64,
+        64,
+        4
+      ],
+      "free_palm": [
+        1,
+        64,
+        64,
+        4
+      ]
+    }
+  },
+  "finger_shaft_gap": {
+    "native": {
+      "free_skin_raster_pixels": 5,
+      "shaft_raster_pixels": 200,
+      "minimum_Chebyshev_centre_distance_pixels": 2,
+      "empty_pixel_gap_lower_bound": 1,
+      "one_empty_pixel_required": true,
+      "pass": true,
+      "diagnostic_only_not_Main_raster": true,
+      "whole_finger_including_outline": {
+        "minimum_Chebyshev_centre_distance_pixels": 2,
+        "empty_pixel_gap_lower_bound": 1,
+        "pass": true,
+        "closest_pairs": [
+          {
+            "finger_xy": [
+              75,
+              56
+            ],
+            "shaft_xy": [
+              73,
+              54
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              75,
+              56
+            ],
+            "shaft_xy": [
+              74,
+              54
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              75,
+              56
+            ],
+            "shaft_xy": [
+              75,
+              54
+            ],
+            "Manhattan_distance": 2
+          },
+          {
+            "finger_xy": [
+              75,
+              56
+            ],
+            "shaft_xy": [
+              73,
+              55
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              76,
+              56
+            ],
+            "shaft_xy": [
+              74,
+              54
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              76,
+              56
+            ],
+            "shaft_xy": [
+              75,
+              54
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              74,
+              57
+            ],
+            "shaft_xy": [
+              72,
+              55
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              74,
+              57
+            ],
+            "shaft_xy": [
+              73,
+              55
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              75,
+              57
+            ],
+            "shaft_xy": [
+              73,
+              55
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              73,
+              58
+            ],
+            "shaft_xy": [
+              71,
+              56
+            ],
+            "Manhattan_distance": 4
+          }
+        ]
+      }
+    },
+    "CPU47": {
+      "free_skin_raster_pixels": 5,
+      "shaft_raster_pixels": 141,
+      "minimum_Chebyshev_centre_distance_pixels": 2,
+      "empty_pixel_gap_lower_bound": 1,
+      "one_empty_pixel_required": true,
+      "pass": true,
+      "diagnostic_only_not_Main_raster": true,
+      "whole_finger_including_outline": {
+        "minimum_Chebyshev_centre_distance_pixels": 2,
+        "empty_pixel_gap_lower_bound": 1,
+        "pass": true,
+        "closest_pairs": [
+          {
+            "finger_xy": [
+              63,
+              47
+            ],
+            "shaft_xy": [
+              61,
+              45
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              63,
+              47
+            ],
+            "shaft_xy": [
+              62,
+              45
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              63,
+              47
+            ],
+            "shaft_xy": [
+              63,
+              45
+            ],
+            "Manhattan_distance": 2
+          },
+          {
+            "finger_xy": [
+              63,
+              47
+            ],
+            "shaft_xy": [
+              61,
+              46
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              64,
+              47
+            ],
+            "shaft_xy": [
+              62,
+              45
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              64,
+              47
+            ],
+            "shaft_xy": [
+              63,
+              45
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              62,
+              48
+            ],
+            "shaft_xy": [
+              60,
+              46
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              62,
+              48
+            ],
+            "shaft_xy": [
+              61,
+              46
+            ],
+            "Manhattan_distance": 3
+          },
+          {
+            "finger_xy": [
+              63,
+              48
+            ],
+            "shaft_xy": [
+              61,
+              46
+            ],
+            "Manhattan_distance": 4
+          },
+          {
+            "finger_xy": [
+              61,
+              49
+            ],
+            "shaft_xy": [
+              59,
+              47
+            ],
+            "Manhattan_distance": 4
+          }
+        ]
+      }
+    }
+  },
+  "core_rgba_mismatch_count": 0,
+  "historical_server_flag": "Original technical_failure preserved in ../receipt.json; new receipt recorded separately",
+  "server_flag_not_erased_or_relabelled": true,
+  "source_core_sha256": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+  "tool_sha256": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+  "new_game_rasters_painted_locally": false,
+  "Main": false,
+  "GPU": false
+}

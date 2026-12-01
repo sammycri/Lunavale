@@ -1,0 +1,200 @@
+{
+  "scope": "Separate FULL32 negative successor; old03 CPU positive suite and reader unchanged",
+  "source": {
+    "path": "res://tests/test_mining_family_v3_full_negatives.gd",
+    "sha256": "9e07493a1d4759d0e979a72620a86067d8096b8c0d17a91ce758d384bbfe980f"
+  },
+  "preserved_test03": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source04/test_mining_family_v3_v03.gd",
+    "sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2"
+  },
+  "old_test03_still_exact": {
+    "path": "res://tests/test_mining_family_v3.gd",
+    "sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2"
+  },
+  "reader_unchanged": {
+    "path": "res://scripts/review/mining_family_v3.gd",
+    "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  },
+  "root_actual_CPU17": {
+    "report": {
+      "path": "res://test-results/mining_v3_pilots_CPU01/report01.json",
+      "sha256": "50d783ea53ec1273eaabc05a2795a8c32141bd7af1891aecd0e54f9583b82752"
+    },
+    "checks": 4386,
+    "failures": 0,
+    "executed_by_root": true
+  },
+  "baseline_requirement": "Real pinned32-pair profile must successfully load with real complete review gate BEFORE writing any TEST_ONLY mutation JSON. No fabricated missing tiers/full profile.",
+  "expected_negative_cases": [
+    [
+      "missing_equipment_view",
+      "missing_direction_tier_key"
+    ],
+    [
+      "missing_tier_map",
+      "missing_equipment_tier"
+    ],
+    [
+      "missing_material_record",
+      "material_record_required"
+    ],
+    [
+      "missing_source_key",
+      "material_layout_mismatch"
+    ],
+    [
+      "missing_native_key",
+      "native_key_body_mismatch"
+    ],
+    [
+      "missing_complete_pair",
+      "incomplete_family"
+    ],
+    [
+      "wrong_record_tier",
+      "material_pair_identity_mismatch"
+    ],
+    [
+      "wrong_material_fixture",
+      "material_body_binding_mismatch"
+    ],
+    [
+      "wrong_body_dataset",
+      "material_body_binding_mismatch"
+    ],
+    [
+      "wrong_source_index_hash",
+      "source_index_mismatch"
+    ],
+    [
+      "wrong_equipment_source",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "wrong_actual_PNG_byte_hash",
+      "source_hash_mismatch:<real copper PNG path>"
+    ],
+    [
+      "wrong_rect",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "wrong_grip_primary",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "wrong_grip_secondary",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "wrong_working_edge",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "wrong_segments",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "material_dataset_in_compositor",
+      "literal_equipment_geometry_mismatch:right/copper"
+    ],
+    [
+      "equipment_id_collision",
+      "invalid_or_colliding_equipment_id"
+    ],
+    [
+      "wrong_direction_contact_clock",
+      "literal_body_clock_mismatch:right"
+    ],
+    [
+      "wrong_key_phase",
+      "literal_body_clock_mismatch:right"
+    ],
+    [
+      "starter_masquerading_upgrade",
+      "starter_alias_for_upgrade"
+    ],
+    [
+      "duplicate_tier_pixels",
+      "duplicate_tier_pixels"
+    ],
+    [
+      "wrong_bytes_gate_pin",
+      "material_evidence_pin_mismatch"
+    ],
+    [
+      "wrong_native_contract_pin",
+      "material_evidence_pin_mismatch"
+    ],
+    [
+      "disabled_bytes_gate",
+      "material_bytes_gate_required"
+    ],
+    [
+      "source_absent_allowlist",
+      "material_not_exactly_allowed"
+    ],
+    [
+      "native_wrong_direction",
+      "native_contract_body_mismatch"
+    ],
+    [
+      "native_wrong_body_frame",
+      "native_key_body_mismatch"
+    ],
+    [
+      "native_wrong_primary",
+      "native_key_geometry_mismatch:grip_primary"
+    ],
+    [
+      "crop_sized_canvas",
+      "material_crop_outside_declared_canvas"
+    ],
+    [
+      "wrong_full_texture_canvas",
+      "material_full_canvas_texture_mismatch"
+    ],
+    [
+      "disabled_full_review_gate",
+      "full_family_review_gate_mismatch"
+    ],
+    [
+      "TEST_ONLY_envelope_not_publishable",
+      "complete_family_publication_gate_required"
+    ]
+  ],
+  "expected_negative_case_count": 34,
+  "nonvacuous_oracle": "Every mutation expects the exact material/map/geometry/clock/source guard; tests re-pin mutated authority and create a test-only review gate matching it so stale gate hashes do not mask the intended error. Physical PNG/hash and fulltexturecanvas checks deliberately proceed through that valid test envelope.",
+  "synthetic_metadata_limits": {
+    "directory": "fresh bounded res://test-results output only",
+    "purpose": "negative test data only, not artistic/production approval",
+    "flags": "approved_complete_family=false, publication_ready=false, TEST_ONLY=true",
+    "explicit_nonpublication_case": true,
+    "real_files_never_overwritten": true,
+    "game_PNGs_never_modified": true
+  },
+  "not_executed_by_author": [
+    "Godotparse",
+    "full32positive",
+    "full32negative",
+    "GUI",
+    "services"
+  ],
+  "full32_art_and_gate_pending": true,
+  "publication": false,
+  "refs": [
+    {
+      "path": "res://tools/build_mining_family_v3.py",
+      "sha256": "64d070da6afb522fd6c0cb0c56adb9e48bbea4ea9c9cbf719a3213fff1e53e47"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/pilot_materials03.json",
+      "sha256": "87093a01e0055250b37b01019db42e91e729a8fe20b451e3e7a4ec39caa6c84b"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/pilots_partial01/profile_pending01.json",
+      "sha256": "bcf2031f2698fefeae1d8b8b0e6acdd0cf2d429e713478dc14dd756ec3d1b1bf"
+    }
+  ]
+}

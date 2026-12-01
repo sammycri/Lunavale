@@ -1,0 +1,13 @@
+# E/source4 — parecer independente do controlador01
+
+21/10/2026. **Favorável para esta soltura E/source4 em fixture opt-in.** O ensaio transforma a proposta de autoria em uma parada real e finita, sem novo deslizamento observado. Não publica a parada parcial nem transfere o aceite a outras fases/vistas. O erro do terceiro loop da antiga bancada continua preservado e excluído; esta tomada usa soltura de input, não aquele relógio de galeria.
+
+Examinei as sequências1× em30/60/144, as emendas ocupadas e os PNGs completos/pontuais de pausa/interrupção, além de ler o harness e os registros. A descida1→4 ainda é a mudança mais rápida, mas no movimento relativo da câmera ela se lê como uma única plantada seguida de fechamento, sem uma passada adicional ou sola escorregando. O recolhimento da perna traseira e o assentamento6→7→idle mantêm joelho/bota e volume de cabeça/jaqueta. Não vejo bloqueador artístico novo que exija retocar os pixels desta seleção. Todas as sete poses aparecem no filme30fps nas três taxas; o frame0 exato também tem PNG pontual no instante da entrada.
+
+Minha leitura independente de `stop_east_pose4_controller01/result.json` e snapshots confirma339checks headless/610GPU,271quadros,42PNGs pontuais,96eventos e688updates.32fontes coincidem antes/depois/snapshot e no disco no momento da revisão; `independent_controller_review/audit.json` registra as comparações sem reexecutar Godot ou o auditor do autor.
+
+Os15pares outgoing→entry são pixel a pixel iguais após compensar somente a translação da câmera registrada, com612pixels da paleta opaca do corpo em cada crop. A ocupação exclui a falsa comparação de fundo vazio. Posição mundial, caminho/recorte/pivô/registro0,1 da entrada permanecem iguais; a câmera muda separadamente. Nenhum ajuste de bbox ou de transform dos intermediários produziu as emendas. O frame4 de corrida foi alcançado após outro frame real por Shift+D; não se atribuiu fase para iniciar na origem desejada.
+
+Pausa mantém clock/fase/posição e a retomada conclui o trecho restante. Movimento e dash interrompem no primeiro update; a chamada de mapa limpa o estado. O mapa é API de ciclo de vida, não prova navegação, e existe apenas um spawn declarado de calibração por taxa. O piso quadriculado é referência de espaço, não arte de mapa; não houve obstáculo novo ou teste de colisão adicional nesta tomada. O código de mineração não foi exercitado, e os32arquivos não são baseline de todo o repositório.
+
+Filme histórico: SHA `880f2e06ecada2de0a2082613d60547a67dd0257c86417da2db9551f05570627`. Nenhum Main, catálogo, runner, fonte ou registro autoral foi alterado nesta revisão. O usuário mantém sua configuração local intacta.

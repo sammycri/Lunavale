@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Adapter/InputSequence.cs" Link="InputSequence.cs" />
+    <Compile Include="../Adapter/LocalCommandPipe.cs" Link="LocalCommandPipe.cs" />
+  </ItemGroup>
+</Project>

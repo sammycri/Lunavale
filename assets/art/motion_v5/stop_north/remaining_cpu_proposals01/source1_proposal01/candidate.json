@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_north_source1_remaining_CPU_proposal01",
+  "direction": "up",
+  "source_frame": 1,
+  "duration_seconds": 0.2,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.175,
+      0.35,
+      0.625
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        1
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R1",
+      "W1",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      35,
+      35,
+      55,
+      75
+    ],
+    "source_keys": [
+      {
+        "state": "run",
+        "index": 1
+      },
+      {
+        "state": "walk",
+        "index": 1
+      },
+      {
+        "state": "walk",
+        "index": 0
+      },
+      {
+        "state": "idle",
+        "index": 0
+      }
+    ],
+    "reason": "Raised counter-arm and same right-side support. W1 then W0 lowers the left free boot54 ->55 ->56 before idle59. This short W1 ->W0 reversal is deliberate settling, not the normal walk order.",
+    "rejected_adjacent": "R2 lifts the current right support from59 to57 and leads toward an opposite step; not chosen just for adjacency.",
+    "scope": "CPU native literal-source proposal only; no controller, cadence or publication approval",
+    "new_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false,
+    "missing_pose_conditional": "If final3px free-boot landing or head/shoulder settling snaps at native playback, request one source-specific settle pose; do not offset existing sprites."
+  }
+}

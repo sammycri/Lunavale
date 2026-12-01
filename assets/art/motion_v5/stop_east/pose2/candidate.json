@@ -1,0 +1,155 @@
+{
+  "dataset_id": "hero_stop_east_phase2_selection01",
+  "review_status": "pending_native_temporal_review",
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/right/02.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/01.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/02.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/07.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.16,
+      0.36,
+      0.64,
+      0.88
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        2
+      ]
+    }
+  },
+  "scope": "Stationary E/run.source2 art candidate only. First/last reuse exact original full-frame transforms; no controller acceptance, other release phases, direction expansion or production publication.",
+  "selection": {
+    "service_frames_kept": [
+      1,
+      2,
+      7
+    ],
+    "service_frames_omitted": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8
+    ],
+    "reason": "Raw3-6 re-open a stride after the initial settle; all originals remain intact. Generated0/8 retained for reference audit, while candidate entry/exit use the original catalog dictionaries."
+  },
+  "registration": "Entry original0,1; all three generated intermediates share one verified empty8px border crop, fixed pivot32,60 and registration0,0; exit original0,0. No image pixels, scale, framewise crop or registration altered."
+}

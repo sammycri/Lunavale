@@ -1,0 +1,67 @@
+{
+  "revision": "north_guide02_descending_hypothesis_family042",
+  "duration_seconds": 0.42,
+  "active_from_phase": 0.2,
+  "active_to_phase": 0.5,
+  "interpolation": "piecewise linear position and angle; no target inputs",
+  "coordinates": "Logical world pixels relative to fixed feet. Tip is actual working_edge. North ground projection is tip+(0,12). Preparation/return are inert.",
+  "keys": [
+    {
+      "phase": 0.0,
+      "tip": [
+        2.0,
+        -26.0
+      ],
+      "rotation_degrees": -15.0,
+      "name": "carry_inert"
+    },
+    {
+      "phase": 0.08,
+      "tip": [
+        10.0,
+        -35.0
+      ],
+      "rotation_degrees": 20.0,
+      "name": "lift_inert"
+    },
+    {
+      "phase": 0.16,
+      "tip": [
+        9.0,
+        -40.5
+      ],
+      "rotation_degrees": 40.0,
+      "name": "overhead_inert"
+    },
+    {
+      "phase": 0.2,
+      "tip": [
+        0.0,
+        -37.0
+      ],
+      "rotation_degrees": 8.0,
+      "name": "active_far_r25"
+    },
+    {
+      "phase": 0.35,
+      "tip": [
+        0.0,
+        -28.5
+      ],
+      "rotation_degrees": -10.0,
+      "name": "active_middle_r16_5"
+    },
+    {
+      "phase": 0.5,
+      "tip": [
+        0.0,
+        -20.0
+      ],
+      "rotation_degrees": -25.0,
+      "name": "active_near_r8_stress_only"
+    }
+  ],
+  "selection_provenance": "Angles, order and timing authored once for north gesture before reading or placing any target. No target/face/solver influences this path.",
+  "scope": "Rigid guide and 2D rig hypothesis only; r8, timing, anatomy, occlusion and production range are not approved. Uses shared MiningStroke only in its separate rendering harness, no controller/contact/World.",
+  "return_contract": "MiningStroke.visual_time reverses the reached prefix including preparation to key0; no extra return waypoint."
+}

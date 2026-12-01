@@ -1,0 +1,7 @@
+# Captura Main v2 corrigida — favorável ao ensaio de foco
+
+23/10/2026. Releitura estática da fonteSHA`d3a91d86d37d9beeaf4bca150711941c6fc4ac435996f9f8d8a00bcef1f7f608`, sem engine/janela ou alteração. O [parecer01](Main_capture_focus_v2_source01.md) continua histórico para30fb8897.
+
+Os dois retornos concretos foram corrigidos: `_case` verifica `closing` após cada idle e após `_frame`, portanto não consulta Main já liberado no final do segundo ciclo; `_start` verifica após cada caso e antes de chegar a `driver.failures`. Também há guard após negativos/arena/setup. O abort por foco acontece somente no retorno seguro de `_frame` ou após todos os negativos; nesses pontos não há `tap_key/settle` do driver pendente. O sinal sticky não tenta retomar a coorte e `_frame` não escreve o quadro contaminado. Desarme/desconexão, liberação do driver e teardown herdado conservam a ordem do save isolado.
+
+**Favorável ao primeiro ensaio real dessa versão**, incluindo execução positiva e abort por foco com parcial preservado/exit1/sem erros de instância. Isto é leitura de fonte e fechamento dos defeitos identificados, não resultado de runtime ou aceite artístico. Fechamento manual durante awaits internos do Driver antigo continua limitação herdada reconhecida pela coordenação; não foi corrigido/testado nem reivindicado aqui. Nenhuma mudança nos arquivos congelados originais, produção, fontePNG ou gates de arte.

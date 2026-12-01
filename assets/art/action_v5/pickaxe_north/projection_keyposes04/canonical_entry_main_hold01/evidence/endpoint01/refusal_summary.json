@@ -1,0 +1,137 @@
+{
+  "status": "retained_before_Main_or_GPU",
+  "checkpoint": "321d3ceebf2071bd9030fb110bd94d0e074449b3",
+  "cases": 438,
+  "accepted": 428,
+  "refusals": 10,
+  "reason": "bridge_transform_mismatch: actual one-pixel Y shift of rendered equipment origin at specific round thresholds",
+  "source_hashes_stable": true,
+  "rows": [
+    {
+      "case_index": 95,
+      "origin_display_string": "(0.467564, 0.229841)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(0.0, -28.0)",
+      "canonical_tool_origin": "(0.0, -27.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 100,
+      "origin_display_string": "(0.468531, 0.229841)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(0.0, -28.0)",
+      "canonical_tool_origin": "(0.0, -27.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 105,
+      "origin_display_string": "(0.468541, 0.229841)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(1.0, -28.0)",
+      "canonical_tool_origin": "(1.0, -27.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 110,
+      "origin_display_string": "(0.468551, 0.229841)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(1.0, -28.0)",
+      "canonical_tool_origin": "(1.0, -27.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 115,
+      "origin_display_string": "(0.469517, 0.229841)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(1.0, -28.0)",
+      "canonical_tool_origin": "(1.0, -27.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 331,
+      "origin_display_string": "(-51.53244, -17.77016)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(-52.0, -46.0)",
+      "canonical_tool_origin": "(-52.0, -45.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 336,
+      "origin_display_string": "(-51.53147, -17.77016)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(-52.0, -46.0)",
+      "canonical_tool_origin": "(-52.0, -45.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 341,
+      "origin_display_string": "(-51.53146, -17.77016)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(-52.0, -46.0)",
+      "canonical_tool_origin": "(-52.0, -45.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 346,
+      "origin_display_string": "(-51.53145, -17.77016)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(-51.0, -46.0)",
+      "canonical_tool_origin": "(-51.0, -45.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    },
+    {
+      "case_index": 351,
+      "origin_display_string": "(-51.53048, -17.77016)",
+      "origin_kind": "body_or_tool_round_threshold",
+      "reason_code": "bridge_transform_mismatch",
+      "authored_tool_origin": "(-51.0, -46.0)",
+      "canonical_tool_origin": "(-51.0, -45.0)",
+      "authored_rotation_double": 0.08726646259971647,
+      "canonical_rotation_double": 0.08726646259971649,
+      "body_commands_equal": true,
+      "source_mode": ""
+    }
+  ],
+  "precision_limit": "Godot JSON stringifies Vector2 diagnostics to display strings; these origin strings are abbreviated. Reproduce exact inputs using case_index and the frozen endpoint_probe.gd algorithm. Rounded equipment origins are integral and unambiguous. No exact-origin double precision is claimed by this transcription.",
+  "next_stages_run": {
+    "Main_headless": false,
+    "GPU": false
+  },
+  "policy": "No guard relaxed and no Core/Renderer/MiningPose/fixture/art modified after refusal."
+}

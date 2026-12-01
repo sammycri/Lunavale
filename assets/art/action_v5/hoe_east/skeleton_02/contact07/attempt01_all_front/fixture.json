@@ -1,0 +1,138 @@
+{
+  "scope": "Single contact07 authoring fixture only. Original15frame body is not published. Local far fist/sleeve retouch and exact hand overlay extraction need independent anatomy review before sequence edits.",
+  "schema_version": 1,
+  "actors": {
+    "hero": {
+      "families": {
+        "hoe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "hoe_east_contact07_authoring",
+              "review_status": "authoring_contact_only",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                60
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/hoe_east/skeleton_02/contact07/candidate_body.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/hoe_east/skeleton_02/contact07/candidate_hands.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      41.96613464564211,
+                      29.03027254401856
+                    ],
+                    "secondary_hand": [
+                      51.79595917711001,
+                      35.913189780231114
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      41.96613464564211,
+                      29.03027254401856
+                    ],
+                    "rotation": 2.181661564992912,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "hoe": {
+      "starter": {
+        "east": {
+          "grip_primary": [
+            14,
+            42
+          ],
+          "grip_secondary": [
+            14,
+            30
+          ],
+          "working_edge": [
+            28,
+            8
+          ],
+          "working_polygon": [
+            [
+              23,
+              8
+            ],
+            [
+              27,
+              8
+            ],
+            [
+              28,
+              8
+            ],
+            [
+              27,
+              9
+            ],
+            [
+              25,
+              10
+            ],
+            [
+              23,
+              10
+            ]
+          ],
+          "id": "hoe_starter",
+          "dataset_id": "hoe_east_contact07_authoring",
+          "path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            64
+          ],
+          "scale_height": 56
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1032 @@
+[
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        0,
+        0,
+        319,
+        191
+      ]
+    },
+    "reason": "Select the whole native atlas before extracting only observed hands/cuffs."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        98,
+        32,
+        102,
+        36
+      ]
+    },
+    "reason": "Frame01: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        99,
+        31,
+        99,
+        31
+      ]
+    },
+    "reason": "Frame01: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        100,
+        31,
+        100,
+        31
+      ]
+    },
+    "reason": "Frame01: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        103,
+        21,
+        109,
+        27
+      ]
+    },
+    "reason": "Frame01: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        161,
+        27,
+        165,
+        31
+      ]
+    },
+    "reason": "Frame02: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        166,
+        27,
+        166,
+        27
+      ]
+    },
+    "reason": "Frame02: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        166,
+        28,
+        166,
+        28
+      ]
+    },
+    "reason": "Frame02: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        162,
+        14,
+        168,
+        20
+      ]
+    },
+    "reason": "Frame02: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        223,
+        22,
+        227,
+        26
+      ]
+    },
+    "reason": "Frame03: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        228,
+        24,
+        228,
+        24
+      ]
+    },
+    "reason": "Frame03: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        228,
+        25,
+        228,
+        25
+      ]
+    },
+    "reason": "Frame03: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        220,
+        9,
+        226,
+        15
+      ]
+    },
+    "reason": "Frame03: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        289,
+        24,
+        293,
+        28
+      ]
+    },
+    "reason": "Frame04: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        294,
+        25,
+        294,
+        25
+      ]
+    },
+    "reason": "Frame04: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        294,
+        26,
+        294,
+        26
+      ]
+    },
+    "reason": "Frame04: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        293,
+        12,
+        299,
+        18
+      ]
+    },
+    "reason": "Frame04: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        34,
+        89,
+        38,
+        93
+      ]
+    },
+    "reason": "Frame05: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        35,
+        88,
+        35,
+        88
+      ]
+    },
+    "reason": "Frame05: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        36,
+        88,
+        36,
+        88
+      ]
+    },
+    "reason": "Frame05: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        44,
+        84,
+        50,
+        90
+      ]
+    },
+    "reason": "Frame05: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        101,
+        90,
+        105,
+        94
+      ]
+    },
+    "reason": "Frame06: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        101,
+        95,
+        101,
+        95
+      ]
+    },
+    "reason": "Frame06: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        102,
+        95,
+        102,
+        95
+      ]
+    },
+    "reason": "Frame06: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        112,
+        91,
+        118,
+        97
+      ]
+    },
+    "reason": "Frame06: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        168,
+        92,
+        173,
+        96
+      ]
+    },
+    "reason": "Frame07: Preserve independently reviewed far fist/cuff."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          177,
+          96
+        ],
+        [
+          182,
+          97
+        ],
+        [
+          184,
+          100
+        ],
+        [
+          182,
+          104
+        ],
+        [
+          178,
+          103
+        ],
+        [
+          175,
+          100
+        ],
+        [
+          175,
+          98
+        ]
+      ]
+    },
+    "reason": "Frame07: Preserve independently reviewed near fingers/cuff."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        229,
+        91,
+        233,
+        95
+      ]
+    },
+    "reason": "Frame08: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        229,
+        96,
+        229,
+        96
+      ]
+    },
+    "reason": "Frame08: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        230,
+        96,
+        230,
+        96
+      ]
+    },
+    "reason": "Frame08: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        238,
+        97,
+        244,
+        103
+      ]
+    },
+    "reason": "Frame08: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        290,
+        91,
+        294,
+        95
+      ]
+    },
+    "reason": "Frame09: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        290,
+        96,
+        290,
+        96
+      ]
+    },
+    "reason": "Frame09: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        291,
+        96,
+        291,
+        96
+      ]
+    },
+    "reason": "Frame09: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        299,
+        97,
+        305,
+        103
+      ]
+    },
+    "reason": "Frame09: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        33,
+        156,
+        37,
+        160
+      ]
+    },
+    "reason": "Frame10: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        33,
+        161,
+        33,
+        161
+      ]
+    },
+    "reason": "Frame10: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        34,
+        161,
+        34,
+        161
+      ]
+    },
+    "reason": "Frame10: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        43,
+        159,
+        49,
+        165
+      ]
+    },
+    "reason": "Frame10: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        95,
+        156,
+        99,
+        160
+      ]
+    },
+    "reason": "Frame11: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        95,
+        161,
+        95,
+        161
+      ]
+    },
+    "reason": "Frame11: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        96,
+        161,
+        96,
+        161
+      ]
+    },
+    "reason": "Frame11: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        106,
+        157,
+        112,
+        163
+      ]
+    },
+    "reason": "Frame11: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        158,
+        160,
+        162,
+        164
+      ]
+    },
+    "reason": "Frame12: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        158,
+        165,
+        158,
+        165
+      ]
+    },
+    "reason": "Frame12: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        159,
+        165,
+        159,
+        165
+      ]
+    },
+    "reason": "Frame12: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        168,
+        161,
+        174,
+        167
+      ]
+    },
+    "reason": "Frame12: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        220,
+        165,
+        224,
+        169
+      ]
+    },
+    "reason": "Frame13: Keep the locally authored far fist."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        223,
+        164,
+        223,
+        164
+      ]
+    },
+    "reason": "Frame13: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        224,
+        164,
+        224,
+        164
+      ]
+    },
+    "reason": "Frame13: Keep the linked sleeve/cuff pixel."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "outside_hands",
+    "combine": "subtract",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        231,
+        164,
+        237,
+        170
+      ]
+    },
+    "reason": "Frame13: Keep observed near palm and cuff, not the whole arm/body."
+  },
+  {
+    "operation": "brush",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "mask": "outside_hands",
+    "points": [
+      [
+        31,
+        31
+      ],
+      [
+        287,
+        31
+      ],
+      [
+        287,
+        95
+      ],
+      [
+        31,
+        95
+      ],
+      [
+        31,
+        159
+      ],
+      [
+        287,
+        159
+      ]
+    ],
+    "size": 64,
+    "shape": "square",
+    "mode": "erase",
+    "reason": "Exact extraction of palms/cuffs. Native atlas pixels are copied, never moved, rescaled or reconstructed."
+  }
+]

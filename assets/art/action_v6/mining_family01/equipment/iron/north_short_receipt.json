@@ -1,0 +1,34 @@
+{
+  "view": "north_short",
+  "tier": "iron",
+  "changes": [
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#49585dff": "#687e91ff",
+        "#788c8fff": "#abbcc8ff",
+        "#b9c8bdff": "#edf1e9ff"
+      },
+      "reason": "Material iron exclusivo no metal observado; preservar três marrons do cabo curto, contorno, alfa e anchors da fonte north_short."
+    }
+  ],
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "image_id: 0d27a4c7-1bab-497d-afce-843413cc5e9f\ncanvas: 40x40, 1 frame(s)\n1. map_colors: 87 px changed — Material iron exclusivo no metal observado; preservar três marrons do cabo curto, contorno, alfa e anchors da fonte north_short.\nsheet rows: frames [1]\npalette (7): #242a2aff x52, #687e91ff x38, #abbcc8ff x30, #edf1e9ff x19, #593b29ff x14, #bd8a4eff x12, #8b5b34ff x8\ndownload https://api.pixellab.ai/mcp/pixel-tools/0d27a4c7-1bab-497d-afce-843413cc5e9f/: image.png, frames.png, animation.gif\nnext: edit 0d27a4c7-1bab-497d-afce-843413cc5e9f --changes […] · inspect 0d27a4c7-1bab-497d-afce-843413cc5e9f --region x0,y0,x1,y1 — keep mode=\"high\"\n\nreview before your next call: say what you see in the images — what worked, what is wrong (outline gaps, stray or carried pixels, colours off the palette, parts detached at joints, flicker between neighbouring frames) — then choose: inspect (uncertain), edit (observed defect), or finish. Put that reasoning in `notes`."
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "lv_net_wrapper_preflight_evidence01",
+  "wrapper_proposal_sha256": "8b76df76738bcf82c3682efac9761b26c164b609665accb2b0644a1a113e9a6b",
+  "wrapper_scope": "In-memory PowerShell path binding only; real checked repository sources and both signed active pointers",
+  "test_forwarder_not_installed": true,
+  "PowerShell_parse_errors": 0,
+  "direct_patch_git_apply_check": true,
+  "preflight": {
+    "report": "test-results/e1_rod_net_v11_preflight_probe01/wrapper_report.json",
+    "sha256": "db612285d448d387dc147369badf559b0c7f762560d90261efc900a8647d2a82",
+    "verified": true,
+    "stable": true,
+    "godot_started": false,
+    "full_worker_started": false,
+    "result": {
+      "preflight": true,
+      "inherited_suites": 84,
+      "selected_suites": 84,
+      "behavior_successors": {
+        "52": "test_motion_runstop64",
+        "58": "test_touch_input_flow",
+        "65": "test_integration",
+        "67": "test_tools_input_flow",
+        "68": "test_net_contact"
+      },
+      "freeze_only_successors": 4,
+      "fixed_report_targets": 31,
+      "Main_sha256": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+      "rod_pointer_present": true,
+      "net_pointer_present": true,
+      "engine_started": false
+    }
+  },
+  "native_changed5": {
+    "report": "test-results/e1_rod_net_active02/legacy/report01.json",
+    "sha256": "c968e4cf5b7e054bd8f5389401648601363d2ff62dca13ccc4bacfc0689d736e",
+    "suites_passed": 5,
+    "checks": 2934
+  },
+  "full84_native_claimed": false
+}

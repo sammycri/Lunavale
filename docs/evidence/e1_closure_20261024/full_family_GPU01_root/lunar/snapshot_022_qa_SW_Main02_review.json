@@ -1,0 +1,177 @@
+{
+  "schema": "qa_SW_Main02_review",
+  "date": "2026-10-23",
+  "status": "FAVORÁVEL SOMENTE MAIN02 SW/STARTER/60HZ",
+  "direction": "down_left",
+  "tier": "starter",
+  "fixture_path": "assets/art/action_v6/mining_southwest_projection01/fixture_pending01.json",
+  "fixture_sha256": "49b8b9b5db5fb4617de8e69cc29475777c23790fa4cd1fbc120ebb452afaf92a",
+  "approved_focal_Main": true,
+  "approved_focal_Main_SW_starter": true,
+  "focal_exposed_contact_favorable": true,
+  "approved_for_next_direction_and_tier_work": true,
+  "approved_tool_master": false,
+  "approved_rig": false,
+  "approved_hidden_optical_contact": false,
+  "approved_other_directions_tiers_rates_materials_sizes": false,
+  "approved_complete_family": false,
+  "approved_for_metadata_promotion": false,
+  "publication": false,
+  "engine_executed_by_QA": false,
+  "human_playback": false,
+  "actual_reading": {
+    "native_PNGs": 352,
+    "fixed_crop_boards": 4,
+    "critical2x_states": 56,
+    "full_native_originals": 2,
+    "QA_checks": 3593,
+    "QA_failures": 0,
+    "root_checks": 4082,
+    "root_failures": 0,
+    "frozen_sources_before_after_current": 58
+  },
+  "functional": {
+    "cases": 4,
+    "cycles_per_case": 2,
+    "events": 8,
+    "rate": 60,
+    "duration_ms": 475,
+    "contact_ms": 190,
+    "first_sample_tick": 12,
+    "first_sample_ms": 200,
+    "endpoint_tick": 29,
+    "ore_hp": [
+      20,
+      19,
+      18
+    ],
+    "ore_energy": [
+      100,
+      96,
+      92
+    ],
+    "empty_cost": 0,
+    "rewards": 0,
+    "tool_depth_by_key": [
+      10,
+      10,
+      10,
+      10,
+      10
+    ],
+    "ore_front_partition_keys": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "equipment_rect_heights_preserved": [
+      56,
+      56,
+      48,
+      48,
+      44
+    ],
+    "negative_valid_normal_starts": [
+      "N/starter",
+      "SW/copper"
+    ],
+    "isolated_slot": "user://playtests/mining_down_left_31496_1595741",
+    "teardown_released": true,
+    "teardown_retained": []
+  },
+  "history_limits": {
+    "Main01_retained": true,
+    "Main01_frames": 326,
+    "Main01_failures": 211,
+    "Main01_focus_failures": 199,
+    "Main01_other_failures": 12,
+    "same_three_scripts_repeated_in_Main02": true,
+    "cause_or_fix_of_Main01_additional_failures_proven": false
+  },
+  "limits": [
+    "Only the actual Main02 captured composition/contracts; no transfer from other directions or rejected Main01.",
+    "No user/human playback acceptance, global rig/master/hidden palms or contact, other materials/sizes/rates/views/tiers or complete family.",
+    "Own SW per-key rects/grips/segments/depths preserved; partition follows actual target plane, not S key assumptions.",
+    "E1, complete family and publication remain open."
+  ],
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_review.md",
+      "sha256": "3d81848edb3d763b5fca3d6dad1e32ac85bc8881476a70f91acbb8ab4e391197"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_audit.py",
+      "sha256": "d5b7594de7387081cc0ee4a867970002dd7ce8a2afa6f6a252da033928f2f13a"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Lunavale_cycle01_review.json",
+      "sha256": "885fc305a5f0b93860539852792a47da6de80140a9ba8bbfff87e2528f5354c4"
+    },
+    {
+      "path": "assets/art/action_v6/mining_southwest_projection01/fixture_pending01.json",
+      "sha256": "49b8b9b5db5fb4617de8e69cc29475777c23790fa4cd1fbc120ebb452afaf92a"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/audit01.json",
+      "sha256": "925a946324e608462ba43c1ea68bf4690fed12ee195061d5930af75f475f483f"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/console_native01.txt",
+      "sha256": "56acc40da46e576dd4cd489d92a4f6d0da790ab60cfa1f72f5bb7df81a7cdb47"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/isolated_session_receipt01.json",
+      "sha256": "d8c8614aaccb27a9055ecdb919afdd37da3567cfab61ae39bed68927b1df5e06"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/normal_catalog_contact_original.png",
+      "sha256": "f8569b5ba1f5dc6ff5c984490ae261eb4804b9cdd3ffda54d8b1583fe0b25425"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/normal_catalog_down_left_starter_60_empty_all88_native.png",
+      "sha256": "2e9c5e0b6c707d505ba68cbd3c781ae046c0cea26844415a800d3ebd004560cc"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/normal_catalog_down_left_starter_60_empty_critical2x.png",
+      "sha256": "0fda1bf6817be1e5f6f9b301788c0767ea6c773bc5f45b4c4d869857c061c705"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/normal_catalog_down_left_starter_60_ore_all88_native.png",
+      "sha256": "a08e46e9f75e8b532e320c7999071f127fe5297c7669050445aa285277c39c75"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/normal_catalog_down_left_starter_60_ore_critical2x.png",
+      "sha256": "7d37c05332079a0e94de1e6632748c4a5564b713e62356f2a3b1217bf9481d04"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/registered_review_contact_original.png",
+      "sha256": "54e4cd86e2a462ff10979d2cc87f8715175da73bfe9124ba64ad2f603ca3d213"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/registered_review_down_left_starter_60_empty_all88_native.png",
+      "sha256": "ec7f2aa55a0a16790a98a9ad9d83a294bcd965febbf9ce223a0857b125c4edb0"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/registered_review_down_left_starter_60_empty_critical2x.png",
+      "sha256": "0fda1bf6817be1e5f6f9b301788c0767ea6c773bc5f45b4c4d869857c061c705"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/registered_review_down_left_starter_60_ore_all88_native.png",
+      "sha256": "cfdcb55b6c0403766ed022ecd2a59da600f6c974dba18868c38a169653bbb2a0"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/registered_review_down_left_starter_60_ore_critical2x.png",
+      "sha256": "970748ace8bb765a475813262d704b6e0fbba8a40848d171d268bfa89019921b"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/teardown_history01.json",
+      "sha256": "6c5baacbc3a69cf625f7921ab09f07e7b39a96a40d004a767e4f67e1fc4aa77d"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_SW_Main02_reader/timeline_native01.json",
+      "sha256": "a5f5646fb2f517e8feff0bb772639e490152accab5d8b9fda49f943b3bd68463"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "scope": "Closed static hold; pre/post snapshots retain old README/ledger. These two metadata files updated only after capture.",
+  "attempts": [
+    {
+      "attempt": "import01",
+      "source_count": 102,
+      "snapshots_equal": true,
+      "accepted": false
+    },
+    {
+      "attempt": "import02",
+      "source_count": 102,
+      "snapshots_equal": true,
+      "accepted": true
+    },
+    {
+      "attempt": "headless01",
+      "source_count": 140,
+      "snapshots_equal": true,
+      "accepted": true
+    },
+    {
+      "attempt": "gpu01",
+      "source_count": 140,
+      "snapshots_equal": true,
+      "accepted": false
+    },
+    {
+      "attempt": "gpu02",
+      "source_count": 140,
+      "snapshots_equal": true,
+      "accepted": true
+    }
+  ],
+  "metadata_updated_after_capture": [
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/G1/main_hold01/ledger.json",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/G1/main_hold01/README.md"
+  ],
+  "accepted": "gpu02_static_endpoint_only",
+  "no_cycle_publication": true
+}

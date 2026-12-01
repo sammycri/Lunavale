@@ -1,0 +1,58 @@
+{
+  "schema": "lv_independent_seed_N_two_stills_review01",
+  "verdict": "FAVORABLE_TWO_N_SOURCE_STILLS_ONLY_RELEASE_CYCLE",
+  "checks": 90,
+  "failures": [],
+  "engine_executed_by_reviewer": false,
+  "normal_publication": false,
+  "fixture_sha256": "5c40ca5768b6614854010816fe89783fc6d5501e0e0617e5503b2c479b3f077e",
+  "harness_sha256": "5a240641f2fd2a45493e6ca00a96a84561381759eefc38b0771ff2b62d77fd8f",
+  "technical_sha256": "475237ff753fd713701066d20be3716f09fcb6fa4ea6a03562bdb061d2a11eb9",
+  "native": {
+    "headless01": {
+      "checks": 48,
+      "source_pins": 21,
+      "geometry_count": 12,
+      "record_sha256": "37936ac89c8866b8386b5798d135bb9d691237a64596ea682b8f872639479e43",
+      "result_sha256": "1601bea31e20ca00a494c1a64ddbc1fec0b8af0155d891bf8e11e56f66205ef8"
+    },
+    "gpu01": {
+      "checks": 52,
+      "source_pins": 21,
+      "geometry_count": 12,
+      "record_sha256": "5ce06aee053413e2be3d2979d658f50ff1bf9ea556579535a02c2290d55d66eb",
+      "result_sha256": "3ff7b6a8124551addfaea6f63da81b1c0a3beb296be8d8adeea03705974fcd4e"
+    }
+  },
+  "pins_opened": {
+    "res://test-results/e1_seed_n_stills_20261030/gpu01/native/N_two_stills_stock_idle_diagnostic_1x.png": "5c1a43e25393e43982d59e8f2c731af63716f1b03a45cbba522e022801220c4d",
+    "res://test-results/e1_seed_n_stills_20261030/gpu01/native/N_two_stills_native47_nearest4x.png": "f34a3005221cead51664be411be19c25ce995e9cc80c9447b5c9a7166a5f8d22",
+    "res://assets/art/action_v6/seed_north_pose01/rig_stills02/body_base.png": "bdd0942cb60215376b4dc1c44c6e4a94a833eab6269588841bea2306ae452788",
+    "res://assets/art/action_v6/seed_north_pose01/rig_stills02/near_arm.png": "809cb79669b3ccfd12fdddb2b8327bfb0cf8edbd2d7db1922518a5b512caea99",
+    "res://assets/art/action_v6/seed_north_pose01/rig_stills02/near_hand.png": "d18cec135728015ec7c0cbca85ebfcebe5379369a9d2e5a662979e2095661355",
+    "res://assets/art/action_v6/seed_north_pose01/rig_stills02/far_arm.png": "d057c0ca2d28b30720a814b20fdacb6a5ea0cd56617cf473c22ec9bff67f6ff5",
+    "res://assets/art/action_v6/seed_north_pose01/rig_stills02/far_hand.png": "fc0ca22b3aa0b27cfcb309a758a1ce41d272ffdb3ee194fd52c37cc1627b8588",
+    "res://assets/art/action_v6/seed_north_pose01/rig_stills02/held_grain.png": "45b2271b9756d87638b537bf8937ab6e893c4b1dc37d55d606266918c8dc6a72"
+  },
+  "optical_findings": [
+    "Opened full1280x720 original47px gallery and all six literal nearest4x cards; independent pixel check proves each enlarged card is exactly its original96x96 crop. Also opened six raw RGBA layer atlases.",
+    "Pinch hand is the visible left hand beside the actual north idle pouch, not a pouch transferred to another side. Shoulder/elbow/wrist remain joined, right idle hand stays unchanged, and no third palm or detached forearm appears.",
+    "Release uses the same left hand lifted past the left shoulder toward the far north plane. Body/head naturally cover the inner arm where required; exposed palm/edge is legible without drawing grain on the opaque hair.",
+    "North silhouette, back strap, coat and boots retain current identity and planting stance. Opaque head0..27 and isolated head alpha/visibleRGBA0..28 are literal; row29 is the articulated shoulder, not an immutable head row. Transparent RGB is not an art failure.",
+    "Native availability pairs change only grain appearance: pinch3 visible pixels, release2 visible pixels at47px. The source grain remains its original six opaque RGBA pixels in a separate layer. The exact native-card comparison does not imply actual inventory capture.",
+    "The sixth card removes body/head solely to expose the far arm/palm and static grain socket, clearly labelled diagnostic. It is not final game appearance and proves no flight or temporal cycle.",
+    "The two poses use own north source arrays layered over north idle, not a reflection of S/E characters. No rigid equipment/dummy tool is introduced."
+  ],
+  "source_integrity": [
+    "All45 current freeze pins verified; all39 nonMain entries of prior40 remain literal. Main5321->9666 is explicit default-neutral hook rebase backed by independent bridge2afb5f6e; oldsource evidence remains historical.",
+    "Six atlas arrays are literal NPZ concatenations, alpha binary and frame borders clear. Current64canvas/P32,60/REG0,2/density56 and fixed registeredQ25north are retained.",
+    "Headless48/GPU52 checks pass with12 source geometries each and21 native pins stable/current. No Main/cycle executed by this gallery; source textures are strongly owned."
+  ],
+  "authorizes": "Build own north source cycle with these two accepted poses as references and literal idle bookends.",
+  "limits": [
+    "Does not approve executable320/160 clock, grain trajectory/landing, Main or inventory-last-seed behavior.",
+    "Does not approve other directions, complete seed family, publication or E1 completion.",
+    "Future cycle must validate far-plane grain/head occlusion during the whole motion, return to normalidle, and then actual Main availability capture1-to0/stock0 and delayed own-sprout reveal.",
+    "Reviewer ran Python only and wrote new review evidence; no engine/source/Core/normal/backlog changes."
+  ]
+}

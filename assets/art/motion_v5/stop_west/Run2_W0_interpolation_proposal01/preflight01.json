@@ -1,0 +1,234 @@
+{
+  "schema": "Run2_author_preflight01",
+  "role": "AUTHOR; NOT independent QA",
+  "checks": 37,
+  "failures": [],
+  "results": [
+    {
+      "name": "catalog:assets/art/motion_v3/catalog.json",
+      "pass": true
+    },
+    {
+      "name": "catalog:assets/art/motion_v3/actions.json",
+      "pass": true
+    },
+    {
+      "name": "catalog:assets/art/motion_v4/catalog.json",
+      "pass": true
+    },
+    {
+      "name": "catalog:assets/art/motion_v5/catalog.json",
+      "pass": true
+    },
+    {
+      "name": "literal_metadata:0",
+      "pass": true
+    },
+    {
+      "name": "literal_metadata:1",
+      "pass": true
+    },
+    {
+      "name": "literal_metadata:2",
+      "pass": true
+    },
+    {
+      "name": "literal_metadata:5",
+      "pass": true
+    },
+    {
+      "name": "PNG:res://assets/art/motion_v3/hero/dash/left/02.png",
+      "pass": true
+    },
+    {
+      "name": "no_fitting:res://assets/art/motion_v3/hero/dash/left/02.png",
+      "pass": true
+    },
+    {
+      "name": "PNG:res://assets/art/motion_v3/hero/dash/left/03.png",
+      "pass": true
+    },
+    {
+      "name": "no_fitting:res://assets/art/motion_v3/hero/dash/left/03.png",
+      "pass": true
+    },
+    {
+      "name": "PNG:res://assets/art/motion_v3/hero/walk/left/00.png",
+      "pass": true
+    },
+    {
+      "name": "no_fitting:res://assets/art/motion_v3/hero/walk/left/00.png",
+      "pass": true
+    },
+    {
+      "name": "PNG:res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_01.png",
+      "pass": true
+    },
+    {
+      "name": "no_fitting:res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_01.png",
+      "pass": true
+    },
+    {
+      "name": "PNG:res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_04.png",
+      "pass": true
+    },
+    {
+      "name": "no_fitting:res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_04.png",
+      "pass": true
+    },
+    {
+      "name": "PNG:res://assets/art/motion_v3/hero/idle/left/00.png",
+      "pass": true
+    },
+    {
+      "name": "no_fitting:res://assets/art/motion_v3/hero/idle/left/00.png",
+      "pass": true
+    },
+    {
+      "name": "only_Run2_origin",
+      "pass": true
+    },
+    {
+      "name": "six_unique_sources",
+      "pass": true
+    },
+    {
+      "name": "duration",
+      "pass": true
+    },
+    {
+      "name": "starts",
+      "pass": true
+    },
+    {
+      "name": "phases",
+      "pass": true
+    },
+    {
+      "name": "no_self_acceptance",
+      "pass": true
+    },
+    {
+      "name": "ideal_zero_origin_visits_30",
+      "pass": true
+    },
+    {
+      "name": "ideal_zero_origin_visits_60",
+      "pass": true
+    },
+    {
+      "name": "ideal_zero_origin_visits_144",
+      "pass": true
+    },
+    {
+      "name": "wrapper_specific_path",
+      "pass": true
+    },
+    {
+      "name": "wrapper_requires_independent_source2_gate",
+      "pass": true
+    },
+    {
+      "name": "wrapper_six_and_235",
+      "pass": true
+    },
+    {
+      "name": "wrapper_entry2_and_interior3",
+      "pass": true
+    },
+    {
+      "name": "protected:tests/review_west_interpolation_run3.gd",
+      "pass": true
+    },
+    {
+      "name": "protected:assets/art/motion_v5/stop_west/whole_body_interpolation_candidate01/candidate.json",
+      "pass": true
+    },
+    {
+      "name": "protected:tests/review_run_stop.gd",
+      "pass": true
+    },
+    {
+      "name": "protected:tests/playtest_animation.gd",
+      "pass": true
+    }
+  ],
+  "candidate_sha256": "d5ba9efad695c0a4c977c80d4044ce4a10a7af379d10b82792bfbb929e72b8ea",
+  "wrapper_sha256": "5efc291f8bb28710eb0f8faa64a18896e12f93f1a0db5cd7aa9a5fc6847c44cf",
+  "ideal_grids_only": {
+    "30": [
+      0,
+      1,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5
+    ],
+    "60": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5
+    ],
+    "144": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      4,
+      4,
+      4,
+      4,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  },
+  "protected_hashes": {
+    "tests/review_west_interpolation_run3.gd": "6089a3a729159c02a5bcb0b9d696c4c18e33be025326cf94ab3b7b0b762a11f6",
+    "assets/art/motion_v5/stop_west/whole_body_interpolation_candidate01/candidate.json": "243e5a5ef33a0a96cbf08ced82038455424973a2412c2064af8c5f2ca2d2ee13",
+    "tests/review_run_stop.gd": "e1e1921fb8b4f6ceb01f3d3627135aaffb8551f9a0db3c6f5eada5e9532f09db",
+    "tests/playtest_animation.gd": "17b95810c49b668aeff004db229e1a687250668af11085fe78b16c96915d3f77"
+  },
+  "engine_executed": false,
+  "service_calls": 0,
+  "PNG_writes": 0,
+  "coverage_added": 0,
+  "publication": false
+}

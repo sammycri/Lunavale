@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_northeast_source0_literal_settle02",
+  "direction": "up_right",
+  "source_frame": 0,
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.2222222222222222,
+      0.5833333333333334
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        0
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R0",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      65,
+      75
+    ],
+    "reason": "R0 já planta a perna baixa da primeira metade. W0 recolhe o contrabraço e a perna livre sem atravessar a passada oposta; idle conclui a dupla plantada.",
+    "open_visual_gate": "Conferir se R0→W0 recolhe o braço sem corte ou troca de apoio e se W0→idle assenta o tronco sem salto. Não herda NE3.",
+    "scope": "Candidate for own source review; no engine or temporal acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

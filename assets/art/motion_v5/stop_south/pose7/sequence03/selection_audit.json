@@ -1,0 +1,217 @@
+{
+  "status": "Proposed CPU selection, not temporal/controller PASS",
+  "new_pixels": 0,
+  "new_jobs": 0,
+  "included_cost": 0,
+  "usd": 0,
+  "entry_dictionary_literal": true,
+  "idle_dictionary_literal": true,
+  "intermediates_literal_derivative_frames": true,
+  "all_sources_snapshot_equal": true,
+  "intervals": [
+    {
+      "frame": 0,
+      "label": "published S/run7",
+      "start_seconds": 0.0,
+      "end_seconds": 0.0352,
+      "hold_seconds": 0.0352
+    },
+    {
+      "frame": 1,
+      "label": "cloth raw2",
+      "start_seconds": 0.0352,
+      "end_seconds": 0.1056,
+      "hold_seconds": 0.07039999999999999
+    },
+    {
+      "frame": 2,
+      "label": "cloth raw3",
+      "start_seconds": 0.1056,
+      "end_seconds": 0.17600000000000002,
+      "hold_seconds": 0.07040000000000002
+    },
+    {
+      "frame": 3,
+      "label": "original idle S",
+      "start_seconds": 0.17600000000000002,
+      "end_seconds": 0.22,
+      "hold_seconds": 0.04399999999999999
+    }
+  ],
+  "metrics": [
+    {
+      "index": 0,
+      "label": "published S/run7",
+      "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/run7.png",
+      "sha256": "d9bb623ec94e34c53bd0d2cd291ef892f53f6f476ba197553715eeae9c3a60d4",
+      "registration": [
+        0,
+        4.0
+      ],
+      "native_alpha_lower_y_left_right_after_registration": [
+        58,
+        54
+      ],
+      "diagnostic": "Image alpha only, not a collision/sole-contact measurement."
+    },
+    {
+      "index": 1,
+      "label": "cloth raw2",
+      "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png",
+      "sha256": "6c2afeccc5c8f84e6594477cdf8e5abc6ec9a424f123f2f3814da9b73681f967",
+      "registration": [
+        0.0,
+        0.0
+      ],
+      "native_alpha_lower_y_left_right_after_registration": [
+        54,
+        59
+      ],
+      "diagnostic": "Image alpha only, not a collision/sole-contact measurement."
+    },
+    {
+      "index": 2,
+      "label": "cloth raw3",
+      "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png",
+      "sha256": "49fdeedda819045bcb3c6aa77f67d0a26340cd03559681963f0acd9af793f6e1",
+      "registration": [
+        0.0,
+        0.0
+      ],
+      "native_alpha_lower_y_left_right_after_registration": [
+        56,
+        59
+      ],
+      "diagnostic": "Image alpha only, not a collision/sole-contact measurement."
+    },
+    {
+      "index": 3,
+      "label": "original idle S",
+      "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+      "sha256": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+      "registration": [
+        0,
+        0.0
+      ],
+      "native_alpha_lower_y_left_right_after_registration": [
+        59,
+        58
+      ],
+      "diagnostic": "Image alpha only, not a collision/sole-contact measurement."
+    }
+  ],
+  "cpu30_samples": [
+    {
+      "time": 0.0,
+      "frame": 0
+    },
+    {
+      "time": 0.03333333333333333,
+      "frame": 0
+    },
+    {
+      "time": 0.06666666666666667,
+      "frame": 1
+    },
+    {
+      "time": 0.1,
+      "frame": 1
+    },
+    {
+      "time": 0.13333333333333333,
+      "frame": 2
+    },
+    {
+      "time": 0.16666666666666666,
+      "frame": 2
+    },
+    {
+      "time": 0.2,
+      "frame": 3
+    },
+    {
+      "time": 0.23333333333333334,
+      "frame": 3
+    }
+  ],
+  "sources": [
+    {
+      "path": "assets/art/motion_v3/catalog.json",
+      "before": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+      "after": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+      "snapshot_sha256": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v3/catalog.json"
+    },
+    {
+      "path": "assets/art/motion_v3/actions.json",
+      "before": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+      "after": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+      "snapshot_sha256": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v3/actions.json"
+    },
+    {
+      "path": "assets/art/motion_v4/catalog.json",
+      "before": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+      "after": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+      "snapshot_sha256": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v4/catalog.json"
+    },
+    {
+      "path": "assets/art/motion_v5/catalog.json",
+      "before": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+      "after": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+      "snapshot_sha256": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v5/catalog.json"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_south/clothing_family01/candidate_stop_frames.json",
+      "before": "94ea32e2bb4b943a263f24cc4fccd6644548855987c48c00c1380de4b4c9354e",
+      "after": "94ea32e2bb4b943a263f24cc4fccd6644548855987c48c00c1380de4b4c9354e",
+      "snapshot_sha256": "94ea32e2bb4b943a263f24cc4fccd6644548855987c48c00c1380de4b4c9354e",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v5/stop_south/clothing_family01/candidate_stop_frames.json"
+    },
+    {
+      "path": "scripts/actor_motion_catalog.gd",
+      "before": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f",
+      "after": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f",
+      "snapshot_sha256": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f",
+      "snapshot": "source_snapshot/payload/scripts/actor_motion_catalog.gd"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_south/pose7/retake02/contract.json",
+      "before": "e02409ecb61ce70e611b3a4d98d762ebd8c2f743079f583c2b3bf3a2176eb2af",
+      "after": "e02409ecb61ce70e611b3a4d98d762ebd8c2f743079f583c2b3bf3a2176eb2af",
+      "snapshot_sha256": "e02409ecb61ce70e611b3a4d98d762ebd8c2f743079f583c2b3bf3a2176eb2af",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v5/stop_south/pose7/retake02/contract.json"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_south/clothing_family01/candidates/run7.png",
+      "before": "d9bb623ec94e34c53bd0d2cd291ef892f53f6f476ba197553715eeae9c3a60d4",
+      "after": "d9bb623ec94e34c53bd0d2cd291ef892f53f6f476ba197553715eeae9c3a60d4",
+      "snapshot_sha256": "d9bb623ec94e34c53bd0d2cd291ef892f53f6f476ba197553715eeae9c3a60d4",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v5/stop_south/clothing_family01/candidates/run7.png"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png",
+      "before": "6c2afeccc5c8f84e6594477cdf8e5abc6ec9a424f123f2f3814da9b73681f967",
+      "after": "6c2afeccc5c8f84e6594477cdf8e5abc6ec9a424f123f2f3814da9b73681f967",
+      "snapshot_sha256": "6c2afeccc5c8f84e6594477cdf8e5abc6ec9a424f123f2f3814da9b73681f967",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png",
+      "before": "49fdeedda819045bcb3c6aa77f67d0a26340cd03559681963f0acd9af793f6e1",
+      "after": "49fdeedda819045bcb3c6aa77f67d0a26340cd03559681963f0acd9af793f6e1",
+      "snapshot_sha256": "49fdeedda819045bcb3c6aa77f67d0a26340cd03559681963f0acd9af793f6e1",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png"
+    },
+    {
+      "path": "assets/art/motion_v3/hero/idle/down/00.png",
+      "before": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+      "after": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+      "snapshot_sha256": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+      "snapshot": "source_snapshot/payload/assets/art/motion_v3/hero/idle/down/00.png"
+    }
+  ],
+  "limitations": "CPU native64 exactly anchored by pivot+registration once. No Main47 rasterization, camera, world motion, real release, input, collision, source timing/art acceptance or proof of8Sreleases. Pose1 omitted, no tween or offset rescue."
+}

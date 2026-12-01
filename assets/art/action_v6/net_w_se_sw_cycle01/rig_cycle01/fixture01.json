@@ -1,0 +1,3007 @@
+{
+  "schema": "lv_net_W_SE_SW_full_source_cycles01",
+  "status": "pending_native_and_independent_source_review",
+  "scope": "Three own full9-key net source cycles only. No Main/volume/capture/normal publication.",
+  "equipment": {
+    "id": "net",
+    "upgradable": false,
+    "tier": 0,
+    "four_materials": false
+  },
+  "directions": {
+    "left": {
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "scale_height": 56,
+      "height": 47,
+      "family": "net",
+      "direction": "left",
+      "equipment_id": "net",
+      "upgradable": false,
+      "tier": 0,
+      "duration_ms": 320,
+      "contact_ms": 160,
+      "reuse_ms": 360,
+      "idle_reference": "res://assets/art/motion_v3/hero/idle/left/00.png",
+      "rows": [
+        {
+          "key": "idle_start",
+          "start_ms": 0,
+          "end_ms": 16,
+          "visual_index": 0,
+          "hand": [
+            23,
+            38
+          ],
+          "counterbalance_hand": [
+            38,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": null,
+          "counter_layer": null,
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "canonical_idle",
+              "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            75,
+            42
+          ],
+          "opening_centre": [
+            60,
+            38
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 37,
+          "tool_visible": false,
+          "tool_origin": [
+            23,
+            38
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "ready16",
+          "start_ms": 16,
+          "end_ms": 40,
+          "visual_index": 1,
+          "hand": [
+            23,
+            38
+          ],
+          "counterbalance_hand": [
+            38,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            75,
+            42
+          ],
+          "opening_centre": [
+            60,
+            38
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 37,
+          "tool_visible": true,
+          "tool_origin": [
+            23,
+            38
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "load40",
+          "start_ms": 40,
+          "end_ms": 80,
+          "visual_index": 2,
+          "hand": [
+            20,
+            35
+          ],
+          "counterbalance_hand": [
+            40,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_load.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            76,
+            40
+          ],
+          "opening_centre": [
+            32,
+            26
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 72,
+          "tool_visible": true,
+          "tool_origin": [
+            20,
+            35
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "extend80",
+          "start_ms": 80,
+          "end_ms": 160,
+          "visual_index": 3,
+          "hand": [
+            17,
+            35
+          ],
+          "counterbalance_hand": [
+            41,
+            43
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_load.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            76,
+            40
+          ],
+          "opening_centre": [
+            32,
+            26
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 72,
+          "tool_visible": true,
+          "tool_origin": [
+            17,
+            35
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "sweep160",
+          "start_ms": 160,
+          "end_ms": 200,
+          "visual_index": 4,
+          "hand": [
+            16,
+            37
+          ],
+          "counterbalance_hand": [
+            41,
+            43
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_sweep.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            76,
+            38
+          ],
+          "opening_centre": [
+            22,
+            45
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 73,
+          "tool_visible": true,
+          "tool_origin": [
+            16,
+            37
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "follow200",
+          "start_ms": 200,
+          "end_ms": 240,
+          "visual_index": 5,
+          "hand": [
+            15,
+            39
+          ],
+          "counterbalance_hand": [
+            40,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_return.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            76,
+            40
+          ],
+          "opening_centre": [
+            38,
+            49
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 70,
+          "tool_visible": true,
+          "tool_origin": [
+            15,
+            39
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "recoil240",
+          "start_ms": 240,
+          "end_ms": 280,
+          "visual_index": 6,
+          "hand": [
+            22,
+            38
+          ],
+          "counterbalance_hand": [
+            39,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_return.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            76,
+            40
+          ],
+          "opening_centre": [
+            38,
+            49
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 70,
+          "tool_visible": true,
+          "tool_origin": [
+            22,
+            38
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "settle280",
+          "start_ms": 280,
+          "end_ms": 310,
+          "visual_index": 7,
+          "hand": [
+            28,
+            39
+          ],
+          "counterbalance_hand": [
+            38,
+            45
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            75,
+            42
+          ],
+          "opening_centre": [
+            60,
+            38
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 37,
+          "tool_visible": true,
+          "tool_origin": [
+            28,
+            39
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "idle_return",
+          "start_ms": 310,
+          "end_ms": 320,
+          "visual_index": 8,
+          "hand": [
+            23,
+            38
+          ],
+          "counterbalance_hand": [
+            38,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": null,
+          "counter_layer": null,
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "canonical_idle",
+              "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            75,
+            42
+          ],
+          "opening_centre": [
+            60,
+            38
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 37,
+          "tool_visible": false,
+          "tool_origin": [
+            23,
+            38
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        }
+      ]
+    },
+    "down_right": {
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "scale_height": 56,
+      "height": 47,
+      "family": "net",
+      "direction": "down_right",
+      "equipment_id": "net",
+      "upgradable": false,
+      "tier": 0,
+      "duration_ms": 320,
+      "contact_ms": 160,
+      "reuse_ms": 360,
+      "idle_reference": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+      "rows": [
+        {
+          "key": "idle_start",
+          "start_ms": 0,
+          "end_ms": 16,
+          "visual_index": 0,
+          "hand": [
+            25,
+            41
+          ],
+          "counterbalance_hand": [
+            44,
+            39
+          ],
+          "secondary_active": false,
+          "primary_layer": null,
+          "counter_layer": null,
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "canonical_idle",
+              "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            20,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 52,
+          "tool_visible": false,
+          "tool_origin": [
+            25,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "ready16",
+          "start_ms": 16,
+          "end_ms": 40,
+          "visual_index": 1,
+          "hand": [
+            25,
+            41
+          ],
+          "counterbalance_hand": [
+            44,
+            39
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            20,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 52,
+          "tool_visible": true,
+          "tool_origin": [
+            25,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "load40",
+          "start_ms": 40,
+          "end_ms": 80,
+          "visual_index": 2,
+          "hand": [
+            30,
+            41
+          ],
+          "counterbalance_hand": [
+            45,
+            39
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_load.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            55,
+            30
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 77,
+          "tool_visible": true,
+          "tool_origin": [
+            30,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": 10,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "extend80",
+          "start_ms": 80,
+          "end_ms": 160,
+          "visual_index": 3,
+          "hand": [
+            37,
+            43
+          ],
+          "counterbalance_hand": [
+            46,
+            39
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_load.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            55,
+            30
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 77,
+          "tool_visible": true,
+          "tool_origin": [
+            37,
+            43
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": 10,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "sweep160",
+          "start_ms": 160,
+          "end_ms": 200,
+          "visual_index": 4,
+          "hand": [
+            43,
+            44
+          ],
+          "counterbalance_hand": [
+            47,
+            38
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_sweep.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            47,
+            71
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 76,
+          "tool_visible": true,
+          "tool_origin": [
+            43,
+            44
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": 10,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "follow200",
+          "start_ms": 200,
+          "end_ms": 240,
+          "visual_index": 5,
+          "hand": [
+            44,
+            46
+          ],
+          "counterbalance_hand": [
+            47,
+            39
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_return.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            36,
+            61
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 70,
+          "tool_visible": true,
+          "tool_origin": [
+            44,
+            46
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": 10,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "recoil240",
+          "start_ms": 240,
+          "end_ms": 280,
+          "visual_index": 6,
+          "hand": [
+            31,
+            43
+          ],
+          "counterbalance_hand": [
+            45,
+            40
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_return.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            36,
+            61
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 70,
+          "tool_visible": true,
+          "tool_origin": [
+            31,
+            43
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": 10,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "settle280",
+          "start_ms": 280,
+          "end_ms": 310,
+          "visual_index": 7,
+          "hand": [
+            24,
+            42
+          ],
+          "counterbalance_hand": [
+            44,
+            41
+          ],
+          "secondary_active": false,
+          "primary_layer": "near_hand",
+          "counter_layer": "far_hand",
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            20,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 52,
+          "tool_visible": true,
+          "tool_origin": [
+            24,
+            42
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "idle_return",
+          "start_ms": 310,
+          "end_ms": 320,
+          "visual_index": 8,
+          "hand": [
+            25,
+            41
+          ],
+          "counterbalance_hand": [
+            44,
+            39
+          ],
+          "secondary_active": false,
+          "primary_layer": null,
+          "counter_layer": null,
+          "primary_side": "near",
+          "body_layers": [
+            {
+              "id": "canonical_idle",
+              "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            18,
+            24
+          ],
+          "opening_centre": [
+            20,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 52,
+          "tool_visible": false,
+          "tool_origin": [
+            25,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        }
+      ]
+    },
+    "down_left": {
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "scale_height": 56,
+      "height": 47,
+      "family": "net",
+      "direction": "down_left",
+      "equipment_id": "net",
+      "upgradable": false,
+      "tier": 0,
+      "duration_ms": 320,
+      "contact_ms": 160,
+      "reuse_ms": 360,
+      "idle_reference": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+      "rows": [
+        {
+          "key": "idle_start",
+          "start_ms": 0,
+          "end_ms": 16,
+          "visual_index": 0,
+          "hand": [
+            24,
+            39
+          ],
+          "counterbalance_hand": [
+            44,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": null,
+          "counter_layer": null,
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "canonical_idle",
+              "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            66,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 49,
+          "tool_visible": false,
+          "tool_origin": [
+            24,
+            39
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "ready16",
+          "start_ms": 16,
+          "end_ms": 40,
+          "visual_index": 1,
+          "hand": [
+            24,
+            39
+          ],
+          "counterbalance_hand": [
+            44,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            66,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 49,
+          "tool_visible": true,
+          "tool_origin": [
+            24,
+            39
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "load40",
+          "start_ms": 40,
+          "end_ms": 80,
+          "visual_index": 2,
+          "hand": [
+            21,
+            41
+          ],
+          "counterbalance_hand": [
+            45,
+            43
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_load.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            36,
+            31
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 75,
+          "tool_visible": true,
+          "tool_origin": [
+            21,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "extend80",
+          "start_ms": 80,
+          "end_ms": 160,
+          "visual_index": 3,
+          "hand": [
+            19,
+            43
+          ],
+          "counterbalance_hand": [
+            46,
+            42
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_load.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            36,
+            31
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 75,
+          "tool_visible": true,
+          "tool_origin": [
+            19,
+            43
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "sweep160",
+          "start_ms": 160,
+          "end_ms": 200,
+          "visual_index": 4,
+          "hand": [
+            18,
+            44
+          ],
+          "counterbalance_hand": [
+            46,
+            42
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                128,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_sweep.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            41,
+            71
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 72,
+          "tool_visible": true,
+          "tool_origin": [
+            18,
+            44
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "follow200",
+          "start_ms": 200,
+          "end_ms": 240,
+          "visual_index": 5,
+          "hand": [
+            17,
+            45
+          ],
+          "counterbalance_hand": [
+            45,
+            43
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                64,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_return.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            52,
+            59
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 70,
+          "tool_visible": true,
+          "tool_origin": [
+            17,
+            45
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "recoil240",
+          "start_ms": 240,
+          "end_ms": 280,
+          "visual_index": 6,
+          "hand": [
+            23,
+            41
+          ],
+          "counterbalance_hand": [
+            44,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                320,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_return.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            52,
+            59
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 70,
+          "tool_visible": true,
+          "tool_origin": [
+            23,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "settle280",
+          "start_ms": 280,
+          "end_ms": 310,
+          "visual_index": 7,
+          "hand": [
+            24,
+            41
+          ],
+          "counterbalance_hand": [
+            44,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": "far_hand",
+          "counter_layer": "near_hand",
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "far_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": -30
+            },
+            {
+              "id": "far_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png",
+              "rect": [
+                384,
+                0,
+                64,
+                64
+              ],
+              "depth": -20
+            },
+            {
+              "id": "body_base",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "id": "torso",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 1
+            },
+            {
+              "id": "near_arm",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png",
+              "rect": [
+                256,
+                0,
+                64,
+                64
+              ],
+              "depth": 5
+            },
+            {
+              "id": "near_hand",
+              "path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            66,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 49,
+          "tool_visible": true,
+          "tool_origin": [
+            24,
+            41
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        },
+        {
+          "key": "idle_return",
+          "start_ms": 310,
+          "end_ms": 320,
+          "visual_index": 8,
+          "hand": [
+            24,
+            39
+          ],
+          "counterbalance_hand": [
+            44,
+            44
+          ],
+          "secondary_active": false,
+          "primary_layer": null,
+          "counter_layer": null,
+          "primary_side": "far",
+          "body_layers": [
+            {
+              "id": "canonical_idle",
+              "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            }
+          ],
+          "gear_path": "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_edge.png",
+          "gear_rect": [
+            0,
+            0,
+            96,
+            112
+          ],
+          "gear_grip": [
+            70,
+            24
+          ],
+          "opening_centre": [
+            66,
+            39
+          ],
+          "opening_centre_alpha": 0,
+          "opening_clear_pixels_11x11": 49,
+          "tool_visible": false,
+          "tool_origin": [
+            24,
+            39
+          ],
+          "tool_rotation": 0.0,
+          "tool_depth": -25,
+          "working_edge_policy": "Fixed authored mouth landmark only. Alpha is never capture authority."
+        }
+      ]
+    }
+  },
+  "source_authority": {
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_arm.png": {
+      "sha256": "919e7af2a658876a105709170c97cac90fd5e8593e06c9690e3c54f27afc5004",
+      "size": [
+        384,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/far_hand.png": {
+      "sha256": "02b8a06b6cbdb78ec657df2ad82f4be1500318bf7dfacd13559a37196b2f6be4",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/body_base.png": {
+      "sha256": "4ffab050fe96d0bfd16487b9ea5aa80054afc6cb559ddf1554adfb9330bc58bf",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/torso.png": {
+      "sha256": "b51f43dd59dd10c455d93d93471d83ec3ff336f5bcdd7e67799b922dd1e94bb4",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_arm.png": {
+      "sha256": "a456cc4bbc16691780ee3f8513a28bcaad86240c459cca3cd605b88cdcc7f0d1",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/near_hand.png": {
+      "sha256": "a515dce8b52d83e39b51e99ed2c0f2c3d75f62262a659fba9922c3462e2bdc38",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_load.png": {
+      "sha256": "cff646a29456365d88ba74f354682603ee40c040b01ef5b3faf3afc312130b37",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_sweep.png": {
+      "sha256": "c4a26f44dfb2a6692c514c4d3968773069937f22b7b99c07f4ca82974d976bd8",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_return.png": {
+      "sha256": "30d5b486a78e48b6e5134669fc0e162877f880aed595ab9c5aba57abb6c3e13f",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/left/net_edge.png": {
+      "sha256": "5123a7dca8d29d4176a8ca9149abcdd3f264bdf29493652812ed98ce2bd5061e",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/left/00.png": {
+      "sha256": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_arm.png": {
+      "sha256": "27b422b84f59ea692879a21f3a908138c241a5de423a43f7b42fe444af5fa6e0",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/far_hand.png": {
+      "sha256": "8d25f4d4fc9e4acc14f45f0ccffbb71f6e53da33e40462b473ce23bba8ca6610",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/body_base.png": {
+      "sha256": "eda52d9ca46b1c62ce635291000fc371ed9fa8ecb1fd309296bf002daf017746",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/torso.png": {
+      "sha256": "02d54ecf6f2df207d7269c5f5ebde5f5a933197a5afb68a65c3c5f83298db71b",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_arm.png": {
+      "sha256": "bdabac2d4222c51c27ebced0ed63fd7586cfea73154a708feeedb65ee5a904cc",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/near_hand.png": {
+      "sha256": "42e586b680937e048f050aa1a908c01972b1363862d94ce03668ed0c6855b9d3",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_load.png": {
+      "sha256": "7cdc21601c65ce5eab7403c8d8e5521383d217f86a5e7294c73e2d90a5477a20",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_sweep.png": {
+      "sha256": "7ea6cf13795f78c2bb8cf35a187e877fb867cec16392d131e2f69c8729fa0214",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_return.png": {
+      "sha256": "eb25d9d504b976b3920dbc0455f2db9557c8fa0b035545ee094841db272d4458",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_right/net_edge.png": {
+      "sha256": "62edcb15f03c8beacc040239b5684ae1db4863aeac771862963d9a4ed09a67cf",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/down_right/00.png": {
+      "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_arm.png": {
+      "sha256": "5e19280c3dd2c9e4d524507705546e94f9bf727ec74c36696c83b123dd69c3c2",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/far_hand.png": {
+      "sha256": "51dfc6ba50e55dbceb405bb3383574be8cf746da5421b18f0e7f77484bae5848",
+      "size": [
+        448,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/body_base.png": {
+      "sha256": "3e146c2e8569187a54acafd1ee04892d46e77d3912acc879a5d40ec33d6010ca",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/torso.png": {
+      "sha256": "a4affa88d5c7d207582282c516a9fb541914efbda3ad64e316a45a7e27cb31d2",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_arm.png": {
+      "sha256": "f7a3d34750516fd9223480bc81aa8bb855fe0157386042e45f35606f4bf6ccd5",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/near_hand.png": {
+      "sha256": "89ff21e8907fcc0c129c043ff1e7d829a7dfc7ff6179e1d1535a9f25981ff80d",
+      "size": [
+        192,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_load.png": {
+      "sha256": "023bed94edc527d39226649b9bf28c2506445d49d7ef1c07484228d69c9854a1",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_sweep.png": {
+      "sha256": "9240f253fd05189c0e92ef7811a971145b7fe0a6296326561bdd3310d382750a",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_return.png": {
+      "sha256": "eb514bf0c5c9750c4d5b8561ab062ec3c23423ef42e826e3b6c10492f67aff0d",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/action_v6/net_w_se_sw_cycle01/rig_cycle01/down_left/net_edge.png": {
+      "sha256": "5d51cf34ad4913c34185d1ec1220868d2ccda9c15257121bbffe30a2c8bccd9b",
+      "size": [
+        96,
+        112
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/down_left/00.png": {
+      "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11",
+      "size": [
+        64,
+        64
+      ]
+    }
+  },
+  "source_jobs": {
+    "body": "ae0d1e35-0005-45fa-8251-7100e55dce45",
+    "tools": "2b78a96b-84b8-4915-89d3-fec949796b54",
+    "paid_AI_jobs": 0
+  },
+  "reference_audit": {
+    "path": "res://docs/evidence/e1_net_w_se_sw_cycle_20261031/reuse_audit01.json",
+    "sha256": "9ae4615b16e4be8586e2da51653eaa02d6d4d258f56adf3f11a1916dd049f66f"
+  },
+  "new_body_action_poses": 21,
+  "canonical_idle_bookends": 6,
+  "new_own_tool_projections": 12,
+  "normal_publication": false
+}

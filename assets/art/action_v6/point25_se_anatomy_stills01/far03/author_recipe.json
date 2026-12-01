@@ -1,0 +1,1745 @@
+{
+  "job": {
+    "canvas": [
+      64,
+      96
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "se-point25-far03",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "require_clear_border": true,
+    "overview_scale": 6
+  },
+  "scene": {
+    "palette": {
+      "ink": "#141e1fff",
+      "cloth": "#1c4949ff",
+      "shade": "#1b3e3eff",
+      "light": "#2e4f40ff",
+      "pants": "#624127ff",
+      "pantshade": "#4f291eff",
+      "pantlight": "#754f2aff",
+      "strap": "#62321fff",
+      "strapshade": "#2b1a13ff",
+      "straplight": "#844424ff",
+      "shirt": "#d9a876ff",
+      "shirtshade": "#af9564ff",
+      "skinshade": "#dc6c36ff",
+      "skinmid": "#ea894fff",
+      "skinlight": "#fdb77dff",
+      "skinhigh": "#f6a164ff",
+      "boot": "#3d1e17ff",
+      "bootlight": "#62321fff",
+      "bootshine": "#844424ff",
+      "sole": "#190a07ff",
+      "hairdark": "#190a07ff",
+      "hair": "#46231bff",
+      "hairmid": "#5a2e20ff",
+      "hairlight": "#6c3620ff",
+      "hairshine": "#99532fff",
+      "facehigh": "#fac891ff"
+    },
+    "layers": [
+      {
+        "id": "legs",
+        "name": "Body - own NEW supported stance pelvis knees boots"
+      },
+      {
+        "id": "torso",
+        "name": "Body - own torso hinge neck pouch and strap"
+      },
+      {
+        "id": "head",
+        "name": "Body - own head crown and face"
+      },
+      {
+        "id": "arms",
+        "name": "Body - own connected sleeves elbows and forearms"
+      },
+      {
+        "id": "hands",
+        "name": "Hands - separate real palms"
+      }
+    ],
+    "views": {
+      "se-point25-far03": {
+        "nodes": {
+          "front_thigh": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    36,
+                    46
+                  ],
+                  [
+                    38,
+                    55
+                  ]
+                ],
+                "color": "strapshade",
+                "stroke_width": 7
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    36,
+                    46
+                  ],
+                  [
+                    38,
+                    55
+                  ]
+                ],
+                "color": "pantshade",
+                "stroke_width": 5
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    35,
+                    46
+                  ],
+                  [
+                    37,
+                    54
+                  ]
+                ],
+                "color": "pantlight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "front_calf": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    38,
+                    55
+                  ],
+                  [
+                    40,
+                    61
+                  ]
+                ],
+                "color": "strapshade",
+                "stroke_width": 6
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    38,
+                    55
+                  ],
+                  [
+                    40,
+                    61
+                  ]
+                ],
+                "color": "pants",
+                "stroke_width": 4
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    37,
+                    55
+                  ],
+                  [
+                    39,
+                    60
+                  ]
+                ],
+                "color": "pantlight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "front_knee": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "ellipse",
+                "box": [
+                  35,
+                  52,
+                  41,
+                  57
+                ],
+                "color": "strapshade"
+              },
+              {
+                "op": "ellipse",
+                "box": [
+                  36,
+                  53,
+                  40,
+                  56
+                ],
+                "color": "pants"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    37,
+                    53
+                  ],
+                  [
+                    39,
+                    54
+                  ],
+                  [
+                    39,
+                    55
+                  ],
+                  [
+                    36,
+                    55
+                  ]
+                ],
+                "color": "pantlight"
+              }
+            ]
+          },
+          "front_boot": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    37,
+                    59
+                  ],
+                  [
+                    40,
+                    59
+                  ],
+                  [
+                    42,
+                    60
+                  ],
+                  [
+                    45,
+                    62
+                  ],
+                  [
+                    45,
+                    64
+                  ],
+                  [
+                    38,
+                    64
+                  ],
+                  [
+                    36,
+                    63
+                  ],
+                  [
+                    36,
+                    61
+                  ]
+                ],
+                "color": "sole"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    38,
+                    60
+                  ],
+                  [
+                    40,
+                    60
+                  ],
+                  [
+                    41,
+                    61
+                  ],
+                  [
+                    43,
+                    62
+                  ],
+                  [
+                    43,
+                    63
+                  ],
+                  [
+                    38,
+                    63
+                  ],
+                  [
+                    37,
+                    62
+                  ]
+                ],
+                "color": "bootlight"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    38,
+                    60
+                  ],
+                  [
+                    40,
+                    61
+                  ],
+                  [
+                    42,
+                    62
+                  ],
+                  [
+                    39,
+                    62
+                  ],
+                  [
+                    38,
+                    61
+                  ]
+                ],
+                "color": "bootshine"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    38,
+                    64
+                  ],
+                  [
+                    42,
+                    64
+                  ],
+                  [
+                    44,
+                    63
+                  ]
+                ],
+                "color": "boot",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "rear_thigh": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    31,
+                    46
+                  ],
+                  [
+                    27,
+                    52
+                  ]
+                ],
+                "color": "strapshade",
+                "stroke_width": 7
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    31,
+                    46
+                  ],
+                  [
+                    27,
+                    52
+                  ]
+                ],
+                "color": "pants",
+                "stroke_width": 5
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    26,
+                    51
+                  ]
+                ],
+                "color": "pantlight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "rear_calf": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    52
+                  ],
+                  [
+                    26,
+                    57
+                  ]
+                ],
+                "color": "strapshade",
+                "stroke_width": 6
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    52
+                  ],
+                  [
+                    26,
+                    57
+                  ]
+                ],
+                "color": "pantshade",
+                "stroke_width": 4
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    26,
+                    52
+                  ],
+                  [
+                    25,
+                    56
+                  ]
+                ],
+                "color": "pantlight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "rear_knee": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "ellipse",
+                "box": [
+                  24,
+                  49,
+                  30,
+                  54
+                ],
+                "color": "strapshade"
+              },
+              {
+                "op": "ellipse",
+                "box": [
+                  25,
+                  50,
+                  29,
+                  53
+                ],
+                "color": "pants"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    50
+                  ],
+                  [
+                    28,
+                    51
+                  ],
+                  [
+                    27,
+                    52
+                  ],
+                  [
+                    25,
+                    52
+                  ]
+                ],
+                "color": "pantlight"
+              }
+            ]
+          },
+          "rear_boot": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    23,
+                    55
+                  ],
+                  [
+                    26,
+                    55
+                  ],
+                  [
+                    28,
+                    56
+                  ],
+                  [
+                    30,
+                    58
+                  ],
+                  [
+                    30,
+                    60
+                  ],
+                  [
+                    23,
+                    60
+                  ],
+                  [
+                    21,
+                    59
+                  ],
+                  [
+                    22,
+                    56
+                  ]
+                ],
+                "color": "sole"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    56
+                  ],
+                  [
+                    26,
+                    56
+                  ],
+                  [
+                    27,
+                    58
+                  ],
+                  [
+                    29,
+                    59
+                  ],
+                  [
+                    24,
+                    59
+                  ],
+                  [
+                    22,
+                    58
+                  ]
+                ],
+                "color": "bootlight"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    56
+                  ],
+                  [
+                    26,
+                    57
+                  ],
+                  [
+                    27,
+                    58
+                  ],
+                  [
+                    24,
+                    58
+                  ]
+                ],
+                "color": "bootshine"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    23,
+                    60
+                  ],
+                  [
+                    27,
+                    60
+                  ],
+                  [
+                    29,
+                    59
+                  ]
+                ],
+                "color": "boot",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "pelvis": {
+            "layer": "legs",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    29,
+                    41
+                  ],
+                  [
+                    35,
+                    40
+                  ],
+                  [
+                    40,
+                    43
+                  ],
+                  [
+                    40,
+                    47
+                  ],
+                  [
+                    36,
+                    50
+                  ],
+                  [
+                    30,
+                    49
+                  ],
+                  [
+                    27,
+                    46
+                  ]
+                ],
+                "color": "strapshade"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    30,
+                    42
+                  ],
+                  [
+                    35,
+                    41
+                  ],
+                  [
+                    38,
+                    43
+                  ],
+                  [
+                    38,
+                    46
+                  ],
+                  [
+                    35,
+                    48
+                  ],
+                  [
+                    31,
+                    47
+                  ],
+                  [
+                    29,
+                    45
+                  ]
+                ],
+                "color": "pants"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    30,
+                    42
+                  ],
+                  [
+                    34,
+                    42
+                  ],
+                  [
+                    36,
+                    43
+                  ],
+                  [
+                    34,
+                    46
+                  ],
+                  [
+                    30,
+                    45
+                  ]
+                ],
+                "color": "pantlight"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    30,
+                    47
+                  ],
+                  [
+                    34,
+                    48
+                  ],
+                  [
+                    37,
+                    46
+                  ]
+                ],
+                "color": "pantshade",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "torso": {
+            "layer": "torso",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    32,
+                    34
+                  ],
+                  [
+                    39,
+                    33
+                  ],
+                  [
+                    45,
+                    35
+                  ],
+                  [
+                    50,
+                    39
+                  ],
+                  [
+                    48,
+                    43
+                  ],
+                  [
+                    42,
+                    46
+                  ],
+                  [
+                    37,
+                    48
+                  ],
+                  [
+                    31,
+                    47
+                  ],
+                  [
+                    28,
+                    43
+                  ],
+                  [
+                    29,
+                    39
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    35
+                  ],
+                  [
+                    39,
+                    34
+                  ],
+                  [
+                    44,
+                    36
+                  ],
+                  [
+                    48,
+                    39
+                  ],
+                  [
+                    46,
+                    42
+                  ],
+                  [
+                    41,
+                    44
+                  ],
+                  [
+                    36,
+                    46
+                  ],
+                  [
+                    32,
+                    45
+                  ],
+                  [
+                    30,
+                    42
+                  ],
+                  [
+                    31,
+                    38
+                  ]
+                ],
+                "color": "shade"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    36
+                  ],
+                  [
+                    37,
+                    35
+                  ],
+                  [
+                    40,
+                    37
+                  ],
+                  [
+                    37,
+                    40
+                  ],
+                  [
+                    33,
+                    43
+                  ],
+                  [
+                    30,
+                    41
+                  ]
+                ],
+                "color": "cloth"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    43,
+                    37
+                  ],
+                  [
+                    47,
+                    39
+                  ],
+                  [
+                    45,
+                    42
+                  ],
+                  [
+                    41,
+                    44
+                  ],
+                  [
+                    37,
+                    45
+                  ],
+                  [
+                    39,
+                    41
+                  ]
+                ],
+                "color": "cloth"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    33,
+                    36
+                  ],
+                  [
+                    36,
+                    36
+                  ],
+                  [
+                    38,
+                    37
+                  ]
+                ],
+                "color": "light",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    44,
+                    39
+                  ],
+                  [
+                    43,
+                    41
+                  ],
+                  [
+                    40,
+                    43
+                  ]
+                ],
+                "color": "light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    40,
+                    37
+                  ],
+                  [
+                    44,
+                    38
+                  ],
+                  [
+                    42,
+                    41
+                  ],
+                  [
+                    39,
+                    43
+                  ],
+                  [
+                    37,
+                    41
+                  ]
+                ],
+                "color": "shirtshade"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    40,
+                    38
+                  ],
+                  [
+                    42,
+                    39
+                  ],
+                  [
+                    40,
+                    41
+                  ],
+                  [
+                    38,
+                    41
+                  ]
+                ],
+                "color": "shirt"
+              }
+            ]
+          },
+          "strap": {
+            "layer": "torso",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    45,
+                    36
+                  ],
+                  [
+                    40,
+                    41
+                  ],
+                  [
+                    34,
+                    44
+                  ],
+                  [
+                    28,
+                    43
+                  ]
+                ],
+                "color": "strapshade",
+                "stroke_width": 3
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    45,
+                    37
+                  ],
+                  [
+                    40,
+                    42
+                  ],
+                  [
+                    34,
+                    45
+                  ],
+                  [
+                    28,
+                    43
+                  ]
+                ],
+                "color": "strap",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    34,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ],
+                  [
+                    28,
+                    43
+                  ]
+                ],
+                "color": "straplight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "bag": {
+            "layer": "torso",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    22,
+                    40
+                  ],
+                  [
+                    25,
+                    39
+                  ],
+                  [
+                    27,
+                    41
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    29,
+                    48
+                  ],
+                  [
+                    27,
+                    51
+                  ],
+                  [
+                    23,
+                    50
+                  ],
+                  [
+                    21,
+                    47
+                  ],
+                  [
+                    21,
+                    43
+                  ]
+                ],
+                "color": "strapshade"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    23,
+                    41
+                  ],
+                  [
+                    25,
+                    41
+                  ],
+                  [
+                    27,
+                    44
+                  ],
+                  [
+                    27,
+                    48
+                  ],
+                  [
+                    25,
+                    49
+                  ],
+                  [
+                    23,
+                    48
+                  ],
+                  [
+                    22,
+                    45
+                  ]
+                ],
+                "color": "strap"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    23,
+                    42
+                  ],
+                  [
+                    25,
+                    42
+                  ],
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    24,
+                    45
+                  ],
+                  [
+                    23,
+                    44
+                  ]
+                ],
+                "color": "straplight"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    23,
+                    47
+                  ],
+                  [
+                    25,
+                    48
+                  ],
+                  [
+                    27,
+                    47
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    49
+                  ]
+                ],
+                "color": "boot"
+              }
+            ]
+          },
+          "neck": {
+            "layer": "torso",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    41,
+                    34
+                  ],
+                  [
+                    45,
+                    34
+                  ],
+                  [
+                    47,
+                    38
+                  ],
+                  [
+                    44,
+                    41
+                  ],
+                  [
+                    40,
+                    39
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    42,
+                    35
+                  ],
+                  [
+                    44,
+                    35
+                  ],
+                  [
+                    45,
+                    38
+                  ],
+                  [
+                    43,
+                    39
+                  ],
+                  [
+                    41,
+                    38
+                  ]
+                ],
+                "color": "skinshade"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "grid",
+                "at": [
+                  27,
+                  14
+                ],
+                "legend": {
+                  "a": "#060303ff",
+                  "b": "#030506ff",
+                  "c": "#5a2e20ff",
+                  "d": "#46231bff",
+                  "e": "#4f291eff",
+                  "f": "#3d1e17ff",
+                  "g": "#6c3620ff",
+                  "h": "#99532fff",
+                  "i": "#090808ff",
+                  "j": "#331b15ff",
+                  "k": "#190a07ff",
+                  "l": "#8f4824ff",
+                  "m": "#0e0605ff",
+                  "n": "#f39050ff",
+                  "o": "#e37a40ff",
+                  "p": "#34251cff",
+                  "q": "#32150dff",
+                  "r": "#fac891ff",
+                  "s": "#fdb77dff",
+                  "t": "#dc6c36ff",
+                  "u": "#f6a164ff",
+                  "v": "#8c391bff",
+                  "w": "#f6d19dff",
+                  "x": "#171918ff",
+                  "y": "#fcf9f4ff",
+                  "z": "#da6132ff",
+                  "A": "#142527ff",
+                  "B": "#143337ff",
+                  "C": "#9a773fff",
+                  "D": "#c95125ff",
+                  "E": "#253834ff",
+                  "F": "#0c1418ff",
+                  "G": "#4b3020ff",
+                  "H": "#255650ff",
+                  "I": "#c28257ff"
+                },
+                "rows": [
+                  "..........aabba..........",
+                  ".....babaaccccdaaba......",
+                  "....bdecfdcccghccdda.....",
+                  "...baafeccffccchggddia...",
+                  "..aecccccccfcjccchhkbb...",
+                  ".adfccchcejfjccffehheb...",
+                  ".iadccclcdccfffcccchcca..",
+                  "..acccccfhcecfcccchhccm..",
+                  ".ajccccfghcccefcchhcccca.",
+                  ".afceecfcchlccmelhcdcefdb",
+                  "adfdccjcccclhcmmcccjecaa.",
+                  "abfffjjccefccmnomccjkda..",
+                  ".bfpfjqcefdccmrskdcjaja..",
+                  ".bfpfjfejfdemrrrnidata...",
+                  ".appfjfjfifqqfddumaaaa...",
+                  ".bfpfaaajaaksodcrvuaa....",
+                  ".abaaruaqasqyamrrrryb....",
+                  "....brztarrrxaorrrrxa....",
+                  "....baurrrssffsrrronb....",
+                  "......bbaosuusrrrrrbA....",
+                  ".....aaBBazuusrrzsaiBi...",
+                  "....bdkCBBaaDorrrbECAF...",
+                  "...aBagGHHFImaaaaEFBAF..."
+                ],
+                "mode": "stamp"
+              }
+            ]
+          },
+          "far_arm": {
+            "layer": "arms",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    47,
+                    39
+                  ],
+                  [
+                    52,
+                    50
+                  ]
+                ],
+                "color": "ink",
+                "stroke_width": 6
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    47,
+                    39
+                  ],
+                  [
+                    52,
+                    50
+                  ]
+                ],
+                "color": "shade",
+                "stroke_width": 4
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    46,
+                    39
+                  ],
+                  [
+                    51,
+                    49
+                  ]
+                ],
+                "color": "light",
+                "stroke_width": 1
+              },
+              {
+                "op": "ellipse",
+                "box": [
+                  50,
+                  49,
+                  54,
+                  52
+                ],
+                "color": "shirtshade"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    52,
+                    50
+                  ],
+                  [
+                    55,
+                    64
+                  ]
+                ],
+                "color": "ink",
+                "stroke_width": 5
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    52,
+                    50
+                  ],
+                  [
+                    55,
+                    64
+                  ]
+                ],
+                "color": "skinshade",
+                "stroke_width": 3
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    52,
+                    50
+                  ],
+                  [
+                    54,
+                    63
+                  ]
+                ],
+                "color": "skinlight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    51,
+                    49
+                  ],
+                  [
+                    53,
+                    49
+                  ]
+                ],
+                "color": "cloth",
+                "stroke_width": 2
+              }
+            ]
+          },
+          "near_arm": {
+            "layer": "arms",
+            "draw": [
+              {
+                "op": "path",
+                "points": [
+                  [
+                    41,
+                    39
+                  ],
+                  [
+                    48,
+                    48
+                  ]
+                ],
+                "color": "ink",
+                "stroke_width": 6
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    41,
+                    39
+                  ],
+                  [
+                    48,
+                    48
+                  ]
+                ],
+                "color": "cloth",
+                "stroke_width": 4
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    40,
+                    39
+                  ],
+                  [
+                    47,
+                    47
+                  ]
+                ],
+                "color": "light",
+                "stroke_width": 1
+              },
+              {
+                "op": "ellipse",
+                "box": [
+                  46,
+                  47,
+                  50,
+                  50
+                ],
+                "color": "shirtshade"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    48,
+                    48
+                  ],
+                  [
+                    48,
+                    60
+                  ]
+                ],
+                "color": "ink",
+                "stroke_width": 5
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    48,
+                    48
+                  ],
+                  [
+                    48,
+                    60
+                  ]
+                ],
+                "color": "skinshade",
+                "stroke_width": 3
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    48,
+                    48
+                  ],
+                  [
+                    47,
+                    59
+                  ]
+                ],
+                "color": "skinlight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    47,
+                    47
+                  ],
+                  [
+                    49,
+                    47
+                  ]
+                ],
+                "color": "cloth",
+                "stroke_width": 2
+              }
+            ]
+          },
+          "primary": {
+            "layer": "hands",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    46,
+                    59
+                  ],
+                  [
+                    48,
+                    58
+                  ],
+                  [
+                    50,
+                    59
+                  ],
+                  [
+                    50,
+                    61
+                  ],
+                  [
+                    48,
+                    62
+                  ],
+                  [
+                    46,
+                    61
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    47,
+                    59
+                  ],
+                  [
+                    49,
+                    59
+                  ],
+                  [
+                    49,
+                    61
+                  ],
+                  [
+                    48,
+                    62
+                  ],
+                  [
+                    47,
+                    61
+                  ]
+                ],
+                "color": "skinshade"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    47,
+                    59
+                  ],
+                  [
+                    48,
+                    59
+                  ],
+                  [
+                    49,
+                    60
+                  ]
+                ],
+                "color": "skinlight",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    48,
+                    60,
+                    "skinmid"
+                  ],
+                  [
+                    48,
+                    61,
+                    "skinhigh"
+                  ]
+                ]
+              }
+            ]
+          },
+          "secondary": {
+            "layer": "hands",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    53,
+                    63
+                  ],
+                  [
+                    55,
+                    62
+                  ],
+                  [
+                    57,
+                    63
+                  ],
+                  [
+                    57,
+                    65
+                  ],
+                  [
+                    55,
+                    66
+                  ],
+                  [
+                    53,
+                    65
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    54,
+                    63
+                  ],
+                  [
+                    56,
+                    63
+                  ],
+                  [
+                    56,
+                    65
+                  ],
+                  [
+                    55,
+                    66
+                  ],
+                  [
+                    54,
+                    65
+                  ]
+                ],
+                "color": "skinshade"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    54,
+                    63
+                  ],
+                  [
+                    55,
+                    63
+                  ],
+                  [
+                    56,
+                    64
+                  ]
+                ],
+                "color": "skinlight",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    55,
+                    64,
+                    "skinmid"
+                  ],
+                  [
+                    55,
+                    65,
+                    "skinhigh"
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        "poses": {
+          "still": {}
+        },
+        "frames": [
+          "still"
+        ],
+        "selections": {}
+      }
+    }
+  }
+}

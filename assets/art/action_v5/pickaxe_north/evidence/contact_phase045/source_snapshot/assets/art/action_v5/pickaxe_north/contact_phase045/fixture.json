@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "scope": "One static authoredNphase.45 only. Pivots/registration literal32,60 and0,2; canonicalM25 remains family metadata. Dynamic tip from frozenN02 is0,-22.8333, no exact first-impact or cycle approval.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "up": {
+              "revision": 1,
+              "dataset_id": "hero_pickaxe_n_phase045_single_free_body_candidate",
+              "review_status": "one_static_pose_pending_independent_review",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                2
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                32,
+                13.914893617021278
+              ],
+              "intended_static_phase": 0.45,
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_north/contact_phase045/contact_rear_arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_north/contact_phase045/contact_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      36.7019119262695,
+                      40.7889251708984
+                    ],
+                    "secondary_hand": [
+                      38.1529121398926,
+                      36.0040969848633
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "north",
+                    "visible": true,
+                    "origin": [
+                      36.7019119262695,
+                      40.7889251708984
+                    ],
+                    "rotation": -0.349065850398866,
+                    "depth": -30
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "north": {
+          "id": "pickaxe_starter",
+          "dataset_id": "hero_pickaxe_n_phase045_single_free_body_candidate",
+          "path": "res://assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png",
+          "rect": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "grip_primary": [
+            14,
+            22
+          ],
+          "grip_secondary": [
+            17,
+            18
+          ],
+          "working_edge": [
+            13,
+            11
+          ],
+          "working_polygon": [
+            [
+              13,
+              11
+            ],
+            [
+              13.75,
+              11
+            ],
+            [
+              13,
+              11.75
+            ]
+          ],
+          "scale_height": 56
+        }
+      }
+    }
+  }
+}

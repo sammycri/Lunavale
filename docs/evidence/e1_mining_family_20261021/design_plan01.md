@@ -1,0 +1,15 @@
+# Família de mineração: direção e produção dos corpos
+
+Sete vistas próprias N/S/W/NE/NW/SE/SW, cinco desenhos por vista, usando os sete idles literais de `motion_v3/hero/idle/<direção>/00.png`. O E aprovado permanece congelado. O [design_skeletons01.json](design_skeletons01.json) registra fontes/hashes, landmarks do primeiro quadro, 35 skeletons nativos/normalizados, observações de pele, cadência e pedidos individuais. `body/prepare_design.py` só escreve dados; não desenha pixels nem chama serviços.
+
+Os nomes de pasta foram confrontados com uma prancha PixelLab Workbench (`de0924ce-850e-45f1-b4ea-320db8457a43`, ordem N/S/W/NE/NW/SE/SW). Um alerta inicial de NE foi retraído após inspecionar isoladamente a quarta célula 192,0–255,63: ela mostra costas NE/orelha direita, coerente com a fonte. Nenhuma arte extra de idle é necessária ou autorizada a substituir o catálogo normal.
+
+As poses têm carga alta, avanço, contato, assentamento com alternância de apoio e recuperação de uma mão. Cabeça/tronco/quadril/joelhos atuam; não são braços sobre idle congelado nem flips do corpo E. S e diagonais frontais descarregam abaixo da face; N e diagonais de costas permitem oclusões reais de mãos pelo cabelo/tronco, a serem julgadas no retorno do serviço. Landmarks ocultos são projeções, não certificados de anatomia. As duas pegas não precisam ter distância universal de 8 px: as quatro projeções de ferramenta oferecem distâncias próprias e serão escolhidas depois das palmas reais.
+
+Cadências: N/W/NE/NW usam 100/40/40/220/75 ms e contato em 140 ms. S usa 150/40/40/170/75 ms e contato em 190 ms. SE/SW usam a cadência S por decisão autoral de Lunavale; NE/NW usam a cadência N/E/W. A referência de Stardew mede somente quatro cardinais; não se atribui a ela uma medição diagonal.
+
+Primeira rodada: sete jobs independentes de cinco quadros, 3 incluídas reservadas por job (21). Novo ledger exclusivo dos corpos em `assets/art/action_v6/mining_family01/body/ledger.json`: teto 42 incluídas/US$0; saldo inicial confirmado 835 restantes/1165 usadas/créditos US$0. A metade restante fica para retakes identificadas pela inspeção/QA. Recibos, IDs, saldo anterior/posterior e originais são preservados por vista. Nenhum fallback pago ou retry cego; o ledger E encerrado não é consumido.
+
+Pedidos usam `empty-handed overhead exercise` e descrição afirmativa de aparência/mãos vazias. Não mencionam mineração/equipamentos, para reduzir a associação que embutiu picaretas no primeiro piloto E. A fonte e o primeiro skeleton pertencem à mesma vista. Os corpos retornados passam por QA de identidade, orientação, atuação, mãos vazias/pegas reais e recuperação antes de qualquer máscara. A montagem posterior produzirá `body/<direção>/clip.json`, observações de palmas e camadas literais preservando cada pixel uma vez. Não haverá recolor/repose disfarçado como máscara. Tool visibility oculta, se necessária em N, será fixa por pose com motivo `authored_occluded`.
+
+Só a coordenação integra e executa o motor. Esta frente não altera Main, testes, catálogo normal, backlog, equipamentos ou fontes E. Publicação depende da família completa e dos gates do backlog único.

@@ -1,0 +1,1742 @@
+{
+  "kind": "index_of_explicitly_selected_completed_fixtures",
+  "not_a_single_uninterrupted_pass": true,
+  "status": "ready_for_independent_visual_review",
+  "scope": "Real production Main/controller/camera/HUD with isolated scenery and synthetic InputEvent fixtures. No native human input, ergonomics, mobile-device performance or complete-campaign claim.",
+  "selection": "Completed30/144/fishing/window runs from attempt_02; interrupted60 replaced ONLY by retry_60. Original failures remain in their raw reports.",
+  "historical_reports": [
+    "attempt_01/manifest.json",
+    "attempt_02/manifest.json",
+    "attempt_03/manifest.json"
+  ],
+  "retry_report": "retry_60.json",
+  "retry_checks": 62,
+  "retry_failures": [],
+  "total_selected_frames": 2819,
+  "runs": [
+    {
+      "id": "movement_30",
+      "report": "attempt_02/manifest.json",
+      "simulation_updates_per_second": 30,
+      "simulation_seconds": 29.2333333333339,
+      "capture_fps": 30,
+      "frames": 877,
+      "video": "movement_30.mp4",
+      "video_sha256": "14af88a6bf85bebe1800ed971bf0da0a682424cdb93f03d1ea40749fc8a303cf",
+      "video_metadata": {
+        "width": 960,
+        "height": 540,
+        "r_frame_rate": "30/1",
+        "duration": "29.233333",
+        "nb_frames": "877"
+      },
+      "completed_waypoints": 26,
+      "input_events": 78,
+      "sampling_failures": [],
+      "input_failures": [],
+      "max_fractional_canvas_origin": 0.0,
+      "window_focused_frames": 877,
+      "modal_frames": [],
+      "interruptions": [],
+      "pressure_probes": [
+        {
+          "contact": [
+            252.0,
+            291.066650390625
+          ],
+          "direction": [
+            0.0,
+            -1.0
+          ],
+          "end": [
+            252.0,
+            291.066650390625
+          ],
+          "from": [
+            252.0,
+            306.0
+          ],
+          "label": "house_south_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            252.0,
+            238.799926757813
+          ],
+          "direction": [
+            0.0,
+            1.0
+          ],
+          "end": [
+            252.0,
+            238.799926757813
+          ],
+          "from": [
+            252.0,
+            227.599914550781
+          ],
+          "label": "house_north_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            494.666931152344,
+            291.066650390625
+          ],
+          "direction": [
+            0.0,
+            -1.0
+          ],
+          "end": [
+            494.666931152344,
+            291.066650390625
+          ],
+          "from": [
+            494.666931152344,
+            306.0
+          ],
+          "label": "workshop_south_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            494.666931152344,
+            238.799926757813
+          ],
+          "direction": [
+            0.0,
+            1.0
+          ],
+          "end": [
+            494.666931152344,
+            238.799926757813
+          ],
+          "from": [
+            494.666931152344,
+            227.599914550781
+          ],
+          "label": "workshop_north_wall",
+          "seconds": 1.4
+        }
+      ],
+      "shore_pressure": {
+        "contact": [
+          700.00048828125,
+          268.666625976563
+        ],
+        "direction": "right",
+        "end": [
+          700.00048828125,
+          268.666625976563
+        ],
+        "from": [
+          696.267150878906,
+          268.666625976563
+        ],
+        "seconds": 2.0
+      }
+    },
+    {
+      "id": "movement_60",
+      "report": "retry_60.json",
+      "simulation_updates_per_second": 60,
+      "simulation_seconds": 28.933333333333,
+      "capture_fps": 30,
+      "frames": 868,
+      "video": "movement_60.mp4",
+      "video_sha256": "2949a5ea3940c61149468b183bfded8f04eabf94472d16295ba9e4fbbd15160c",
+      "video_metadata": {
+        "width": 960,
+        "height": 540,
+        "r_frame_rate": "30/1",
+        "duration": "28.933333",
+        "nb_frames": "868"
+      },
+      "completed_waypoints": 26,
+      "input_events": 92,
+      "sampling_failures": [],
+      "input_failures": [],
+      "max_fractional_canvas_origin": 0.0,
+      "window_focused_frames": 867,
+      "modal_frames": [
+        275
+      ],
+      "interruptions": [
+        {
+          "after_frame": 275,
+          "continued_by_keyboard": true,
+          "input_events_after": 50,
+          "input_events_before": 47,
+          "position_after": [
+            494.666931152344,
+            291.066650390625
+          ],
+          "position_before": [
+            494.666931152344,
+            291.066650390625
+          ],
+          "reason": "real APPLICATION_FOCUS_OUT checkpoint/pause",
+          "recording_note": "Pause frame is preserved; simulation does not advance during native focus/menu recovery, so wall-clock gap is not encoded as real-time footage",
+          "simulation_seconds": 9.20000000000004,
+          "wall_clock_gap_ms": 244,
+          "window_focus_restored": true
+        }
+      ],
+      "pressure_probes": [
+        {
+          "contact": [
+            252.0,
+            291.066650390625
+          ],
+          "direction": [
+            0.0,
+            -1.0
+          ],
+          "end": [
+            252.0,
+            291.066650390625
+          ],
+          "from": [
+            252.0,
+            306.0
+          ],
+          "label": "house_south_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            250.133331298828,
+            238.799926757813
+          ],
+          "direction": [
+            0.0,
+            1.0
+          ],
+          "end": [
+            250.133331298828,
+            238.799926757813
+          ],
+          "from": [
+            250.133331298828,
+            227.599914550781
+          ],
+          "label": "house_north_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            494.666931152344,
+            291.066650390625
+          ],
+          "direction": [
+            0.0,
+            -1.0
+          ],
+          "end": [
+            494.666931152344,
+            291.066650390625
+          ],
+          "from": [
+            494.666931152344,
+            304.133331298828
+          ],
+          "label": "workshop_south_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            494.666931152344,
+            238.799926757813
+          ],
+          "direction": [
+            0.0,
+            1.0
+          ],
+          "end": [
+            494.666931152344,
+            238.799926757813
+          ],
+          "from": [
+            494.666931152344,
+            227.599914550781
+          ],
+          "label": "workshop_north_wall",
+          "seconds": 1.4
+        }
+      ],
+      "shore_pressure": {
+        "contact": [
+          701.864074707031,
+          268.666625976563
+        ],
+        "direction": "right",
+        "end": [
+          701.864074707031,
+          268.666625976563
+        ],
+        "from": [
+          694.397521972656,
+          268.666625976563
+        ],
+        "seconds": 2.0
+      }
+    },
+    {
+      "id": "movement_144",
+      "report": "attempt_02/manifest.json",
+      "simulation_updates_per_second": 144,
+      "simulation_seconds": 28.8749999999975,
+      "capture_fps": 30,
+      "frames": 866,
+      "video": "movement_144.mp4",
+      "video_sha256": "f4fce8258b278c49a2938082723cd475a2fcfbd663fcb4154afbb35bd3810e94",
+      "video_metadata": {
+        "width": 960,
+        "height": 540,
+        "r_frame_rate": "30/1",
+        "duration": "28.866667",
+        "nb_frames": "866"
+      },
+      "completed_waypoints": 26,
+      "input_events": 130,
+      "sampling_failures": [],
+      "input_failures": [],
+      "max_fractional_canvas_origin": 0.0,
+      "window_focused_frames": 0,
+      "modal_frames": [],
+      "interruptions": [],
+      "pressure_probes": [
+        {
+          "contact": [
+            252.0,
+            291.222351074219
+          ],
+          "direction": [
+            0.0,
+            -1.0
+          ],
+          "end": [
+            252.0,
+            291.222351074219
+          ],
+          "from": [
+            252.0,
+            306.0
+          ],
+          "label": "house_south_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            250.444458007813,
+            239.889465332031
+          ],
+          "direction": [
+            0.0,
+            1.0
+          ],
+          "end": [
+            250.444458007813,
+            239.889465332031
+          ],
+          "from": [
+            250.444458007813,
+            227.445129394531
+          ],
+          "label": "house_north_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            493.886779785156,
+            291.222351074219
+          ],
+          "direction": [
+            0.0,
+            -1.0
+          ],
+          "end": [
+            493.886779785156,
+            291.222351074219
+          ],
+          "from": [
+            493.886779785156,
+            304.444458007813
+          ],
+          "label": "workshop_south_wall",
+          "seconds": 1.4
+        },
+        {
+          "contact": [
+            493.886779785156,
+            239.889465332031
+          ],
+          "direction": [
+            0.0,
+            1.0
+          ],
+          "end": [
+            493.886779785156,
+            239.889465332031
+          ],
+          "from": [
+            493.886779785156,
+            227.445129394531
+          ],
+          "label": "workshop_north_wall",
+          "seconds": 1.4
+        }
+      ],
+      "shore_pressure": {
+        "contact": [
+          702.329406738281,
+          269.444763183594
+        ],
+        "direction": "right",
+        "end": [
+          702.329406738281,
+          269.444763183594
+        ],
+        "from": [
+          694.551696777344,
+          269.444763183594
+        ],
+        "seconds": 2.0
+      }
+    },
+    {
+      "id": "fishing_60",
+      "report": "attempt_02/manifest.json",
+      "simulation_updates_per_second": 60,
+      "simulation_seconds": 6.93333333333331,
+      "capture_fps": 30,
+      "frames": 208,
+      "video": "fishing_60.mp4",
+      "video_sha256": "a5fc894dc0d9833ee16acb92deb48e823220dc5083d9c1c027c609b2ba4b3fb8",
+      "video_metadata": {
+        "width": 960,
+        "height": 540,
+        "r_frame_rate": "30/1",
+        "duration": "6.933333",
+        "nb_frames": "208"
+      },
+      "completed_waypoints": 0,
+      "input_events": 4,
+      "sampling_failures": [],
+      "input_failures": [],
+      "max_fractional_canvas_origin": 0.0,
+      "window_focused_frames": 0,
+      "modal_frames": [],
+      "interruptions": [],
+      "pressure_probes": [],
+      "energy": {
+        "after_catch": 100.0,
+        "before_cast": 100.0,
+        "immediately_after_cast": 97.0,
+        "note": "Game.tick passively regenerates energy after action_rest0.7s; cast cost measured before simulated time advances"
+      },
+      "fishing_result": {
+        "bite_remaining": 0.0,
+        "bobber_depth": 0.0,
+        "can_reel": false,
+        "elapsed": 6.58333333333332,
+        "hint": "Fisgou!",
+        "phase_progress": 0.0130735685428007,
+        "reason": "caught",
+        "ripple_strength": 0.0,
+        "state": "hooked"
+      }
+    }
+  ],
+  "stills": [
+    {
+      "file": "movement60_house_south_wall.png",
+      "sha256": "8071b94170f7b352cb86ba7200ebd2f73b000b352454c6d950a4bcff8dec21f8",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          473.0,
+          267.066650390625,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          246.0,
+          247.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            234.0,
+            23.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          -1.0
+        ],
+        "hero": [
+          252.0,
+          291.066650390625
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 1.65,
+        "updates": 99,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_behind_house.png",
+      "sha256": "6b9d2cea1ea775702227939b3d4df776cd8e3a60ec8bb25650c6ea2c5286b5f1",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          477.133331298828,
+          267.599914550781,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          240.0,
+          183.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            240.0,
+            87.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          1.0,
+          0.0
+        ],
+        "hero": [
+          250.133331298828,
+          227.599914550781
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 0.28,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 4.06666666666666,
+        "updates": 244,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_house_north_wall.png",
+      "sha256": "dcd8228e770d3a8103627688d2f9cbacb1042af9999dc0fd41ac54224cdcbc4a",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          473.133331298828,
+          267.799926757813,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          244.0,
+          194.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            236.0,
+            76.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          1.0
+        ],
+        "hero": [
+          250.133331298828,
+          238.799926757813
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 0.28,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 5.46666666666665,
+        "updates": 328,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_workshop_south_wall.png",
+      "sha256": "0cce2902877c7b79009c028554ef66b07df74f8a7783a738798a81b2edcdd2fd",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          472.666931152344,
+          267.066650390625,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          489.0,
+          247.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -9.0,
+            23.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          -1.0
+        ],
+        "hero": [
+          494.666931152344,
+          291.066650390625
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 9.8333333333334,
+        "updates": 590,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_workshop_north_wall.png",
+      "sha256": "43e2150807dc3cba28ff2647610cb7bd1e14f511aaf89006e28c0364022871e6",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          472.666931152344,
+          267.799926757813,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          489.0,
+          194.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -9.0,
+            76.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          1.0
+        ],
+        "hero": [
+          494.666931152344,
+          238.799926757813
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 0.28
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 13.3666666666669,
+        "updates": 802,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_behind_canopy.png",
+      "sha256": "cd7b840b2c82dc83e058ab0ae3773b1cdcd549ca8c617b8c5d0b7cc98fbd15c3",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          476.997009277344,
+          267.066497802734,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          718.0,
+          107.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -238.0,
+            163.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          1.0,
+          0.0
+        ],
+        "hero": [
+          727.997009277344,
+          151.066497802734
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 0.28,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 17.7333333333336,
+        "updates": 1064,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_arch_south.png",
+      "sha256": "173e791b1e329b6b21026d9b8be0c2863c4d04fb5bad7323ae8e0dbc20873024",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          472.599914550781,
+          275.933532714844,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          532.0,
+          436.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -52.0,
+            -166.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          1.0
+        ],
+        "hero": [
+          537.599914550781,
+          488.933532714844
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 23.3166666666666,
+        "updates": 1399,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_shore_pressure.png",
+      "sha256": "d125213daec502bebd49fb5396be38dbbb3e2b31d32fa73cebb2af0161e0a635",
+      "report": "retry_60.json",
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          472.864074707031,
+          267.666625976563,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          696.0,
+          224.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -216.0,
+            46.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          1.0,
+          0.0
+        ],
+        "hero": [
+          701.864074707031,
+          268.666625976563
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 28.683333333333,
+        "updates": 1721,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "fishing_casting.png",
+      "sha256": "ea0b1fdc6dce31ed8530689c617929ada87ff17851e35b8557537c2d44d9b377",
+      "report": "attempt_02/manifest.json",
+      "state": {
+        "app_interrupted": true,
+        "bobber_screen": [
+          527.035095214844,
+          341.352600097656
+        ],
+        "bobber_world": [
+          790.035095214844,
+          305.352600097656
+        ],
+        "body_screen": [
+          425.599914550781,
+          257.0,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          743.0,
+          234.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -263.0,
+            36.0
+          ]
+        ],
+        "casting_body_bobber_bounds": [
+          423.599914550781,
+          236.008361816406,
+          125.435180664063,
+          127.34423828125
+        ],
+        "energy": 97.0,
+        "facing": [
+          0.921199858188629,
+          0.389089614152908
+        ],
+        "fishing": {
+          "bite_remaining": 0.0,
+          "bobber_depth": 0.0,
+          "can_reel": false,
+          "elapsed": 0.2,
+          "hint": "Lançando a linha…",
+          "phase_progress": 0.416666666666667,
+          "reason": "",
+          "ripple_strength": 0.0,
+          "state": "casting"
+        },
+        "fishing_bounds_in_band": true,
+        "hero": [
+          701.599914550781,
+          268.0
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          167.839996337891,
+          463.839996337891,
+          262.880004882813
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 0.3,
+        "updates": 18,
+        "window_focused": false,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "fishing_waiting.png",
+      "sha256": "a25a36be424fab717dfe5090e42e65167cc03493b6a1fd1b7b751807b0e358f8",
+      "report": "attempt_02/manifest.json",
+      "state": {
+        "app_interrupted": true,
+        "bobber_screen": [
+          527.035095214844,
+          340.352600097656
+        ],
+        "bobber_world": [
+          790.035095214844,
+          305.352600097656
+        ],
+        "body_screen": [
+          425.599914550781,
+          256.0,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          743.0,
+          235.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -263.0,
+            35.0
+          ]
+        ],
+        "casting_body_bobber_bounds": [
+          423.599914550781,
+          235.816162109375,
+          125.435180664063,
+          126.536437988281
+        ],
+        "energy": 97.0,
+        "facing": [
+          0.921199858188629,
+          0.389089614152908
+        ],
+        "fishing": {
+          "bite_remaining": 0.0,
+          "bobber_depth": 0.0840846670807368,
+          "can_reel": false,
+          "elapsed": 0.6,
+          "hint": "Espere a boia afundar.",
+          "phase_progress": 0.0849896062955429,
+          "reason": "",
+          "ripple_strength": 0.12,
+          "state": "waiting"
+        },
+        "fishing_bounds_in_band": true,
+        "hero": [
+          701.599914550781,
+          268.0
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          167.839996337891,
+          463.839996337891,
+          262.880004882813
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 0.700000000000001,
+        "updates": 42,
+        "window_focused": false,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "fishing_bite.png",
+      "sha256": "cba0290e931e447dc3f97b982e029ae25118a2d07f21c75be4ad32868a92bb29",
+      "report": "attempt_02/manifest.json",
+      "state": {
+        "app_interrupted": true,
+        "bobber_screen": [
+          527.035095214844,
+          340.352600097656
+        ],
+        "bobber_world": [
+          790.035095214844,
+          305.352600097656
+        ],
+        "body_screen": [
+          425.599914550781,
+          256.0,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          743.0,
+          235.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -263.0,
+            35.0
+          ]
+        ],
+        "casting_body_bobber_bounds": [
+          423.599914550781,
+          235.816162109375,
+          125.435180664063,
+          126.536437988281
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.921199858188629,
+          0.389089614152908
+        ],
+        "fishing": {
+          "bite_remaining": 1.10535760323206,
+          "bobber_depth": 1.0,
+          "can_reel": true,
+          "elapsed": 6.58333333333332,
+          "hint": "AFUNDOU! Recolha agora!",
+          "phase_progress": 0.0130735685428007,
+          "reason": "",
+          "ripple_strength": 1.0,
+          "state": "bite"
+        },
+        "fishing_bounds_in_band": true,
+        "hero": [
+          701.599914550781,
+          268.0
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          167.839996337891,
+          463.839996337891,
+          262.880004882813
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 6.68333333333331,
+        "updates": 401,
+        "window_focused": false,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "fishing_result.png",
+      "sha256": "e1aa9798d7b14e41b773589963a7c4c3db02424ebfe05283e71591c19ffe30da",
+      "report": "attempt_02/manifest.json",
+      "state": {
+        "app_interrupted": true,
+        "body_screen": [
+          466.599914550781,
+          266.0,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          702.0,
+          225.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -222.0,
+            45.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.921199858188629,
+          0.389089614152908
+        ],
+        "hero": [
+          701.599914550781,
+          268.0
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 6.93333333333331,
+        "updates": 416,
+        "window_focused": false,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_arch_passage_southbound.png",
+      "sha256": "5bbcc8454f5f47a403df35963d0ab284c83884fb75cb8b7b3af88fc693036871",
+      "report": "retry_60.json",
+      "copied_original_frame": 679,
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          472.599914550781,
+          280.066802978516,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          532.0,
+          374.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -52.0,
+            -104.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          1.0
+        ],
+        "frame": 679,
+        "hero": [
+          537.599914550781,
+          431.066802978516
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 0.33,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 22.6666666666667,
+        "updates": 1360,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    },
+    {
+      "file": "movement60_arch_passage_northbound.png",
+      "sha256": "9fa97e86acb20b78d393028f19419a5a36a25fd64db226b1f3d76a4c07c547ef",
+      "report": "retry_60.json",
+      "copied_original_frame": 714,
+      "state": {
+        "app_interrupted": false,
+        "body_screen": [
+          472.599914550781,
+          255.066802978516,
+          26.0,
+          47.0
+        ],
+        "camera_position": [
+          532.0,
+          399.0
+        ],
+        "canvas_transform": [
+          [
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0
+          ],
+          [
+            -52.0,
+            -129.0
+          ]
+        ],
+        "energy": 100.0,
+        "facing": [
+          0.0,
+          -1.0
+        ],
+        "frame": 714,
+        "hero": [
+          537.599914550781,
+          431.066802978516
+        ],
+        "modal": false,
+        "occlusion_alpha": {
+          "arch": 1.0,
+          "house": 1.0,
+          "tree": 1.0,
+          "well": 1.0,
+          "workshop": 1.0
+        },
+        "play_band": [
+          254.080001831055,
+          192.639999389648,
+          463.839996337891,
+          203.359985351563
+        ],
+        "safe": [
+          40.0,
+          24.0,
+          892.0,
+          496.0
+        ],
+        "screen": "",
+        "simulation_time": 23.8333333333333,
+        "updates": 1430,
+        "window_focused": true,
+        "world_walkable": true
+      }
+    }
+  ],
+  "window_proof": [
+    {
+      "actual_window": [
+        960.0,
+        540.0
+      ],
+      "content_scale_factor": 1.0,
+      "content_scale_mode": 2,
+      "content_scale_stretch": 1,
+      "file": "window_960_logical.png",
+      "final_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "letterbox_per_side_calculated": [
+        0.0,
+        0.0
+      ],
+      "logical_texture": [
+        960.0,
+        540.0
+      ],
+      "proof_limit": "PNG is original logical render target, not a physical desktop screenshot; actual window and presentation transforms measure integer scaling/bars; safe insets remain an explicit logical fixture",
+      "requested_window": [
+        960.0,
+        540.0
+      ],
+      "screen_scale": [
+        1.0,
+        1.0
+      ],
+      "sha256": "842d62a9a63d094e0a0b6bbbc007543207f80200660fbd6f8e817119c69fa9c1",
+      "touch_display_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "touch_screen_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "window_position": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "actual_window": [
+        1440.0,
+        810.0
+      ],
+      "content_scale_factor": 1.0,
+      "content_scale_mode": 2,
+      "content_scale_stretch": 1,
+      "file": "window_1440_logical.png",
+      "final_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          240.0,
+          135.0
+        ]
+      ],
+      "letterbox_per_side_calculated": [
+        240.0,
+        135.0
+      ],
+      "logical_texture": [
+        960.0,
+        540.0
+      ],
+      "proof_limit": "PNG is original logical render target, not a physical desktop screenshot; actual window and presentation transforms measure integer scaling/bars; safe insets remain an explicit logical fixture",
+      "requested_window": [
+        1440.0,
+        810.0
+      ],
+      "screen_scale": [
+        1.0,
+        1.0
+      ],
+      "sha256": "842d62a9a63d094e0a0b6bbbc007543207f80200660fbd6f8e817119c69fa9c1",
+      "touch_display_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          240.0,
+          135.0
+        ]
+      ],
+      "touch_screen_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "window_position": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "actual_window": [
+        1920.0,
+        1080.0
+      ],
+      "content_scale_factor": 1.0,
+      "content_scale_mode": 2,
+      "content_scale_stretch": 1,
+      "file": "window_1920_logical.png",
+      "final_transform": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "letterbox_per_side_calculated": [
+        0.0,
+        0.0
+      ],
+      "logical_texture": [
+        960.0,
+        540.0
+      ],
+      "proof_limit": "PNG is original logical render target, not a physical desktop screenshot; actual window and presentation transforms measure integer scaling/bars; safe insets remain an explicit logical fixture",
+      "requested_window": [
+        1920.0,
+        1080.0
+      ],
+      "screen_scale": [
+        2.0,
+        2.0
+      ],
+      "sha256": "842d62a9a63d094e0a0b6bbbc007543207f80200660fbd6f8e817119c69fa9c1",
+      "touch_display_transform": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "touch_screen_transform": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "window_position": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "runtime_and_asset_hashes_common_to_selected_runs": {
+    "res://assets/art/pilot_v1/manifest.json": "330b047c184e7cc860375ac6aee750aed952c2cba9cbea4ff5a0d4b938bc813f",
+    "res://assets/art/pilot_v1/pilot_catalog.gd": "eb428096ff938f1dcc80a8ce50b5200d0826d3cf1abeca4e7ec943d12bf282ae",
+    "res://assets/art/pilot_v1/pilot_scene.gd": "c7f761af52e82d21a777c509a4bbe4523f5b9ca3954b3b357b71e5abdb2cdebb",
+    "res://assets/art/pilot_v1/pilot_terrain.gd": "57c73d93be7cf9f3c18e1b0ce350664cad8acc9c8300a90a806e0d5d0a42b478",
+    "res://assets/art/pilot_v1/sources/arch_02_clean.png": "1f87736cb3fecf4b57001061a2f579e0cf9975b176ab73717a69dbc197476597",
+    "res://assets/art/pilot_v1/sources/grass_path_02.metadata.json": "73922d3cc8edb6affeeec7468913a2dcea577b4f9146454ba29fea7eee9d6aed",
+    "res://assets/art/pilot_v1/sources/grass_path_02.png": "95722bc819e485f749c5a579d318852378c9ef263eb5876909238fa2e1aedbdc",
+    "res://assets/art/pilot_v1/sources/house_02_native.png": "0ecdaee1a34284f176f6b35e12a5d0605c253524b5ae489dd07c57ff9decdb2f",
+    "res://assets/art/pilot_v1/sources/tree_01_palette.png": "b46e0094a6f60916a8f8fd102f7aa8f23db4368363290e0ab7401768cbc82b5d",
+    "res://assets/art/pilot_v1/sources/water_grass_02.metadata.json": "7ab5ca8d5bc4b2ec9e884e225c694e4c154773cca419bf5ab4a9681f596eda04",
+    "res://assets/art/pilot_v1/sources/water_grass_02_cool.png": "cdbbeab63fd6f69f9f2ea1c14257e48b3743e164521aced4927c62762ac0892a",
+    "res://assets/art/pilot_v1/sources/well_06.png": "f67dee053e5012be08c5af846335d3568eabd81e28699fddba47517d199961c7",
+    "res://assets/art/pilot_v1/sources/workshop_01.png": "7cbed9e281e1826304859c0ee4360cf26c5585a52633c1ea380a2a7c6bc02c24",
+    "res://assets/art/space_v1/manifest.json": "0f77eaf417dd1ec2620facaf1b4429b7ed9904cc1c821e1528f43790ae0aae46",
+    "res://project.godot": "245f2362098c88f24fd1bcf17f4bf310306f94ff3698093c95936e45af0850ae",
+    "res://scripts/action_definitions.gd": "d4f1e2f7984a4d948ae44c75f4a5029826d3a349c077c100966011d05f9ac58a",
+    "res://scripts/actor_motion_catalog.gd": "647ae3a305f7b4e8ec4c5ad698cef05ed3f3eb0abdceeaa2beef37fc50e6c206",
+    "res://scripts/art_library.gd": "0e98a4b379b67fb589a00c0edc435a9f9af3f13caf521895ee07c3b66ed0bd92",
+    "res://scripts/fishing_session.gd": "c0b8c281238d12c6b503269921f54c6407582403e1ff6960192482a8d4c16bce",
+    "res://scripts/game_state.gd": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+    "res://scripts/interface.gd": "90bac4bc654eb3cd8ec71fdc6fa0efbc8db53f7eec08ac594b0e579f27eaef91",
+    "res://scripts/main.gd": "e4937f0635a9643fa4eec618409a6d3249ed93f5dbb13255fb33924691d17819",
+    "res://scripts/pixel_camera.gd": "4c7c35512618ec86761760c1959b5f03cc0a2a3cf549b0eed75c579494df9a45",
+    "res://scripts/resource_geometry.gd": "f4f914a1f2f46194c5e10239a0b825176a0166d45ba1c2cef92646179ee75387",
+    "res://scripts/touch_controls.gd": "65d1c43887955bb053c0ca48e44a5c0d23bc9f7017945eac20e943ccb500caa7",
+    "res://scripts/visual_prop_catalog.gd": "b4c349cf311efeb55e90e19cd946cd123fe918a0943e925c3370107275bc7381",
+    "res://scripts/visual_prop_geometry.gd": "0992bf50ae3db345333d0ff3eebfd19cb66731a36487035d54a255a6383d7895",
+    "res://scripts/visual_space.gd": "3a36eae0fda44c7cd63145a4b9ac64619f308661dbd712530448510d4cf5bed2",
+    "res://scripts/world.gd": "c24c137931abd3d9e8ef3f39b3ab9c2f32ad97b26d80fe83792c17050e6e8cf0",
+    "res://tests/real_input_driver.gd": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+    "res://tests/scene_shutdown.gd": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b"
+  },
+  "capture_harnesses": {
+    "attempt_02/manifest.json": "794bce6182efdf914e361c1c9f3e341b5179f5656be0eaebfbc63516eef6dde0",
+    "retry_60.json": "fcdea5ddd6b959848b284db8ef1379a3bfba2290e9c3fdc521f7613f0eaa9e3b"
+  },
+  "source_stability": "Every selected run has equal before/after hashes; only the harness changed between reports (selection/recovery/measurement), not runtime or art.",
+  "focus_limit": "30 was foreground.144 and fishing were independent restaged fixtures after an earlier focus loss: synthetic Driver input reached the viewport while the OS window was in background. Initial touch input_focus=true is fixture state, not an OS-focus claim.60 has one real pause and normal native-focus/keyboard-Continue recovery, with244ms wall-clock gap recorded and no hero repositioning.",
+  "raster_limit": "Original960x540 PNGs are authoritative raster evidence. MP4 encodes at30fps using H.264/yuv420p and is not pixel-lossless. Update rates30/60/144 are controlled simulation, not measured performance.",
+  "physical_window_limit": "Measured real final viewport/display transforms at actual960/1440/1920 windows. PNGs are logical render targets, not desktop screenshots. Insets40/24/28/20 are synthetic logical safe area, not an actual notch.",
+  "teardown": {
+    "attempt_02": {
+      "released": true,
+      "retained": [],
+      "retained_before_free": [],
+      "tracked_resources": 2,
+      "wait_after_free_ms": 350
+    },
+    "retry_60": {
+      "released": true,
+      "retained": [],
+      "retained_before_free": [],
+      "tracked_resources": 2,
+      "wait_after_free_ms": 350
+    }
+  },
+  "personal_save_accessed": false
+}

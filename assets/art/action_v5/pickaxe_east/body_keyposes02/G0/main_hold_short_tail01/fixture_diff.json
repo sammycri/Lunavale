@@ -1,0 +1,222 @@
+{
+  "read_only_template_sha256": "1b934aadf28dd3c71a27ccc0d684b8d5bf2a295a4980e05ad1549a0eb2ee7c8d",
+  "new_fixture_sha256": "add4a311ae7a57a0ccf06e623eff6804fd1f268d0755f2fb35705f12f07262dc",
+  "changes": [
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/dataset_id",
+      "old": "E_G1_static_transactional_Main_hold01",
+      "new": "E_G0_short_tail_static_transactional_Main_hold01"
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/layers/0/path",
+      "old": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G1/revision01/body_base_reference.png",
+      "new": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G0/revision01/body_base_reference.png"
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/layers/1/path",
+      "old": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G1/revision01/arms.png",
+      "new": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G0/revision01/arms.png"
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/layers/2/path",
+      "old": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G1/revision01/hands_front.png",
+      "new": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G0/revision01/hands_front.png"
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/sockets/primary_hand/0",
+      "old": 28,
+      "new": 29
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/sockets/primary_hand/1",
+      "old": 40,
+      "new": 39
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/start_phase",
+      "old": 0.451,
+      "new": 0.433
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/static_key",
+      "old": "G1",
+      "new": "G0"
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/tool/origin/0",
+      "old": 28.092266082763672,
+      "new": 28.765583038330078
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/frames/3/tool/origin/1",
+      "old": 39.547813415527344,
+      "new": 38.648582458496094
+    },
+    {
+      "path": "/actors/hero/families/pickaxe/directions/right/scope",
+      "old": "Explicit G1 endpoint .451 only. C1 at0/.39/.40 is a capture sentinel/bridge, not a preparation or active interval coverage claim.",
+      "new": "Explicit G0 endpoint .433 with curated short-tail tool only. C1 sentinel0 and exact bridge.39/.40 are capture-only; no preparation or interval claim."
+    },
+    {
+      "path": "/equipment/pickaxe/starter/canonical_east/dataset_id",
+      "old": "E_G1_static_transactional_Main_hold01",
+      "new": "E_G0_short_tail_static_transactional_Main_hold01"
+    },
+    {
+      "path": "/equipment/pickaxe/starter/canonical_east/path",
+      "old": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+      "new": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png"
+    },
+    {
+      "path": "/fixture_provenance/C1_source_fixture_sha256",
+      "old": "5159fcd2b8fcda435d12d50597fdba41c3102bec34b2d347d1e7160238c8fcc5",
+      "new": null
+    },
+    {
+      "path": "/fixture_provenance/G0_closed_art_index_sha256",
+      "old": null,
+      "new": "f2f6b6498ea731c7ccdb283cd50fffb01a18458fb9c1cf2c3d8b599b42f9e291"
+    },
+    {
+      "path": "/fixture_provenance/G0_static_fixture_sha256",
+      "old": null,
+      "new": "b788afb2bd241530341fd0c7639c7af0fb4b13ec68ac5aea9e0f47e2c0426746"
+    },
+    {
+      "path": "/fixture_provenance/G1_closed_art_index_sha256",
+      "old": "9628b2efbf5f604bec56409ec8f95b2bcd396083fe0d604ed38d9a227c0a419f",
+      "new": null
+    },
+    {
+      "path": "/fixture_provenance/G1_closed_handoff_index_sha256",
+      "old": null,
+      "new": "ff3e77947ece5eb9e60e19b8281c405fd6a9e9e1472b49af336d7b06e9e2ee4e"
+    },
+    {
+      "path": "/fixture_provenance/G1_fixture_sha256",
+      "old": null,
+      "new": "1b934aadf28dd3c71a27ccc0d684b8d5bf2a295a4980e05ad1549a0eb2ee7c8d"
+    },
+    {
+      "path": "/fixture_provenance/G1_static_fixture_sha256",
+      "old": "5e0b1d7b9fa73efd221df5220223992ab5975dc1695c5d94ca5c640df919a1f2",
+      "new": null
+    },
+    {
+      "path": "/fixture_provenance/changes_from_static_G1",
+      "old": [
+        "new dataset shared by raw clip and raw view",
+        "strict pending opt-in capture flag",
+        "C1 literal source sentinel0 and exact bridge.39/.40",
+        "contact reference phase.40/frame2",
+        "viewID unified canonical_east with same PNG/anchors/segments"
+      ],
+      "new": null
+    },
+    {
+      "path": "/fixture_provenance/changes_only",
+      "old": null,
+      "new": [
+        "dataset/scope/provenance labels",
+        "frame3: G1 .451 to G0 .433 with literal G0 layers/palms/native origin",
+        "tier0 equipment path: rejected long tail to reviewed curated east short tail"
+      ]
+    },
+    {
+      "path": "/fixture_provenance/curated_provenance_sha256",
+      "old": null,
+      "new": "d4c5d43608a1d4bc5d5693bfaaa548e2673a1f5df1420035651aa5462a7ac681"
+    },
+    {
+      "path": "/fixture_provenance/curated_short_tail_path",
+      "old": null,
+      "new": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png"
+    },
+    {
+      "path": "/fixture_provenance/curated_short_tail_sha256",
+      "old": null,
+      "new": "744523ff5662e4f86061f6d92c19c74649e1ea528d3c28f460d4c19de66db215"
+    },
+    {
+      "path": "/fixture_provenance/derived_from_G1_Main_fixture",
+      "old": null,
+      "new": "assets\\art\\action_v5\\pickaxe_east\\body_keyposes02\\G1\\main_hold01\\fixture.json"
+    },
+    {
+      "path": "/fixture_provenance/expected_committed_tool_path",
+      "old": null,
+      "new": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png"
+    },
+    {
+      "path": "/fixture_provenance/no_new_art_or_intervals",
+      "old": null,
+      "new": true
+    },
+    {
+      "path": "/fixture_provenance/no_new_authored_preparation_or_intervals",
+      "old": true,
+      "new": null
+    },
+    {
+      "path": "/fixture_provenance/profile_representative_path_remains_provenance_only",
+      "old": null,
+      "new": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png"
+    },
+    {
+      "path": "/fixture_provenance/tail_independent_readback",
+      "old": null,
+      "new": {
+        "path": "assets/art/action_v5/pickaxe_tail_independent01/readback.json",
+        "sha256": "5e1985a6d09ce42e3b926ef1bc752b4c6a030659ec78799a031b194ac070d447"
+      }
+    },
+    {
+      "path": "/fixture_provenance/tail_source_index",
+      "old": null,
+      "new": {
+        "path": "assets/art/action_v5/pickaxe_tail_revision01/index.json",
+        "sha256": "b6c6731f6b775b6d473077d5ab440e4def71b7933e6528786e754d55a63bcfca"
+      }
+    },
+    {
+      "path": "/fixture_provenance/unchanged/0",
+      "old": "all G1 PNG bytes and measured palms",
+      "new": "C1 sentinel0 and bridge.39/.40 raw frames"
+    },
+    {
+      "path": "/fixture_provenance/unchanged/1",
+      "old": "G1 native fixed tool origin from bindZERO",
+      "new": "profile proposal02 literal and anchors/active keys/reach"
+    },
+    {
+      "path": "/fixture_provenance/unchanged/2",
+      "old": "C1 raw layers/sockets/origin/angle",
+      "new": "canonical_east viewID and complete segments"
+    },
+    {
+      "path": "/fixture_provenance/unchanged/3",
+      "old": "profile proposal02",
+      "new": "canvas64/pivot32,60/registration0,0/density56"
+    },
+    {
+      "path": "/fixture_provenance/unchanged/4",
+      "old": "tool PNG/anchors",
+      "new": "tier0 and hierarchy tail-10/core-1/arms0/tool10/front20"
+    },
+    {
+      "path": "/fixture_provenance/unchanged/5",
+      "old": "physics/reach",
+      "new": "no world-origin source selection"
+    },
+    {
+      "path": "/fixture_provenance/unchanged/6",
+      "old": "runtime/catalogs",
+      "new": "runtime/catalog/project.godot"
+    },
+    {
+      "path": "/scope",
+      "old": "Opt-in in-memory G1 static Main selector only. Not an authored cycle or continuous source coverage.",
+      "new": "Opt-in in-memory G0 .433 static Main selector with curated short-tail tier0. No cycle, intervals, natural input, clock or contact claim."
+    }
+  ]
+}

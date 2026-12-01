@@ -1,0 +1,142 @@
+{
+  "scope": "One N phase.45 body/layer source only. Not accepted anatomy, cycle, first-contact timing or gameplay.",
+  "checks": [
+    {
+      "name": "five_canvas64_exports",
+      "pass": true
+    },
+    {
+      "name": "lower_body_visible_rgba_exact",
+      "pass": true
+    },
+    {
+      "name": "lower_body_alpha_exact",
+      "pass": true
+    },
+    {
+      "name": "full_rgba_equals_rear_arms_then_base",
+      "pass": true
+    },
+    {
+      "name": "all_visible_colors_from_idle",
+      "pass": true
+    },
+    {
+      "name": "source_idle_bytes_unchanged",
+      "pass": true
+    },
+    {
+      "name": "primary_palm_has_actual_skin_floor_round",
+      "pass": true
+    },
+    {
+      "name": "primary_palm_is_behind_solid_torso",
+      "pass": true
+    },
+    {
+      "name": "primary_arm_contains_volume_not_marker",
+      "pass": true
+    },
+    {
+      "name": "secondary_palm_has_actual_skin_floor_round",
+      "pass": true
+    },
+    {
+      "name": "secondary_palm_is_behind_solid_torso",
+      "pass": true
+    },
+    {
+      "name": "secondary_arm_contains_volume_not_marker",
+      "pass": true
+    },
+    {
+      "name": "original_rigid_tool_sha256",
+      "pass": true
+    }
+  ],
+  "passed": 13,
+  "failed": 0,
+  "palms": {
+    "primary": {
+      "socket": [
+        36.7019119262695,
+        40.7889251708984
+      ],
+      "floor": [
+        36,
+        40
+      ],
+      "floor_rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "rounded": [
+        37,
+        41
+      ],
+      "round_rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "base_at_socket_rgba": [
+        27,
+        62,
+        62,
+        255
+      ]
+    },
+    "secondary": {
+      "socket": [
+        38.1529121398926,
+        36.0040969848633
+      ],
+      "floor": [
+        38,
+        36
+      ],
+      "floor_rgba": [
+        173,
+        90,
+        44,
+        255
+      ],
+      "rounded": [
+        38,
+        36
+      ],
+      "round_rgba": [
+        173,
+        90,
+        44,
+        255
+      ],
+      "base_at_socket_rgba": [
+        28,
+        73,
+        73,
+        255
+      ]
+    }
+  },
+  "protected_lower_body": {
+    "y_inclusive": [
+      44,
+      63
+    ],
+    "visible_rgba_differences": [],
+    "alpha_differences": [],
+    "transparent_rgb_normalizations_count": 1037,
+    "transparent_rgb_normalization": "Source(1,3,7,0) becomes(0,0,0,0) during source-over in server. Original source file is retained byte-for-byte; invisibleRGB changes are explicitly not claimed identical."
+  },
+  "body_sha256": "070a24ddfcb25c67e6f8b5add3f4d735cc7d1db66280ec7d23931cd3119aa40e",
+  "source_sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+  "new_art_scope": "New torso/strap/collar/ears/hair and back arms/palms drawn. No source-row shift/globalbodytransform; original lower body visibleRGBA/alpha unchanged.",
+  "cost": {
+    "included": 0,
+    "usd": 0
+  }
+}

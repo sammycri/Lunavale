@@ -1,0 +1,19 @@
+{
+  "status": "CPU_study_only_not_adopted",
+  "phase_range": [0.35, 0.5],
+  "body_reference": "../contact_phase045/contact_body.png",
+  "body_reference_meaning": "The actual authored phase.45 body and arm layers, unchanged and correctly registered; not the old idle or a generated lean mask.",
+  "tool_reference": "../static_01/pickaxe_starter_north.png",
+  "tip_path": "Exactly the frozen N02 key path throughout phase.35..50, r16.5→r8. No new minimum, target, origin displacement or solver.",
+  "fixed_angle_laws_declared_before_measurement": [
+    {"id": "N02_baseline", "keys": [[0.35, -10.0], [0.5, -25.0]], "meaning": "Unchanged frozen trajectory control."},
+    {"id": "neutral_view_control", "keys": [[0.35, 0.0], [0.5, 0.0]], "meaning": "Original north tool canonical angle, exposes the shallow head without a per-target turn. Motion readability is unknown."},
+    {"id": "small_descending_turn", "keys": [[0.35, 5.0], [0.5, -5.0]], "meaning": "One common modest descending turn through the canonical view, not a pointwise visibility optimization."},
+    {"id": "clockwise_then_neutral", "keys": [[0.35, 20.0], [0.5, 0.0]], "meaning": "One authored clockwise mid pose returning to neutral. All sources/dimensions remain rigid. Not an approved action."}
+  ],
+  "chain_reference": "Same authored shoulders as phase.45: left(24+5*56/47,31), right(40+5*56/47,31). Same separate arm lengths and fixed elbow branches as N02. No extra torso movement.",
+  "registration": {"pivot": [32, 60], "registration_offset": [0, 2], "feet": [365.25, 350.25], "density": "47/56"},
+  "deliverable": "Visibility/IK/frozen-palm-error tables only. Do not write PNG, executable runtime profile, asset, catalog, ledger/root index or contact solver.",
+  "limits": "A fixed world working point and two fixed palms uniquely constrain a rigid tool rotation. A counterfactual rotation may require future reauthored palms/body, which is not authorized in this study. No invented head projection mask may be called visible art.",
+  "cost": {"included": 0, "usd": 0, "new_art": 0, "GPU": 0}
+}

@@ -1,0 +1,11 @@
+# Sonda C2 — parecer independente, 21/10/2026
+
+Favorável **somente à hipótese geométrica global**, para autoria e futura prova de caminhada. `screen_bridge.gd` acrescentou uma chave fixa C2 em fase 0,5, ponta (16, −12), rotação 75°, entre C1 e D2. Nenhuma escolha por material, mudança da cabeça física, origem, minério, janela ativa ou runtime normal.
+
+`result02.json`: 144 posições históricas serializadas; 108 contatos, 36 recusas fora do alcance, zero divergências. Recupera as nove falhas naturais da sonda01, distribuídas nos quatro materiais. Os rótulos 30/60/144 identificam a origem histórica das posições, não novas simulações. Não consulta LOS, Main, custos, efeitos ou caminhada. O replay usa coordenadas arredondadas do JSON anterior. Os 15 arquivos observados coincidiram antes/depois e com suas cópias em `bridge02_snapshot/payload`; a sonda01 e seu resultado foram preservados.
+
+Palmas nativas derivadas da ferramenta rígida: P (26,259; 41,996), S (33,987; 39,925). São alvos para autoria, não prova de mãos. Comparadas aos centros aproximados de volumes da C1 informados pelo autor, a mão próxima pede distância ombro–palma de 9,404 px, cerca de 0,197 px além da soma projetada estimada anterior de 9,206 px. Esses centros não são ossos certificados; isso exige braço próprio e avaliação de projeção, sem alongar silenciosamente um rig fixo. A mão distante permanece dentro do envelope nominal estimado, mas também requer nova dobra/cuff. Não existe corpo C2 aprovado.
+
+C1→C2 recua e baixa as mãos; C2→D2 estende a ferramenta para a direita. O futuro gesto deve sustentar essa passagem sem colar braços, deformar torso ou transformar sockets em mãos. A rotação/ponta de C2 conservam folga contínua da ferramenta sobre o piso de aproximadamente 8,117 px, calculada pelos quatro vértices de cada pixel opaco; arredondamento de raster e oclusão corporal não estão aprovados por isso.
+
+Reprodução CPU e cálculos em `derive_c2_nominal.py` / `nominal_c2.json`, com hashes próprios. Nenhuma nova execução gráfica ou ampliação de replay necessária para este parecer. Próximo gate: corpo/ritmo C1→C2→D2 e caminhada/LOS reais com a hipótese fixada, em evidência nova. Nenhum perfil normal publicado.

@@ -1,0 +1,64 @@
+{
+  "schema": "lv_rod_E_exit_author_optical_review01",
+  "status": "RETAINED_L_TO_N_STOW_SEAM",
+  "author_not_independent": true,
+  "technical_checks": 217,
+  "technical_failed": 0,
+  "all9_path_boards_opened": true,
+  "opened": [
+    "all9_paths_offline47.png",
+    "abortK0_offline47_2x.png",
+    "abortK1_offline47_2x.png",
+    "abortK2_offline47_2x.png",
+    "abortK3_offline47_2x.png",
+    "abortK4_offline47_2x.png",
+    "abortK5_offline47_2x.png",
+    "abortK6_offline47_2x.png",
+    "lowerK7_offline47_2x.png",
+    "catchK7_offline47_2x.png"
+  ],
+  "offline_not_native_or_Main": true,
+  "finding": {
+    "id": "ROD-E-EXIT01-STOW-SEAM-L-N",
+    "affected_paths": [
+      "abortK1",
+      "abortK2",
+      "abortK3",
+      "abortK4",
+      "abortK5",
+      "abortK6",
+      "lowerK7",
+      "catchK7"
+    ],
+    "from": "L",
+    "to": "N",
+    "description": "L still displays a long rod across open space on the right. N rotates its projection close to vertical and switches it behind body; most of the rod is suddenly occluded. In the47/2x source sequence this reads as disappearance rather than a clear hand-guided stow. Native grip metrics do not clear this optical seam.",
+    "projected_angles_degrees": [
+      -23.962488974578186,
+      -73.14160123226172
+    ],
+    "offline_line_tip_step_pixels": 24.729209739058106,
+    "tool_depths": [
+      10,
+      -10
+    ],
+    "timing_ms": "50 or55 depending path",
+    "retain_no_Main": true
+  },
+  "other_observations": [
+    "K1/K3->H and K2->B->H are plausible own bridges in this first source, but require independent reading; no group accepted by author numeric control.",
+    "K4/K5/K6/K7->F shows shared lowering with connected palms at47, still subject to independent art gate.",
+    "Catch C/R keeps two articulated grips and real reel; no fake fish/line/bobber or timing authority exists in source.",
+    "K0->G uses literal idle body and projected rod behind it. Because body stays idle by approved plan, its stow legibility also needs independent reading; not called accepted.",
+    "Head alpha/opaqueRGBA and boots exact; original input rows and final idle are literal reused source."
+  ],
+  "max_offline_primary_error": 1.0761984598576602,
+  "max_offline_secondary_active_error": 0.8875738505191022,
+  "requested_next_decision": "Root review retained L->N and authorize exact bounded correction if warranted. No automatic new draw or extra bridge generated.",
+  "new_submission_after_review": false,
+  "migration_done": false,
+  "GD_created": false,
+  "engine_executed": false,
+  "source_accepted": false,
+  "normal_publication": false
+}

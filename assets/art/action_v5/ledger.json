@@ -1,0 +1,190 @@
+{
+  "task": "BL-011.01 hoe cardinal pilots",
+  "authorization": {
+    "included_generation_limit": 24,
+    "usd_limit": 0,
+    "scope": "E starter pilot independently accepted in Main; S/N pilots authorized next, own views and poses, no mass direction/family publication before review"
+  },
+  "initial_balance": {
+    "remaining": 898,
+    "used": 1102,
+    "total": 2000,
+    "usd": 0,
+    "source": "provenance/balance_before.json"
+  },
+  "external_changes": [
+    {
+      "owner": "cenario_coerente",
+      "job_id": "9d872482-4371-4cf9-ba4d-0223e42f569d",
+      "included_charged": 6,
+      "confirmed_by_owner": true,
+      "note": "Tree pilot, separate25gen budget; shared balance898 to892 before this task's completed charge."
+    },
+    {
+      "owner": "cenario_coerente",
+      "job_id": "24218b9c-c68a-44f9-a13b-adaca90996f1",
+      "included_charged": 5,
+      "confirmed_by_owner": true,
+      "note": "Rejected rock01; separate25generation budget."
+    },
+    {
+      "owner": "cenario_coerente",
+      "job_id": "9a35ad05-4508-49c3-9a99-51f46cb8a6a8",
+      "included_charged": 1,
+      "confirmed_by_owner": true,
+      "note": "Rock02 completed and rejected; kit ledger confirms1 included. Shared balance reconciliation885 equals898 minus6tree minus5rock01 minus1rock02 minus1hoe01."
+    },
+    {
+      "owner": "root_motion_v5",
+      "job_id": "707daff9-c682-4916-a603-9b3e26b0de46",
+      "included_charged": 1,
+      "confirmed_by_owner": true,
+      "note": "Independent dash east template, separate20generation budget. Reviewed and rejected for shrinking volume and suspended ending; not a hoe charge."
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "a28f50b8-d45a-45e9-b071-8e038306e901",
+      "group_id": "3a8f1e29-35f9-4572-b8c7-83cd26dedc9c",
+      "name": "hoe_east_v5_pilot_01",
+      "request": "hoe_east/source/request_04.json",
+      "receipt": "hoe_east/source/receipt_04.json",
+      "status": "completed_rejected",
+      "included_quoted": 1,
+      "included_reserved": 0,
+      "included_charged": 1,
+      "usd": 0,
+      "decision": "Rejected after native source inspection: chest-height punches, little separated grip, frontal torso inframe6; does not satisfy stationary east hoe dig-pull. No clip published.",
+      "source_frames": "hoe_east/source/frames/downloads.json",
+      "review": "hoe_east/source/contact_sheet_review_2x.png"
+    },
+    {
+      "job_id": "44de3a4c-74d2-45fa-a5e4-798ce7a0cbe8",
+      "name": "hoe_east_v5_skeleton_01",
+      "mode": "animate_with_skeleton_v3",
+      "request": "hoe_east/skeleton_01/request.json",
+      "receipt": "hoe_east/skeleton_01/receipt.json",
+      "guide": "hoe_east/skeleton_01/guide.json",
+      "status": "completed_rejected",
+      "included_quoted": 4,
+      "included_reserved": 0,
+      "included_charged": 4,
+      "usd": 0,
+      "decision": "Rejected after root and animation review: returned15 native64x64 frames have a baked hoe and soil in frames4-13, preventing replaceable equipment. Old post-contact guide also lowered the working edge below the feet. Source frames remain intact; no clip published.",
+      "result": "hoe_east/skeleton_01/result_summary.json",
+      "review": "hoe_east/skeleton_01/source_strip_review_2x.png"
+    },
+    {
+      "job_id": "50baadab-159b-4292-924f-d212c3065d84",
+      "name": "hoe_east_v5_skeleton_02_empty_hands",
+      "mode": "animate_with_skeleton_v3",
+      "request": "hoe_east/skeleton_02/request.json",
+      "receipt": "hoe_east/skeleton_02/receipt.json",
+      "guide": "hoe_east/skeleton_02/guide.json",
+      "status": "completed_e_starter_pilot_accepted",
+      "included_quoted": 4,
+      "included_reserved": 0,
+      "included_charged": 4,
+      "usd": 0,
+      "decision": "Root and independent QA accepted the E starter pilot in Main/input: 227 logic and 735 graphical checks, 251 frames, 9 contacts over30/60/144Hz; maximum edge error0.66 logical and hands0.77, stable sources. Prior bad-cadence attempt preserved. Only E tier0 authored; S/N and other tiers still absent, no normal production publication.",
+      "result": "hoe_east/skeleton_02/result_summary.json",
+      "source_frames": "hoe_east/skeleton_02/source_frames/downloads.json",
+      "review": "hoe_east/skeleton_02/sequence/evidence/review.mp4"
+    },
+    {
+      "job_id": "55b90f62-39e2-4358-a5d7-7ed84f09605e",
+      "name": "hoe_south_contact_probe_01",
+      "mode": "animate_with_skeleton_v3",
+      "request": "hoe_south_north/south/contact_probe_01/request.json",
+      "receipt": "hoe_south_north/south/contact_probe_01/receipt.json",
+      "guide": "hoe_south_north/south/contact_probe_01/guide.json",
+      "status": "completed_contact_probe_accepted_for_cardinal_cycle",
+      "included_quoted": 2,
+      "included_reserved": 0,
+      "included_charged": 2,
+      "usd": 0,
+      "decision": "Contact composition accepted as input to the own S/N cycles; independent final starter-cycle review accepted2026-10-21. See docs/evidence/e1_hoe_sn_independent_20261021; not a complete family publication."
+    },
+    {
+      "job_id": "c32d9c4c-3952-4d43-8c38-3ba86ab3db77",
+      "name": "hoe_north_contact_probe_01",
+      "mode": "animate_with_skeleton_v3",
+      "request": "hoe_south_north/north/contact_probe_01/request.json",
+      "receipt": "hoe_south_north/north/contact_probe_01/receipt.json",
+      "guide": "hoe_south_north/north/contact_probe_01/guide.json",
+      "status": "completed_contact_probe_accepted_for_cardinal_cycle",
+      "included_quoted": 2,
+      "included_reserved": 0,
+      "included_charged": 2,
+      "usd": 0,
+      "decision": "Contact composition accepted as input to the own S/N cycles; independent final starter-cycle review accepted2026-10-21. See docs/evidence/e1_hoe_sn_independent_20261021; not a complete family publication."
+    },
+    {
+      "name": "hoe_south_cycle_01",
+      "request": "hoe_south_north/south/cycle_01/request.json",
+      "status": "completed_starter_pilot_independently_accepted",
+      "job_id": "c287ea38-ffbb-4e07-b38f-14d80169810f",
+      "included_reserved": 0,
+      "included_charged": 4,
+      "usd": 0,
+      "receipt": "hoe_south_north/south/cycle_01/receipt.json",
+      "included_quoted": 4,
+      "decision": "Independent QA and root accepted S/N starter pilots2026-10-21: original body/anatomy/occlusion/contact sources frozen,227logic+735GPU each,251frames/9contacts/view. Full family/directions/materials and updated free-use input remain separate gates. No normal family publication."
+    },
+    {
+      "name": "hoe_north_cycle_01",
+      "request": "hoe_south_north/north/cycle_01/request.json",
+      "status": "completed_starter_pilot_independently_accepted",
+      "job_id": "212f1769-c5f6-4c39-adef-c595444a0bab",
+      "included_reserved": 0,
+      "included_charged": 4,
+      "usd": 0,
+      "receipt": "hoe_south_north/north/cycle_01/receipt.json",
+      "included_quoted": 4,
+      "decision": "Independent QA and root accepted S/N starter pilots2026-10-21: original body/anatomy/occlusion/contact sources frozen,227logic+735GPU each,251frames/9contacts/view. Full family/directions/materials and updated free-use input remain separate gates. No normal family publication."
+    }
+  ],
+  "validation_rejections": [
+    {
+      "request": "hoe_east/source/request_01.json",
+      "error": "ai_freedom must be integer; no job created"
+    },
+    {
+      "request": "hoe_east/source/request_02.json",
+      "error": "v3 frame_count must be even; no job created"
+    },
+    {
+      "request": "hoe_east/source/request_03.json",
+      "error": "subject_description applies only to PixMiniMax; no job created"
+    }
+  ],
+  "free_authoring": [
+    {
+      "drawing_id": "722a4498-24bf-44ba-98ba-d69083d90530",
+      "cost": 0,
+      "decision": "Rejected rounded silhouette; looks like rounded head rather than flat hoe blade.",
+      "path": "provenance/hoe_shape_v1_rejected.png"
+    },
+    {
+      "drawing_id": "3edb5421-38da-4b35-911d-1ad80c6505b5",
+      "cost": 0,
+      "decision": "Candidate flat blade; integrated review pending.",
+      "path": "equipment/hoe_starter_east.png",
+      "recipe": "equipment/hoe_starter_recipe.json"
+    }
+  ],
+  "totals": {
+    "included_reserved": 0,
+    "included_charged": 21,
+    "usd": 0
+  },
+  "remaining_authorized_after_reservation": 3,
+  "final_balance": null,
+  "restored_balance_before_skeleton": {
+    "remaining": 885,
+    "usd": 0,
+    "source": "provenance/restore_balance.json"
+  },
+  "recovery_note": "PC shutdown did not cancel remote jobs. Recovered existing completed E; download urllib403 resolved using the officially supported requests client, no authentication workaround and no duplicate generation.",
+  "review_update": "BL011.01 concluded2026-10-21;21/24 included charged unchanged; separate pickaxe ledger owns BL011.02."
+}

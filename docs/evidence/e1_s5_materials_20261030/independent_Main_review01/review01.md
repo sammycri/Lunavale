@@ -1,0 +1,31 @@
+# S5 — quatro materiais, parecer incremental independente
+
+**Favorável ao conjunto sul starter/cobre/ferro/lunar neste ensaio opt-in.** Pode seguir à próxima vista e às demais posições da família. Não aprova família 8×4, alcance contínuo, publicação normal ou encerramento da E1.
+
+Abri os 12 viewports originais **45,47,77,141,143,173,237,239,269,333,335,365**, mais quatro pranchas próprias com **72 recortes reais**: preparação, pré-contato, contato, rebote, recuperação e idle posterior, nas três posições de cada material. Os recortes têm caixa fixa112×128, câmera do relatório e nearest2×; as receitas estão nesta pasta. Os **384 PNGs originais** foram decodificados integralmente e conferidos contra os hashes de arquivo/RGBA. Não executei motor/janela e não alterei arte, código normal ou backlog.
+
+## Resultado visual
+
+Os quatro materiais mantêm o mesmo corpo, apoio, duas pegas e cabo rígido. As cores da própria ferramenta permanecem visíveis na preparação, descida e recolhimento; não identifiquei distorção nova de cabeçote ou troca para uma ferramenta de outro tier durante o gesto. Cobre é mais quente e menos contrastante com o chão que ferro/lunar, mas a silhueta continua reconhecível na amostra. K3 descomprime o tronco mantendo as mãos ligadas ao cabo; K4 e o idle posterior não retêm a ferramenta.
+
+O centro distante permite o gesto inteiro com a pedra intacta, sem efeito. Nos casos elegíveis starter, a pedra continua com HP1 e a faísca fica na junção já revisada. Nos tiers1–3, **a pedra desaparece no contato porque o golpe normal esgota HP2**; a faísca permanece no ponto onde a pedra estava, enquanto a arma recolhe, e expira antes do idle. Não tratei essa ausência correta como falha de render, nem usei a geometria ainda registrada em metadados como se a pedra continuasse visível. A preparação imediatamente anterior e o witness preparado antes do dano estabelecem o contexto de contato desses golpes.
+
+O texto normal **“+1 Minério de cobre” cruza o torso** após a depleção: referências concretas `frame_141.png` e `frame_143.png` (cobre, primeiro elegível), com o mesmo comportamento nos outros tiers que quebram a pedra. Não escondi HUD/partícula para aceitar arte. As mãos inferiores, cabo e cabeçote ainda podem ser lidos; isso não bloqueia este gate de material, mas **a legibilidade do feedback permanece pendente em BL-021**, ligada às recompensas físicas **BL-019.01**. Não há aceite de interface/feedback final nem de drops físicos: o lote exerce a recompensa instantânea atual do inventário.
+
+## Execução e material capturado
+
+Headless01: **36 casos, 1.464 observações, 13.207 checks/0**, quatro tiers × três posições × deltas30/60/144. GPU60_01: **12 casos, 384 PNGs, 5.611 checks/0**, quatro tiers × três posições60Hz. A navegação permanece60Hz. São passos de simulação determinística; não é medição de FPS de apresentação ou playtest humano. A ótica nova não cobre30/144Hz.
+
+Em todos os gestos, corpo, witness, paleta e fonte da ferramenta usam o **tier capturado na intenção/ação**, e não a seleção atual. O caso primeiro elegível60Hz de cada material aciona pausa/retomada, troca real para slot1 e upgrade público antes do contato. Starter→cobre, cobre→ferro e ferro→lunar mudam a seleção/hotbar sem mudar o golpe comprometido; lunar recusa novo upgrade. Exemplo: `frame_141.png` continua desenhando a picareta de cobre, embora a seleção já tenha passado a ferro e à enxada. A força registrada continua2, sem emprestar força3.
+
+Os tiers são alcançados por upgrades públicos, financiados com custos exatos somente no progresso privado do ensaio. Há57 receipts de progressão no headless e21 na GPU, todos únicos. Nenhum HP do minério é inflado para manter a pedra em cena. Forças1/2/3/4 produzem, respectivamente, HP1/0/0/0 no cobre originalHP2 elegível, sempre com um débito4 e um evento/mark. Os testes nativos executados conferem remoção, liberação das quatro células de colisão/navegação, cobre+1 e mineraçãoXP+8 uma única vez nos tiers que esgotam a pedra; parcial/negado não recompensam. Os deltas de inventário não foram acrescentados pelo revisor a um ledger independente ausente dos relatórios: esse aceite usa as assertions presentes na fonte limpa efetivamente executada.
+
+Todas as cinco chaves são visitadas e o token é consumido uma vez. A pausa real e a troca de seleção são exercidas por material; cancelamentos públicos por mapa/título preservam o ledger e não criam witness tardio. Os16 registros de lifecycle são quatro controles por material, não16 golpes danosos adicionais. Os48 Main (36+12) liberam os recursos e restauram seus overrides de progresso. Não é auditoria nova do arquivo de save pessoal inteiro.
+
+## Fonte, integridade e limites
+
+Auditoria independente: **6.365 verificações, zero falhas e560 arquivos fixados**. Confirmei diretamente os quatro PNGs normais200×56 por bytes/RGBA, alfa idêntico, geometria literal dos sete campos em todas as cinco poses e máscara metálica autoral de77 pixels igual entre materiais. Cada paleta ocorre no próprio cabeçote; paleta não recolore imagem. Corpo, rig, escala e relógio475/190 permanecem as fontes aceitas.
+
+As **166 fontes rastreadas** são iguais antes/depois e ao disco nos dois runs, com consoles/registros estritamente aprovados. Enumerei independentemente as **80 dependências estáticas literais** de scripts/cenas/recursos e conferi todas no mapa nativo. Isso inclui agora a base transitiva00cc e os ancestrais, resolvendo a lacuna de rastreabilidade do lote anterior; não é alegação de um grafo completo de todos os recursos carregados dinamicamente. Os12 contexts60Hz da GPU são literais aos respectivos contexts headless.
+
+A nova classe alinha explicitamente domínio0..3, tier da intenção, tier da ação, fonte do desenho e máscara/paleta do witness; os tiers extras de outras vistas são recusados para não herdar máscara starter inadequada. Outros desenhos continuam delegados. O cache verifica as fontes uma vez e mantém seis texturas (dois atlas corporais + quatro ferramentas). O wrapper normal de dano permanece herdado; alpha decide somente apresentação. Não há aprovação de ramo Main com witness recusado, frações/bordas contínuas, outras sete vistas, oclusão geral, feedback final, benchmark ou empacotamento PCK/Web/mobile. O próximo gate segue esses limites e não publica esta classe parcial.

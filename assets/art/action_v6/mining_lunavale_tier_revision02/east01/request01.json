@@ -1,0 +1,4644 @@
+{
+  "job": {
+    "canvas": [
+      40,
+      56
+    ],
+    "frame_count": 5,
+    "columns": 5,
+    "durations_ms": [
+      100,
+      40,
+      40,
+      220,
+      80
+    ],
+    "views": [
+      {
+        "id": "e-iron02",
+        "offset": [
+          0,
+          0
+        ]
+      },
+      {
+        "id": "e-lunar02",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": false,
+    "body_prefix": "Tool",
+    "require_clear_border": true,
+    "overview_scale": 5
+  },
+  "scene": {
+    "version": 1,
+    "template": "layered-drawing-v1",
+    "palette": {
+      "ink": "#242a2a",
+      "wood_dark": "#593b29",
+      "wood_mid": "#8b5b34",
+      "wood_light": "#bd8a4e",
+      "iron_steel_dark": "#344955",
+      "iron_steel_mid": "#6d8793",
+      "iron_steel_light": "#d4dfd5",
+      "iron_collar": "#a9bfc2",
+      "lunar_steel_dark": "#284b58",
+      "lunar_steel_mid": "#558b91",
+      "lunar_steel_light": "#c0dfcf",
+      "lunar_collar": "#6bc2b4"
+    },
+    "layers": [
+      {
+        "id": "tool",
+        "name": "Tool - own core material planes"
+      },
+      {
+        "id": "collar",
+        "name": "Tool - tier-specific constructed collar"
+      }
+    ],
+    "views": {
+      "e-iron02": {
+        "parts": {},
+        "nodes": {
+          "tool": {
+            "layer": "tool",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    16,
+                    13
+                  ],
+                  [
+                    16,
+                    31
+                  ],
+                  [
+                    15,
+                    34
+                  ],
+                  [
+                    13,
+                    34
+                  ],
+                  [
+                    12,
+                    32
+                  ]
+                ],
+                "color": "wood_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    14,
+                    14
+                  ],
+                  [
+                    14,
+                    32
+                  ]
+                ],
+                "color": "wood_mid",
+                "stroke_width": 2
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    13,
+                    15
+                  ],
+                  [
+                    13,
+                    28
+                  ]
+                ],
+                "color": "wood_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    13,
+                    30
+                  ],
+                  [
+                    15,
+                    30
+                  ]
+                ],
+                "color": "wood_dark",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    14,
+                    32,
+                    "wood_mid"
+                  ],
+                  [
+                    14,
+                    24,
+                    "wood_mid"
+                  ]
+                ]
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    18,
+                    10
+                  ],
+                  [
+                    21,
+                    11
+                  ],
+                  [
+                    23,
+                    13
+                  ],
+                  [
+                    24,
+                    16
+                  ],
+                  [
+                    21,
+                    14
+                  ],
+                  [
+                    18,
+                    13
+                  ],
+                  [
+                    15,
+                    14
+                  ]
+                ],
+                "color": "iron_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    16,
+                    11
+                  ],
+                  [
+                    19,
+                    11
+                  ],
+                  [
+                    21,
+                    12
+                  ],
+                  [
+                    23,
+                    15
+                  ],
+                  [
+                    20,
+                    13
+                  ],
+                  [
+                    17,
+                    12
+                  ]
+                ],
+                "color": "iron_steel_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    17,
+                    11
+                  ],
+                  [
+                    20,
+                    12
+                  ],
+                  [
+                    22,
+                    14
+                  ]
+                ],
+                "color": "iron_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    13,
+                    11
+                  ],
+                  [
+                    10,
+                    11
+                  ],
+                  [
+                    8,
+                    12
+                  ],
+                  [
+                    7,
+                    14
+                  ],
+                  [
+                    10,
+                    13
+                  ],
+                  [
+                    13,
+                    14
+                  ]
+                ],
+                "color": "iron_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    10,
+                    12
+                  ],
+                  [
+                    9,
+                    13
+                  ],
+                  [
+                    12,
+                    13
+                  ]
+                ],
+                "color": "iron_steel_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    10,
+                    12
+                  ],
+                  [
+                    11,
+                    12
+                  ]
+                ],
+                "color": "iron_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    10
+                  ],
+                  [
+                    15,
+                    10
+                  ],
+                  [
+                    17,
+                    12
+                  ],
+                  [
+                    16,
+                    14
+                  ],
+                  [
+                    13,
+                    15
+                  ],
+                  [
+                    11,
+                    13
+                  ],
+                  [
+                    11,
+                    11
+                  ]
+                ],
+                "color": "iron_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    11
+                  ],
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    16,
+                    12
+                  ],
+                  [
+                    14,
+                    13
+                  ],
+                  [
+                    12,
+                    12
+                  ]
+                ],
+                "color": "iron_steel_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    13,
+                    14
+                  ],
+                  [
+                    15,
+                    13
+                  ]
+                ],
+                "color": "iron_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    13,
+                    11,
+                    "wood_dark"
+                  ],
+                  [
+                    14,
+                    11,
+                    "wood_light"
+                  ]
+                ]
+              }
+            ]
+          },
+          "collar": {
+            "layer": "collar",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    11,
+                    12
+                  ],
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    12,
+                    15
+                  ],
+                  [
+                    12,
+                    16
+                  ],
+                  [
+                    10,
+                    16
+                  ],
+                  [
+                    10,
+                    14
+                  ],
+                  [
+                    11,
+                    14
+                  ]
+                ],
+                "color": "iron_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    12,
+                    15
+                  ]
+                ],
+                "color": "iron_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    16,
+                    12
+                  ],
+                  [
+                    17,
+                    12
+                  ],
+                  [
+                    17,
+                    14
+                  ],
+                  [
+                    18,
+                    14
+                  ],
+                  [
+                    18,
+                    16
+                  ],
+                  [
+                    17,
+                    17
+                  ],
+                  [
+                    16,
+                    16
+                  ]
+                ],
+                "color": "iron_steel_mid",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    17,
+                    12
+                  ],
+                  [
+                    17,
+                    14
+                  ]
+                ],
+                "color": "iron_collar",
+                "stroke_width": 1
+              }
+            ]
+          }
+        },
+        "poses": {
+          "raised": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      14
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      15
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      18,
+                      10
+                    ],
+                    [
+                      21,
+                      11
+                    ],
+                    [
+                      23,
+                      13
+                    ],
+                    [
+                      24,
+                      16
+                    ],
+                    [
+                      21,
+                      14
+                    ],
+                    [
+                      18,
+                      13
+                    ],
+                    [
+                      15,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      11
+                    ],
+                    [
+                      19,
+                      11
+                    ],
+                    [
+                      21,
+                      12
+                    ],
+                    [
+                      23,
+                      15
+                    ],
+                    [
+                      20,
+                      13
+                    ],
+                    [
+                      17,
+                      12
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      11
+                    ],
+                    [
+                      20,
+                      12
+                    ],
+                    [
+                      22,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      11
+                    ],
+                    [
+                      10,
+                      11
+                    ],
+                    [
+                      8,
+                      12
+                    ],
+                    [
+                      7,
+                      14
+                    ],
+                    [
+                      10,
+                      13
+                    ],
+                    [
+                      13,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      10,
+                      12
+                    ],
+                    [
+                      9,
+                      13
+                    ],
+                    [
+                      12,
+                      13
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      12
+                    ],
+                    [
+                      11,
+                      12
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      10
+                    ],
+                    [
+                      15,
+                      10
+                    ],
+                    [
+                      17,
+                      12
+                    ],
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      13,
+                      15
+                    ],
+                    [
+                      11,
+                      13
+                    ],
+                    [
+                      11,
+                      11
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      11
+                    ],
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      16,
+                      12
+                    ],
+                    [
+                      14,
+                      13
+                    ],
+                    [
+                      12,
+                      12
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      13,
+                      14
+                    ],
+                    [
+                      15,
+                      13
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      11,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      11,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      12
+                    ],
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      12,
+                      15
+                    ],
+                    [
+                      12,
+                      16
+                    ],
+                    [
+                      10,
+                      16
+                    ],
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      11,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      12
+                    ],
+                    [
+                      17,
+                      12
+                    ],
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      18,
+                      14
+                    ],
+                    [
+                      18,
+                      16
+                    ],
+                    [
+                      17,
+                      17
+                    ],
+                    [
+                      16,
+                      16
+                    ]
+                  ],
+                  "color": "iron_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      12
+                    ],
+                    [
+                      17,
+                      14
+                    ]
+                  ],
+                  "color": "iron_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          },
+          "advance": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      15
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      16
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      18,
+                      11
+                    ],
+                    [
+                      20,
+                      12
+                    ],
+                    [
+                      22,
+                      14
+                    ],
+                    [
+                      23,
+                      17
+                    ],
+                    [
+                      21,
+                      15
+                    ],
+                    [
+                      18,
+                      14
+                    ],
+                    [
+                      15,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      12
+                    ],
+                    [
+                      18,
+                      12
+                    ],
+                    [
+                      20,
+                      13
+                    ],
+                    [
+                      22,
+                      16
+                    ],
+                    [
+                      20,
+                      14
+                    ],
+                    [
+                      17,
+                      13
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      12
+                    ],
+                    [
+                      19,
+                      13
+                    ],
+                    [
+                      21,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      12
+                    ],
+                    [
+                      11,
+                      12
+                    ],
+                    [
+                      9,
+                      13
+                    ],
+                    [
+                      8,
+                      15
+                    ],
+                    [
+                      11,
+                      14
+                    ],
+                    [
+                      13,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      10,
+                      13
+                    ],
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      12,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      13
+                    ],
+                    [
+                      11,
+                      13
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      11
+                    ],
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      17,
+                      13
+                    ],
+                    [
+                      16,
+                      15
+                    ],
+                    [
+                      13,
+                      16
+                    ],
+                    [
+                      11,
+                      14
+                    ],
+                    [
+                      11,
+                      12
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      14,
+                      14
+                    ],
+                    [
+                      12,
+                      13
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      13,
+                      15
+                    ],
+                    [
+                      15,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      12,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      12,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      13
+                    ],
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      12,
+                      16
+                    ],
+                    [
+                      12,
+                      17
+                    ],
+                    [
+                      10,
+                      17
+                    ],
+                    [
+                      10,
+                      15
+                    ],
+                    [
+                      11,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      12,
+                      16
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      17,
+                      13
+                    ],
+                    [
+                      17,
+                      15
+                    ],
+                    [
+                      18,
+                      15
+                    ],
+                    [
+                      18,
+                      17
+                    ],
+                    [
+                      17,
+                      18
+                    ],
+                    [
+                      16,
+                      17
+                    ]
+                  ],
+                  "color": "iron_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      13
+                    ],
+                    [
+                      17,
+                      15
+                    ]
+                  ],
+                  "color": "iron_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          },
+          "contact": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      15
+                    ],
+                    [
+                      15,
+                      14
+                    ],
+                    [
+                      16,
+                      16
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      17
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      13
+                    ],
+                    [
+                      17,
+                      11
+                    ],
+                    [
+                      18,
+                      8
+                    ],
+                    [
+                      20,
+                      6
+                    ],
+                    [
+                      20,
+                      10
+                    ],
+                    [
+                      18,
+                      14
+                    ],
+                    [
+                      16,
+                      16
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      18,
+                      10
+                    ],
+                    [
+                      19,
+                      8
+                    ],
+                    [
+                      19,
+                      11
+                    ],
+                    [
+                      17,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      19,
+                      8
+                    ],
+                    [
+                      18,
+                      11
+                    ],
+                    [
+                      17,
+                      13
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      14
+                    ],
+                    [
+                      11,
+                      13
+                    ],
+                    [
+                      9,
+                      14
+                    ],
+                    [
+                      8,
+                      16
+                    ],
+                    [
+                      11,
+                      15
+                    ],
+                    [
+                      13,
+                      16
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      9,
+                      15
+                    ],
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      11,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      16,
+                      17
+                    ],
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      11,
+                      16
+                    ],
+                    [
+                      11,
+                      14
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      15,
+                      13
+                    ],
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      14,
+                      16
+                    ],
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      13,
+                      17
+                    ],
+                    [
+                      15,
+                      16
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      13,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      13,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      14
+                    ],
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      12,
+                      17
+                    ],
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      10,
+                      18
+                    ],
+                    [
+                      10,
+                      16
+                    ],
+                    [
+                      11,
+                      16
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      12,
+                      17
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      17,
+                      16
+                    ],
+                    [
+                      18,
+                      16
+                    ],
+                    [
+                      18,
+                      18
+                    ],
+                    [
+                      17,
+                      19
+                    ],
+                    [
+                      16,
+                      18
+                    ]
+                  ],
+                  "color": "iron_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      17,
+                      16
+                    ]
+                  ],
+                  "color": "iron_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          },
+          "recover": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      19
+                    ],
+                    [
+                      15,
+                      18
+                    ],
+                    [
+                      16,
+                      20
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      21
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      22
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      17
+                    ],
+                    [
+                      17,
+                      15
+                    ],
+                    [
+                      20,
+                      12
+                    ],
+                    [
+                      20,
+                      15
+                    ],
+                    [
+                      18,
+                      18
+                    ],
+                    [
+                      16,
+                      20
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      17
+                    ],
+                    [
+                      18,
+                      15
+                    ],
+                    [
+                      19,
+                      14
+                    ],
+                    [
+                      19,
+                      16
+                    ],
+                    [
+                      17,
+                      19
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      19,
+                      14
+                    ],
+                    [
+                      18,
+                      16
+                    ],
+                    [
+                      17,
+                      17
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      11,
+                      17
+                    ],
+                    [
+                      9,
+                      18
+                    ],
+                    [
+                      8,
+                      20
+                    ],
+                    [
+                      11,
+                      19
+                    ],
+                    [
+                      13,
+                      20
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      10,
+                      18
+                    ],
+                    [
+                      9,
+                      19
+                    ],
+                    [
+                      12,
+                      19
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      18
+                    ],
+                    [
+                      11,
+                      18
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      16
+                    ],
+                    [
+                      15,
+                      16
+                    ],
+                    [
+                      17,
+                      18
+                    ],
+                    [
+                      16,
+                      21
+                    ],
+                    [
+                      13,
+                      22
+                    ],
+                    [
+                      11,
+                      20
+                    ],
+                    [
+                      11,
+                      18
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      17
+                    ],
+                    [
+                      15,
+                      17
+                    ],
+                    [
+                      16,
+                      18
+                    ],
+                    [
+                      14,
+                      20
+                    ],
+                    [
+                      12,
+                      19
+                    ]
+                  ],
+                  "color": "iron_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      13,
+                      21
+                    ],
+                    [
+                      15,
+                      20
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      17,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      17,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      18
+                    ],
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      12,
+                      20
+                    ],
+                    [
+                      12,
+                      21
+                    ],
+                    [
+                      10,
+                      21
+                    ],
+                    [
+                      10,
+                      20
+                    ],
+                    [
+                      11,
+                      20
+                    ]
+                  ],
+                  "color": "iron_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      12,
+                      20
+                    ]
+                  ],
+                  "color": "iron_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      18
+                    ],
+                    [
+                      17,
+                      18
+                    ],
+                    [
+                      18,
+                      19
+                    ],
+                    [
+                      18,
+                      20
+                    ],
+                    [
+                      17,
+                      21
+                    ],
+                    [
+                      16,
+                      20
+                    ]
+                  ],
+                  "color": "iron_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      18
+                    ],
+                    [
+                      18,
+                      19
+                    ]
+                  ],
+                  "color": "iron_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          }
+        },
+        "frames": [
+          "raised",
+          "advance",
+          "contact",
+          "contact",
+          "recover"
+        ]
+      },
+      "e-lunar02": {
+        "parts": {},
+        "nodes": {
+          "tool": {
+            "layer": "tool",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    16,
+                    13
+                  ],
+                  [
+                    16,
+                    31
+                  ],
+                  [
+                    15,
+                    34
+                  ],
+                  [
+                    13,
+                    34
+                  ],
+                  [
+                    12,
+                    32
+                  ]
+                ],
+                "color": "wood_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    14,
+                    14
+                  ],
+                  [
+                    14,
+                    32
+                  ]
+                ],
+                "color": "wood_mid",
+                "stroke_width": 2
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    13,
+                    15
+                  ],
+                  [
+                    13,
+                    28
+                  ]
+                ],
+                "color": "wood_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    13,
+                    30
+                  ],
+                  [
+                    15,
+                    30
+                  ]
+                ],
+                "color": "wood_dark",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    14,
+                    32,
+                    "wood_mid"
+                  ],
+                  [
+                    14,
+                    24,
+                    "wood_mid"
+                  ]
+                ]
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    18,
+                    10
+                  ],
+                  [
+                    21,
+                    11
+                  ],
+                  [
+                    23,
+                    13
+                  ],
+                  [
+                    24,
+                    16
+                  ],
+                  [
+                    21,
+                    14
+                  ],
+                  [
+                    18,
+                    13
+                  ],
+                  [
+                    15,
+                    14
+                  ]
+                ],
+                "color": "lunar_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    16,
+                    11
+                  ],
+                  [
+                    19,
+                    11
+                  ],
+                  [
+                    21,
+                    12
+                  ],
+                  [
+                    23,
+                    15
+                  ],
+                  [
+                    20,
+                    13
+                  ],
+                  [
+                    17,
+                    12
+                  ]
+                ],
+                "color": "lunar_steel_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    17,
+                    11
+                  ],
+                  [
+                    20,
+                    12
+                  ],
+                  [
+                    22,
+                    14
+                  ]
+                ],
+                "color": "lunar_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    13,
+                    11
+                  ],
+                  [
+                    10,
+                    11
+                  ],
+                  [
+                    8,
+                    12
+                  ],
+                  [
+                    7,
+                    14
+                  ],
+                  [
+                    10,
+                    13
+                  ],
+                  [
+                    13,
+                    14
+                  ]
+                ],
+                "color": "lunar_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    10,
+                    12
+                  ],
+                  [
+                    9,
+                    13
+                  ],
+                  [
+                    12,
+                    13
+                  ]
+                ],
+                "color": "lunar_steel_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    10,
+                    12
+                  ],
+                  [
+                    11,
+                    12
+                  ]
+                ],
+                "color": "lunar_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    10
+                  ],
+                  [
+                    15,
+                    10
+                  ],
+                  [
+                    17,
+                    12
+                  ],
+                  [
+                    16,
+                    14
+                  ],
+                  [
+                    13,
+                    15
+                  ],
+                  [
+                    11,
+                    13
+                  ],
+                  [
+                    11,
+                    11
+                  ]
+                ],
+                "color": "lunar_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    12,
+                    11
+                  ],
+                  [
+                    15,
+                    11
+                  ],
+                  [
+                    16,
+                    12
+                  ],
+                  [
+                    14,
+                    13
+                  ],
+                  [
+                    12,
+                    12
+                  ]
+                ],
+                "color": "lunar_steel_mid"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    12,
+                    12
+                  ],
+                  [
+                    13,
+                    14
+                  ],
+                  [
+                    15,
+                    13
+                  ]
+                ],
+                "color": "lunar_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    13,
+                    11,
+                    "wood_dark"
+                  ],
+                  [
+                    14,
+                    11,
+                    "wood_light"
+                  ]
+                ]
+              }
+            ]
+          },
+          "collar": {
+            "layer": "collar",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    11,
+                    12
+                  ],
+                  [
+                    12,
+                    13
+                  ],
+                  [
+                    12,
+                    14
+                  ],
+                  [
+                    11,
+                    15
+                  ],
+                  [
+                    10,
+                    15
+                  ],
+                  [
+                    10,
+                    14
+                  ]
+                ],
+                "color": "lunar_steel_mid",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    12,
+                    13
+                  ],
+                  [
+                    12,
+                    14
+                  ]
+                ],
+                "color": "lunar_steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    16,
+                    12
+                  ],
+                  [
+                    17,
+                    13
+                  ],
+                  [
+                    18,
+                    14
+                  ],
+                  [
+                    18,
+                    15
+                  ],
+                  [
+                    17,
+                    17
+                  ],
+                  [
+                    16,
+                    16
+                  ]
+                ],
+                "color": "lunar_steel_dark",
+                "outline": "ink",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    17,
+                    13
+                  ],
+                  [
+                    18,
+                    14
+                  ]
+                ],
+                "color": "lunar_collar",
+                "stroke_width": 1
+              }
+            ]
+          }
+        },
+        "poses": {
+          "raised": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      14
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      15
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      18,
+                      10
+                    ],
+                    [
+                      21,
+                      11
+                    ],
+                    [
+                      23,
+                      13
+                    ],
+                    [
+                      24,
+                      16
+                    ],
+                    [
+                      21,
+                      14
+                    ],
+                    [
+                      18,
+                      13
+                    ],
+                    [
+                      15,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      11
+                    ],
+                    [
+                      19,
+                      11
+                    ],
+                    [
+                      21,
+                      12
+                    ],
+                    [
+                      23,
+                      15
+                    ],
+                    [
+                      20,
+                      13
+                    ],
+                    [
+                      17,
+                      12
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      11
+                    ],
+                    [
+                      20,
+                      12
+                    ],
+                    [
+                      22,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      11
+                    ],
+                    [
+                      10,
+                      11
+                    ],
+                    [
+                      8,
+                      12
+                    ],
+                    [
+                      7,
+                      14
+                    ],
+                    [
+                      10,
+                      13
+                    ],
+                    [
+                      13,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      10,
+                      12
+                    ],
+                    [
+                      9,
+                      13
+                    ],
+                    [
+                      12,
+                      13
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      12
+                    ],
+                    [
+                      11,
+                      12
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      10
+                    ],
+                    [
+                      15,
+                      10
+                    ],
+                    [
+                      17,
+                      12
+                    ],
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      13,
+                      15
+                    ],
+                    [
+                      11,
+                      13
+                    ],
+                    [
+                      11,
+                      11
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      11
+                    ],
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      16,
+                      12
+                    ],
+                    [
+                      14,
+                      13
+                    ],
+                    [
+                      12,
+                      12
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      13,
+                      14
+                    ],
+                    [
+                      15,
+                      13
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      11,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      11,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      12
+                    ],
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      11,
+                      15
+                    ],
+                    [
+                      10,
+                      15
+                    ],
+                    [
+                      10,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      12,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      12
+                    ],
+                    [
+                      17,
+                      13
+                    ],
+                    [
+                      18,
+                      14
+                    ],
+                    [
+                      18,
+                      15
+                    ],
+                    [
+                      17,
+                      17
+                    ],
+                    [
+                      16,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      13
+                    ],
+                    [
+                      18,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          },
+          "advance": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      15
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      16
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      18,
+                      11
+                    ],
+                    [
+                      20,
+                      12
+                    ],
+                    [
+                      22,
+                      14
+                    ],
+                    [
+                      23,
+                      17
+                    ],
+                    [
+                      21,
+                      15
+                    ],
+                    [
+                      18,
+                      14
+                    ],
+                    [
+                      15,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      12
+                    ],
+                    [
+                      18,
+                      12
+                    ],
+                    [
+                      20,
+                      13
+                    ],
+                    [
+                      22,
+                      16
+                    ],
+                    [
+                      20,
+                      14
+                    ],
+                    [
+                      17,
+                      13
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      12
+                    ],
+                    [
+                      19,
+                      13
+                    ],
+                    [
+                      21,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      12
+                    ],
+                    [
+                      11,
+                      12
+                    ],
+                    [
+                      9,
+                      13
+                    ],
+                    [
+                      8,
+                      15
+                    ],
+                    [
+                      11,
+                      14
+                    ],
+                    [
+                      13,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      10,
+                      13
+                    ],
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      12,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      13
+                    ],
+                    [
+                      11,
+                      13
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      11
+                    ],
+                    [
+                      15,
+                      11
+                    ],
+                    [
+                      17,
+                      13
+                    ],
+                    [
+                      16,
+                      15
+                    ],
+                    [
+                      13,
+                      16
+                    ],
+                    [
+                      11,
+                      14
+                    ],
+                    [
+                      11,
+                      12
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      14,
+                      14
+                    ],
+                    [
+                      12,
+                      13
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      13,
+                      15
+                    ],
+                    [
+                      15,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      12,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      12,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      13
+                    ],
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      12,
+                      15
+                    ],
+                    [
+                      11,
+                      16
+                    ],
+                    [
+                      10,
+                      16
+                    ],
+                    [
+                      10,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      18,
+                      15
+                    ],
+                    [
+                      18,
+                      16
+                    ],
+                    [
+                      17,
+                      18
+                    ],
+                    [
+                      16,
+                      17
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      18,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          },
+          "contact": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      15
+                    ],
+                    [
+                      15,
+                      14
+                    ],
+                    [
+                      16,
+                      16
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      17
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      13
+                    ],
+                    [
+                      17,
+                      11
+                    ],
+                    [
+                      18,
+                      8
+                    ],
+                    [
+                      20,
+                      6
+                    ],
+                    [
+                      20,
+                      10
+                    ],
+                    [
+                      18,
+                      14
+                    ],
+                    [
+                      16,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      13
+                    ],
+                    [
+                      18,
+                      10
+                    ],
+                    [
+                      19,
+                      8
+                    ],
+                    [
+                      19,
+                      11
+                    ],
+                    [
+                      17,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      19,
+                      8
+                    ],
+                    [
+                      18,
+                      11
+                    ],
+                    [
+                      17,
+                      13
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      14
+                    ],
+                    [
+                      11,
+                      13
+                    ],
+                    [
+                      9,
+                      14
+                    ],
+                    [
+                      8,
+                      16
+                    ],
+                    [
+                      11,
+                      15
+                    ],
+                    [
+                      13,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      9,
+                      15
+                    ],
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      14
+                    ],
+                    [
+                      11,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      12
+                    ],
+                    [
+                      15,
+                      12
+                    ],
+                    [
+                      17,
+                      14
+                    ],
+                    [
+                      16,
+                      17
+                    ],
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      11,
+                      16
+                    ],
+                    [
+                      11,
+                      14
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      13
+                    ],
+                    [
+                      15,
+                      13
+                    ],
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      14,
+                      16
+                    ],
+                    [
+                      12,
+                      15
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      14
+                    ],
+                    [
+                      13,
+                      17
+                    ],
+                    [
+                      15,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      13,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      13,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      14
+                    ],
+                    [
+                      12,
+                      15
+                    ],
+                    [
+                      12,
+                      16
+                    ],
+                    [
+                      11,
+                      17
+                    ],
+                    [
+                      10,
+                      17
+                    ],
+                    [
+                      10,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      15
+                    ],
+                    [
+                      12,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      14
+                    ],
+                    [
+                      17,
+                      15
+                    ],
+                    [
+                      18,
+                      16
+                    ],
+                    [
+                      18,
+                      17
+                    ],
+                    [
+                      17,
+                      19
+                    ],
+                    [
+                      16,
+                      18
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      15
+                    ],
+                    [
+                      18,
+                      16
+                    ]
+                  ],
+                  "color": "lunar_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          },
+          "recover": {
+            "tool": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      19
+                    ],
+                    [
+                      15,
+                      18
+                    ],
+                    [
+                      16,
+                      20
+                    ],
+                    [
+                      16,
+                      31
+                    ],
+                    [
+                      15,
+                      34
+                    ],
+                    [
+                      13,
+                      34
+                    ],
+                    [
+                      12,
+                      32
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      14,
+                      21
+                    ],
+                    [
+                      14,
+                      32
+                    ]
+                  ],
+                  "color": "wood_mid",
+                  "stroke_width": 2
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      22
+                    ],
+                    [
+                      13,
+                      28
+                    ]
+                  ],
+                  "color": "wood_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      13,
+                      30
+                    ],
+                    [
+                      15,
+                      30
+                    ]
+                  ],
+                  "color": "wood_dark",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      14,
+                      32,
+                      "wood_mid"
+                    ],
+                    [
+                      14,
+                      24,
+                      "wood_mid"
+                    ]
+                  ]
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      15,
+                      17
+                    ],
+                    [
+                      17,
+                      15
+                    ],
+                    [
+                      20,
+                      12
+                    ],
+                    [
+                      20,
+                      15
+                    ],
+                    [
+                      18,
+                      18
+                    ],
+                    [
+                      16,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      17
+                    ],
+                    [
+                      18,
+                      15
+                    ],
+                    [
+                      19,
+                      14
+                    ],
+                    [
+                      19,
+                      16
+                    ],
+                    [
+                      17,
+                      19
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      19,
+                      14
+                    ],
+                    [
+                      18,
+                      16
+                    ],
+                    [
+                      17,
+                      17
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      13,
+                      18
+                    ],
+                    [
+                      11,
+                      17
+                    ],
+                    [
+                      9,
+                      18
+                    ],
+                    [
+                      8,
+                      20
+                    ],
+                    [
+                      11,
+                      19
+                    ],
+                    [
+                      13,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      10,
+                      18
+                    ],
+                    [
+                      9,
+                      19
+                    ],
+                    [
+                      12,
+                      19
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      10,
+                      18
+                    ],
+                    [
+                      11,
+                      18
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      16
+                    ],
+                    [
+                      15,
+                      16
+                    ],
+                    [
+                      17,
+                      18
+                    ],
+                    [
+                      16,
+                      21
+                    ],
+                    [
+                      13,
+                      22
+                    ],
+                    [
+                      11,
+                      20
+                    ],
+                    [
+                      11,
+                      18
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      12,
+                      17
+                    ],
+                    [
+                      15,
+                      17
+                    ],
+                    [
+                      16,
+                      18
+                    ],
+                    [
+                      14,
+                      20
+                    ],
+                    [
+                      12,
+                      19
+                    ]
+                  ],
+                  "color": "lunar_steel_mid"
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      18
+                    ],
+                    [
+                      13,
+                      21
+                    ],
+                    [
+                      15,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "pixels",
+                  "pixels": [
+                    [
+                      13,
+                      17,
+                      "wood_dark"
+                    ],
+                    [
+                      14,
+                      17,
+                      "wood_light"
+                    ]
+                  ]
+                }
+              ]
+            },
+            "collar": {
+              "draw": [
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      11,
+                      18
+                    ],
+                    [
+                      12,
+                      19
+                    ],
+                    [
+                      12,
+                      20
+                    ],
+                    [
+                      11,
+                      21
+                    ],
+                    [
+                      10,
+                      21
+                    ],
+                    [
+                      10,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_steel_mid",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      12,
+                      19
+                    ],
+                    [
+                      12,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_steel_light",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "polygon",
+                  "points": [
+                    [
+                      16,
+                      18
+                    ],
+                    [
+                      17,
+                      19
+                    ],
+                    [
+                      18,
+                      20
+                    ],
+                    [
+                      17,
+                      21
+                    ],
+                    [
+                      16,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_steel_dark",
+                  "outline": "ink",
+                  "stroke_width": 1
+                },
+                {
+                  "op": "path",
+                  "points": [
+                    [
+                      17,
+                      19
+                    ],
+                    [
+                      18,
+                      20
+                    ]
+                  ],
+                  "color": "lunar_collar",
+                  "stroke_width": 1
+                }
+              ]
+            }
+          }
+        },
+        "frames": [
+          "raised",
+          "advance",
+          "contact",
+          "contact",
+          "recover"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "scope": "Read-only final static endpoint review. No engine/import/recapture/search/art/snapshot duplication.",
+  "verdict": "FAVORABLE_STATIC_G0_SHORT_TAIL_ENDPOINT_ONLY",
+  "existing_index_sha256": "cd229c5164748904a0ac0f4df40d673e9d8cf4f1e6b5d0e161ab67c1d8f7e353",
+  "existing_index_files_verified": 824,
+  "preparation_index_sha256": "b6cc782852a02441e875bc0ba0284772e268919f02ac955a4ccbb725461effad",
+  "preparation_files_verified": 17,
+  "captured_Main_sources_current_exact": 378,
+  "source_short_path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+  "source_short_sha256": "744523ff5662e4f86061f6d92c19c74649e1ea528d3c28f460d4c19de66db215",
+  "native_resource_evidence": {
+    "import_metadata": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png.import",
+    "import_metadata_sha256": "e15e1c55942f0d36d60d43a700357bae59288bbce675c9a821cecec6b090083a",
+    "imported_resource": "res://.godot/imported/east.png-4c9f234a183b93420d1a45e66fd9bea1.ctex",
+    "imported_resource_sha256": "7bb8a5d61c0efafab944133b3e2155007c250a74e80fbe0c250e6d6b5fe5e46d",
+    "native_resource": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+    "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+    "size": "(40.0, 56.0)"
+  },
+  "observations": [
+    {
+      "context": "clean",
+      "source_mode": "canonical_stroke",
+      "original_Main_motion_phase": 0.0,
+      "selected_static_phase": 0.433,
+      "primary_real": [
+        29,
+        39
+      ],
+      "secondary_real": [
+        36,
+        37
+      ],
+      "fixed_native_tool_origin": [
+        28.765583038330078,
+        38.648582458496094
+      ],
+      "primary_error": 1.0504834651947021,
+      "secondary_error": 1.4656486511230469,
+      "world_split": false,
+      "synthetic_contact_injected": false
+    },
+    {
+      "context": "ore_front",
+      "source_mode": "canonical_stroke",
+      "original_Main_motion_phase": 0.0,
+      "selected_static_phase": 0.433,
+      "primary_real": [
+        29,
+        39
+      ],
+      "secondary_real": [
+        36,
+        37
+      ],
+      "fixed_native_tool_origin": [
+        28.765583038330078,
+        38.648582458496094
+      ],
+      "primary_error": 1.0504834651947021,
+      "secondary_error": 1.4656486511230469,
+      "world_split": true,
+      "synthetic_contact_injected": false
+    },
+    {
+      "context": "ore_behind",
+      "source_mode": "canonical_stroke",
+      "original_Main_motion_phase": 0.0,
+      "selected_static_phase": 0.433,
+      "primary_real": [
+        29,
+        39
+      ],
+      "secondary_real": [
+        36,
+        37
+      ],
+      "fixed_native_tool_origin": [
+        28.765583038330078,
+        38.648582458496094
+      ],
+      "primary_error": 1.0504834651947021,
+      "secondary_error": 1.4656486511230469,
+      "world_split": false,
+      "synthetic_contact_injected": false
+    }
+  ],
+  "viewed_boards_sha256": {
+    "G0_Main_contexts_1x.png": "2554964a04d2643c43d2763fdc5652defcf54c53a630ed4edd71c0bf01457404",
+    "G0_Main_contexts_4x.png": "d421ad4a6291b3135610a7811807d61b2b3429294647c92d990f5f6595cf99f9",
+    "G0_Main_hands_8x.png": "693038b27a71b63e878ea388fcf90329dddfc69f76564bcdea47ee9b6fd67529"
+  },
+  "audit_readback": {
+    "original_passed": 222,
+    "original_failed": 0
+  },
+  "project_sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+  "old_index_and_artifacts_changed": false,
+  "observer_attempt01": "INVALID path handling only; preserved readback_attempt01_invalid.log. This readback strips res:// before reading files."
+}

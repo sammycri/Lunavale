@@ -1,0 +1,1207 @@
+{
+  "schema": "lv_SW8_presentation_candidate01",
+  "status": "pending_actual_Main_temporal_recovery_review",
+  "publication": false,
+  "family": "pickaxe",
+  "direction": "down_left",
+  "tier": 0,
+  "duration_ms": 475,
+  "contact_ms": 190,
+  "contact_source_cycle_index": 3,
+  "contact_logical_legacy_index": 2,
+  "visual_starts_ms": [
+    0,
+    60,
+    150,
+    190,
+    230,
+    330,
+    370,
+    400
+  ],
+  "visual_durations_ms": [
+    60,
+    90,
+    40,
+    40,
+    100,
+    40,
+    30,
+    75
+  ],
+  "contracts": {
+    "legacy": {
+      "schema": "authored_SW_native_cycle_review1",
+      "review_id": "SW_cycle_source01",
+      "family": "pickaxe",
+      "direction": "down_left",
+      "dataset_id": "BL011_SW_ground_contact03",
+      "canvas": [
+        64,
+        96
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "contact_native": [
+        10.937244815719861,
+        81.06275518428014
+      ],
+      "contact_frame": 2,
+      "height": 47,
+      "feet_policy": "fixed",
+      "equipment_policy": "rigid",
+      "publication": false,
+      "key_starts_ms": [
+        0,
+        150,
+        190,
+        230,
+        400
+      ],
+      "duration_ms": 475,
+      "contact_ms": 190
+    },
+    "bridge": {
+      "schema": "authored_SW_two_bridge_stills_review1",
+      "review_id": "SW_two_bridge_stills01",
+      "family": "pickaxe",
+      "direction": "down_left",
+      "dataset_id": "BL011_SW_ground_contact03",
+      "canvas": [
+        64,
+        96
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "contact_native": [
+        10.937244815719861,
+        81.06275518428014
+      ],
+      "height": 47,
+      "feet_policy": "fixed",
+      "equipment_policy": "rigid",
+      "publication": false,
+      "stills": [
+        "sw-early60-source01",
+        "sw-recover330-source01"
+      ]
+    },
+    "recover": {
+      "schema": "authored_SW_recover370_review1",
+      "review_id": "SW_recover370_source01",
+      "family": "pickaxe",
+      "direction": "down_left",
+      "dataset_id": "BL011_SW_ground_contact03",
+      "canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "contact_native": [
+        10.937244815719861,
+        81.06275518428014
+      ],
+      "height": 47,
+      "feet_policy": "fixed",
+      "equipment_policy": "rigid",
+      "publication": false,
+      "stills": [
+        "sw-recover370-source01"
+      ]
+    }
+  },
+  "keys": [
+    {
+      "cycle_index": 0,
+      "start_ms": 0,
+      "duration_ms": 60,
+      "source_kind": "legacy",
+      "source_index": 0,
+      "logical_id": "legacy_K0",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "scale_height": 56,
+        "layers": [
+          {
+            "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            25,
+            42
+          ],
+          "secondary_hand": [
+            25,
+            42
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "origin": [
+            25,
+            42
+          ],
+          "rotation": 0,
+          "depth": 10,
+          "visible": false
+        },
+        "key_index": 0
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_load",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          0,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          6,
+          15
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ]
+      }
+    },
+    {
+      "cycle_index": 1,
+      "start_ms": 60,
+      "duration_ms": 90,
+      "source_kind": "bridge",
+      "source_index": 0,
+      "logical_id": "sw-early60-source01",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          96
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "scale_height": 56,
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills_bag03/sw-early60-source01_body.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills02/sw-early60-source01_hands.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            24,
+            39
+          ],
+          "secondary_hand": [
+            21,
+            32
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "origin": [
+            24,
+            39
+          ],
+          "rotation": -0.45,
+          "depth": 10,
+          "visible": true
+        }
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_load",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          0,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          6,
+          15
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "cycle_index": 2,
+      "start_ms": 150,
+      "duration_ms": 40,
+      "source_kind": "legacy",
+      "source_index": 1,
+      "logical_id": "legacy_K1",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          96
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "scale_height": 56,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_cycle01/native01/body_K1.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_cycle01/native01/hands_K1.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            24,
+            30
+          ],
+          "secondary_hand": [
+            21,
+            23
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "origin": [
+            24,
+            30
+          ],
+          "rotation": -0.4048917862850834,
+          "depth": 10,
+          "visible": true
+        },
+        "key_index": 1
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_advance",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          40,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          4,
+          17
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ]
+      }
+    },
+    {
+      "cycle_index": 3,
+      "start_ms": 190,
+      "duration_ms": 40,
+      "source_kind": "legacy",
+      "source_index": 2,
+      "logical_id": "legacy_K2",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          96
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "scale_height": 56,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_ground01/native03/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_ground01/native03/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            24,
+            65
+          ],
+          "secondary_hand": [
+            18,
+            70
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "origin": [
+            23.817938512255985,
+            65.47148423236558
+          ],
+          "rotation": -2.6,
+          "depth": 10,
+          "visible": true
+        },
+        "key_index": 2
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_contact",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          80,
+          0,
+          40,
+          48
+        ],
+        "grip_primary": [
+          18,
+          35
+        ],
+        "grip_secondary": [
+          20,
+          28
+        ],
+        "working_edge": [
+          21,
+          15
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              36
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              36,
+              40,
+              12
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "cycle_index": 4,
+      "start_ms": 230,
+      "duration_ms": 100,
+      "source_kind": "legacy",
+      "source_index": 3,
+      "logical_id": "legacy_K3",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          96
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "scale_height": 56,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_cycle01/native01/body_K3.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_cycle01/native01/hands_K3.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            26,
+            55
+          ],
+          "secondary_hand": [
+            20,
+            59
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "origin": [
+            26,
+            55
+          ],
+          "rotation": -2.45,
+          "depth": 10,
+          "visible": true
+        },
+        "key_index": 3
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_settle",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          120,
+          0,
+          40,
+          48
+        ],
+        "grip_primary": [
+          18,
+          35
+        ],
+        "grip_secondary": [
+          20,
+          28
+        ],
+        "working_edge": [
+          21,
+          15
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              36
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              36,
+              40,
+              12
+            ],
+            "depth_offset": -20
+          }
+        ]
+      }
+    },
+    {
+      "cycle_index": 5,
+      "start_ms": 330,
+      "duration_ms": 40,
+      "source_kind": "bridge",
+      "source_index": 1,
+      "logical_id": "sw-recover330-source01",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          96
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "scale_height": 56,
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills_bag03/sw-recover330-source01_body.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills02/sw-recover330-source01_hands.png",
+            "rect": [
+              0,
+              0,
+              64,
+              96
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            28,
+            47
+          ],
+          "secondary_hand": [
+            21,
+            49
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "origin": [
+            28,
+            47
+          ],
+          "rotation": -2.1,
+          "depth": 10,
+          "visible": true
+        }
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_settle",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          120,
+          0,
+          40,
+          48
+        ],
+        "grip_primary": [
+          18,
+          35
+        ],
+        "grip_secondary": [
+          20,
+          28
+        ],
+        "working_edge": [
+          21,
+          15
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              36
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              36,
+              40,
+              12
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "valid": true
+      }
+    },
+    {
+      "source_kind": "recover",
+      "source_index": 0,
+      "logical_id": "sw-recover370-source01",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "scale_height": 56,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still01/near_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still01/hands.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            38,
+            42
+          ],
+          "secondary_hand": [
+            20,
+            38
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "origin": [
+            38,
+            42
+          ],
+          "rotation": -2.4,
+          "depth": 10,
+          "visible": true
+        }
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_recover",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          160,
+          0,
+          40,
+          44
+        ],
+        "grip_primary": [
+          17,
+          29
+        ],
+        "grip_secondary": [
+          20,
+          23
+        ],
+        "working_edge": [
+          20,
+          19
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              30
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              30,
+              40,
+              14
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "valid": true
+      },
+      "cycle_index": 6,
+      "start_ms": 370,
+      "duration_ms": 30
+    },
+    {
+      "cycle_index": 7,
+      "start_ms": 400,
+      "duration_ms": 75,
+      "source_kind": "legacy",
+      "source_index": 4,
+      "logical_id": "legacy_K4",
+      "sample": {
+        "valid": true,
+        "dataset_id": "BL011_SW_ground_contact03",
+        "family": "pickaxe",
+        "direction": "down_left",
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "contact_native": [
+          10.937244815719861,
+          81.06275518428014
+        ],
+        "scale_height": 56,
+        "layers": [
+          {
+            "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            25,
+            42
+          ],
+          "secondary_hand": [
+            25,
+            42
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "origin": [
+            25,
+            42
+          ],
+          "rotation": 0,
+          "depth": 10,
+          "visible": false
+        },
+        "key_index": 4
+      },
+      "equipment": {
+        "id": "BL01105_SW_Lunavale_starter01_recover",
+        "dataset_id": "BL011_SW_ground_contact03",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+        "rect": [
+          160,
+          0,
+          40,
+          44
+        ],
+        "grip_primary": [
+          17,
+          29
+        ],
+        "grip_secondary": [
+          20,
+          23
+        ],
+        "working_edge": [
+          20,
+          19
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              30
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              30,
+              40,
+              14
+            ],
+            "depth_offset": -20
+          }
+        ]
+      }
+    }
+  ],
+  "source_authority": {
+    "res://assets/art/action_v6/mining_southwest_cycle01/native01/body_K1.png": {
+      "sha256": "5b83970c26c1b30acf433aa6be4d721ae140a0c53237dd1915473e1840efc2f7",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_cycle01/native01/body_K3.png": {
+      "sha256": "6880ca1f43f3d9a4f4a0abbbfda593461d1cbc6d38d8a4de9e2550abc7b6a4c8",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_cycle01/native01/hands_K1.png": {
+      "sha256": "9252b0ffe65251c28cb53fdb0d90f29fa68ad2982337f3b9b362270896287f96",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_cycle01/native01/hands_K3.png": {
+      "sha256": "36b5614969a60025a73a9ed869738a41a2cee7d600682dc64f3495358e5bf667",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_ground01/native03/body_base.png": {
+      "sha256": "4732a92d76d0adbd2d6db6b3e6f14fd54db26c307fb7db058e48edc1952d2153",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_ground01/native03/hands_front.png": {
+      "sha256": "25ca458efbe5e15ba0a78d9c70d3ded1028878837621e7dac3ac835fb6fe5dbd",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_projection01/tool01/source01.png": {
+      "sha256": "2a0029a68e07dfd4970d27f9c29189357763c51c6d58e7c600ee4c27aac54831",
+      "size": [
+        200,
+        56
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/down_left/00.png": {
+      "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills02/sw-early60-source01_hands.png": {
+      "sha256": "46cebb48d100559bbd0f6e172dcefe77759f4206eb6f390f513c4bdf18e3c11c",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills02/sw-recover330-source01_hands.png": {
+      "sha256": "f6af64e3aa837220d13472574e525a8afee91aa0caa02d4c75c197a7f86144d7",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills_bag03/sw-early60-source01_body.png": {
+      "sha256": "4e00aa51849f8b3cd868aac8885ad41769f48be6ce0290cb112388d5ed4a9235",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills_bag03/sw-recover330-source01_body.png": {
+      "sha256": "20a251aaac62082a8e27d7fd59c1e9016514d6b70f48326c33cf95ce4d702990",
+      "size": [
+        64,
+        96
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still01/body_base.png": {
+      "sha256": "fce6a79bd3e4c68ca0159e06055a255a3cd2a80c9785cc2c895475d5c8a1aef5",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still01/hands.png": {
+      "sha256": "dfea4b15f581698d710bf35249bc47bed0269694971c6a47207d4c10d89e90b1",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still01/near_arm.png": {
+      "sha256": "e9f8fd6cf7c0fe20b9652ffd914fa3388e5fafa3f5f12136799f768ef19d0259",
+      "size": [
+        64,
+        64
+      ]
+    }
+  },
+  "source_pins": {
+    "res://assets/art/action_v6/mining_southwest_cycle01/fixture_pending01.json": "fde135aadf6ba2a913d0eb8a44e9bf0d04531d71e93aff4dfe5c02576de899b2",
+    "res://assets/art/action_v6/mining_southwest_bridge_stills01/rig_stills_bag03/fixture_pending03.json": "b4bbe379fe6e40748299eb58274040cccffca8fae5f3a3ace1b1b4be35b7679d",
+    "res://docs/evidence/e1_mining_sw_cycle_20261030/independent_source_cycle01/review01.json": "f39270cd7ff482119b9e815d8a8234f94477467e532f8400ccbc98b510e910b3",
+    "res://docs/evidence/e1_mining_sw_bridge_stills_20261030/independent_stills_review03/review03.json": "1daae38b450d557a2a50742a58ad32b4ff6043f85ca0357bb69873411ad5df02",
+    "res://scripts/review/authored_sw_cycle_pose01.gd": "f2aa547a4cb5574f213f0165a7fc57d71bfd31f17ef4f89dda7b292be4411e8c",
+    "res://scripts/review/authored_sw_bridge_stills_pose01.gd": "bf1e91cf631158dca40eff530857db8a568c697056d8cc546eec6bfb4793ac01",
+    "res://scripts/semantic_renderer.gd": "cdcefc7375a2fa7f14a8a36ba5f3570f50dba8c106c17c16ffe6297d423033a9",
+    "res://scripts/semantic_motion.gd": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4",
+    "res://assets/art/action_v6/mining_southwest_cycle7_01/profile_pending01.json": "c4058575b44eb70b98db398000a348e7e1253970de45b13d55c71f0b6be62169",
+    "res://assets/art/action_v6/mining_southwest_recover370_01/rig_still02/fixture_pending02.json": "6d5376516fab4525db2a67c519cf538ce77fe8364715a83e3b4130ffc1842758",
+    "res://docs/evidence/e1_mining_sw_recover370_20261030/coordination_acceptance02.json": "2b7d96d0dbf8f24fb3db27261b089ec8c0e349f62d7d79025b863379095b9591",
+    "res://scripts/review/authored_sw_recover370_pose01.gd": "7242a46cfe569af40ef4ce32f0fe75308bca4ad1853839a4b723acb6ae3ccd72"
+  },
+  "authority_note": "Visual deck only. Native action duration/contact/cost/intent are inherited; source contact index3 must never replace native legacy contact index2. No new art, interpolation, fit or event."
+}

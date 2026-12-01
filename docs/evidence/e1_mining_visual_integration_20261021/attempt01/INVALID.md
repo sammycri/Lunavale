@@ -1,0 +1,1 @@
+Tentativa inválida de harness antes dos checks: herança de Main numa classe interna é compilada antes de resolver o autoload Game; Main/World/Interface não compilam nesse contexto. A execução foi interrompida, sem PASS ou relatório. Correção será somente probe externo carregado em _run, mantendo asserções e runtime.

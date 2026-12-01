@@ -1,0 +1,1753 @@
+{
+	"checks": 176,
+	"failures": [
+		"stone: useful face excludes silhouette outline",
+		"iron:footprint_polygon_native no painted shadow",
+		"iron: useful face excludes silhouette outline"
+	],
+	"hashes_stable": true,
+	"normal_catalog_edited": false,
+	"profiles": [
+		{
+			"compilation": {
+				"profile": {
+					"alpha_bounds": "[P: (3, 10), S: (34, 25)]",
+					"alpha_threshold": 128,
+					"art_approved": false,
+					"draw_pivot": "(16.78572, 27.69643)",
+					"draw_size": "(33.57143, 33.57143)",
+					"face": "[(-5.035714, -15.94643), (-1.678571, -16.78572), (1.678571, -15.94643), (3.357143, -14.26786), (0.839286, -13.42857), (-2.517857, -13.42857), (-5.875, -15.10714)]",
+					"face_height": 12.0,
+					"face_id": "stone_exposed_upper_plane",
+					"footprint": "[(-10.07143, -6.714286), (-5.035714, -7.553572), (3.357143, -6.714286), (9.232143, -5.875), (6.714286, -4.196429), (5.035714, -2.517857), (0.839286, -0.419643), (-2.517857, -0.419643), (-5.035714, -1.678571), (-8.392858, -4.196429)]",
+					"footprint_bounds": "[P: (-10.07143, -7.553572), S: (19.30357, 7.133929)]",
+					"head_half_across": 3.0,
+					"head_half_along": 2.0,
+					"kind": "stone",
+					"native_metadata": {
+						"alpha_bbox": [
+							3.0,
+							10.0,
+							34.0,
+							25.0
+						],
+						"face_allowed_colors": [],
+						"face_height_world": 12.0,
+						"face_id": "stone_exposed_upper_plane",
+						"face_polygon_native": [
+							[
+								-6.0,
+								-19.0
+							],
+							[
+								-2.0,
+								-20.0
+							],
+							[
+								2.0,
+								-19.0
+							],
+							[
+								4.0,
+								-17.0
+							],
+							[
+								1.0,
+								-16.0
+							],
+							[
+								-3.0,
+								-16.0
+							],
+							[
+								-7.0,
+								-18.0
+							]
+						],
+						"footprint_polygon_native": [
+							[
+								-12.0,
+								-8.0
+							],
+							[
+								-6.0,
+								-9.0
+							],
+							[
+								4.0,
+								-8.0
+							],
+							[
+								11.0,
+								-7.0
+							],
+							[
+								8.0,
+								-5.0
+							],
+							[
+								6.0,
+								-3.0
+							],
+							[
+								1.0,
+								-0.5
+							],
+							[
+								-3.0,
+								-0.5
+							],
+							[
+								-6.0,
+								-2.0
+							],
+							[
+								-10.0,
+								-5.0
+							]
+						],
+						"geometry_revision": "mineral_product_stone_01_20261021_candidate01",
+						"geometry_units": "native_pixels_relative_to_pivot",
+						"id": "stone",
+						"native_canvas": [
+							40.0,
+							40.0
+						],
+						"path": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot01/stone/source_original.png",
+						"pivot_native": [
+							20.0,
+							33.0
+						],
+						"profile_id": "lv47-pixel-camera1",
+						"review_scope": "Pure source/base/face/projection/eight-way geometry candidate only. No normal manifest publication or World/input/usability claim.",
+						"review_status": "candidate",
+						"schema_version": "1.0.0",
+						"segmentation": "Stone01 actual raster: broad exposed oblique upper slab, lower wedge/support ending in ink at row32; shadow starts below/around support. Base is not copied from copper and excludes source shadow30372f. Fixed pivot20,33; sorting follows row32 support, not row33 shadow.",
+						"sort_offset_native": [
+							0.0,
+							-1.0
+						],
+						"source_authorship": "Original root-reviewed Workbench artwork, accepted only as restricted family visual sample by root and independent QA. Exact PNG source bytes unchanged.",
+						"source_outline_color": "292f2d",
+						"source_sha256": "71218977c1d545207bedc2811a9ede20826d73c052ffd846872ad422d12cd400",
+						"source_shadow_color": "30372f",
+						"usability_note": "Analytical Q25 origins and tolerance scans cannot prove natural close approach. Nearer legal origins may overshoot the small face; report actual intervals and refusal reasons without modifying solver/reach/body."
+					},
+					"provisional": true,
+					"reach": 25.0,
+					"revision": "mineral_product_stone_01_20261021_candidate01",
+					"segmentation": "Stone01 actual raster: broad exposed oblique upper slab, lower wedge/support ending in ink at row32; shadow starts below/around support. Base is not copied from copper and excludes source shadow30372f. Fixed pivot20,33; sorting follows row32 support, not row33 shadow.",
+					"sort_offset": "(0.0, -0.839286)",
+					"source": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot01/stone/source_original.png",
+					"source_sha256": "71218977c1d545207bedc2811a9ede20826d73c052ffd846872ad422d12cd400",
+					"source_size": "(40, 40)"
+				},
+				"reason_code": "",
+				"valid": true
+			},
+			"directions": [
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-6.5,
+								6.5
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 52,
+							"surface_out_of_reach": 56
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 7.0,
+						"body_block_next_at": 7.25,
+						"contact_allowed": false,
+						"origin": "(492.6812, 509.0128)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(1.0, 0.0)",
+					"ideal_origin": "(485.6812, 509.0128)",
+					"index": 0,
+					"intersection_area": 12.2421875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.75,
+								4.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 59
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-5.25,
+								5.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 35,
+							"surface_out_of_reach": 81
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 11.25,
+						"body_block_next_at": 11.5,
+						"contact_allowed": false,
+						"origin": "(500.9584, 499.29)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.707107, 0.707107)",
+					"ideal_origin": "(493.0035, 491.3351)",
+					"index": 1,
+					"intersection_area": 14.625,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-5.75,
+								5.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 51
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								3.5
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 19,
+							"surface_out_of_reach": 112
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 15.25,
+						"body_block_next_at": 15.5,
+						"contact_allowed": false,
+						"origin": "(510.6812, 499.2628)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.0, 1.0)",
+					"ideal_origin": "(510.6812, 484.0128)",
+					"index": 2,
+					"intersection_area": 16.921875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-7.5,
+								7.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 36
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-4.75,
+								5.0
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 32,
+							"surface_out_of_reach": 89
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 12.0,
+						"body_block_next_at": 12.25,
+						"contact_allowed": false,
+						"origin": "(519.8735, 499.8204)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-0.707107, 0.707107)",
+					"ideal_origin": "(528.3588, 491.3351)",
+					"index": 3,
+					"intersection_area": 15.9453125,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-6.25,
+								6.25
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 46
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-6.5,
+								5.25
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 59,
+							"surface_out_of_reach": 54
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 5.25,
+						"body_block_next_at": 5.5,
+						"contact_allowed": true,
+						"origin": "(530.4312, 509.0128)",
+						"reason": "",
+						"step": 0.25
+					},
+					"heading": "(-1.0, 0.0)",
+					"ideal_origin": "(535.6812, 509.0128)",
+					"index": 4,
+					"intersection_area": 12.2421875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.5,
+								4.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 59
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-5.75,
+								5.25
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 23,
+							"surface_out_of_reach": 93
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 14.25,
+						"body_block_next_at": 14.5,
+						"contact_allowed": false,
+						"origin": "(518.2825, 516.6141)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-0.707107, -0.707107)",
+					"ideal_origin": "(528.3588, 526.6904)",
+					"index": 5,
+					"intersection_area": 14.625,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-5.5,
+								5.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 51
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.5,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 11,
+							"surface_out_of_reach": 120
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 17.25,
+						"body_block_next_at": 17.5,
+						"contact_allowed": false,
+						"origin": "(510.6812, 516.7628)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.0, -1.0)",
+					"ideal_origin": "(510.6812, 534.0128)",
+					"index": 6,
+					"intersection_area": 16.921875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-7.5,
+								7.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 36
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-5.0,
+								4.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 23,
+							"surface_out_of_reach": 98
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 14.25,
+						"body_block_next_at": 14.5,
+						"contact_allowed": false,
+						"origin": "(503.0797, 516.6141)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.707107, -0.707107)",
+					"ideal_origin": "(493.0035, 526.6904)",
+					"index": 7,
+					"intersection_area": 15.9453125,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-6.25,
+								6.25
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 46
+						},
+						"step": 0.25
+					}
+				}
+			],
+			"face_area_world": 20.4276161193848,
+			"face_bounds_world": "[P: (-5.875, -16.78572), S: (9.232142, 3.357143)]",
+			"footprint_bounds_world": "[P: (-10.07143, -7.553572), S: (19.30357, 7.133929)]",
+			"geometry_revision": "mineral_product_stone_01_20261021_candidate01",
+			"kind": "stone",
+			"metadata": "stone_01.json",
+			"min_face_vertex_ground_projection_clearance_world": 0.527073502540588,
+			"regions": [
+				{
+					"key": "footprint_polygon_native",
+					"outline": 301,
+					"outside_host": 0,
+					"quarter_native_samples": 1969,
+					"shadow": 0,
+					"transparent": 0
+				},
+				{
+					"key": "face_polygon_native",
+					"outline": 41,
+					"outside_host": 0,
+					"quarter_native_samples": 489,
+					"shadow": 0,
+					"transparent": 0
+				}
+			],
+			"source": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot01/stone/source_original.png"
+		},
+		{
+			"compilation": {
+				"profile": {
+					"alpha_bounds": "[P: (5, 9), S: (30, 26)]",
+					"alpha_threshold": 128,
+					"art_approved": false,
+					"draw_pivot": "(16.78572, 27.69643)",
+					"draw_size": "(33.57143, 33.57143)",
+					"face": "[(5.035714, -15.94643), (5.875, -15.73661), (5.035714, -14.6875), (4.616072, -14.26786), (3.357143, -13.42857), (2.517857, -13.84821), (3.357143, -15.10714)]",
+					"face_height": 12.0,
+					"face_id": "iron_exposed_upper_plane",
+					"footprint": "[(-10.07143, -5.875), (-5.035714, -6.714286), (3.357143, -6.714286), (8.392858, -5.035714), (7.133929, -4.196429), (5.875, -3.441072), (4.616072, -2.098214), (3.776786, -1.258929), (2.098214, -0.419643), (-0.419643, 0.419643), (-2.098214, 0.419643), (-4.196429, -1.258929), (-7.553572, -3.357143)]",
+					"footprint_bounds": "[P: (-10.07143, -6.714286), S: (18.46429, 7.133929)]",
+					"head_half_across": 3.0,
+					"head_half_along": 2.0,
+					"kind": "iron",
+					"native_metadata": {
+						"alpha_bbox": [
+							5.0,
+							9.0,
+							30.0,
+							26.0
+						],
+						"face_allowed_colors": [],
+						"face_height_world": 12.0,
+						"face_id": "iron_exposed_upper_plane",
+						"face_polygon_native": [
+							[
+								6.0,
+								-19.0
+							],
+							[
+								7.0,
+								-18.75
+							],
+							[
+								6.0,
+								-17.5
+							],
+							[
+								5.5,
+								-17.0
+							],
+							[
+								4.0,
+								-16.0
+							],
+							[
+								3.0,
+								-16.5
+							],
+							[
+								4.0,
+								-18.0
+							]
+						],
+						"footprint_polygon_native": [
+							[
+								-12.0,
+								-7.0
+							],
+							[
+								-6.0,
+								-8.0
+							],
+							[
+								4.0,
+								-8.0
+							],
+							[
+								10.0,
+								-6.0
+							],
+							[
+								8.5,
+								-5.0
+							],
+							[
+								7.0,
+								-4.1
+							],
+							[
+								5.5,
+								-2.5
+							],
+							[
+								4.5,
+								-1.5
+							],
+							[
+								2.5,
+								-0.5
+							],
+							[
+								-0.5,
+								0.5
+							],
+							[
+								-2.5,
+								0.5
+							],
+							[
+								-5.0,
+								-1.5
+							],
+							[
+								-9.0,
+								-4.0
+							]
+						],
+						"geometry_revision": "mineral_product_iron_02_20261021_candidate01",
+						"geometry_units": "native_pixels_relative_to_pivot",
+						"id": "iron",
+						"native_canvas": [
+							40.0,
+							40.0
+						],
+						"path": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/iron/source_original.png",
+						"pivot_native": [
+							20.0,
+							33.0
+						],
+						"profile_id": "lv47-pixel-camera1",
+						"review_scope": "Pure source/base/face/projection/eight-way geometry candidate only. No normal manifest publication or World/input/usability claim.",
+						"review_status": "candidate",
+						"schema_version": "1.0.0",
+						"segmentation": "Iron02 actual raster: useful small broken upper-right plate/metal inclusion at native x23..27,y14..17. The low left plate is too low to project12 logical into its real support; it is deliberately not declared as a false high work face. Base follows actual lower connected plates and narrow solid ink tip row33, with fractional boundaries inside opaque pixels, excluding30372f shadow. Face is narrower than stone/copper: quantify tolerance, do not infer comfortable use.",
+						"sort_offset_native": [
+							0.0,
+							0.0
+						],
+						"source_authorship": "Original root-reviewed Workbench artwork, accepted only as restricted family visual sample by root and independent QA. Exact PNG source bytes unchanged.",
+						"source_outline_color": "252d34",
+						"source_sha256": "cbd719615685c5f92e7dadd6f6be572c89fd78298e4b9515a4c0cdb362b00baa",
+						"source_shadow_color": "30372f",
+						"usability_note": "Analytical Q25 origins and tolerance scans cannot prove natural close approach. Nearer legal origins may overshoot the small face; report actual intervals and refusal reasons without modifying solver/reach/body."
+					},
+					"provisional": true,
+					"reach": 25.0,
+					"revision": "mineral_product_iron_02_20261021_candidate01",
+					"segmentation": "Iron02 actual raster: useful small broken upper-right plate/metal inclusion at native x23..27,y14..17. The low left plate is too low to project12 logical into its real support; it is deliberately not declared as a false high work face. Base follows actual lower connected plates and narrow solid ink tip row33, with fractional boundaries inside opaque pixels, excluding30372f shadow. Face is narrower than stone/copper: quantify tolerance, do not infer comfortable use.",
+					"sort_offset": "(0.0, 0.0)",
+					"source": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/iron/source_original.png",
+					"source_sha256": "cbd719615685c5f92e7dadd6f6be572c89fd78298e4b9515a4c0cdb362b00baa",
+					"source_size": "(40, 40)"
+				},
+				"reason_code": "",
+				"valid": true
+			},
+			"directions": [
+				{
+					"all_eight_offsets2_5_allowed": false,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.5,
+								1.5
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 74,
+							"surface_out_of_reach": 66
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 1.5,
+						"body_block_next_at": 1.75,
+						"contact_allowed": true,
+						"origin": "(492.7564, 509.2825)",
+						"reason": "",
+						"step": 0.25
+					},
+					"heading": "(1.0, 0.0)",
+					"ideal_origin": "(491.2564, 509.2825)",
+					"index": 0,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.0,
+								4.25
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 63
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-2.75,
+								2.5
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 31,
+							"surface_out_of_reach": 108
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 12.25,
+						"body_block_next_at": 12.5,
+						"contact_allowed": false,
+						"origin": "(507.2408, 500.2669)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.707107, 0.707107)",
+					"ideal_origin": "(498.5787, 491.6049)",
+					"index": 1,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.75,
+								4.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 58
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.0,
+								3.25
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 16,
+							"surface_out_of_reach": 119
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 16.0,
+						"body_block_next_at": 16.25,
+						"contact_allowed": false,
+						"origin": "(516.2564, 500.2825)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.0, 1.0)",
+					"ideal_origin": "(516.2564, 484.2825)",
+					"index": 2,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.5,
+								4.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 60
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 30,
+							"surface_out_of_reach": 100
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 12.5,
+						"body_block_next_at": 12.75,
+						"contact_allowed": false,
+						"origin": "(525.0953, 500.4437)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-0.707107, 0.707107)",
+					"ideal_origin": "(533.9341, 491.6049)",
+					"index": 3,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-3.5,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 67
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.5,
+								3.5
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 33,
+							"surface_out_of_reach": 99
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 11.75,
+						"body_block_next_at": 12.0,
+						"contact_allowed": false,
+						"origin": "(529.5064, 509.2825)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-1.0, 0.0)",
+					"ideal_origin": "(541.2564, 509.2825)",
+					"index": 4,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.25,
+								4.0
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 63
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-2.5,
+								2.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 21,
+							"surface_out_of_reach": 118
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 14.75,
+						"body_block_next_at": 15.0,
+						"contact_allowed": false,
+						"origin": "(523.5043, 516.5304)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-0.707107, -0.707107)",
+					"ideal_origin": "(533.9341, 526.9602)",
+					"index": 5,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.75,
+								4.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 58
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.25,
+								3.0
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 13,
+							"surface_out_of_reach": 122
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 16.75,
+						"body_block_next_at": 17.0,
+						"contact_allowed": false,
+						"origin": "(516.2564, 517.5325)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.0, -1.0)",
+					"ideal_origin": "(516.2564, 534.2825)",
+					"index": 6,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.5,
+								4.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 60
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 27,
+							"surface_out_of_reach": 103
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 13.25,
+						"body_block_next_at": 13.5,
+						"contact_allowed": false,
+						"origin": "(507.9479, 517.5911)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.707107, -0.707107)",
+					"ideal_origin": "(498.5787, 526.9602)",
+					"index": 7,
+					"intersection_area": 3.8046875,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								3.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 67
+						},
+						"step": 0.25
+					}
+				}
+			],
+			"face_area_world": 3.78615379333496,
+			"face_bounds_world": "[P: (2.517857, -15.94643), S: (3.357143, 2.517858)]",
+			"footprint_bounds_world": "[P: (-10.07143, -6.714286), S: (18.46429, 7.133929)]",
+			"geometry_revision": "mineral_product_iron_02_20261021_candidate01",
+			"kind": "iron",
+			"metadata": "iron_02.json",
+			"min_face_vertex_ground_projection_clearance_world": 0.0968920290470123,
+			"regions": [
+				{
+					"key": "footprint_polygon_native",
+					"outline": 498,
+					"outside_host": 0,
+					"quarter_native_samples": 1889,
+					"shadow": 2,
+					"transparent": 0
+				},
+				{
+					"key": "face_polygon_native",
+					"outline": 12,
+					"outside_host": 0,
+					"quarter_native_samples": 94,
+					"shadow": 0,
+					"transparent": 0
+				}
+			],
+			"source": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/iron/source_original.png"
+		},
+		{
+			"compilation": {
+				"profile": {
+					"alpha_bounds": "[P: (5, 5), S: (31, 30)]",
+					"alpha_threshold": 128,
+					"art_approved": false,
+					"draw_pivot": "(16.78572, 27.69643)",
+					"draw_size": "(33.57143, 33.57143)",
+					"face": "[(-1.678571, -14.26786), (0.839286, -14.6875), (3.357143, -13.42857), (2.517857, -12.58929), (-1.678571, -12.58929), (-2.517857, -13.42857)]",
+					"face_height": 12.0,
+					"face_id": "crystal_exposed_upper_plane",
+					"footprint": "[(-8.392858, -6.714286), (-2.517857, -7.553572), (4.196429, -6.714286), (7.553572, -5.035714), (6.714286, -3.357143), (4.196429, -1.258929), (3.357143, -0.419643), (-1.678571, -0.419643), (-4.196429, -2.098214), (-6.714286, -4.196429)]",
+					"footprint_bounds": "[P: (-8.392858, -7.553572), S: (15.94643, 7.133929)]",
+					"head_half_across": 3.0,
+					"head_half_along": 2.0,
+					"kind": "crystal",
+					"native_metadata": {
+						"alpha_bbox": [
+							5.0,
+							5.0,
+							31.0,
+							30.0
+						],
+						"face_allowed_colors": [
+							"626e6c",
+							"8a9385",
+							"3e474d"
+						],
+						"face_height_world": 12.0,
+						"face_id": "crystal_exposed_upper_plane",
+						"face_polygon_native": [
+							[
+								-2.0,
+								-17.0
+							],
+							[
+								1.0,
+								-17.5
+							],
+							[
+								4.0,
+								-16.0
+							],
+							[
+								3.0,
+								-15.0
+							],
+							[
+								-2.0,
+								-15.0
+							],
+							[
+								-3.0,
+								-16.0
+							]
+						],
+						"footprint_polygon_native": [
+							[
+								-10.0,
+								-8.0
+							],
+							[
+								-3.0,
+								-9.0
+							],
+							[
+								5.0,
+								-8.0
+							],
+							[
+								9.0,
+								-6.0
+							],
+							[
+								8.0,
+								-4.0
+							],
+							[
+								5.0,
+								-1.5
+							],
+							[
+								4.0,
+								-0.5
+							],
+							[
+								-2.0,
+								-0.5
+							],
+							[
+								-5.0,
+								-2.5
+							],
+							[
+								-8.0,
+								-5.0
+							]
+						],
+						"geometry_revision": "mineral_product_crystal_02_20261021_candidate01",
+						"geometry_units": "native_pixels_relative_to_pivot",
+						"id": "crystal",
+						"native_canvas": [
+							40.0,
+							40.0
+						],
+						"path": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/crystal/source_original.png",
+						"pivot_native": [
+							20.0,
+							33.0
+						],
+						"profile_id": "lv47-pixel-camera1",
+						"review_scope": "Pure source/base/face/projection/eight-way geometry candidate only. No normal manifest publication or World/input/usability claim.",
+						"review_status": "candidate",
+						"schema_version": "1.0.0",
+						"segmentation": "Crystal02 actual raster: central exposed host terrace only, x17..24,y15.5..18, between tilted prisms. Face must sample host mid/light/fracture colors only, not crystal roots/tips, outline or empty air. Lower host supports end in solid ink row32; shadow row33 excluded. The upper crystal silhouettes never enlarge actor collision.",
+						"sort_offset_native": [
+							0.0,
+							-1.0
+						],
+						"source_authorship": "Original root-reviewed Workbench artwork, accepted only as restricted family visual sample by root and independent QA. Exact PNG source bytes unchanged.",
+						"source_outline_color": "252b37",
+						"source_sha256": "0119cd722b6d24dcca885ef7b1f7a0db117d9171633f09c77c51cb62d5046d53",
+						"source_shadow_color": "30372f",
+						"usability_note": "Analytical Q25 origins and tolerance scans cannot prove natural close approach. Nearer legal origins may overshoot the small face; report actual intervals and refusal reasons without modifying solver/reach/body."
+					},
+					"provisional": true,
+					"reach": 25.0,
+					"revision": "mineral_product_crystal_02_20261021_candidate01",
+					"segmentation": "Crystal02 actual raster: central exposed host terrace only, x17..24,y15.5..18, between tilted prisms. Face must sample host mid/light/fracture colors only, not crystal roots/tips, outline or empty air. Lower host supports end in solid ink row32; shadow row33 excluded. The upper crystal silhouettes never enlarge actor collision.",
+					"sort_offset": "(0.0, -0.839286)",
+					"source": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/crystal/source_original.png",
+					"source_sha256": "0119cd722b6d24dcca885ef7b1f7a0db117d9171633f09c77c51cb62d5046d53",
+					"source_size": "(40, 40)"
+				},
+				"reason_code": "",
+				"valid": true
+			},
+			"directions": [
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-4.5,
+								5.0
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 50,
+							"surface_out_of_reach": 72
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 7.5,
+						"body_block_next_at": 7.75,
+						"contact_allowed": false,
+						"origin": "(494.6399, 510.5015)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(1.0, 0.0)",
+					"ideal_origin": "(487.1399, 510.5015)",
+					"index": 0,
+					"intersection_area": 7.3359375,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.0,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 65
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								4.25
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 43,
+							"surface_out_of_reach": 85
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 9.25,
+						"body_block_next_at": 9.5,
+						"contact_allowed": false,
+						"origin": "(501.003, 499.3646)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.707107, 0.707107)",
+					"ideal_origin": "(494.4622, 492.8238)",
+					"index": 1,
+					"intersection_area": 8.3828125,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-5.0,
+								4.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 57
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.0,
+								2.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 25,
+							"surface_out_of_reach": 112
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 13.75,
+						"body_block_next_at": 14.0,
+						"contact_allowed": false,
+						"origin": "(512.1399, 499.2515)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.0, 1.0)",
+					"ideal_origin": "(512.1399, 485.5015)",
+					"index": 2,
+					"intersection_area": 8.7578125,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-6.0,
+								5.5
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 50
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-4.0,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 40,
+							"surface_out_of_reach": 89
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 10.0,
+						"body_block_next_at": 10.25,
+						"contact_allowed": false,
+						"origin": "(522.7465, 499.8949)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-0.707107, 0.707107)",
+					"ideal_origin": "(529.8176, 492.8238)",
+					"index": 3,
+					"intersection_area": 8.7265625,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-5.25,
+								4.75
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 56
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-5.0,
+								4.5
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 46,
+							"surface_out_of_reach": 76
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 8.5,
+						"body_block_next_at": 8.75,
+						"contact_allowed": false,
+						"origin": "(528.6399, 510.5015)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-1.0, 0.0)",
+					"ideal_origin": "(537.1399, 510.5015)",
+					"index": 4,
+					"intersection_area": 7.3359375,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								4.0
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 65
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-4.25,
+								3.75
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 15,
+							"surface_out_of_reach": 113
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 16.25,
+						"body_block_next_at": 16.5,
+						"contact_allowed": false,
+						"origin": "(518.3271, 516.6887)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(-0.707107, -0.707107)",
+					"ideal_origin": "(529.8176, 528.1791)",
+					"index": 5,
+					"intersection_area": 8.3828125,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.75,
+								5.0
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 57
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-2.75,
+								3.0
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 5,
+							"surface_out_of_reach": 132
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 18.75,
+						"body_block_next_at": 19.0,
+						"contact_allowed": false,
+						"origin": "(512.1399, 516.7515)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.0, -1.0)",
+					"ideal_origin": "(512.1399, 535.5015)",
+					"index": 6,
+					"intersection_area": 8.7578125,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-5.5,
+								6.0
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 50
+						},
+						"step": 0.25
+					}
+				},
+				{
+					"all_eight_offsets2_5_allowed": true,
+					"along_heading_scan": {
+						"allowed_intervals": [
+							[
+								-3.75,
+								4.0
+							]
+						],
+						"offset_extent": [
+							-20,
+							20
+						],
+						"positive_along_heading_means_closer": true,
+						"refusal_counts": {
+							"actor_overlaps_resource": 15,
+							"surface_out_of_reach": 114
+						},
+						"step": 0.25
+					},
+					"closest_sample_before_first_body_block": {
+						"advance_from_ideal": 16.25,
+						"body_block_next_at": 16.5,
+						"contact_allowed": false,
+						"origin": "(505.9527, 516.6887)",
+						"reason": "surface_out_of_reach",
+						"step": 0.25
+					},
+					"heading": "(0.707107, -0.707107)",
+					"ideal_origin": "(494.4622, 528.1791)",
+					"index": 7,
+					"intersection_area": 8.7265625,
+					"lateral_scan": {
+						"allowed_intervals": [
+							[
+								-4.75,
+								5.25
+							]
+						],
+						"offset_extent": [
+							-12,
+							12
+						],
+						"positive_along_heading_means_closer": false,
+						"refusal_counts": {
+							"surface_out_of_reach": 56
+						},
+						"step": 0.25
+					}
+				}
+			],
+			"face_area_world": 8.80500888824463,
+			"face_bounds_world": "[P: (-2.517857, -14.6875), S: (5.875, 2.098214)]",
+			"footprint_bounds_world": "[P: (-8.392858, -7.553572), S: (15.94643, 7.133929)]",
+			"geometry_revision": "mineral_product_crystal_02_20261021_candidate01",
+			"kind": "crystal",
+			"metadata": "crystal_02.json",
+			"min_face_vertex_ground_projection_clearance_world": 0.141151502728462,
+			"regions": [
+				{
+					"key": "footprint_polygon_native",
+					"outline": 493,
+					"outside_host": 0,
+					"quarter_native_samples": 1783,
+					"shadow": 0,
+					"transparent": 0
+				},
+				{
+					"key": "face_polygon_native",
+					"outline": 0,
+					"outside_host": 0,
+					"quarter_native_samples": 221,
+					"shadow": 0,
+					"transparent": 0
+				}
+			],
+			"source": "res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/crystal/source_original.png"
+		}
+	],
+	"scope": "Pure candidate compilation/source-alpha-shadow/ground projection/default body and eight analyticalQ25 approaches. Isolated process-memory partial fixture only. Dense0.25px approach/lateral scans are geometry, not World/LOS/controller/input/animation or human usability. Closest legal body origin is sampled along each ideal straight ray; failures near a resource are recorded, never rescued by solver/reach/hidden base changes.",
+	"source_png_edited": false,
+	"sources_after": {
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot01/stone/source_original.png": "71218977c1d545207bedc2811a9ede20826d73c052ffd846872ad422d12cd400",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/crystal/source_original.png": "0119cd722b6d24dcca885ef7b1f7a0db117d9171633f09c77c51cb62d5046d53",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/audit_profiles.gd": "ceb7dffa1e1a6968c77f54d3c492a04fb546068ea6beb418c2ef73a4fb49a0e2",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/crystal_02.json": "f4ec58c205e47c67b9b12bece95052c98dc1bbf6bad2954698efa4fab1341181",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/iron_02.json": "c4014cc289d43cbaa72a26eeed4a467ca83bc79f12504888f01a16033c059aa9",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/stone_01.json": "338b0abdf221fdc33f35207f5febcee3bdcbd9b23ca43ebfb326148326b094fc",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/iron/source_original.png": "cbd719615685c5f92e7dadd6f6be572c89fd78298e4b9515a4c0cdb362b00baa",
+		"res://project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+		"res://scripts/main.gd": "6044c3ee295e119725aa5fa4876489f2edf8a974765e27a83da21f8f19149def",
+		"res://scripts/resource_geometry.gd": "6211be58a045012a80f633e16a28b02a5968421c3142e7de6b5ef0c7dd546b42",
+		"res://scripts/visual_space.gd": "3a36eae0fda44c7cd63145a4b9ac64619f308661dbd712530448510d4cf5bed2",
+		"res://tests/work_contact_approach.gd": "897dcc4abcfab1ba26dee2c8d61b5e9af4b34c067eaf40e21930614cb8e192a1"
+	},
+	"sources_before": {
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot01/stone/source_original.png": "71218977c1d545207bedc2811a9ede20826d73c052ffd846872ad422d12cd400",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/crystal/source_original.png": "0119cd722b6d24dcca885ef7b1f7a0db117d9171633f09c77c51cb62d5046d53",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/audit_profiles.gd": "ceb7dffa1e1a6968c77f54d3c492a04fb546068ea6beb418c2ef73a4fb49a0e2",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/crystal_02.json": "f4ec58c205e47c67b9b12bece95052c98dc1bbf6bad2954698efa4fab1341181",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/iron_02.json": "c4014cc289d43cbaa72a26eeed4a467ca83bc79f12504888f01a16033c059aa9",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/geometry_candidates/stone_01.json": "338b0abdf221fdc33f35207f5febcee3bdcbd9b23ca43ebfb326148326b094fc",
+		"res://assets/art/kit_v1/mineral_revision_20261021/material_family_pilot02/iron/source_original.png": "cbd719615685c5f92e7dadd6f6be572c89fd78298e4b9515a4c0cdb362b00baa",
+		"res://project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+		"res://scripts/main.gd": "6044c3ee295e119725aa5fa4876489f2edf8a974765e27a83da21f8f19149def",
+		"res://scripts/resource_geometry.gd": "6211be58a045012a80f633e16a28b02a5968421c3142e7de6b5ef0c7dd546b42",
+		"res://scripts/visual_space.gd": "3a36eae0fda44c7cd63145a4b9ac64619f308661dbd712530448510d4cf5bed2",
+		"res://tests/work_contact_approach.gd": "897dcc4abcfab1ba26dee2c8d61b5e9af4b34c067eaf40e21930614cb8e192a1"
+	},
+	"workbench_executed": false
+}

@@ -1,0 +1,30 @@
+## Signed 1×1 crystal only. The two authored grip points stay behind the K2 body.
+const CRYSTAL_SOURCE := "res://assets/art/tile_resources_v1/small_family02/crystal/take02/source.png"
+const CRYSTAL_SHA := "63073664953e32e5cb47bbd6355f7a1929c071ae293d2bd944ba0ab325b8025e"
+const CRYSTAL_SHIFTS := [Vector2.DOWN, Vector2.ONE, Vector2(0,2), Vector2(1,2)]
+
+static func signed_crystal(geometry: Dictionary) -> bool:
+	return geometry.get("valid",false) and geometry.get("kind") == "crystal" \
+		and geometry.get("tile_size") == Vector2i.ONE and geometry.get("variant_id") == "crystal_1x1_small02_take02" \
+		and geometry.get("source") == CRYSTAL_SOURCE and geometry.get("source_sha256") == CRYSTAL_SHA
+
+static func crystal_grip_covered(pose: Dictionary, shift: Vector2) -> bool:
+	if pose.start_ms != 140 or pose.commands.size() != 2:
+		return false
+	var tool: Dictionary = pose.commands[0]
+	var body: Dictionary = pose.commands[1]
+	if not body_matches(body,140) or body.destination.size != Vector2(54,54):
+		return false
+	if tool.kind != "equipment" or tool.depth != -10 or tool.rotation != 0.0 \
+		or not is_equal_approx(tool.factor,47.0/56.0) \
+		or tool.source != Rect2(96,0,48,64) or tool.destination != Rect2(-23,-58,48,64):
+		return false
+	var primary: Vector2 = tool.origin + shift - body.destination.position
+	# Both signed palm anchors retain a fully opaque 3×3 neighborhood at these offsets.
+	return primary in [Vector2(26,19), Vector2(26,20), Vector2(26,21), Vector2(27,20), Vector2(27,21)]
+
+static func apply_crystal(pose: Dictionary, shift: Vector2, bounds: Rect2) -> void:
+	if pose.start_ms == 140:
+		pose.commands[0].origin += shift
+		pose.working_edge += shift
+		pose["contact_bounds"] = bounds

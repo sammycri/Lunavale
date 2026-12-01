@@ -1,0 +1,9 @@
+# Espada E Main — sucessor02 da fixture pós-lock
+
+A primeira rodada01 passou sintaxe e executou seis contextos a30Hz:901 verificações e uma falha, zero guardas, nenhuma GPU. O relatório global é reprovado e está preservado. Os resultados da espada no sexto gesto foram token1, todas as nove chaves, energia95 e HP1000 conforme o LOS bloqueado; o indicador local de gesto `completed` não significa aceite global.
+
+A única falha ocorreu ao tentar caminhar RIGHT **contra a própria parede da fixture**, depois que o ataque já terminara. Origem(669.8662109375,640); collider em(x+12,y−32),4×64; a expansão nativa por BODY_HALF(9,5) começa emx+3. Velocidade112/30=3.7333px, com apenas um subpasso porque MOVEMENT_STEP=4: o próximo centro entra na expansão e World o rejeita. Aos60/144Hz os passos1.8667/0.7778 ainda caberiam no vão de3px, explicando a falha específica de30Hz. O cálculo é um modelo causal de fonte/relatório; não uma nova execução nativa nem benchmark.
+
+O02 escolhe UP somente para o passo após liberar o lock em blocked24. Seu x continua3px fora da expansão e a fixture declarada remove água/recursos/portais; World.configure também deixa o callback de água vazio. O novo teste exige `world.walkable` do endpoint antes da entrada real e depois verifica deslocamento positivo no eixo escolhido, sem deriva perpendicular e sem espada ativa. Não procura outra direção automaticamente. Todos os demais contextos mantêm RIGHT. O endpoint final será novamente provado no nativo pelo Root.
+
+A inversa dos dois blocos (FREEZE e guarda pós-lock) reconstrói01 exatamente. Todos os341pins antigos são literais; o novo freeze346 acrescenta o ancestral, teste02, gerador, análise e diff. Main review, Main normal0355, World, colliders, velocidade, delta, ciclo, arte, custos,18casos, nove guardas e oráculos de contato/dano/recompensa permanecem iguais. Nenhum Godot foi executado por este agente. Repetir primeiro headless02; GPU02 só após lógica completa aprovada.

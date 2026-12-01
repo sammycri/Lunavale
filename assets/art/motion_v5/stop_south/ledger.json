@@ -1,0 +1,35 @@
+{
+  "scope": "One initial S/source7 run-stop pilot only",
+  "included_generation_limit": 2,
+  "included_reserved": 0,
+  "included_charged": 2,
+  "usd_limit": 0,
+  "usd": 0,
+  "status": "retake02_retained_accessory_continuity_under_audit",
+  "jobs": [
+    {
+      "job_id": "93d41beb-474f-4a00-b851-9abd47fd3493",
+      "asset_id": "571242ef-e6c0-56c8-8823-69597b1a77d7",
+      "status": "completed_retained_art_review",
+      "included_charged": 1,
+      "usd": 0,
+      "request": "pose7/pilot01/request.json",
+      "receipt": "pose7/pilot01/submission_receipt.json",
+      "normal_publication": false,
+      "source_manifest": "pose7/pilot01/source_manifest.json",
+      "decision": "Original candidate read v3 registration then forced0; actual run7 overlay uses0,4. Raw1 also floats. No controller, offsets-by-bbox correction or automatic retry authorized."
+    },
+    {
+      "job_id": "9200e89c-af94-4c75-b66c-061b43667752",
+      "asset_id": "3e250e0f-126c-56ce-8bcf-364b6c392f57",
+      "status": "completed_retained_pending_accessory_audit",
+      "included_charged": 1,
+      "usd": 0,
+      "request": "pose7/retake02/request.json",
+      "receipt": "pose7/retake02/submission_receipt.json",
+      "scope": "Exactly one four-frame S7 retake after corrected registered generation reference. No automatic retry or publication.",
+      "source_manifest": "pose7/retake02/source_manifest.json",
+      "decision": "Raw1 remains unsupported. Raw2/3 look like finite closing supports, but the diagonal strap/bag appears only at raw4/idle. Run7 endpoint also lacks it. No controller or publication; audit normal motion clothing before further generation."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "status": "historical_failed_harness_attempt_summary",
+  "original_frames": 444,
+  "failure": "Target not reached: roof_edge",
+  "target": [166,244],
+  "end": [164,246],
+  "reason": "4px fixed-step movement and radius2.1 could not accept a2px error in both axes; oscillated without collision failure",
+  "correction": "Tolerance now explicitly at most2px per axis; collision and movement unchanged, no position assignment between route legs",
+  "original_full_report_retained": false,
+  "evidence_basis": "First process stdout and coordinator observation before the successful rerun replaced walk.json",
+  "claim": "This failure was in the capture harness, not an observed gameplay collision defect"
+}

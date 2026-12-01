@@ -1,0 +1,20 @@
+static func choose(pose: Dictionary, head: Dictionary, geometry: Dictionary, cell: Vector2i,
+		observer: RefCounted, resolver: Callable) -> Vector2:
+	var surface: Dictionary = SW_1X1_SURFACES.get(geometry.get("variant_id",""),{})
+	if (geometry.get("tile_size")!=Vector2i.ONE or not geometry.get("valid",false) or surface.is_empty()
+		or geometry.source!=surface.source or geometry.source_pixel_sha256!=surface.pixels):
+		return Vector2.ZERO
+	var feet: Vector2 = pose.feet
+	var before: Dictionary = observer.evaluate(pose,head,geometry,feet.y,resolver)
+	if before.get("reason_code")!="PresentationRefused:no_closed_pixel_contact":
+		return Vector2.ZERO
+	for delta: Vector2 in SW_1X1_REACH:
+		var trial := pose.duplicate(true)
+		Southwest.apply(trial,delta)
+		if Grid.cell_at(trial.working_edge)!=cell:
+			continue
+		trial["contact_bounds"] = Grid.rect(cell)
+		var hit: Dictionary = observer.evaluate(trial,head,geometry,feet.y,resolver)
+		if hit.get("kind") in ["edge","overlap"] and Grid.cell_at(hit.point)==cell:
+			return delta
+	return Vector2.ZERO

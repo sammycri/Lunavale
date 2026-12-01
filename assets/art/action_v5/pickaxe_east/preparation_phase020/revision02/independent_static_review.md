@@ -1,0 +1,13 @@
+# E/.20 revisão02 — leitura independente da pose
+
+QA, 21/10/2026. **Retida para autoria corporal.** A separação literal de cabeça/tronco corrige o problema de profundidade da tentativa01; não resolve, por si, a leitura anatômica do preparo.
+
+Inspecionei `evidence/preparation_phase020/revision02/contact_clean_1x.png`, `contact_guided_1x.png` e `head_occlusion_control_1x.png`, no ator de 47 px e no detalhe 4× nearest da mesma captura. Também li fixture, receita, auditoria de extração e gallery. No ator 1×, a manga visível forma uma pequena diagonal diante do peito e some junto ao cabelo. Os cotovelos/volumes de braço não oferecem uma cadeia legível de ombros erguidos até a haste. A ferramenta horizontal parece atravessar ou ser carregada pela cabeça; a postura permanece próxima de um corpo parado com braços recolhidos. O cabelo domina essa região e oculta as mãos, sem que os braços restantes tornem o esforço reconhecível.
+
+A ocultação de palmas atrás da cabeça pode ser fisicamente correta; não é obrigatório mostrar as duas mãos nesta vista. O painel sem base e as PNGs traseiras comprovam que não são sockets vazios. O bloqueador é **a leitura corporal resultante**, não ausência de pixels de pele ou falha matemática dos sockets. O controle que esconde o subconjunto dos punhos não deve ser convertido em prova de um gesto convincente.
+
+A cabeça tem a identidade/volume do E11 literal. Não recomendo reduzi-la, arrastá-la ou escalar o corpo para abrir os grips. O próximo insumo útil é uma autoria própria dos ombros, cotovelos e mangas que deixe a elevação dos braços reconhecível ao redor do mesmo cabelo, mantendo a ponta e os grips deste nó. Inclinação corporal só deve ser adotada como pose autorada e conferida junto ao rig, não como correção automática de registro. O contato preciso do metal não precisa ser redesenhado para mascarar essa limitação.
+
+A fixture mantém torso−40, braços−30, ferramenta inteira−20, punhos−10 e cabeça0. O relatório do autor registra recomposição literal, erros dos grips de 0,324/0,289 px e ponta dinâmica de 0,153 px. São evidências de extração/alinhamento; não aprovações anatômicas. O desvio de 17,343 px para M25 é esperado no preparo `.20`, cuja ponta dinâmica está em `(16,−27)`, e não foi tratado como falha de contato. Não é a fase de impacto.
+
+Esta revisão só lê uma pose congelada. Não houve Godot, geração, edição de arte/runtime ou nova execução de teste. Não aprova sequência, transições `.0→.20→.35`, impulso, extração, input, dano/LOS, outros tiers ou outra direção. Os hashes e a conferência das fontes medidas estão em `independent_static_review/audit.json`; nenhum dado da tentativa01 foi substituído.

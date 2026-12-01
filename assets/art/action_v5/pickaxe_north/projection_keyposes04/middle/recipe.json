@@ -1,0 +1,484 @@
+{
+  "job": {
+    "canvas": [
+      40,
+      44
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "north-middle-tool",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": false,
+    "require_clear_border": true,
+    "overview_scale": 4
+  },
+  "scene": {
+    "palette": {
+      "ink": "#242a2a",
+      "wood_dark": "#593b29",
+      "wood": "#8b5b34",
+      "wood_light": "#bd8a4e",
+      "steel_dark": "#49585d",
+      "steel": "#788c8f",
+      "steel_light": "#b9c8bd"
+    },
+    "layers": [
+      {
+        "id": "shaft",
+        "name": "Body - rigid wood shaft middle"
+      },
+      {
+        "id": "head",
+        "name": "Body - same steel head middle projection"
+      }
+    ],
+    "views": {
+      "north-middle-tool": {
+        "nodes": {
+          "shaft": {
+            "layer": "shaft",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    8
+                  ],
+                  [
+                    28,
+                    10
+                  ],
+                  [
+                    15,
+                    38
+                  ],
+                  [
+                    12,
+                    41
+                  ],
+                  [
+                    10,
+                    39
+                  ],
+                  [
+                    11,
+                    36
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    11
+                  ],
+                  [
+                    26,
+                    11
+                  ],
+                  [
+                    14,
+                    37
+                  ],
+                  [
+                    12,
+                    39
+                  ],
+                  [
+                    12,
+                    37
+                  ]
+                ],
+                "color": "wood"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    24,
+                    13
+                  ],
+                  [
+                    21,
+                    21
+                  ],
+                  [
+                    17,
+                    29
+                  ],
+                  [
+                    13,
+                    37
+                  ]
+                ],
+                "color": "wood_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    26,
+                    12
+                  ],
+                  [
+                    23,
+                    20
+                  ],
+                  [
+                    19,
+                    29
+                  ],
+                  [
+                    15,
+                    37
+                  ]
+                ],
+                "color": "wood_dark",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    20,
+                    24,
+                    "wood_dark"
+                  ],
+                  [
+                    21,
+                    24,
+                    "wood_dark"
+                  ],
+                  [
+                    14,
+                    36,
+                    "wood_dark"
+                  ],
+                  [
+                    15,
+                    36,
+                    "wood_dark"
+                  ]
+                ]
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    16,
+                    11
+                  ],
+                  [
+                    17,
+                    8
+                  ],
+                  [
+                    20,
+                    6
+                  ],
+                  [
+                    24,
+                    5
+                  ],
+                  [
+                    28,
+                    5
+                  ],
+                  [
+                    31,
+                    7
+                  ],
+                  [
+                    34,
+                    10
+                  ],
+                  [
+                    37,
+                    14
+                  ],
+                  [
+                    38,
+                    17
+                  ],
+                  [
+                    35,
+                    16
+                  ],
+                  [
+                    32,
+                    14
+                  ],
+                  [
+                    28,
+                    12
+                  ],
+                  [
+                    25,
+                    11
+                  ],
+                  [
+                    22,
+                    10
+                  ],
+                  [
+                    19,
+                    11
+                  ],
+                  [
+                    17,
+                    12
+                  ]
+                ],
+                "color": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    17,
+                    10
+                  ],
+                  [
+                    20,
+                    7
+                  ],
+                  [
+                    24,
+                    6
+                  ],
+                  [
+                    28,
+                    6
+                  ],
+                  [
+                    31,
+                    8
+                  ],
+                  [
+                    33,
+                    10
+                  ],
+                  [
+                    36,
+                    14
+                  ],
+                  [
+                    36,
+                    15
+                  ],
+                  [
+                    32,
+                    13
+                  ],
+                  [
+                    28,
+                    11
+                  ],
+                  [
+                    24,
+                    10
+                  ],
+                  [
+                    21,
+                    9
+                  ],
+                  [
+                    18,
+                    11
+                  ]
+                ],
+                "color": "steel_dark"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    19,
+                    8
+                  ],
+                  [
+                    23,
+                    6
+                  ],
+                  [
+                    27,
+                    6
+                  ],
+                  [
+                    30,
+                    7
+                  ],
+                  [
+                    32,
+                    9
+                  ],
+                  [
+                    33,
+                    11
+                  ],
+                  [
+                    29,
+                    9
+                  ],
+                  [
+                    26,
+                    8
+                  ],
+                  [
+                    23,
+                    8
+                  ],
+                  [
+                    20,
+                    9
+                  ]
+                ],
+                "color": "steel"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    19,
+                    8
+                  ],
+                  [
+                    23,
+                    6
+                  ],
+                  [
+                    27,
+                    6
+                  ],
+                  [
+                    30,
+                    7
+                  ],
+                  [
+                    32,
+                    9
+                  ]
+                ],
+                "color": "steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    28,
+                    11
+                  ],
+                  [
+                    32,
+                    13
+                  ],
+                  [
+                    35,
+                    15
+                  ]
+                ],
+                "color": "steel",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    17,
+                    10,
+                    "steel_light"
+                  ],
+                  [
+                    18,
+                    9,
+                    "steel_light"
+                  ],
+                  [
+                    34,
+                    12,
+                    "steel_light"
+                  ]
+                ]
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    8
+                  ],
+                  [
+                    27,
+                    8
+                  ],
+                  [
+                    28,
+                    10
+                  ],
+                  [
+                    26,
+                    12
+                  ],
+                  [
+                    24,
+                    11
+                  ]
+                ],
+                "color": "steel_dark"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    8
+                  ],
+                  [
+                    27,
+                    9
+                  ],
+                  [
+                    27,
+                    10
+                  ]
+                ],
+                "color": "steel_light",
+                "stroke_width": 1
+              },
+              {
+                "op": "pixels",
+                "pixels": [
+                  [
+                    25,
+                    11,
+                    "wood_dark"
+                  ]
+                ]
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,698 @@
+{
+  "status": "feasibility_hypothesis_only_no_drawing_or_generation",
+  "grips_fixed": [
+    [
+      14,
+      32
+    ],
+    [
+      14,
+      24
+    ]
+  ],
+  "tip_fixed": [
+    24,
+    9
+  ],
+  "scale": 0.8392857142857143,
+  "pivot": [
+    32,
+    60
+  ],
+  "hypothesis_E_only": {
+    "near_equal_height": {
+      "tip_logical": [
+        16,
+        -12
+      ],
+      "angle_degrees": 150,
+      "primary": [
+        48.22408382507843,
+        20.78354337253238
+      ],
+      "secondary": [
+        52.22408382507843,
+        27.711746602807892
+      ],
+      "shoulders": {
+        "LEFT": [
+          37,
+          31
+        ],
+        "RIGHT": [
+          38,
+          32
+        ]
+      },
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 15.17748476307304,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              40.3577165230909,
+              24.83755407727075
+            ],
+            [
+              43.45018979350789,
+              28.23503135140258
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 14.856435570532641,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              44.93583206479791,
+              27.889740449932493
+            ],
+            [
+              46.051916211459215,
+              31.59177785013522
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    "near_one_pixel_higher": {
+      "tip_logical": [
+        16,
+        -13
+      ],
+      "angle_degrees": 150,
+      "primary": [
+        48.22408382507843,
+        19.59205401083025
+      ],
+      "secondary": [
+        52.22408382507843,
+        26.52025724110576
+      ],
+      "shoulders": {
+        "LEFT": [
+          37.5,
+          30.5
+        ],
+        "RIGHT": [
+          38.5,
+          31.5
+        ]
+      },
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 15.296707475465212,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              40.703187727493344,
+              24.255835653793536
+            ],
+            [
+              43.68881495863994,
+              27.191137747243847
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 14.599599815835331,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              44.93468464968921,
+              26.64254866632161
+            ],
+            [
+              46.55237183882776,
+              31.100866226368183
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    "maximum_current": {
+      "tip_logical": [
+        25,
+        -12
+      ],
+      "angle_degrees": 100,
+      "primary": [
+        40.87313749994171,
+        31.860142043112994
+      ],
+      "secondary": [
+        48.75159952403938,
+        33.249327464448434
+      ],
+      "shoulders": {
+        "LEFT": [
+          34,
+          31
+        ],
+        "RIGHT": [
+          35,
+          32
+        ]
+      },
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 6.9267498458826715,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              36.20960051261662,
+              24.339094237669748
+            ],
+            [
+              34.5,
+              38.0
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.808233362128016,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              42.60624205059026,
+              29.326971405347035
+            ],
+            [
+              42.00000000000001,
+              35.999999999999986
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    }
+  },
+  "bad_fixed100_near16": {
+    "tip_logical": [
+      16,
+      -12
+    ],
+    "angle_degrees": 100,
+    "primary": [
+      30.14973324462256,
+      31.860142043112994
+    ],
+    "secondary": [
+      38.028195268720225,
+      33.249327464448434
+    ]
+  },
+  "proposed_near_to_far_attack_path": [
+    {
+      "tip_logical": [
+        16.0,
+        -13.0
+      ],
+      "angle_degrees": 150.0,
+      "primary": [
+        48.22408382507843,
+        19.59205401083025
+      ],
+      "secondary": [
+        52.22408382507843,
+        26.52025724110576
+      ],
+      "fraction": 0.0,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 15.296707475465212,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              40.703187727493344,
+              24.255835653793536
+            ],
+            [
+              43.68881495863994,
+              27.191137747243847
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 14.599599815835331,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              44.93468464968921,
+              26.64254866632161
+            ],
+            [
+              46.55237183882776,
+              31.100866226368183
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        17.125,
+        -12.875
+      ],
+      "angle_degrees": 143.75,
+      "primary": [
+        46.86857944946137,
+        20.19825208629718
+      ],
+      "secondary": [
+        51.59905663637003,
+        26.649808920437042
+      ],
+      "fraction": 0.125,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 14.268035218131537,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              38.764916012808214,
+              23.754285864168626
+            ],
+            [
+              43.76614593566424,
+              28.48617363614189
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 14.400447882370567,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              44.31090755706321,
+              26.46765917806696
+            ],
+            [
+              46.12415514629915,
+              31.46392869510676
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        18.25,
+        -12.75
+      ],
+      "angle_degrees": 137.5,
+      "primary": [
+        45.57887944400488,
+        21.095229815508418
+      ],
+      "secondary": [
+        50.983601104930166,
+        26.99344850998941
+      ],
+      "fraction": 0.25,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 13.076256225196794,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              37.09804973306054,
+              23.623127111261493
+            ],
+            [
+              43.58384320730173,
+              29.71697950673428
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 14.138723163187713,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              43.721668919351494,
+              26.3495257949817
+            ],
+            [
+              45.67879166281133,
+              31.99437765502367
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        19.375,
+        -12.625
+      ],
+      "angle_degrees": 131.25,
+      "primary": [
+        44.386248961962934,
+        22.274094986419282
+      ],
+      "secondary": [
+        50.40096742179475,
+        27.548861507219833
+      ],
+      "fraction": 0.375,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 11.747547338224837,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              35.650728545311324,
+              23.690223643771716
+            ],
+            [
+              43.19630970262635,
+              31.043290039729555
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.846445387923682,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              43.2130030786484,
+              26.330886083616008
+            ],
+            [
+              45.19213645109757,
+              32.649682563633405
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        20.5,
+        -12.5
+      ],
+      "angle_degrees": 125.0,
+      "primary": [
+        43.32079925975727,
+        23.722604499759424
+      ],
+      "secondary": [
+        49.87401561406921,
+        28.311215990567792
+      ],
+      "fraction": 0.5,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 10.32963159790042,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              34.472147475507526,
+              23.849486039022295
+            ],
+            [
+              42.53641529221035,
+              32.53733530196588
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.567056471536448,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              42.825217099741145,
+              26.449836116589147
+            ],
+            [
+              44.643694004928854,
+              33.389998462362165
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        21.625,
+        -12.375
+      ],
+      "angle_degrees": 118.75,
+      "primary": [
+        42.411129754729714,
+        25.425309906715178
+      ],
+      "secondary": [
+        49.42494380038978,
+        29.27322005807028
+      ],
+      "fraction": 0.625,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 8.911361371637904,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              33.679171189271315,
+              23.98738190607345
+            ],
+            [
+              41.44637678959377,
+              34.222126890157156
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.356052000567642,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              42.58573011956388,
+              26.748254363481507
+            ],
+            [
+              44.02274737772319,
+              34.16878635235888
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        22.75,
+        -12.25
+      ],
+      "angle_degrees": 112.5,
+      "primary": [
+        41.6839880546147,
+        27.363741049639007
+      ],
+      "secondary": [
+        49.075024314705,
+        30.425208508559724
+      ],
+      "fraction": 0.75,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 7.661021977802693,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              33.50156920880013,
+              23.99287185081649
+            ],
+            [
+              39.685512077161384,
+              35.984694076506386
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.279402745509895,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              42.498641019357656,
+              27.278547058145527
+            ],
+            [
+              43.338386451419616,
+              34.924239688310195
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        23.875,
+        -12.125
+      ],
+      "angle_degrees": 106.25,
+      "primary": [
+        41.16395200007186,
+        29.516625622789597
+      ],
+      "secondary": [
+        48.84435083515929,
+        31.755257735037535
+      ],
+      "fraction": 0.875,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 6.874884763040306,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              34.30814273740647,
+              23.92085787583446
+            ],
+            [
+              37.15691807784991,
+              37.407025895911005
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.408089407493895,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              42.53203149699865,
+              28.10766673494863
+            ],
+            [
+              42.63351048106234,
+              35.57307879249521
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    },
+    {
+      "tip_logical": [
+        25.0,
+        -12.0
+      ],
+      "angle_degrees": 100.0,
+      "primary": [
+        40.87313749994171,
+        31.860142043112994
+      ],
+      "secondary": [
+        48.75159952403938,
+        33.249327464448434
+      ],
+      "fraction": 1.0,
+      "ik": {
+        "LEFT": {
+          "reachable": true,
+          "straight_distance": 6.9267498458826715,
+          "upper_length": 7.0178344238090995,
+          "forearm_length": 8.84956141986211,
+          "elbow_solutions": [
+            [
+              36.20960051261662,
+              24.339094237669748
+            ],
+            [
+              34.5,
+              38.0
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        },
+        "RIGHT": {
+          "reachable": true,
+          "straight_distance": 13.808233362128016,
+          "upper_length": 8.06225774829855,
+          "forearm_length": 7.290424921144606,
+          "elbow_solutions": [
+            [
+              42.60624205059026,
+              29.326971405347035
+            ],
+            [
+              42.00000000000001,
+              35.999999999999986
+            ]
+          ],
+          "note": "Mathematical solution only; no source pose/body/occlusion approval."
+        }
+      }
+    }
+  ],
+  "all_sampled_chain_lengths_feasible": true,
+  "active_window": "Before maximum phase0.5; exact starting time not approved. Recovery after0.5 cannot deal damage.",
+  "no_claim": "This solves planar joint lengths only. Head clearance, elbow overlap, motion weight, projected tool view and continuous tip collision still require authored guide/body and QA. No16/8 global range matrix is approved.",
+  "inputs": {
+    "assets/art/action_v5/pickaxe_east/grip_revision_02/geometry_analysis.json": "c047a6ab38895b3143bddb01e8e4d3626c61f08a187e43fe58156b83c22c6b43"
+  }
+}

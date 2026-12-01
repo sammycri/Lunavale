@@ -1,0 +1,95 @@
+{
+  "schema": "lv_exact_default_shim_status_QA_1",
+  "date": "2026-10-29",
+  "passed": true,
+  "normal_shim_sha256": "3fe233eda57fffd4269b6d52242436ddeaaca258f899220207a1fbf79dcd65f6",
+  "successor_sha256": "e4bd474ba87451aa2604d7d975c42cd4235e6893aa2d7aa20ded65e21ee47529",
+  "inventory_reference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+  "inventory_sha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+  "protocol_cases": 8,
+  "failures": [],
+  "rows": [
+    {
+      "mode": "return",
+      "nested_existing_session_with_stale7": false,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\",\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\"}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "return",
+      "nested_existing_session_with_stale7": true,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\",\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "exit0",
+      "nested_existing_session_with_stale7": false,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\",\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "exit0",
+      "nested_existing_session_with_stale7": true,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\"}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "exit7",
+      "nested_existing_session_with_stale7": false,
+      "expected_exit": 7,
+      "actual_exit": 7,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\"}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "exit7",
+      "nested_existing_session_with_stale7": true,
+      "expected_exit": 7,
+      "actual_exit": 7,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\"}\n",
+      "stderr": ""
+    },
+    {
+      "mode": "throw",
+      "nested_existing_session_with_stale7": false,
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\",\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\"}\n",
+      "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_actual_1793291112039703600\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+    },
+    {
+      "mode": "throw",
+      "nested_existing_session_with_stale7": true,
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "arguments_exact": true,
+      "passed": true,
+      "stdout": "{\"GodotPath\":\"PROBE ONLY / path with spaces / NO ENGINE\",\"EvidenceRoot\":\"res://test-results/qa_shim_no_engine\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_actual_1793291112039703600\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+    }
+  ],
+  "scope": "Exact on-disk shim bytes, mock leaf only, direct and nested/stale7 calls, normal return/explicit0/exit7/throw1. Arguments preserve spaces and pinned inventory. No Godot, real worker or game execution.",
+  "old_defect": "The original shim798 silently converted explicit child exit7 to outer0. Local LASTEXITCODE initialization also hid7 under nested script scope. Global explicit initialization/read fixes both and resets stale status for a normal-return successor."
+}

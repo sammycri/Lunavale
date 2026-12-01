@@ -1,0 +1,215 @@
+{
+  "status": "unrendered_design_intent_only_not_profile",
+  "material": "stone",
+  "source_recipe": "recipe_01.json",
+  "source_png": null,
+  "source_sha256": null,
+  "visual_anchor_native": [
+    20,
+    33
+  ],
+  "sort_offset_native_proposed": [
+    0,
+    0
+  ],
+  "canvas": [
+    40,
+    40
+  ],
+  "world_scale": 0.8392857142857143,
+  "intended_mass": "Single wide wedge, left shoulder higher than tapered right shelf. Different geometry from copper03b.",
+  "lower_support_absolute_native": [
+    [
+      7,
+      25
+    ],
+    [
+      14,
+      24
+    ],
+    [
+      25,
+      25
+    ],
+    [
+      32,
+      27
+    ],
+    [
+      29,
+      30
+    ],
+    [
+      23,
+      32
+    ],
+    [
+      16,
+      33
+    ],
+    [
+      10,
+      30
+    ],
+    [
+      8,
+      28
+    ]
+  ],
+  "work_face_absolute_native": [
+    [
+      13,
+      14
+    ],
+    [
+      18,
+      13
+    ],
+    [
+      23,
+      15
+    ],
+    [
+      25,
+      16
+    ],
+    [
+      22,
+      17
+    ],
+    [
+      16,
+      17
+    ],
+    [
+      12,
+      16
+    ]
+  ],
+  "work_face_role": "Central exposed oblique upper slab; excludes raised left shoulder silhouette, chipped edge and front wall.",
+  "intended_face_elevation_world": 12,
+  "projection_native_y": 14.297872340425531,
+  "intended_reach_world": 25,
+  "body_half_world": [
+    9,
+    5
+  ],
+  "alpha_bbox": null,
+  "qualification": "Coordinates are proposed from authored design, not measured/exported pixels. No compiler/alpha/LOS/8-way/contact test has run. After execution independently inspect1x, then actual source alpha/material occupancy and projection; replace the proposal if the raster contradicts it. Never grow invisible geometry or move face solely to pass.",
+  "gates": [
+    "Copper03b World/input pilot passes and root authorizes first execution.",
+    "Original export and IDs/recipe/receipt saved;1x/8x and four-material readability review.",
+    "Only after visual gate: final source-driven metadata and pure geometry, then real World/input contact."
+  ],
+  "contact_planning_only": {
+    "reference": "Vertex-average point inside planned useful face, not measured impact or guarantee. Coordinates relative to resource.pos, logical units.",
+    "planned_face_vertex_average_native": [
+      18.428571428571427,
+      15.428571428571429
+    ],
+    "planned_ground_projection_world_relative": [
+      -1.3188775510204094,
+      -2.7474489795918355
+    ],
+    "approach_formula": "origin = planned face point *47/56 relative to visual anchor + (0,12) - unitHeading*25. Future harness must choose legal actual contacts from actual final face/World; do not teleport actor to these draft estimates.",
+    "eight_unverified_origins": [
+      {
+        "direction": "E",
+        "heading": [
+          1,
+          0
+        ],
+        "origin_world_relative": [
+          -26.31888,
+          -2.74745
+        ],
+        "tested": false
+      },
+      {
+        "direction": "SE",
+        "heading": [
+          0.7071067811865476,
+          0.7071067811865476
+        ],
+        "origin_world_relative": [
+          -18.99655,
+          -20.42512
+        ],
+        "tested": false
+      },
+      {
+        "direction": "S",
+        "heading": [
+          0,
+          1
+        ],
+        "origin_world_relative": [
+          -1.31888,
+          -27.74745
+        ],
+        "tested": false
+      },
+      {
+        "direction": "SW",
+        "heading": [
+          -0.7071067811865476,
+          0.7071067811865476
+        ],
+        "origin_world_relative": [
+          16.35879,
+          -20.42512
+        ],
+        "tested": false
+      },
+      {
+        "direction": "W",
+        "heading": [
+          -1,
+          0
+        ],
+        "origin_world_relative": [
+          23.68112,
+          -2.74745
+        ],
+        "tested": false
+      },
+      {
+        "direction": "NW",
+        "heading": [
+          -0.7071067811865476,
+          -0.7071067811865476
+        ],
+        "origin_world_relative": [
+          16.35879,
+          14.93022
+        ],
+        "tested": false
+      },
+      {
+        "direction": "N",
+        "heading": [
+          0,
+          -1
+        ],
+        "origin_world_relative": [
+          -1.31888,
+          22.25255
+        ],
+        "tested": false
+      },
+      {
+        "direction": "NE",
+        "heading": [
+          0.7071067811865476,
+          -0.7071067811865476
+        ],
+        "origin_world_relative": [
+          -18.99655,
+          14.93022
+        ],
+        "tested": false
+      }
+    ],
+    "LOS_body_margin_route_and_input_certified": false
+  }
+}

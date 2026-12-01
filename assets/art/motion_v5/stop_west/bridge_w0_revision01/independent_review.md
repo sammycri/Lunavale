@@ -1,0 +1,13 @@
+# W0 revisão01 — parecer independente estático posterior
+
+21/10/2026. **Favorável como insumo estático para um piloto terminal W0 específico; sem aceite do terminal ou controlador.** Vi W0→revisão→idle e retido→revisão→idle em1×/3×, CPU47 e o recorte facial12×. A revisão agora sugere giro intermediário no próprio rosto, em vez de somente ampliar cabelo mantendo o perfil.
+
+O nariz/testa ficam menos projetados como uma linha lateral única; a abertura olho–franja e a face junto à orelha mudam para outro plano, e o pescoço chega a uma gola/ombro oblíquos. A coroa e os tufos mantêm o mesmo personagem. Em1× a mudança é pequena, mas perceptível como orientação, sem uma cabeça de outro tamanho/personagem. O recorte12× ajuda a explicar a autoria, sem substituir a leitura pequena. Não vejo cabeça desconectada ou uma nova inflação de volume que bloqueie este insumo.
+
+O corpo permanece mais lateral que o idle. Há uma preparação de gola/ombro, mas a revisão→idle ainda concentra a abertura de peito, alça e mão distante, além da mudança de sobreposição inferior. Isso continua sendo risco do terminal, não algo solucionado pelos91 pixels. Uma sequência pode mostrar giro de cabeça seguido do torso ou revelar pop; esta estática não decide o ritmo. Não recomendo compensar por offset, deslocar bitmap, prolongar hold para esconder corte ou tratar os pés protegidos como prova de conservação de peso.
+
+Conferi o PNG diretamente:91 diferenças contra o retido,87 recolorações opacas e4 remoções,zero adições de alpha; bbox igual ao retido. Contra W0 são216 diferenças/45 adições, como declarado. As linhas41..63 são literalmente W0; não houve nova passada desenhada. Canvas64, pivô32,60 e registro(0,1) continuam os de W0, enquanto o idle conserva seu próprio registro(0,0). Bbox/alpha não são o fundamento do parecer artístico; apenas corroboram que não ocorreu uma alteração silenciosa de volume/apoio.
+
+Recomendação restrita: a coordenação pode selecionar um pequeno piloto temporal **W0→esta revisão→idle literal**, para julgar cabeça/identidade e o último ombro/torso, antes de eventual controlador. Não fixei duração, quantidade de poses ou cronograma. W4, O7, prefixos O0/O4/O5 e as oito paradas oeste não herdam este parecer. A versão anterior permanece retida em seu próprio pacote; esta revisão não a reclassifica.
+
+`independent_readback.json` registra as leituras. Os37 arquivos do índice fechado continuam exatos, SHA`83d580233bebce9440546c965f4bf3c96f4e8cb4911df069e77de16fa8fa72a4`. Este parecer/readback são posteriores e não reescrevem aquele índice. Nenhum desenho, job, Godot, importação, GPU, teste de controlador, alteração de runtime/catálogo/launcher/projeto foi executado nesta revisão.

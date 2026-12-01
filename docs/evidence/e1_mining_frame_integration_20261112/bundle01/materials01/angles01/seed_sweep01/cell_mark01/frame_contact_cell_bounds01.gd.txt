@@ -1,0 +1,13 @@
+	var footprint: Rect2i = active_mining_contact.get("footprint",Rect2i())
+	if footprint.size==Vector2i(2,2):
+		var cell: Vector2i = active_mining_contact.get("cell",WorldGridScript.INVALID_CELL)
+		if not footprint.has_point(cell):
+			return Vector2.INF
+		var bounds := WorldGridScript.rect(cell)
+		var authored: Rect2 = prepared.get("contact_bounds",Rect2())
+		if authored.has_area():
+			bounds = bounds.intersection(authored)
+		if not bounds.has_area():
+			return Vector2.INF
+		prepared["contact_bounds"] = bounds
+

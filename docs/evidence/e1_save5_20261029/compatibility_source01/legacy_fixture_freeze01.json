@@ -1,0 +1,60 @@
+{
+  "schema": "lv_native_v4_fixture_freeze_1",
+  "date": "2026-10-29",
+  "passed": true,
+  "failures": [],
+  "source_pins": [
+    {
+      "path": "docs/evidence/e1_save5_20261029/legacy_v4_fixture01/legacy_v4.json",
+      "sha256": "2cbb57671989af116be389883ab76fa45deb84b668a237a516b05259f6efef54",
+      "bytes": 2090
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/legacy_v4_fixture01/expected_progress.json",
+      "sha256": "ada0df6d6bc49e4602fbc8f739a8f530d1c954363c6b9120c7ef0c4bed97096a",
+      "bytes": 14802
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/legacy_v4_fixture01/capture_report.json",
+      "sha256": "8c1f0f0105708ff11826eead16d22fceb3c1dbbeb4be1cd2d3bafb7f58d298bb",
+      "bytes": 1847
+    },
+    {
+      "path": "tests/capture_save_v4_compatibility.gd",
+      "sha256": "07644bf56fa5bbbf81b48d7e94ad1b8fa74fdb53bc99650e9c5e8f829837510d",
+      "bytes": 10304
+    },
+    {
+      "path": "tests/test_save_v4.gd",
+      "sha256": "d6231b0e0e1466afbc9cba886262ce052f2fc5133ecc43913e34fef13af256dd",
+      "bytes": 32602
+    },
+    {
+      "path": "tests/test_save_v5_compatibility.gd",
+      "sha256": "edb8bd4a1f20182ae970147c3d2e1f72adf40c6da88c6f30154eb813b26acb26",
+      "bytes": 13028
+    },
+    {
+      "path": "tests/test_save_v5.gd",
+      "sha256": "5cfc03d67637868d4d86328692d4918e417a5a8f95e96846839d722efa6772bb",
+      "bytes": 35327
+    }
+  ],
+  "recorded_native_capture_checks": 22,
+  "capture_console_count_explanation": "Capture report contains22 checks. Its own successful report-file creation increments the console total to23 after the report snapshot; this is not an extra gameplay test or a missing failure.",
+  "native_fixture_properties": {
+    "actual_game_version": 4,
+    "dungeon_schema": 1,
+    "generator": 1,
+    "registered_floors": [
+      1,
+      2
+    ],
+    "unvisited_floor_pinned": 3,
+    "partial_hp_pools": 2,
+    "pending_rewards": 1,
+    "reward_receipts": 3,
+    "signed_rng": "-1234567890123456789"
+  },
+  "method": "Read-only literal file/captured receipt/expected whole pack audit; no new generator baseline or Godot invocation."
+}

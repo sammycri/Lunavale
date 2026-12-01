@@ -1,0 +1,7 @@
+{
+  "status": "invalid_audit_harness_input",
+  "failure": "Source audit initially assumed full.png per-view was64x64, but service columns5 padded it to320x64 with alpha0right256.",
+  "source_art_failure": false,
+  "fix": "Audit/evidence now use exact declared frame0 (0,0,64,64), verified no nontransparent pixels removed. Original sheets remain unchanged.",
+  "no_new_art_or_requests": true
+}

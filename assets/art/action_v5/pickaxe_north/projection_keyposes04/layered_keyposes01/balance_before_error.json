@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "Error calling tool 'get_balance': (psycopg.OperationalError) connection failed: connection to server at \"108.128.216.176\", port 6543 failed: FATAL:  terminating connection due to administrator command\nMultiple connection attempts failed. All failures were:\n- host: 'aws-0-eu-west-1.pooler.supabase.com', port: 6543, hostaddr: '52.209.89.87': connection failed: connection to server at \"52.209.89.87\", port 6543 failed: FATAL:  terminating connection due to administrator command\n- host: 'aws-0-eu-west-1.pooler.supabase.com', port: 6543, hostaddr: '34.241.16.247': connection failed: connection to server at \"34.241.16.247\", port 6543 failed: FATAL:  terminating connection due to administrator command\n- host: 'aws-0-eu-west-1.pooler.supabase.com', port: 6543, hostaddr: '108.128.216.176': connection failed: connection to server at \"108.128.216.176\", port 6543 failed: FATAL:  terminating connection due to administrator command\n(Background on this error at: https://sqlalche.me/e/20/e3q8)"
+    }
+  ],
+  "isError": true
+}

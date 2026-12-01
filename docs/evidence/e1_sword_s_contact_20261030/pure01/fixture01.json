@@ -1,0 +1,1446 @@
+{
+  "schema": "lv_sword_S_pure_geometry_cases01",
+  "scope": "Own S starter only, no Main/engine/art gate",
+  "case_count": 41,
+  "public_geometry": "A/B vectors rounded once toF32, origin+axis and feet+localRectF32, rect.endF32; rational oracle uses those exact carriers. Scalar radius is float64(47/14).",
+  "cases": [
+    {
+      "id": "front_core_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        23.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -10.0,
+        5.0,
+        20,
+        16
+      ],
+      "body_end": [
+        10.0,
+        21.0
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        243.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        225.375,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        241.375
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        33.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -10.0,
+        15.0,
+        20,
+        16
+      ],
+      "body_end": [
+        10.0,
+        31.0
+      ],
+      "distance_squared_float64": 24.290819012388965,
+      "distance_squared_rational": "6677009488081/274877906944",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        253.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        235.375,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        251.375
+      ],
+      "distance_squared_float64": 24.290837813401595,
+      "distance_squared_rational": "104328354001/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin0",
+      "species": "bat",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        30.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -7.0,
+        5.0,
+        14,
+        18
+      ],
+      "body_end": [
+        7.0,
+        23.0
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin1",
+      "species": "bat",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        250.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        113.25,
+        225.375,
+        14,
+        18
+      ],
+      "body_end": [
+        127.25,
+        243.375
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin0",
+      "species": "bat",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        40.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -7.0,
+        15.0,
+        14,
+        18
+      ],
+      "body_end": [
+        7.0,
+        33.0
+      ],
+      "distance_squared_float64": 24.290819012388965,
+      "distance_squared_rational": "6677009488081/274877906944",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin1",
+      "species": "bat",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        260.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        113.25,
+        235.375,
+        14,
+        18
+      ],
+      "body_end": [
+        127.25,
+        253.375
+      ],
+      "distance_squared_float64": 24.290837813401595,
+      "distance_squared_rational": "104328354001/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin0",
+      "species": "machine",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        29.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -12.0,
+        5.0,
+        24,
+        18
+      ],
+      "body_end": [
+        12.0,
+        23.0
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin1",
+      "species": "machine",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        249.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        108.25,
+        225.375,
+        24,
+        18
+      ],
+      "body_end": [
+        132.25,
+        243.375
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin0",
+      "species": "machine",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        39.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -12.0,
+        15.0,
+        24,
+        18
+      ],
+      "body_end": [
+        12.0,
+        33.0
+      ],
+      "distance_squared_float64": 24.290819012388965,
+      "distance_squared_rational": "6677009488081/274877906944",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin1",
+      "species": "machine",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        259.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        108.25,
+        235.375,
+        24,
+        18
+      ],
+      "body_end": [
+        132.25,
+        253.375
+      ],
+      "distance_squared_float64": 24.290837813401595,
+      "distance_squared_rational": "104328354001/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin0",
+      "species": "guardian",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        61.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -29.0,
+        5.0,
+        58,
+        54
+      ],
+      "body_end": [
+        29.0,
+        59.0
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_core_origin1",
+      "species": "guardian",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        281.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        91.25,
+        225.375,
+        58,
+        54
+      ],
+      "body_end": [
+        149.25,
+        279.375
+      ],
+      "distance_squared_float64": 0.0,
+      "distance_squared_rational": "0",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin0",
+      "species": "guardian",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        71.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -29.0,
+        15.0,
+        58,
+        54
+      ],
+      "body_end": [
+        29.0,
+        69.0
+      ],
+      "distance_squared_float64": 24.290819012388965,
+      "distance_squared_rational": "6677009488081/274877906944",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_beyond_tip_origin1",
+      "species": "guardian",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        291.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        91.25,
+        235.375,
+        58,
+        54
+      ],
+      "body_end": [
+        149.25,
+        289.375
+      ],
+      "distance_squared_float64": 24.290837813401595,
+      "distance_squared_rational": "104328354001/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "lateral_closed_interior_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        -16.0,
+        6.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -26.0,
+        -12.0,
+        20,
+        16
+      ],
+      "body_end": [
+        -6.0,
+        4.0
+      ],
+      "distance_squared_float64": 6.984693517490314,
+      "distance_squared_rational": "30719006955729/4398046511104",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "lateral_closed_interior_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        104.25,
+        226.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        94.25,
+        208.375,
+        20,
+        16
+      ],
+      "body_end": [
+        114.25,
+        224.375
+      ],
+      "distance_squared_float64": 6.984711160475854,
+      "distance_squared_rational": "119996424025/17179869184",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "lateral_outside_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        -17.0,
+        6.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -27.0,
+        -12.0,
+        20,
+        16
+      ],
+      "body_end": [
+        -7.0,
+        4.0
+      ],
+      "distance_squared_float64": 13.270407666965411,
+      "distance_squared_rational": "58363870140625/4398046511104",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "lateral_outside_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        103.25,
+        226.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        93.25,
+        208.375,
+        20,
+        16
+      ],
+      "body_end": [
+        113.25,
+        224.375
+      ],
+      "distance_squared_float64": 13.270431985671166,
+      "distance_squared_rational": "227984285529/17179869184",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "behind_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        -20.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -10.0,
+        -38.0,
+        20,
+        16
+      ],
+      "body_end": [
+        10.0,
+        -22.0
+      ],
+      "distance_squared_float64": 208.6993043738969,
+      "distance_squared_rational": "917869247471449/4398046511104",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "behind_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        200.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        182.375,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        198.375
+      ],
+      "distance_squared_float64": 208.69923548796214,
+      "distance_squared_rational": "896356391121/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front32_not_saved_by_radius_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        32.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -10.0,
+        14.0,
+        20,
+        16
+      ],
+      "body_end": [
+        10.0,
+        30.0
+      ],
+      "distance_squared_float64": 15.433675610289356,
+      "distance_squared_rational": "4242376448209/274877906944",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front32_not_saved_by_radius_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        252.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        234.375,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        250.375
+      ],
+      "distance_squared_float64": 15.43369059660472,
+      "distance_squared_rational": "66287196369/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "legacy_far_S_positive_not_preserved_origin0",
+      "species": "slime",
+      "origin": [
+        0.0,
+        0.0
+      ],
+      "feet": [
+        0.0,
+        60.0
+      ],
+      "axis_a": [
+        -3.357142925262451,
+        -7.5535712242126465
+      ],
+      "axis_b": [
+        1.6785714626312256,
+        10.071428298950195
+      ],
+      "body": [
+        -10.0,
+        42.0,
+        20,
+        16
+      ],
+      "body_end": [
+        10.0,
+        58.0
+      ],
+      "distance_squared_float64": 1019.4336908690784,
+      "distance_squared_rational": "280219799214289/274877906944",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "legacy_far_S_positive_not_preserved_origin1",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        280.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        262.375,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        278.375
+      ],
+      "distance_squared_float64": 1019.4338126669172,
+      "distance_squared_rational": "4378434885841/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_-0.015625",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        251.78794860839844
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        233.78794860839844,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        249.78794860839844
+      ],
+      "distance_squared_float64": 11.165770725347102,
+      "distance_squared_rational": "11989155025/1073741824",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        251.80357360839844
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        233.80357360839844,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        249.80357360839844
+      ],
+      "distance_squared_float64": 11.270437435247004,
+      "distance_squared_rational": "12101540049/1073741824",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0.015625",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        251.81919860839844
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        110.25,
+        233.81919860839844,
+        20,
+        16
+      ],
+      "body_end": [
+        130.25,
+        249.81919860839844
+      ],
+      "distance_squared_float64": 11.375592426396906,
+      "distance_squared_rational": "12214449361/1073741824",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_-0.015625",
+      "species": "bat",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        258.7879333496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        113.25,
+        233.78793334960938,
+        14,
+        18
+      ],
+      "body_end": [
+        127.25,
+        251.78793334960938
+      ],
+      "distance_squared_float64": 11.165668750414625,
+      "distance_squared_rational": "47956182121/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0",
+      "species": "bat",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        258.8035583496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        113.25,
+        233.80355834960938,
+        14,
+        18
+      ],
+      "body_end": [
+        127.25,
+        251.80355834960938
+      ],
+      "distance_squared_float64": 11.270334983477369,
+      "distance_squared_rational": "48405720169/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0.015625",
+      "species": "bat",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        258.8191833496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        113.25,
+        233.81918334960938,
+        14,
+        18
+      ],
+      "body_end": [
+        127.25,
+        251.81918334960938
+      ],
+      "distance_squared_float64": 11.375489497790113,
+      "distance_squared_rational": "48857355369/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_-0.015625",
+      "species": "machine",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        257.7879333496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        108.25,
+        233.78793334960938,
+        24,
+        18
+      ],
+      "body_end": [
+        132.25,
+        251.78793334960938
+      ],
+      "distance_squared_float64": 11.165668750414625,
+      "distance_squared_rational": "47956182121/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0",
+      "species": "machine",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        257.8035583496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        108.25,
+        233.80355834960938,
+        24,
+        18
+      ],
+      "body_end": [
+        132.25,
+        251.80355834960938
+      ],
+      "distance_squared_float64": 11.270334983477369,
+      "distance_squared_rational": "48405720169/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0.015625",
+      "species": "machine",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        257.8191833496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        108.25,
+        233.81918334960938,
+        24,
+        18
+      ],
+      "body_end": [
+        132.25,
+        251.81918334960938
+      ],
+      "distance_squared_float64": 11.375489497790113,
+      "distance_squared_rational": "48857355369/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_-0.015625",
+      "species": "guardian",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        289.7879333496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        91.25,
+        233.78793334960938,
+        58,
+        54
+      ],
+      "body_end": [
+        149.25,
+        287.7879333496094
+      ],
+      "distance_squared_float64": 11.165668750414625,
+      "distance_squared_rational": "47956182121/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0",
+      "species": "guardian",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        289.8035583496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        91.25,
+        233.80355834960938,
+        58,
+        54
+      ],
+      "body_end": [
+        149.25,
+        287.8035583496094
+      ],
+      "distance_squared_float64": 11.270334983477369,
+      "distance_squared_rational": "48405720169/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "front_boundary_hint_0.015625",
+      "species": "guardian",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        120.25,
+        289.8191833496094
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        91.25,
+        233.81918334960938,
+        58,
+        54
+      ],
+      "body_end": [
+        149.25,
+        287.8191833496094
+      ],
+      "distance_squared_float64": 11.375489497790113,
+      "distance_squared_rational": "48857355369/4294967296",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "left_boundary_hint_-0.015625",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        103.52008819580078,
+        226.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        93.52008819580078,
+        208.375,
+        20,
+        16
+      ],
+      "body_end": [
+        113.52008819580078,
+        224.375
+      ],
+      "distance_squared_float64": 11.375592426396906,
+      "distance_squared_rational": "12214449361/1073741824",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "left_boundary_hint_0",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        103.53571319580078,
+        226.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        93.53571319580078,
+        208.375,
+        20,
+        16
+      ],
+      "body_end": [
+        113.53571319580078,
+        224.375
+      ],
+      "distance_squared_float64": 11.270437435247004,
+      "distance_squared_rational": "12101540049/1073741824",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": false,
+      "strict_no_hit_epsilon": true
+    },
+    {
+      "id": "left_boundary_hint_0.015625",
+      "species": "slime",
+      "origin": [
+        120.25,
+        220.375
+      ],
+      "feet": [
+        103.55133819580078,
+        226.375
+      ],
+      "axis_a": [
+        116.89286041259766,
+        212.82142639160156
+      ],
+      "axis_b": [
+        121.92857360839844,
+        230.44642639160156
+      ],
+      "body": [
+        93.55133819580078,
+        208.375,
+        20,
+        16
+      ],
+      "body_end": [
+        113.55133819580078,
+        224.375
+      ],
+      "distance_squared_float64": 11.165770725347102,
+      "distance_squared_rational": "11989155025/1073741824",
+      "radius_squared_rational": "57147758691921609260016502528209/5070602400912917605986812821504",
+      "expected_hit": true,
+      "strict_no_hit_epsilon": true
+    }
+  ],
+  "source_oracle": "Exact rational segment-vs-four-edges and point-to-segment, independent of scalar native slabs backend.",
+  "boundary_note": "Zero offsets are hints only, not asserted exact tangencies after F32 construction. +/-1/64 provide sensible inside/outside neighbors.",
+  "no_epsilon_in_hit": true
+}

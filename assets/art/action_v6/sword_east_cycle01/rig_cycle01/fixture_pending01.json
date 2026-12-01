@@ -1,0 +1,955 @@
+{
+  "schema": "lv_sword_E_starter_cycle01",
+  "status": "pending_native_and_independent_review",
+  "scope": "Own E starter SOURCE cycle only; no Main/tiers/normal/publication",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "actual_height": 47,
+  "equipment_mode": "separate_rigid",
+  "duration_ms": 340,
+  "contact_ms": 120,
+  "cost_energy_at_start_metadata_only": 5,
+  "gameplay_reach_native_unchanged": 75,
+  "source_contact_policy": "Fixed native steel marker is presentation only; no Q25/alpha/target fitting/hit authority",
+  "idle_reference": "res://assets/art/motion_v3/hero/idle/right/00.png",
+  "accepted_anchors": {
+    "fixture": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/fixture_pending02.json",
+    "sha256": "f64ad9b1a4abf721e2bf50c38c77a27c2aac95c31f6d19da1bfe7a3685b4f883",
+    "source_gate": "res://docs/evidence/e1_sword_e_stills_20261030/independent_source_review04/review04.json",
+    "sha256_gate": "3ac715cd2dc9652118d7c24ce8c88b69567e32a1f01f625dff57b005ae81144f"
+  },
+  "rows": [
+    {
+      "visual_index": 0,
+      "start_ms": 0,
+      "end_ms": 16,
+      "pose": {
+        "key": "idle",
+        "role": "canonical_idle",
+        "hand": [
+          30,
+          45
+        ],
+        "tool_origin": [
+          30,
+          45
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-prepare01",
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+        "gear_grip": [
+          9,
+          32
+        ],
+        "gear_tip": [
+          22,
+          5
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ],
+        "tool_visible": false,
+        "body_layers": [
+          {
+            "id": "idle",
+            "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 1,
+      "start_ms": 16,
+      "end_ms": 40,
+      "pose": {
+        "key": "load16",
+        "role": "early_grip_load",
+        "hand": [
+          39,
+          38
+        ],
+        "tool_origin": [
+          39,
+          38
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-prepare01",
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+        "gear_grip": [
+          9,
+          32
+        ],
+        "gear_tip": [
+          22,
+          5
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ],
+        "tool_visible": true,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 2,
+      "start_ms": 40,
+      "end_ms": 80,
+      "anchor_id": "K1",
+      "anchor_row_literal": {
+        "key": "K1",
+        "role": "prepare",
+        "key_index": 1,
+        "native_ms": 40,
+        "hand": [
+          42,
+          31
+        ],
+        "gear_view": "sword-e-prepare01",
+        "gear_grip": [
+          9,
+          32
+        ],
+        "gear_tip": [
+          22,
+          5
+        ],
+        "tool_origin": [
+          42,
+          31
+        ],
+        "secondary_active": false,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ]
+      },
+      "pose": {
+        "key": "K1",
+        "role": "prepare",
+        "key_index": 1,
+        "native_ms": 40,
+        "hand": [
+          42,
+          31
+        ],
+        "gear_view": "sword-e-prepare01",
+        "gear_grip": [
+          9,
+          32
+        ],
+        "gear_tip": [
+          22,
+          5
+        ],
+        "tool_origin": [
+          42,
+          31
+        ],
+        "secondary_active": false,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 3,
+      "start_ms": 80,
+      "end_ms": 120,
+      "pose": {
+        "key": "wind80",
+        "role": "wind_and_drive",
+        "hand": [
+          41,
+          25
+        ],
+        "tool_origin": [
+          41,
+          25
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-prepare01",
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+        "gear_grip": [
+          9,
+          32
+        ],
+        "gear_tip": [
+          22,
+          5
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ],
+        "tool_visible": true,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 4,
+      "start_ms": 120,
+      "end_ms": 160,
+      "anchor_id": "K2",
+      "anchor_row_literal": {
+        "key": "K2",
+        "role": "descending_cut",
+        "key_index": 2,
+        "native_ms": 120,
+        "hand": [
+          45,
+          35
+        ],
+        "gear_view": "sword-e-cut01",
+        "gear_grip": [
+          8,
+          12
+        ],
+        "gear_tip": [
+          34,
+          30
+        ],
+        "tool_origin": [
+          45,
+          35
+        ],
+        "secondary_active": false,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-cut01.png",
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ]
+      },
+      "pose": {
+        "key": "K2",
+        "role": "descending_cut",
+        "key_index": 2,
+        "native_ms": 120,
+        "hand": [
+          45,
+          35
+        ],
+        "gear_view": "sword-e-cut01",
+        "gear_grip": [
+          8,
+          12
+        ],
+        "gear_tip": [
+          34,
+          30
+        ],
+        "tool_origin": [
+          45,
+          35
+        ],
+        "secondary_active": false,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-cut01.png",
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 5,
+      "start_ms": 160,
+      "end_ms": 215,
+      "pose": {
+        "key": "follow160",
+        "role": "follow_through",
+        "hand": [
+          45,
+          41
+        ],
+        "tool_origin": [
+          45,
+          41
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-cut01",
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-cut01.png",
+        "gear_grip": [
+          8,
+          12
+        ],
+        "gear_tip": [
+          34,
+          30
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ],
+        "tool_visible": true,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 6,
+      "start_ms": 215,
+      "end_ms": 280,
+      "pose": {
+        "key": "brake215",
+        "role": "brake_and_recollect",
+        "hand": [
+          39,
+          44
+        ],
+        "tool_origin": [
+          39,
+          44
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-brake01",
+        "gear_path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/sword-e-brake01.png",
+        "gear_grip": [
+          10,
+          8
+        ],
+        "gear_tip": [
+          22,
+          32
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ],
+        "tool_visible": true,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 7,
+      "start_ms": 280,
+      "end_ms": 330,
+      "pose": {
+        "key": "recover280",
+        "role": "near_idle_recovery",
+        "hand": [
+          33,
+          46
+        ],
+        "tool_origin": [
+          33,
+          46
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-recover01",
+        "gear_path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/sword-e-recover01.png",
+        "gear_grip": [
+          16,
+          34
+        ],
+        "gear_tip": [
+          18,
+          6
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": -10
+          }
+        ],
+        "tool_visible": true,
+        "body_layers": [
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 8,
+      "start_ms": 330,
+      "end_ms": 340,
+      "pose": {
+        "key": "idle",
+        "role": "canonical_idle",
+        "hand": [
+          30,
+          45
+        ],
+        "tool_origin": [
+          30,
+          45
+        ],
+        "secondary_active": false,
+        "gear_view": "sword-e-prepare01",
+        "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+        "gear_grip": [
+          9,
+          32
+        ],
+        "gear_tip": [
+          22,
+          5
+        ],
+        "gear_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              40
+            ],
+            "depth": 10
+          }
+        ],
+        "tool_visible": false,
+        "body_layers": [
+          {
+            "id": "idle",
+            "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ]
+      }
+    }
+  ],
+  "source_authority": {
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png": {
+      "sha256": "14cab8adda721fe3c2fd039e0f8fd4db3cb1929acf9ecf38943bf84044ae90b8",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/right/00.png": {
+      "sha256": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/body_base.png": {
+      "sha256": "55979b291fcd81ce0198fa6ab3b66759994e35f4ac9d7857d047c770d6a930e3",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/torso.png": {
+      "sha256": "c09bb439d4a63fa0ce07187b37499b297934de80dec2e872e6fd9270c90567eb",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_arm.png": {
+      "sha256": "305034682e771f2e52ed8dd52949a364b2812de4e376cc39a0f3bc352ccb252f",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/primary_hand.png": {
+      "sha256": "ad9a8cdcb9337504f2c9103ca2f35bd1158ec9bb88e02ab6e4fd8b9d8fb55ade",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png": {
+      "sha256": "c5d366a695f61786e8573966cf096de02a283a64003583fce6b5e3d3520af585",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png": {
+      "sha256": "3dac5c4f00aa6e98bd5cd2046a173c8327b2c1baecc9e80e7b97b1ece0cb67c4",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png": {
+      "sha256": "dcbd453fe793da4037d87af1db16f36479a3f9b0222e84d93b7c0b9efe6bb7a2",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-cut01.png": {
+      "sha256": "103fcf6d3f6db657c533df4a18929490bf7cd4cc07c89bfacde8eb6b20a7a0d9",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/sword-e-brake01.png": {
+      "sha256": "241d739c4b9072ef4961b87a29dd92169ff6e7e9d136ee2bf126af6fe6f09ef8",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_cycle01/rig_cycle01/sword-e-recover01.png": {
+      "sha256": "c8d39c74125824bbf18968f875d4e58cc8314e4a4538189c597ff66d71d171cf",
+      "size": [
+        40,
+        40
+      ]
+    }
+  },
+  "publication": false,
+  "paid_AI_jobs": 0,
+  "clock_note": "Workbench5-frame GIF is only source authoring preview, not action playback. This9-key fixture controls native340/120ms gallery."
+}

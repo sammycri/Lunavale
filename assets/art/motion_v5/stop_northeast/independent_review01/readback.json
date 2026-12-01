@@ -1,0 +1,210 @@
+{
+  "scope": "Read-only CPU proposal review, not controller, Main raster or support certification",
+  "inventory_reference_hashes_match_now": 74,
+  "catalog_order": [
+    "assets/art/motion_v3/catalog.json",
+    "assets/art/motion_v3/actions.json",
+    "assets/art/motion_v4/catalog.json",
+    "assets/art/motion_v5/catalog.json"
+  ],
+  "records": [
+    {
+      "source": 3,
+      "route": [
+        "R3",
+        "W0",
+        "Idle"
+      ],
+      "holds_ms": [
+        40,
+        65,
+        75
+      ],
+      "duration_seconds": 0.18,
+      "frames_literal": true,
+      "registered_alpha_bboxes_diagnostic_only": [
+        [
+          -14.0,
+          -55.0,
+          12.0,
+          -5.0
+        ],
+        [
+          -14.0,
+          -53.0,
+          14.0,
+          0.0
+        ],
+        [
+          -14.0,
+          -56.0,
+          14.0,
+          0.0
+        ]
+      ],
+      "registered_differences_not_art_acceptance": [
+        {
+          "transition": [
+            0,
+            1
+          ],
+          "different_rgba_positions": 938,
+          "different_alpha_positions": 259
+        },
+        {
+          "transition": [
+            1,
+            2
+          ],
+          "different_rgba_positions": 901,
+          "different_alpha_positions": 141
+        }
+      ],
+      "all_three_keys_in_CPU30hz": true
+    },
+    {
+      "source": 7,
+      "route": [
+        "R7",
+        "W4",
+        "Idle"
+      ],
+      "holds_ms": [
+        45,
+        65,
+        75
+      ],
+      "duration_seconds": 0.185,
+      "frames_literal": true,
+      "registered_alpha_bboxes_diagnostic_only": [
+        [
+          -14.0,
+          -56.0,
+          12.0,
+          -2.0
+        ],
+        [
+          -12.0,
+          -53.0,
+          13.0,
+          0.0
+        ],
+        [
+          -14.0,
+          -56.0,
+          14.0,
+          0.0
+        ]
+      ],
+      "registered_differences_not_art_acceptance": [
+        {
+          "transition": [
+            0,
+            1
+          ],
+          "different_rgba_positions": 930,
+          "different_alpha_positions": 275
+        },
+        {
+          "transition": [
+            1,
+            2
+          ],
+          "different_rgba_positions": 934,
+          "different_alpha_positions": 201
+        }
+      ],
+      "all_three_keys_in_CPU30hz": true
+    }
+  ],
+  "sources": [
+    {
+      "path": "assets/art/motion_v5/stop_diagonals/source_inventory01/sources.json",
+      "sha256": "ccdcaf398455738bf44c4a20e1bb088edb8795ec1f80ce5d6288e8c099a7df58"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/prepare.py",
+      "sha256": "2371ccbcc90a26f51c947734668c3c3ed266bac1dddc1d33f4a60d773461893e"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/candidate.json",
+      "sha256": "16f109b5b05a4c1929a329a98e7842eb1e4d4a7ae6a09e82fc31b8ad7bd77608"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/CPU_30hz_1x.png",
+      "sha256": "ee2046993487dd7412035cf22dc4b9240d2ca02130ab7cc3f3cd5ebd111b004e"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/CPU_30hz_3x.png",
+      "sha256": "2e042699da1289746097fc1e0347d0fcb1cd1497bb46608bf1d8e881b8e540eb"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/keys_1x.png",
+      "sha256": "03c46dda8db5ca272c64ac1acbff6165eb909919f9e6b9f86739e377f8739320"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/keys_3x.png",
+      "sha256": "b4ce5ef21fc0b2b70e5a51b5efa464afb078f651841654506eb52357d1a4d110"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/neighbors_1x.png",
+      "sha256": "60e85c9b92cd4d6288bcade6e65dff641d8ab1105f29f11839234c647322a0bd"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/neighbors_3x.png",
+      "sha256": "fc9079655a95c3d3142f69733e1106dfcb557fb94bd99a5f5c249080e0aa265c"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/provenance.json",
+      "sha256": "969a580ed3df8b04d8ff25ff84baa57062ade9d1c26f55ad53b7728147dda7ef"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source3/timeline.json",
+      "sha256": "1c5bfe009f29d35a5db5f19de8c63d82557863ec303ed33840c64091ddfae3b9"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/candidate.json",
+      "sha256": "3eed85ae1192f83d7d0b80570524bbc57497e1a9e34f5d1eb4f42f1c60134f8f"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/CPU_30hz_1x.png",
+      "sha256": "7d2bfb6dc2cf79fa717d25707735efee39b846efbbcd93830a301705ef03e2dd"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/CPU_30hz_3x.png",
+      "sha256": "a9f57872ee0d738962e7dcef6e66aa5ab6935153ea2877cfcf25e3e8e04aa4dd"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/keys_1x.png",
+      "sha256": "0dccd3bb7c7fab6ebe3a405617550d7b2e4943d4e59638a2c6ab78291715e78b"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/keys_3x.png",
+      "sha256": "91ff04cb90e08b381d5e375677717bef0d6b2d85771d401e58f145d003339a66"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/neighbors_1x.png",
+      "sha256": "e24e5a3c831b5f7d664ba6a66057c48b5a46c4affc147818d764fe4a24de87fa"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/neighbors_3x.png",
+      "sha256": "627d110e60f2b72a5de7e10232769d73c7b3d79efa3413b472e0712d7a0fc3ba"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/provenance.json",
+      "sha256": "9b9d27e4bfee39b5ce84d1f2edfbeca2428df939cd9c5dea16dd47c0570e3c47"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_northeast/pose3_7_proposals01/source7/timeline.json",
+      "sha256": "034af3cd5aca5b884755bb7288f80bb8eab7ed617c295abb3b401bac76edb80f"
+    },
+    {
+      "path": "project.godot",
+      "sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06"
+    },
+    {
+      "path": "scripts/actor_motion_catalog.gd",
+      "sha256": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f"
+    }
+  ]
+}

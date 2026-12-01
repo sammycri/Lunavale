@@ -1,0 +1,71 @@
+{
+  "schema": "mining_family_technical_matrix_gate02",
+  "reviewer": "independent family_reader_qa source/data reviewer",
+  "family_id": "Lunavale_family_review03",
+  "profile": {
+    "path": "res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json",
+    "sha256": "a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e"
+  },
+  "authority": {
+    "path": "res://assets/art/action_v6/mining_lunavale_family02/full_review01/authority01.json",
+    "sha256": "49fe89493a45f4d43e40fed88e8b70649552f2a8a926872dd1f91c8fafa0376d"
+  },
+  "integrity": {
+    "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/technical_integrity02.json",
+    "sha256": "5eb0c5f2e77bdffb8b23c558c9ba5985ff37baa22d25df7afbc5842dcd5983b6"
+  },
+  "coverage": {
+    "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/criteria_coverage02.json",
+    "sha256": "1f10106fa866f68462528ab7103edf1f4652804b79aafabe6ef5242b5fbf83fa"
+  },
+  "GPU_coverage": {
+    "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/gpu_coverage02.json",
+    "sha256": "936cc64de87f814544fc1e00fa08e3794da56683ad1d1cda9848ff7250ad9016"
+  },
+  "equivalence_bridge": {
+    "path": "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/equivalence_bridge01.json",
+    "sha256": "83ab8b79d6cb0c0c958fce29f0db01920540abeb96761b06d2a8c45594b426ae"
+  },
+  "failures": [],
+  "no_observed_current_family_source_or_runtime_receipt_blocker": true,
+  "approved_M1_technical": true,
+  "approved_M3_technical": true,
+  "approved_M4_technical": true,
+  "approved_M5_focused_runtime_technical": true,
+  "eligible_for_independent_final_visual_gate": true,
+  "eligible_for_release_preflight_after_final_visual_gate": true,
+  "catalog_candidate": {
+    "source": {
+      "path": "res://tests/fixtures/mining_family_catalog_v3_candidate.gd",
+      "sha256": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97"
+    },
+    "test": {
+      "path": "res://tests/test_mining_v3_catalog_candidate.gd",
+      "sha256": "c1256c01fe4b99545cf817d502f08461aac9a771b6226351809bc3f3ae510253"
+    },
+    "ROOT_actual_report": {
+      "path": "res://test-results/mining_v3_catalog_candidate01/report01.json",
+      "sha256": "0ce303ed879e8fc0e2c1aeb1f6309bfd79343a64118d7966b287d6d329c0f4af"
+    },
+    "checks": 18,
+    "failures": 0,
+    "legacy_v1_exact_guard_semantics": true,
+    "exact_v3_dispatch": true,
+    "review_only_profile_rejected": true,
+    "actual_final_approved_v3_positive_tested": false,
+    "normal_catalog_unchanged": true
+  },
+  "release_conditions": [
+    "Independent final visual/rig/matrix decision must cite its fresh observations and accept the documented large/rate geometry reuse,not infer hidden optical contact.",
+    "Build the real final QA-gated publication profile without changing authority/material bytes; run actual approved-v3 selector positive32captures. Current candidate18/0 covers exactlegacyv1,review-only rejection and unsupportedreader negatives only.",
+    "Execute the human F-key helper successor against actual isolated launcher; source/parse approval alone is not a functional pass.",
+    "Review/install exact version-dispatch catalog with staged atomic pointer transaction and rollback proof,then run normal publication,realMain production integration and required regressions. Existing normal pointer/catalog remain unchanged here."
+  ],
+  "approved_complete_family": false,
+  "approved_rig": false,
+  "publication_ready": false,
+  "publication": false,
+  "decision": "All current32data/runtime technical review receipts are clean and eligible for the independent final visual decision and concrete release preflight. This gate does not approve normal deployment or manufacture an approved profile.",
+  "older_gates_modified": false,
+  "reviewer_ran_Godot_or_GUI": false
+}

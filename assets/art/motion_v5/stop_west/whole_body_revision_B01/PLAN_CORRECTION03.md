@@ -1,0 +1,13 @@
+# Ponte W0 B03 — revisão final de atuação
+
+23/10/2026. B02 continua retida pelo parecer independente. Esta revisão recebe somente a segunda e última operação nativa B autorizada pela coordenação. O preparo não contém PNG novo nem altera timing, controlador, idle, câmera, pivôs ou cobertura.
+
+O defeito é conjunto: a faixa vertical da manga e a frente/alça deixam para o idle o giro dominante. O novo desenho substitui o peito e a cintura em y27–44: gola clara legível, dois planos da jaqueta e alça de couro que cruza obliquamente do peito superior para a cintura próxima. A alça avança aproximadamente um pixel a cada duas linhas; a antiga coluna de couro é retirada. O tronco frontal se conecta ao ombro arredondado, sem saliência de capa.
+
+Na camada próxima, o contorno do ombro começa em x33/y27, avança gradualmente até x40/y32–36 e retorna para x34 no antebraço. A curva de cotovelo tem mudança de direção e sombra própria; não é o recorte da faixa anterior comprimido ou transladado. O cuff passa de faixa estreita vertical para superfície oblíqua de largura variável em x34–40/y40–44; a palma segue a mesma inclinação e assenta em x35–39/y45–48. O peito/alça, a cintura e toda a cadeia do braço são redesenhados juntos. Não se reivindicam sockets medidos: essas coordenadas são decisões de desenho.
+
+Os comandos da cabeça B02 e do apoio inferior y49–58 permanecem literais. Os cinco pixels de sola e todos os 2.966 RGBA protegidos, incluindo transparência, vêm da própria W0 original. A área editável continua com exatamente 1.130 coordenadas, em duas camadas complementares Body core/near arm. Não é permitido copiar pixels do idle para fabricar a ponte.
+
+A coordenação autorizou explicitamente a terceira ROI inclusiva **[34,34,39,40]** para os tons próprios revelados no plano frontal da manga/antebraço. Ela complementa peito/gola [24,26,33,39] e tampa do ombro [33,26,39,33]. A união literal de paletas W0/A04/idle continua obrigatória; `body_palette_exact=false` no serviço é declarado e compensado pela verificação independente dessa união e de cada coordenada nova. Não há recoloração global. O novo contorno escuro em x40 permanece com cores já presentes em W0. Se a leitura parecer troca de tecido, ou o giro continuar chegando só no idle, a fonte deverá continuar retida.
+
+O serviço será executado pela root a partir de `request03.json`, com nova ID; a fonte B02 e seus recibos/QA permanecem intactos. Depois do render serão conferidos RGBA reais, partições, solas, recomposição NPZ e pranchas registradas W0→A04→B03→idle; outra pessoa/agente julgará a atuação. Duas operações B concluídas encerram a autorização mesmo se esta revisão for insuficiente. Custo nativo previsto: US$0, zero créditos AI; o recibo real só existe após a execução.

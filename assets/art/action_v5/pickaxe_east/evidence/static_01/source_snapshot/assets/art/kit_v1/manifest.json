@@ -1,0 +1,95 @@
+{
+  "schema_version": "1.0.0",
+  "status": "approved_integrated_minimum_kit",
+  "profile_id": "lv47-pixel-camera1",
+  "geometry_revision": "kit_v1_reviewed_01",
+  "world_units_per_source_pixel": 0.8392857142857143,
+  "existing_catalog": "res://assets/art/space_v1/manifest.json",
+  "existing_aliases": {
+    "house": "house",
+    "workshop": "workshop",
+    "ornamental_tree": "tree",
+    "arch": "arch",
+    "well": "well"
+  },
+  "terrain_catalog": "res://assets/art/pilot_v1/manifest.json",
+  "terrain_ids": [
+    "grass_tiles",
+    "water_tiles"
+  ],
+  "entries": {
+    "forest_tree": {
+      "path": "res://assets/art/kit_v1/sources/tree_mature_01_olive.png",
+      "sha256": "dbc01f86ca8ef2882d6d51c526241cd466d0fec4f8b6d0d268ea020a2ffec56d",
+      "native_canvas": [
+        192,
+        192
+      ],
+      "alpha_bbox": [
+        21,
+        7,
+        140,
+        177
+      ],
+      "pivot_native": [
+        88,
+        182
+      ],
+      "footprints_native": [
+        [
+          -11,
+          -10,
+          21,
+          10
+        ]
+      ],
+      "sort_offset_native": 0,
+      "geometry_units": "native_pixels",
+      "label": "Árvore silvestre de copa alongada",
+      "species_claim": "No botanical species assertion; generated tall connected broadleaf silhouette",
+      "review": "approved",
+      "source_job_id": "9d872482-4371-4cf9-ba4d-0223e42f569d",
+      "derived_image_id": "362e46cd-c8af-493c-8f71-ba83e2514051",
+      "geometry_note": "Authored support inside the observed opaque lower trunk, excludes crown and lateral decorative roots. Native half-open rectangle x77..98,y172..182; every source pixel in the rectangle is opaque. Not alpha bbox or inferred3D volume.",
+      "review_scope": "Static mature tree in coherent kit: root and independent animation review, native trunk base and graphical circulation/occlusion; no wind animation or global forest composition claim."
+    }
+  },
+  "minerals": {
+    "stone": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/stone_01.json",
+      "geometry_sha256": "e6f0594e8072ac0a91988d13211a9a93d2b1c6839daba48b5e1031139d3da010",
+      "review": "approved",
+      "art_review": "Root and independent QA approved native material appearance; real materials input-flow814checks/6632events/16mined/12floors, no clones, sources stable."
+    },
+    "copper": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/copper_01.json",
+      "geometry_sha256": "5c5859004143dcf278211d06e6de01f92de32275defe0912cb0f46fd5ef3cacc",
+      "review": "approved",
+      "art_review": "Root and independent QA approved native material appearance; real materials input-flow814checks/6632events/16mined/12floors, no clones, sources stable."
+    },
+    "iron": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/iron_01.json",
+      "geometry_sha256": "eacc0bb7c32ac3d0f161bfc11ff8327634a86d4931049829d5c82d3f6b9bc87d",
+      "review": "approved",
+      "art_review": "Root and independent QA approved native material appearance; real materials input-flow814checks/6632events/16mined/12floors, no clones, sources stable."
+    },
+    "crystal": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/crystal_01.json",
+      "geometry_sha256": "94b22ba99e8a9e07bca1e359474d956c36a8398f71839d7aaa3fbefcdac465d7",
+      "review": "approved",
+      "art_review": "Root and independent QA approved native material appearance; real materials input-flow814checks/6632events/16mined/12floors, no clones, sources stable."
+    }
+  },
+  "integration_review": {
+    "status": "approved",
+    "reviewers": [
+      "coordination",
+      "independent_animation"
+    ],
+    "evidence": "res://assets/art/kit_v1/evidence/integrated_handoff/README.md",
+    "independent_review": "res://assets/art/kit_v1/evidence/integrated_handoff/independent_review.md",
+    "scope": "Small coherent kit with normal Main/catalog startup, native bases and occlusion, shared terrain/water, four real materials and contact/rewards. Global maps, provisional outer borders, lighting and legacy tool gestures remain separate.",
+    "captured_sources_snapshot": "res://assets/art/kit_v1/evidence/integrated_handoff/source_snapshot_index.json",
+    "note": "This final review-state annotation was added after capture. The111 captured source bytes, including the earlier catalog review-state text, remain preserved; images and geometry are unchanged."
+  }
+}

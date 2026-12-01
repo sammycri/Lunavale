@@ -1,0 +1,7616 @@
+{
+  "schema": "lv_east_anchored_contact_fixture01",
+  "sample_count": 794,
+  "east": 597,
+  "west_preserved": 197,
+  "rule": [
+    0,
+    0,
+    0,
+    2.0,
+    2,
+    2,
+    3,
+    2
+  ],
+  "target_independent": true,
+  "authoritative_selection_unmodified": true,
+  "only_K2_reconstructed": true,
+  "minimum_observed_distance_to_window_cutoff": 0.01994658011278716,
+  "movement_not_published": true,
+  "policy": {
+    "path": "res://docs/evidence/e1_mining_E_lane_20261111/seam_selector01/east_grip_presentation01.gd.txt",
+    "sha256": "43797789cc7775f44b781da8a4db807af4c3b729014486c872431e7a780cff9c"
+  },
+  "archive_sha256": "0d3f8caf4397ed57c6b88de9a4dab4d021a4aa4240a4c171d7b1c28d3a3faad8",
+  "native_reports": {
+    "east_control": {
+      "top/report01.json": "e4effd61b07f6ca1e1036174e7cb5a56029d55a7d58628933d0cff367ca63375",
+      "bottom/report01.json": "599a89a2c8bb6c2a70f2b2687ab0a3717444924bad5b88aff3b2ff00080a7470"
+    },
+    "east_holdout": {
+      "bottom_boundary/native/report01.json": "c713f9d57d5b1d32c4c8e7b7e83e47367ca22a21b133b83c9578138a83ec0011",
+      "bottom_critical/native/report01.json": "d58f53683d900717efcc6deda45334c26e468ad15b2c6545df384fc8e3837f3b",
+      "bottom_seam/native/report01.json": "0db01a1cdf56922a66645fac1dea26a47fc9fd612efd816706b9bf2f48405079",
+      "single_boundary/native/report01.json": "287abd4e9eb12176a83014e99112048b0fd2c6eeb890f973f989b086b35d124c",
+      "single_critical/native/report01.json": "3809aef7d1d57055b67b5794ec1ec94f6516a129a45bb8516c138a4251e57d6c",
+      "single_seam/native/report01.json": "c34f4528c641e6023983025161fc43cdfcb3c9389bc06bd21485ffe710a137ac",
+      "top_boundary/native/report01.json": "fde761bf52fa23aaab014749a72d1d86970b7f9e8943f86723e552837208f71d",
+      "top_critical/native/report01.json": "8051f8d87f6c57d31b5b54b2294e38d85d71278676df8a822545b43caa46c508",
+      "top_seam/native/report01.json": "6ce434ef708c5c30cf1326cf695820ad5b087de62bc1455ad9119f2ca79b4e33"
+    },
+    "west_bilateral": {
+      "single/native/report01.json": "0321183aa69beb82cc2a17abd7b8f3fc83d24d872686b076f044784a59acaae8",
+      "top/native/report01.json": "c877dda9eeaa01e73dd6ea418b9876d73fb62f7b25dde12fa6e41d9ca191ed2f",
+      "bottom/native/report01.json": "f1e709a70e35b06ac63695399abc3258520b4e585d9b6d14b786f1d10fdd1c6e"
+    },
+    "paired": {
+      "east_large/native/report01.json": "3f880702f1850057bb2faaf1dd962c33e61debb24564dfb3b1e2b44ae341cc57",
+      "east_small/native/report01.json": "a855fa2c8385d13c98efa0e6afff84a1a79d91fdcf1b2528a64fdeda63eb47e7",
+      "west_large/native/report01.json": "1e5d4e79d705a4097687b60302924c9b24f52abe5a2db43a4b6563c7933fbffb",
+      "west_small/native/report01.json": "0f9529b7b089a682aa3fe9b40634f896bcb8be1ffb745f49687e21c060e9dc79"
+    }
+  },
+  "assets": {
+    "small": {
+      "source": {
+        "path": "res://assets/art/tile_resources_v1/private_east_contact_pilot01/small/source.png",
+        "sha256": "52e90122384045f69e01f1b964dead1e13a5866b7bd2647e2c35f18722e63e21"
+      },
+      "variant": {
+        "path": "res://assets/art/tile_resources_v1/private_east_contact_pilot01/small/variant_pending01.json",
+        "sha256": "a9e676e6f96746904028e31a83904b2df5a9dfdf49680712efeaa01880ff7355"
+      },
+      "basis_variant": "res://assets/art/tile_resources_v1/private_west_contact_pilot01/small/variant_pending01.json",
+      "basis_variant_sha256": "ff1194ba27966a6b293a3e287e87279e0da79cb45fe8383ec266e5302cd6f759",
+      "outline_rgba": [
+        41,
+        45,
+        44,
+        255
+      ],
+      "removed": [
+        [
+          5,
+          21
+        ],
+        [
+          6,
+          19
+        ],
+        [
+          13,
+          12
+        ]
+      ],
+      "reoutlined": [],
+      "alpha_bounds_before": [
+        4,
+        10,
+        31,
+        25
+      ],
+      "alpha_bounds_after": [
+        4,
+        10,
+        31,
+        25
+      ],
+      "contour_evidence": {
+        "before": {
+          "E:east_holdout": {
+            "n": 126,
+            "gaps": 6,
+            "pretouch": 5,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:west_bilateral": {
+            "n": 65,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          }
+        },
+        "pose_only": {
+          "E:east_holdout": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 4,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:west_bilateral": {
+            "n": 65,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          }
+        },
+        "after": {
+          "E:east_holdout": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:west_bilateral": {
+            "n": 65,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          }
+        },
+        "visited_subsets": 6,
+        "removed": [
+          [
+            13,
+            12
+          ],
+          [
+            6,
+            19
+          ],
+          [
+            5,
+            21
+          ]
+        ],
+        "changes": [
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+            "step": 15,
+            "foot": [
+              396.1321716308594,
+              205.69053649902344
+            ],
+            "admitted": true,
+            "gap": 2.23606797749979,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+            "step": 16,
+            "foot": [
+              397.99884033203125,
+              205.69053649902344
+            ],
+            "admitted": true,
+            "gap": 1.0,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_single_1x1_60_y+2.50",
+            "step": 14,
+            "foot": [
+              394.2655029296875,
+              210.66372680664062
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              0
+            ],
+            "removed_support_pixels": [
+              [
+                6,
+                19
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+            "step": 15,
+            "foot": [
+              396.1321716308594,
+              211.5970458984375
+            ],
+            "admitted": true,
+            "gap": 1.0,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-10.25",
+            "step": 19,
+            "foot": [
+              404.9187927246094,
+              197.69090270996094
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-10.25",
+            "step": 20,
+            "foot": [
+              406.78546142578125,
+              197.69090270996094
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                13,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-10.25",
+            "step": 21,
+            "foot": [
+              406.9969177246094,
+              197.69090270996094
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                13,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-9.75",
+            "step": 16,
+            "foot": [
+              399.31878662109375,
+              198.15756225585938
+            ],
+            "admitted": true,
+            "gap": 2.8284271247461903,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-9.75",
+            "step": 17,
+            "foot": [
+              401.1854553222656,
+              198.15756225585938
+            ],
+            "admitted": true,
+            "gap": 1.4142135623730951,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              2
+            ],
+            "removed_support_pixels": [
+              [
+                13,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-9.75",
+            "step": 18,
+            "foot": [
+              403.0521240234375,
+              198.15756225585938
+            ],
+            "admitted": true,
+            "gap": 1.0,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              0,
+              2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_single_1x1_60_y-3.50",
+            "step": 16,
+            "foot": [
+              397.99884033203125,
+              204.29055786132812
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              0
+            ],
+            "removed_support_pixels": [
+              [
+                6,
+                19
+              ],
+              [
+                5,
+                21
+              ]
+            ]
+          }
+        ],
+        "unresolved_pre_touch": []
+      },
+      "scores": {
+        "E:east_holdout": {
+          "n": 126,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "W:west_bilateral": {
+          "n": 65,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "E:paired": {
+          "n": 3,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "W:paired": {
+          "n": 3,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        }
+      },
+      "changed_contacts": [
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 15,
+          "foot": [
+            396.1321716308594,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 2.23606797749979,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 16,
+          "foot": [
+            397.99884033203125,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+2.50",
+          "step": 14,
+          "foot": [
+            394.2655029296875,
+            210.66372680664062
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            0
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 15,
+          "foot": [
+            396.1321716308594,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 19,
+          "foot": [
+            404.9187927246094,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 20,
+          "foot": [
+            406.78546142578125,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 21,
+          "foot": [
+            406.9969177246094,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 16,
+          "foot": [
+            399.31878662109375,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 2.8284271247461903,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 17,
+          "foot": [
+            401.1854553222656,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 1.4142135623730951,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 18,
+          "foot": [
+            403.0521240234375,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            0,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-3.50",
+          "step": 16,
+          "foot": [
+            397.99884033203125,
+            204.29055786132812
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            0
+          ]
+        }
+      ],
+      "changed_presentation": [
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 1,
+          "foot": [
+            369.9988098144531,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 25.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 2,
+          "foot": [
+            371.865478515625,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 23.08679276123039,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 3,
+          "foot": [
+            373.7321472167969,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 21.18962010041709,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 4,
+          "foot": [
+            375.59881591796875,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 19.313207915827967,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 5,
+          "foot": [
+            377.4654846191406,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 17.46424919657298,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 6,
+          "foot": [
+            379.3321533203125,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 15.652475842498529,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 7,
+          "foot": [
+            381.1988220214844,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 13.892443989449804,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 8,
+          "foot": [
+            383.06549072265625,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 9,
+          "foot": [
+            384.9321594238281,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 11.180339887498949,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 10,
+          "foot": [
+            386.798828125,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 9.433981132056603,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 11,
+          "foot": [
+            388.6654968261719,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 7.615773105863909,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 12,
+          "foot": [
+            390.53216552734375,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 5.830951894845301,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 13,
+          "foot": [
+            392.3988342285156,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 4.242640687119285,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 14,
+          "foot": [
+            394.2655029296875,
+            205.69053649902344
+          ],
+          "admitted": false,
+          "gap": 2.8284271247461903,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 15,
+          "foot": [
+            396.1321716308594,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 2.23606797749979,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 16,
+          "foot": [
+            397.99884033203125,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 17,
+          "foot": [
+            399.8655090332031,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 18,
+          "foot": [
+            401.732177734375,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 19,
+          "foot": [
+            403.5988464355469,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 20,
+          "foot": [
+            405.46551513671875,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y-2.50",
+          "step": 21,
+          "foot": [
+            406.99676513671875,
+            205.69053649902344
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+2.50",
+          "step": 15,
+          "foot": [
+            396.1321716308594,
+            210.66372680664062
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+2.50",
+          "step": 16,
+          "foot": [
+            397.99884033203125,
+            210.66372680664062
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 1,
+          "foot": [
+            369.9988098144531,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 24.351591323771842,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 2,
+          "foot": [
+            371.865478515625,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 22.47220505424423,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 3,
+          "foot": [
+            373.7321472167969,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 20.615528128088304,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 4,
+          "foot": [
+            375.59881591796875,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 18.681541692269406,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 5,
+          "foot": [
+            377.4654846191406,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 16.76305461424021,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 6,
+          "foot": [
+            379.3321533203125,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 14.866068747318506,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 7,
+          "foot": [
+            381.1988220214844,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 8,
+          "foot": [
+            383.06549072265625,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 12.083045973594572,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 9,
+          "foot": [
+            384.9321594238281,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 10.295630140987,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 10,
+          "foot": [
+            386.798828125,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 8.54400374531753,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 11,
+          "foot": [
+            388.6654968261719,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 6.708203932499369,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 12,
+          "foot": [
+            390.53216552734375,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 5.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 13,
+          "foot": [
+            392.3988342285156,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 3.1622776601683795,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 14,
+          "foot": [
+            394.2655029296875,
+            211.5970458984375
+          ],
+          "admitted": false,
+          "gap": 1.4142135623730951,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 15,
+          "foot": [
+            396.1321716308594,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 16,
+          "foot": [
+            397.99884033203125,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 17,
+          "foot": [
+            399.8655090332031,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 18,
+          "foot": [
+            401.732177734375,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 19,
+          "foot": [
+            403.5988464355469,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 20,
+          "foot": [
+            405.46551513671875,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_single_1x1_60_y+3.50",
+          "step": 21,
+          "foot": [
+            406.99676513671875,
+            211.5970458984375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 1,
+          "foot": [
+            371.3187561035156,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 26.570660511172846,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 2,
+          "foot": [
+            373.1854248046875,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 24.698178070456937,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 3,
+          "foot": [
+            375.0520935058594,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 23.769728648009426,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 4,
+          "foot": [
+            376.91876220703125,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 21.93171219946131,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 5,
+          "foot": [
+            378.7854309082031,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 20.12461179749811,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 6,
+          "foot": [
+            380.652099609375,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 18.35755975068582,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 7,
+          "foot": [
+            382.5187683105469,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 16.55294535724685,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 8,
+          "foot": [
+            384.38543701171875,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 14.7648230602334,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 9,
+          "foot": [
+            386.2521057128906,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 10,
+          "foot": [
+            388.1187744140625,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 12.083045973594572,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 11,
+          "foot": [
+            389.9854431152344,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 10.295630140987,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 12,
+          "foot": [
+            391.85211181640625,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 8.54400374531753,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 13,
+          "foot": [
+            393.7187805175781,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 6.708203932499369,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 14,
+          "foot": [
+            395.58544921875,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 5.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 15,
+          "foot": [
+            397.4521179199219,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 3.605551275463989,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 16,
+          "foot": [
+            399.31878662109375,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 2.8284271247461903,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 17,
+          "foot": [
+            401.1854553222656,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 1.4142135623730951,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 18,
+          "foot": [
+            403.0521240234375,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 19,
+          "foot": [
+            404.9187927246094,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 20,
+          "foot": [
+            406.78546142578125,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-10.25",
+          "step": 21,
+          "foot": [
+            406.9969177246094,
+            197.69090270996094
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 1,
+          "foot": [
+            371.3187561035156,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 26.570660511172846,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 2,
+          "foot": [
+            373.1854248046875,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 24.698178070456937,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 3,
+          "foot": [
+            375.0520935058594,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 23.769728648009426,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 4,
+          "foot": [
+            376.91876220703125,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 21.93171219946131,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 5,
+          "foot": [
+            378.7854309082031,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 20.12461179749811,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 6,
+          "foot": [
+            380.652099609375,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 18.35755975068582,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 7,
+          "foot": [
+            382.5187683105469,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 16.55294535724685,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 8,
+          "foot": [
+            384.38543701171875,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 14.7648230602334,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 9,
+          "foot": [
+            386.2521057128906,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 10,
+          "foot": [
+            388.1187744140625,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 12.083045973594572,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 11,
+          "foot": [
+            389.9854431152344,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 10.295630140987,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 12,
+          "foot": [
+            391.85211181640625,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 8.54400374531753,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 13,
+          "foot": [
+            393.7187805175781,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 6.708203932499369,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 14,
+          "foot": [
+            395.58544921875,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 5.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 15,
+          "foot": [
+            397.4521179199219,
+            198.15756225585938
+          ],
+          "admitted": false,
+          "gap": 3.605551275463989,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 16,
+          "foot": [
+            399.31878662109375,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 2.8284271247461903,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 17,
+          "foot": [
+            401.1854553222656,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 1.4142135623730951,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 18,
+          "foot": [
+            403.0521240234375,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 19,
+          "foot": [
+            404.9187927246094,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 20,
+          "foot": [
+            406.78546142578125,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-9.75",
+          "step": 21,
+          "foot": [
+            406.9969177246094,
+            198.15756225585938
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_single_1x1_60_y-3.50",
+          "step": 17,
+          "foot": [
+            399.8655090332031,
+            204.29055786132812
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "paired",
+          "case": "east_small",
+          "step": 1,
+          "foot": [
+            399.25,
+            197.64999389648438
+          ],
+          "admitted": false,
+          "gap": 2.8284271247461903,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "paired",
+          "case": "east_small",
+          "step": 2,
+          "foot": [
+            398.5,
+            197.64999389648438
+          ],
+          "admitted": false,
+          "gap": 3.1622776601683795,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "paired",
+          "case": "east_small",
+          "step": 3,
+          "foot": [
+            397.75,
+            197.64999389648438
+          ],
+          "admitted": false,
+          "gap": 3.605551275463989,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        }
+      ]
+    },
+    "large": {
+      "source": {
+        "path": "res://assets/art/tile_resources_v1/private_east_contact_pilot01/large/source.png",
+        "sha256": "71fcf8278516bcce2652b17aee14b08e3ba4008259384625929ea8c5a8684303"
+      },
+      "variant": {
+        "path": "res://assets/art/tile_resources_v1/private_east_contact_pilot01/large/variant_pending01.json",
+        "sha256": "faa3b18fe9c186b3ab37cc4e16f3f556e55867db3ca643b9480c31175dead45c"
+      },
+      "basis_variant": "res://assets/art/tile_resources_v1/private_west_contact_pilot01/large/variant_pending01.json",
+      "basis_variant_sha256": "34e73d648eccf4a81f5b2fbbe0a0946651e7100691844b9e4ee20ba37f01769d",
+      "outline_rgba": [
+        41,
+        45,
+        44,
+        255
+      ],
+      "removed": [
+        [
+          6,
+          47
+        ],
+        [
+          7,
+          45
+        ],
+        [
+          7,
+          46
+        ],
+        [
+          7,
+          47
+        ],
+        [
+          7,
+          48
+        ],
+        [
+          7,
+          49
+        ],
+        [
+          7,
+          50
+        ],
+        [
+          7,
+          51
+        ],
+        [
+          8,
+          13
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          8,
+          48
+        ],
+        [
+          8,
+          49
+        ],
+        [
+          8,
+          50
+        ],
+        [
+          8,
+          51
+        ],
+        [
+          8,
+          52
+        ],
+        [
+          8,
+          53
+        ],
+        [
+          9,
+          13
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          13,
+          10
+        ],
+        [
+          13,
+          11
+        ],
+        [
+          13,
+          12
+        ],
+        [
+          14,
+          10
+        ],
+        [
+          14,
+          11
+        ],
+        [
+          15,
+          10
+        ],
+        [
+          15,
+          11
+        ],
+        [
+          16,
+          10
+        ],
+        [
+          16,
+          11
+        ]
+      ],
+      "reoutlined": [
+        [
+          8,
+          45
+        ],
+        [
+          8,
+          46
+        ],
+        [
+          8,
+          47
+        ],
+        [
+          9,
+          14
+        ],
+        [
+          9,
+          48
+        ],
+        [
+          9,
+          49
+        ],
+        [
+          9,
+          50
+        ],
+        [
+          9,
+          51
+        ],
+        [
+          9,
+          52
+        ],
+        [
+          9,
+          53
+        ],
+        [
+          11,
+          13
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          13
+        ],
+        [
+          14,
+          12
+        ],
+        [
+          15,
+          12
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          17,
+          11
+        ]
+      ],
+      "alpha_bounds_before": [
+        6,
+        10,
+        69,
+        62
+      ],
+      "alpha_bounds_after": [
+        7,
+        10,
+        68,
+        62
+      ],
+      "contour_evidence": {
+        "before": {
+          "E:east_control": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 1,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:east_holdout": {
+            "n": 339,
+            "gaps": 2,
+            "pretouch": 9,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:west_bilateral": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 1,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          }
+        },
+        "pose_only": {
+          "E:east_control": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 1,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:east_holdout": {
+            "n": 339,
+            "gaps": 0,
+            "pretouch": 7,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:west_bilateral": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 1,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          }
+        },
+        "after": {
+          "E:east_control": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:east_holdout": {
+            "n": 339,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:west_bilateral": {
+            "n": 126,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "E:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "gaps": 0,
+            "pretouch": 0,
+            "lost_old": 0,
+            "new_early": 0
+          }
+        },
+        "visited_subsets": 15,
+        "removed": [
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            10
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            11
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            12,
+            12
+          ],
+          [
+            13,
+            12
+          ],
+          [
+            7,
+            45
+          ],
+          [
+            6,
+            47
+          ],
+          [
+            7,
+            47
+          ],
+          [
+            7,
+            48
+          ],
+          [
+            8,
+            48
+          ],
+          [
+            7,
+            49
+          ],
+          [
+            8,
+            49
+          ],
+          [
+            7,
+            50
+          ],
+          [
+            8,
+            50
+          ],
+          [
+            7,
+            51
+          ],
+          [
+            8,
+            51
+          ],
+          [
+            8,
+            53
+          ]
+        ],
+        "changes": [
+          {
+            "dataset": "east_control",
+            "case": "east_critical_bottom_2x2_60_5.75",
+            "step": 14,
+            "foot": [
+              523.1674194335938,
+              149.6266632080078
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              0
+            ],
+            "removed_support_pixels": [
+              [
+                7,
+                45
+              ],
+              [
+                6,
+                47
+              ],
+              [
+                7,
+                47
+              ],
+              [
+                7,
+                48
+              ],
+              [
+                8,
+                48
+              ],
+              [
+                7,
+                49
+              ],
+              [
+                8,
+                49
+              ],
+              [
+                7,
+                50
+              ],
+              [
+                8,
+                50
+              ],
+              [
+                7,
+                51
+              ],
+              [
+                8,
+                51
+              ],
+              [
+                8,
+                53
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+            "step": 14,
+            "foot": [
+              522.807861328125,
+              141.29296875
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              2
+            ],
+            "removed_support_pixels": [
+              [
+                6,
+                47
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+            "step": 14,
+            "foot": [
+              521.4879150390625,
+              147.5860595703125
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+            "step": 15,
+            "foot": [
+              523.3545532226562,
+              147.5860595703125
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              2
+            ],
+            "removed_support_pixels": [
+              [
+                7,
+                45
+              ],
+              [
+                6,
+                47
+              ],
+              [
+                7,
+                47
+              ],
+              [
+                7,
+                48
+              ],
+              [
+                8,
+                48
+              ],
+              [
+                7,
+                49
+              ],
+              [
+                8,
+                49
+              ],
+              [
+                7,
+                50
+              ],
+              [
+                8,
+                50
+              ],
+              [
+                7,
+                51
+              ],
+              [
+                8,
+                51
+              ],
+              [
+                8,
+                53
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+            "step": 16,
+            "foot": [
+              525.7284545898438,
+              133.61358642578125
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                6,
+                47
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+            "step": 16,
+            "foot": [
+              525.7284545898438,
+              134.0802459716797
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              2
+            ],
+            "removed_support_pixels": [
+              [
+                6,
+                47
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_seam_bottom_2x2_60_y+15.75",
+            "step": 14,
+            "foot": [
+              523.75341796875,
+              159.85205078125
+            ],
+            "admitted": true,
+            "gap": 2.23606797749979,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              0
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_top_2x2_60_y-10.25",
+            "step": 18,
+            "foot": [
+              913.885986328125,
+              357.7903137207031
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": []
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_top_2x2_60_y-10.25",
+            "step": 19,
+            "foot": [
+              915.7526245117188,
+              357.7903137207031
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                12,
+                10
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                10,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_top_2x2_60_y-10.25",
+            "step": 20,
+            "foot": [
+              917.6192626953125,
+              357.7903137207031
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                12,
+                10
+              ],
+              [
+                13,
+                10
+              ],
+              [
+                14,
+                10
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                14,
+                11
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                12
+              ],
+              [
+                12,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_top_2x2_60_y-10.25",
+            "step": 21,
+            "foot": [
+              918.9973754882812,
+              357.7903137207031
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                12,
+                10
+              ],
+              [
+                13,
+                10
+              ],
+              [
+                14,
+                10
+              ],
+              [
+                16,
+                10
+              ],
+              [
+                11,
+                11
+              ],
+              [
+                12,
+                11
+              ],
+              [
+                13,
+                11
+              ],
+              [
+                14,
+                11
+              ],
+              [
+                16,
+                11
+              ],
+              [
+                11,
+                12
+              ],
+              [
+                12,
+                12
+              ],
+              [
+                13,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_critical_top_2x2_60_y-9.75",
+            "step": 17,
+            "foot": [
+              912.0193481445312,
+              358.2569885253906
+            ],
+            "admitted": true,
+            "gap": 1.0,
+            "direction": "E",
+            "original_touches": false,
+            "new_touches": true,
+            "rig_shift": [
+              2,
+              2
+            ],
+            "removed_support_pixels": [
+              [
+                11,
+                11
+              ],
+              [
+                10,
+                12
+              ],
+              [
+                11,
+                12
+              ]
+            ]
+          },
+          {
+            "dataset": "paired",
+            "case": "east_large",
+            "step": 3,
+            "foot": [
+              525.75,
+              133.64999389648438
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "E",
+            "original_touches": true,
+            "new_touches": false,
+            "rig_shift": [
+              0,
+              -2
+            ],
+            "removed_support_pixels": [
+              [
+                6,
+                47
+              ]
+            ]
+          }
+        ],
+        "unresolved_pre_touch": []
+      },
+      "scores": {
+        "E:east_control": {
+          "n": 126,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "E:east_holdout": {
+          "n": 339,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "W:west_bilateral": {
+          "n": 126,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "E:paired": {
+          "n": 3,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        },
+        "W:paired": {
+          "n": 3,
+          "gaps": 0,
+          "pretouch": 0,
+          "lost_old": 0,
+          "new_early": 0
+        }
+      },
+      "changed_contacts": [
+        {
+          "dataset": "east_control",
+          "case": "east_critical_bottom_2x2_60_5.75",
+          "step": 14,
+          "foot": [
+            523.1674194335938,
+            149.6266632080078
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            0
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 14,
+          "foot": [
+            522.807861328125,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 14,
+          "foot": [
+            521.4879150390625,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 15,
+          "foot": [
+            523.3545532226562,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 16,
+          "foot": [
+            525.7284545898438,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 16,
+          "foot": [
+            525.7284545898438,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_bottom_2x2_60_y+15.75",
+          "step": 14,
+          "foot": [
+            523.75341796875,
+            159.85205078125
+          ],
+          "admitted": true,
+          "gap": 2.23606797749979,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            0
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 18,
+          "foot": [
+            913.885986328125,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 19,
+          "foot": [
+            915.7526245117188,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 20,
+          "foot": [
+            917.6192626953125,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 21,
+          "foot": [
+            918.9973754882812,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 17,
+          "foot": [
+            912.0193481445312,
+            358.2569885253906
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "was_touched": false,
+          "now_touches": true,
+          "shift": [
+            2,
+            2
+          ]
+        },
+        {
+          "dataset": "paired",
+          "case": "east_large",
+          "step": 3,
+          "foot": [
+            525.75,
+            133.64999389648438
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "was_touched": true,
+          "now_touches": false,
+          "shift": [
+            0,
+            -2
+          ]
+        }
+      ],
+      "changed_presentation": [
+        {
+          "dataset": "east_control",
+          "case": "east_critical_top_2x2_60_-5.75",
+          "step": 17,
+          "foot": [
+            912.0193481445312,
+            362.2969055175781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_top_2x2_60_0.25",
+          "step": 15,
+          "foot": [
+            909.6060180664062,
+            368.4299621582031
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_top_2x2_60_5.75",
+          "step": 15,
+          "foot": [
+            908.2860717773438,
+            373.6296691894531
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_top_2x2_60_5.75",
+          "step": 16,
+          "foot": [
+            910.1527099609375,
+            373.6296691894531
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_bottom_2x2_60_-5.75",
+          "step": 17,
+          "foot": [
+            527.5950927734375,
+            138.28021240234375
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_bottom_2x2_60_0.25",
+          "step": 15,
+          "foot": [
+            524.6744995117188,
+            144.3994903564453
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_bottom_2x2_60_0.25",
+          "step": 16,
+          "foot": [
+            526.5411376953125,
+            144.3994903564453
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_control",
+          "case": "east_critical_bottom_2x2_60_5.75",
+          "step": 15,
+          "foot": [
+            525.0340576171875,
+            149.6266632080078
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 1,
+          "foot": [
+            498.5413513183594,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 24.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 2,
+          "foot": [
+            500.40802001953125,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 22.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 3,
+          "foot": [
+            502.2746887207031,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 20.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 4,
+          "foot": [
+            504.141357421875,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 19.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 5,
+          "foot": [
+            506.0080261230469,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 17.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 6,
+          "foot": [
+            507.87469482421875,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 15.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 7,
+          "foot": [
+            509.7413635253906,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 8,
+          "foot": [
+            511.6080322265625,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 11.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 9,
+          "foot": [
+            513.4746704101562,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 9.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 10,
+          "foot": [
+            515.34130859375,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 7.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 11,
+          "foot": [
+            517.2079467773438,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 5.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 12,
+          "foot": [
+            519.0745849609375,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 4.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 13,
+          "foot": [
+            520.9412231445312,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 14,
+          "foot": [
+            522.807861328125,
+            141.29296875
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 15,
+          "foot": [
+            524.6744995117188,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 16,
+          "foot": [
+            526.5411376953125,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 17,
+          "foot": [
+            528.4077758789062,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 18,
+          "foot": [
+            530.2744140625,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 19,
+          "foot": [
+            532.1410522460938,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 20,
+          "foot": [
+            534.0076904296875,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y-2.50",
+          "step": 21,
+          "foot": [
+            534.9993286132812,
+            141.29296875
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+2.50",
+          "step": 15,
+          "foot": [
+            524.6744995117188,
+            146.26612854003906
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+2.50",
+          "step": 16,
+          "foot": [
+            526.5411376953125,
+            146.26612854003906
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 1,
+          "foot": [
+            497.2214050292969,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 24.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 2,
+          "foot": [
+            499.08807373046875,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 23.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 3,
+          "foot": [
+            500.9547424316406,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 21.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 4,
+          "foot": [
+            502.8214111328125,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 19.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 5,
+          "foot": [
+            504.6880798339844,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 17.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 6,
+          "foot": [
+            506.55474853515625,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 15.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 7,
+          "foot": [
+            508.4214172363281,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 8,
+          "foot": [
+            510.2880859375,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 11.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 9,
+          "foot": [
+            512.1547241210938,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 9.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 10,
+          "foot": [
+            514.0213623046875,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 8.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 11,
+          "foot": [
+            515.8880004882812,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 6.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 12,
+          "foot": [
+            517.754638671875,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 4.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 13,
+          "foot": [
+            519.6212768554688,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 14,
+          "foot": [
+            521.4879150390625,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 15,
+          "foot": [
+            523.3545532226562,
+            147.5860595703125
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 16,
+          "foot": [
+            525.22119140625,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 17,
+          "foot": [
+            527.0878295898438,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 18,
+          "foot": [
+            528.9544677734375,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 19,
+          "foot": [
+            530.8211059570312,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 20,
+          "foot": [
+            532.687744140625,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 21,
+          "foot": [
+            534.5543823242188,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_bottom_2x2_60_y+3.50",
+          "step": 22,
+          "foot": [
+            534.9991455078125,
+            147.5860595703125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 1,
+          "foot": [
+            497.7286682128906,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 28.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 2,
+          "foot": [
+            499.5953369140625,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 26.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 3,
+          "foot": [
+            501.4620056152344,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 24.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 4,
+          "foot": [
+            503.32867431640625,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 22.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 5,
+          "foot": [
+            505.1953430175781,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 20.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 6,
+          "foot": [
+            507.06201171875,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 19.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 7,
+          "foot": [
+            508.9286804199219,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 17.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 8,
+          "foot": [
+            510.79534912109375,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 15.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 9,
+          "foot": [
+            512.6619873046875,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 10,
+          "foot": [
+            514.5286254882812,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 11.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 11,
+          "foot": [
+            516.395263671875,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 9.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 12,
+          "foot": [
+            518.2619018554688,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 7.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 13,
+          "foot": [
+            520.1285400390625,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 6.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 14,
+          "foot": [
+            521.9951782226562,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 4.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 15,
+          "foot": [
+            523.86181640625,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 16,
+          "foot": [
+            525.7284545898438,
+            133.61358642578125
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 17,
+          "foot": [
+            527.5950927734375,
+            133.61358642578125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 18,
+          "foot": [
+            529.4617309570312,
+            133.61358642578125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 19,
+          "foot": [
+            531.328369140625,
+            133.61358642578125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 20,
+          "foot": [
+            533.1950073242188,
+            133.61358642578125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-10.25",
+          "step": 21,
+          "foot": [
+            534.9960327148438,
+            133.61358642578125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 1,
+          "foot": [
+            497.7286682128906,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 28.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 2,
+          "foot": [
+            499.5953369140625,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 26.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 3,
+          "foot": [
+            501.4620056152344,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 24.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 4,
+          "foot": [
+            503.32867431640625,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 22.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 5,
+          "foot": [
+            505.1953430175781,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 20.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 6,
+          "foot": [
+            507.06201171875,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 19.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 7,
+          "foot": [
+            508.9286804199219,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 17.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 8,
+          "foot": [
+            510.79534912109375,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 15.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 9,
+          "foot": [
+            512.6619873046875,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 10,
+          "foot": [
+            514.5286254882812,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 11.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 11,
+          "foot": [
+            516.395263671875,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 9.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 12,
+          "foot": [
+            518.2619018554688,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 7.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 13,
+          "foot": [
+            520.1285400390625,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 6.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 14,
+          "foot": [
+            521.9951782226562,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 4.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 15,
+          "foot": [
+            523.86181640625,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 16,
+          "foot": [
+            525.7284545898438,
+            134.0802459716797
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 17,
+          "foot": [
+            527.5950927734375,
+            134.0802459716797
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 18,
+          "foot": [
+            529.4617309570312,
+            134.0802459716797
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 19,
+          "foot": [
+            531.328369140625,
+            134.0802459716797
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 20,
+          "foot": [
+            533.1950073242188,
+            134.0802459716797
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-9.75",
+          "step": 21,
+          "foot": [
+            534.9960327148438,
+            134.0802459716797
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-3.50",
+          "step": 1,
+          "foot": [
+            497.2214050292969,
+            140.439697265625
+          ],
+          "admitted": false,
+          "gap": 28.284271247461902,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-3.50",
+          "step": 17,
+          "foot": [
+            527.0878295898438,
+            140.439697265625
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_bottom_2x2_60_y-3.50",
+          "step": 18,
+          "foot": [
+            528.9544677734375,
+            140.439697265625
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_bottom_2x2_60_y-15.75",
+          "step": 17,
+          "foot": [
+            527.9152221679688,
+            128.48023986816406
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_bottom_2x2_60_y+13.25",
+          "step": 15,
+          "foot": [
+            524.3001708984375,
+            157.13214111328125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_bottom_2x2_60_y+13.25",
+          "step": 16,
+          "foot": [
+            526.1668090820312,
+            157.13214111328125
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_bottom_2x2_60_y+15.75",
+          "step": 14,
+          "foot": [
+            523.75341796875,
+            159.85205078125
+          ],
+          "admitted": true,
+          "gap": 2.23606797749979,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_bottom_2x2_60_y+15.75",
+          "step": 15,
+          "foot": [
+            525.6200561523438,
+            159.85205078125
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 1,
+          "foot": [
+            882.1531372070312,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 26.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 2,
+          "foot": [
+            884.019775390625,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 25.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 3,
+          "foot": [
+            885.8864135742188,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 23.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 4,
+          "foot": [
+            887.7530517578125,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 21.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 5,
+          "foot": [
+            889.6196899414062,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 19.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 6,
+          "foot": [
+            891.486328125,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 17.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 7,
+          "foot": [
+            893.3529663085938,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 15.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 8,
+          "foot": [
+            895.2196044921875,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 13.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 9,
+          "foot": [
+            897.0862426757812,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 12.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 10,
+          "foot": [
+            898.952880859375,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 10.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 11,
+          "foot": [
+            900.8195190429688,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 8.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 12,
+          "foot": [
+            902.6861572265625,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 6.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 13,
+          "foot": [
+            904.5527954101562,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 4.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 14,
+          "foot": [
+            906.41943359375,
+            365.7099914550781
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 15,
+          "foot": [
+            908.2860717773438,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 16,
+          "foot": [
+            910.1527099609375,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 17,
+          "foot": [
+            912.0193481445312,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 18,
+          "foot": [
+            913.885986328125,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 19,
+          "foot": [
+            915.7526245117188,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 20,
+          "foot": [
+            917.6192626953125,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y-2.50",
+          "step": 21,
+          "foot": [
+            918.9973754882812,
+            365.7099914550781
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+2.50",
+          "step": 15,
+          "foot": [
+            908.2860717773438,
+            370.6832580566406
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+2.50",
+          "step": 16,
+          "foot": [
+            910.1527099609375,
+            370.6832580566406
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "center"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 1,
+          "foot": [
+            880.8331909179688,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 27.018512172212592,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 2,
+          "foot": [
+            882.6998291015625,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 25.019992006393608,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 3,
+          "foot": [
+            884.5664672851562,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 23.021728866442675,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 4,
+          "foot": [
+            886.43310546875,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 21.02379604162864,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 5,
+          "foot": [
+            888.2997436523438,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 19.026297590440446,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 6,
+          "foot": [
+            890.1663818359375,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 17.029386365926403,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 7,
+          "foot": [
+            892.0330200195312,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 16.0312195418814,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 8,
+          "foot": [
+            893.899658203125,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 14.035668847618199,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 9,
+          "foot": [
+            895.7662963867188,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 12.041594578792296,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 10,
+          "foot": [
+            897.6329345703125,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 10.04987562112089,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 11,
+          "foot": [
+            899.4995727539062,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 8.06225774829855,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 12,
+          "foot": [
+            901.3662109375,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 6.082762530298219,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 13,
+          "foot": [
+            903.2328491210938,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 4.123105625617661,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 14,
+          "foot": [
+            905.0994873046875,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 3.1622776601683795,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 15,
+          "foot": [
+            906.9661254882812,
+            371.5365295410156
+          ],
+          "admitted": false,
+          "gap": 1.4142135623730951,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 16,
+          "foot": [
+            908.832763671875,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 17,
+          "foot": [
+            910.6994018554688,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 18,
+          "foot": [
+            912.5660400390625,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 19,
+          "foot": [
+            914.4326782226562,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 20,
+          "foot": [
+            916.29931640625,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 21,
+          "foot": [
+            918.1659545898438,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_boundary_top_2x2_60_y+3.50",
+          "step": 22,
+          "foot": [
+            918.9971923828125,
+            371.5365295410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "low"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 1,
+          "foot": [
+            882.1531372070312,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 29.068883707497267,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 2,
+          "foot": [
+            884.019775390625,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 28.071337695236398,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 3,
+          "foot": [
+            885.8864135742188,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 26.076809620810597,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 4,
+          "foot": [
+            887.7530517578125,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 24.08318915758459,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 5,
+          "foot": [
+            889.6196899414062,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 22.090722034374522,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 6,
+          "foot": [
+            891.486328125,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 20.09975124224178,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 7,
+          "foot": [
+            893.3529663085938,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 18.110770276274835,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 8,
+          "foot": [
+            895.2196044921875,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 16.1245154965971,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 9,
+          "foot": [
+            897.0862426757812,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 15.132745950421556,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 10,
+          "foot": [
+            898.952880859375,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 13.152946437965905,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 11,
+          "foot": [
+            900.8195190429688,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 11.180339887498949,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 12,
+          "foot": [
+            902.6861572265625,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 9.219544457292887,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 13,
+          "foot": [
+            904.5527954101562,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 7.280109889280518,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 14,
+          "foot": [
+            906.41943359375,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 5.385164807134504,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 15,
+          "foot": [
+            908.2860717773438,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 3.605551275463989,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 16,
+          "foot": [
+            910.1527099609375,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 17,
+          "foot": [
+            912.0193481445312,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 18,
+          "foot": [
+            913.885986328125,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 19,
+          "foot": [
+            915.7526245117188,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 20,
+          "foot": [
+            917.6192626953125,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-10.25",
+          "step": 21,
+          "foot": [
+            918.9973754882812,
+            357.7903137207031
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 1,
+          "foot": [
+            882.1531372070312,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 29.068883707497267,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 2,
+          "foot": [
+            884.019775390625,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 28.071337695236398,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 3,
+          "foot": [
+            885.8864135742188,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 26.076809620810597,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 4,
+          "foot": [
+            887.7530517578125,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 24.08318915758459,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 5,
+          "foot": [
+            889.6196899414062,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 22.090722034374522,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 6,
+          "foot": [
+            891.486328125,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 20.09975124224178,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 7,
+          "foot": [
+            893.3529663085938,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 18.110770276274835,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 8,
+          "foot": [
+            895.2196044921875,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 16.1245154965971,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 9,
+          "foot": [
+            897.0862426757812,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 15.132745950421556,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 10,
+          "foot": [
+            898.952880859375,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 13.152946437965905,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 11,
+          "foot": [
+            900.8195190429688,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 11.180339887498949,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 12,
+          "foot": [
+            902.6861572265625,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 9.219544457292887,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 13,
+          "foot": [
+            904.5527954101562,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 7.280109889280518,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 14,
+          "foot": [
+            906.41943359375,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 5.385164807134504,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 15,
+          "foot": [
+            908.2860717773438,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 3.605551275463989,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 16,
+          "foot": [
+            910.1527099609375,
+            358.2569885253906
+          ],
+          "admitted": false,
+          "gap": 2.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 17,
+          "foot": [
+            912.0193481445312,
+            358.2569885253906
+          ],
+          "admitted": true,
+          "gap": 1.0,
+          "direction": "E",
+          "shift": [
+            2,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 18,
+          "foot": [
+            913.885986328125,
+            358.2569885253906
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 19,
+          "foot": [
+            915.7526245117188,
+            358.2569885253906
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 20,
+          "foot": [
+            917.6192626953125,
+            358.2569885253906
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-9.75",
+          "step": 21,
+          "foot": [
+            918.9973754882812,
+            358.2569885253906
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_critical_top_2x2_60_y-3.50",
+          "step": 17,
+          "foot": [
+            912.0193481445312,
+            364.3099670410156
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_top_2x2_60_y-15.75",
+          "step": 16,
+          "foot": [
+            911.47265625,
+            352.1239318847656
+          ],
+          "admitted": false,
+          "gap": 5.0,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "east_holdout",
+          "case": "east_remaining_seam_top_2x2_60_y-15.75",
+          "step": 17,
+          "foot": [
+            913.3392944335938,
+            352.1239318847656
+          ],
+          "admitted": false,
+          "gap": 3.605551275463989,
+          "direction": "E",
+          "shift": [
+            2,
+            0
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "paired",
+          "case": "east_large",
+          "step": 1,
+          "foot": [
+            527.25,
+            133.64999389648438
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "paired",
+          "case": "east_large",
+          "step": 2,
+          "foot": [
+            526.5,
+            133.64999389648438
+          ],
+          "admitted": true,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            2,
+            -2
+          ],
+          "band": "high"
+        },
+        {
+          "dataset": "paired",
+          "case": "east_large",
+          "step": 3,
+          "foot": [
+            525.75,
+            133.64999389648438
+          ],
+          "admitted": false,
+          "gap": 0.0,
+          "direction": "E",
+          "shift": [
+            0,
+            -2
+          ],
+          "band": "high"
+        }
+      ]
+    }
+  },
+  "grips": {
+    "K2_body_static": [
+      {
+        "band": "high",
+        "shift": [
+          0,
+          -2
+        ],
+        "samples": 61,
+        "hand_components": [
+          {
+            "opaque": 29,
+            "adjacent_or_overlap": 29,
+            "overlap": 23
+          },
+          {
+            "opaque": 27,
+            "adjacent_or_overlap": 27,
+            "overlap": 27
+          }
+        ]
+      },
+      {
+        "band": "high",
+        "shift": [
+          0,
+          0
+        ],
+        "samples": 138,
+        "hand_components": [
+          {
+            "opaque": 29,
+            "adjacent_or_overlap": 28,
+            "overlap": 21
+          },
+          {
+            "opaque": 27,
+            "adjacent_or_overlap": 27,
+            "overlap": 25
+          }
+        ]
+      },
+      {
+        "band": "high",
+        "shift": [
+          0,
+          2
+        ],
+        "samples": 59,
+        "hand_components": [
+          {
+            "opaque": 29,
+            "adjacent_or_overlap": 29,
+            "overlap": 26
+          },
+          {
+            "opaque": 27,
+            "adjacent_or_overlap": 24,
+            "overlap": 19
+          }
+        ]
+      },
+      {
+        "band": "high",
+        "shift": [
+          2,
+          -2
+        ],
+        "samples": 8,
+        "hand_components": [
+          {
+            "opaque": 29,
+            "adjacent_or_overlap": 28,
+            "overlap": 21
+          },
+          {
+            "opaque": 27,
+            "adjacent_or_overlap": 26,
+            "overlap": 21
+          }
+        ]
+      },
+      {
+        "band": "high",
+        "shift": [
+          2,
+          0
+        ],
+        "samples": 10,
+        "hand_components": [
+          {
+            "opaque": 29,
+            "adjacent_or_overlap": 28,
+            "overlap": 22
+          },
+          {
+            "opaque": 27,
+            "adjacent_or_overlap": 23,
+            "overlap": 16
+          }
+        ]
+      },
+      {
+        "band": "high",
+        "shift": [
+          2,
+          2
+        ],
+        "samples": 4,
+        "hand_components": [
+          {
+            "opaque": 29,
+            "adjacent_or_overlap": 29,
+            "overlap": 25
+          },
+          {
+            "opaque": 27,
+            "adjacent_or_overlap": 16,
+            "overlap": 9
+          }
+        ]
+      },
+      {
+        "band": "center",
+        "shift": [
+          0,
+          0
+        ],
+        "samples": 96,
+        "hand_components": [
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 29,
+            "overlap": 21
+          },
+          {
+            "opaque": 28,
+            "adjacent_or_overlap": 24,
+            "overlap": 16
+          }
+        ]
+      },
+      {
+        "band": "center",
+        "shift": [
+          0,
+          2
+        ],
+        "samples": 57,
+        "hand_components": [
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 29,
+            "overlap": 25
+          },
+          {
+            "opaque": 28,
+            "adjacent_or_overlap": 19,
+            "overlap": 10
+          }
+        ]
+      },
+      {
+        "band": "center",
+        "shift": [
+          2,
+          0
+        ],
+        "samples": 9,
+        "hand_components": [
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 29,
+            "overlap": 20
+          },
+          {
+            "opaque": 28,
+            "adjacent_or_overlap": 20,
+            "overlap": 13
+          }
+        ]
+      },
+      {
+        "band": "center",
+        "shift": [
+          2,
+          2
+        ],
+        "samples": 6,
+        "hand_components": [
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 29,
+            "overlap": 21
+          },
+          {
+            "opaque": 28,
+            "adjacent_or_overlap": 11,
+            "overlap": 5
+          }
+        ]
+      },
+      {
+        "band": "low",
+        "shift": [
+          0,
+          0
+        ],
+        "samples": 77,
+        "hand_components": [
+          {
+            "opaque": 24,
+            "adjacent_or_overlap": 24,
+            "overlap": 18
+          },
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 28,
+            "overlap": 20
+          }
+        ]
+      },
+      {
+        "band": "low",
+        "shift": [
+          0,
+          2
+        ],
+        "samples": 61,
+        "hand_components": [
+          {
+            "opaque": 24,
+            "adjacent_or_overlap": 16,
+            "overlap": 8
+          },
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 29,
+            "overlap": 25
+          }
+        ]
+      },
+      {
+        "band": "low",
+        "shift": [
+          2,
+          0
+        ],
+        "samples": 7,
+        "hand_components": [
+          {
+            "opaque": 24,
+            "adjacent_or_overlap": 21,
+            "overlap": 14
+          },
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 28,
+            "overlap": 17
+          }
+        ]
+      },
+      {
+        "band": "low",
+        "shift": [
+          2,
+          2
+        ],
+        "samples": 4,
+        "hand_components": [
+          {
+            "opaque": 24,
+            "adjacent_or_overlap": 11,
+            "overlap": 6
+          },
+          {
+            "opaque": 30,
+            "adjacent_or_overlap": 29,
+            "overlap": 21
+          }
+        ]
+      }
+    ],
+    "minimum_hand_overlap": 5,
+    "K0_K1_K3_candidate_hand_adjacency": [
+      {
+        "key": 0,
+        "shift": [
+          0,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 37,
+            "adjacent_or_overlap": 0,
+            "overlap": 0
+          },
+          {
+            "opaque": 56,
+            "adjacent_or_overlap": 21,
+            "overlap": 9
+          }
+        ],
+        "separated": true
+      },
+      {
+        "key": 0,
+        "shift": [
+          0,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 37,
+            "adjacent_or_overlap": 6,
+            "overlap": 0
+          },
+          {
+            "opaque": 56,
+            "adjacent_or_overlap": 17,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 0,
+        "shift": [
+          0,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 37,
+            "adjacent_or_overlap": 11,
+            "overlap": 6
+          },
+          {
+            "opaque": 56,
+            "adjacent_or_overlap": 14,
+            "overlap": 5
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 0,
+        "shift": [
+          1,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 37,
+            "adjacent_or_overlap": 0,
+            "overlap": 0
+          },
+          {
+            "opaque": 56,
+            "adjacent_or_overlap": 16,
+            "overlap": 6
+          }
+        ],
+        "separated": true
+      },
+      {
+        "key": 0,
+        "shift": [
+          1,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 37,
+            "adjacent_or_overlap": 5,
+            "overlap": 0
+          },
+          {
+            "opaque": 56,
+            "adjacent_or_overlap": 10,
+            "overlap": 1
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 0,
+        "shift": [
+          1,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 37,
+            "adjacent_or_overlap": 10,
+            "overlap": 5
+          },
+          {
+            "opaque": 56,
+            "adjacent_or_overlap": 10,
+            "overlap": 2
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          0,
+          -2
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 22,
+            "overlap": 12
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          0,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 18,
+            "overlap": 6
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          0,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 18,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          0,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 17,
+            "overlap": 6
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          0,
+          2
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 21,
+            "overlap": 11
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          1,
+          -2
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 17,
+            "overlap": 10
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          1,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 11,
+            "overlap": 5
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          1,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 6,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          1,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 7,
+            "overlap": 1
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          1,
+          2
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 12,
+            "overlap": 4
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          2,
+          -2
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 14,
+            "overlap": 8
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          2,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 9,
+            "overlap": 4
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          2,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 4,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          2,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 1,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 1,
+        "shift": [
+          2,
+          2
+        ],
+        "hand_components": [
+          {
+            "opaque": 96,
+            "adjacent_or_overlap": 5,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          0,
+          -2
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 49,
+            "overlap": 30
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          0,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 39,
+            "overlap": 15
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          0,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 36,
+            "overlap": 0
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          0,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 34,
+            "overlap": 11
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          0,
+          2
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 44,
+            "overlap": 22
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          1,
+          -2
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 43,
+            "overlap": 23
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          1,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 33,
+            "overlap": 12
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          1,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 27,
+            "overlap": 5
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          1,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 28,
+            "overlap": 14
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          1,
+          2
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 37,
+            "overlap": 23
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          2,
+          -2
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 39,
+            "overlap": 19
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          2,
+          -1
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 33,
+            "overlap": 11
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          2,
+          0
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 28,
+            "overlap": 9
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          2,
+          1
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 29,
+            "overlap": 17
+          }
+        ],
+        "separated": false
+      },
+      {
+        "key": 3,
+        "shift": [
+          2,
+          2
+        ],
+        "hand_components": [
+          {
+            "opaque": 95,
+            "adjacent_or_overlap": 36,
+            "overlap": 24
+          }
+        ],
+        "separated": false
+      }
+    ],
+    "K0_negative_vertical_requires_authoring": true,
+    "K1_K3_adjacency_not_full_swing_quality": true,
+    "full_native_animation_not_run": true
+  },
+  "preview": {
+    "path": "res://docs/evidence/e1_mining_E_lane_20261111/seam_selector01/east_contact_pilot01/preview01.png",
+    "sha256": "4e749ab171310149e65d9b2b7dfc35d45604b8484d2535e9954692f929e293d6"
+  }
+}

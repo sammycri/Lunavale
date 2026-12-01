@@ -1,0 +1,79 @@
+{
+  "scope": "E/run.source2 only; exact original bitmap references supplied to the server. No production overlay, Main, original image, rectangle, pivot or register edited.",
+  "included_limit": 1,
+  "usd_limit": 0,
+  "expected_included": 1,
+  "expected_generated_canvas_from_same_E6_pipeline": [
+    64,
+    80
+  ],
+  "cost_formula": "ceil(width*height*8/65536), expectedceil(64*80*8/65536)=1; receipt is authoritative, stop if it exceeds1",
+  "references": {
+    "entry": {
+      "catalog_frame": {
+        "path": "res://assets/art/motion_v3/hero/dash/right/02.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "source_sha256": "4951c35dd486c520e7254c05fc4d349dabf5f957ee82f4e387698d4600af3c33",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    "exit": {
+      "catalog_frame": {
+        "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "source_sha256": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+      "canvas": [
+        64,
+        64
+      ]
+    }
+  },
+  "request_sha256": "2f87c944c25cc834933e36f20080b9bd603ac7da51b11ad8042c62d7f939dd32",
+  "entry_policy": "Candidate must reuse the full original run2 frame dictionary including0,1 register; generated reference is preserved for audit only.",
+  "exit_policy": "Candidate must reuse original idle E and0,0 register. Generated final remains a preserved source, not a substitute for exact exit.",
+  "intermediate_policy": "One common full64x64 crop of verified empty service padding, fixed pivot32,60 and density56. No per-frame registration or scale."
+}

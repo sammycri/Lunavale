@@ -1,0 +1,8 @@
+# Terra cultivada no espaço livre da fazenda
+
+No terceiro dia, depois de colher os três primeiros nabos, sobraram três placas de 30 × 30 com linhas retas e uma faixa de grama entre elas. Agora as células aradas se unem nas faces de contato. O limite junto à grama tem recortes de uma a três unidades de pixel. A rega escurece cada célula e deixa um brilho curto no sulco. O adubo conserva seus pontos claros. [Antes, após a primeira colheita](antes-dia-03.png) · [Depois, célula isolada no percurso de plantio](muda-apos-rega.png)
+
+A segunda safra do comparativo foi plantada para o Santuário das Folhas. No dia 13, o jogador voltou ao terreno da primeira safra e preparou uma célula adicional a oeste, formando um L. A foto mostra terra seca na extremidade superior, terra regada e uma muda no quadro selecionado. As três sementes e a umidade foram conferidas na partida. Célia passou a oferecer as sementes mencionando a terra livre da fazenda. [Canteiro no dia 13](canteiro-em-L.png)
+
+A apresentação consulta as células e a umidade da campanha. O cache guarda até 128 pequenas texturas nativas de 32 × 32 para quatro variações, dezesseis combinações de vizinhança e dois estados de umidade. A renderização descarta células fora da câmera antes de procurar vizinhos. O ensaio cobriu as bordas nas quatro orientações e a reutilização de textura depois de uma mudança de vizinhança. A regressão do pátio passou as 33 verificações em tempo seco e chuva. [Terreno pixel a pixel](../../../scripts/tilled_soil.gd) · [Teste de emendas e umidade](../../../tests/test_e7_tilled_soil.gd) · [Percurso do pátio](../../../tests/test_e7_farm_courtyard.gd)
+

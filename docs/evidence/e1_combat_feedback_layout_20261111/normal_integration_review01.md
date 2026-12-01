@@ -1,0 +1,18 @@
+# Integração normal proposta para espada e feedback de combate
+
+A proposta combina a ponte de espada `Main_disabled_proposal02.diff.txt` com o protótipo privado da barra de vida e do número de dano. O `scripts/main.gd` de referência tem SHA-256 `03559686c64ca0191fedaccbc89e5da47d71b1e6230300579e468422aec2d86e`. Esta análise é para revisão depois do lote gráfico privado.
+
+| Ponto de integração | Alteração proposta |
+| --- | --- |
+| `_draw`, junto de `motion_snapshot` | Preparar a pose atual da espada uma vez, pelo perfil imutável já capturado. A mesma lista ordenada de comandos segue para o desenho e para `hero_bounds`. Usar o mesmo transform do canvas e a área segura da interface para iniciar o layout. Fora do golpe, usar a amostra de movimento do corpo com o registro original. |
+| Ramo do herói em `_draw` | Reusar a pose na posição do desenho atual do personagem. Sombra, ordenação, tint de dano e ferramentas mantêm seus caminhos. A renderização de espada fica neste único ponto de chamada, enquanto `draw_character` continua genérico para locomoção, rastro de dash e NPCs. |
+| FX da espada | Usar a mesma forma de contato, tempo relativo e marcas imutáveis para desenhar e reservar espaço. A trilha mantém a janela original de 120–175 ms. As marcas continuam com vida de 80 ms e a coordenada anterior ao recuo. A ramificação legada da ponte continua usando a sua trilha. |
+| Ramo dos inimigos em `_draw` | Manter o desenho da barra na passagem ordenada atual. A caixa opaca usa o mesmo frame, pivô e escala do inimigo. Passar o retângulo original de 36×4 px ao helper e desenhar no retorno com as mesmas cores e fração de HP. Reservar a barra escolhida antes de processar os números. |
+| `resolve_sword_hit` | Marcar o ponto de impacto antes de mover o inimigo. Aplicar HP, hurt e recuo na ordem atual. No local atual de `float_text(enemy.pos, ...)`, adicionar a identidade do inimigo à partícula criada pelo próprio `float_text`. O texto conserva a posição de origem depois do recuo e a vida de 1,2 s. |
+| Passagem final das partículas | Usar o layout somente para partículas de dano marcadas, inclusive durante o repouso e no último golpe. Quando o inimigo já saiu da lista após a recompensa, usar a posição já registrada no próprio número. As partículas comuns continuam com a chamada existente. |
+
+A seleção válida da família na ponte determina a ativação do layout combinado. A revisão pode manter a seleção vazia enquanto a prova é preparada. Em execução selecionada, a fase de desenho só lê a pose e o estado da ação. O resolvedor continua proprietário do instante de acerto, recuo, custo, remoção, recompensa e persistência. O helper existente calcula retângulos e armazena somente caixas de pixels por região da fonte e dados do quadro atual.
+
+O retorno do helper passa pelo transform inverso do mesmo canvas. A amostra da arma, a reserva do FX e o desenho devem receber o mesmo relógio relativo e a mesma geometria já preparada, o que evita amostragem duplicada por frame. A interface fornece seus próprios limites e os controles de toque visíveis fornecem suas áreas, sem participar da resolução de acerto. A regra de posição original permanece nos quadros sem obstrução.
+
+O ensaio normal temporário deve confirmar o roteiro privado de 64 percursos e a equivalência de fase e pixels de personagem, medir a legibilidade do deslocamento e incluir um golpe letal com número persistente, múltiplos inimigos, borda visível, pausa, transição de região e reteste da área segura. Comparar estado legado com seleção vazia, incluindo o renderer dos demais gestos. A bateria de 84 suítes entra depois do aceite da mudança combinada. O ensaio privado de área segura simula insets e não substitui verificação num aparelho.

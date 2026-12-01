@@ -1,0 +1,2874 @@
+{
+  "job": {
+    "canvas": [
+      64,
+      64
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "rod-e-exit-c-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      },
+      {
+        "id": "rod-e-exit-r-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      },
+      {
+        "id": "rod-e-exit-f-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      },
+      {
+        "id": "rod-e-exit-l-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      },
+      {
+        "id": "rod-e-exit-n-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      },
+      {
+        "id": "rod-e-exit-h-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      },
+      {
+        "id": "rod-e-exit-b-body01",
+        "offset": [
+          0,
+          0
+        ],
+        "protected_regions": [
+          {
+            "name": "literal_head",
+            "region": [
+              0,
+              0,
+              63,
+              29
+            ],
+            "mode": "exact"
+          },
+          {
+            "name": "literal_boots",
+            "region": [
+              0,
+              50,
+              63,
+              63
+            ],
+            "mode": "exact"
+          }
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": true,
+    "require_clear_border": true,
+    "overview_scale": 4,
+    "columns": 4
+  },
+  "scene": {
+    "palette": {
+      "ink": "#060303",
+      "teal": "#255650",
+      "tealDark": "#143337",
+      "tealLight": "#46614c",
+      "skin": "#fac891",
+      "skinShade": "#f39050",
+      "skinLight": "#fae9c6",
+      "brown": "#5a2e20",
+      "wood": "#99532f",
+      "gold": "#d5b363",
+      "pants": "#624127",
+      "pantsLight": "#7e572e",
+      "metal": "#edcfa4"
+    },
+    "layers": [
+      {
+        "id": "body",
+        "name": "Body - identity and trunk"
+      },
+      {
+        "id": "head",
+        "name": "Body - literal head"
+      },
+      {
+        "id": "fararm",
+        "name": "Body - far arm and support"
+      },
+      {
+        "id": "neararm",
+        "name": "Body - near arm and primary"
+      }
+    ],
+    "views": {
+      "rod-e-exit-c-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    36,
+                    30
+                  ],
+                  [
+                    38,
+                    31
+                  ],
+                  [
+                    38,
+                    34
+                  ],
+                  [
+                    35,
+                    35
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    37,
+                    30
+                  ],
+                  [
+                    40,
+                    30
+                  ],
+                  [
+                    41,
+                    32
+                  ],
+                  [
+                    40,
+                    34
+                  ],
+                  [
+                    38,
+                    34
+                  ]
+                ],
+                "color": "skinShade",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    38,
+                    31
+                  ],
+                  [
+                    39,
+                    31
+                  ]
+                ],
+                "color": "skinLight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    33
+                  ],
+                  [
+                    31,
+                    36
+                  ],
+                  [
+                    33,
+                    35
+                  ],
+                  [
+                    35,
+                    37
+                  ],
+                  [
+                    33,
+                    40
+                  ],
+                  [
+                    29,
+                    40
+                  ],
+                  [
+                    26,
+                    38
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    34
+                  ],
+                  [
+                    29,
+                    36
+                  ],
+                  [
+                    31,
+                    37
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    32,
+                    35
+                  ],
+                  [
+                    35,
+                    34
+                  ],
+                  [
+                    37,
+                    36
+                  ],
+                  [
+                    37,
+                    38
+                  ],
+                  [
+                    35,
+                    39
+                  ],
+                  [
+                    32,
+                    38
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    33,
+                    38
+                  ],
+                  [
+                    35,
+                    38
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      },
+      "rod-e-exit-r-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    37,
+                    32
+                  ],
+                  [
+                    39,
+                    36
+                  ],
+                  [
+                    38,
+                    40
+                  ],
+                  [
+                    35,
+                    42
+                  ],
+                  [
+                    33,
+                    39
+                  ],
+                  [
+                    35,
+                    36
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    32,
+                    41
+                  ],
+                  [
+                    35,
+                    41
+                  ],
+                  [
+                    36,
+                    43
+                  ],
+                  [
+                    34,
+                    46
+                  ],
+                  [
+                    31,
+                    46
+                  ],
+                  [
+                    30,
+                    44
+                  ]
+                ],
+                "color": "skinShade",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    31,
+                    43
+                  ],
+                  [
+                    33,
+                    42
+                  ]
+                ],
+                "color": "skinLight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    33
+                  ],
+                  [
+                    30,
+                    37
+                  ],
+                  [
+                    32,
+                    38
+                  ],
+                  [
+                    33,
+                    41
+                  ],
+                  [
+                    30,
+                    43
+                  ],
+                  [
+                    26,
+                    41
+                  ],
+                  [
+                    24,
+                    37
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    35
+                  ],
+                  [
+                    28,
+                    38
+                  ],
+                  [
+                    30,
+                    39
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    31,
+                    38
+                  ],
+                  [
+                    34,
+                    37
+                  ],
+                  [
+                    36,
+                    39
+                  ],
+                  [
+                    36,
+                    41
+                  ],
+                  [
+                    34,
+                    43
+                  ],
+                  [
+                    31,
+                    42
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    32,
+                    42
+                  ],
+                  [
+                    34,
+                    41
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      },
+      "rod-e-exit-f-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    37,
+                    32
+                  ],
+                  [
+                    39,
+                    34
+                  ],
+                  [
+                    40,
+                    36
+                  ],
+                  [
+                    38,
+                    38
+                  ],
+                  [
+                    35,
+                    35
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    38,
+                    35
+                  ],
+                  [
+                    41,
+                    35
+                  ],
+                  [
+                    42,
+                    37
+                  ],
+                  [
+                    41,
+                    39
+                  ],
+                  [
+                    38,
+                    39
+                  ],
+                  [
+                    37,
+                    37
+                  ]
+                ],
+                "color": "skinShade",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    39,
+                    36
+                  ],
+                  [
+                    40,
+                    36
+                  ]
+                ],
+                "color": "skinLight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    34
+                  ],
+                  [
+                    31,
+                    39
+                  ],
+                  [
+                    34,
+                    39
+                  ],
+                  [
+                    35,
+                    42
+                  ],
+                  [
+                    32,
+                    45
+                  ],
+                  [
+                    28,
+                    44
+                  ],
+                  [
+                    25,
+                    40
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    35
+                  ],
+                  [
+                    29,
+                    39
+                  ],
+                  [
+                    31,
+                    41
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    40
+                  ],
+                  [
+                    36,
+                    39
+                  ],
+                  [
+                    38,
+                    41
+                  ],
+                  [
+                    38,
+                    43
+                  ],
+                  [
+                    36,
+                    45
+                  ],
+                  [
+                    33,
+                    44
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    34,
+                    44
+                  ],
+                  [
+                    36,
+                    43
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      },
+      "rod-e-exit-l-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    37,
+                    33
+                  ],
+                  [
+                    38,
+                    38
+                  ],
+                  [
+                    37,
+                    42
+                  ],
+                  [
+                    35,
+                    44
+                  ],
+                  [
+                    33,
+                    41
+                  ],
+                  [
+                    35,
+                    37
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    42
+                  ],
+                  [
+                    36,
+                    42
+                  ],
+                  [
+                    37,
+                    44
+                  ],
+                  [
+                    36,
+                    46
+                  ],
+                  [
+                    33,
+                    46
+                  ],
+                  [
+                    32,
+                    44
+                  ]
+                ],
+                "color": "skinShade",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    34,
+                    43
+                  ],
+                  [
+                    35,
+                    43
+                  ]
+                ],
+                "color": "skinLight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    34
+                  ],
+                  [
+                    30,
+                    39
+                  ],
+                  [
+                    30,
+                    43
+                  ],
+                  [
+                    32,
+                    44
+                  ],
+                  [
+                    31,
+                    47
+                  ],
+                  [
+                    27,
+                    47
+                  ],
+                  [
+                    24,
+                    42
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    35
+                  ],
+                  [
+                    28,
+                    39
+                  ],
+                  [
+                    28,
+                    43
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    28,
+                    44
+                  ],
+                  [
+                    31,
+                    43
+                  ],
+                  [
+                    33,
+                    45
+                  ],
+                  [
+                    33,
+                    47
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    28,
+                    48
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    29,
+                    48
+                  ],
+                  [
+                    31,
+                    47
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      },
+      "rod-e-exit-n-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  36,
+                  34,
+                  37,
+                  38
+                ]
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    34
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    29,
+                    42
+                  ],
+                  [
+                    26,
+                    43
+                  ],
+                  [
+                    23,
+                    38
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    26,
+                    35
+                  ],
+                  [
+                    27,
+                    39
+                  ],
+                  [
+                    27,
+                    41
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    42
+                  ],
+                  [
+                    29,
+                    42
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    30,
+                    47
+                  ],
+                  [
+                    27,
+                    47
+                  ],
+                  [
+                    26,
+                    45
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    46
+                  ],
+                  [
+                    29,
+                    46
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      },
+      "rod-e-exit-h-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    36,
+                    30
+                  ],
+                  [
+                    38,
+                    32
+                  ],
+                  [
+                    38,
+                    35
+                  ],
+                  [
+                    35,
+                    36
+                  ],
+                  [
+                    33,
+                    34
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    37,
+                    31
+                  ],
+                  [
+                    38,
+                    33
+                  ],
+                  [
+                    37,
+                    35
+                  ],
+                  [
+                    34,
+                    35
+                  ]
+                ],
+                "color": "skinShade",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    35,
+                    32
+                  ],
+                  [
+                    36,
+                    32
+                  ]
+                ],
+                "color": "skinLight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    33
+                  ],
+                  [
+                    31,
+                    36
+                  ],
+                  [
+                    33,
+                    36
+                  ],
+                  [
+                    35,
+                    38
+                  ],
+                  [
+                    33,
+                    41
+                  ],
+                  [
+                    29,
+                    41
+                  ],
+                  [
+                    26,
+                    39
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    34
+                  ],
+                  [
+                    29,
+                    37
+                  ],
+                  [
+                    31,
+                    38
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    36
+                  ],
+                  [
+                    36,
+                    35
+                  ],
+                  [
+                    38,
+                    37
+                  ],
+                  [
+                    38,
+                    39
+                  ],
+                  [
+                    36,
+                    40
+                  ],
+                  [
+                    33,
+                    39
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    34,
+                    39
+                  ],
+                  [
+                    36,
+                    39
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      },
+      "rod-e-exit-b-body01": {
+        "parts": {
+          "body": {
+            "exclude": [
+              [
+                [
+                  23,
+                  38
+                ],
+                [
+                  32,
+                  38
+                ],
+                [
+                  32,
+                  49
+                ],
+                [
+                  23,
+                  49
+                ]
+              ],
+              [
+                [
+                  36,
+                  34
+                ],
+                [
+                  38,
+                  34
+                ],
+                [
+                  38,
+                  39
+                ],
+                [
+                  36,
+                  39
+                ]
+              ]
+            ]
+          },
+          "original": {}
+        },
+        "nodes": {
+          "repair": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    24,
+                    37
+                  ],
+                  [
+                    31,
+                    37
+                  ],
+                  [
+                    33,
+                    44
+                  ],
+                  [
+                    31,
+                    49
+                  ],
+                  [
+                    26,
+                    49
+                  ],
+                  [
+                    24,
+                    44
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    38
+                  ],
+                  [
+                    30,
+                    38
+                  ],
+                  [
+                    31,
+                    42
+                  ],
+                  [
+                    29,
+                    44
+                  ],
+                  [
+                    25,
+                    43
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    26,
+                    44
+                  ],
+                  [
+                    31,
+                    44
+                  ],
+                  [
+                    32,
+                    48
+                  ],
+                  [
+                    28,
+                    50
+                  ],
+                  [
+                    25,
+                    48
+                  ]
+                ],
+                "color": "pants",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    45
+                  ],
+                  [
+                    30,
+                    46
+                  ],
+                  [
+                    30,
+                    48
+                  ]
+                ],
+                "color": "pantsLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    25,
+                    43
+                  ],
+                  [
+                    31,
+                    43
+                  ]
+                ],
+                "color": "brown",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "identity": {
+            "layer": "body",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body"
+              }
+            ]
+          },
+          "head": {
+            "layer": "head",
+            "draw": [
+              {
+                "op": "copy",
+                "part": "original",
+                "region": [
+                  0,
+                  0,
+                  63,
+                  29
+                ]
+              }
+            ]
+          },
+          "fararm": {
+            "layer": "fararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    36,
+                    32
+                  ],
+                  [
+                    36,
+                    34
+                  ],
+                  [
+                    34,
+                    35
+                  ],
+                  [
+                    31,
+                    34
+                  ]
+                ],
+                "color": "tealDark",
+                "outline": "ink"
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    31,
+                    31
+                  ],
+                  [
+                    34,
+                    31
+                  ],
+                  [
+                    35,
+                    33
+                  ],
+                  [
+                    34,
+                    35
+                  ],
+                  [
+                    31,
+                    34
+                  ]
+                ],
+                "color": "skinShade",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    32,
+                    32
+                  ],
+                  [
+                    33,
+                    32
+                  ]
+                ],
+                "color": "skinLight",
+                "stroke_width": 1
+              }
+            ]
+          },
+          "neararm": {
+            "layer": "neararm",
+            "draw": [
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    25,
+                    33
+                  ],
+                  [
+                    29,
+                    33
+                  ],
+                  [
+                    31,
+                    36
+                  ],
+                  [
+                    33,
+                    35
+                  ],
+                  [
+                    35,
+                    37
+                  ],
+                  [
+                    33,
+                    40
+                  ],
+                  [
+                    29,
+                    41
+                  ],
+                  [
+                    26,
+                    39
+                  ]
+                ],
+                "color": "teal",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    27,
+                    34
+                  ],
+                  [
+                    29,
+                    37
+                  ],
+                  [
+                    31,
+                    38
+                  ]
+                ],
+                "color": "tealLight",
+                "stroke_width": 1
+              },
+              {
+                "op": "polygon",
+                "points": [
+                  [
+                    33,
+                    35
+                  ],
+                  [
+                    36,
+                    34
+                  ],
+                  [
+                    38,
+                    36
+                  ],
+                  [
+                    38,
+                    38
+                  ],
+                  [
+                    36,
+                    39
+                  ],
+                  [
+                    33,
+                    38
+                  ]
+                ],
+                "color": "skin",
+                "outline": "ink"
+              },
+              {
+                "op": "path",
+                "points": [
+                  [
+                    34,
+                    38
+                  ],
+                  [
+                    36,
+                    38
+                  ]
+                ],
+                "color": "skinShade",
+                "stroke_width": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

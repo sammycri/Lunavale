@@ -1,0 +1,923 @@
+{
+  "scope": "DOCUMENTAL CPU planning: float64 ideal raster bounds and hypothetical palms only. No authored pixels, no Godot float32 proof, no real source coverage or cycle acceptance.",
+  "profile_source": "trajectory_proposal02/profile.gd",
+  "profile_changed": false,
+  "duration_seconds": 0.42,
+  "active_from": 0.4,
+  "active_to": 0.7,
+  "physical_keys_changed": false,
+  "frozen_source_palms": {
+    "A": {
+      "primary_hand": [
+        29,
+        46
+      ],
+      "secondary_hand": [
+        29,
+        46
+      ],
+      "secondary_active": false
+    },
+    "B": {
+      "primary_hand": [
+        41,
+        23
+      ],
+      "secondary_hand": [
+        41,
+        23
+      ],
+      "secondary_active": false
+    },
+    "L": {
+      "primary_hand": [
+        37,
+        34
+      ],
+      "secondary_hand": [
+        45,
+        35
+      ],
+      "secondary_active": false
+    },
+    "C1": {
+      "primary_hand": [
+        30,
+        37
+      ],
+      "secondary_hand": [
+        37.72740661031255,
+        34.929447639179834
+      ],
+      "secondary_active": true
+    },
+    "C2": {
+      "primary_hand": [
+        26.259345331560265,
+        41.99570743404177
+      ],
+      "secondary_hand": [
+        33.98675194187281,
+        39.9251550732216
+      ],
+      "secondary_active": true
+    },
+    "D2": {
+      "primary_hand": [
+        36.982749586879414,
+        41.99570743404176
+      ],
+      "secondary_hand": [
+        44.710156197191964,
+        39.925155073221596
+      ],
+      "secondary_active": true
+    }
+  },
+  "proposed_active_arm_keys": {
+    "G1": {
+      "phase": 0.451,
+      "palms_hypothetical_not_authored": [
+        [
+          28.092266119095736,
+          39.5478107913613
+        ],
+        [
+          35.81967272940828,
+          37.477258430541134
+        ]
+      ]
+    },
+    "G2": {
+      "phase": 0.557,
+      "palms_hypothetical_not_authored": [
+        [
+          29.315515544326225,
+          41.99570743404177
+        ],
+        [
+          37.042922154638774,
+          39.9251550732216
+        ]
+      ]
+    },
+    "G3": {
+      "phase": 0.58,
+      "palms_hypothetical_not_authored": [
+        [
+          30.548707033687926,
+          41.99570743404177
+        ],
+        [
+          38.276113644000475,
+          39.9251550732216
+        ]
+      ]
+    },
+    "G4": {
+      "phase": 0.646,
+      "palms_hypothetical_not_authored": [
+        [
+          34.08743043794325,
+          41.99570743404176
+        ],
+        [
+          41.8148370482558,
+          39.925155073221596
+        ]
+      ]
+    }
+  },
+  "ideal_partition": [
+    {
+      "kind": "singleton",
+      "from": 0.4,
+      "to": 0.4,
+      "witness": 0.4,
+      "original_valid_at_2_ideal": [
+        "C1"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.4,
+      "to": 0.4056879336989308,
+      "witness": 0.40284396684946544,
+      "original_valid_at_2_ideal": [
+        "C1"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.4056879336989308,
+      "to": 0.4056879336989308,
+      "witness": 0.4056879336989308,
+      "original_valid_at_2_ideal": [
+        "C1"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.4056879336989308,
+      "to": 0.4225725703387669,
+      "witness": 0.41413025201884884,
+      "original_valid_at_2_ideal": [
+        "C1"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.4225725703387669,
+      "to": 0.4225725703387669,
+      "witness": 0.4225725703387669,
+      "original_valid_at_2_ideal": [
+        "C1"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C1",
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.4225725703387669,
+      "to": 0.43754036241294275,
+      "witness": 0.4300564663758548,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.43754036241294275,
+      "to": 0.43754036241294275,
+      "witness": 0.43754036241294275,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.43754036241294275,
+      "to": 0.4464228333382187,
+      "witness": 0.4419815978755807,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.4464228333382187,
+      "to": 0.4464228333382187,
+      "witness": 0.4464228333382187,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.4464228333382187,
+      "to": 0.46939279112695476,
+      "witness": 0.4579078122325867,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.46939279112695476,
+      "to": 0.46939279112695476,
+      "witness": 0.46939279112695476,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.46939279112695476,
+      "to": 0.47027309633767056,
+      "witness": 0.46983294373231266,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.47027309633767056,
+      "to": 0.47027309633767056,
+      "witness": 0.47027309633767056,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2",
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.47027309633767056,
+      "to": 0.49412335933712237,
+      "witness": 0.48219822783739646,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.49412335933712237,
+      "to": 0.49412335933712237,
+      "witness": 0.49412335933712237,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.49412335933712237,
+      "to": 0.5,
+      "witness": 0.4970616796685612,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.5,
+      "to": 0.5,
+      "witness": 0.5,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5,
+      "to": 0.521353479927249,
+      "witness": 0.5106767399636245,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.521353479927249,
+      "to": 0.521353479927249,
+      "witness": 0.521353479927249,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "C2",
+        "G2"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.521353479927249,
+      "to": 0.5435757021494712,
+      "witness": 0.5324645910383601,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "G2"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.5435757021494712,
+      "to": 0.5435757021494712,
+      "witness": 0.5435757021494712,
+      "original_valid_at_2_ideal": [
+        "C2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "G2"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5435757021494712,
+      "to": 0.5657979243716934,
+      "witness": 0.5546868132605822,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.5657979243716934,
+      "to": 0.5657979243716934,
+      "witness": 0.5657979243716934,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5657979243716934,
+      "to": 0.5880201465939157,
+      "witness": 0.5769090354828046,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.5880201465939157,
+      "to": 0.5880201465939157,
+      "witness": 0.5880201465939157,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5880201465939157,
+      "to": 0.6102423688161378,
+      "witness": 0.5991312577050267,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G3"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6102423688161378,
+      "to": 0.6102423688161378,
+      "witness": 0.6102423688161378,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G3",
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6102423688161378,
+      "to": 0.6324645910383601,
+      "witness": 0.6213534799272489,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6324645910383601,
+      "to": 0.6324645910383601,
+      "witness": 0.6324645910383601,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6324645910383601,
+      "to": 0.6546868132605823,
+      "witness": 0.6435757021494712,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6546868132605823,
+      "to": 0.6546868132605823,
+      "witness": 0.6546868132605823,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6546868132605823,
+      "to": 0.6769090354828045,
+      "witness": 0.6657979243716934,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6769090354828045,
+      "to": 0.6769090354828045,
+      "witness": 0.6769090354828045,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6769090354828045,
+      "to": 0.6991312577050267,
+      "witness": 0.6880201465939155,
+      "original_valid_at_2_ideal": [
+        "D2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "D2"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6991312577050267,
+      "to": 0.6991312577050267,
+      "witness": 0.6991312577050267,
+      "original_valid_at_2_ideal": [
+        "D2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "D2"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6991312577050267,
+      "to": 0.7,
+      "witness": 0.6995656288525134,
+      "original_valid_at_2_ideal": [
+        "D2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "D2"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.7,
+      "to": 0.7,
+      "witness": 0.7,
+      "original_valid_at_2_ideal": [
+        "D2"
+      ],
+      "proposal_valid_at_1_9_ideal": [
+        "D2"
+      ]
+    }
+  ],
+  "original_open_parts_without_ideal_2px_cover": [
+    {
+      "kind": "open_interval",
+      "from": 0.4225725703387669,
+      "to": 0.43754036241294275,
+      "witness": 0.4300564663758548,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.43754036241294275,
+      "to": 0.43754036241294275,
+      "witness": 0.43754036241294275,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.43754036241294275,
+      "to": 0.4464228333382187,
+      "witness": 0.4419815978755807,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.4464228333382187,
+      "to": 0.4464228333382187,
+      "witness": 0.4464228333382187,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.4464228333382187,
+      "to": 0.46939279112695476,
+      "witness": 0.4579078122325867,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.46939279112695476,
+      "to": 0.46939279112695476,
+      "witness": 0.46939279112695476,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.46939279112695476,
+      "to": 0.47027309633767056,
+      "witness": 0.46983294373231266,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G1"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5435757021494712,
+      "to": 0.5657979243716934,
+      "witness": 0.5546868132605822,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.5657979243716934,
+      "to": 0.5657979243716934,
+      "witness": 0.5657979243716934,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5657979243716934,
+      "to": 0.5880201465939157,
+      "witness": 0.5769090354828046,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.5880201465939157,
+      "to": 0.5880201465939157,
+      "witness": 0.5880201465939157,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G2",
+        "G3"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.5880201465939157,
+      "to": 0.6102423688161378,
+      "witness": 0.5991312577050267,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G3"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6102423688161378,
+      "to": 0.6102423688161378,
+      "witness": 0.6102423688161378,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G3",
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6102423688161378,
+      "to": 0.6324645910383601,
+      "witness": 0.6213534799272489,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6324645910383601,
+      "to": 0.6324645910383601,
+      "witness": 0.6324645910383601,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6324645910383601,
+      "to": 0.6546868132605823,
+      "witness": 0.6435757021494712,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6546868132605823,
+      "to": 0.6546868132605823,
+      "witness": 0.6546868132605823,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "open_interval",
+      "from": 0.6546868132605823,
+      "to": 0.6769090354828045,
+      "witness": 0.6657979243716934,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    },
+    {
+      "kind": "singleton",
+      "from": 0.6769090354828045,
+      "to": 0.6769090354828045,
+      "witness": 0.6769090354828045,
+      "original_valid_at_2_ideal": [],
+      "proposal_valid_at_1_9_ideal": [
+        "G4"
+      ]
+    }
+  ],
+  "proposal_open_parts_without_ideal_1_9px_cover": [],
+  "native_support": {
+    "A": {
+      "native_body_bbox_only": [
+        20,
+        4,
+        45,
+        60
+      ],
+      "lowest_opaque_row": 59,
+      "opaque_x_on_row59": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "support_note": "Row59 equality is a sole-line witness, not a complete gait/weight certificate."
+    },
+    "B": {
+      "native_body_bbox_only": [
+        17,
+        4,
+        45,
+        60
+      ],
+      "lowest_opaque_row": 59,
+      "opaque_x_on_row59": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "support_note": "Row59 equality is a sole-line witness, not a complete gait/weight certificate."
+    },
+    "L": {
+      "native_body_bbox_only": [
+        22,
+        7,
+        47,
+        60
+      ],
+      "lowest_opaque_row": 59,
+      "opaque_x_on_row59": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "support_note": "Row59 equality is a sole-line witness, not a complete gait/weight certificate."
+    },
+    "C1": {
+      "native_body_bbox_only": [
+        22,
+        7,
+        47,
+        60
+      ],
+      "lowest_opaque_row": 59,
+      "opaque_x_on_row59": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "support_note": "Row59 equality is a sole-line witness, not a complete gait/weight certificate."
+    },
+    "C2": {
+      "native_body_bbox_only": [
+        21,
+        7,
+        47,
+        60
+      ],
+      "lowest_opaque_row": 59,
+      "opaque_x_on_row59": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "support_note": "Row59 equality is a sole-line witness, not a complete gait/weight certificate."
+    },
+    "D2": {
+      "native_body_bbox_only": [
+        24,
+        9,
+        49,
+        60
+      ],
+      "lowest_opaque_row": 59,
+      "opaque_x_on_row59": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "support_note": "Row59 equality is a sole-line witness, not a complete gait/weight certificate."
+    }
+  },
+  "source_count": 24,
+  "sources_before": {
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/arms.png": "7a7f927f7711de9d23d228e05549ab4b9790ca5d3f5dcdd7991cb844d3bb05ab",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/body_base.png": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/hands_front.png": "740c66b0cd772bc3f269a23d24ded2b9a54c28f6828065efd58b78bcd2f8f9dc",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/arms.png": "28997473d89b31c919a825c0e6856ab11ef136ba60da2f78f788e9512bda4ee3",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/body_base_reference.png": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/hands_front.png": "755970627c52dfdf581de0129fb25d469010a8b86b0be64ca4640210495b1c83",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/main_hold01/fixture.json": "a29c38ae2f660179a3c375c34442630ebf6a8c780bd05e188270a58c70b37bdd",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/arms.png": "a6fe747144a27184a6902347f382221b502b2d27e220436f465d07f4232ef2cb",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/body_base.png": "4e2873e8e2ed261385641bff26089ec7b210f46078a6b5c54dd7c7edca3b1580",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/hands_front.png": "091226807e28c17db524f947bea0a226e7eb187e55049dbacb0e03f2190eda10",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/idle_reference.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/core.png": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/far_arm.png": "4ebc5b620bd775b6971cdadda12371be986b77705199f676fe9f5e233a17f2f2",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/near_arm.png": "31faf2cb4250a6fc7d3750594dc425e7e4634370e83479209852fe2303633585",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/primary_front.png": "9708edb1d8d69184cc49d941466e6a2cdcb528abf02ad466270f6e12b9f71089",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation_main_hold01/fixture.json": "f6abd4f44703b1ec4db877e46348091bbc69bc5b0b876d95e42741b48b96d4bb",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/main_holds01/fixture.json": "5159fcd2b8fcda435d12d50597fdba41c3102bec34b2d347d1e7160238c8fcc5",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/source_frames/00.png": "20b48387019f850f9ddc517a380b6b121e93c514bea583313026d81c189b929d",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/trajectory_proposal02/profile.gd": "161d87ec1fd38d823f7a530d9d79c23c0f51331bb175e3fcd3d32e0348cdde06",
+    "assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+    "scripts/mining_pose.gd": "7df1c41f0a5e8c450d822b287899b0306d1e6a3538b2ddee0fb9bb189c4b8bd3",
+    "scripts/mining_stroke.gd": "5e47a8132d7cb986fa997a3eaf66906bca3e956216240921d3b440588831da20",
+    "scripts/mining_visual.gd": "dcbd3acb8d8c8f1f1288686c3d1d7a7cac4b46f8410461fdc64815107d759d0f",
+    "scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687"
+  },
+  "sources_after": {
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/arms.png": "7a7f927f7711de9d23d228e05549ab4b9790ca5d3f5dcdd7991cb844d3bb05ab",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/body_base.png": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C1/hands_front.png": "740c66b0cd772bc3f269a23d24ded2b9a54c28f6828065efd58b78bcd2f8f9dc",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/arms.png": "28997473d89b31c919a825c0e6856ab11ef136ba60da2f78f788e9512bda4ee3",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/body_base_reference.png": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/hands_front.png": "755970627c52dfdf581de0129fb25d469010a8b86b0be64ca4640210495b1c83",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/C2/main_hold01/fixture.json": "a29c38ae2f660179a3c375c34442630ebf6a8c780bd05e188270a58c70b37bdd",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/arms.png": "a6fe747144a27184a6902347f382221b502b2d27e220436f465d07f4232ef2cb",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/body_base.png": "4e2873e8e2ed261385641bff26089ec7b210f46078a6b5c54dd7c7edca3b1580",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/D2/hands_front.png": "091226807e28c17db524f947bea0a226e7eb187e55049dbacb0e03f2190eda10",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/idle_reference.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/core.png": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/far_arm.png": "4ebc5b620bd775b6971cdadda12371be986b77705199f676fe9f5e233a17f2f2",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/near_arm.png": "31faf2cb4250a6fc7d3750594dc425e7e4634370e83479209852fe2303633585",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation01/revision01/primary_front.png": "9708edb1d8d69184cc49d941466e6a2cdcb528abf02ad466270f6e12b9f71089",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/late_preparation_main_hold01/fixture.json": "f6abd4f44703b1ec4db877e46348091bbc69bc5b0b876d95e42741b48b96d4bb",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/main_holds01/fixture.json": "5159fcd2b8fcda435d12d50597fdba41c3102bec34b2d347d1e7160238c8fcc5",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/source_frames/00.png": "20b48387019f850f9ddc517a380b6b121e93c514bea583313026d81c189b929d",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/trajectory_proposal02/profile.gd": "161d87ec1fd38d823f7a530d9d79c23c0f51331bb175e3fcd3d32e0348cdde06",
+    "assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+    "scripts/mining_pose.gd": "7df1c41f0a5e8c450d822b287899b0306d1e6a3538b2ddee0fb9bb189c4b8bd3",
+    "scripts/mining_stroke.gd": "5e47a8132d7cb986fa997a3eaf66906bca3e956216240921d3b440588831da20",
+    "scripts/mining_visual.gd": "dcbd3acb8d8c8f1f1288686c3d1d7a7cac4b46f8410461fdc64815107d759d0f",
+    "scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687"
+  },
+  "sources_stable": true,
+  "Godot_executed": false,
+  "GPU_executed": false,
+  "new_game_pixels": 0,
+  "generation_jobs": 0,
+  "included": 0,
+  "usd": 0,
+  "future_engine_requirements": [
+    "real opaque palms",
+    "same real canonical native representation",
+    "all half-open intervals and float32 raster thresholds",
+    "real contact phases per material/lane/rate",
+    "temporal expressive review",
+    "no tolerance relaxation"
+  ]
+}

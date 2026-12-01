@@ -1,0 +1,53 @@
+{
+  "character": {
+    "id": "51ec39a9-5a3a-4f37-b30e-6d8c43e55e34",
+    "name": "Idle",
+    "prompt": "Same exact young adult male farmer hero from reference, tousled brown hair, teal open jacket with gold cuff edges, cream shirt, olive brown trousers, brown leather boots, brown shoulder satchel. Empty hands, no tool and no weapon. Keep exact identity and pixel style. Neutral idle standing straight, both feet planted close beneath hips, arms relaxed. Eight correct low top-down orientations, consistent scale and foot baseline.",
+    "size": {
+      "width": 64,
+      "height": 64
+    },
+    "directions": 8,
+    "view": "low top-down"
+  },
+  "spritesheet": {
+    "path": "Lunavale_Hero_Motion_v3-Idle.png",
+    "cell_size": {
+      "width": 64,
+      "height": 64
+    },
+    "sheet_size": {
+      "width": 512,
+      "height": 128
+    },
+    "columns": 8,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "type": "rotations",
+        "frame_count": 8,
+        "directions": [
+          "south",
+          "south-east",
+          "east",
+          "north-east",
+          "north",
+          "north-west",
+          "west",
+          "south-west"
+        ]
+      },
+      {
+        "row": 1,
+        "type": "animation",
+        "frame_count": 8,
+        "animation": "walk",
+        "animation_group_id": "a2966909-0608-4228-aa88-5b1d4079372b",
+        "direction": "east"
+      }
+    ]
+  },
+  "export_version": "1.0",
+  "export_date": "2026-09-27T12:50:28.308516+00:00"
+}

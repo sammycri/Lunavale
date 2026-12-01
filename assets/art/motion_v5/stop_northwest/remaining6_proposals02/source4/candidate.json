@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_northwest_source4_literal_settle02",
+  "direction": "up_left",
+  "source_frame": 4,
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up_left/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          24.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up_left/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up_left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.2222222222222222,
+      0.5833333333333334
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        4
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R4",
+      "W4",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      65,
+      75
+    ],
+    "reason": "R4 é a recepção da segunda metade. W4 mantém a perna baixa enquanto recolhe os braços; idle encerra sem inserir a extensão R5.",
+    "open_visual_gate": "Conferir torso/bolsa e passagem de apoio W4→idle, sem usar duração para ocultar um corte.",
+    "scope": "Own-source candidate; no engine or temporal acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "checks": [
+    {
+      "label": "core/canvas64",
+      "pass": true
+    },
+    {
+      "label": "core/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "core/literal_idle_palette",
+      "pass": true
+    },
+    {
+      "label": "left_arm/canvas64",
+      "pass": true
+    },
+    {
+      "label": "left_arm/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "left_arm/literal_idle_palette",
+      "pass": true
+    },
+    {
+      "label": "right_arm/canvas64",
+      "pass": true
+    },
+    {
+      "label": "right_arm/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "right_arm/literal_idle_palette",
+      "pass": true
+    },
+    {
+      "label": "arms/canvas64",
+      "pass": true
+    },
+    {
+      "label": "arms/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "arms/literal_idle_palette",
+      "pass": true
+    },
+    {
+      "label": "body/canvas64",
+      "pass": true
+    },
+    {
+      "label": "body/binary_alpha",
+      "pass": true
+    },
+    {
+      "label": "body/literal_idle_palette",
+      "pass": true
+    },
+    {
+      "label": "core_entire_RGBA_exact",
+      "pass": true
+    },
+    {
+      "label": "npz_core_entire_RGBA_exact",
+      "pass": true
+    },
+    {
+      "label": "body_exact_layers",
+      "pass": true
+    },
+    {
+      "label": "arms_exact_layers",
+      "pass": true
+    },
+    {
+      "label": "npz_body_exact",
+      "pass": true
+    },
+    {
+      "label": "body_preserves_all_opaque_core_RGBA",
+      "pass": true
+    },
+    {
+      "label": "body_one4adj_component",
+      "pass": true
+    },
+    {
+      "label": "left_arm/within_frozen_permission_mask",
+      "pass": true
+    },
+    {
+      "label": "left_arm/one4adj_component",
+      "pass": true
+    },
+    {
+      "label": "left_arm/actual_skin_at_desired_palm",
+      "pass": true
+    },
+    {
+      "label": "right_arm/within_frozen_permission_mask",
+      "pass": true
+    },
+    {
+      "label": "right_arm/one4adj_component",
+      "pass": true
+    },
+    {
+      "label": "right_arm/actual_skin_at_desired_palm",
+      "pass": true
+    }
+  ],
+  "passed": 28,
+  "failed": [],
+  "palms": {
+    "L": {
+      "source": "left_arm.png",
+      "target_native": [
+        35.37468859313338,
+        21.236879474654128
+      ],
+      "actual_skin_pixel": [
+        35,
+        21
+      ],
+      "rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "distance_native": 0.4432870710236037,
+      "whole_arm_skin_pixels": 43,
+      "core_covers_palm": true,
+      "alpha_components4adj": [
+        78
+      ],
+      "outside_mask_pixels": [],
+      "no_runtime_grip_certificate": true
+    },
+    "R": {
+      "source": "right_arm.png",
+      "target_native": [
+        32.037481527867506,
+        24.960191038778134
+      ],
+      "actual_skin_pixel": [
+        32,
+        25
+      ],
+      "rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "distance_native": 0.0546774023235066,
+      "whole_arm_skin_pixels": 37,
+      "core_covers_palm": true,
+      "alpha_components4adj": [
+        76
+      ],
+      "outside_mask_pixels": [],
+      "no_runtime_grip_certificate": true
+    }
+  },
+  "core_sha256": "52a95010533681711197afb06cca984fc861f376afce7b2aad9543229e58dd29",
+  "core_source_sha256": "34063e55a3fa1b111f11b486053750342ebf5b3e711b6e55cf75ecc7882c2b81",
+  "game_raster_painted_by_python": false,
+  "new_profile_or_Main": false
+}

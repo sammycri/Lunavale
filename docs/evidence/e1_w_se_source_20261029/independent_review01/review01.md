@@ -1,0 +1,17 @@
+# W7, W1 e SE3 — revisão independente da fonte
+
+**As três seleções são aptas a pilotos próprios no controlador.** Este é um gate estático de fonte, não aceite temporal, de cobertura ou publicação. O revisor não é autor destas candidatas; não executou motor/janela, geração, edição de pixels ou catálogo.
+
+Foram lidos os READMEs, candidatas, registros, pivôs, proveniência e recibos. Foram abertas as pranchas de chaves W7/W1/SE3 em 1× e 3×, as pranchas dos cinco originais de W4 e SE3 em 3× e os quatro PNGs originais selecionados A41/A44/SE1/SE4 em seu canvas64². Os cinco intermediários de cada fonte permanecem preservados. A inspeção não reintegra a sequência completa retida.
+
+| Candidata | Parecer de fonte | Próxima observação obrigatória |
+| --- | --- | --- |
+| W7: R7→W4→A41→A44→idle, 40/35/40/30/60 ms | O prefixo recolhe a perna livre até W4. A41 abre o perfil em direção ao plano do idle; A44 aproxima esse destino. Não vejo nos selecionados o giro frontal excessivo nem o braço/tronco inflados dos originais2/3. Cabelo, roupa e bolsa continuam reconhecíveis. | Piloto W7 primeiro: a passagem W4→A41→A44 precisa girar uma vez, sem estalo facial ou troca de apoio; ler também fim de A44→idle, cujo último desenho gerado não é idêntico ao idle. |
+| W1: R1→W1→W0→A01→A04→idle, 35/40/35/40/30/60 ms | Há uma recepção plausível pela bota dianteira, seguida de recolha da perna livre. O terminal W0 mantém sua origem própria; ele não foi substituído pela seleção W4. | Este prefixo é novo: a passagem W1→W0 deve assentar sem arrastar o corpo ou executar passo para trás. Não herda temporização nem aceite de W2/W3. |
+| SE3: R3→AI1→AI4→idle, 40/45/45/75 ms | AI1 recolhe o gesto e AI4 prepara o repouso, com roupa, alça e bolsa legíveis. A sequência escolhida evita a passada reaberta e a frontalização mais forte presentes nos originais2/3. A fonte não exige descarte prévio por anatomia ou volume. | AI1 tem um plano facial breve mais baixo/fechado e apoio estreito; AI1→AI4 deve provar que não troca instantaneamente a perna de apoio, dá novo impulso ou vira a face para frente e volta. AI4→idle deve fechar sem salto de chão. |
+
+O teste deve usar literalmente os metadados: canvas64×64, pivô32,60, Run7/Walk4 W registrados0,2; W1 registrado0,2 e W0 registrado0,1; run3 SE registrado0,2; intermediários já recebidos no referencial registrado com offset0,0; idles normais exatos com0,0. Não cabe compensar um defeito por bbox, translação nova, escala ou redução de hold.
+
+**Ordem recomendada:** executar W7 e W1 como pilotos distintos; revisar a atuação real antes de ampliar aos prefixos W0/W4/W5/W6. SE3 também pode seguir como piloto distinto da própria seleção. Não revisar os seis prefixos como consequência automática da aprovação do terminal. Este gate não cobre esses quatro outros prefixos nem SE7. Os originais2/3 rejeitados de W4/SE continuam retidos; omiti-los cria uma hipótese nova cuja suficiência temporal ainda precisa ser demonstrada.
+
+Cada piloto deve manter o harness existente `review_run_stop.gd`, caminho novo de evidência, emendas reais, posição fracionária, 30/60/144 updates, foco válido nas capturas, pausa, novo movimento, dash e ciclo de mapa declarados. A arena e a API de mapa não certificam obstáculos/navegação ou cenário. Nenhum placar headless substitui o próximo parecer dos PNGs GPU. `review01.json` fixa os três caminhos e SHA; `input_pins01.json` conserva os insumos examinados. Não houve alteração nos arquivos de entrada.

@@ -1,0 +1,13 @@
+# Dash próprio: pilotos no controlador
+
+O piloto E corrigido recebeu parecer independente favorável, preservado em `docs/evidence/e1_dash_review/retake02/`. As sete vistas seguintes chegaram a **2.150 verificações e 336 quadros cada**, sem falhas, em 30/60/144 atualizações. A coordenação inspecionou as pranchas em 1×; o parecer independente dos novos movimentos integrados permanece pendente. Nenhum conjunto parcial foi publicado no catálogo normal.
+
+Cada teste abre Main pelo título/prólogo, instala um candidato em memória e usa Ctrl no controlador. O cenário é uma superfície seca de calibração, com o poço aprovado como obstáculo, e uma posição inicial explícita por frequência. Não há ajustes de posição entre impulsos. São quatro impulsos: três percursos livres de cerca de 100,8 unidades, pausa no segundo e colisão no quarto; custo nove e duração física 0,24 s, mais 0,06 s de recuperação visual. Os filmes têm 30 fps, sem interpolação, e cortes entre frequências. Os relatórios registram os tempos, fases, posições e foco.
+
+Pastas: `south02` é a nova vista frontal; `north01`, costas; as outras cinco usam seus nomes direcionais. O primeiro S, que virava para SE, segue rejeitado. N herdou registro constante (0,2), comprovado na revisão artística anterior. Os demais registros vêm dos respectivos idles. W usa um recorte comum (0,10,64,64) em seus arquivos 64×84; os outros usam (0,8,64,64) em 64×80. Não houve alinhamento pela silhueta ou escala por quadro. Cada vista tem fonte própria, sem espelhamento.
+
+NE/NW foram recuperadas pelos IDs originais usando os URLs de download retornados por `get_image`, depois que a consulta completa de personagem e a inspeção do grupo retornaram erro de conexão QueuePool do servidor. Recibos e fontes preservam essa recuperação; nenhum trabalho foi refeito para contornar a falha de entrega. O ledger registra dez gerações incluídas consumidas de vinte, US$0.
+
+Uma correção posterior sincroniza a fase dos rastros com o relógio visual do corpo, evitando uma pose ereta no rastro recém-criado enquanto o corpo já se inclina. As capturas NE/NW já usam essa correção. As demais preservam sua versão anterior, identificada por hashes; não são apresentadas como recapturas da revisão atual. O teste de movimento final passou 958 verificações, incluindo igualdade de fase e pose do rastro mais recente. A revisão visual final precisa conferir também os rastros nas demais vistas.
+
+Os índices e snapshots distinguem as versões realmente capturadas. Quantidade de verificações não substitui revisão de gesto, volume, emenda ou direção, nem certifica desempenho, dispositivos ou mapas finais.

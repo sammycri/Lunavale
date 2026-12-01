@@ -1,0 +1,9 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/return_fundo.png" id="Base"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/return_regresso.png" id="L0"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/return_flores.png" id="L1"]
+
+[resource]
+metadata/base = ExtResource("Base")
+metadata/layers = [{"motion": &"breathe", "at": Vector2(184, 200), "texture": ExtResource("L0")}, {"motion": &"branch", "at": Vector2(0, 0), "texture": ExtResource("L1")}]

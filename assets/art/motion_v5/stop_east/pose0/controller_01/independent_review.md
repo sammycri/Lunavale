@@ -1,0 +1,15 @@
+# E/0 — revisão independente do controlador01
+
+21/10/2026. **Favorável ao piloto restrito E/run.source0, incluindo a passagem para o assentamento compartilhado E2/7.** Não autoriza publicação da parada parcial ou encerramento de BL-011.03. Examinei os PNGs efetivamente renderizados em1×, as pranchas das três taxas, pares de entrada e interrupções, timeline e código/hashes congelados. Não executei novamente o harness ou Godot.
+
+A entrada mantém o gesto da corrida, recolhe a perna, estabelece a sola e baixa o antebraço com cuff claro. A passagem post→E2/7 apruma o tronco sem lançar uma segunda passada; apoio/identidade permanecem coerentes durante a soltura real. Não identifiquei nova perda de volume, sola afundando ou cuff desaparecendo que bloqueie esta candidata. A câmera continua suavizando após a soltura: os screenshots completos mudam, enquanto a posição mundial fica fixa. Os recortes de revisão seguem a projeção registrada do ator, não reposicionam a arte no jogo.
+
+`independent_audit.json` confirma os15pares de saída→entrada em30/60/144: origem mundial igual, recortes com576pixels da paleta do ator e zero pixels diferentes. Conferi a ocupação para não repetir uma comparação de espaço vazio. O harness chega à fonte0 por corrida real **depois de outra pose**, e não escreve fase/gait para fabricar essa emenda. Há um spawn fracionário declarado por taxa; até a transferência final de mapa, os deslocamentos seguintes vêm de input.
+
+Pausa preserva pose, fase e posição; retomada conclui. Novo movimento e dash removem a transição no primeiro update, com PNGs pontuais nos estados corretos; em144Hz o walk único está somente no PNG, não no filme. A transferência final via `set_region` comprova limpeza de estado, não navegação pelo limite do mapa. Nenhuma nova colisão com obstáculo foi ensaiada neste cenário seco quadriculado.
+
+Limites de amostragem respeitados: o filme30fps mostra as seis poses em30/144Hz; em60Hz mostra0..4 e depois idle normal, omitindo a candidata5 curta. O idle final coincide com a fonte original, mas não alego que o filme60 tenha capturado a pose5. O registro lógico do controlador cobre essa etapa. A cadência preservada é1update/PNG em30,2em60 e4/5em144.
+
+A evidência tem319checks headless e660GPU sem falhas,341PNGs focados,42PNGs pontuais,96eventos e878updates. Minha auditoria de leitura confirmou31snapshots exatos, igualdade das31fontes atuais acompanhadas e log gráfico sem erros/avisos; não é inventário de todo código carregado. O novo `MiningStroke` não integra essa lista e não foi exercitado: este parecer não transfere nenhuma prova às hipóteses de mineração posteriores. Main capturado `b273b40b`; filme341quadros/30fps/960×540 SHA256 `d3f48464b922d932917d2baf3e6af5fc8896424eeeeaaa3504f5251fe1c1180d`.
+
+O catálogo normal, as sete demais origens E e as outras direções continuam fora desta candidata. Não há prova de dispositivos, colisão nova, cenário de produção ou desempenho. Nenhuma arte, runtime, teste normal, runner, fonte congelada ou modificação local de `project.godot` foi alterada; somente este parecer e a auditoria independente foram acrescentados.

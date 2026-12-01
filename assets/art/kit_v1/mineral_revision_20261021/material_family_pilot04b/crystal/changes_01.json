@@ -1,0 +1,105 @@
+[
+  {
+    "operation": "add_node",
+    "view": "south",
+    "node": "front_oblique_host_planes",
+    "after": "exposed_terrace",
+    "values": {
+      "layer": "terrace",
+      "at": [
+        0,
+        0
+      ],
+      "draw": [
+        {
+          "op": "polygon",
+          "points": [
+            [
+              17,
+              22
+            ],
+            [
+              19,
+              21
+            ],
+            [
+              22,
+              22
+            ],
+            [
+              21,
+              23
+            ],
+            [
+              19,
+              24
+            ],
+            [
+              17,
+              24
+            ]
+          ],
+          "color": "host_mid"
+        },
+        {
+          "op": "polygon",
+          "points": [
+            [
+              22,
+              24
+            ],
+            [
+              24,
+              23
+            ],
+            [
+              25,
+              24
+            ],
+            [
+              25,
+              26
+            ],
+            [
+              23,
+              28
+            ],
+            [
+              21,
+              29
+            ],
+            [
+              20,
+              27
+            ]
+          ],
+          "color": "host_mid"
+        },
+        {
+          "op": "path",
+          "points": [
+            [
+              20,
+              22
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              20,
+              24
+            ],
+            [
+              20,
+              25
+            ]
+          ],
+          "color": "host_dark",
+          "stroke_width": 1
+        }
+      ]
+    },
+    "reason": "Root retained03 front as a dark pedestal. Split ONLY its interior front into oblique connected rock planes using existing host_mid/host_dark, with a short thin irregular stress seam. No source pixel outside x17..25/y21..29 targeted; all top rows<=20, bottom support>=30, shadow, alpha and prism/root nodes must stay identical."
+  }
+]

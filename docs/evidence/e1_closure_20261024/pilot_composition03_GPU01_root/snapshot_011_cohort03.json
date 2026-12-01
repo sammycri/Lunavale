@@ -1,0 +1,665 @@
+{
+  "schema": "mining_material_pilot_cohort01",
+  "cohort_id": "Lunavale_corrected_material_pilots03",
+  "diagnostic_only": true,
+  "publication": false,
+  "material_identity_final": false,
+  "tier_expansion": false,
+  "scope": "Nine actual tier03 native outputs on corrected E02/S03 and current N, diagnostic composition only",
+  "refs": {
+    "master_gate": {
+      "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/starter_master_portable01.json",
+      "sha256": "cdab68cfe3d929b450540b21c63c3323a2513bd3738ce3511c7a77274c2b9ef5"
+    },
+    "starter_manifest": {
+      "path": "res://docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json",
+      "sha256": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a"
+    }
+  },
+  "body_refs": [
+    {
+      "id": "body_right_03",
+      "direction": "right",
+      "fixture": {
+        "path": "res://assets/art/action_v6/mining_east_physical_repair01/fixture_pending02.json",
+        "sha256": "8716a46bb58d4cdd54b3769059d86764fd73064b22b6c3c52d83d217a3e77c5d"
+      },
+      "Main_gate": {
+        "path": "res://docs/evidence/e1_closure_20261023/E_physical_Main01_qa/review_portable01.json",
+        "sha256": "8455289986e2fd67a92feb66248d5b3460bc5b426096f8a545e5e93fc225a876"
+      },
+      "body_dataset_id": "BL01105_E_Lunavale_physical_repair02"
+    },
+    {
+      "id": "body_down_03",
+      "direction": "down",
+      "fixture": {
+        "path": "res://assets/art/action_v6/mining_south_physical_repair01/fixture_pending03.json",
+        "sha256": "38e891ce44961c89846d28666fceec4b8da4988fe4faa10a45e51f7384e5707b"
+      },
+      "Main_gate": {
+        "path": "res://docs/evidence/e1_closure_20261023/S_physical_Main01_independent_qa02/review_portable01.json",
+        "sha256": "e4478bac4f6b7573c0cf24d88271f3bb801d3ccefb34e2659ce52b1ee588bcc4"
+      },
+      "body_dataset_id": "BL01105_S_Lunavale_physical_repair03"
+    },
+    {
+      "id": "body_up_03",
+      "direction": "up",
+      "fixture": {
+        "path": "res://assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json",
+        "sha256": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2"
+      },
+      "Main_gate": {
+        "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_N_Lunavale_Main01_review.json",
+        "sha256": "741be4337f09837693d3700c1922ad9896c627e504aaf21d00458acc1d497ed1"
+      },
+      "body_dataset_id": "BL01105_N_Lunavale_starter01"
+    }
+  ],
+  "materials": [
+    {
+      "direction": "right",
+      "tier": "copper",
+      "revision": 3,
+      "body_ref": "body_right_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "png_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "canvas": [
+        200,
+        56
+      ],
+      "material_dataset_id": "BL01105_E_Lunavale_copper03",
+      "native_view_id": "e-copper03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "e_load",
+          "equipment_id": "BL01105_E_Lunavale_copper03_e_load"
+        },
+        {
+          "key": 1,
+          "view_id": "e_advance",
+          "equipment_id": "BL01105_E_Lunavale_copper03_e_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "e_contact",
+          "equipment_id": "BL01105_E_Lunavale_copper03_e_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "e_settle",
+          "equipment_id": "BL01105_E_Lunavale_copper03_e_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "e_recover",
+          "equipment_id": "BL01105_E_Lunavale_copper03_e_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/contract01.json",
+          "sha256": "5135b5ac8e118f5307d79848b2d235bb953109501e9b8c253b509679d1c076ad"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/recipe_native01.json",
+          "sha256": "94f0a2b9eaf53d1ec101aeadb0bd0a28c19fbd16da03be4c8b24060d48cb7751"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/download_receipt01.json",
+          "sha256": "d4c5e9fffe4665caa232b28065f2ea873d039df860278a232a52ba03242d35dd"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "right",
+      "tier": "iron",
+      "revision": 3,
+      "body_ref": "body_right_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "png_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "canvas": [
+        200,
+        56
+      ],
+      "material_dataset_id": "BL01105_E_Lunavale_iron03",
+      "native_view_id": "e-iron03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "e_load",
+          "equipment_id": "BL01105_E_Lunavale_iron03_e_load"
+        },
+        {
+          "key": 1,
+          "view_id": "e_advance",
+          "equipment_id": "BL01105_E_Lunavale_iron03_e_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "e_contact",
+          "equipment_id": "BL01105_E_Lunavale_iron03_e_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "e_settle",
+          "equipment_id": "BL01105_E_Lunavale_iron03_e_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "e_recover",
+          "equipment_id": "BL01105_E_Lunavale_iron03_e_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/contract01.json",
+          "sha256": "5135b5ac8e118f5307d79848b2d235bb953109501e9b8c253b509679d1c076ad"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/recipe_native01.json",
+          "sha256": "94f0a2b9eaf53d1ec101aeadb0bd0a28c19fbd16da03be4c8b24060d48cb7751"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/download_receipt01.json",
+          "sha256": "d4c5e9fffe4665caa232b28065f2ea873d039df860278a232a52ba03242d35dd"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "right",
+      "tier": "lunar",
+      "revision": 3,
+      "body_ref": "body_right_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "png_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "canvas": [
+        200,
+        56
+      ],
+      "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+      "native_view_id": "e-lunar03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "e_load",
+          "equipment_id": "BL01105_E_Lunavale_lunar03_e_load"
+        },
+        {
+          "key": 1,
+          "view_id": "e_advance",
+          "equipment_id": "BL01105_E_Lunavale_lunar03_e_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "e_contact",
+          "equipment_id": "BL01105_E_Lunavale_lunar03_e_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "e_settle",
+          "equipment_id": "BL01105_E_Lunavale_lunar03_e_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "e_recover",
+          "equipment_id": "BL01105_E_Lunavale_lunar03_e_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/contract01.json",
+          "sha256": "5135b5ac8e118f5307d79848b2d235bb953109501e9b8c253b509679d1c076ad"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/recipe_native01.json",
+          "sha256": "94f0a2b9eaf53d1ec101aeadb0bd0a28c19fbd16da03be4c8b24060d48cb7751"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/E/download_receipt01.json",
+          "sha256": "d4c5e9fffe4665caa232b28065f2ea873d039df860278a232a52ba03242d35dd"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "down",
+      "tier": "copper",
+      "revision": 3,
+      "body_ref": "body_down_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-copper03/full.png",
+      "png_sha256": "db53f4b01f16daee0da56df083ea09c0e33c7b383bbbfeaa80e6874b60bc730e",
+      "canvas": [
+        200,
+        56
+      ],
+      "material_dataset_id": "BL01105_S_Lunavale_copper03",
+      "native_view_id": "s-copper03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "south_load",
+          "equipment_id": "BL01105_S_Lunavale_copper03_south_load"
+        },
+        {
+          "key": 1,
+          "view_id": "south_advance",
+          "equipment_id": "BL01105_S_Lunavale_copper03_south_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "south_contact",
+          "equipment_id": "BL01105_S_Lunavale_copper03_south_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "south_settle",
+          "equipment_id": "BL01105_S_Lunavale_copper03_south_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "south_recover",
+          "equipment_id": "BL01105_S_Lunavale_copper03_south_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/contract01.json",
+          "sha256": "a9f6276a5e26c37e9c2ee9c9d7eea4b9f80061cbf1496c7b49412090171be6c0"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/recipe_native01.json",
+          "sha256": "6d648edc3d9970eb791962408153194603b72a5377bd99c6272431152606b582"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/download_receipt01.json",
+          "sha256": "71133c6d5570513e5c8bad84b7c8b51b7fb0f188cfb68c210de65b2368e9b78a"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "down",
+      "tier": "iron",
+      "revision": 3,
+      "body_ref": "body_down_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-iron03/full.png",
+      "png_sha256": "adae71fc6c03f8eba3391ed60938f2ac81f2ce016b1e812fa2d17105b1e65798",
+      "canvas": [
+        200,
+        56
+      ],
+      "material_dataset_id": "BL01105_S_Lunavale_iron03",
+      "native_view_id": "s-iron03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "south_load",
+          "equipment_id": "BL01105_S_Lunavale_iron03_south_load"
+        },
+        {
+          "key": 1,
+          "view_id": "south_advance",
+          "equipment_id": "BL01105_S_Lunavale_iron03_south_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "south_contact",
+          "equipment_id": "BL01105_S_Lunavale_iron03_south_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "south_settle",
+          "equipment_id": "BL01105_S_Lunavale_iron03_south_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "south_recover",
+          "equipment_id": "BL01105_S_Lunavale_iron03_south_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/contract01.json",
+          "sha256": "a9f6276a5e26c37e9c2ee9c9d7eea4b9f80061cbf1496c7b49412090171be6c0"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/recipe_native01.json",
+          "sha256": "6d648edc3d9970eb791962408153194603b72a5377bd99c6272431152606b582"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/download_receipt01.json",
+          "sha256": "71133c6d5570513e5c8bad84b7c8b51b7fb0f188cfb68c210de65b2368e9b78a"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "down",
+      "tier": "lunar",
+      "revision": 3,
+      "body_ref": "body_down_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-lunar03/full.png",
+      "png_sha256": "d0c9451fef7dc58388dbb7a9ca5b6d5fd8642ef7b2bc138e172db25ffad2defc",
+      "canvas": [
+        200,
+        56
+      ],
+      "material_dataset_id": "BL01105_S_Lunavale_lunar03",
+      "native_view_id": "s-lunar03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "south_load",
+          "equipment_id": "BL01105_S_Lunavale_lunar03_south_load"
+        },
+        {
+          "key": 1,
+          "view_id": "south_advance",
+          "equipment_id": "BL01105_S_Lunavale_lunar03_south_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "south_contact",
+          "equipment_id": "BL01105_S_Lunavale_lunar03_south_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "south_settle",
+          "equipment_id": "BL01105_S_Lunavale_lunar03_south_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "south_recover",
+          "equipment_id": "BL01105_S_Lunavale_lunar03_south_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/contract01.json",
+          "sha256": "a9f6276a5e26c37e9c2ee9c9d7eea4b9f80061cbf1496c7b49412090171be6c0"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/recipe_native01.json",
+          "sha256": "6d648edc3d9970eb791962408153194603b72a5377bd99c6272431152606b582"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/S/download_receipt01.json",
+          "sha256": "71133c6d5570513e5c8bad84b7c8b51b7fb0f188cfb68c210de65b2368e9b78a"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "up",
+      "tier": "copper",
+      "revision": 3,
+      "body_ref": "body_up_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "png_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "canvas": [
+        240,
+        64
+      ],
+      "material_dataset_id": "BL01105_N_Lunavale_copper03",
+      "native_view_id": "n-copper03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "north_load",
+          "equipment_id": "BL01105_N_Lunavale_copper03_north_load"
+        },
+        {
+          "key": 1,
+          "view_id": "north_advance",
+          "equipment_id": "BL01105_N_Lunavale_copper03_north_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "north_contact",
+          "equipment_id": "BL01105_N_Lunavale_copper03_north_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "north_settle",
+          "equipment_id": "BL01105_N_Lunavale_copper03_north_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "north_recover",
+          "equipment_id": "BL01105_N_Lunavale_copper03_north_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/contract01.json",
+          "sha256": "b63805437e4052cbd08665b7f9a623ecb7d493429eb12ddd7f5e42f06b5d157f"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/recipe_native01.json",
+          "sha256": "913d81c3a700749d98ceb4f4153c5b36452600a81711ba8d3bbb35ed7da047ad"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/download_receipt01.json",
+          "sha256": "73af38fc41b952b5bc6d77bbe8a7f4027a0dd61f2afe8808b5c02990d56bb0c8"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "up",
+      "tier": "iron",
+      "revision": 3,
+      "body_ref": "body_up_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "png_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "canvas": [
+        240,
+        64
+      ],
+      "material_dataset_id": "BL01105_N_Lunavale_iron03",
+      "native_view_id": "n-iron03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "north_load",
+          "equipment_id": "BL01105_N_Lunavale_iron03_north_load"
+        },
+        {
+          "key": 1,
+          "view_id": "north_advance",
+          "equipment_id": "BL01105_N_Lunavale_iron03_north_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "north_contact",
+          "equipment_id": "BL01105_N_Lunavale_iron03_north_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "north_settle",
+          "equipment_id": "BL01105_N_Lunavale_iron03_north_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "north_recover",
+          "equipment_id": "BL01105_N_Lunavale_iron03_north_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/contract01.json",
+          "sha256": "b63805437e4052cbd08665b7f9a623ecb7d493429eb12ddd7f5e42f06b5d157f"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/recipe_native01.json",
+          "sha256": "913d81c3a700749d98ceb4f4153c5b36452600a81711ba8d3bbb35ed7da047ad"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/download_receipt01.json",
+          "sha256": "73af38fc41b952b5bc6d77bbe8a7f4027a0dd61f2afe8808b5c02990d56bb0c8"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    },
+    {
+      "direction": "up",
+      "tier": "lunar",
+      "revision": 3,
+      "body_ref": "body_up_03",
+      "png_path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "png_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "canvas": [
+        240,
+        64
+      ],
+      "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+      "native_view_id": "n-lunar03",
+      "keys": [
+        {
+          "key": 0,
+          "view_id": "north_load",
+          "equipment_id": "BL01105_N_Lunavale_lunar03_north_load"
+        },
+        {
+          "key": 1,
+          "view_id": "north_advance",
+          "equipment_id": "BL01105_N_Lunavale_lunar03_north_advance"
+        },
+        {
+          "key": 2,
+          "view_id": "north_contact",
+          "equipment_id": "BL01105_N_Lunavale_lunar03_north_contact"
+        },
+        {
+          "key": 3,
+          "view_id": "north_settle",
+          "equipment_id": "BL01105_N_Lunavale_lunar03_north_settle"
+        },
+        {
+          "key": 4,
+          "view_id": "north_recover",
+          "equipment_id": "BL01105_N_Lunavale_lunar03_north_recover"
+        }
+      ],
+      "refs": {
+        "handoff": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/production_handoff01.json",
+          "sha256": "e4c0e8fdddb16e961230ff3a5742e1460747f5c7a36760f9b372aa6acc21fc10"
+        },
+        "contract": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/contract01.json",
+          "sha256": "b63805437e4052cbd08665b7f9a623ecb7d493429eb12ddd7f5e42f06b5d157f"
+        },
+        "witness": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/native_witness01.json",
+          "sha256": "112104da8fc2791232ead5be61b34a52e745d6d77916dd555e2f4a5926ebf1d1"
+        },
+        "recipe": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/recipe_native01.json",
+          "sha256": "913d81c3a700749d98ceb4f4153c5b36452600a81711ba8d3bbb35ed7da047ad"
+        },
+        "receipt": {
+          "path": "res://assets/art/action_v6/mining_lunavale_tiers03/N/download_receipt01.json",
+          "sha256": "73af38fc41b952b5bc6d77bbe8a7f4027a0dd61f2afe8808b5c02990d56bb0c8"
+        },
+        "gate": {
+          "path": "res://docs/evidence/e1_closure_20261024/tier_pipeline_qa01/material_bytes_gate01.json",
+          "sha256": "638359541b6aa0a063fc48ee5de08b244223c7dbecb39d154101a614ea7747d7"
+        }
+      }
+    }
+  ]
+}

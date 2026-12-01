@@ -1,0 +1,5 @@
+O piloto NE03 é favorável ao avanço para a matriz NE afetada, com o perfil `59858d45…3687ec`. Li as quatro sequências completas por seus 42 estados distintos, duas pranchas com alvo inteiro e 48 críticos em 4×. A descida K1→K2 é corporal e clara; K3 assenta e K4 recolhe pelo mesmo flanco até o idle. Não identifiquei nova soltura de mãos, fragmento, corte de roupa ou deslocamento dos pés.
+
+O auditor próprio passou 1.498 verificações, com os 352 PNGs originais comparados ao pré-encoder. Os 116 pares dos dois ciclos de ação são RGBA iguais, assim como os idles antes, entre e depois. O contato nominal de 140 ms aparece na primeira amostra de 150 ms; K4 mantém 400–475 ms nominais e o primeiro idle é amostrado em 483,333 ms.
+
+Este aceite é de NE/starter/60 Hz, pedra e vazio, em dois catálogos. Autoriza executar a matriz afetada; não aceita seus resultados antecipadamente, nem grandes, outras taxas visuais, alinhamento mineral antigo, família ou publicação. Partes ocultas do braço e contato exato da lâmina/faísca permanecem sem certificação. Não houve playback humano, engine ou alteração de fontes por QA.

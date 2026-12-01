@@ -1,0 +1,133 @@
+{
+  "dataset_id": "hero_stop_south_source3_existing_clothing_proposal01",
+  "direction": "down",
+  "review_status": "cpu_proposal_pending_coordination_no_controller",
+  "duration_seconds": 0.2,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/run3.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.2,
+      0.45,
+      0.8
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        3
+      ]
+    }
+  },
+  "selection": {
+    "labels": [
+      "published run3",
+      "cloth raw2",
+      "cloth raw3",
+      "original idle"
+    ],
+    "source7_approval_inherited": false,
+    "new_pixels": 0,
+    "new_jobs": 0,
+    "included_cost": 0,
+    "usd": 0
+  },
+  "scope": "Only S/run3, opposite-support recovery proposal. CPU holds only, no art/controller/publication acceptance. All frame metadata copied literally from current published S3 and existing derivative/idle definitions. No moving actor, bbox alignment, offsets, retiming of normal clips or interpolation."
+}

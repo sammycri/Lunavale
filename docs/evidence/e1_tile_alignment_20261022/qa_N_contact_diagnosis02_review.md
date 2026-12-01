@@ -1,0 +1,9 @@
+N fica retido por mineração no ar em K2 com a projeção long. A contraprova alcança os quatro minérios registrados1×1 e N/left e N/right da pedra2×1. Nos PNGs reais ampliados, há chão entre a cabeça metálica e a massa da rocha. Os normais altos,2×2 e1×2 podem conter ou ocultar a ferramenta e não demonstram compatibilidade universal.
+
+O diagnóstico usa texels de metal/contorno da fonte e UVinverso rígido, exigindo o RGBA correspondente no readback. Contra a união alfa da pedra inteira, mesmo onde o ator a oculta, os quatro pequenos registrados têm distância mínima de centros de7,07–8,54px;2×1Nleft tem3px eNright8,60px. A medição inicial por paleta era ampla demais e atribuía coincidências de haste/corpo ao cabeçote; ela não vale como prova de contato.
+
+K2 usaNlong com origem[36,34],rotação0, e aresta nativa[36,9], aproximadamente[+3,53;−42,52] em relação aos pés reais. K3 já usa short e baixa a aresta para cerca de[−4,88;−24,43], mas fica oculto; isso não prova que o impacto nominal anterior tocou a rocha. A cabeçaNlong não foi truncada pelo view.
+
+A interseção opaca dos13contextos analisados tem143pixels, com bbox de grade relativo aos pés[-9,−33,10,−21]. É referência diagnóstica de volume, não um alvo para mover o ator, a pedra ou o cabo. A/Bglobal deK2short/middle, com todo o restante literal, é um ensaio razoável antes de novas fontes. Precisa mostrar descida, cabeça inteira e contato duranteK2; ocultar o erro ou transferir sockets para roupa não resolve.
+
+O aceiteN anterior e sua associação ao perfil59858 são reabertos neste escopo, sem reescrita dos arquivos. Os testes lógicos e de integridade continuam válidos; os pareceres próprios NE/NW permanecem. Família, promoção e publicação não estão aprovadas. Não executei engine, geração, desenho ou edição de fonte/runtime.

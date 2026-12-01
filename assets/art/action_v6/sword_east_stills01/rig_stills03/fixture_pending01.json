@@ -1,0 +1,239 @@
+{
+  "schema": "lv_sword_E_two_stills01",
+  "status": "pending_native_and_independent_review",
+  "scope": "Two E starter stills ONLY. No cycle, Main, tiers, family approval or publication",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "actual_height": 47,
+  "equipment_mode": "separate_rigid",
+  "clock_metadata_only": {
+    "duration_ms": 340,
+    "contact_ms": 120,
+    "cost_energy_at_start": 5,
+    "not_executed": true
+  },
+  "gameplay_reach_native_unchanged": 75,
+  "source_contact_policy": "Own fixed blade tip is visual only, no target fit and no farm Q25",
+  "idle_reference": "res://assets/art/motion_v3/hero/idle/right/00.png",
+  "rows": [
+    {
+      "key": "K1",
+      "role": "prepare",
+      "key_index": 1,
+      "native_ms": 40,
+      "hand": [
+        42,
+        31
+      ],
+      "gear_view": "sword-e-prepare01",
+      "gear_grip": [
+        9,
+        32
+      ],
+      "gear_tip": [
+        24,
+        3
+      ],
+      "tool_origin": [
+        42,
+        31
+      ],
+      "secondary_active": false,
+      "body_layers": [
+        {
+          "id": "body_base",
+          "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "id": "primary_arm",
+          "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 5
+        },
+        {
+          "id": "primary_hand",
+          "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png",
+      "gear_segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "depth": 10
+        }
+      ]
+    },
+    {
+      "key": "K2",
+      "role": "descending_cut",
+      "key_index": 2,
+      "native_ms": 120,
+      "hand": [
+        45,
+        35
+      ],
+      "gear_view": "sword-e-cut01",
+      "gear_grip": [
+        8,
+        12
+      ],
+      "gear_tip": [
+        37,
+        32
+      ],
+      "tool_origin": [
+        45,
+        35
+      ],
+      "secondary_active": false,
+      "body_layers": [
+        {
+          "id": "body_base",
+          "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "id": "primary_arm",
+          "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 5
+        },
+        {
+          "id": "primary_hand",
+          "path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "gear_path": "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-cut01.png",
+      "gear_segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "depth": 10
+        }
+      ]
+    }
+  ],
+  "source_authority": {
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/body_base.png": {
+      "sha256": "c5d366a695f61786e8573966cf096de02a283a64003583fce6b5e3d3520af585",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_arm.png": {
+      "sha256": "3dac5c4f00aa6e98bd5cd2046a173c8327b2c1baecc9e80e7b97b1ece0cb67c4",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/primary_hand.png": {
+      "sha256": "dcbd453fe793da4037d87af1db16f36479a3f9b0222e84d93b7c0b9efe6bb7a2",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-cut01.png": {
+      "sha256": "103fcf6d3f6db657c533df4a18929490bf7cd4cc07c89bfacde8eb6b20a7a0d9",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/action_v6/sword_east_stills01/rig_stills03/sword-e-prepare01.png": {
+      "sha256": "14cab8adda721fe3c2fd039e0f8fd4db3cb1929acf9ecf38943bf84044ae90b8",
+      "size": [
+        40,
+        40
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/right/00.png": {
+      "sha256": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+      "size": [
+        64,
+        64
+      ]
+    }
+  },
+  "publication": false,
+  "cycles_authored": false,
+  "tiers_authored": [
+    0
+  ],
+  "K1_revision": "Author draft body02 concealed blade; native body03 manually authored raised hand42,31 with bent elbow31,39. Body02 preserved. K2/tool01 unchanged.",
+  "future_tier_swap_contract": {
+    "rigid_tool_swap_only": true,
+    "body_socket_single_primary": true,
+    "tool_local_grip": {
+      "prepare": [
+        9,
+        32
+      ],
+      "cut": [
+        8,
+        12
+      ]
+    },
+    "secondary_active": false,
+    "not_implemented_or_approved": true
+  }
+}

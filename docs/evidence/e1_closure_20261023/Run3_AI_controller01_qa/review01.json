@@ -1,0 +1,230 @@
+{
+  "schema": "Run3_AI_controller01_independent_QA",
+  "date": "2026-10-23",
+  "status": "FAVORAVEL SOMENTE AO CONTROLADOR Run3/left NA REVISAO",
+  "direction": "left",
+  "approved_controller_sources": [
+    3
+  ],
+  "source_frame": 3,
+  "approved_controller_focal": true,
+  "approved_stop_family": false,
+  "approved_eight_entries": false,
+  "publication": false,
+  "engine_executed_by_QA": false,
+  "human_playback": false,
+  "candidate_path": "res://assets/art/motion_v5/stop_west/whole_body_interpolation_candidate01/candidate.json",
+  "candidate_sha256": "243e5a5ef33a0a96cbf08ced82038455424973a2412c2064af8c5f2ca2d2ee13",
+  "harness_sha256": "6089a3a729159c02a5bcb0b9d696c4c18e33be025326cf94ab3b7b0b762a11f6",
+  "headless02_checks": 333,
+  "GPU01_checks": 584,
+  "independent_checks": 732,
+  "independent_failures": 0,
+  "integrity": {
+    "native_PNGs": 251,
+    "seam_PNGs": 42,
+    "frozen_sources": 41,
+    "sources_headless02_GPU_before_after_current_equal": true,
+    "focus_all_frames": true,
+    "capture_fps": 30,
+    "update_rates": [
+      30,
+      60,
+      144
+    ],
+    "all_five_poses_really_captured": true,
+    "preencoder_available": false
+  },
+  "occupied_continuity": {
+    "outgoing_entry_pairs": 15,
+    "different_RGBA_pixels_each_pair": 0,
+    "literal_idle_end_pairs": [
+      [
+        17,
+        18
+      ],
+      [
+        105,
+        106
+      ],
+      [
+        187,
+        188
+      ]
+    ],
+    "different_RGBA_pixels_each_idle_pair": 0,
+    "fixed_crop": "80x75 at floor(world position+canvas camera); no silhouette fitting"
+  },
+  "functional": {
+    "Run3_real_input_releases": 15,
+    "finite_world_position_fixed": true,
+    "pause_pose_clock_position_fixed": true,
+    "pause_modal_capture_samples_per_rate": 9,
+    "pause_actor_occluded_by_menu": true,
+    "resume_advances": true,
+    "movement_and_dash_interrupt": true,
+    "API_map_clears": true,
+    "obstacle_collision_exercised": false,
+    "personal_save_accessed": false,
+    "probe_scene_audio_release_asserts_passed": true,
+    "independent_teardown_milliseconds": null
+  },
+  "artistic_findings": [
+    "Run3 reception closes the free leg and straightens torso into W0 without an observed extra stride or dominant telescoping in this focal capture.",
+    "W0/AI1/AI4 turn the head and open shoulder toward literal idle; changes are visible but not judged a blocking volume/limb discontinuity at the actual approximately47px composition.",
+    "Teal sleeve/olive cuff/strap exposure follows torso turn; no alternating material flicker observed in the sampled recovery.",
+    "AI4-to-literal-idle recovery has no dominant snap; final transition-to-normal-idle occupied crops are identical in all3rates."
+  ],
+  "historical_headless01": {
+    "retained": true,
+    "reason": "Loader errors despite logical exit0; never an accepted visual or controller run.",
+    "ERROR_lines": 6,
+    "retention_not_overwritten": true
+  },
+  "CLI_negatives": {
+    "actual_cases": [
+      "missing_gate",
+      "candidate_hash",
+      "gate_hash",
+      "direction_right"
+    ],
+    "reported_exit_all": 1,
+    "additional_three_console_hashes_checked": true,
+    "source_index_mutation_executed": false,
+    "other_guards_static_review_only": true
+  },
+  "Run0_retained": true,
+  "other_run_sources_not_approved": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+  ],
+  "limits": [
+    "Crop anchored by floor(world+canvas camera), fixed80x75; no bbox fitting.",
+    "Legacy probe lacks preencoder hash; saved PNG decodability and current bytes checked only.",
+    "Global headless01 loader failure retained; only headless02 clean used.",
+    "Four actual CLI negatives by root: missing gate, candidate hash, gate hash and direction; synthetic source-index mutation not executed.",
+    "Actor hidden under pause menu; pose freeze there is state evidence.",
+    "API map transfer clears state, not human navigation or a visible map-entry animation.",
+    "Temporal review uses actual ordered sampled stills, not human playback.",
+    "No eight-entry, other-direction, NPC, complete-family, normal-publication or E1 closure acceptance."
+  ],
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/audit01.py",
+      "sha256": "fe73367317ad35519dbc6bc27f81cee345d8c0dd1dc1077402a5f530b555504e"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/continuity01.py",
+      "sha256": "91e8d7d9c2117b7b72904b777feb84e0463b32988688b16d328e72490b750360"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/all_native_000.png",
+      "sha256": "1b302b43aaa8a92d24180e1619d03821301a4f51b506047fe071e476dcc67346"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/all_native_096.png",
+      "sha256": "8d8009b528bee60fb5c6010a3ee71fe39ac26d11bceb59df723c13ad618e2073"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/all_native_192.png",
+      "sha256": "d7e0e74447b0eec67ec0f70fbc9a83fc33d7e9cf7675d8f6be140de0a4db586d"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/critical_144_4x_000.png",
+      "sha256": "9d87dfc8d6d780041485b8d7cadddd1eae962aa78d8c8e53fd3d3885fabe7fe7"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/critical_30_4x_000.png",
+      "sha256": "8ee2695f63e459da7eba8539c9e8f6452d8ad8eb3f37321fc7e1051681765a31"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/critical_60_4x_000.png",
+      "sha256": "55b52c6aecced0e16fa0bed1da2d9507e875edf784cde8f202e5375b88cf27dc"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/finite_144_4x_exact.png",
+      "sha256": "22a8ef07678dea985752ed00bd1b68149a59e564932ca16e3376d5d490baaf2d"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/finite_30_4x_exact.png",
+      "sha256": "b976fc9d837e96dc54435d995c699811d04c75ee2fd2f07dabf5a63a3987da0b"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/finite_60_4x_exact.png",
+      "sha256": "07f0ab78df3db6e2adc528f27b33276667d963a05d1ba20541ce772251eddd24"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/seams_2x_000.png",
+      "sha256": "9052dcdd69cc143bcf3c56b8066ab514195bb37d98e4969600536d1c3997f0fd"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/audit01.json",
+      "sha256": "2559b5824767743c2f29a9662685de5983a2fd8d0cc54137ea9651b3f07cff5f"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/continuity01.json",
+      "sha256": "e72a318ae769fb0c6d6f0a26eb5821f1b00938d48d23843e0d33a8ac6b16bd8f"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/W0_interpolation_candidate01_source_qa/review01.json",
+      "sha256": "89f9798fcaea7f74628775cbe3c156d1603945f399eb31a88d65d49247fa7754"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_CLI_negatives01.json",
+      "sha256": "d94a705a2458168cbbc6f0da45c2d24f5e4beb44a607c95eec43b962b07903e2"
+    },
+    {
+      "path": "test-results/west_Run3_AI_hypothesis02_controller01/result.json",
+      "sha256": "ffe3d086cb8979e0192169cc501bfaa9f57334fa5cbeb66b662dfd6e9cb78122"
+    },
+    {
+      "path": "test-results/west_Run3_AI_hypothesis02_headless02/headless_result.json",
+      "sha256": "4670b3dcaf515a316b9b9d22dc3ae5892c2ddc2c990f46540a7b463fc45b7c52"
+    },
+    {
+      "path": "test-results/west_Run3_AI_hypothesis02_headless01/headless_result.json",
+      "sha256": "4670b3dcaf515a316b9b9d22dc3ae5892c2ddc2c990f46540a7b463fc45b7c52"
+    },
+    {
+      "path": ".local-checkpoints/Run3_AI_GPU01_console.txt",
+      "sha256": "4e82eee10bf29983cbef43f985569abb2d28998d0275e13c677de3562d1584da"
+    },
+    {
+      "path": ".local-checkpoints/Run3_AI_headless02_console.txt",
+      "sha256": "8f84d30ca01879e9e2b48e09d475e24c8ecf7883e64da202ef4104f7f6f7a971"
+    },
+    {
+      "path": ".local-checkpoints/Run3_AI_headless01_console.txt",
+      "sha256": "4ba882c0e28b0c4672bec2af22c221c115bd47507e0f873e130b78e24b24716a"
+    },
+    {
+      "path": ".local-checkpoints/Run3_AI_required_import01_console.txt",
+      "sha256": "4e8c7cab054e84da39e2a991719046e3c206a75046dd98ef861fc921bd3883ed"
+    },
+    {
+      "path": ".local-checkpoints/Run3_missing_gate_refusal01_console.txt",
+      "sha256": "759b4f9c7a976df03c1f2a8d157bf3bc78f4f079eb3b0b622f53c0d8270d07b6"
+    },
+    {
+      "path": ".local-checkpoints/Run3_negative_candidate_hash01_console.txt",
+      "sha256": "a5603e51160aeea4f07eba977277cf5e712c40bcc4931c03aa13bbd2ce821037"
+    },
+    {
+      "path": ".local-checkpoints/Run3_negative_gate_hash01_console.txt",
+      "sha256": "1f4ffa14e9951ec909a79256518ecbb53cd79220eff026257272499edfd029fe"
+    },
+    {
+      "path": ".local-checkpoints/Run3_negative_direction01_console.txt",
+      "sha256": "a1a6c8dd2f0edb179e13d3fdbcc565f5bffca378152e9dc8cb6922f352dcf36b"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run3_AI_controller01_qa/review01.md",
+      "sha256": "a48ac768ba6ce9e10c5cdd9f6a342871d53d458327617d530185694cef81e369"
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "schema": "starter_manifest04_independent_source_qa01",
+  "scope": "Independent read-only source/data QA for next root GPU capture of the eight-starter visual bench. Author audit read and pinned, not executed again.",
+  "approved_source_for_next_root_GPU_capture": true,
+  "approved_73_frame_board_capture_only": true,
+  "approved_family_visual": false,
+  "approved_complete_family": false,
+  "approved_rig": false,
+  "approved_tiers": false,
+  "approved_master": false,
+  "publication": false,
+  "failures": [],
+  "pins": {
+    "docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a",
+    "docs/evidence/e1_closure_20261023/starter_family_review02/source_handoff01.json": "8dd77190a081df341d1d1691cef7b822f168bde713b952e679d07d4a2f6b1b24",
+    "docs/evidence/e1_closure_20261023/starter_family_review02/manifest04_delta01.json": "b5aeea731b5418b0f4d3ae260f976ecee7a7fe686e42e18d90a309a3ca3acd38",
+    "tests/playtest_starter_mining_family.gd": "21c50040a4c57b6c765283a6bca356bd7f780b2a52572077ddf5c2d147ff0f4f",
+    "tests/mining_direction_review_source.gd": "bc4feba8aeb2c29ea0d641c2e83423ce5c1478b61940f05d4bf5f5279985d8db",
+    "docs/evidence/e1_closure_20261023/starter_family_review01/manifest_ready03.json": "4805e80d41befdcc82531623e14bce0d118dee4df3e34022755f736d3c89478a"
+  },
+  "findings": {
+    "ordered_eight_starters": [
+      "right",
+      "down_right",
+      "down",
+      "down_left",
+      "left",
+      "up_left",
+      "up",
+      "up_right"
+    ],
+    "changed_entries": [
+      {
+        "index": 0,
+        "direction": "right",
+        "fields": [
+          "Main_gate",
+          "Main_gate_sha256",
+          "fixture",
+          "fixture_sha256"
+        ]
+      },
+      {
+        "index": 2,
+        "direction": "down",
+        "fields": [
+          "Main_gate",
+          "Main_gate_sha256",
+          "fixture",
+          "fixture_sha256"
+        ]
+      }
+    ],
+    "field_replacements": 8,
+    "six_other_entry_objects_literal": true,
+    "nonentry_metadata_literal": true,
+    "author_reported_passed": 593,
+    "author_reported_failed": 0,
+    "author_frozen_input_pins_current": 262,
+    "unique_fixture_PNGs_checked": 49,
+    "direct_Main_evidence_pins_current": 209,
+    "consumer_gate_identity_compatible": true,
+    "Source_static_identity_clock_registration_frames_views_PNG_bounds_and_pins_compatible": true
+  },
+  "entries": [
+    {
+      "direction": "right",
+      "tier": "starter",
+      "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+      "fixture_sha256": "8716a46bb58d4cdd54b3769059d86764fd73064b22b6c3c52d83d217a3e77c5d",
+      "Main_gate_sha256": "8455289986e2fd67a92feb66248d5b3460bc5b426096f8a545e5e93fc225a876",
+      "contact_seconds": 0.14,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 6,
+      "direct_gate_pins": 23
+    },
+    {
+      "direction": "down_right",
+      "tier": "starter",
+      "dataset_id": "BL01105_SE_Lunavale_starter01",
+      "fixture_sha256": "557819987202fe6e62cc920893528ca0e3cfaef0269547472ceb954555fe243d",
+      "Main_gate_sha256": "a12e3c34b5082210eab4caf2814060613e33354e757315b718da8e5d3c0d450b",
+      "contact_seconds": 0.19,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 8,
+      "direct_gate_pins": 21
+    },
+    {
+      "direction": "down",
+      "tier": "starter",
+      "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+      "fixture_sha256": "38e891ce44961c89846d28666fceec4b8da4988fe4faa10a45e51f7384e5707b",
+      "Main_gate_sha256": "e4478bac4f6b7573c0cf24d88271f3bb801d3ccefb34e2659ce52b1ee588bcc4",
+      "contact_seconds": 0.19,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 8,
+      "direct_gate_pins": 7
+    },
+    {
+      "direction": "down_left",
+      "tier": "starter",
+      "dataset_id": "BL01105_SW_Lunavale_starter01",
+      "fixture_sha256": "49b8b9b5db5fb4617de8e69cc29475777c23790fa4cd1fbc120ebb452afaf92a",
+      "Main_gate_sha256": "90c269681c2bb4e0cf58804ad8172602f496a5e0ec0567f6c5b70e2ea3ab0690",
+      "contact_seconds": 0.19,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 8,
+      "direct_gate_pins": 19
+    },
+    {
+      "direction": "left",
+      "tier": "starter",
+      "dataset_id": "BL01105_W_Lunavale_starter01",
+      "fixture_sha256": "4affd61bea06d9ae2f92c86303d993d3e8506f0608e70368deb57cd13feef602",
+      "Main_gate_sha256": "4a2dbbf5c8b785f990be7ca62f6d1e79e5848520133bb4fb2de1c39b9933578f",
+      "contact_seconds": 0.14,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 6,
+      "direct_gate_pins": 37
+    },
+    {
+      "direction": "up_left",
+      "tier": "starter",
+      "dataset_id": "BL01105_NW_Lunavale_starter01",
+      "fixture_sha256": "51d3d61fec12ea89a8579eebdb499d2fba3b07f3a324f87a2eb984457eb50b08",
+      "Main_gate_sha256": "8a776ff8bbf4cd74295ec1bd4bf46da576a4ffd846f5101621a34b9422c110c2",
+      "contact_seconds": 0.14,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 3,
+      "direct_gate_pins": 37
+    },
+    {
+      "direction": "up",
+      "tier": "starter",
+      "dataset_id": "BL01105_N_Lunavale_starter01",
+      "fixture_sha256": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2",
+      "Main_gate_sha256": "741be4337f09837693d3700c1922ad9896c627e504aaf21d00458acc1d497ed1",
+      "contact_seconds": 0.14,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 7,
+      "direct_gate_pins": 28
+    },
+    {
+      "direction": "up_right",
+      "tier": "starter",
+      "dataset_id": "BL01105_NE_Lunavale_starter01",
+      "fixture_sha256": "297ab11a29bd80b16af442922221e5d26fd191634a10afe0a2e4b29dbf786d0f",
+      "Main_gate_sha256": "951a83017d2763515d0936aad533faaeb0f576af42e72032cbb7266fc394d684",
+      "contact_seconds": 0.14,
+      "keys": 5,
+      "views": 5,
+      "source_pins": 3,
+      "direct_gate_pins": 39
+    }
+  ],
+  "runtime_limit": "No engine, Source.read, Semantic.decode_sample, Renderer.prepare or GPU execution here. Data and pinned consumer/Source requirements checked statically; actual GPU composition and73-frame outputs remain pending. No visual family acceptance.",
+  "pin_limit": "Direct evidence_refs plus S authoritative_review/same_evidence_pins and author frozen inputs checked; not a recursive proof-graph claim.",
+  "immutable_inputs_edited": false,
+  "engine_desktop_services_used": false
+}

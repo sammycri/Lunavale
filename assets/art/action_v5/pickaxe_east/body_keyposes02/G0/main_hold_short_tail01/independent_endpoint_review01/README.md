@@ -1,0 +1,13 @@
+# G0 curto — parecer independente do endpoint
+
+**Favorável somente à pose estática G0 em `.433`, com a fonte curta resolvida pelo Main nos três contextos capturados.** Revisão `/root/qa_recuperada`,2026-10-21. Li RESULT/audit e examinei de fato `G0_Main_contexts_1x.png`, a ampliação4× e as mãos8× de `post_capture_cpu01`. Não executei motor, importação ou recaptura.
+
+Na escala real, o personagem mantém identidade e apoio; os braços/cuffs chegam a duas pegadas distintas, sem mão solta. A palma próxima é compacta, mas lê conectada ao punho e ao cabo. A sobra agora termina perto dessa mão, sem a haste longa projetada atrás do corpo; a cabeça metálica continua reconhecível e o trecho útil conserva sua proporção. O detalhe8× sustenta essa leitura, sem substituí-la pela contagem de sockets.
+
+Os três contextos mantêm a mesma pose/transform. Com minério à frente, corpo e parcela traseira permanecem no plano dos pés enquanto ferramenta/frontal recebem a partição de mundo; o metal continua legível sobre o minério. Com minério atrás, a ordenação normal preserva o braço/cabo à frente. Não identifiquei recorte ou desaparecimento indevido da pegada. Isso aprova a composição fixa mostrada, não a oclusão de um ciclo inteiro.
+
+A captura realmente resolve `res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png`, SHA256 `744523ff5662e4f86061f6d92c19c74649e1ea528d3c28f460d4c19de66db215`, com metadata/.ctex próprios. O caminho longo em `profile_tool_path` é proveniência, não fallback desenhado. P`(29,39)`, S`(36,37)`, origem nativa fixa e erros1.050483/1.465649px são iguais nos contextos. A guarda de2px permanece.
+
+O começo usa `begin_free_tool_action(3)` real; **não é teclado nem execução temporal do golpe**. O relógio original é0 e só a phase do snapshot foi selecionada como `.433`. O split vem do preview nativo, sem receipt de dano ou contato injetado; minérios permanecemHP4. Os45 quadros são três holds, não animação. Permanecem sem aceite intervalo, emenda, impacto, retirada, ciclo, outro tier/direção, catálogo ou jogo normal.
+
+Conferência própria de integridade:824 arquivos do índice final e17 da preparação coincidem; as378 fontes Main atuais também coincidem com a captura. Índice existente preservado SHA256 `cd229c5164748904a0ac0f4df40d673e9d8cf4f1e6b5d0e161ab67c1d8f7e353`. A auditoria original222/0 foi lida, não reexecutada. `readback.json` registra os dados; a primeira leitura auxiliar falhou apenas por prefixo `res://` não removido e ficou documentada em log inválido. A correção foi só no observador, sem mudança de arte/runtime/evidência. Nenhum snapshot foi duplicado; `project.godot` continua literal.

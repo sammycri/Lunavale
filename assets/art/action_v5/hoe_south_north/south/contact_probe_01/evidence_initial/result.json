@@ -1,0 +1,85 @@
+{
+	"direction": "south",
+	"drawn": true,
+	"gpu": "NVIDIA GeForce RTX 3060 Ti",
+	"logical_resolution": [
+		960,
+		540
+	],
+	"personal_save_accessed": false,
+	"pose": {
+		"commands": [
+			{
+				"depth": -10,
+				"destination": "[P: (-24.0, -24.0), S: (48.0, 24.0)]",
+				"factor": 0.839285714285714,
+				"kind": "equipment",
+				"origin": "(225.0, 295.0)",
+				"path": "res://assets/art/action_v5/hoe_south_north/tools/south_starter.png",
+				"rotation": 0.0,
+				"source": "[P: (0.0, 0.0), S: (48.0, 24.0)]"
+			},
+			{
+				"depth": 0,
+				"destination": "[P: (185.0, 250.0), S: (81.0, 94.0)]",
+				"kind": "body",
+				"path": "res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/source_frames/01.png",
+				"source": "[P: (0.0, 0.0), S: (96.0, 112.0)]"
+			},
+			{
+				"depth": 10,
+				"destination": "[P: (-24.0, 0.0), S: (48.0, 56.0)]",
+				"factor": 0.839285714285714,
+				"kind": "equipment",
+				"origin": "(225.0, 295.0)",
+				"path": "res://assets/art/action_v5/hoe_south_north/tools/south_starter.png",
+				"rotation": 0.0,
+				"source": "[P: (0.0, 24.0), S: (48.0, 56.0)]"
+			},
+			{
+				"depth": 20,
+				"destination": "[P: (185.0, 250.0), S: (81.0, 94.0)]",
+				"kind": "body",
+				"path": "res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/contact_hands.png",
+				"source": "[P: (0.0, 0.0), S: (96.0, 112.0)]"
+			}
+		],
+		"contact_error": 0.28570556640625,
+		"contact_expected": "(225.0, 335.0)",
+		"primary_error": 0.520006656646729,
+		"reason_code": "",
+		"scale": 0.839285714285714,
+		"secondary_error": 0.520006656646729,
+		"valid": true,
+		"working_edge": "(225.0, 335.2857)"
+	},
+	"scope": "One contact probe through production Main.draw_semantic_action and Renderer, in-memory manifest. No cycle, input, terrain or artwork acceptance.",
+	"sources_after": {
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/contact_hands.png": "c0ff201c5087babf7184d2062a9143a56cbf09a85e13fb36bf15df1f351d3c92",
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/fixture.json": "ca04b1a93867ad73cc6d0013d0e398a90893f7e31e1819791860cdeda802721d",
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/guide.json": "66930a6a6755dd4ac0f708abf5b7f89b34ffa37053dfdfb33647384e82b6684f",
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/source_frames/01.png": "af2c1215bb80548b0c8670e1c62e55700cd543c078aa9a87a3c864738eecaf6b",
+		"res://assets/art/action_v5/hoe_south_north/tools/south_starter.png": "809eff9f6b340e3c76746bc67a1bb99bd1a01fbe22a18f3295c04e0124824cdb",
+		"res://project.godot": "245f2362098c88f24fd1bcf17f4bf310306f94ff3698093c95936e45af0850ae",
+		"res://scripts/main.gd": "bcdcd8c2e6a1c34717749cd3b9d19a507c52e629da1dc9707cf6ab699101228c",
+		"res://scripts/semantic_motion.gd": "b9abc97ea52717b917aaed2738e8cd032c661120d8eca08607f66680f5ccfcf9",
+		"res://scripts/semantic_renderer.gd": "9a38de418801dff3f163ed97bf1c37e7aba7aeae6984d21875ae51c43c2a00e6",
+		"res://tests/hoe_sn_contact_gallery.gd": "42dd0f4a35a60f94861477ee970213bbe0e20e0da1d44943b141f65dc558bc6c",
+		"res://tests/render_hoe_sn_contact.gd": "d4c980ebbbda44ab595a48b20d91361d5e3bbedf125ffefbc0656edd50e092e8"
+	},
+	"sources_before": {
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/contact_hands.png": "c0ff201c5087babf7184d2062a9143a56cbf09a85e13fb36bf15df1f351d3c92",
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/fixture.json": "ca04b1a93867ad73cc6d0013d0e398a90893f7e31e1819791860cdeda802721d",
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/guide.json": "66930a6a6755dd4ac0f708abf5b7f89b34ffa37053dfdfb33647384e82b6684f",
+		"res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/source_frames/01.png": "af2c1215bb80548b0c8670e1c62e55700cd543c078aa9a87a3c864738eecaf6b",
+		"res://assets/art/action_v5/hoe_south_north/tools/south_starter.png": "809eff9f6b340e3c76746bc67a1bb99bd1a01fbe22a18f3295c04e0124824cdb",
+		"res://project.godot": "245f2362098c88f24fd1bcf17f4bf310306f94ff3698093c95936e45af0850ae",
+		"res://scripts/main.gd": "bcdcd8c2e6a1c34717749cd3b9d19a507c52e629da1dc9707cf6ab699101228c",
+		"res://scripts/semantic_motion.gd": "b9abc97ea52717b917aaed2738e8cd032c661120d8eca08607f66680f5ccfcf9",
+		"res://scripts/semantic_renderer.gd": "9a38de418801dff3f163ed97bf1c37e7aba7aeae6984d21875ae51c43c2a00e6",
+		"res://tests/hoe_sn_contact_gallery.gd": "42dd0f4a35a60f94861477ee970213bbe0e20e0da1d44943b141f65dc558bc6c",
+		"res://tests/render_hoe_sn_contact.gd": "d4c980ebbbda44ab595a48b20d91361d5e3bbedf125ffefbc0656edd50e092e8"
+	},
+	"sources_stable": true,
+	"zoom": "4x nearest of actual logical1x crop177,230,96,100"
+}

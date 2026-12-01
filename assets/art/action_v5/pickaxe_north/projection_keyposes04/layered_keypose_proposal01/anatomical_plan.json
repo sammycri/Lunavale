@@ -1,0 +1,687 @@
+{
+  "status": "PROPOSAL ONLY, no game art/source pixels authored",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    2
+  ],
+  "scale": 0.8392857142857143,
+  "references": [
+    {
+      "name": "idle_north.png",
+      "source": "assets/art/motion_v3/hero/idle/up/00.png",
+      "sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+      "canvas": [
+        64,
+        64
+      ]
+    },
+    {
+      "name": "tool_long.png",
+      "source": "assets/art/action_v5/pickaxe_north/projection_keyposes04/long/source_original.png",
+      "sha256": "b17db975d75b715d8959cbc21f9c0d1caf9377b706ad16877fe891268c3ab990",
+      "canvas": [
+        40,
+        48
+      ]
+    },
+    {
+      "name": "tool_middle.png",
+      "source": "assets/art/action_v5/pickaxe_north/projection_keyposes04/middle/source_original.png",
+      "sha256": "58ccb1d1a1599e318a798445c76ece164ed4a180051372c3dcdb7ea746532465",
+      "canvas": [
+        40,
+        44
+      ]
+    },
+    {
+      "name": "tool_short.png",
+      "source": "assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png",
+      "sha256": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4",
+      "canvas": [
+        40,
+        40
+      ]
+    }
+  ],
+  "poses": [
+    {
+      "id": "A_load",
+      "view": "long",
+      "role": "High inert load, no physical phase chosen",
+      "head": [
+        34,
+        14
+      ],
+      "neck": [
+        33,
+        26
+      ],
+      "thorax": [
+        33,
+        33
+      ],
+      "pelvis": [
+        33,
+        45
+      ],
+      "shoulder_L": [
+        25,
+        29
+      ],
+      "shoulder_R": [
+        41,
+        27
+      ],
+      "hip_L": [
+        29,
+        45
+      ],
+      "hip_R": [
+        37,
+        45
+      ],
+      "knee_L": [
+        25,
+        50
+      ],
+      "knee_R": [
+        39,
+        50
+      ],
+      "wrist_R": [
+        46.29787234042553,
+        24.638297872340424
+      ],
+      "wrist_L": [
+        20,
+        32
+      ],
+      "secondary_active": false,
+      "tool": {
+        "primary": [
+          46.29787234042553,
+          24.638297872340424
+        ],
+        "secondary": [
+          48.29787234042553,
+          17.638297872340424
+        ],
+        "edge": [
+          46.29787234042553,
+          -0.36170212765957643
+        ],
+        "rotation_degrees": 0,
+        "primary_world": [
+          11.999999999999996,
+          -28.000000000000004
+        ],
+        "edge_world": [
+          11.999999999999996,
+          -48.98214285714286
+        ]
+      },
+      "body_acting": "Shoulder right rises 4px vs idle; pelvis moves right/down while knees counterbalance on fixed soles. Ribcage opens right; left hand is visibly free beside chest. Head follows neck, not an isolated downward nod.",
+      "ankle_L": [
+        26,
+        55
+      ],
+      "ankle_R": [
+        36,
+        55
+      ],
+      "sole_L": [
+        26.5,
+        57
+      ],
+      "sole_R": [
+        35.5,
+        57
+      ],
+      "arms": {
+        "L": {
+          "elbow_branches_native": [
+            [
+              28.24118814942597,
+              35.2245240283913
+            ],
+            [
+              21.033037927619898,
+              23.21094032538118
+            ]
+          ],
+          "chosen_elbow_native": [
+            21.033037927619898,
+            23.21094032538118
+          ],
+          "extension_margin_native": 10.03644394882591,
+          "fold_margin_native": 3.9992248987922894,
+          "upper": 7.0178344238090995,
+          "fore": 8.84956141986211,
+          "scope": "Endpoint hypothesis only, not source anatomy/continuity."
+        },
+        "R": {
+          "elbow_branches_native": [
+            [
+              41.713779730732966,
+              18.969401112246064
+            ],
+            [
+              47.44998819111537,
+              31.837111982833594
+            ]
+          ],
+          "chosen_elbow_native": [
+            47.44998819111537,
+            31.837111982833594
+          ],
+          "extension_margin_native": 9.55224404161184,
+          "fold_margin_native": 5.028605800677371,
+          "upper": 8.06225774829855,
+          "fore": 7.290424921144606,
+          "scope": "Endpoint hypothesis only, not source anatomy/continuity."
+        }
+      },
+      "elbow_L": [
+        21.033037927619898,
+        23.21094032538118
+      ],
+      "elbow_R": [
+        47.44998819111537,
+        31.837111982833594
+      ]
+    },
+    {
+      "id": "B_bridge_inert",
+      "view": "middle",
+      "role": "Intermediate INERT projection study, not active boundary/canonical handoff",
+      "head": [
+        33,
+        15
+      ],
+      "neck": [
+        33,
+        27
+      ],
+      "thorax": [
+        34,
+        33
+      ],
+      "pelvis": [
+        32,
+        46
+      ],
+      "shoulder_L": [
+        27,
+        28
+      ],
+      "shoulder_R": [
+        41,
+        30
+      ],
+      "hip_L": [
+        28,
+        46
+      ],
+      "hip_R": [
+        36,
+        46
+      ],
+      "knee_L": [
+        24.5,
+        51
+      ],
+      "knee_R": [
+        38,
+        50.5
+      ],
+      "wrist_R": [
+        38,
+        27
+      ],
+      "wrist_L": [
+        39.91253419303504,
+        20.57020894892596
+      ],
+      "secondary_active": true,
+      "tool": {
+        "primary": [
+          38,
+          27
+        ],
+        "secondary": [
+          39.91253419303504,
+          20.57020894892596
+        ],
+        "edge": [
+          33.889525048983046,
+          9.447108623447185
+        ],
+        "rotation_degrees": -10,
+        "primary_world": [
+          5.035714285714286,
+          -26.017857142857142
+        ],
+        "edge_world": [
+          1.585851380396485,
+          -40.74974811960683
+        ]
+      },
+      "body_acting": "Raised left shoulder and diagonal shoulder line depict the left hand arriving on the shaft. Hips sink before chest rotates, with a lateral elbow silhouette; no oversized palm/volume above canvas.",
+      "ankle_L": [
+        26,
+        55
+      ],
+      "ankle_R": [
+        36,
+        55
+      ],
+      "sole_L": [
+        26.5,
+        57
+      ],
+      "sole_R": [
+        35.5,
+        57
+      ],
+      "arms": {
+        "L": {
+          "elbow_branches_native": [
+            [
+              31.25893767653753,
+              22.42223612301766
+            ],
+            [
+              33.9625660385991,
+              27.120981138913187
+            ]
+          ],
+          "chosen_elbow_native": [
+            31.25893767653753,
+            22.42223612301766
+          ],
+          "extension_margin_native": 0.9699016131330076,
+          "fold_margin_native": 13.065767234485193,
+          "upper": 7.0178344238090995,
+          "fore": 8.84956141986211,
+          "scope": "Endpoint hypothesis only, not source anatomy/continuity."
+        },
+        "R": {
+          "elbow_branches_native": [
+            [
+              33.38295678304826,
+              32.6420924720928
+            ],
+            [
+              43.6420924720928,
+              22.382956783048257
+            ]
+          ],
+          "chosen_elbow_native": [
+            43.6420924720928,
+            22.382956783048257
+          ],
+          "extension_margin_native": 11.110041982323871,
+          "fold_margin_native": 3.4708078599653414,
+          "upper": 8.06225774829855,
+          "fore": 7.290424921144606,
+          "scope": "Endpoint hypothesis only, not source anatomy/continuity."
+        }
+      },
+      "elbow_L": [
+        31.25893767653753,
+        22.42223612301766
+      ],
+      "elbow_R": [
+        43.6420924720928,
+        22.382956783048257
+      ]
+    },
+    {
+      "id": "C_drive",
+      "view": "short",
+      "role": "Canonical short view, N03 phase.45 static reference only, not a new curve or first-hit guarantee",
+      "head": [
+        29,
+        18
+      ],
+      "neck": [
+        29.5,
+        30
+      ],
+      "thorax": [
+        30,
+        38
+      ],
+      "pelvis": [
+        32,
+        47
+      ],
+      "shoulder_L": [
+        22,
+        34
+      ],
+      "shoulder_R": [
+        38,
+        33
+      ],
+      "hip_L": [
+        28,
+        47
+      ],
+      "hip_R": [
+        36,
+        47
+      ],
+      "knee_L": [
+        24,
+        52
+      ],
+      "knee_R": [
+        39,
+        51.5
+      ],
+      "wrist_R": [
+        33.31950885625643,
+        41.76058797329584
+      ],
+      "wrist_L": [
+        36.20190083153058,
+        37.67502601673771
+      ],
+      "secondary_active": true,
+      "tool": {
+        "primary": [
+          33.31950885625643,
+          41.76058797329584
+        ],
+        "secondary": [
+          36.20190083153058,
+          37.675026016737704
+        ],
+        "edge": [
+          32.0,
+          30.794326241134748
+        ],
+        "rotation_degrees": -1.6666666666666676,
+        "primary_world": [
+          1.1074449329295009,
+          -13.629506522412418
+        ],
+        "edge_world": [
+          0.0,
+          -22.833333333333336
+        ]
+      },
+      "body_acting": "Pelvis drops 3px from idle; both knees flex outside the ankle line. Ribcage pitches forward/left over hips, shoulders descend and head follows as one connected mass. Belt compresses against shirt and elbows finish down, instead of moving only hair.",
+      "ankle_L": [
+        26,
+        55
+      ],
+      "ankle_R": [
+        36,
+        55
+      ],
+      "sole_L": [
+        26.5,
+        57
+      ],
+      "sole_R": [
+        35.5,
+        57
+      ],
+      "arms": {
+        "L": {
+          "elbow_branches_native": [
+            [
+              28.89349980751997,
+              32.684834457673816
+            ],
+            [
+              27.39030207342248,
+              38.49384507490605
+            ]
+          ],
+          "chosen_elbow_native": [
+            27.39030207342248,
+            38.49384507490605
+          ],
+          "extension_margin_native": 1.1977058860637904,
+          "fold_margin_native": 12.83796296155441,
+          "upper": 7.0178344238090995,
+          "fore": 8.84956141986211,
+          "scope": "Endpoint hypothesis only, not source anatomy/continuity."
+        },
+        "R": {
+          "elbow_branches_native": [
+            [
+              40.52582735221312,
+              40.656382709009
+            ],
+            [
+              30.231495161603725,
+              35.156462978076284
+            ]
+          ],
+          "chosen_elbow_native": [
+            40.52582735221312,
+            40.656382709009
+          ],
+          "extension_margin_native": 5.420165416273253,
+          "fold_margin_native": 9.160684426015958,
+          "upper": 8.06225774829855,
+          "fore": 7.290424921144606,
+          "scope": "Endpoint hypothesis only, not source anatomy/continuity."
+        }
+      },
+      "elbow_L": [
+        27.39030207342248,
+        38.49384507490605
+      ],
+      "elbow_R": [
+        40.52582735221312,
+        40.656382709009
+      ]
+    }
+  ],
+  "manual_region_envelopes_native": {
+    "protected_sole_strips": [
+      [
+        [
+          23,
+          56
+        ],
+        [
+          30,
+          56
+        ],
+        [
+          30,
+          58
+        ],
+        [
+          23,
+          58
+        ]
+      ],
+      [
+        [
+          32,
+          56
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          39,
+          58
+        ],
+        [
+          32,
+          58
+        ]
+      ]
+    ],
+    "head_hair_neck_redraw": [
+      [
+        [
+          14,
+          3
+        ],
+        [
+          47,
+          3
+        ],
+        [
+          48,
+          28
+        ],
+        [
+          41,
+          35
+        ],
+        [
+          21,
+          35
+        ],
+        [
+          14,
+          27
+        ]
+      ]
+    ],
+    "torso_shoulder_waist_redraw": [
+      [
+        [
+          18,
+          25
+        ],
+        [
+          47,
+          25
+        ],
+        [
+          48,
+          44
+        ],
+        [
+          42,
+          50
+        ],
+        [
+          21,
+          50
+        ],
+        [
+          17,
+          39
+        ]
+      ]
+    ],
+    "pelvis_knee_bootshaft_redraw": [
+      [
+        [
+          21,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          43,
+          54
+        ],
+        [
+          39,
+          56
+        ],
+        [
+          32,
+          56
+        ],
+        [
+          30,
+          56
+        ],
+        [
+          23,
+          56
+        ],
+        [
+          20,
+          52
+        ]
+      ]
+    ],
+    "old_arm_removal_and_reconstruction": [
+      [
+        [
+          14,
+          27
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          27,
+          44
+        ],
+        [
+          22,
+          48
+        ],
+        [
+          14,
+          44
+        ]
+      ],
+      [
+        [
+          38,
+          25
+        ],
+        [
+          50,
+          25
+        ],
+        [
+          50,
+          43
+        ],
+        [
+          41,
+          47
+        ],
+        [
+          37,
+          38
+        ]
+      ]
+    ]
+  },
+  "mask_semantics": "Pixel-corner polygons describe planning envelopes, NOT executed masks. Redraw union excludes protected sole strips. Old arms are removed from core and reconstructed as complete individual layers; no alpha hole in torso/hair. Final pixel masks must follow real segmentation, not these coarse envelopes blindly.",
+  "layers_back_to_front": [
+    "tool rear (literal full source, own anchors)",
+    "left complete arm/palm (rear when forward/N)",
+    "right complete arm/palm (rear when forward/N)",
+    "body base: soles, legs, pelvis, torso, neck, back head/hair",
+    "same-source exposed arm subsets only on true screen-side silhouette, no skin over hair/back to fake contact"
+  ],
+  "runtime_status": "No new view/pose/curve/profile installed. Intermediate tool cannot be substituted into canonical physical window. Canonical handoff and any view/peg transition remain unproved by three statics.",
+  "cost": {
+    "included": 0,
+    "usd": 0,
+    "jobs": 0
+  },
+  "artwork_executed": false
+}

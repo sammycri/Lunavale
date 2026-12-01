@@ -1,0 +1,1257 @@
+{
+  "schema": "Run2_AI_controller01_independent_QA",
+  "date": "2026-10-23",
+  "status": "FAVORAVEL SOMENTE AO CONTROLADOR Run2/left NA REVISAO",
+  "direction": "left",
+  "source_frame": 2,
+  "approved_controller_sources": [
+    2
+  ],
+  "approved_controller_focal": true,
+  "approved_stop_family": false,
+  "approved_eight_entries": false,
+  "session31_modified": false,
+  "session32_promoted": false,
+  "coverage_added_by_QA": 0,
+  "publication": false,
+  "engine_executed_by_QA": false,
+  "desktop_used_by_QA": false,
+  "human_playback": false,
+  "candidate_path": "res://assets/art/motion_v5/stop_west/Run2_W0_interpolation_proposal01/candidate.json",
+  "candidate_sha256": "d5ba9efad695c0a4c977c80d4044ce4a10a7af379d10b82792bfbb929e72b8ea",
+  "harness_sha256": "5efc291f8bb28710eb0f8faa64a18896e12f93f1a0db5cd7aa9a5fc6847c44cf",
+  "headless_checks": 347,
+  "GPU_checks": 578,
+  "independent_checks": 700,
+  "independent_failures": 0,
+  "native_PNGs_read": 231,
+  "seam_PNGs_read": 42,
+  "frozen_sources": 41,
+  "sources_headless_GPU_before_after_current_equal": true,
+  "all_six_poses_really_captured_at_rates": [
+    30,
+    60,
+    144
+  ],
+  "occupied_outgoing_entry_pairs": 15,
+  "RGBA_changes_each_outgoing_entry_pair": 0,
+  "literal_idle_boundaries": [
+    [
+      16,
+      17
+    ],
+    [
+      96,
+      97
+    ],
+    [
+      172,
+      173
+    ]
+  ],
+  "RGBA_changes_each_idle_boundary": 0,
+  "finite_world_position_fixed": true,
+  "pause_modal_samples_per_rate": 9,
+  "pause_actor_occluded": true,
+  "resume_advances": true,
+  "movement_dash_interrupt": true,
+  "map_API_clears": true,
+  "probe_scene_audio_release_asserts_passed": true,
+  "independent_teardown_milliseconds": null,
+  "actual_CLI_negative_cases": [
+    "Missing required explicit options/execution gate"
+  ],
+  "other_source_direction_internal_negatives_passed": true,
+  "approval_inherited_from_Run3": false,
+  "preencoder_hash_available": false,
+  "scope": "One actual Run2/left235ms isolated candidate only. Ordered captured image/state review, no human playback or obstacles/platform certification; no session/catalog/family/publication promotion.",
+  "artistic_findings": [
+    "R2 to R3 retracts free leg and arms into W0 reception, no dominant telescoping or missing limb observed at real47px composition.",
+    "W0/AI1/AI4 head/shoulder/cuff/strap and teal-to-olive exposure turn into literal idle without observed dominant snap or alternating flicker in this focal sequence.",
+    "First30ms Run2 pose actually captured at all3rates; no inferred coverage from ideal sampling or Run3 approval."
+  ],
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/all_native_000.png",
+      "sha256": "5d3c2a2a388599437bd181a422c8cd080455c8747ab90b9c6c6e556369f96e2f"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/all_native_096.png",
+      "sha256": "ed83ea25912fd05a5cf996e670ec1724d551cbae9a37b050145db84385fee70f"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/all_native_192.png",
+      "sha256": "f07bca3104d1b184b0b27ba33c0083c5930f83bfe7d37defd05d27b27d86720e"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/all_seams2x_000.png",
+      "sha256": "170c53e967ed861231d959c5034883fdd27c0ee6e5b357505850d8f143319150"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/finite_144_4x_000.png",
+      "sha256": "1e99be0662be5dd0966fb44421a8c8ae378f2a7f1180d7c866225a20c880161b"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/finite_30_4x_000.png",
+      "sha256": "7649b52a9a67501349a853b16d781e2c9d91306cf7392388853c21c87c14a12a"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/finite_60_4x_000.png",
+      "sha256": "bc9ea73a3b23ceffbfd05985b2d81a4f3bb8ab335e2c96f69fdcb4dc3ef5fdee"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/pause_144_3x_000.png",
+      "sha256": "c792984950f0f51afbe08b368a5734a0ba59a1b782fb874299ad5be72dd2e53e"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/pause_30_3x_000.png",
+      "sha256": "b5640e8ad6bd139daf79866554ad5b0d1cd186a0c9ea01759987880552c2ef84"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/pause_60_3x_000.png",
+      "sha256": "ca0388dd34f4e0b9093686d655827ddecf1c7d5dba69293c51ae74283fdd6d61"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/inspect01.py",
+      "sha256": "9668e24350cfc36a1a8d3bec77aec2c9b4444c01bcf436a42e702c8d4ec2a8c0"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/audit01.json",
+      "sha256": "222610725d6d7f599d8fa6fb4e62f24b9713f10cc44e69827efb5830abeed61c"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_AI_controller01_qa/review01.md",
+      "sha256": "1df2884801c1ddfc3821117c6b3bba4a1c263164b3734c9998727e7bacda9165"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Run2_W0_interpolation_proposal01_source_qa/review01.json",
+      "sha256": "d98aaa29225bd9835de4ae030e2c24bb3a4505099d0b1ebe48834418acd9659e"
+    }
+  ],
+  "original_input_refs": [
+    {
+      "path": ".local-checkpoints/Run2_parse01_console.txt",
+      "sha256": "83cf0b082206af2aa236c83064fbcfa76be1e00a4aa3558574b2f65965d9481c"
+    },
+    {
+      "path": ".local-checkpoints/Run2_headless01_console.txt",
+      "sha256": "ba2367ccbad3fc2de2f41e69e27dd2600a9c96e083a016dd94a293b5acf1f30c"
+    },
+    {
+      "path": ".local-checkpoints/Run2_GPU01_console.txt",
+      "sha256": "5bbacfd2fc57e1c8db7366b0a1830c9f2ae7a8f8edecd7b99d49dac85a4614b2"
+    },
+    {
+      "path": ".local-checkpoints/Run2_negative01_console.txt",
+      "sha256": "c49778b149d90edfc2266190127676189d84dd5768329e992dcbea9385847bf5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00000.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00001.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00002.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00003.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00004.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00005.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00006.png",
+      "sha256": "ea4dfdf0f0477f27abef96eb237f23830868cd8b110eea26c9c6514b07bc713c"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00007.png",
+      "sha256": "ef7cfc397746eba5a52671429b1b8747407ebc53728fa9f18ee94f112432677a"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00008.png",
+      "sha256": "d9114727d6684a1b48bf73174e4980e9b5bbe27e9d273485932687f1072234e4"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00009.png",
+      "sha256": "656a60accde9e4d84acec25d28dacd00f0d5de415c91b135838dbe6400eafa28"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00010.png",
+      "sha256": "5bdc35cc669d6795d8f8f658cb7dc373ac858b1cc0d35745b9537d965cf668cc"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00011.png",
+      "sha256": "470d3f926bf4a2acba73325e4562d20e9220c9b0f843407b1dfb5fc6114c3a90"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00012.png",
+      "sha256": "290db01422a75b55c670517322c56c7b228ff9026ededfa22aa11a0f636b5c56"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00013.png",
+      "sha256": "a28954cb6dc3fc5147a117b8cd414f1b030f7b4caaa34906ed5d6d9e91c81964"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00014.png",
+      "sha256": "7980ef9227bcfc04e327e7fb022d9a93c63dc54ba4ee7d1a8488076332401250"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00015.png",
+      "sha256": "02ad7e797c92588926f7580c01f663dca2b167888bd898eec26ee1ab4da23468"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00016.png",
+      "sha256": "02ad7e797c92588926f7580c01f663dca2b167888bd898eec26ee1ab4da23468"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00017.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00018.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00019.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00020.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00021.png",
+      "sha256": "2ca309ed6778ef3b87f62d1c222b6f51f1defa9ed586a544f04cead84f5f854e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00022.png",
+      "sha256": "fbb7023493aa1539eb7b8a749016c34f40fc9dc669b11e134028bf92e0a68229"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00023.png",
+      "sha256": "ca1ce40f8277a666f6b265022039f9b6d404fc1901e2794393e35c855adc6307"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00024.png",
+      "sha256": "e59e480277ed3675b174cbcc533996bb1340b9e913f2850d0fbdfc3b348f2eb3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00025.png",
+      "sha256": "aa580594ed9495a79636cd83ed5b8da64ea91d122e81f4c8c054237ada15d01b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00026.png",
+      "sha256": "fe98feb1d5f43a42af8298ffe3ec7ecd78f3e38e5b9783bfd7c447cd774522dc"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00027.png",
+      "sha256": "9b811db3e71d3af4156b0e30db2db3fcf2abb9502c5eb2cd95aeb4d7270a6c2f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00028.png",
+      "sha256": "9b811db3e71d3af4156b0e30db2db3fcf2abb9502c5eb2cd95aeb4d7270a6c2f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00029.png",
+      "sha256": "1dce610e8c9221db5607aafe2a8bf7f68ebfd92bf472b72cdde9430a1f46f787"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00030.png",
+      "sha256": "88f06f57c6745931d48d5a621018a87c802cf521c4f4567c038631cf16e69dd3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00031.png",
+      "sha256": "88f06f57c6745931d48d5a621018a87c802cf521c4f4567c038631cf16e69dd3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00032.png",
+      "sha256": "88f06f57c6745931d48d5a621018a87c802cf521c4f4567c038631cf16e69dd3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00033.png",
+      "sha256": "23657527548cb7b9a88099ecd6fe38a1b85b08ac06abbd76bccbf5624bfcb5b5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00034.png",
+      "sha256": "23657527548cb7b9a88099ecd6fe38a1b85b08ac06abbd76bccbf5624bfcb5b5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00035.png",
+      "sha256": "5f4ee10945bc591ddc8feaa386d25d2fac386d77891fede13e20a8108ae3ac74"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00036.png",
+      "sha256": "5af662ba93cadea416f68d7f943c44fbcac8402a81a8c75a288b015b9a5147a2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00037.png",
+      "sha256": "d81ec69d11b4764ae830a4a33a1db76512a3494d75014038169a370a12849d40"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00038.png",
+      "sha256": "2110ce72f3ac779652c8afdbf177bc705d6944c9ccd806de509a05d0808f435e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00039.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00040.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00041.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00042.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00043.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00044.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00045.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00046.png",
+      "sha256": "baf79eaaae8cbf0dc1bb9c9505ba31613311470047d03fa6a6a27d26b15c0f25"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00047.png",
+      "sha256": "8ef9cedcbed49fdd7e6bd5d39de102f09100084842dfe99fb86f81f2c635b2bb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00048.png",
+      "sha256": "9e4826a1b63f0b52c268ced29fcce92f8346f0da2424c8ce96cdd396ff400a39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00049.png",
+      "sha256": "25dafb50129d63a6d3e70134686798a6b2b077156c4cf71ce325717eecd811a7"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00050.png",
+      "sha256": "fbea278cddefa74c19a0180e0f89e4ea32b54c6373c1139fdce8c1565316ab89"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00051.png",
+      "sha256": "402450709d4f11d02b0b5903c72af3929f67112d48b63df7d7044973e63592d7"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00052.png",
+      "sha256": "2b467413677764205629007942778e82595c35c794c46ba6c760facd66fcbca5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00053.png",
+      "sha256": "dd67edb379feb3bebeb06b8ad2eba3f7828343c534b5912863f4328acef903b9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00054.png",
+      "sha256": "c45b17a24857064482d18fd96188f6197aaf775773ede8d9575157d43a1381c8"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00055.png",
+      "sha256": "4459ec957c87f3f88cbacb97aa63b6db0f521b3e27de8c89d7d8a3b49dffb495"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00056.png",
+      "sha256": "6bfd44b4dfc1e38958395cc399a09a41e439d7d6a2bff5e3c7da5c0ef2a652dc"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00057.png",
+      "sha256": "1932c87da314241c13b782d35615df377e2a5ada6df352905f49cd5e16b96b6b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00058.png",
+      "sha256": "42875849d5ee7e7b9bd4e4577da88a017d5abad83f1fb4e2d254425d8ef13ef7"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00059.png",
+      "sha256": "ea9cbe843eaa82a6310588b4078a707f725e8f1f0614d76e9b4d57f909173c76"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00060.png",
+      "sha256": "7c7b06d1080c312ed641d6e9e23590d21d676b9536fd9cc173237d721800006e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00061.png",
+      "sha256": "e42929864a2e1a54811c78ee584ce64cf6dcd570fa5f699846af9a1cdb7bd5a1"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00062.png",
+      "sha256": "d3b1a8fd31943fdc883358e7bc4bfcc1bc83f0449c97efc5a7cce9e61c100430"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00063.png",
+      "sha256": "d8f4df779395640d34cf9a83ca6188814060709b1d96d3954433b83672cfcb8a"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00064.png",
+      "sha256": "db591c243016d82226a89c6aad32f5b62eec366d8e15cc9b18a7d23568519bf4"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00065.png",
+      "sha256": "0bcb05df1676f2fc7d5710c0ff7838aa9616e14d363393aea9a3506e246226a8"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00066.png",
+      "sha256": "c184777efd18335352eba3f101cacc7c8613992292f35cbb9692e643de12a722"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00067.png",
+      "sha256": "37c7a5c2f6ce9078aca2673bb223e9f8616839a7f0f785652e65d8cd9a966d8f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00068.png",
+      "sha256": "45c1273e77cf269a1087e2b988f3564982209482756be2b8e252d79fe2cfbf77"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00069.png",
+      "sha256": "af81ebaee5c860c896f0b4fb79ed87197966f70548f19c32beff3fd7804a318b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00070.png",
+      "sha256": "1a56075c5932a17cd9176ce3d583930f5bce0107847485286c93c550500f5c05"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00071.png",
+      "sha256": "340e28266b7a48c16bb38b94f9ea1767bf772eb2e6df8383a98fc733c010c916"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00072.png",
+      "sha256": "4ff7c6f1577ea4318fed6ccac17812bed9388eefb4f821269589202c5788a0e7"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00073.png",
+      "sha256": "5e696e4fdc4ceae6139eaf32de01d258ef8c4cf90c359bee4c5571197c68b663"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00074.png",
+      "sha256": "46a8de62cce71cbba34b1eb2a8d1c8e41834b938519516e3b7f926a590e6fc4d"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00075.png",
+      "sha256": "1f404393fe36127615f7af7ac5e18308db42326a013ae18b97aaffc7045db571"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00076.png",
+      "sha256": "4ea767d2f829fcce9812f89e6b4a67be96834751e51b1036d95b264827a26ee5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00077.png",
+      "sha256": "fd7f8f597391df08cb1b993681121ac5862794698c58101340032c0b5fe66037"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00078.png",
+      "sha256": "94191263ebc83ff99eb12e158b4ca009d259c2abd7552e270c8d08214c2dbead"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00079.png",
+      "sha256": "bf4c39e2ca2173b13d2ccee869ce53d5d5472f73eb7e3dc767273f36ad99cf91"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00080.png",
+      "sha256": "0cbd66f7b9ab46514dd462d485a61d0f2b7431ec70a1adf73f7e158bb133ed39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00081.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00082.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00083.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00084.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00085.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00086.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00087.png",
+      "sha256": "ea4dfdf0f0477f27abef96eb237f23830868cd8b110eea26c9c6514b07bc713c"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00088.png",
+      "sha256": "8b1f00b7d3252e03dd0a9b0da9931bf43b306abf8617b8f90d5f44dab7b26c1b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00089.png",
+      "sha256": "4629327544e7e591f67d8d77fb64b158ce8e1af8d3d9e47a5a88682b59f6eb6c"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00090.png",
+      "sha256": "656a60accde9e4d84acec25d28dacd00f0d5de415c91b135838dbe6400eafa28"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00091.png",
+      "sha256": "5bdc35cc669d6795d8f8f658cb7dc373ac858b1cc0d35745b9537d965cf668cc"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00092.png",
+      "sha256": "4c8f0b6bf4d4b6b640ac2c361e87512858d9c85d8a35432118b0aa48bc79d936"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00093.png",
+      "sha256": "403a12ef58f66c3f3009ff509e70cef7c761785da20bddc0bbbccd82f42e0f19"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00094.png",
+      "sha256": "7980ef9227bcfc04e327e7fb022d9a93c63dc54ba4ee7d1a8488076332401250"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00095.png",
+      "sha256": "1c4c506c387b8303c1223fe07d97569992ef61478c592e853d07abb59734c4b1"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00096.png",
+      "sha256": "02ad7e797c92588926f7580c01f663dca2b167888bd898eec26ee1ab4da23468"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00097.png",
+      "sha256": "02ad7e797c92588926f7580c01f663dca2b167888bd898eec26ee1ab4da23468"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00098.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00099.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00100.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00101.png",
+      "sha256": "b801e9cc908df8e6f141b6646405028bb4843dffe76a60503b2c99ca06b73f4b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00102.png",
+      "sha256": "98397a5752ba61cb00818b115f3e066dbd70f1b7700c5795d5eea91739d39b70"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00103.png",
+      "sha256": "ab615f80404bff6b2cc8ea2b322d79ea7add83632ecb8b34123767d27169c144"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00104.png",
+      "sha256": "cdd8730cb86565b033c28006473001dc48a9f0db42ec293db92da5cd9b66a9b2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00105.png",
+      "sha256": "566c41ff8be760246e1adf42dfb8eb5a67eac1b5eee77654c74e2443fd8cd38b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00106.png",
+      "sha256": "b5f75c67f0eec51dbd055ec97d64a4460dcab71b4d06ecc5eb1916b1f546e64f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00107.png",
+      "sha256": "4a0f65cad47a99012944ab555de0b510f2c6cc4aff4177e80b8da8f2fa458ab1"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00108.png",
+      "sha256": "9b811db3e71d3af4156b0e30db2db3fcf2abb9502c5eb2cd95aeb4d7270a6c2f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00109.png",
+      "sha256": "1dce610e8c9221db5607aafe2a8bf7f68ebfd92bf472b72cdde9430a1f46f787"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00110.png",
+      "sha256": "1dce610e8c9221db5607aafe2a8bf7f68ebfd92bf472b72cdde9430a1f46f787"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00111.png",
+      "sha256": "88f06f57c6745931d48d5a621018a87c802cf521c4f4567c038631cf16e69dd3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00112.png",
+      "sha256": "88f06f57c6745931d48d5a621018a87c802cf521c4f4567c038631cf16e69dd3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00113.png",
+      "sha256": "88f06f57c6745931d48d5a621018a87c802cf521c4f4567c038631cf16e69dd3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00114.png",
+      "sha256": "23657527548cb7b9a88099ecd6fe38a1b85b08ac06abbd76bccbf5624bfcb5b5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00115.png",
+      "sha256": "5f4ee10945bc591ddc8feaa386d25d2fac386d77891fede13e20a8108ae3ac74"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00116.png",
+      "sha256": "5af662ba93cadea416f68d7f943c44fbcac8402a81a8c75a288b015b9a5147a2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00117.png",
+      "sha256": "d81ec69d11b4764ae830a4a33a1db76512a3494d75014038169a370a12849d40"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00118.png",
+      "sha256": "2110ce72f3ac779652c8afdbf177bc705d6944c9ccd806de509a05d0808f435e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00119.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00120.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00121.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00122.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00123.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00124.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00125.png",
+      "sha256": "0debcd6a7a323fba69b83a2f428cb5838cdbe76165a1910f4829c5f56050a72b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00126.png",
+      "sha256": "3ff15ae026a3f85bb60417d7d9ad6c35e93e8e03ea2c652096f1cb1d2fa491af"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00127.png",
+      "sha256": "8ef9cedcbed49fdd7e6bd5d39de102f09100084842dfe99fb86f81f2c635b2bb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00128.png",
+      "sha256": "9e4826a1b63f0b52c268ced29fcce92f8346f0da2424c8ce96cdd396ff400a39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00129.png",
+      "sha256": "21d33175c50cc1a27ea072a244f87c36003956104a05e5f88292ab5a02b645f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00130.png",
+      "sha256": "40ea83ce04965366bcb0dfef6514c7b1e34bbd1eb8d5aec65e6cd46c4c921b04"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00131.png",
+      "sha256": "c5bcef7e81291ca4ab0b35f79bbd8e52af018e7bdd4f0b6571c3ae33b7bd0f8f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00132.png",
+      "sha256": "d1c472e7e6125907a07c9d056bca29c589c93c4dbec75af83e6357942b145a89"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00133.png",
+      "sha256": "d25b7e251a447d24d13ca526b1dbe12c9986d29715189749fcb48efe27ee3cce"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00134.png",
+      "sha256": "c723bbfc97346eb1653aca8b88afb3ad9236fcf70f4aea3cddb89639a42eaf62"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00135.png",
+      "sha256": "c723bbfc97346eb1653aca8b88afb3ad9236fcf70f4aea3cddb89639a42eaf62"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00136.png",
+      "sha256": "9c06e155c5f6cf4c7c7c948b50beaa73c09180ab086a06d48296ab624451c08d"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00137.png",
+      "sha256": "5ab8bc366c76244c01d3293fcb9b259a531932db6e21a897bbf682438c7e0505"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00138.png",
+      "sha256": "a4f007e9669b405ee3e7a2455bbb2cb8d07d7296e5a4f932731dcdbfcf5f5ed8"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00139.png",
+      "sha256": "b8b5dac596493703c482e5840ec10c551a210ab41cfaa086df06d74fbdd175fb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00140.png",
+      "sha256": "5f370042b49427b97ba44c25af2bdf7d2658c05ee050f4c93d5704daf7b6e147"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00141.png",
+      "sha256": "230d30277af6b3a8b9daf7dea032e946f7d3ff098a6b592982a16d7d7b2111e0"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00142.png",
+      "sha256": "efafd5843f6ab87bce8ce5545dffeacb7282c062bc676911261a2cfb87fae050"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00143.png",
+      "sha256": "ed1bfeffd9102e0c4ed9bba703f2d161ef3ec94bae9bbf045ddb3221eb68675b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00144.png",
+      "sha256": "d862be08620e8293ced6ef76aafbbd53d615b69c7bdab24e93032ce0f95ea152"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00145.png",
+      "sha256": "b6ab935de075aefdaf0ad8c361e7cfbb63f97c7db7ce08b415c00b792af3d1a8"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00146.png",
+      "sha256": "9e630032f76fcc3086bb16890190b878ad79a6ed45a86f494a9f38fb98498706"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00147.png",
+      "sha256": "f6b91b62cffe0dfe85c1cf01835b99059fc4e6fcec9a31b9a74824c6b80565de"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00148.png",
+      "sha256": "4105a1fb8f8e41d71df452a49280ca97166e48017aa669235c063ef85ac14482"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00149.png",
+      "sha256": "c785ff21df9abf41ced289c2210ac2b75c3860834b58720740f3dcdac77162e3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00150.png",
+      "sha256": "2ab8bb37ebb57284063987b38e359907fabf455274b46228c655aed3b3b81a37"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00151.png",
+      "sha256": "03e9e635783c0ebf49ef97992eaee204245c5aebbf73dbeacbe6a026776df58b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00152.png",
+      "sha256": "bdf3dbdd42425b58f780fe966e7d7d94266707fc037540a1410ec1cbbcee30f6"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00153.png",
+      "sha256": "d50e48ffb83a50cefe29b058fc32ba9aa7b543d277be0b9b47afe3b59fc4eb0c"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00154.png",
+      "sha256": "1b3dd532756f33a8a24088a615d62403708e7005aa3c92b4e15828754380fe83"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00155.png",
+      "sha256": "8af40280c259b266174393ec49c7a5018d30abc891cdd0727ed4d80078271cb1"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00156.png",
+      "sha256": "d49b1240ffe407b32544718ae5f68b54fda12a8f4bc25b9fda51fe2eba88e015"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00157.png",
+      "sha256": "d2e14704c422d4155745f648855017732851b2dd4b318ff2e10debbcf3399532"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00158.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00159.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00160.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00161.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00162.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00163.png",
+      "sha256": "e8119d241b02446840d4c4c43aacfbe1a38ac69e7b79f43ae0adb5d728c0a12e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00164.png",
+      "sha256": "adeb493f622500cffb0a50919596c5e1e0ead735d49ec469e38117fe8919f408"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00165.png",
+      "sha256": "684d7962ea5ba1c9b9e6bc2eb9e870fa41e4333b8265c2c3c9f5f38796851746"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00166.png",
+      "sha256": "5b47894fce66c948c04890b6587c39ba295f7803da4a0ca00b489a7712dc7ab3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00167.png",
+      "sha256": "c0dfd857a5cb2a8b6e0aebd6cc92289d560c3f725b97b0371ff71f7b3a96b4b7"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00168.png",
+      "sha256": "97c1552f139b5556eda4570f0263567f0a99a2e27a00a687766b6bab2b192436"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00169.png",
+      "sha256": "2216fbb014ab96d6ec52fe267d1afa7e69e5eae11483576d507756f52fe5da14"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00170.png",
+      "sha256": "7f58b361b7fe0d778b1a58560d24dee75e124f3fd06b3d4175aab4ec2c1ffadf"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00171.png",
+      "sha256": "ea523916474cffea81d7d0b0ead58e834244b13fea9ac67b29908a0e16c7fa0b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00172.png",
+      "sha256": "694b596b9bca6e97785b56f57446e0aa6ee3030661bc3fef4dabb7484c196901"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00173.png",
+      "sha256": "694b596b9bca6e97785b56f57446e0aa6ee3030661bc3fef4dabb7484c196901"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00174.png",
+      "sha256": "8707b14216b82129af15834aebfc7577fc7e83381ac7558d811940aa9b58e0ed"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00175.png",
+      "sha256": "8707b14216b82129af15834aebfc7577fc7e83381ac7558d811940aa9b58e0ed"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00176.png",
+      "sha256": "8707b14216b82129af15834aebfc7577fc7e83381ac7558d811940aa9b58e0ed"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00177.png",
+      "sha256": "736c4a5e8dbfb0fadf2614f2a67cdbf17687bfd16ea5aab5ade94d3a8c5e80c4"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00178.png",
+      "sha256": "48c38d3309859b9468622d9287e1a344fcc093e4e5600accb959706dbc1eb8a5"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00179.png",
+      "sha256": "d92334134ccbac807eebbf502c284791fec7b55fd47e518338ca736a34c61fe6"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00180.png",
+      "sha256": "c294f3da7a807d058cca94503b339a120ab66c22bd50c3fc886c49efbc617fcf"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00181.png",
+      "sha256": "d9eaed3bc0211c2ec34764613e503ba758c526f59368fd6ed34bd761e1a15241"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00182.png",
+      "sha256": "76f307da6dd65517c73da887f945df8d21e5fda3c3af54e70a7c22eee8665cfb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00183.png",
+      "sha256": "b20106416085cb54e12cbbf59cf1f0fd1e39195d3be911182cd16cd1429403fb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00184.png",
+      "sha256": "b41adc2dac0ffa0944d12fa0a03ddca10d85aaae29b59c8f0f62a4694e0700b0"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00185.png",
+      "sha256": "b41adc2dac0ffa0944d12fa0a03ddca10d85aaae29b59c8f0f62a4694e0700b0"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00186.png",
+      "sha256": "24299f013839fb8383704cd22043266999ce08edef440ae6885ef0945f348c08"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00187.png",
+      "sha256": "24299f013839fb8383704cd22043266999ce08edef440ae6885ef0945f348c08"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00188.png",
+      "sha256": "1cba65953ec8143722b09734713d6405ce1439fe5a7efa9923e643a6d74ce624"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00189.png",
+      "sha256": "1cba65953ec8143722b09734713d6405ce1439fe5a7efa9923e643a6d74ce624"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00190.png",
+      "sha256": "d1272c6dd955d0457467b47c82ceda3ce91b761ced0dce2c126e83e301a81872"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00191.png",
+      "sha256": "f830abc70b2cb22b4c10e765032516ec059aaa7bb79ce3a85aae77da263f2f2d"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00192.png",
+      "sha256": "f830abc70b2cb22b4c10e765032516ec059aaa7bb79ce3a85aae77da263f2f2d"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00193.png",
+      "sha256": "313beb0d0f56f4dd815c230922d3e12858ebe72eb7d592fe1fbac29ab44a82c8"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00194.png",
+      "sha256": "1d590f630a6b023909d57df9a7855df499bdc66d0db74b42e92a66ccb2790485"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00195.png",
+      "sha256": "373b4733995ca9a6545cbd4afae18572833bb9e7ff44e88057f60dc9a39b98f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00196.png",
+      "sha256": "373b4733995ca9a6545cbd4afae18572833bb9e7ff44e88057f60dc9a39b98f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00197.png",
+      "sha256": "373b4733995ca9a6545cbd4afae18572833bb9e7ff44e88057f60dc9a39b98f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00198.png",
+      "sha256": "373b4733995ca9a6545cbd4afae18572833bb9e7ff44e88057f60dc9a39b98f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00199.png",
+      "sha256": "373b4733995ca9a6545cbd4afae18572833bb9e7ff44e88057f60dc9a39b98f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00200.png",
+      "sha256": "373b4733995ca9a6545cbd4afae18572833bb9e7ff44e88057f60dc9a39b98f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00201.png",
+      "sha256": "a4993b21ca014cd136d06f3a1af26182af1d28a4cc5ef34eff62d1716f95cf92"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00202.png",
+      "sha256": "4ae7335826182ff5495ef952e37ff89f0e3b42f3fce7f9ec23f13e3eaae94382"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00203.png",
+      "sha256": "6516dae50c6c6520ffa081f2eb6ab870bde65f9910c44f3936cd288ddf8fdf21"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00204.png",
+      "sha256": "55be28e679024ecfdce39b9f264d32930274cc63b08b6dc9ef4e1f96bc474193"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00205.png",
+      "sha256": "93b1e996e948496ac7914eee4e60bec4d7562380fd8aeb0279f3fd0c9425ca3c"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00206.png",
+      "sha256": "2eabe0c69b372baa8dd6db4dafea5d59840fe680e967560bdb48bcbc8892048a"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00207.png",
+      "sha256": "759d6302fbdbfd7d2c1c4e50e17c425c28bb204e602299c799bb082802b6280f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00208.png",
+      "sha256": "8db96f88237d1d71bd76a86adeffc8ab8db2cd5148ef0498fd551c361388ecb0"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00209.png",
+      "sha256": "8db96f88237d1d71bd76a86adeffc8ab8db2cd5148ef0498fd551c361388ecb0"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00210.png",
+      "sha256": "d4ad12a271955f7e5e9ffee3c71d964a3804d245a290d0c35b342025e52e57f0"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00211.png",
+      "sha256": "eee0d5fdc3fa9d840455007f7496c9b7309fa648efaf553ddebefca89548ab95"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00212.png",
+      "sha256": "951de22761f7ee8f01fa22cfe02d0a5866981305fa0a328f3f6450a9711fb566"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00213.png",
+      "sha256": "5e4b1ad3d24365d46518468e1eaddd7f7a9f28b7c4c5af69b43bc394a15700bb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00214.png",
+      "sha256": "f1dd1de7208376d919dd5cdabbd9080ed2565828353443b4c0274cc56aca0a0f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00215.png",
+      "sha256": "1a88c0d933c2323fe475391fed3d1c512b8810857312d22cd4791caa1bad22e2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00216.png",
+      "sha256": "ec9a2d4d2a208d4817ea8dc4a06ad15b1ab389a58ee42ac30d61b81a71021af1"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00217.png",
+      "sha256": "e6ab477f6f738746ae7592af3e721ef44de613551ba27f40434bee59ba8fd346"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00218.png",
+      "sha256": "28386a7bae486f3d8cc739f1710737f373f866fa6ddc4e4f44276e29a6b4b926"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00219.png",
+      "sha256": "5bdc27d674300cf16205bb8bed5079a84e938f3431aa44099f14db6f7a0b7c7b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00220.png",
+      "sha256": "3d713a302093863adcad88ffcd2c97ffd40aef64ddb9a37006f43a92d30a0b7f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00221.png",
+      "sha256": "844e5f797df0bef2081708747a90ad2aa5b96c751ea33ae01acf3714e38654c2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00222.png",
+      "sha256": "22f389f53947a30a81d263593fb2accc692403b297f9d8770d9c7f24a74b8169"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00223.png",
+      "sha256": "0c79b7192ad97dd0819301cddd7d4908b7e379b84d9f177becc7d57848fe1625"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00224.png",
+      "sha256": "55f26d8f0310c6c22bccbbd5beb6e3b30df3d38de16b680a95e0ddcb1b6cb048"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00225.png",
+      "sha256": "d5b173a56004b47c4749aef9b4d469daf660f1556602c187f940507428513d02"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00226.png",
+      "sha256": "e0b6b881e7ef7370a42f17b2b12515633795afad19f2f3c09aba0e1ec954c65b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00227.png",
+      "sha256": "b2586c0c0935f031de19c24cf4b9fda536c097a265cfd73e12a1f3187f892ccb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00228.png",
+      "sha256": "ce5ceb136610635eae03c682189e3739dfc1b7f9a7285b9fbeb320552ac850e2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00229.png",
+      "sha256": "7cc70023950ecda0285f7a2ab5763299e2866d66f5060755e3653da76939db1f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/frames/00230.png",
+      "sha256": "7e0605ffabb80b54e4231b7099a498908dbc0b08a70b7b92fa6810a3936082fa"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_finite_outgoing.png",
+      "sha256": "d9114727d6684a1b48bf73174e4980e9b5bbe27e9d273485932687f1072234e4"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_finite_entry.png",
+      "sha256": "656a60accde9e4d84acec25d28dacd00f0d5de415c91b135838dbe6400eafa28"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_finite_idle.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_pause_outgoing.png",
+      "sha256": "ca1ce40f8277a666f6b265022039f9b6d404fc1901e2794393e35c855adc6307"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_pause_entry.png",
+      "sha256": "e59e480277ed3675b174cbcc533996bb1340b9e913f2850d0fbdfc3b348f2eb3"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_movement_outgoing.png",
+      "sha256": "9e4826a1b63f0b52c268ced29fcce92f8346f0da2424c8ce96cdd396ff400a39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_movement_entry.png",
+      "sha256": "25dafb50129d63a6d3e70134686798a6b2b077156c4cf71ce325717eecd811a7"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_movement_movement_interrupt.png",
+      "sha256": "fbea278cddefa74c19a0180e0f89e4ea32b54c6373c1139fdce8c1565316ab89"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_dash_outgoing.png",
+      "sha256": "ea9cbe843eaa82a6310588b4078a707f725e8f1f0614d76e9b4d57f909173c76"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_dash_entry.png",
+      "sha256": "7c7b06d1080c312ed641d6e9e23590d21d676b9536fd9cc173237d721800006e"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_dash_dash_interrupt.png",
+      "sha256": "e42929864a2e1a54811c78ee584ce64cf6dcd570fa5f699846af9a1cdb7bd5a1"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_map_outgoing.png",
+      "sha256": "bf4c39e2ca2173b13d2ccee869ce53d5d5472f73eb7e3dc767273f36ad99cf91"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_map_entry.png",
+      "sha256": "0cbd66f7b9ab46514dd462d485a61d0f2b7431ec70a1adf73f7e158bb133ed39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/30_map_map_interrupt.png",
+      "sha256": "87d7106e2887628cf258ab496636a82041307785955dae35cf2cb87bb7b4df9b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_finite_outgoing.png",
+      "sha256": "4629327544e7e591f67d8d77fb64b158ce8e1af8d3d9e47a5a88682b59f6eb6c"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_finite_entry.png",
+      "sha256": "b2009d40ab69655806c654b85454a647411c7faa11533b4209b320df96f62652"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_finite_idle.png",
+      "sha256": "608beb6f324c160857decd8a22b18f71147c8c69fed33820d979b68f6c8d7c43"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_pause_outgoing.png",
+      "sha256": "ca1ce40f8277a666f6b265022039f9b6d404fc1901e2794393e35c855adc6307"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_pause_entry.png",
+      "sha256": "cdd8730cb86565b033c28006473001dc48a9f0db42ec293db92da5cd9b66a9b2"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_movement_outgoing.png",
+      "sha256": "9e4826a1b63f0b52c268ced29fcce92f8346f0da2424c8ce96cdd396ff400a39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_movement_entry.png",
+      "sha256": "3c8e6e3ef1d90a943d71d1d5e4b61ff120e439c02765746674a11e4e478c69f6"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_movement_movement_interrupt.png",
+      "sha256": "21d33175c50cc1a27ea072a244f87c36003956104a05e5f88292ab5a02b645f9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_dash_outgoing.png",
+      "sha256": "a4f007e9669b405ee3e7a2455bbb2cb8d07d7296e5a4f932731dcdbfcf5f5ed8"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_dash_entry.png",
+      "sha256": "ce036d489a5c18a581836705278480a7f230da1cc9466c1b1f0ea3e6d30397a9"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_dash_dash_interrupt.png",
+      "sha256": "b8b5dac596493703c482e5840ec10c551a210ab41cfaa086df06d74fbdd175fb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_map_outgoing.png",
+      "sha256": "d2e14704c422d4155745f648855017732851b2dd4b318ff2e10debbcf3399532"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_map_entry.png",
+      "sha256": "45abbf12836224cf9fc41dd2183d8dfd5dd8e9c51e99911b7dff12bc9d95ae36"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/60_map_map_interrupt.png",
+      "sha256": "87d7106e2887628cf258ab496636a82041307785955dae35cf2cb87bb7b4df9b"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_finite_outgoing.png",
+      "sha256": "fc219077b7c7c8d4d7a5a00f63e8f5eb9d94d270adbfd10c599d8dbf8e211130"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_finite_entry.png",
+      "sha256": "fc219077b7c7c8d4d7a5a00f63e8f5eb9d94d270adbfd10c599d8dbf8e211130"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_finite_idle.png",
+      "sha256": "8707b14216b82129af15834aebfc7577fc7e83381ac7558d811940aa9b58e0ed"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_pause_outgoing.png",
+      "sha256": "f8ceee693817583d74a3deb5d356eb124cbf5258d7ba92118aa307f017658084"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_pause_entry.png",
+      "sha256": "877ae595ef39c8ccbe95942ef34a4dec78925d33b04cece43d34ecfcdf90ee39"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_movement_outgoing.png",
+      "sha256": "150156ca87396f73c7dd7cbef2b87ac131d85d219fdba825d0010b79d8527d9f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_movement_entry.png",
+      "sha256": "150156ca87396f73c7dd7cbef2b87ac131d85d219fdba825d0010b79d8527d9f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_movement_movement_interrupt.png",
+      "sha256": "77dd7e157d1596e9af44c4105025c3e95a616f38cb3754799f438e7df8ed3f8d"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_dash_outgoing.png",
+      "sha256": "5fd51048bc119e8e4e2957426cd62ae437a8a34e6b87c9b077bb2b32706c3a18"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_dash_entry.png",
+      "sha256": "93fbcb0d2b1182f3d5d64ba4584b54b665276d163c8b5382489da8dfed7e2e5f"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_dash_dash_interrupt.png",
+      "sha256": "5e4b1ad3d24365d46518468e1eaddd7f7a9f28b7c4c5af69b43bc394a15700bb"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_map_outgoing.png",
+      "sha256": "cd7a82bed4cd162969eb2db11d4b3bfa3bdd1439206dc611377fed306ed844ee"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_map_entry.png",
+      "sha256": "8d7c7bd5cca62e7bfb3fd92d2e94c09f84e55cad7d14b14a645298598e3977aa"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/seams/144_map_map_interrupt.png",
+      "sha256": "0efa586e998b61763edf9d1c71c98586c535f9dcb53187c30461a14c17ecbe5a"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_GPU/result.json",
+      "sha256": "ae0598f25ae068d699890c1577f63401e344a87e2432a5ae12a6b28f6d167ddc"
+    },
+    {
+      "path": "test-results/west_Run2_AI_controller01_headless/headless_result.json",
+      "sha256": "e9e42abfd1af817977c975153d343a85fd8bd49a627784494c8aa84d9b3cfc9d"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_west/Run2_W0_interpolation_proposal01/candidate.json",
+      "sha256": "d5ba9efad695c0a4c977c80d4044ce4a10a7af379d10b82792bfbb929e72b8ea"
+    },
+    {
+      "path": "tests/review_west_interpolation_run2.gd",
+      "sha256": "5efc291f8bb28710eb0f8faa64a18896e12f93f1a0db5cd7aa9a5fc6847c44cf"
+    }
+  ]
+}

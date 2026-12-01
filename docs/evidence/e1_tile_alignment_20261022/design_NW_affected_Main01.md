@@ -1,0 +1,11 @@
+# NW — leitura autoral dos pequenos no Main01
+
+22/10/2026. **Parecer visual favorável, limitado aos32casos NW/60Hz capturados.** Li integralmente as32pranchas `nw01_{registered,normal}_{stone,copper,iron,crystal}_fulltarget60`, cobrindo os quatro tiers em cada uma das oito combinações de apresentação/material. São480recortes únicos; os manifestos `_ore_review60`/`_fulltarget60` vinculam esses estados aos2.816quadros,88porcaso,doisciclos e384pares adjacentes. Esta é leitura da sequência completa deduplicada, não reprodução de vídeo nem certificação de sensação em tempo real.
+
+Nas novas fontes centralizadas, o primeiro K2 amostrado já mostra metal contra o volume mineral, sem o vão aparente que motivou a reabertura NW. Isso se mantém em stone/copper/iron/crystal e nos quatro metais da ferramenta. K2 começa nosquadros21/56,a150msnominais;K3nos23/58,a183,333ms. Esses instantes amostrados não mudam o evento140ms. A passagem paraK3 lê um assentamento curto; não observei novo desligamento de palma/cuff, corte de ombro/cintura, gancho na bolsa, passo global das botas, cauda solta longa ou lâmina sobre rosto. K4 e o retorno a idle aparecem na sequência; as repetições de estados do segundo ciclo estão explícitas nos mapas dos manifestos.
+
+Nos quatro pequenos antigos do catálogo normal, o gesto também continua encontrando o volume visível. Essas fontes têm coroas mais altas, desenho e pivôs antigos diferentes das novas fontes centralizadas. **Não aprovo por isso seu alinhamento/pivô, arte ou publicação e não fecho BL-012.03.** O efeito é visível na região do minério; esta leitura1× não certifica coincidência exata faísca/aresta nem partes da ferramenta e mão distante ocultas.
+
+Perfil observado: `6f953cdabc391405d3570c3866f8e145038761a5b7bff860a54aadb6a2bb47a6`. O JSON irmão registra os32arquivos e16manifestos com hashes. A auditoria independente de todos os originais, precisão e medidas de contato pertence aoQA; não a inferi das contagens nem alego tê-la repetido. Esta revisão não cobre30/144Hz, outras sete vistas, grandes2×1/1×2/2×2, vazio, split ou contraplanos.
+
+Nenhum novo defeito aparente encontrado neste escopo. O parecer não publica a família ou minérios. ZeroWorkbench/arte/perfil/motor; somente estes documentos novos. A falha técnica original do serviço continua preservada com causa desconhecida e não foi reclassificada.

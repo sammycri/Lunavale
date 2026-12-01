@@ -1,0 +1,2309 @@
+{
+  "scope": "Native private NE windup02. Shared copper 1x1/2x2, actual 60 Hz input; K0/K1 free pose only.",
+  "normal_publication": false,
+  "controls": {
+    "native_ne_free04.zip": "3b4ba651bcf63a00e19d70959928c95b674ca6ca3e3538fffadb3a3d598a57ac",
+    "native_ne_tiers_clock01.zip": "f34b8280be0800cd05d6c9c853de6181f198c80779fef0553df19c9e2d7ef754",
+    "native_ne_tiers01.zip": "1f3d18771363244241216af1c18be8b1cba0c524c7f3abccbaa3125c61c28346"
+  },
+  "checks": 13230,
+  "actions": 36,
+  "hits": 24,
+  "free": 12,
+  "active_preparation_samples": 96,
+  "passive_preparation_samples": 1208,
+  "runs": {
+    "starter_1x1_standard_route0_entry": {
+      "sha256": "5b2aa3aab65044beae0ab6b971a6157431dc3d86c1879ea92316d75496b8a628",
+      "checks": 1116,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(980.6024, 205.5968)",
+          "cell": "(31, 6)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 1,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 1,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "starter_1x1_standard_route0_exit": {
+      "sha256": "c631d0f296160ee0b3e983e52e8978a9fdbb663a4e9e831552993aeaad65303b",
+      "checks": 1063,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(1001.722, 197.0019)",
+          "cell": "(32, 5)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 20,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 1,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 1,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "starter_2x2_south_route0_entry": {
+      "sha256": "d9120f10d00a53898575252492e56fd06dba297e4a234c782d11b24de19a0893",
+      "checks": 1115,
+      "cases": [
+        {
+          "case": "up_right_2x2_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "two_cells_away",
+          "feet": "(949.2681, 428.6827)",
+          "cell": "(30, 13)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 2.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_northeast_projection01/tool01/source01.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_2x2_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_R2_eligible",
+          "feet": "(950.588, 427.3628)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 1,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(974.5, 400.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_2x2_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_collision",
+          "feet": "(956.8434, 421.0002)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 1,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(980.5, 394.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 9,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "copper_1x1_standard_route0_entry": {
+      "sha256": "92545c5e2b1ed7a5dfa4443703bad0e8da8c574f24f0c4d32bddf7b03c67370b",
+      "checks": 1119,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(980.6024, 205.5968)",
+          "cell": "(31, 6)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "copper_1x1_standard_route0_exit": {
+      "sha256": "0baa44b88b6f5f935b77c5f34499781da426ddeabc5219bd1539d3fafc293a17",
+      "checks": 1066,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(1001.722, 197.0019)",
+          "cell": "(32, 5)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 20,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "copper_2x2_south_route0_entry": {
+      "sha256": "384fe8d5cd49dc32f49d8f1c8c787eda530d478c6a7d695f130047ed12d0033f",
+      "checks": 1118,
+      "cases": [
+        {
+          "case": "up_right_2x2_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "two_cells_away",
+          "feet": "(949.2681, 428.6827)",
+          "cell": "(30, 13)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 2.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-copper03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_2x2_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_R2_eligible",
+          "feet": "(950.588, 427.3628)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(974.5, 400.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_2x2_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_collision",
+          "feet": "(956.8434, 421.0002)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(980.5, 394.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 9,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "iron_1x1_standard_route0_entry": {
+      "sha256": "6ede0b7c6573de429741dc04e0f0bf72c28fead4e5f9d69f28905fedb5a110f0",
+      "checks": 1122,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(980.6024, 205.5968)",
+          "cell": "(31, 6)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "iron_1x1_standard_route0_exit": {
+      "sha256": "f4c5bcdc13eeb7d6382a8570cdccedb1367ab1a0ad465d8217b774a4eb79252d",
+      "checks": 1069,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(1001.722, 197.0019)",
+          "cell": "(32, 5)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 20,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "iron_2x2_south_route0_entry": {
+      "sha256": "8d177e4c72b623c0ae536841e00c068cced3f4f800acfbb0e73a6986e813d836",
+      "checks": 1121,
+      "cases": [
+        {
+          "case": "up_right_2x2_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "two_cells_away",
+          "feet": "(949.2681, 428.6827)",
+          "cell": "(30, 13)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 2.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-iron03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_2x2_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_R2_eligible",
+          "feet": "(950.588, 427.3628)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(974.5, 400.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_2x2_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_collision",
+          "feet": "(956.8434, 421.0002)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(980.5, 394.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 9,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "lunar_1x1_standard_route0_entry": {
+      "sha256": "45247988ac326a1556ff7589cec81809415415954a6a2bd2038ab4f579729b2f",
+      "checks": 1125,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(980.6024, 205.5968)",
+          "cell": "(31, 6)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.8189387321472168,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.7929816246032715,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "lunar_1x1_standard_route0_exit": {
+      "sha256": "be6b50b386eac07c4d8dac000514255c01595300615559c8d99aea6119765e77",
+      "checks": 1072,
+      "cases": [
+        {
+          "case": "up_right_1x1_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "two_cells_away",
+          "feet": "(1001.722, 197.0019)",
+          "cell": "(32, 5)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 1.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 20,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.7604096531867981,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 2.864790916442871,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.535146951675415,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.5648142099380493,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_1x1_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_R2_eligible",
+          "feet": "(981.9224, 204.2769)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1001.5, 180.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_1x1_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:3",
+          "condition": "first_collision",
+          "feet": "(988.5221, 197.0019)",
+          "cell": "(31, 5)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(1008.5, 173.5)"
+            }
+          ],
+          "presentation": {
+            "planted_feet": true,
+            "rigid_tool": true,
+            "shift": "(0.0, 0.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)"
+          ],
+          "approach_count": 10,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    },
+    "lunar_2x2_south_route0_entry": {
+      "sha256": "447d695f5bb64b3e8da0ad53e866948bfb540783b42432f4f136e49b75e7633b",
+      "checks": 1124,
+      "cases": [
+        {
+          "case": "up_right_2x2_60_two_cells_away",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "two_cells_away",
+          "feet": "(949.2681, 428.6827)",
+          "cell": "(30, 13)",
+          "admitted": false,
+          "energy": 0.0,
+          "hp": 2,
+          "gap": 2.0,
+          "visual": [],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.3657718598842621,
+            "rigid_tool": true,
+            "secondary_error": 0.3880665898323059,
+            "shift": "(0.0, 2.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(0.0, 2.0)",
+            "(0.0, 1.0)"
+          ],
+          "approach_count": 27,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": [
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 0,
+              "primary_error": 0.671049177646637,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 3.7888095378875732,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 38
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            },
+            {
+              "closed": false,
+              "key": 1,
+              "primary_error": 0.6413981914520264,
+              "reason": "PresentationRefused:no_closed_pixel_contact",
+              "secondary_error": 0.6245556473731995,
+              "source": "res://assets/art/action_v6/mining_lunavale_tiers03_expansion01/NE/native_sources01/ne-lunar03/full.png",
+              "valid": true,
+              "visible_head": 39
+            }
+          ]
+        },
+        {
+          "case": "up_right_2x2_60_first_R2_eligible",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_R2_eligible",
+          "feet": "(950.588, 427.3628)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(974.5, 400.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 28,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        },
+        {
+          "case": "up_right_2x2_60_first_collision",
+          "rate": 60,
+          "ore": "ore:1:1:false:1",
+          "condition": "first_collision",
+          "feet": "(956.8434, 421.0002)",
+          "cell": "(30, 12)",
+          "admitted": true,
+          "energy": 4.0,
+          "hp": 0,
+          "gap": 0.0,
+          "visual": [
+            {
+              "status": "closed_contact",
+              "gap": 0.0,
+              "marks": 1,
+              "contact": "(980.5, 394.5)"
+            }
+          ],
+          "presentation": {
+            "head_only_overlay": false,
+            "planted_feet": true,
+            "primary_error": 0.6680486798286438,
+            "rigid_tool": true,
+            "secondary_error": 0.6605310440063477,
+            "shift": "(4.0, -3.0)",
+            "valid": true
+          },
+          "frames": 28,
+          "phase_shifts": [
+            "(0.0, 0.0)",
+            "(2.0, -1.0)",
+            "(4.0, -3.0)",
+            "(3.0, -2.0)"
+          ],
+          "approach_count": 9,
+          "slide_count": 0,
+          "approach_mismatches": [],
+          "active_preparation": []
+        }
+      ]
+    }
+  }
+}

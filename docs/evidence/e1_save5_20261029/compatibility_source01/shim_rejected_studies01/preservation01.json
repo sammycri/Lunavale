@@ -1,0 +1,46 @@
+{
+  "schema": "shim_rejected_protocol_preservation_1",
+  "files": [
+    {
+      "path": "qa_shim_protocol01__caller.ps1.txt",
+      "sha256": "f9917654c506b042a87d573c1aa6e1e8cf38b8b980a6f12c95f8e0142584a502"
+    },
+    {
+      "path": "qa_shim_protocol01__leaf.ps1.txt",
+      "sha256": "b740b1c37cc171f8b99020416fad437826372782ec6f2abd1d87959aab7bb817"
+    },
+    {
+      "path": "qa_shim_protocol01__results01.json",
+      "sha256": "2be1031b997328ad2fcb80e422f71e9f7cdbf23e991ac65080adaf4d36d1ed15"
+    },
+    {
+      "path": "qa_shim_protocol02__caller_before.ps1.txt",
+      "sha256": "798a23090662ab8fad790240fe72073af81a302b703f18de89e68f6fb35f62fe"
+    },
+    {
+      "path": "qa_shim_protocol02__caller_fixed.ps1.txt",
+      "sha256": "9bc71005167c087e5c8c4b1860c3fa993415910638f6656c170b88097f49373f"
+    },
+    {
+      "path": "qa_shim_protocol02__caller_fixed_global.ps1.txt",
+      "sha256": "3fe233eda57fffd4269b6d52242436ddeaaca258f899220207a1fbf79dcd65f6"
+    },
+    {
+      "path": "qa_shim_protocol02__entry.ps1.txt",
+      "sha256": "73182c85d6517d5b0d7793fe22c68c3b359ead8fe04e741a6ceddce8b7c48672"
+    },
+    {
+      "path": "qa_shim_protocol02__nested_results03.json",
+      "sha256": "8784d56ebaa0c9aeeb6f2872de3094f9c42ffd6fd8f309bb2167863188e0f919"
+    },
+    {
+      "path": "qa_shim_protocol02__results02.json",
+      "sha256": "2f55ec610100a337a4e891b75116de5d0a69a8479727cb101f78037ef7282614"
+    },
+    {
+      "path": "qa_shim_protocol02__test-save5-v6.ps1.txt",
+      "sha256": "483f580c7d609863ea653d9bfed1eb28c275e8751069aacff03616baffb5663b"
+    }
+  ],
+  "scope": "Read-only copies of real pwsh mocks/results; no Godot. Initial shim hides child7. Local reset fails nested scope, confirmed via explicit entry.ps1. Earlier Command-mode study is retained as exploratory; nested_results03 is the concrete scope witness."
+}

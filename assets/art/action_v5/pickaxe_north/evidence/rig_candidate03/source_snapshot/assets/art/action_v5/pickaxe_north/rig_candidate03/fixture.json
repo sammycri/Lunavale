@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "scope": "ONE static N candidate03 phase.45, altered rigid angles and revised reararms only. Old gameplay matrix N02 is not proof of this angle law.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "up": {
+              "revision": 3,
+              "dataset_id": "hero_pickaxe_n_rig03_phase045_reararm_revision",
+              "review_status": "one_static_pose_pending_review",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                2
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                32,
+                13.914893617021278
+              ],
+              "intended_static_phase": 0.45,
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_north/rig_candidate03/contact_rear_arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_north/rig_candidate03/contact_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      33.319507598877,
+                      41.7605895996094
+                    ],
+                    "secondary_hand": [
+                      36.2019004821777,
+                      37.6750259399414
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "north",
+                    "visible": true,
+                    "origin": [
+                      33.319507598877,
+                      41.7605895996094
+                    ],
+                    "rotation": -0.0290888208665722,
+                    "depth": -30
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "north": {
+          "id": "pickaxe_starter",
+          "dataset_id": "hero_pickaxe_n_rig03_phase045_reararm_revision",
+          "path": "res://assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png",
+          "rect": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "grip_primary": [
+            14,
+            22
+          ],
+          "grip_secondary": [
+            17,
+            18
+          ],
+          "working_edge": [
+            13,
+            11
+          ],
+          "working_polygon": [
+            [
+              13,
+              11
+            ],
+            [
+              13.75,
+              11
+            ],
+            [
+              13,
+              11.75
+            ]
+          ],
+          "scale_height": 56
+        }
+      }
+    }
+  }
+}

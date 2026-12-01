@@ -1,0 +1,217 @@
+{
+  "schema": "NW_Lunavale_Main01_independent_review",
+  "date": "2026-10-23",
+  "language": "pt-BR",
+  "status": "FAVORÁVEL SOMENTE À MAIN FOCAL NW/STARTER",
+  "direction": "up_left",
+  "tier": "starter",
+  "fixture_path": "assets/art/action_v6/mining_northwest_projection01/fixture_pending01.json",
+  "fixture_sha256": "51d3d61fec12ea89a8579eebdb499d2fba3b07f3a324f87a2eb984457eb50b08",
+  "timeline_sha256": "dcadee9184eaa1fa2e28b85140bb4a744d2c58815c64a57d6f39b02776eafce3",
+  "approved_focal_Main": true,
+  "focal_grip_appearance_favorable": true,
+  "focal_contact_appearance_favorable": true,
+  "approved_contact": false,
+  "approved_tool_master": false,
+  "approved_rig": false,
+  "approved_for_affected_matrix": false,
+  "approved_other_tiers_or_directions": false,
+  "approved_complete_family": false,
+  "approved_for_metadata_promotion": false,
+  "publication": false,
+  "engine_executed_by_QA": false,
+  "functional_capture_checks": {
+    "root": 3034,
+    "independent": 3761,
+    "audit_groups": [
+      3721,
+      40
+    ],
+    "failures": 0,
+    "GPU_originals": 352,
+    "cases": 4,
+    "sources": 64,
+    "decoded_pixels_match_readback": true,
+    "focus_lost": false
+  },
+  "visual_method": {
+    "native_actor_regions_read": 352,
+    "compact_native_boards": 4,
+    "critical_2x_states_read": 100,
+    "full_contact_originals_read": 2,
+    "fixed_context_6x_read": 2,
+    "human_playback": false
+  },
+  "observed_limits": {
+    "secondary_active": [
+      false,
+      false,
+      true,
+      true,
+      false
+    ],
+    "hidden_secondary_palms_not_certified": true,
+    "world_front_partition_split": false,
+    "only_rendered_rate": 60,
+    "contact_logical_ms": 140,
+    "contact_first_observed_tick": 9,
+    "contact_first_observed_ms": 150,
+    "duration_declared_ms": 475,
+    "endpoint_observed_tick": 29,
+    "capture_focus_abort_branch_exercised": false,
+    "break_or_rewards_exercised": false,
+    "teardown_wait_after_free_ms": 353,
+    "teardown_retained": 0
+  },
+  "scope": "Only Main01 NW/starter60Hz focal integration/appearance in four cases and two cycles; no master/global/hidden rig, whole contact matrix, other tiers/directions, family/publication or human playback approval.",
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_review.md",
+      "sha256": "e2a44b38d1bd2b3139e17deb374d530752a9ce39980ed19819fb78550447347c"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_audit.py",
+      "sha256": "28da6c8e8a1066e1c504e76685faae2a313222e5a05e6f247ef28eea6d613300"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader.py",
+      "sha256": "7746d2fa8e8d8475570b00a0e318b8611b7c5837dac1715d1b78ee70033f2f59"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Lunavale_cycle01_review.json",
+      "sha256": "66467beba1d6b4bc5219257378d91aee6f9a1787ccbb9701c5f48b7e1eea357d"
+    },
+    {
+      "path": "docs/25_grade_e_interacao.md",
+      "sha256": "ab12ebe27ca37c08c7a1457d81c660162318e6b70d90ff958f1a98a13278e60c"
+    },
+    {
+      "path": "assets/art/action_v6/mining_northwest_projection01/fixture_pending01.json",
+      "sha256": "51d3d61fec12ea89a8579eebdb499d2fba3b07f3a324f87a2eb984457eb50b08"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/audit01.json",
+      "sha256": "f48e63dac3af33c8bfd7ac3cb14e306e4c0c76f33e959156536995cc6dedc636"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/console_original01.txt",
+      "sha256": "1880d9920dea781ebe71b2dcbc451b9c8f4916138224df99dd30efa693496283"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_contact_original.png",
+      "sha256": "4959a497cd6a9119bb5951a102348daac9cb106303bc94c183cf4e8ff5dfa8af"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_K2_context6x.png",
+      "sha256": "0980f63e75f5bc9d90be22a145885b5a00abc99bdad5c7474b93b854e81da289"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_up_left_starter_60_empty_all88_native.png",
+      "sha256": "4c72a0e2787af811ce9cce5e475f77ef87b3d1d5447c0b7b60a2aca5d5876600"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_up_left_starter_60_empty_compact88_native.png",
+      "sha256": "fc30ce01cd1d17c1c7e756fe1a17c474deed58a5b2b5284198a0698baccc1485"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_up_left_starter_60_empty_critical2x.png",
+      "sha256": "13596c8a10440fba6c9f8c091f4e21b814d5a0bec1350946ac9ef7f7371ae8d5"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_up_left_starter_60_ore_all88_native.png",
+      "sha256": "52139f4c2f73047196aaa8b3413f165fcc2a8a23c94d76797d741ca83c0ad5bd"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_up_left_starter_60_ore_compact88_native.png",
+      "sha256": "f73d76cc347020ec423c85930231ffb3ae4ad78b3eeb5d14017a4c85b8607a2a"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/normal_catalog_up_left_starter_60_ore_critical2x.png",
+      "sha256": "e67742a35f6b4030388e76b2e09be4fcffd2ac4dec7b821866f499de058acd50"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/reader_receipt01.json",
+      "sha256": "3e377758b92dae5b5d65f702cc2778a3300be5a3af2e473cc888b418ae6f1d3f"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_contact_original.png",
+      "sha256": "57171e371fc1cc7528f5aeee8ab40e6366047f2cffb09311b32659923d6a214b"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_K2_context6x.png",
+      "sha256": "207a59858b2d62b7ab6ab4e98c2b850841fa8dbfd557109ea516eff02996d157"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_up_left_starter_60_empty_all88_native.png",
+      "sha256": "7f1a3bb7c8d4f5c7f34961f20e3c395a312b2febdb4b24c7cc9d4c3e051ab312"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_up_left_starter_60_empty_compact88_native.png",
+      "sha256": "fc30ce01cd1d17c1c7e756fe1a17c474deed58a5b2b5284198a0698baccc1485"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_up_left_starter_60_empty_critical2x.png",
+      "sha256": "13596c8a10440fba6c9f8c091f4e21b814d5a0bec1350946ac9ef7f7371ae8d5"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_up_left_starter_60_ore_all88_native.png",
+      "sha256": "148175c38ef71ea4ef568d01c58f26cb4a587edae69547c229d0117d0c12e65a"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_up_left_starter_60_ore_compact88_native.png",
+      "sha256": "cada635aaea85153b82a8b9d1d7557cb7ca4e664605b5758520ad9774198a7f1"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/registered_review_up_left_starter_60_ore_critical2x.png",
+      "sha256": "944c5832e997b2cc7ee149401342f012bd9d28213b14d25e70a678b7f118b038"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/review_session_original01.json",
+      "sha256": "fb99f6394ca2dd93c26cc75205276d77aabc9306d9f5dfa00aa2d2689835ea04"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/qa_NW_Main01_reader/timeline_native01.json",
+      "sha256": "dcadee9184eaa1fa2e28b85140bb4a744d2c58815c64a57d6f39b02776eafce3"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/capture_directional_human_main_v2.gd",
+      "sha256": "d3a91d86d37d9beeaf4bca150711941c6fc4ac435996f9f8d8a00bcef1f7f608"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/console01.txt",
+      "sha256": "1880d9920dea781ebe71b2dcbc451b9c8f4916138224df99dd30efa693496283"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/directional_human_playtest_main.gd",
+      "sha256": "7b178f07768bd1db2017c81769a47e81bf56a967a136aae4b5452a26c3943262"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/normal_catalog_up_left_starter_60_empty_contact60.png",
+      "sha256": "fa9b1648f5efed8d4928c6a62f867309004c062892e79d2928951b36eb64f633"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/normal_catalog_up_left_starter_60_ore_contact60.png",
+      "sha256": "4959a497cd6a9119bb5951a102348daac9cb106303bc94c183cf4e8ff5dfa8af"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/playtest_directional_human_main.gd",
+      "sha256": "e52a12002be617e1a4c4014950ea296f05855b7663e968f7754d50a93c120f02"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/registered_review_up_left_starter_60_empty_contact60.png",
+      "sha256": "6c82944ae862c937be8ca1a5c43deb54de386d4ee5eee8c59dea15f6a109c431"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/registered_review_up_left_starter_60_ore_contact60.png",
+      "sha256": "57171e371fc1cc7528f5aeee8ab40e6366047f2cffb09311b32659923d6a214b"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/root_receipt01.json",
+      "sha256": "03e6db32a2eb9144e7fb69ca9f435a10ebdea25376201ced3fc6e112e1b8b027"
+    },
+    {
+      "path": "docs/evidence/e1_tile_alignment_20261022/northwest_lunavale_Main01/timeline.json",
+      "sha256": "dcadee9184eaa1fa2e28b85140bb4a744d2c58815c64a57d6f39b02776eafce3"
+    }
+  ]
+}

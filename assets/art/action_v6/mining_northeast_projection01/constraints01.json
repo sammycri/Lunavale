@@ -1,0 +1,1372 @@
+{
+  "scope": "NE tool-only plan baseline, no recipe/service or new projection acceptance",
+  "baseline_path": "assets/art/action_v6/mining_northeast_lowered_pilot01/integration03/profile_pending01.json",
+  "baseline_sha256": "59858d453d49fc41a59b4ff92dd54a82de9588cc57995f20daac1102683687ec",
+  "duration_seconds": 0.475,
+  "contact_seconds": 0.14,
+  "clip_metadata_literal": {
+    "revision": 5,
+    "dataset_id": "BL01105_northeast_lowered_pilot01",
+    "review_status": "pending",
+    "rigid_trajectory": "",
+    "contact_phase": 0.2947368421052632,
+    "contact_frame": 2,
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "scale_height": 56,
+    "contact_native": [
+      53.062755184280135,
+      24.63937247529433
+    ]
+  },
+  "keys": [
+    {
+      "key": 0,
+      "body_frame_literal": {
+        "start_phase": 0.0,
+        "authored_key": "load",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            41,
+            23
+          ],
+          "secondary_hand": [
+            46,
+            17
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "up_right_canonical_east",
+          "visible": true,
+          "origin": [
+            41,
+            23
+          ],
+          "rotation": 0.6947382761967031,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              41,
+              23
+            ],
+            "rgba": null,
+            "observed": false,
+            "note": "NEW authored occluded LEFT-butt guide under the right side of the hair/neck, not observed skin and not the original AI wrist40,12. The visible RIGHT hand is the upper grip. A possible far chain26,25 ->33,26 ->41,23 fits arm reach behind the head; hidden joints remain uncertified. This load-only inference uses body/tool geometry, no target."
+          },
+          "secondary": {
+            "pixel": [
+              46,
+              17
+            ],
+            "rgba": "#fac891ff",
+            "active": true,
+            "note": "Observed RIGHT hand skin, upper grip toward the head."
+          },
+          "hidden_primary": true
+        }
+      },
+      "equipment_by_tier_literal": {
+        "starter": {
+          "id": "short_up_right_canonical_east_starter",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "copper": {
+          "id": "short_up_right_canonical_east_copper",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/copper/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "iron": {
+          "id": "short_up_right_canonical_east_iron",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/iron/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "lunar": {
+          "id": "short_up_right_canonical_east_lunar",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/lunar/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "transport_slot_rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "equipment_crop_rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "new_working_edge_status": "Not factual until native source exists; never fitted to canonical target."
+    },
+    {
+      "key": 1,
+      "body_frame_literal": {
+        "start_phase": 0.21052631578947367,
+        "authored_key": "advance",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            42,
+            24
+          ],
+          "secondary_hand": [
+            48,
+            18
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "up_right_canonical_east",
+          "visible": true,
+          "origin": [
+            42,
+            24
+          ],
+          "rotation": 0.7853981633974483,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              42,
+              24
+            ],
+            "rgba": null,
+            "observed": false,
+            "note": "NEW authored occluded LEFT-butt guide behind hair/torso, not observed skin and not original AI wrist41,15. Visible RIGHT48,18 remains upper grip. Possible far chain27,25 ->34,27 ->42,24 is only a reach hypothesis; no body pixel moved."
+          },
+          "secondary": {
+            "pixel": [
+              48,
+              18
+            ],
+            "rgba": "#fac891ff",
+            "active": true,
+            "note": "Observed RIGHT hand skin, upper grip toward the head."
+          },
+          "hidden_primary": true
+        }
+      },
+      "equipment_by_tier_literal": {
+        "starter": {
+          "id": "short_up_right_canonical_east_starter",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "copper": {
+          "id": "short_up_right_canonical_east_copper",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/copper/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "iron": {
+          "id": "short_up_right_canonical_east_iron",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/iron/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "lunar": {
+          "id": "short_up_right_canonical_east_lunar",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "approved",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/lunar/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "transport_slot_rect": [
+        40,
+        0,
+        40,
+        56
+      ],
+      "equipment_crop_rect": [
+        40,
+        0,
+        40,
+        56
+      ],
+      "new_working_edge_status": "Not factual until native source exists; never fitted to canonical target."
+    },
+    {
+      "key": 2,
+      "body_frame_literal": {
+        "start_phase": 0.29473684210526313,
+        "authored_key": "contact",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            44,
+            47
+          ],
+          "secondary_hand": [
+            50,
+            44
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "up_right_north_middle",
+          "visible": true,
+          "origin": [
+            44,
+            47
+          ],
+          "rotation": 0.6435011087932843,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              44,
+              47
+            ],
+            "rgba": "#fea15bff",
+            "observed": true,
+            "note": "LEFT far lower hand at handle butt. Real skin linked to its own cuff below/left of near forearm; proximal chain partly behind torso."
+          },
+          "secondary": {
+            "pixel": [
+              50,
+              44
+            ],
+            "rgba": "#f8c17dff",
+            "active": true,
+            "note": "RIGHT near upper hand, connected through visible near sleeve and cuff."
+          },
+          "hidden_primary": false
+        }
+      },
+      "equipment_by_tier_literal": {
+        "starter": {
+          "id": "short_up_right_north_middle_starter",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "copper": {
+          "id": "short_up_right_north_middle_copper",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/copper/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "iron": {
+          "id": "short_up_right_north_middle_iron",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/iron/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "lunar": {
+          "id": "short_up_right_north_middle_lunar",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/lunar/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "transport_slot_rect": [
+        80,
+        0,
+        40,
+        56
+      ],
+      "equipment_crop_rect": [
+        80,
+        0,
+        40,
+        44
+      ],
+      "new_working_edge_status": "Not factual until native source exists; never fitted to canonical target."
+    },
+    {
+      "key": 3,
+      "body_frame_literal": {
+        "start_phase": 0.37894736842105264,
+        "authored_key": "followthrough",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            44,
+            48
+          ],
+          "secondary_hand": [
+            50,
+            44
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "up_right_north_middle",
+          "visible": true,
+          "origin": [
+            44,
+            48
+          ],
+          "rotation": 0.5191461142465229,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              44,
+              48
+            ],
+            "rgba": "#fea15bff",
+            "observed": true,
+            "note": "LEFT far lower hand at handle butt. Real skin linked to its own cuff below/left of near forearm; proximal chain partly behind torso."
+          },
+          "secondary": {
+            "pixel": [
+              50,
+              44
+            ],
+            "rgba": "#f8c17dff",
+            "active": true,
+            "note": "RIGHT near upper hand, connected through visible near sleeve and cuff."
+          },
+          "hidden_primary": false
+        }
+      },
+      "equipment_by_tier_literal": {
+        "starter": {
+          "id": "short_up_right_north_middle_starter",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "copper": {
+          "id": "short_up_right_north_middle_copper",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/copper/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "iron": {
+          "id": "short_up_right_north_middle_iron",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/iron/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "lunar": {
+          "id": "short_up_right_north_middle_lunar",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/lunar/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "transport_slot_rect": [
+        120,
+        0,
+        40,
+        56
+      ],
+      "equipment_crop_rect": [
+        120,
+        0,
+        40,
+        44
+      ],
+      "new_working_edge_status": "Not factual until native source exists; never fitted to canonical target."
+    },
+    {
+      "key": 4,
+      "body_frame_literal": {
+        "start_phase": 0.8421052631578947,
+        "authored_key": "recover",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            41,
+            47
+          ],
+          "secondary_hand": [
+            47,
+            43
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "up_right_north_middle",
+          "visible": true,
+          "origin": [
+            41,
+            47
+          ],
+          "rotation": 0.5191461142465229,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary": {
+            "pixel": [
+              41,
+              47
+            ],
+            "rgba": "#fea15bff",
+            "observed": true,
+            "note": "Observed LEFT far butt hand in native04. Moved together with its cuff/forearm from current K3; proximal far chain partly occluded."
+          },
+          "secondary": {
+            "pixel": [
+              47,
+              43
+            ],
+            "rgba": "#f8c17dff",
+            "active": true,
+            "note": "Observed RIGHT near upper hand in native04, connected to its own cuff/forearm."
+          },
+          "hidden_primary": false
+        }
+      },
+      "equipment_by_tier_literal": {
+        "starter": {
+          "id": "short_up_right_north_middle_starter",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "copper": {
+          "id": "short_up_right_north_middle_copper",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/copper/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "iron": {
+          "id": "short_up_right_north_middle_iron",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/iron/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "lunar": {
+          "id": "short_up_right_north_middle_lunar",
+          "dataset_id": "BL01105_northeast_lowered_pilot01",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_family01/equipment/lunar/north_middle.png",
+          "rect": [
+            0,
+            0,
+            40,
+            44
+          ],
+          "grip_primary": [
+            17,
+            29
+          ],
+          "grip_secondary": [
+            20,
+            23
+          ],
+          "working_edge": [
+            16,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                30
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                30,
+                40,
+                14
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "transport_slot_rect": [
+        160,
+        0,
+        40,
+        56
+      ],
+      "equipment_crop_rect": [
+        160,
+        0,
+        40,
+        44
+      ],
+      "new_working_edge_status": "Not factual until native source exists; never fitted to canonical target."
+    }
+  ],
+  "identity_own_sources": [
+    {
+      "path": "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+      "sha256": "891ecb147e5859f75648ff220ae5db65332c10b6387d25db185bdb49cf497b49"
+    },
+    {
+      "path": "assets/art/action_v6/mining_south_projection01/tool01/source01.png",
+      "sha256": "42a7a93e8987ba4b470f628074a759001ebc2ad5308aa275b1270991f1cdeeae"
+    },
+    {
+      "path": "assets/art/action_v6/mining_southeast_projection01/tool01/source01.png",
+      "sha256": "e4b3568c7171cad388f346a74dbb139d3b8846b18949203e31b971d8ad72d8ee"
+    },
+    {
+      "path": "assets/art/action_v6/mining_southwest_projection01/tool01/source01.png",
+      "sha256": "2a0029a68e07dfd4970d27f9c29189357763c51c6d58e7c600ee4c27aac54831"
+    },
+    {
+      "path": "assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png",
+      "sha256": "a76eddb66647686c79cf8c6853fc115e1edbf6e2e58fefa9e1f2399536a75559"
+    }
+  ],
+  "expected_palette": {
+    "ink": "#242a2a",
+    "steel_dark": "#49585d",
+    "steel_mid": "#788c8f",
+    "steel_light": "#b9c8bd",
+    "wood_dark": "#593b29",
+    "wood_mid": "#8b5b34",
+    "wood_light": "#bd8a4e"
+  },
+  "body_changed": false,
+  "engine_calls": 0,
+  "native_calls": 0,
+  "new_PNGs": 0,
+  "new_equipment_edges_factual": false,
+  "artistic_approval": false,
+  "publication": false
+}

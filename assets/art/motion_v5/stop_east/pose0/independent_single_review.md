@@ -1,0 +1,10 @@
+# E/0 — revisão independente do quadro 0,070 s
+
+21/10/2026. **Retido para dois refinamentos locais antes de elaborar a sequência.** Em `single_1x.png`, o recolhimento das pernas sugere assentamento, sem relançar a passada. Cabeça, roupa superior e identidade continuam coerentes com E/0; o quadro não exige trocar o personagem inteiro. Os apoios aproximam-se da bacia e a separação das pernas permanece legível.
+
+1. **Botas/sola:** a candidata perde definição de plano e fica mais uniforme/escura que as referências. No Main a 47 px, o extremo inferior marrom renderiza em **y281**, abaixo da linha de pés em y280; E/0 e idle terminam em y280. A borda inferior exposta também enfraquece a leitura da sola. O bitmap candidato vai até y60 opaco, contra y58 do E/0 e y59 do idle. Refinar a anatomia/sola e a pequena rampa de volume na própria arte, mantendo o registro `(0,1)`; não compensar com offset, escala ou deslocamento do corpo.
+2. **Antebraço/cuff:** a descida da mão é plausível, mas a manga perdeu a faixa quase branca característica do punho. Na fonte ela aparece perto de `(35..36,38..39)`; no término novo da manga/mão em y40..45 ela não reaparece. Em1×, a ligação teal→mão fica simplificada e menos consistente com a roupa. Restabelecer um cuff curto legível e a conexão cotovelo→punho, usando a linguagem de sombra existente, sem engrossar o membro ou colar uma mão de outra pose.
+
+Inspecionei a imagem realmente renderizada em 1× e seu close 3×, comparando E/0/idle e o PNG nativo. Os 301 pixels alterados e as regiões protegidas sustentam preservação, não qualidade artística por si sós. Não há parecer de trajetória, emendas, cadência ou controlador a partir desta única pose.
+
+Fontes: `evidence/stop_east_pose0_single/single_1x.png`, `pose0/intermediate_0070.png` SHA `4e3e8d8e0a49517460dba9ef9d094ee4d97cdfbf96f0545f52d63f08c5e9601d`, E/0 original SHA `8434ae7ff12c8c1e4c354288bcf05f5a0297f70f902f0ae54c8c03c9aab2d910`, idle E original SHA `be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528`. Somente leitura e este parecer; nenhuma GPU, alteração de arte ou runtime.

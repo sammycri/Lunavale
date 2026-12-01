@@ -1,0 +1,252 @@
+{
+	"checks": 60,
+	"failures": [],
+	"hashes_stable": true,
+	"observations": [
+		{
+			"case": "stone",
+			"development": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "",
+				"success": true
+			},
+			"imported_helper": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "",
+				"success": true
+			},
+			"source_sha256": "9bdb16adcbd77c88659a26bcd2d5e5662e4fe3ad898a8e8e5f129546d4ad850c"
+		},
+		{
+			"case": "copper",
+			"development": {
+				"path": "res://assets/art/kit_v1/sources/copper_01.png",
+				"reason_code": "",
+				"success": true
+			},
+			"imported_helper": {
+				"path": "res://assets/art/kit_v1/sources/copper_01.png",
+				"reason_code": "",
+				"success": true
+			},
+			"source_sha256": "0966e6284f4b7c7c789d3ae9bf3a4773519c318826e9eb36ad6876bbd56c973c"
+		},
+		{
+			"case": "iron",
+			"development": {
+				"path": "res://assets/art/kit_v1/sources/iron_01.png",
+				"reason_code": "",
+				"success": true
+			},
+			"imported_helper": {
+				"path": "res://assets/art/kit_v1/sources/iron_01.png",
+				"reason_code": "",
+				"success": true
+			},
+			"source_sha256": "2f7d5f976a3ac84a089532bb3ec748cff9ed1bdbf32cc53110e8f967da0091eb"
+		},
+		{
+			"case": "crystal",
+			"development": {
+				"path": "res://assets/art/kit_v1/sources/crystal_01.png",
+				"reason_code": "",
+				"success": true
+			},
+			"imported_helper": {
+				"path": "res://assets/art/kit_v1/sources/crystal_01.png",
+				"reason_code": "",
+				"success": true
+			},
+			"source_sha256": "c0564da5b40a500f6dd5a444b12bb2f484ef4f526a417a7217a819a73f9f5500"
+		},
+		{
+			"case": "Wrong original hash is refused despite an imported texture",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "image_hash_mismatch",
+				"success": false
+			}
+		},
+		{
+			"case": "Wrong original canvas is refused despite an imported texture",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "image_canvas_mismatch",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas <null>",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas []",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [40, 40, 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [0, 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [-1, 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [40.25, 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [\"40\", 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [inf, 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed declared canvas [nan, 40]",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_image_canvas",
+				"success": false
+			}
+		},
+		{
+			"case": "Malformed provenance hash is refused",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/art/kit_v1/sources/stone_authored_03.png",
+				"reason_code": "invalid_source_hash",
+				"success": false
+			}
+		},
+		{
+			"case": "Traversal image reference is refused",
+			"mode": "development",
+			"result": {
+				"path": "res://assets/../not_a_source.png",
+				"reason_code": "invalid_image_reference",
+				"success": false
+			}
+		},
+		{
+			"case": "Development never falls back to an available cached texture when original PNG is absent",
+			"mode": "development",
+			"result": {
+				"path": "res://__reader_cached_17404_206692.png",
+				"reason_code": "missing_image",
+				"success": false
+			}
+		},
+		{
+			"case": "source_absent_resource_cache_fixture",
+			"imported_helper": {
+				"path": "res://__reader_cached_17404_206692.png",
+				"reason_code": "",
+				"success": true
+			},
+			"limit": "Unsaved Resource cache, not exported PCK/remap or template feature execution",
+			"wrong_type": {
+				"path": "res://__reader_wrong_type_17404_206811.png",
+				"reason_code": "invalid_imported_texture",
+				"success": false
+			}
+		}
+	],
+	"scope": "Actual private catalog development/image-import helpers, real four project imports and unsaved cached-resource fixtures; real editor feature tags, no production mode override. Public atomic refusal through in-memory cache fault only; no disk source mutation. No PCK/export/template executable/platform/pixel-identity certification.",
+	"sources_after": {
+		"res://assets/art/kit_v1/geometry/copper_01.json": "5c5859004143dcf278211d06e6de01f92de32275defe0912cb0f46fd5ef3cacc",
+		"res://assets/art/kit_v1/geometry/crystal_01.json": "94b22ba99e8a9e07bca1e359474d956c36a8398f71839d7aaa3fbefcdac465d7",
+		"res://assets/art/kit_v1/geometry/iron_01.json": "eacc0bb7c32ac3d0f161bfc11ff8327634a86d4931049829d5c82d3f6b9bc87d",
+		"res://assets/art/kit_v1/geometry/stone_01.json": "e6f0594e8072ac0a91988d13211a9a93d2b1c6839daba48b5e1031139d3da010",
+		"res://assets/art/kit_v1/manifest.json": "b4d36df9a4d3ed09fe0872aaeda92516aefc4b6626255c0347f6df5f1dd03359",
+		"res://assets/art/kit_v1/sources/copper_01.png": "0966e6284f4b7c7c789d3ae9bf3a4773519c318826e9eb36ad6876bbd56c973c",
+		"res://assets/art/kit_v1/sources/crystal_01.png": "c0564da5b40a500f6dd5a444b12bb2f484ef4f526a417a7217a819a73f9f5500",
+		"res://assets/art/kit_v1/sources/iron_01.png": "2f7d5f976a3ac84a089532bb3ec748cff9ed1bdbf32cc53110e8f967da0091eb",
+		"res://assets/art/kit_v1/sources/stone_authored_03.png": "9bdb16adcbd77c88659a26bcd2d5e5662e4fe3ad898a8e8e5f129546d4ad850c",
+		"res://scripts/actor_motion_catalog.gd": "7336d31f2861c3c99bff46a5d53bce7f21159e3934e342f78ddfe3853f011a23",
+		"res://scripts/art_library.gd": "a2af982a2560860100c16aa0e074eac981bb55163644cd5072df2c1ecbc17455",
+		"res://scripts/main.gd": "bcdcd8c2e6a1c34717749cd3b9d19a507c52e629da1dc9707cf6ab699101228c",
+		"res://scripts/production_kit_catalog.gd": "00849ff61977a027d61cdb04a54d514938c5823cbc41e3f1237924e365dacd81",
+		"res://scripts/resource_geometry.gd": "6211be58a045012a80f633e16a28b02a5968421c3142e7de6b5ef0c7dd546b42",
+		"res://scripts/semantic_motion.gd": "b9abc97ea52717b917aaed2738e8cd032c661120d8eca08607f66680f5ccfcf9",
+		"res://scripts/semantic_renderer.gd": "9a38de418801dff3f163ed97bf1c37e7aba7aeae6984d21875ae51c43c2a00e6",
+		"res://tests/test_imported_texture_reader.gd": "0a3d4bcec39ae39d0d20e997c5b51f30f1ebb7cced8ebb65e446a2704d76ad56"
+	},
+	"sources_before": {
+		"res://assets/art/kit_v1/geometry/copper_01.json": "5c5859004143dcf278211d06e6de01f92de32275defe0912cb0f46fd5ef3cacc",
+		"res://assets/art/kit_v1/geometry/crystal_01.json": "94b22ba99e8a9e07bca1e359474d956c36a8398f71839d7aaa3fbefcdac465d7",
+		"res://assets/art/kit_v1/geometry/iron_01.json": "eacc0bb7c32ac3d0f161bfc11ff8327634a86d4931049829d5c82d3f6b9bc87d",
+		"res://assets/art/kit_v1/geometry/stone_01.json": "e6f0594e8072ac0a91988d13211a9a93d2b1c6839daba48b5e1031139d3da010",
+		"res://assets/art/kit_v1/manifest.json": "b4d36df9a4d3ed09fe0872aaeda92516aefc4b6626255c0347f6df5f1dd03359",
+		"res://assets/art/kit_v1/sources/copper_01.png": "0966e6284f4b7c7c789d3ae9bf3a4773519c318826e9eb36ad6876bbd56c973c",
+		"res://assets/art/kit_v1/sources/crystal_01.png": "c0564da5b40a500f6dd5a444b12bb2f484ef4f526a417a7217a819a73f9f5500",
+		"res://assets/art/kit_v1/sources/iron_01.png": "2f7d5f976a3ac84a089532bb3ec748cff9ed1bdbf32cc53110e8f967da0091eb",
+		"res://assets/art/kit_v1/sources/stone_authored_03.png": "9bdb16adcbd77c88659a26bcd2d5e5662e4fe3ad898a8e8e5f129546d4ad850c",
+		"res://scripts/actor_motion_catalog.gd": "7336d31f2861c3c99bff46a5d53bce7f21159e3934e342f78ddfe3853f011a23",
+		"res://scripts/art_library.gd": "a2af982a2560860100c16aa0e074eac981bb55163644cd5072df2c1ecbc17455",
+		"res://scripts/main.gd": "bcdcd8c2e6a1c34717749cd3b9d19a507c52e629da1dc9707cf6ab699101228c",
+		"res://scripts/production_kit_catalog.gd": "00849ff61977a027d61cdb04a54d514938c5823cbc41e3f1237924e365dacd81",
+		"res://scripts/resource_geometry.gd": "6211be58a045012a80f633e16a28b02a5968421c3142e7de6b5ef0c7dd546b42",
+		"res://scripts/semantic_motion.gd": "b9abc97ea52717b917aaed2738e8cd032c661120d8eca08607f66680f5ccfcf9",
+		"res://scripts/semantic_renderer.gd": "9a38de418801dff3f163ed97bf1c37e7aba7aeae6984d21875ae51c43c2a00e6",
+		"res://tests/test_imported_texture_reader.gd": "0a3d4bcec39ae39d0d20e997c5b51f30f1ebb7cced8ebb65e446a2704d76ad56"
+	},
+	"template_feature": false
+}

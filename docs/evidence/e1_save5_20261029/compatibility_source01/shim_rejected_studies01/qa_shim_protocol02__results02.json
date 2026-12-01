@@ -1,0 +1,198 @@
+{
+  "original_shim_sha256": "798a23090662ab8fad790240fe72073af81a302b703f18de89e68f6fb35f62fe",
+  "proposed_shim_sha256": "9bc71005167c087e5c8c4b1860c3fa993415910638f6656c170b88097f49373f",
+  "rows": [
+    {
+      "script": "caller_before.ps1",
+      "mode": "return",
+      "stale_parent_last_exit": false,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true,
+      "args": {
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine"
+      },
+      "stdout": "{\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_before.ps1",
+      "mode": "exit0",
+      "stale_parent_last_exit": false,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true,
+      "args": {
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "GodotPath": "PROBE_ONLY_NO_ENGINE"
+      },
+      "stdout": "{\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_before.ps1",
+      "mode": "exit7",
+      "stale_parent_last_exit": false,
+      "expected_exit": 7,
+      "actual_exit": 0,
+      "passed": false,
+      "args": {
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine"
+      },
+      "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_before.ps1",
+      "mode": "throw",
+      "stale_parent_last_exit": false,
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "passed": true,
+      "args": {
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3"
+      },
+      "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_protocol02\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "return",
+      "stale_parent_last_exit": false,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true,
+      "args": {
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine"
+      },
+      "stdout": "{\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "return",
+      "stale_parent_last_exit": true,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true,
+      "args": {
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json"
+      },
+      "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "exit0",
+      "stale_parent_last_exit": false,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true,
+      "args": {
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine"
+      },
+      "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "exit0",
+      "stale_parent_last_exit": true,
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "passed": true,
+      "args": {
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json"
+      },
+      "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "exit7",
+      "stale_parent_last_exit": false,
+      "expected_exit": 7,
+      "actual_exit": 7,
+      "passed": true,
+      "args": {
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3"
+      },
+      "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "exit7",
+      "stale_parent_last_exit": true,
+      "expected_exit": 7,
+      "actual_exit": 0,
+      "passed": false,
+      "args": {
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3"
+      },
+      "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": ""
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "throw",
+      "stale_parent_last_exit": false,
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "passed": true,
+      "args": {
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "GodotPath": "PROBE_ONLY_NO_ENGINE"
+      },
+      "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\"}\n",
+      "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_protocol02\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+    },
+    {
+      "script": "caller_fixed.ps1",
+      "mode": "throw",
+      "stale_parent_last_exit": true,
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "passed": true,
+      "args": {
+        "GodotPath": "PROBE_ONLY_NO_ENGINE",
+        "EvidenceRoot": "res://test-results/shim_protocol_no_engine",
+        "InventoryReference": "res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+        "InventorySha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3"
+      },
+      "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\"}\n",
+      "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_protocol02\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+    }
+  ]
+}

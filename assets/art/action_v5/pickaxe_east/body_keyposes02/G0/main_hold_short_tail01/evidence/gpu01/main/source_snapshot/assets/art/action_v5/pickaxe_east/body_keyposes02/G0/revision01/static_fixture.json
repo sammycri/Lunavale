@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "scope": "New G0 static source only. Existing accepted C1/G1 sockets/PNGs untouched.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "E_G0_static_revision01",
+              "review_status": "pending",
+              "rigid_trajectory": "pickaxe_e_keyposes02_c1_c2_d2_proposal02",
+              "contact_phase": 0.433,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                45.70212765957447
+              ],
+              "canonical_contact_note": "Required reference metadata only. Each key keeps its own static working edge; canonical error is not a collision or reach claim.",
+              "frames": [
+                {
+                  "start_phase": 0.433,
+                  "static_key": "G0",
+                  "sockets": {
+                    "primary_hand": [
+                      29,
+                      39
+                    ],
+                    "secondary_hand": [
+                      36,
+                      37
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "G0_low_split",
+                    "visible": true,
+                    "origin": [
+                      28.765583038330078,
+                      38.648582458496094
+                    ],
+                    "rotation": 1.3089969389957472,
+                    "depth": 10
+                  },
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G0/revision01/body_base_reference.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -1
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G0/revision01/arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G0/revision01/hands_front.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ]
+                }
+              ],
+              "authored_inert_preparation": false,
+              "scope": "Single G0 source endpoint only. No preparation/boundary/interval coverage or Main/cycle selection."
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "G0_low_split": {
+          "id": "pickaxe_starter",
+          "dataset_id": "E_G0_static_revision01",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  },
+  "native_origin_provenance": {
+    "source": "docs\\evidence\\e1_g0_planned_grips_feasibility_20261021\\attempt01\\result.json",
+    "source_sha256": "8817b02bee7e80f598db1901c0a045869cd9f537ca61beb5d09a8bd23765cdb6",
+    "source_virtual_scope": "NUMERICAL G0 virtual-socket hypothesis; C1 textures do not depict G0 hands. No G0 artwork, animation, input, collision, clip or publication",
+    "recorded_decimal_origin": [
+      28.7655830383301,
+      38.6485824584961
+    ],
+    "decoded_Vector2_float32": [
+      28.765583038330078,
+      38.648582458496094
+    ],
+    "method": "Read existing actual bindZERO observer metadata, decode its float32 values; no new inverse/feet-dependent authoring or engine call."
+  },
+  "actual_measured_skin_points": {
+    "P": [
+      29,
+      39
+    ],
+    "S": [
+      36,
+      37
+    ]
+  },
+  "far_arm_source": "../../G1/revision01/arms.png, literal58pixels and matching foreground30pixels"
+}

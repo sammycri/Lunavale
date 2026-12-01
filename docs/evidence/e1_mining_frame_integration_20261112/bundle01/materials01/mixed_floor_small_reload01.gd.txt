@@ -1,0 +1,31 @@
+func _small_after_large_reload() -> void:
+	var removed_large := ore_id
+	var small := _choose_copper(Vector2i.ONE)
+	if not _check(not small.is_empty(),"Same generated floor has accessible authored copper 1x1"):
+		return
+	ore_id = small.id
+	ore_origin = small.tile_origin
+	if not _check(_footprint_count(ore_id)==1,"Small copper has one occupied tile"):
+		return
+	var options := _approaches(ore_origin,Grid.INVALID_CELL,Vector2i.ONE)
+	if not await _approach(options[0]) or not await _strike(options[0].cell,2,1,0,0):
+		return
+	_stage("small_partial_after_large_removal")
+	if not await _save_via_pause("mixed"):
+		return
+	var file_sha := FileAccess.get_sha256(game.save_override)
+	var counts: Dictionary = game.inventory.duplicate(true)
+	var skills: Dictionary = game.skills.duplicate(true)
+	await _destroy_main()
+	if not await _create_main() or not _check(await driver.activate_button("Continuar"),"Fourth scene loads the mixed save"):
+		return
+	var small_after := _resource(ore_id)
+	var persisted: bool = _in_floor() and main.world.data==canonical.data and str(game.current_dungeon_namespace())==namespace_id
+	persisted = persisted and FileAccess.get_sha256(game.save_override)==file_sha and _resource(removed_large).is_empty()
+	persisted = persisted and game.get_resource_hp(removed_large,2)==0 and _footprint_count(removed_large)==0
+	persisted = persisted and game.get_resource_hp(ore_id,2)==1 and int(small_after.get("hp",-1))==1 and _footprint_count(ore_id)==1
+	persisted = persisted and _number_maps_equal(game.inventory,counts) and _number_maps_equal(game.skills,skills)
+	if not _check(persisted,"One Continue preserves HP1 for small copper and HP0/removed for large copper"):
+		return
+	if _check_review_coverage():
+		_stage("small_hp1_and_large_removed_continued")

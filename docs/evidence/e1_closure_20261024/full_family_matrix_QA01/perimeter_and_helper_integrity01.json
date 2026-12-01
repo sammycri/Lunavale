@@ -1,0 +1,1107 @@
+{
+  "scope": "Existing M4 perimeter reports + named independent visual gate, and human helper source only. No reviewer engine/GUI/visual activity.",
+  "pins": {
+    "res://docs/evidence/e1_closure_20261024/full_family_large_GPU_QA01/review_portable01.json": "f741495d1640b93a2c012a468706e8567e7d8c29d7dc6cabfcd2ee2d26b4c5c2",
+    "res://test-results/mining_v3_large_2x2_GPU01/timeline.json": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f",
+    "res://test-results/mining_v3_large_2x1_GPU01/timeline.json": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97",
+    "res://test-results/mining_v3_large_1x2_GPU01/timeline.json": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79",
+    "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/source_handoff02.json": "b8ed99421feb88385bb47b9aff152f8677047c413df6398d50de0e5ab912cde7",
+    "res://tests/playtest_mining_family_v3_tiers.gd": "e9572a046aee301a04bdf743ad0676cc69c692a4de66c91793182754ec78ca15",
+    "res://tools/review-mining-tiers-v3.ps1": "551d67118596c2ae27b9ae0d2f2a124500ce45e5d3fa1cce367730551be2a1e8",
+    "res://tests/playtest_mining_family_v3.gd": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d",
+    "res://tests/fixtures/mining_family_v3_review_main.gd": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9",
+    "res://tools/play.ps1": "bd5ec2d883ee31bd894ec53c22f3ed5615cd69f6cfbc03e8ffe0d68459cdb11c",
+    "res://scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "res://scripts/review/mining_family_v3.gd": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34",
+    "res://assets/art/action_v6/mining_publication.json": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+    "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/superseded_launcher_proposal01.gd.txt": "a35848cad5bdd33ec19d520c40b6f51b2fc930177946fc8dbfebe9d2696628ed",
+    "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/superseded_main_proposal01.gd.txt": "0d68deae5664bbf9c7f4f734cbb5643541a64819692071ad4393da1150c1acb8",
+    "res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json": "a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e"
+  },
+  "failures": [
+    "named independent perimeter-only visual gate"
+  ],
+  "perimeter_visual_gate": {
+    "path": "res://docs/evidence/e1_closure_20261024/full_family_large_GPU_QA01/review_portable01.json",
+    "sha256": "f741495d1640b93a2c012a468706e8567e7d8c29d7dc6cabfcd2ee2d26b4c5c2"
+  },
+  "M4_perimeter_runs": [
+    {
+      "tile_size": [
+        2,
+        2
+      ],
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "cases": 12,
+      "frames": 1056,
+      "checks": 33730,
+      "mine_depletion_metadata": {
+        "actual_initial_spawn": [
+          1040.0,
+          496.0
+        ],
+        "arena_region": "mine",
+        "empty_after_break": {
+          "captured_as_artistic_cycle": false,
+          "cell": [
+            30,
+            8
+          ],
+          "energy_after": 96.79999999999995,
+          "energy_before": 96.0,
+          "expected_cost": 0,
+          "expected_regeneration": 0.7999999999999545,
+          "hp_after": 0,
+          "items_after": 2,
+          "neighbor_hp": 7,
+          "token_events": 1,
+          "xp_after": 8
+        },
+        "floor": 1,
+        "hp_after": 0,
+        "layout_digest_before_after": "2bf94a8ccc70e96849eaa9e406703cb6ef15d73cb778a8937a7b67ece3c2aba1",
+        "neighbor_hp": 7,
+        "neighbor_origin": [
+          16,
+          4
+        ],
+        "origin": [
+          29,
+          7
+        ],
+        "passed": true,
+        "rows": [
+          {
+            "actual_feet": [
+              946.2838134765625,
+              217.51573181152344
+            ],
+            "cell": [
+              29,
+              7
+            ],
+            "direction": "down",
+            "energy_cost": 4.0,
+            "expected_impact": [
+              945.3311767578125,
+              230.17893981933594
+            ],
+            "frozen_intent": {
+              "cell": [
+                29,
+                7
+              ],
+              "family": "pickaxe",
+              "heading": [
+                0.0,
+                1.0
+              ],
+              "origin": [
+                946.2838134765625,
+                217.51573181152344
+              ],
+              "region": "mine",
+              "revision": "work-intent-3-tile-aim",
+              "sequence": 25,
+              "tier": 0,
+              "work_point": [
+                946.2838134765625,
+                242.51573181152344
+              ]
+            },
+            "hp_after": 1,
+            "token_events": 1
+          },
+          {
+            "actual_feet": [
+              974.002685546875,
+              293.9007568359375
+            ],
+            "cell": [
+              30,
+              8
+            ],
+            "direction": "up",
+            "energy_cost": 4.0,
+            "expected_impact": [
+              975.2281494140625,
+              257.9638977050781
+            ],
+            "frozen_intent": {
+              "cell": [
+                30,
+                8
+              ],
+              "family": "pickaxe",
+              "heading": [
+                0.0,
+                -1.0
+              ],
+              "origin": [
+                974.002685546875,
+                293.9007568359375
+              ],
+              "region": "mine",
+              "revision": "work-intent-3-tile-aim",
+              "sequence": 26,
+              "tier": 0,
+              "work_point": [
+                974.002685546875,
+                268.9007568359375
+              ]
+            },
+            "hp_after": 0,
+            "token_events": 1
+          }
+        ],
+        "scope": "Explicit2x2 study placement on existing mine1 floor; validates Main/input/AStar/World only. Study IDs are not generated ore ordinals and no save/reload/migration/generatorV2 distribution is certified. Two logical hits plus one subsequent empty guard are separate from artistic two-cycle HP20 cases; no PNG death/empty frames are mixed into those cases.",
+        "tile_size": [
+          2,
+          2
+        ]
+      },
+      "depletion_PNGs_in_this_perimeter_run": false
+    },
+    {
+      "tile_size": [
+        2,
+        1
+      ],
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "cases": 10,
+      "frames": 880,
+      "checks": 24524,
+      "mine_depletion_metadata": {
+        "actual_initial_spawn": [
+          1040.0,
+          496.0
+        ],
+        "arena_region": "mine",
+        "empty_after_break": {
+          "captured_as_artistic_cycle": false,
+          "cell": [
+            30,
+            7
+          ],
+          "energy_after": 96.79999999999995,
+          "energy_before": 96.0,
+          "expected_cost": 0,
+          "expected_regeneration": 0.7999999999999545,
+          "hp_after": 0,
+          "items_after": 2,
+          "neighbor_hp": 7,
+          "token_events": 1,
+          "xp_after": 8
+        },
+        "floor": 1,
+        "hp_after": 0,
+        "layout_digest_before_after": "2bf94a8ccc70e96849eaa9e406703cb6ef15d73cb778a8937a7b67ece3c2aba1",
+        "neighbor_hp": 7,
+        "neighbor_origin": [
+          16,
+          4
+        ],
+        "origin": [
+          29,
+          7
+        ],
+        "passed": true,
+        "rows": [
+          {
+            "actual_feet": [
+              946.2838134765625,
+              217.51573181152344
+            ],
+            "cell": [
+              29,
+              7
+            ],
+            "direction": "down",
+            "energy_cost": 4.0,
+            "expected_impact": [
+              944.5,
+              230.75
+            ],
+            "frozen_intent": {
+              "cell": [
+                29,
+                7
+              ],
+              "family": "pickaxe",
+              "heading": [
+                0.0,
+                1.0
+              ],
+              "origin": [
+                946.2838134765625,
+                217.51573181152344
+              ],
+              "region": "mine",
+              "revision": "work-intent-3-tile-aim",
+              "sequence": 21,
+              "tier": 0,
+              "work_point": [
+                946.2838134765625,
+                242.51573181152344
+              ]
+            },
+            "hp_after": 1,
+            "token_events": 1
+          },
+          {
+            "actual_feet": [
+              974.002685546875,
+              262.1673889160156
+            ],
+            "cell": [
+              30,
+              7
+            ],
+            "direction": "up",
+            "energy_cost": 4.0,
+            "expected_impact": [
+              976.5,
+              230.75
+            ],
+            "frozen_intent": {
+              "cell": [
+                30,
+                7
+              ],
+              "family": "pickaxe",
+              "heading": [
+                0.0,
+                -1.0
+              ],
+              "origin": [
+                974.002685546875,
+                262.1673889160156
+              ],
+              "region": "mine",
+              "revision": "work-intent-3-tile-aim",
+              "sequence": 22,
+              "tier": 0,
+              "work_point": [
+                974.002685546875,
+                237.16738891601562
+              ]
+            },
+            "hp_after": 0,
+            "token_events": 1
+          }
+        ],
+        "scope": "Explicit2x1 study placement on existing mine1 floor; validates Main/input/AStar/World only. Study IDs are not generated ore ordinals and no save/reload/migration/generatorV2 distribution is certified. Two logical hits plus one subsequent empty guard are separate from artistic two-cycle HP20 cases; no PNG death/empty frames are mixed into those cases.",
+        "tile_size": [
+          2,
+          1
+        ]
+      },
+      "depletion_PNGs_in_this_perimeter_run": false
+    },
+    {
+      "tile_size": [
+        1,
+        2
+      ],
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "cases": 10,
+      "frames": 880,
+      "checks": 28044,
+      "mine_depletion_metadata": {
+        "actual_initial_spawn": [
+          1040.0,
+          496.0
+        ],
+        "arena_region": "mine",
+        "empty_after_break": {
+          "captured_as_artistic_cycle": false,
+          "cell": [
+            29,
+            8
+          ],
+          "energy_after": 96.79999999999995,
+          "energy_before": 96.0,
+          "expected_cost": 0,
+          "expected_regeneration": 0.7999999999999545,
+          "hp_after": 0,
+          "items_after": 2,
+          "neighbor_hp": 7,
+          "token_events": 1,
+          "xp_after": 8
+        },
+        "floor": 1,
+        "hp_after": 0,
+        "layout_digest_before_after": "2bf94a8ccc70e96849eaa9e406703cb6ef15d73cb778a8937a7b67ece3c2aba1",
+        "neighbor_hp": 7,
+        "neighbor_origin": [
+          16,
+          4
+        ],
+        "origin": [
+          29,
+          7
+        ],
+        "passed": true,
+        "rows": [
+          {
+            "actual_feet": [
+              944.9638671875,
+              218.83566284179688
+            ],
+            "cell": [
+              29,
+              7
+            ],
+            "direction": "down",
+            "energy_cost": 4.0,
+            "expected_impact": [
+              944.0375366210938,
+              232.5637969970703
+            ],
+            "frozen_intent": {
+              "cell": [
+                29,
+                7
+              ],
+              "family": "pickaxe",
+              "heading": [
+                0.0,
+                1.0
+              ],
+              "origin": [
+                944.9638671875,
+                218.83566284179688
+              ],
+              "region": "mine",
+              "revision": "work-intent-3-tile-aim",
+              "sequence": 21,
+              "tier": 0,
+              "work_point": [
+                944.9638671875,
+                243.83566284179688
+              ]
+            },
+            "hp_after": 1,
+            "token_events": 1
+          },
+          {
+            "actual_feet": [
+              943.6439208984375,
+              294.47052001953125
+            ],
+            "cell": [
+              29,
+              8
+            ],
+            "direction": "up",
+            "energy_cost": 4.0,
+            "expected_impact": [
+              943.8477172851562,
+              262.6374816894531
+            ],
+            "frozen_intent": {
+              "cell": [
+                29,
+                8
+              ],
+              "family": "pickaxe",
+              "heading": [
+                0.0,
+                -1.0
+              ],
+              "origin": [
+                943.6439208984375,
+                294.47052001953125
+              ],
+              "region": "mine",
+              "revision": "work-intent-3-tile-aim",
+              "sequence": 22,
+              "tier": 0,
+              "work_point": [
+                943.6439208984375,
+                269.47052001953125
+              ]
+            },
+            "hp_after": 0,
+            "token_events": 1
+          }
+        ],
+        "scope": "Explicit1x2 study placement on existing mine1 floor; validates Main/input/AStar/World only. Study IDs are not generated ore ordinals and no save/reload/migration/generatorV2 distribution is certified. Two logical hits plus one subsequent empty guard are separate from artistic two-cycle HP20 cases; no PNG death/empty frames are mixed into those cases.",
+        "tile_size": [
+          1,
+          2
+        ]
+      },
+      "depletion_PNGs_in_this_perimeter_run": false
+    }
+  ],
+  "M4_perimeter_cells": [
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "south_left",
+      "direction": "down",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "south_left",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "south_right",
+      "direction": "down",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "south_right",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "north_left",
+      "direction": "up",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "north_left",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "north_right",
+      "direction": "up",
+      "captured_cell": [
+        26,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "north_right",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "east_top",
+      "direction": "right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "east_top",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "east_bottom",
+      "direction": "right",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "east_bottom",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "west_top",
+      "direction": "left",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "west_top",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "west_bottom",
+      "direction": "left",
+      "captured_cell": [
+        26,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "west_bottom",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "southeast_corner",
+      "direction": "down_right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "southeast_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "southwest_corner",
+      "direction": "down_left",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "southwest_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "northeast_corner",
+      "direction": "up_right",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "northeast_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        2
+      ],
+      "case": "northwest_corner",
+      "direction": "up_left",
+      "captured_cell": [
+        26,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x2_GPU01/timeline.json",
+        "sha256": "d1369cd0ce48288f4b8e86c69c9a477bb34e76745e338c9a7c3f1697502c946f"
+      },
+      "proof_case_id": "northwest_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_south_left",
+      "direction": "down",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_south_left",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_south_right",
+      "direction": "down",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_south_right",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_north_left",
+      "direction": "up",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_north_left",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_north_right",
+      "direction": "up",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_north_right",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_east_middle",
+      "direction": "right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_east_middle",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_west_middle",
+      "direction": "left",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_west_middle",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_southeast_corner",
+      "direction": "down_right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_southeast_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_southwest_corner",
+      "direction": "down_left",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_southwest_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_northeast_corner",
+      "direction": "up_right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_northeast_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        2,
+        1
+      ],
+      "case": "2x1_northwest_corner",
+      "direction": "up_left",
+      "captured_cell": [
+        26,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_2x1_GPU01/timeline.json",
+        "sha256": "8e33b87e161a3928ee67c9297bae59fd0defe9a8d69300a102150a67c88c6c97"
+      },
+      "proof_case_id": "2x1_northwest_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_south_middle",
+      "direction": "down",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_south_middle",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_north_middle",
+      "direction": "up",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_north_middle",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_east_top",
+      "direction": "right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_east_top",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_east_bottom",
+      "direction": "right",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_east_bottom",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_west_top",
+      "direction": "left",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_west_top",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_west_bottom",
+      "direction": "left",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_west_bottom",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_southeast_corner",
+      "direction": "down_right",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_southeast_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_southwest_corner",
+      "direction": "down_left",
+      "captured_cell": [
+        25,
+        21
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_southwest_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_northeast_corner",
+      "direction": "up_right",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_northeast_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    },
+    {
+      "size": [
+        1,
+        2
+      ],
+      "case": "1x2_northwest_corner",
+      "direction": "up_left",
+      "captured_cell": [
+        25,
+        22
+      ],
+      "status": "fresh",
+      "required_scope": "starter60 perimeter geometry/appearance only",
+      "proof": {
+        "path": "test-results/mining_v3_large_1x2_GPU01/timeline.json",
+        "sha256": "4157e993a7e1c7c3f0ff4b24b464e39331bc2b1b1e1ba6acfaae76d269baaf79"
+      },
+      "proof_case_id": "1x2_northwest_corner",
+      "upgrade_geometry_status": "reused via exact current alpha/metadata bridge, not new world-color acceptance"
+    }
+  ],
+  "human_helper": {
+    "handoff": {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_human_tiers01/source_handoff02.json",
+      "sha256": "b8ed99421feb88385bb47b9aff152f8677047c413df6398d50de0e5ab912cde7"
+    },
+    "source_status": "no observed source blocker for ROOT parse and isolated human session",
+    "runtime_controls_not_executed_by_this_reviewer": true,
+    "behavior": "Await parent startup; F1..F4 rising physical-key edges alter actual game.equipment only after started/nonmodal/focused and exact exclusive-save ownership. Active capture stays inherited/frozen; next Main gesture gets real strength/tier. Existing title/progress/preferences/teardown and normal launch remain inherited/unchanged.",
+    "limits": "Human convenience helper is not a device certification or completed human playback. Superseded proposal .gd.txt snapshots are not loaded."
+  },
+  "remaining": [
+    "M3 GPU108 actual cases and separate review",
+    "fresh GPU depletion/disappearance/empty/freed-area movement",
+    "corrected M5 guards and actual GPU review",
+    "release/regression/transaction scope"
+  ],
+  "approved_complete_family": false,
+  "publication": false
+}

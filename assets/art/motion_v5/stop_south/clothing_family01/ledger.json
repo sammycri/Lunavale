@@ -1,0 +1,67 @@
+{
+  "scope": "BL-011.03, S clothing-only corrective candidate family. Normal Motion.visual source remains unchanged.",
+  "decisions": [
+    {
+      "id": "S7-dark01",
+      "status": "retained for leather-face color",
+      "by": "root",
+      "path": "../clothing_pilot01/candidate_run7.png",
+      "reason": "Frontal strap brown too dark relative to canonical idle."
+    },
+    {
+      "id": "S7-light02",
+      "status": "accepted static input by coordination",
+      "by": "root",
+      "path": "../clothing_pilot01/revision02/candidate_run7.png",
+      "sha256": "d9bb623ec94e34c53bd0d2cd291ef892f53f6f476ba197553715eeae9c3a60d4",
+      "scope": "Leather continuity in one static S7 pose; no temporal/controller publication."
+    },
+    {
+      "id": "family01-authorization",
+      "status": "authorized",
+      "by": "root",
+      "scope": "Only seven S/run0..6 and clothing of stop retake02/raw2+raw3, on each own source body/registration; free Workbench. No AI generation or normal publication."
+    },
+    {
+      "id": "family01-authorship",
+      "status": "Complete; coordination accepted static clothing set after reading boards",
+      "by": "qa_recuperada as author",
+      "scope": "Authoring acceptance only for clothing on all8run poses and2stop derivatives. Raw2/3 acting, timing and controller remain unaccepted."
+    },
+    {
+      "id": "family01-preservation",
+      "status": "PASS",
+      "reference": "audit.json",
+      "scope": "495 changed pixels across9poses.36,864px compared; alpha/outside-mask/protected-pixel deltas zero. No inference about animation quality."
+    },
+    {
+      "id": "family01-temporal",
+      "status": "Coordination accepted restricted visual clothing in Main; author technical handoff complete",
+      "scope": "Separate root capture:182 checks/117 frames, all8run poses, idle/walk/run transitions.40source snapshots and media verified by author. Root is independent artistic reviewer; author does not independently approve own pixels. No stop acting/controller approval.",
+      "reference": "main_capture_author_note.md; main_capture_review.json; docs/evidence/e1_south_clothing_input_20261021/gpu01"
+    },
+    {
+      "id": "stop-derivatives",
+      "status": "candidate clothing only; chronology/controller pending",
+      "reference": "candidate_stop_frames.json",
+      "scope": "Raw2/3 original expression/feet/geometry retained. This does not convert retained retake02 into approved stop."
+    },
+    {
+      "id": "family01-coordination-static",
+      "status": "Accepted as complete clothing candidate by root",
+      "scope": "Independent root review accepted clothing candidate only. Does not approve raw2/3 acting, any S stop controller,56remaining release combinations, complete animation family or E1."
+    }
+  ],
+  "cost": {
+    "workbench_free_edits": 9,
+    "ai_generations": 0,
+    "included_generations": 0,
+    "usd": 0
+  },
+  "historical_audit": {
+    "path": "docs/evidence/e1_locomotion_wardrobe_review_20261021",
+    "source_count": 79,
+    "status": "Historical evidence, not rewritten or claimed as new global before/after baseline."
+  },
+  "normal_publication": "Pending coordination decision after author handoff; this folder never modifies normal source/catalog/runtime."
+}

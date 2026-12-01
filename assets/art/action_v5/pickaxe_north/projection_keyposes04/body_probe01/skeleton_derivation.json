@@ -1,0 +1,84 @@
+{
+  "source": "assets/art/motion_v3/hero/idle/up/00.png",
+  "source_sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+  "canvas": [
+    64,
+    64
+  ],
+  "api_labels": [
+    "NOSE",
+    "NECK",
+    "RIGHT SHOULDER",
+    "RIGHT ELBOW",
+    "RIGHT ARM",
+    "LEFT SHOULDER",
+    "LEFT ELBOW",
+    "LEFT ARM",
+    "RIGHT HIP",
+    "RIGHT KNEE",
+    "RIGHT LEG",
+    "LEFT HIP",
+    "LEFT KNEE",
+    "LEFT LEG",
+    "RIGHT EYE",
+    "LEFT EYE",
+    "RIGHT EAR",
+    "LEFT EAR"
+  ],
+  "guide_to_api": {
+    "NECK": "neck",
+    "RIGHT SHOULDER": "shoulder_R",
+    "RIGHT ELBOW": "elbow_R",
+    "RIGHT ARM": "wrist_R",
+    "LEFT SHOULDER": "shoulder_L",
+    "LEFT ELBOW": "elbow_L",
+    "LEFT ARM": "wrist_L",
+    "RIGHT HIP": "hip_R",
+    "RIGHT KNEE": "knee_R",
+    "RIGHT LEG": "ankle_R",
+    "LEFT HIP": "hip_L",
+    "LEFT KNEE": "knee_L",
+    "LEFT LEG": "ankle_L"
+  },
+  "mapping": "RIGHT/LEFT follow the actor seen from behind, right is screen-right. ARM is wrist/palm and LEG is ankle, not the study thorax/pelvis/sole guides. Normalize native coordinates by 64.",
+  "face": "NOSE/EYES are inferred far-side anatomical points, not visible source pixels. They are behind neck/ears/torso in z and depth. No face is requested or allowed on the back of head. Ears use head-relative observed side positions.",
+  "reference_observed": {
+    "left_palm": [
+      18,
+      42
+    ],
+    "right_palm": [
+      44,
+      40
+    ],
+    "left_ankle": [
+      26,
+      55
+    ],
+    "right_ankle": [
+      36,
+      55
+    ],
+    "sole_left": [
+      26.5,
+      57
+    ],
+    "sole_right": [
+      35.5,
+      57
+    ]
+  },
+  "depth": "Reference palms are visible on outer silhouette. Raised/forward hands in proposed north mining poses are in front of torso in world depth, hence behind it on screen; generation must preserve actual full arms/palms even if composition occludes them. Depth tags are artist hypotheses, not source segmentation.",
+  "frame_order": [
+    "high_load",
+    "canonical_bridge",
+    "drive"
+  ],
+  "proposal": "../body_three_pose_proposal.json",
+  "limits": [
+    "Exactly three independent raw body samples, not a timing/cycle/transition proof.",
+    "Source reference skeleton matches literal idle, not high-load output skeleton.",
+    "Target ankles fixed but output foot pixels, identity, effort and real palms need visual review; model compliance is not assumed.",
+    "No held tools in generated body, no retouch, no curve/profile/clip/runtime/CoreAPI or GPU/Main."
+  ]
+}

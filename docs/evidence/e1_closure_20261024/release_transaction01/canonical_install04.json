@@ -1,0 +1,36 @@
+{
+  "schema": "canonical04_exact_installation",
+  "source_QA_sha256": "dc109e864969ed762b8c6c7a15492359bc1914b37a3a4eb0c9c20fb2318ebd6c",
+  "files": [
+    {
+      "target": "tools/test.ps1",
+      "source": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/test_wrapper04.ps1.txt",
+      "before": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a",
+      "after": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141"
+    },
+    {
+      "target": "tools/run_mining_release_regressions.py",
+      "source": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/run_mining_release_regressions04.py.txt",
+      "before": "b7519495cefd4a20573e07c93fad6bf25c2374a6288d0b9df63bd8ca1392ebaf",
+      "after": "2606dd9d1c551a96ded92a845f545355c04ac55ff60ab3a224a683edca012a43"
+    }
+  ],
+  "protected_before": {
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+    "scripts/mining_family_catalog.gd": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+    "assets/art/action_v6/mining_publication.json": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b",
+    "assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae"
+  },
+  "protected_after": {
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+    "scripts/mining_family_catalog.gd": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+    "assets/art/action_v6/mining_publication.json": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b",
+    "assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae"
+  },
+  "normal_pointer_changed": false,
+  "canonical_execution_pending": true
+}

@@ -1,0 +1,11 @@
+# NE2 e NE6 — insumos liberados somente para pilotos de controlador
+
+23/10/2026. Auditoria independente de410 verificações/zero falhas:22 inputs atuais, quatro saídas literais, metadados de cada rota, registro/pivô e cronologias racionais30/60/144. Li o inventário NE completo com vizinhos e duas pranchas próprias de seleção registradas, sem escala por silhueta. Não executei engine, gerei arte ou alterei bitmap de jogo. As pranchas CPU são análise, sem aprovação temporal.
+
+**NE2, R2→R3→W0→idle:** a extensão de R2 recolhe sob a pelve emR3 antes da plantadaW0. Braços fecham junto ao corpo, roupa/alça permanecem contínuas e a diferença de cabeça/troncoW0→idle pode representar extensão do assentamento. Não identifiquei incompatibilidade estática que impeça experimentar essa rota. No controlador, reter se a perna encurtar como telescópio, trocar apoio instantaneamente ou a cabeça saltar sem peso.35/40/65/75ms são hipótese215ms a observar, sem herdarNE3.
+
+**NE6, R6→R7→W4→idle:** R6 conserva o passo já lançado eR7 recolhe sem voltar paraR5 nem reabrirR0. A sobreposição das botas muda emR7→W4, mas as fontes permitem uma recolha seguida de apoio compacto; não há troca extrema de identidade/câmera na passagemW4→idle. Liberar o piloto para julgar esse cruzamento em movimento; reter se virar tesoura, arrasto ou segundo impulso.35/45/65/75ms total220ms, sem herdarNE7.
+
+O prefixo é a própria pose real de soltura, com metadados integralmente idênticos. Run tem registro0/0, walk0/3 e idle0/0 conforme catálogo; nenhum offset corretivo foi acrescentado. Os caminhos `dash/up_right` são a fonte de **run resolvida** e não significam reaproveitar o dash publicado como prova de parada. As quatro fontes aparecem antes do término nas três cronologias matemáticas, que não provam rasterGPU ou peso físico.
+
+**Gate limitado:** autoriza somente pilotos de controlador NE/source2 eNE/source6, com as candidatas b27eb02… e453a23a… literais, em memória opt-in. A cópia para caminho aceito pelo harness deve ser byte a byte e ter recibo; não editar conteúdo ou transferir parecer a outra rota. Root deverá provar saída/entrada idênticas, posição fracionária imóvel, pausa, interrupção, colisão e30/60/144, depois revisão temporal independente. Cobertura aceita permanece26/64; nenhuma parada parcial é publicada.

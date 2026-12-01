@@ -1,0 +1,27 @@
+{
+  "schema": "lv_touch_normal_rehearsal01",
+  "passed": true,
+  "restored": true,
+  "runs": {
+    "headless": {
+      "checks": 20,
+      "images": 0,
+      "report_sha256": "ba2c9a30b6c3472ab7d7ddbd2b54955a0f9a029eac6bc94ac97b6c2bc8a439eb"
+    },
+    "gpu": {
+      "checks": 27,
+      "images": 3,
+      "report_sha256": "a4a8b38655cb05dc22f1a166420918b0d034c471ac5c2fcc796d5f3d2dc756d6"
+    }
+  },
+  "receipt_sha256": "0a073357681a37bfc7f217fe66c6f383ddfe6c1389adaee047670220bd27a5ac",
+  "archive_sha256": "4fe5a61637b59af9573b9d7959a31c866bafc4730a5a5774512a3883ee4bde8e",
+  "fixed_reports_restored": 31,
+  "affected_suites": [
+    "test_motion_runstop64",
+    "test_touch_input_flow",
+    "test_integration",
+    "test_tools_input_flow",
+    "test_net_contact"
+  ]
+}

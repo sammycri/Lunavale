@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0.0",
+  "status": "props_approved_mineral_materials_candidate_pending_independent_review_and_input",
+  "profile_id": "lv47-pixel-camera1",
+  "geometry_revision": "kit_v1_candidates",
+  "world_units_per_source_pixel": 0.8392857142857143,
+  "existing_catalog": "res://assets/art/space_v1/manifest.json",
+  "existing_aliases": {
+    "house": "house",
+    "workshop": "workshop",
+    "ornamental_tree": "tree",
+    "arch": "arch",
+    "well": "well"
+  },
+  "terrain_catalog": "res://assets/art/pilot_v1/manifest.json",
+  "terrain_ids": [
+    "grass_tiles",
+    "water_tiles"
+  ],
+  "entries": {
+    "forest_tree": {
+      "path": "res://assets/art/kit_v1/sources/tree_mature_01_olive.png",
+      "sha256": "dbc01f86ca8ef2882d6d51c526241cd466d0fec4f8b6d0d268ea020a2ffec56d",
+      "native_canvas": [
+        192,
+        192
+      ],
+      "alpha_bbox": [
+        21,
+        7,
+        140,
+        177
+      ],
+      "pivot_native": [
+        88,
+        182
+      ],
+      "footprints_native": [
+        [
+          -11,
+          -10,
+          21,
+          10
+        ]
+      ],
+      "sort_offset_native": 0,
+      "geometry_units": "native_pixels",
+      "label": "Árvore silvestre de copa alongada",
+      "species_claim": "No botanical species assertion; generated tall connected broadleaf silhouette",
+      "review": "approved_kit_scope_by_root_and_animation",
+      "source_job_id": "9d872482-4371-4cf9-ba4d-0223e42f569d",
+      "derived_image_id": "362e46cd-c8af-493c-8f71-ba83e2514051",
+      "geometry_note": "Authored support inside the observed opaque lower trunk, excludes crown and lateral decorative roots. Native half-open rectangle x77..98,y172..182; every source pixel in the rectangle is opaque. Not alpha bbox or inferred3D volume."
+    }
+  },
+  "minerals": {
+    "stone": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/stone_01.json",
+      "geometry_sha256": "e924d206fd78425b427a8638140153c6e205a34bf99ffa6ebcb14778edaa2999",
+      "review": "candidate",
+      "art_review": "root_approved_appearance_palette_density_and_material_distinction; independent_review_and_real_material_input_flow_pending"
+    },
+    "copper": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/copper_01.json",
+      "geometry_sha256": "1d7788432212b958b856ea27f2f6a71229ff9c4358b9d66c83395ba171e4d936",
+      "review": "candidate",
+      "art_review": "root_approved_appearance_palette_density_and_material_distinction; independent_review_and_real_material_input_flow_pending"
+    },
+    "iron": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/iron_01.json",
+      "geometry_sha256": "15acb3c2e8ee28f366a22d7fdf5f1bad857e1a9056ad99b2edd3d46f20d9fc6f",
+      "review": "candidate",
+      "art_review": "root_approved_appearance_palette_density_and_material_distinction; independent_review_and_real_material_input_flow_pending"
+    },
+    "crystal": {
+      "geometry_path": "res://assets/art/kit_v1/geometry/crystal_01.json",
+      "geometry_sha256": "5991746fc82f2e12661baff5cb2d959b2bc0fb508033d3eceee116bae6b75e06",
+      "review": "candidate",
+      "art_review": "root_approved_appearance_palette_density_and_material_distinction; independent_review_and_real_material_input_flow_pending"
+    }
+  }
+}

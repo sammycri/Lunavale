@@ -1,0 +1,126 @@
+{
+  "job": {
+    "canvas": [
+      64,
+      64
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "south",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": true,
+    "require_clear_border": true,
+    "overview_scale": 6
+  },
+  "scene": {
+    "palette": {},
+    "layers": [
+      {
+        "id": "hands_front",
+        "name": "Body - hands_front literal complementary native pixels"
+      }
+    ],
+    "views": {
+      "south": {
+        "selections": {
+          "hands_front": {
+            "regions": [
+              [
+                20,
+                27,
+                24,
+                27
+              ],
+              [
+                19,
+                28,
+                24,
+                28
+              ],
+              [
+                18,
+                29,
+                24,
+                29
+              ],
+              [
+                17,
+                30,
+                25,
+                30
+              ],
+              [
+                17,
+                31,
+                28,
+                31
+              ],
+              [
+                17,
+                32,
+                28,
+                32
+              ],
+              [
+                18,
+                33,
+                27,
+                33
+              ],
+              [
+                19,
+                34,
+                27,
+                34
+              ],
+              [
+                20,
+                35,
+                26,
+                35
+              ],
+              [
+                22,
+                36,
+                25,
+                36
+              ],
+              [
+                22,
+                37,
+                24,
+                37
+              ]
+            ]
+          }
+        },
+        "nodes": {
+          "literal_part": {
+            "layer": "hands_front",
+            "at": [
+              0,
+              0
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "hands_front",
+                "method": "nearest"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

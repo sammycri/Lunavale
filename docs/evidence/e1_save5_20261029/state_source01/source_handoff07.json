@@ -1,0 +1,36 @@
+{
+  "schema": "lv_exploration_state_source_handoff_7",
+  "date": "2026-10-29",
+  "stage": "variant_type_boundary_successor_ready_for_native_validation",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "a5287051bd7f94b31ecb1e6f355a054db66498d37e653e834e700a45a7188b41",
+      "bytes": 19770
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "e5371f12177d7ba93f0487ae47118b7eefafee682be6a0d0d49274764a0e5b51",
+      "bytes": 23358
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/state_before_variant_guards07.gd.txt",
+      "sha256": "fa2f05e76bf150631921ab1400c925c27e6cebac3fcb6ab21785b5e759b7c56c",
+      "bytes": 18743
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_variant_guards07.gd.txt",
+      "sha256": "ce6dabd18809f0582219980e0e44c9c7702c3f04fd96381e878d0262aac6a35b",
+      "bytes": 19947
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/save5_01_false_pass_console07.txt",
+      "sha256": "c442af3542de3ab8feab7d0be2e9a69c403dd2e82f76ceff95f4ff3f5d22053b",
+      "bytes": 1514
+    }
+  ],
+  "reason": "Real Save5 suite produced native script errors for malformed integer seed/digest despite180false-green boolean checks. Require types before Variant/string comparisons and add40 malformed type controls. Schema and accepted-domain limits unchanged.",
+  "codec_ownership": "Root separately repairs public codec schema/policy/SHA type comparisons in managed worktree. This author did not alter codec.",
+  "agent_ran_godot": false,
+  "must_require_clean_native_console": true
+}

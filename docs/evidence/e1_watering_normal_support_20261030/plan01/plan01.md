@@ -1,0 +1,35 @@
+# Water32 normal: plano de suporte, sem instalação
+
+30/10/2026. Proposta somente; nenhum script, catálogo ou arquivo de produção alterado. Base: gate privado Water32 `ce0bc644…` (288 casos lógicos/99 guardas e 48 GPU/99, QA438487/0), Source02 `c1d57f3a…`, Main privado `01235beb…`, perfil `644c05f7…`, 93 PNGs, 100 amostras corporais e 64 equipamentos fortes. O gate permite preparar a integração; não equivale a publicação normal nem exportação.
+
+## Escolha da interface
+
+| Alternativa | Reaproveitamento e custo | Decisão proposta |
+| --- | --- | --- |
+| Inserir Water32 no manifest/cache global de SemanticMotion | Decoder e renderer servem, mas o leitor atual não valida família completa/hash/tamanho nem possui o cache100/64 e o contrato de fluxo. Ainda exigiria suporte adicional e edição do manifest de Hoe/Mining. | Reutilizar somente os decoders puros; manter esse manifest e seus consumidores intactos. |
+| Estender BodyActionFamily de Seed8 | Backend de textura já trata template e cache forte; porém configure/prepare exigem equipment_mode=none, grão solto e relógio320/160. | Reutilizar sua API estática de textura, sem alterar Seed8 ou aceitar equipamento no contrato body-only. |
+| Leitor normal de família rígida equipada | Transplantar o caminho validado, com configuração de produção e seleção atômica próprias. Não precisa duplicar Main ou criar outro compositor. | **Escolha recomendada.** Escopo inicial somente watering, sem prometer suporte universal a outras ferramentas. |
+
+## Arquivos e APIs propostos
+
+1. **Novo `scripts/rigid_action_family.gd`**: `configure(profile,resolver)->bool`, `prepare(direction,phase,feet,height,tier)->Dictionary`, `texture(path)->Texture2D`, `draw_prepared(canvas,presentation,tint)->bool`, `snapshot()->Dictionary`. Cache forte de93 texturas e decode único100 amostras/64 equipamentos. A seleção de quadro mantém o epsilon1e-14 e os relógios individuais12/16 chaves. Usa literalmente `SemanticMotion.decode_sample/decode_equipment` e `SemanticRenderer.prepare/resolve_commands/draw_commands`; nenhuma consulta a Game/ocupante/input/terreno. Reutiliza `BodyActionFamily.texture_result` exclusivamente como backend estático já normal: desenvolvimento exige PNG/hash/tamanho; template real exige ResourceLoader/Texture2D/tamanho, sem depender de PNG original ou confundir CTEX com hash do original. Sem flag para fingir template.
+2. **Novo `scripts/watering_publication.gd`**: pointer próprio fixo; `load_watering(resolver)` devolve selected/success/reason_code/motion/sources, com cache forte e status serializável. Leitor parametrizado privado somente para testes, como Seed8. Ausente mantém not_selected; presente inválido recusa a família inteira, limpa caches e informa erro, nunca cai para regador legado. Exigir exatamente8 direções×4 materiais/16 projeções por material, datasets/ids/relógios/canvas64/P32,60/registro real (N0,2)/densidade56 e93 fontes. Não selecionar por direção ou tier isoladamente.
+3. **Novo `scripts/watering_flow_binding.gd`**: cópia produtiva literal da função pura a07a… de binding aceita. Mesma célula/work_point capturados; clamp somente do endpoint copiado ao interior da célula, com ramo zero_delta literal. Não mover bico/corpo/regador nem alterar evento nativo. API `bind(captured,prepared)` permanece separada de prepare.
+4. **Dados novos**: `assets/art/rigid_actions_v1/watering/profile_approved01.json` e pointer `assets/art/rigid_actions_v1/watering/publication.json`. Perfil autocontido contém os mesmos actors/equipment/source_hashes/source_sizes/fluids/timelines/idle references do644c; metadata de release separa status aprovado da autoria histórica. Links/hashes de ancestrais e gate são proveniência, nunca arquivos abertos no runtime. Pointer carrega hash do perfil. Não copiar PNGs ou mudar os93 existentes.
+5. **Main normal: delta pequeno** em inicialização/status, ramo hero+watering antes do semantic/legado, exposição de amostra/equipamento para observadores e plano das marcas water. Reusar estado/tier/direção/fase/intent nativos já capturados. Novos helpers locais de apresentação podem substituir o wrapper privado, sem herança de tests/review e sem copiar Main. Ativação não depende de semantic_motion_preview. Seed8/Hoe32/Mining32 e ações não selecionadas seguem os ramos atuais.
+
+## Ponte obrigatória antes de ativar
+
+Produzir recibo de transformação reversível do Source02 para perfil final: payload runtime e93PNG literais; somente envelope/status/proveniência mudam. Remover do configure apenas leitura de ancestorJSON e pins de caminhos privados, substituídos pela validação do perfil aprovado autocontido. Preservar validação de esquema **antes** de decoder tipado. Conferir bool/int/float JSON numericamente, sem igualdade Arrayfloat↔Arrayint.
+
+Comparar saídas antiga/nova por32 pares, todas100 chaves, bordas±1µs, phase1 e origens fracionárias já usadas. Igualdade de canvas/registro/ordem de operaçõesF32/round/size/rig/tool origins/commands/depth/pegas/bico/Q25; não aceitar apenas aproximação dos pixels. O flow deve manter210≤t<290, padrão6/8 traços, offsets por vista/quadro, ordem atrás/frente e chegada1px. Tint deve ser aplicado uma vez ao corpo/ferramenta/fluxo/chegada, preservando o caminho WHITE aceito; testes adicionais com tint não branco. Binding recebe intentWORLD e pose no frame de desenho; não transformar viewport em célula.
+
+Main deve transportar o mesmo erro claro dos datasets selecionados (status+registro+marcador de diagnóstico), sem recolocar ferramenta antiga. Marcas water vão ao ground com lifetime/posição/evento literais; o Seed soil existente continua no seu ramo. Fluxo livre não significa sucesso: solo/custo3 só pelo contato nativo210, vazio/inválido/cancelamento como hoje.
+
+## Sequência de conclusão e testes focados
+
+- **Primeiro**, root revisa interface; outro agente valida código/perfil candidato, sem pointer normal. Teste de reader/ponte cobre93texturas fortes,100/64decode único, cache estável, schema/hash/rect/dataset/tier/direção inválidos, família parcial recusada, falta de recurso/Texture2D/tamanho e selected-invalid sem fallback. Exercitar os dois helpers reais de backend com fixtures ResourceLoader; isso não prova PCK/template executado.
+- **Depois**, uma execução normal pelo reader candidato e pelo Main normal mínimo, com pares/relógios/guardas existentes da família completa. Comparação de PNGs nativos selecionados com privado, incluindo N/cabelo, S idle dedup, diagonais, EDGE, solo, tint, intro/retorno. Não repetir auditoria óptica inteira quando payload literal e ponte comprovam equivalência; nem usar só números para aceitar arte.
+- **Por fim**, gate independente permite troca atômica apenas do pointer Water32, seguido de teste normal sem injeção/preview e regressões exigidas por root. Snapshot/restauração de pointer/perfil/cache/fixedreports e rollback documentados. Invariantes Seed/Hoe/Mining/personal project devem ser exatas. Sem publicação parcial e sem exportação nesta etapa.
+
+Nenhuma etapa deste plano está executada. Ele não conclui E1 e não transfere aceite de Water32 para mineração ou outras famílias.

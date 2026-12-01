@@ -1,0 +1,1116 @@
+{
+	"body_scale_errors": [],
+	"capture": false,
+	"checks": 227,
+	"failures": [],
+	"hashes_stable": true,
+	"observations": [
+		{
+			"contact_error": 0.208245411515236,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "normal",
+			"origin": "(629.5004, 657.834)",
+			"primary_error": 0.650383353233337,
+			"q": "(654.5004, 657.834)",
+			"rate": 30,
+			"secondary_error": 0.656195342540741
+		},
+		{
+			"contact_error": 0.536047399044037,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "frozen",
+			"origin": "(625.3141, 624.4214)",
+			"primary_error": 0.770488679409027,
+			"q": "(650.3141, 624.4214)",
+			"rate": 30,
+			"secondary_error": 0.758369028568268
+		},
+		{
+			"contact_error": 0.481675148010254,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "pause",
+			"origin": "(629.0474, 592.7427)",
+			"primary_error": 0.650383353233337,
+			"q": "(654.0474, 592.7427)",
+			"rate": 30,
+			"secondary_error": 0.656195342540741
+		},
+		{
+			"contact_error": 0.201668471097946,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "normal",
+			"origin": "(627.6337, 655.1941)",
+			"primary_error": 0.641501247882843,
+			"q": "(652.6337, 655.1941)",
+			"rate": 60,
+			"secondary_error": 0.693282842636108
+		},
+		{
+			"contact_error": 0.277676075696945,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "frozen",
+			"origin": "(626.8605, 626.1553)",
+			"primary_error": 0.641501247882843,
+			"q": "(651.8605, 626.1553)",
+			"rate": 60,
+			"secondary_error": 0.693282842636108
+		},
+		{
+			"contact_error": 0.662102401256561,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "pause",
+			"origin": "(626.0872, 594.4766)",
+			"primary_error": 0.641501247882843,
+			"q": "(651.0872, 594.4766)",
+			"rate": 60,
+			"secondary_error": 0.693282842636108
+		},
+		{
+			"contact_error": 0.375864297151566,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "normal",
+			"origin": "(627.4148, 656.2966)",
+			"primary_error": 0.641501247882843,
+			"q": "(652.4148, 656.2966)",
+			"rate": 144,
+			"secondary_error": 0.693282842636108
+		},
+		{
+			"contact_error": 0.509547472000122,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "frozen",
+			"origin": "(624.8926, 626.5525)",
+			"primary_error": 0.650383353233337,
+			"q": "(649.8926, 626.5525)",
+			"rate": 144,
+			"secondary_error": 0.656195342540741
+		},
+		{
+			"contact_error": 0.345427989959717,
+			"frame": 7,
+			"kind": "real_contact",
+			"label": "pause",
+			"origin": "(624.5704, 594.6532)",
+			"primary_error": 0.650383353233337,
+			"q": "(649.5704, 594.6532)",
+			"rate": 144,
+			"secondary_error": 0.656195342540741
+		}
+	],
+	"personal_save_accessed": false,
+	"runs": [
+		{
+			"actual_spawn": "(800.0, 510.0)",
+			"capture_fps": 30,
+			"cases": [
+				{
+					"cell": "(20, 20)",
+					"label": "normal",
+					"origin": "(629.5004, 657.834)",
+					"q": "(654.5004, 657.834)",
+					"tier": 0
+				},
+				{
+					"cell": "(20, 19)",
+					"label": "frozen",
+					"origin": "(625.3141, 624.4214)",
+					"q": "(650.3141, 624.4214)",
+					"tier": 0
+				},
+				{
+					"cell": "(20, 18)",
+					"label": "pause",
+					"origin": "(629.0474, 592.7427)",
+					"q": "(654.0474, 592.7427)",
+					"tier": 0
+				},
+				{
+					"cell": "(18, 18)",
+					"label": "cancel",
+					"origin": "(564.1436, 592.7427)",
+					"q": "(589.1436, 592.7427)",
+					"tier": 0
+				}
+			],
+			"clock_fixture": "08:00 after prologue",
+			"contacts": [
+				{
+					"energy": 97.0,
+					"intent": {
+						"cell": "(20, 20)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(629.5004, 657.834)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 1,
+						"tier": 0,
+						"work_point": "(654.5004, 657.834)"
+					},
+					"label": "normal",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(638.0, 632.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (603.0, 607.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(638.0, 632.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (603.0, 607.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.208245411515236,
+						"contact_expected": "(654.5004, 657.834)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.555555555555555,
+						"primary_error": 0.650383353233337,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.656195342540741,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(654.6356, 657.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.186666666666667
+				},
+				{
+					"energy": 95.8,
+					"intent": {
+						"cell": "(20, 19)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(625.3141, 624.4214)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 2,
+						"tier": 0,
+						"work_point": "(650.3141, 624.4214)"
+					},
+					"label": "frozen",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(634.0, 598.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (598.0, 574.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(634.0, 598.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (598.0, 574.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.536047399044037,
+						"contact_expected": "(650.3141, 624.4214)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.555555555555555,
+						"primary_error": 0.770488679409027,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.758369028568268,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(650.6356, 623.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.186666666666667
+				},
+				{
+					"energy": 94.8000000000001,
+					"intent": {
+						"cell": "(20, 18)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(629.0474, 592.7427)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 3,
+						"tier": 0,
+						"work_point": "(654.0474, 592.7427)"
+					},
+					"label": "pause",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(637.0, 567.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (602.0, 542.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(637.0, 567.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (602.0, 542.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.481675148010254,
+						"contact_expected": "(654.0474, 592.7427)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.555555555555555,
+						"primary_error": 0.650383353233337,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.656195342540741,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(653.6356, 592.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.186666666666667
+				}
+			],
+			"events": 172,
+			"frames": [],
+			"interruptions": [],
+			"position_policy": "No actor assignment; new-game arrival and keyboard movement only",
+			"rate": 30,
+			"simulated_seconds": 6.83333333333332,
+			"teardown": {
+				"released": true,
+				"retained": [],
+				"retained_before_free": [],
+				"tracked_resources": 2,
+				"wait_after_free_ms": 359
+			},
+			"trace": [
+				{
+					"dt": 0.0333333333333333,
+					"event": "driver_started",
+					"frame": 0,
+					"geometry_inspection": true,
+					"input": "InputEventKey/Mouse -> Input.parse_input_event",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 0,
+					"label": "Nova história",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 0,
+					"label": "Abrir a porta para o amanhã",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 143,
+					"label": "Continuar",
+					"position": [
+						629.047424316406,
+						592.74267578125
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 4.767
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 190,
+					"label": "Menu principal",
+					"position": [
+						564.1435546875,
+						592.74267578125
+					],
+					"region": "farm",
+					"tabs": 6,
+					"time": 6.333
+				}
+			],
+			"updates": 205
+		},
+		{
+			"actual_spawn": "(800.0, 510.0)",
+			"capture_fps": 30,
+			"cases": [
+				{
+					"cell": "(20, 20)",
+					"label": "normal",
+					"origin": "(627.6337, 655.1941)",
+					"q": "(652.6337, 655.1941)",
+					"tier": 0
+				},
+				{
+					"cell": "(20, 19)",
+					"label": "frozen",
+					"origin": "(626.8605, 626.1553)",
+					"q": "(651.8605, 626.1553)",
+					"tier": 0
+				},
+				{
+					"cell": "(20, 18)",
+					"label": "pause",
+					"origin": "(626.0872, 594.4766)",
+					"q": "(651.0872, 594.4766)",
+					"tier": 0
+				},
+				{
+					"cell": "(18, 18)",
+					"label": "cancel",
+					"origin": "(564.5964, 591.8367)",
+					"q": "(589.5964, 591.8367)",
+					"tier": 0
+				}
+			],
+			"clock_fixture": "08:00 after prologue",
+			"contacts": [
+				{
+					"energy": 97.0,
+					"intent": {
+						"cell": "(20, 20)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(627.6337, 655.1941)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 1,
+						"tier": 0,
+						"work_point": "(652.6337, 655.1941)"
+					},
+					"label": "normal",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(636.0, 629.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (601.0, 605.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(636.0, 629.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (601.0, 605.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.201668471097946,
+						"contact_expected": "(652.6337, 655.1941)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.515873015873016,
+						"primary_error": 0.641501247882843,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.693282842636108,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(652.6356, 654.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.203333333333333
+				},
+				{
+					"energy": 95.7999999999999,
+					"intent": {
+						"cell": "(20, 19)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(626.8605, 626.1553)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 2,
+						"tier": 0,
+						"work_point": "(651.8605, 626.1553)"
+					},
+					"label": "frozen",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(635.0, 600.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (600.0, 576.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(635.0, 600.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (600.0, 576.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.277676075696945,
+						"contact_expected": "(651.8605, 626.1553)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.515873015873016,
+						"primary_error": 0.641501247882843,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.693282842636108,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(651.6356, 625.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.203333333333333
+				},
+				{
+					"energy": 94.5999999999998,
+					"intent": {
+						"cell": "(20, 18)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(626.0872, 594.4766)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 3,
+						"tier": 0,
+						"work_point": "(651.0872, 594.4766)"
+					},
+					"label": "pause",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(634.0, 568.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (599.0, 544.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(634.0, 568.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (599.0, 544.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.662102401256561,
+						"contact_expected": "(651.0872, 594.4766)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.515873015873016,
+						"primary_error": 0.641501247882843,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.693282842636108,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(650.6356, 593.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.203333333333333
+				}
+			],
+			"events": 288,
+			"frames": [],
+			"interruptions": [],
+			"position_policy": "No actor assignment; new-game arrival and keyboard movement only",
+			"rate": 60,
+			"simulated_seconds": 6.54999999999998,
+			"teardown": {
+				"released": true,
+				"retained": [],
+				"retained_before_free": [],
+				"tracked_resources": 2,
+				"wait_after_free_ms": 359
+			},
+			"trace": [
+				{
+					"dt": 0.0166666666666667,
+					"event": "driver_started",
+					"frame": 0,
+					"geometry_inspection": true,
+					"input": "InputEventKey/Mouse -> Input.parse_input_event",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 0,
+					"label": "Nova história",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 0,
+					"label": "Abrir a porta para o amanhã",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 280,
+					"label": "Continuar",
+					"position": [
+						626.087219238281,
+						594.4765625
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 4.667
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 363,
+					"label": "Menu principal",
+					"position": [
+						564.596435546875,
+						591.836669921875
+					],
+					"region": "farm",
+					"tabs": 6,
+					"time": 6.05
+				}
+			],
+			"updates": 393
+		},
+		{
+			"actual_spawn": "(800.0, 510.0)",
+			"capture_fps": 30,
+			"cases": [
+				{
+					"cell": "(20, 20)",
+					"label": "normal",
+					"origin": "(627.4148, 656.2966)",
+					"q": "(652.4148, 656.2966)",
+					"tier": 0
+				},
+				{
+					"cell": "(20, 19)",
+					"label": "frozen",
+					"origin": "(624.8926, 626.5525)",
+					"q": "(649.8926, 626.5525)",
+					"tier": 0
+				},
+				{
+					"cell": "(20, 18)",
+					"label": "pause",
+					"origin": "(624.5704, 594.6532)",
+					"q": "(649.5704, 594.6532)",
+					"tier": 0
+				},
+				{
+					"cell": "(18, 18)",
+					"label": "cancel",
+					"origin": "(563.4877, 591.9033)",
+					"q": "(588.4877, 591.9033)",
+					"tier": 0
+				}
+			],
+			"clock_fixture": "08:00 after prologue",
+			"contacts": [
+				{
+					"energy": 97.0,
+					"intent": {
+						"cell": "(20, 20)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(627.4148, 656.2966)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 1,
+						"tier": 0,
+						"work_point": "(652.4148, 656.2966)"
+					},
+					"label": "normal",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(636.0, 630.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (601.0, 606.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(636.0, 630.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (601.0, 606.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.375864297151566,
+						"contact_expected": "(652.4148, 656.2966)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.512566137566136,
+						"primary_error": 0.641501247882843,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.693282842636108,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(652.6356, 655.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.204722222222223
+				},
+				{
+					"energy": 94.9583333333334,
+					"intent": {
+						"cell": "(20, 19)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(624.8926, 626.5525)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 2,
+						"tier": 0,
+						"work_point": "(649.8926, 626.5525)"
+					},
+					"label": "frozen",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(633.0, 601.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (598.0, 576.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(633.0, 601.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (598.0, 576.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.509547472000122,
+						"contact_expected": "(649.8926, 626.5525)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.512566137566136,
+						"primary_error": 0.650383353233337,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.656195342540741,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(649.6356, 626.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.204722222222223
+				},
+				{
+					"energy": 93.666666666667,
+					"intent": {
+						"cell": "(20, 18)",
+						"family": "hoe",
+						"heading": "(1.0, 0.0)",
+						"origin": "(624.5704, 594.6532)",
+						"region": "farm",
+						"revision": "work-intent-1",
+						"sequence": 3,
+						"tier": 0,
+						"work_point": "(649.5704, 594.6532)"
+					},
+					"label": "pause",
+					"pose": {
+						"commands": [
+							{
+								"depth": -10,
+								"destination": "[P: (-14.0, 1.0), S: (40.0, 21.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(633.0, 569.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 43.0), S: (40.0, 21.0)]"
+							},
+							{
+								"depth": 0,
+								"destination": "[P: (598.0, 544.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							},
+							{
+								"depth": 10,
+								"destination": "[P: (-14.0, -42.0), S: (40.0, 43.0)]",
+								"factor": 0.839285714285714,
+								"kind": "equipment",
+								"origin": "(633.0, 569.0)",
+								"path": "res://assets/art/action_v5/equipment/hoe_starter_east.png",
+								"rotation": 2.18166156499291,
+								"source": "[P: (0.0, 0.0), S: (40.0, 43.0)]"
+							},
+							{
+								"depth": 20,
+								"destination": "[P: (598.0, 544.0), S: (54.0, 54.0)]",
+								"kind": "body",
+								"path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png",
+								"source": "[P: (128.0, 64.0), S: (64.0, 64.0)]"
+							}
+						],
+						"contact_error": 0.345427989959717,
+						"contact_expected": "(649.5704, 594.6532)",
+						"contact_frame": 7,
+						"family": "hoe",
+						"phase": 0.512566137566136,
+						"primary_error": 0.650383353233337,
+						"reason_code": "",
+						"sample_frame": 7,
+						"scale": 0.839285714285714,
+						"secondary_error": 0.656195342540741,
+						"tier": 0,
+						"valid": true,
+						"working_edge": "(649.6356, 594.9924)"
+					},
+					"rendered_steel": {},
+					"tool_timer": 0.204722222222223
+				}
+			],
+			"events": 240,
+			"frames": [],
+			"interruptions": [],
+			"position_policy": "No actor assignment; new-game arrival and keyboard movement only",
+			"rate": 144,
+			"simulated_seconds": 6.11805555555567,
+			"teardown": {
+				"released": true,
+				"retained": [],
+				"retained_before_free": [],
+				"tracked_resources": 2,
+				"wait_after_free_ms": 359
+			},
+			"trace": [
+				{
+					"dt": 0.00694444444444444,
+					"event": "driver_started",
+					"frame": 0,
+					"geometry_inspection": true,
+					"input": "InputEventKey/Mouse -> Input.parse_input_event",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 0,
+					"label": "Nova história",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 0,
+					"label": "Abrir a porta para o amanhã",
+					"position": [
+						800.0,
+						510.0
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 0.0
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 645,
+					"label": "Continuar",
+					"position": [
+						624.570434570313,
+						594.653198242188
+					],
+					"region": "farm",
+					"tabs": 0,
+					"time": 4.479
+				},
+				{
+					"event": "keyboard_button",
+					"frame": 809,
+					"label": "Menu principal",
+					"position": [
+						563.487670898438,
+						591.903259277344
+					],
+					"region": "farm",
+					"tabs": 6,
+					"time": 5.618
+				}
+			],
+			"updates": 881
+		}
+	],
+	"scope": "Independent E starter candidate installed only in SemanticMotion test memory. Real Main with normal mineral startup, title/prologue and keyboard InputEvents, original farm/canter area; one actual new-game spawn per rate and all subsequent displacement through normal movement. Clock fixture08:00. Thirty/sixty/144 simulation updates, graphical capture30fps when requested. Successful/contact, slot/tier-change adversary, pause/resume and normal pause-to-title cancellation. Tier3 is an explicit state adversary after tier0 capture, never a claim of tier3 gesture artwork; tiers1-3 remain absent. No publication or S/N approval is performed by this script.",
+	"sources_after": {
+		"res://assets/art/action_v5/equipment/hoe_starter_east.png": "c33c2e0a1b427e8473022d70c49ba06a153629fc415f0abb80a15d861da5212a",
+		"res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png": "a23c4b805359e680068067556993e0369db3d8bd34c88374db2ad3d9e83760f6",
+		"res://assets/art/action_v5/hoe_east/skeleton_02/sequence/fixture.json": "014f6b7bfe762c0bb52c22697e8541a1981d7221c54e5706f2bc2ba0931902f4",
+		"res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png": "cab4a8e2a83a118ccba7a0fc1cfdd118196780df353b4f3d1fdb9cc02f623cdc",
+		"res://assets/art/action_v5/manifest.json": "3d60269f59a20143cda14ea30a4a59d3f4e6edf09124ef0f0b649481e0dbf0f3",
+		"res://assets/art/motion_v3/actions.json": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+		"res://assets/art/motion_v3/catalog.json": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+		"res://assets/art/motion_v3/hero/idle/right/00.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+		"res://assets/art/motion_v4/catalog.json": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+		"res://project.godot": "245f2362098c88f24fd1bcf17f4bf310306f94ff3698093c95936e45af0850ae",
+		"res://scripts/action_definitions.gd": "d4f1e2f7984a4d948ae44c75f4a5029826d3a349c077c100966011d05f9ac58a",
+		"res://scripts/actor_motion_catalog.gd": "647ae3a305f7b4e8ec4c5ad698cef05ed3f3eb0abdceeaa2beef37fc50e6c206",
+		"res://scripts/art_library.gd": "a2af982a2560860100c16aa0e074eac981bb55163644cd5072df2c1ecbc17455",
+		"res://scripts/game_state.gd": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+		"res://scripts/main.gd": "67eaccfea0a9ee4ed72a761b7b3bf61b9b36548bfdd43cff9cc67cf8fcf29b5c",
+		"res://scripts/resource_geometry.gd": "6211be58a045012a80f633e16a28b02a5968421c3142e7de6b5ef0c7dd546b42",
+		"res://scripts/semantic_motion.gd": "b9abc97ea52717b917aaed2738e8cd032c661120d8eca08607f66680f5ccfcf9",
+		"res://scripts/semantic_renderer.gd": "998a1f4305b151fcfc45b2547fb56898ec80afd0512f27a27e63e56f7812e049",
+		"res://scripts/work_intent.gd": "0b6eeb601cb6f2a0f4a8ec49f92f5f644fe24030ff65eb309ec9da367f214010",
+		"res://scripts/world.gd": "c24c137931abd3d9e8ef3f39b3ab9c2f32ad97b26d80fe83792c17050e6e8cf0",
+		"res://tests/real_input_driver.gd": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+		"res://tests/scene_shutdown.gd": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b",
+		"res://tests/test_hoe_pilot_flow.gd": "1b508a0b69099e403d7fc16d534e6e4f3eb971f94914be44ae36351ec6d820dd"
+	},
+	"sources_before": {
+		"res://assets/art/action_v5/equipment/hoe_starter_east.png": "c33c2e0a1b427e8473022d70c49ba06a153629fc415f0abb80a15d861da5212a",
+		"res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png": "a23c4b805359e680068067556993e0369db3d8bd34c88374db2ad3d9e83760f6",
+		"res://assets/art/action_v5/hoe_east/skeleton_02/sequence/fixture.json": "014f6b7bfe762c0bb52c22697e8541a1981d7221c54e5706f2bc2ba0931902f4",
+		"res://assets/art/action_v5/hoe_east/skeleton_02/sequence/hands_atlas.png": "cab4a8e2a83a118ccba7a0fc1cfdd118196780df353b4f3d1fdb9cc02f623cdc",
+		"res://assets/art/action_v5/manifest.json": "3d60269f59a20143cda14ea30a4a59d3f4e6edf09124ef0f0b649481e0dbf0f3",
+		"res://assets/art/motion_v3/actions.json": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+		"res://assets/art/motion_v3/catalog.json": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+		"res://assets/art/motion_v3/hero/idle/right/00.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+		"res://assets/art/motion_v4/catalog.json": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+		"res://project.godot": "245f2362098c88f24fd1bcf17f4bf310306f94ff3698093c95936e45af0850ae",
+		"res://scripts/action_definitions.gd": "d4f1e2f7984a4d948ae44c75f4a5029826d3a349c077c100966011d05f9ac58a",
+		"res://scripts/actor_motion_catalog.gd": "647ae3a305f7b4e8ec4c5ad698cef05ed3f3eb0abdceeaa2beef37fc50e6c206",
+		"res://scripts/art_library.gd": "a2af982a2560860100c16aa0e074eac981bb55163644cd5072df2c1ecbc17455",
+		"res://scripts/game_state.gd": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+		"res://scripts/main.gd": "67eaccfea0a9ee4ed72a761b7b3bf61b9b36548bfdd43cff9cc67cf8fcf29b5c",
+		"res://scripts/resource_geometry.gd": "6211be58a045012a80f633e16a28b02a5968421c3142e7de6b5ef0c7dd546b42",
+		"res://scripts/semantic_motion.gd": "b9abc97ea52717b917aaed2738e8cd032c661120d8eca08607f66680f5ccfcf9",
+		"res://scripts/semantic_renderer.gd": "998a1f4305b151fcfc45b2547fb56898ec80afd0512f27a27e63e56f7812e049",
+		"res://scripts/work_intent.gd": "0b6eeb601cb6f2a0f4a8ec49f92f5f644fe24030ff65eb309ec9da367f214010",
+		"res://scripts/world.gd": "c24c137931abd3d9e8ef3f39b3ab9c2f32ad97b26d80fe83792c17050e6e8cf0",
+		"res://tests/real_input_driver.gd": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+		"res://tests/scene_shutdown.gd": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b",
+		"res://tests/test_hoe_pilot_flow.gd": "1b508a0b69099e403d7fc16d534e6e4f3eb971f94914be44ae36351ec6d820dd"
+	}
+}

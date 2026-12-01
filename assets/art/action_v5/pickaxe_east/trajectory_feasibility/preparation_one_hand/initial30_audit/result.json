@@ -1,0 +1,3655 @@
+{
+  "status": "30deg_preparation_hypothesis_only_no_shared_profile_or_bitmap_modified",
+  "source_opaque_pixels": 317,
+  "unique_opaque_quad_corners": 403,
+  "analytic_extrema_evaluated": 912,
+  "worst_quad_vertex": {
+    "corner": [
+      16,
+      54
+    ],
+    "phase": 0.0,
+    "rotation_degrees": 29.999999999999996,
+    "y_relative_to_feet": -3.6492191249270043
+  },
+  "worst_including_any_origin_rounding_plus_half_logical_pixel": -3.1492191249270043,
+  "continuous_floor_clearance_proved": true,
+  "proof": "Every nontransparent source pixel is represented by its complete unit quad. For every unique vertex evaluate both endpoints and every derivative zero of y(u)=-33+6u+s*(dx*sin(theta)+dy*cos(theta)), theta=30+60u. A rigid affine map attains each quad's maxY at a vertex. Origin rounding can add at most0.5logicalpx. No selected tail-only approximation.",
+  "primary_minimum_elbow_degrees": 68.96037910505613,
+  "free_secondary_minimum_elbow_degrees": 51.18638352443941,
+  "free_secondary_waypoints_native": [
+    {
+      "phase": 0.0,
+      "hand": [
+        43,
+        38
+      ]
+    },
+    {
+      "phase": 0.08,
+      "hand": [
+        41,
+        28
+      ]
+    },
+    {
+      "phase": 0.16,
+      "hand": [
+        35.35930737868766,
+        21.737199354928332
+      ]
+    },
+    {
+      "phase": 0.18,
+      "hand": [
+        35.62412097935256,
+        18.737601612353345
+      ]
+    },
+    {
+      "phase": 0.2,
+      "hand": [
+        36.06382978723404,
+        17.829787234042556
+      ]
+    }
+  ],
+  "reference_occlusion_probe": [
+    {
+      "phase": 0.0,
+      "primary": [
+        26.13761830258114,
+        35.59943535087187
+      ],
+      "secondary_grip": [
+        30.13761830258114,
+        28.67123212059636
+      ],
+      "primary_center_under_reference_body_alpha": true,
+      "visible_opaque_source_centers_if_whole_tool_behind_reference": 100,
+      "visible_steel_source_centers_if_whole_tool_behind_reference": 6,
+      "steel_source_centers": 84,
+      "steel_native_center_bbox": [
+        28.160376966628966,
+        9.899762150584245,
+        46.480885042317745,
+        21.363863765722
+      ]
+    },
+    {
+      "phase": 0.08,
+      "primary": [
+        23.71901192560041,
+        28.9693163908923
+      ],
+      "secondary_grip": [
+        30.19114788059999,
+        24.267034372552516
+      ],
+      "primary_center_under_reference_body_alpha": false,
+      "visible_opaque_source_centers_if_whole_tool_behind_reference": 161,
+      "visible_steel_source_centers_if_whole_tool_behind_reference": 30,
+      "steel_source_centers": 84,
+      "steel_native_center_bbox": [
+        34.71990041350834,
+        8.058486767749653,
+        49.566351668730064,
+        24.2388266552486
+      ]
+    },
+    {
+      "phase": 0.16,
+      "primary": [
+        25.534126572817218,
+        21.40049288147041
+      ],
+      "secondary_grip": [
+        33.35930737868766,
+        19.737199354928332
+      ],
+      "primary_center_under_reference_body_alpha": true,
+      "visible_opaque_source_centers_if_whole_tool_behind_reference": 208,
+      "visible_steel_source_centers_if_whole_tool_behind_reference": 82,
+      "steel_source_centers": 84,
+      "steel_native_center_bbox": [
+        43.61099132509152,
+        7.430077631099669,
+        53.93111242077508,
+        26.993029645775778
+      ]
+    },
+    {
+      "phase": 0.18,
+      "primary": [
+        26.667945816406373,
+        19.57382931849457
+      ],
+      "secondary_grip": [
+        34.62412097935256,
+        18.737601612353345
+      ],
+      "primary_center_under_reference_body_alpha": true,
+      "visible_opaque_source_centers_if_whole_tool_behind_reference": 207,
+      "visible_steel_source_centers_if_whole_tool_behind_reference": 84,
+      "steel_source_centers": 84,
+      "steel_native_center_bbox": [
+        46.06262427041327,
+        7.773980888973771,
+        55.2731409925713,
+        27.664418796339238
+      ]
+    },
+    {
+      "phase": 0.2,
+      "primary": [
+        28.06382978723404,
+        17.829787234042556
+      ],
+      "secondary_grip": [
+        36.06382978723404,
+        17.829787234042556
+      ],
+      "primary_center_under_reference_body_alpha": true,
+      "visible_opaque_source_centers_if_whole_tool_behind_reference": 204,
+      "visible_steel_source_centers_if_whole_tool_behind_reference": 84,
+      "steel_source_centers": 84,
+      "steel_native_center_bbox": [
+        48.56382978723404,
+        8.329787234042554,
+        56.56382978723404,
+        28.329787234042556
+      ]
+    }
+  ],
+  "probe_limit": "Counts of source-pixel centers against reference alpha at native density, not a GPU raster count or authored-hand proof. Body is fixed M25 reference; final poses do not exist.",
+  "samples": [
+    {
+      "phase": 0.0,
+      "primary": [
+        26.13761830258114,
+        35.59943535087187
+      ],
+      "grip_secondary": [
+        30.13761830258114,
+        28.67123212059636
+      ],
+      "free_secondary": [
+        43.0,
+        38.0
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.108888598657739,
+        "margin": 6.758507245013472,
+        "elbow_internal_degrees": 68.96037910505613
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 10.0,
+        "margin": 5.352682669443155,
+        "elbow_internal_degrees": 81.11806425121055
+      }
+    },
+    {
+      "phase": 0.0015625,
+      "primary": [
+        26.05347600911579,
+        35.48985329539322
+      ],
+      "grip_secondary": [
+        30.110022742616728,
+        28.594606483355022
+      ],
+      "free_secondary": [
+        42.9609375,
+        37.8046875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.127213493276665,
+        "margin": 6.740182350394546,
+        "elbow_internal_degrees": 69.125447892727
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.852457706154464,
+        "margin": 5.500224963288691,
+        "elbow_internal_degrees": 79.67009978463685
+      }
+    },
+    {
+      "phase": 0.003125,
+      "primary": [
+        25.970691209085093,
+        35.3792837795634
+      ],
+      "grip_secondary": [
+        30.083513162630865,
+        28.517454899561226
+      ],
+      "free_secondary": [
+        42.921875,
+        37.609375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.145924014653222,
+        "margin": 6.72147182901799,
+        "elbow_internal_degrees": 69.29414518336802
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.706760088013406,
+        "margin": 5.645922581429749,
+        "elbow_internal_degrees": 78.25493557601717
+      }
+    },
+    {
+      "phase": 0.004687500000000001,
+      "primary": [
+        25.88927193561006,
+        35.26773794227218
+      ],
+      "grip_secondary": [
+        30.05809382912225,
+        28.439786271370174
+      ],
+      "free_secondary": [
+        42.8828125,
+        37.4140625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.165014832415283,
+        "margin": 6.7023810112559286,
+        "elbow_internal_degrees": 69.46643348671162
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.562991460001546,
+        "margin": 5.789691209441608,
+        "elbow_internal_degrees": 76.87217858021228
+      }
+    },
+    {
+      "phase": 0.00625,
+      "primary": [
+        25.809226130414046,
+        35.15522698775657
+      ],
+      "grip_secondary": [
+        30.03376893561699,
+        28.36160953554394
+      ],
+      "free_secondary": [
+        42.84375,
+        37.21875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.184480818340937,
+        "margin": 6.682915025330274,
+        "elbow_internal_degrees": 69.6422772755713
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.421240132010222,
+        "margin": 5.9314425374329325,
+        "elbow_internal_degrees": 75.52153767825006
+      }
+    },
+    {
+      "phase": 0.0078125,
+      "primary": [
+        25.730561643291182,
+        35.04176218485102
+      ],
+      "grip_secondary": [
+        30.010542602387957,
+        28.28293366285336
+      ],
+      "free_secondary": [
+        42.8046875,
+        37.0234375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.204317046598227,
+        "margin": 6.663078797072984,
+        "elbow_internal_degrees": 69.8216429923469
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.28159853091387,
+        "margin": 6.071084138529285,
+        "elbow_internal_degrees": 74.20281784312981
+      }
+    },
+    {
+      "phase": 0.009375000000000001,
+      "primary": [
+        25.653286231581014,
+        34.927354866233074
+      ],
+      "grip_secondary": [
+        29.988418876179026,
+        28.20376765747757
+      ],
+      "free_secondary": [
+        42.765625,
+        36.828125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.22451879380381,
+        "margin": 6.642877049867401,
+        "elbow_internal_degrees": 70.00449905458704
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.14416331089127,
+        "margin": 6.208519358551884,
+        "elbow_internal_degrees": 72.91591506857807
+      }
+    },
+    {
+      "phase": 0.010937500000000001,
+      "primary": [
+        25.577407559649245,
+        34.812016427664915
+      ],
+      "grip_secondary": [
+        29.967401729934174,
+        28.12412055640134
+      ],
+      "free_secondary": [
+        42.7265625,
+        36.6328125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.2450815389071,
+        "margin": 6.622314304764112,
+        "elbow_internal_degrees": 70.19081585966148
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.009035449289923,
+        "margin": 6.3436472201532315,
+        "elbow_internal_degrees": 71.66081191694259
+      }
+    },
+    {
+      "phase": 0.0125,
+      "primary": [
+        25.502933198374762,
+        34.6957583272306
+      ],
+      "grip_secondary": [
+        29.94749506253158,
+        28.044001428810237
+      ],
+      "free_secondary": [
+        42.6875,
+        36.4375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.266000962906062,
+        "margin": 6.601394880765149,
+        "elbow_internal_degrees": 70.38056578859297
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.876320324323588,
+        "margin": 6.476362345119567,
+        "elbow_internal_degrees": 70.43757355886886
+      }
+    },
+    {
+      "phase": 0.0140625,
+      "primary": [
+        25.429870624642916,
+        34.57859208456915
+      ],
+      "grip_secondary": [
+        29.928702698522702,
+        27.963419375483582
+      ],
+      "free_secondary": [
+        42.6484375,
+        36.2421875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.287272948400913,
+        "margin": 6.580122895270298,
+        "elbow_internal_degrees": 70.5737232091006
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.746127770422891,
+        "margin": 6.606554899020264,
+        "elbow_internal_degrees": 69.24634418996209
+      }
+    },
+    {
+      "phase": 0.015625,
+      "primary": [
+        25.35822722084503,
+        34.4605292801035
+      ],
+      "grip_secondary": [
+        29.911028387876215,
+        27.8823835281853
+      ],
+      "free_secondary": [
+        42.609375,
+        36.046875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.308893578991945,
+        "margin": 6.558502264679266,
+        "elbow_internal_degrees": 70.7702644779063
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.618572106576007,
+        "margin": 6.734110562867148,
+        "elbow_internal_degrees": 68.08734371912203
+      }
+    },
+    {
+      "phase": 0.0171875,
+      "primary": [
+        25.288010274384362,
+        34.34158155426542
+      ],
+      "grip_secondary": [
+        29.894475805727126,
+        27.80090304905275
+      ],
+      "free_secondary": [
+        42.5703125,
+        35.8515625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.330859138527348,
+        "margin": 6.536536705143863,
+        "elbow_internal_degrees": 70.97016794235466
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.493772132513474,
+        "margin": 6.858910536929681,
+        "elbow_internal_degrees": 66.96086463033629
+      }
+    },
+    {
+      "phase": 0.018750000000000003,
+      "primary": [
+        25.219226977188235,
+        34.221760606716366
+      ],
+      "grip_secondary": [
+        29.87904855213065,
+        27.718987129983443
+      ],
+      "free_secondary": [
+        42.53125,
+        35.65625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.353166110207189,
+        "margin": 6.514229733464022,
+        "elbow_internal_degrees": 71.17341394139949
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.371851087125236,
+        "margin": 6.980831582317919,
+        "elbow_internal_degrees": 65.86726892501639
+      }
+    },
+    {
+      "phase": 0.0203125,
+      "primary": [
+        25.15188442522674,
+        34.101078195564426
+      ],
+      "grip_secondary": [
+        29.864750151821365,
+        27.63664499201984
+      ],
+      "free_secondary": [
+        42.4921875,
+        35.4609375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.375811175549039,
+        "margin": 6.491584668122172,
+        "elbow_internal_degrees": 71.37998480600523
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.252936563070293,
+        "margin": 7.099746106372862,
+        "elbow_internal_degrees": 64.8069850559823
+      }
+    },
+    {
+      "phase": 0.021875000000000002,
+      "primary": [
+        25.085989618037793,
+        33.97954613657731
+      ],
+      "grip_secondary": [
+        29.85158405397726,
+        27.553885884732153
+      ],
+      "free_secondary": [
+        42.453125,
+        35.265625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.398791213221134,
+        "margin": 6.468604630450077,
+        "elbow_internal_degrees": 71.58986485901647
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.13716037117679,
+        "margin": 7.2155222982663645,
+        "elbow_internal_degrees": 63.78050476743335
+      }
+    },
+    {
+      "phase": 0.0234375,
+      "primary": [
+        25.021549458258605,
+        33.8571763023915
+      ],
+      "grip_secondary": [
+        29.83955363198886,
+        27.47071908559925
+      ],
+      "free_secondary": [
+        42.4140625,
+        35.0703125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.42210329774854,
+        "margin": 6.445292545922671,
+        "elbow_internal_degrees": 71.8030404145458
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.024658347964884,
+        "margin": 7.328024321478271,
+        "elbow_internal_degrees": 62.78837975815765
+      }
+    },
+    {
+      "phase": 0.025,
+      "primary": [
+        24.95857075116367,
+        33.733980621717585
+      ],
+      "grip_secondary": [
+        29.828662183233433,
+        27.387153899387705
+      ],
+      "free_secondary": [
+        42.375,
+        34.875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.445744698097675,
+        "margin": 6.421651145573536,
+        "elbow_internal_degrees": 72.01949977693015
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.915570099493782,
+        "margin": 7.437112569949373,
+        "elbow_internal_degrees": 61.83121808829591
+      }
+    },
+    {
+      "phase": 0.026562500000000003,
+      "primary": [
+        24.897060204209307,
+        33.60997107854185
+      ],
+      "grip_secondary": [
+        29.81891292885432,
+        27.303199657528996
+      ],
+      "free_secondary": [
+        42.3359375,
+        34.6796875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.469712876144387,
+        "margin": 6.3976829675268245,
+        "elbow_internal_degrees": 72.2392332393059
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.810038674780202,
+        "margin": 7.542643994662953,
+        "elbow_internal_degrees": 60.90968025366245
+      }
+    },
+    {
+      "phase": 0.028125,
+      "primary": [
+        24.837024426584698,
+        33.485159711324144
+      ],
+      "grip_secondary": [
+        29.810309013545318,
+        27.218865717494943
+      ],
+      "free_secondary": [
+        42.296875,
+        34.484375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.494005485030762,
+        "margin": 6.3733903586404494,
+        "elbow_internal_degrees": 72.46223308185368
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.7082101623042165,
+        "margin": 7.644472507138938,
+        "elbow_internal_degrees": 60.0244748564108
+      }
+    },
+    {
+      "phase": 0.029687500000000002,
+      "primary": [
+        24.778469928769496,
+        33.359558612192146
+      ],
+      "grip_secondary": [
+        29.80285350534017,
+        27.134161462171363
+      ],
+      "free_secondary": [
+        42.2578125,
+        34.2890625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.518620367415574,
+        "margin": 6.348775476255637,
+        "elbow_internal_degrees": 72.68849356976284
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.610233203658249,
+        "margin": 7.7424494657849054,
+        "elbow_internal_degrees": 59.176353807190644
+      }
+    },
+    {
+      "phase": 0.03125,
+      "primary": [
+        24.721403122098145,
+        33.23317992613203
+      ],
+      "grip_secondary": [
+        29.79654939540731,
+        27.049096299230136
+      ],
+      "free_secondary": [
+        42.21875,
+        34.09375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.543555553623037,
+        "margin": 6.3238402900481745,
+        "elbow_internal_degrees": 72.91801095096426
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.516258419253559,
+        "margin": 7.836424250189596,
+        "elbow_internal_degrees": 58.366107002331155
+      }
+    },
+    {
+      "phase": 0.0328125,
+      "primary": [
+        24.66583031833064,
+        33.10603585017549
+      ],
+      "grip_secondary": [
+        29.791399597849527,
+        26.96367966049939
+      ],
+      "free_secondary": [
+        42.1796875,
+        33.8984375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.568809259694742,
+        "margin": 6.298586583976469,
+        "elbow_internal_degrees": 73.15078345368431
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.426437742219516,
+        "margin": 7.926244927223639,
+        "elbow_internal_degrees": 57.59455643042282
+      }
+    },
+    {
+      "phase": 0.034375,
+      "primary": [
+        24.611757729230145,
+        32.97813863258346
+      ],
+      "grip_secondary": [
+        29.787406949509005,
+        26.877921001332354
+      ],
+      "free_secondary": [
+        42.140625,
+        33.703125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.594379885348978,
+        "margin": 6.273015958322233,
+        "elbow_internal_degrees": 73.3868112838666
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.3409236582496895,
+        "margin": 8.011759011193465,
+        "elbow_internal_degrees": 56.86254967629824
+      }
+    },
+    {
+      "phase": 0.035937500000000004,
+      "primary": [
+        24.559191466147226,
+        32.84950057202627
+      ],
+      "grip_secondary": [
+        29.78457420977744,
+        26.791829799974394
+      ],
+      "free_secondary": [
+        42.1015625,
+        33.5078125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.6202660118519,
+        "margin": 6.247129831819311,
+        "elbow_internal_degrees": 73.62609662251349
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.259868351186714,
+        "margin": 8.09281431825644,
+        "elbow_internal_degrees": 56.17095280706789
+      }
+    },
+    {
+      "phase": 0.037500000000000006,
+      "primary": [
+        24.50813753961077,
+        32.72013401676047
+      ],
+      "grip_secondary": [
+        29.782904060411322,
+        26.70541555692865
+      ],
+      "free_secondary": [
+        42.0625,
+        33.3125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.646466399804789,
+        "margin": 6.220929443866423,
+        "elbow_internal_degrees": 73.8686436229977
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.183422756597303,
+        "margin": 8.169259912845853,
+        "elbow_internal_degrees": 55.52064264463051
+      }
+    },
+    {
+      "phase": 0.0390625,
+      "primary": [
+        24.45860185892571,
+        32.590051363802345
+      ],
+      "grip_secondary": [
+        29.782399105352447,
+        26.618687794320156
+      ],
+      "free_secondary": [
+        42.0234375,
+        33.1171875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.67297998685129,
+        "margin": 6.194415856819921,
+        "elbow_internal_degrees": 74.11445840839345
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.111735528446098,
+        "margin": 8.240947140997058,
+        "elbow_internal_degrees": 54.91249845182567
+      }
+    },
+    {
+      "phase": 0.040625,
+      "primary": [
+        24.4105902317775,
+        32.45926505809813
+      ],
+      "grip_secondary": [
+        29.78306187055365,
+        26.53165605525846
+      ],
+      "free_secondary": [
+        41.984375,
+        32.921875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.699805885308594,
+        "margin": 6.167589958362617,
+        "elbow_internal_degrees": 74.36354906887809
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.04495192717807,
+        "margin": 8.307730742265086,
+        "elbow_internal_degrees": 54.34739308476455
+      }
+    },
+    {
+      "phase": 0.0421875,
+      "primary": [
+        24.36410836384338,
+        32.327787591691084
+      ],
+      "grip_secondary": [
+        29.78489480380969,
+        26.444329903198934
+      ],
+      "free_secondary": [
+        41.9453125,
+        32.7265625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.726943379726332,
+        "margin": 6.140452463944879,
+        "elbow_internal_degrees": 74.61592565925623
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.983212640974246,
+        "margin": 8.369470028468909,
+        "elbow_internal_degrees": 53.82618369121625
+      }
+    },
+    {
+      "phase": 0.043750000000000004,
+      "primary": [
+        24.319161858410503,
+        32.19563150288534
+      ],
+      "grip_secondary": [
+        29.787900274593472,
+        26.356718921302658
+      ],
+      "free_secondary": [
+        41.90625,
+        32.53125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.754391924376725,
+        "margin": 6.113003919294487,
+        "elbow_internal_degrees": 74.87160019665666
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.926652555527815,
+        "margin": 8.42603011391534,
+        "elbow_internal_degrees": 53.34970206329875
+      }
+    },
+    {
+      "phase": 0.045312500000000006,
+      "primary": [
+        24.27575621600087,
+        32.062809375406694
+      ],
+      "grip_secondary": [
+        29.792080573897408,
+        26.268832711794957
+      ],
+      "free_secondary": [
+        41.8671875,
+        32.3359375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.782151140679542,
+        "margin": 6.08524470299167,
+        "elbow_internal_degrees": 75.13058665845573
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.875399491234128,
+        "margin": 8.477283178209028,
+        "elbow_internal_degrees": 52.91874478088919
+      }
+    },
+    {
+      "phase": 0.046875,
+      "primary": [
+        24.233896834003232,
+        31.929333837560343
+      ],
+      "grip_secondary": [
+        29.797437914080124,
+        26.18068089532276
+      ],
+      "free_secondary": [
+        41.828125,
+        32.140625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.81022081456512,
+        "margin": 6.057175029106091,
+        "elbow_internal_degrees": 75.39290098047898
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.829572930004481,
+        "margin": 8.523109739438674,
+        "elbow_internal_degrees": 52.534063308638316
+      }
+    },
+    {
+      "phase": 0.0484375,
+      "primary": [
+        24.193589006311704,
+        31.79521756138569
+      ],
+      "grip_secondary": [
+        29.8039744287183,
+        26.09227311031065
+      ],
+      "free_secondary": [
+        41.7890625,
+        31.9453125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.838600893778896,
+        "margin": 6.0287949498923155,
+        "elbow_internal_degrees": 75.65856105553729
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.789282756783849,
+        "margin": 8.563399912659307,
+        "elbow_internal_degrees": 52.19635423257438
+      }
+    },
+    {
+      "phase": 0.05,
+      "primary": [
+        24.15483792297159,
+        31.660473261808097
+      ],
+      "grip_secondary": [
+        29.81169217246397,
+        26.003619012315717
+      ],
+      "free_secondary": [
+        41.75,
+        31.75
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.86729148513014,
+        "margin": 6.000104358541071,
+        "elbow_internal_degrees": 75.92758673234864
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.754628043053148,
+        "margin": 8.598054626390006,
+        "elbow_internal_degrees": 51.90624984026655
+      }
+    },
+    {
+      "phase": 0.051562500000000004,
+      "primary": [
+        24.11764866983187,
+        31.525113695787923
+      ],
+      "grip_secondary": [
+        29.820593120906906,
+        25.91472827338133
+      ],
+      "free_secondary": [
+        41.7109375,
+        31.5546875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.896292851688449,
+        "margin": 5.971102991982763,
+        "elbow_internal_degrees": 76.19999981490706
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.7256959009133395,
+        "margin": 8.626986768529814,
+        "elbow_internal_degrees": 51.664309259704375
+      }
+    },
+    {
+      "phase": 0.053125000000000006,
+      "primary": [
+        24.082026228204874,
+        31.389151661466645
+      ],
+      "grip_secondary": [
+        29.83067917044246,
+        25.825610581389753
+      ],
+      "free_secondary": [
+        41.671875,
+        31.359375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.925605409930332,
+        "margin": 5.941790433740879,
+        "elbow_internal_degrees": 76.47582406235125
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.702560436598092,
+        "margin": 8.650122232845064,
+        "elbow_internal_degrees": 51.47101037498451
+      }
+    },
+    {
+      "phase": 0.0546875,
+      "primary": [
+        24.047975474532826,
+        31.252599997310213
+      ],
+      "grip_secondary": [
+        29.841952138144563,
+        25.736275639413677
+      ],
+      "free_secondary": [
+        41.6328125,
+        31.1640625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.955229726839118,
+        "margin": 5.912166116832093,
+        "elbow_internal_degrees": 76.75508518939603
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.685281831311414,
+        "margin": 8.66740083813174,
+        "elbow_internal_degrees": 51.326742730515285
+      }
+    },
+    {
+      "phase": 0.05625,
+      "primary": [
+        24.01550118006149,
+        31.11547158124981
+      ],
+      "grip_secondary": [
+        29.854413761644174,
+        25.64673316506684
+      ],
+      "free_secondary": [
+        41.59375,
+        30.96875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 9.985166516960536,
+        "margin": 5.882229326710675,
+        "elbow_internal_degrees": 77.03781086738488
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.6739055750737135,
+        "margin": 8.67877709436944,
+        "elbow_internal_degrees": 51.23180161923626
+      }
+    },
+    {
+      "phase": 0.0578125,
+      "primary": [
+        23.9846080105208,
+        30.977779329819874
+      ],
+      "grip_secondary": [
+        29.868065699012952,
+        25.556992889853564
+      ],
+      "free_secondary": [
+        41.5546875,
+        30.7734375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.015416639416822,
+        "margin": 5.851979204254389,
+        "elbow_internal_degrees": 77.32403072602828
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.668461875804832,
+        "margin": 8.684220793638323,
+        "elbow_internal_degrees": 51.18638352443941
+      }
+    },
+    {
+      "phase": 0.059375000000000004,
+      "primary": [
+        23.95530052581256,
+        30.839536197293533
+      ],
+      "grip_secondary": [
+        29.882909528652235,
+        25.467064558517386
+      ],
+      "free_secondary": [
+        41.515625,
+        30.578125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.045981094881697,
+        "margin": 5.821414748789515,
+        "elbow_internal_degrees": 77.61377635589184
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.668965261286791,
+        "margin": 8.683717408156364,
+        "elbow_internal_degrees": 51.19058305001969
+      }
+    },
+    {
+      "phase": 0.060937500000000006,
+      "primary": [
+        23.92758317970528,
+        30.700755174815626
+      ],
+      "grip_secondary": [
+        29.89894674918747,
+        25.37695792838889
+      ],
+      "free_secondary": [
+        41.4765625,
+        30.3828125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.076861022518651,
+        "margin": 5.79053482115256,
+        "elbow_internal_degrees": 77.90708131170135
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.675414386130834,
+        "margin": 8.677268283312321,
+        "elbow_internal_degrees": 51.244391431920754
+      }
+    },
+    {
+      "phase": 0.0625,
+      "primary": [
+        23.901460319536024,
+        30.561449289533087
+      ],
+      "grip_secondary": [
+        29.916178779367844,
+        25.286682768732536
+      ],
+      "free_secondary": [
+        41.4375,
+        30.1875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.10805769688502,
+        "margin": 5.759338146786192,
+        "elbow_internal_degrees": 78.20398111653601
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.687792049697718,
+        "margin": 8.664890619745437,
+        "elbow_internal_degrees": 51.347696676321306
+      }
+    },
+    {
+      "phase": 0.06406250000000001,
+      "primary": [
+        23.876936185919465,
+        30.421631603723085
+      ],
+      "grip_secondary": [
+        29.93460695797134,
+        25.196248860092872
+      ],
+      "free_secondary": [
+        41.3984375,
+        29.9921875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.139572524803926,
+        "margin": 5.727823318867285,
+        "elbow_internal_degrees": 78.5045132669812
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.7060654244171,
+        "margin": 8.646617245026054,
+        "elbow_internal_degrees": 51.50028532031894
+      }
+    },
+    {
+      "phase": 0.065625,
+      "primary": [
+        23.854014912464077,
+        30.281315213918695
+      ],
+      "grip_secondary": [
+        29.954232543715182,
+        25.105665993639835
+      ],
+      "free_secondary": [
+        41.359375,
+        29.796875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.171407042206406,
+        "margin": 5.6959888014648055,
+        "elbow_internal_degrees": 78.80871723931674
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.7301864874793775,
+        "margin": 8.622496181963777,
+        "elbow_internal_degrees": 51.70184576131861
+      }
+    },
+    {
+      "phase": 0.0671875,
+      "primary": [
+        23.832700525495383,
+        30.140513250032313
+      ],
+      "grip_secondary": [
+        29.97505671517148,
+        25.01494397051343
+      ],
+      "free_secondary": [
+        41.3203125,
+        29.6015625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.203562910945955,
+        "margin": 5.663832932725256,
+        "elbow_internal_degrees": 79.11663449682197
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.760092642786969,
+        "margin": 8.592590026656186,
+        "elbow_internal_degrees": 51.951973054814424
+      }
+    },
+    {
+      "phase": 0.06875,
+      "primary": [
+        23.81299694378655,
+        29.9992388744769
+      ],
+      "grip_secondary": [
+        29.997080570688446,
+        24.924092601167736
+      ],
+      "free_secondary": [
+        41.28125,
+        29.40625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.236041915587315,
+        "margin": 5.631353928083897,
+        "elbow_internal_degrees": 79.42830849827699
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.795707514674245,
+        "margin": 8.55697515476891,
+        "elbow_internal_degrees": 52.25017503929037
+      }
+    },
+    {
+      "phase": 0.0703125,
+      "primary": [
+        23.79490797829606,
+        29.857505281284922
+      ],
+      "grip_secondary": [
+        30.020305128316842,
+        24.833121704714248
+      ],
+      "free_secondary": [
+        41.2421875,
+        29.2109375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.268845960171827,
+        "margin": 5.598549883499384,
+        "elbow_internal_degrees": 79.74378470775069
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.83694189049918,
+        "margin": 8.515740778943975,
+        "elbow_internal_degrees": 52.59587961361427
+      }
+    },
+    {
+      "phase": 0.07187500000000001,
+      "primary": [
+        23.778437331912606,
+        29.715325695225275
+      ],
+      "grip_secondary": [
+        30.044731325741807,
+        24.742041108264655
+      ],
+      "free_secondary": [
+        41.203125,
+        29.015625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.301977064961187,
+        "margin": 5.565418778710024,
+        "elbow_internal_degrees": 80.06311060576479
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.88369478595979,
+        "margin": 8.468987883483365,
+        "elbow_internal_degrees": 52.98844296799014
+      }
+    },
+    {
+      "phase": 0.0734375,
+      "primary": [
+        23.763588599207317,
+        29.572713370918137
+      ],
+      "grip_secondary": [
+        30.070360020220168,
+        24.650860646273124
+      ],
+      "free_secondary": [
+        41.1640625,
+        28.8203125
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.335437363161478,
+        "margin": 5.531958480509733,
+        "elbow_internal_degrees": 80.38633570192987
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.935854604990109,
+        "margin": 8.416828064453046,
+        "elbow_internal_degrees": 53.4271585549933
+      }
+    },
+    {
+      "phase": 0.07500000000000001,
+      "primary": [
+        23.75036526619311,
+        29.429681591947798
+      ],
+      "grip_secondary": [
+        30.097191988522994,
+        24.559590159878034
+      ],
+      "free_secondary": [
+        41.125,
+        28.625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.369229097629594,
+        "margin": 5.498166746041617,
+        "elbow_internal_degrees": 80.71351154915637
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 6.993300365349683,
+        "margin": 8.359382304093472,
+        "elbow_internal_degrees": 53.91126658246243
+      }
+    },
+    {
+      "phase": 0.0765625,
+      "primary": [
+        23.738770710091377,
+        29.286243669973533
+      ],
+      "grip_secondary": [
+        30.12522792688363,
+        24.468239496243278
+      ],
+      "free_secondary": [
+        41.0859375,
+        28.4296875
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.403354617563721,
+        "margin": 5.46404122610749,
+        "elbow_internal_degrees": 81.04469175954557
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.0559029614615945,
+        "margin": 8.29677970798156,
+        "elbow_internal_degrees": 54.43996381444045
+      }
+    },
+    {
+      "phase": 0.078125,
+      "primary": [
+        23.728808199105945,
+        29.14241294383867
+      ],
+      "grip_secondary": [
+        30.154468450951104,
+        24.376818507899205
+      ],
+      "free_secondary": [
+        41.046875,
+        28.234375
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.43781637517979,
+        "margin": 5.429579468491422,
+        "elbow_internal_degrees": 81.3799320220742
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.1235264375342915,
+        "margin": 8.229156231908863,
+        "elbow_internal_degrees": 55.01241347880422
+      }
+    },
+    {
+      "phase": 0.07968750000000001,
+      "primary": [
+        23.72048089220433,
+        28.998202778677758
+      ],
+      "grip_secondary": [
+        30.184914095748915,
+        24.285337052083133
+      ],
+      "free_secondary": [
+        41.0078125,
+        28.0390625
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.472616922375694,
+        "margin": 5.394778921295517,
+        "elbow_internal_degrees": 81.71929012219199
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.1960292463317925,
+        "margin": 8.156653423111361,
+        "elbow_internal_degrees": 55.62775509919523
+      }
+    },
+    {
+      "phase": 0.08125,
+      "primary": [
+        23.713791838906314,
+        28.85362656502202
+      ],
+      "grip_secondary": [
+        30.216565315639237,
+        24.193804990079602
+      ],
+      "free_secondary": [
+        40.911864177792,
+        27.902143739920756
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.507758907385034,
+        "margin": 5.3596369362861775,
+        "elbow_internal_degrees": 82.06282596345852
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.1932304276264425,
+        "margin": 8.159452241816712,
+        "elbow_internal_degrees": 55.603970253289894
+      }
+    },
+    {
+      "phase": 0.08281250000000001,
+      "primary": [
+        23.708743979079802,
+        28.70869771790312
+      ],
+      "grip_secondary": [
+        30.249422484292474,
+        24.102232186560357
+      ],
+      "free_secondary": [
+        40.801694400031984,
+        27.7798234148217
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.543245071422204,
+        "margin": 5.324150772249007,
+        "elbow_internal_degrees": 82.41060159135414
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.174228064499321,
+        "margin": 8.178454604943834,
+        "elbow_internal_degrees": 55.442550757531585
+      }
+    },
+    {
+      "phase": 0.084375,
+      "primary": [
+        23.705340142744067,
+        28.563429675955206
+      ],
+      "grip_secondary": [
+        30.283485894662267,
+        24.01062850892402
+      ],
+      "free_secondary": [
+        40.691524622271984,
+        27.657503089722642
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.579078245320455,
+        "margin": 5.288317598350757,
+        "elbow_internal_degrees": 82.76268121940679
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.158961652481221,
+        "margin": 8.193721016961934,
+        "elbow_internal_degrees": 55.31294997050396
+      }
+    },
+    {
+      "phase": 0.0859375,
+      "primary": [
+        23.703583049880322,
+        28.4178359005155
+      ],
+      "grip_secondary": [
+        30.318755758965892,
+        23.919003826635716
+      ],
+      "free_secondary": [
+        40.58135484451198,
+        27.53518276462359
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.6152613461647,
+        "margin": 5.2521344975065105,
+        "elbow_internal_degrees": 83.11913125778617
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.147455130721115,
+        "margin": 8.20522753872204,
+        "elbow_internal_degrees": 55.21531653616458
+      }
+    },
+    {
+      "phase": 0.08750000000000001,
+      "primary": [
+        23.70347531024969,
+        28.271929874723277
+      ],
+      "grip_secondary": [
+        30.355232208670053,
+        23.82736801056646
+      ],
+      "free_secondary": [
+        40.47118506675197,
+        27.41286243952453
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.651797373920754,
+        "margin": 5.215598469750457,
+        "elbow_internal_degrees": 83.48002034452736
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.139726677777981,
+        "margin": 8.212955991665174,
+        "elbow_internal_degrees": 55.149763590620644
+      }
+    },
+    {
+      "phase": 0.0890625,
+      "primary": [
+        23.705019423218513,
+        28.12572510261736
+      ],
+      "grip_secondary": [
+        30.392915294482087,
+        23.73573093233243
+      ],
+      "free_secondary": [
+        40.361015288991965,
+        27.290542114425474
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.688689408062714,
+        "margin": 5.178706435608497,
+        "elbow_internal_degrees": 83.8454193795554
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.135788569233655,
+        "margin": 8.216894100209501,
+        "elbow_internal_degrees": 55.11636765785435
+      }
+    },
+    {
+      "phase": 0.09062500000000001,
+      "primary": [
+        23.70821777759105,
+        27.979235108232352
+      ],
+      "grip_secondary": [
+        30.431804986346553,
+        23.64410246363434
+      ],
+      "free_secondary": [
+        40.25084551123195,
+        27.168221789326417
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.725940604200124,
+        "margin": 5.141455239471087,
+        "elbow_internal_degrees": 84.2154015616942
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.135647080676338,
+        "margin": 8.217035588766816,
+        "elbow_internal_degrees": 55.11516789761875
+      }
+    },
+    {
+      "phase": 0.0921875,
+      "primary": [
+        23.713072651449597,
+        27.832473434693405
+      ],
+      "grip_secondary": [
+        30.471901173447254,
+        23.552492475596626
+      ],
+      "free_secondary": [
+        40.14067573347195,
+        27.045901464227363
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.763554190706582,
+        "margin": 5.103841652964629,
+        "elbow_internal_degrees": 84.59004242885605
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.139302437833263,
+        "margin": 8.213380231609893,
+        "elbow_internal_degrees": 55.146165718940935
+      }
+    },
+    {
+      "phase": 0.09375,
+      "primary": [
+        23.719586212002024,
+        27.6854536433097
+      ],
+      "grip_secondary": [
+        30.513203664214657,
+        23.460910838106756
+      ],
+      "free_secondary": [
+        40.030505955711945,
+        26.923581139128306
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.801533465351474,
+        "margin": 5.065862378319737,
+        "elbow_internal_degrees": 84.96941990162117
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.146748814773555,
+        "margin": 8.205933854669599,
+        "elbow_internal_degrees": 55.20932476619443
+      }
+    },
+    {
+      "phase": 0.09531250000000001,
+      "primary": [
+        23.727760515436714,
+        27.538189312666848
+      ],
+      "grip_secondary": [
+        30.555712186338717,
+        23.36936741915466
+      ],
+      "free_secondary": [
+        39.92033617795193,
+        26.801260814029252
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.839881791936435,
+        "margin": 5.0275140517347765,
+        "elbow_internal_degrees": 85.35361433043144
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.1579743802147275,
+        "margin": 8.194708289228426,
+        "elbow_internal_degrees": 55.30457127799366
+      }
+    },
+    {
+      "phase": 0.096875,
+      "primary": [
+        23.737597506784926,
+        27.390694037717974
+      ],
+      "grip_secondary": [
+        30.5994263867871,
+        23.277872084172202
+      ],
+      "free_secondary": [
+        39.81016640019193,
+        26.678940488930195
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.878602596938245,
+        "margin": 4.988793246732966,
+        "elbow_internal_degrees": 85.74270854663963
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.172961391077038,
+        "margin": 8.179721278366117,
+        "elbow_internal_degrees": 55.4317948124417
+      }
+    },
+    {
+      "phase": 0.09843750000000001,
+      "primary": [
+        23.749099019790616,
+        27.242981428873833
+      ],
+      "grip_secondary": [
+        30.64434583182881,
+        23.186434695372895
+      ],
+      "free_secondary": [
+        39.69999662243192,
+        26.556620163831138
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.917699366159733,
+        "margin": 4.949696477511479,
+        "elbow_internal_degrees": 86.13678791767109
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.1916863315693345,
+        "margin": 8.16099633787382,
+        "elbow_internal_degrees": 55.59084932576333
+      }
+    },
+    {
+      "phase": 0.1,
+      "primary": [
+        23.762266776787705,
+        27.09506511109179
+      ],
+      "grip_secondary": [
+        30.69047000706321,
+        23.09506511109179
+      ],
+      "free_secondary": [
+        39.58982684467191,
+        26.434299838732084
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.95717564139032,
+        "margin": 4.910220202280891,
+        "elbow_internal_degrees": 86.53594040657549
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.214120095285954,
+        "margin": 8.138562574157202,
+        "elbow_internal_degrees": 55.78155458529684
+      }
+    },
+    {
+      "phase": 0.1015625,
+      "primary": [
+        23.777102388584776,
+        26.946958722963878
+      ],
+      "grip_secondary": [
+        30.737798317454466,
+        23.003773185125606
+      ],
+      "free_secondary": [
+        39.47965706691191,
+        26.311979513633027
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 10.997035017077907,
+        "margin": 4.870360826593304,
+        "elbow_internal_degrees": 86.94025663626715
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.240228207070839,
+        "margin": 8.112454462372316,
+        "elbow_internal_degrees": 56.003697892387265
+      }
+    },
+    {
+      "phase": 0.10312500000000001,
+      "primary": [
+        23.793607354357317,
+        26.798675915803976
+      ],
+      "grip_secondary": [
+        30.786330087371386,
+        22.912568766073257
+      ],
+      "free_secondary": [
+        39.3694872891519,
+        26.18965918853397
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.037281137013528,
+        "margin": 4.8301147066576835,
+        "elbow_internal_degrees": 87.34982995877257
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.269971080784829,
+        "margin": 8.082711588658327,
+        "elbow_internal_degrees": 56.25703608609461
+      }
+    },
+    {
+      "phase": 0.1046875,
+      "primary": [
+        23.81178306154731,
+        26.650230352734063
+      ],
+      "grip_secondary": [
+        30.83606456063261,
+        22.821461696676618
+      ],
+      "free_secondary": [
+        39.25931751139189,
+        26.067338863434916
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.077917691030672,
+        "margin": 4.789478152640539,
+        "elbow_internal_degrees": 87.76475652983405
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.303304308609859,
+        "margin": 8.049378360833295,
+        "elbow_internal_degrees": 56.5412977949199
+      }
+    },
+    {
+      "phase": 0.10625000000000001,
+      "primary": [
+        23.831630785770418,
+        26.501635707769715
+      ],
+      "grip_secondary": [
+        30.887000900557258,
+        22.730461813161735
+      ],
+      "free_secondary": [
+        39.149147733631885,
+        25.94501853833586
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.118948411720615,
+        "margin": 4.748447431950597,
+        "elbow_internal_degrees": 88.18513538923911
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.340178977150287,
+        "margin": 8.012503692292867,
+        "elbow_internal_degrees": 56.85618590103826
+      }
+    },
+    {
+      "phase": 0.1078125,
+      "primary": [
+        23.853151690730545,
+        26.35290566490489
+      ],
+      "grip_secondary": [
+        30.93913819002087,
+        22.639578944580474
+      ],
+      "free_secondary": [
+        39.03897795587188,
+        25.8226982132368
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.160377071165538,
+        "margin": 4.707018772505673,
+        "elbow_internal_degrees": 88.61106854728065
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.380542005352099,
+        "margin": 7.9721406640910555,
+        "elbow_internal_degrees": 57.20138017985575
+      }
+    },
+    {
+      "phase": 0.109375,
+      "primary": [
+        23.87634682814204,
+        26.204053917196013
+      ],
+      "grip_secondary": [
+        30.992475431516887,
+        22.548822912152648
+      ],
+      "free_secondary": [
+        38.92880817811188,
+        25.700377888137748
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.202207477690843,
+        "margin": 4.665188365980368,
+        "elbow_internal_degrees": 89.0426610777809
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.424336499153483,
+        "margin": 7.928346170289672,
+        "elbow_internal_degrees": 57.57654007705636
+      }
+    },
+    {
+      "phase": 0.11093750000000001,
+      "primary": [
+        23.90121713765921,
+        26.05509416584548
+      ],
+      "grip_secondary": [
+        31.04701154722333,
+        22.458203528608628
+      ],
+      "free_secondary": [
+        38.818638400351865,
+        25.57805756303869
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.244443472638538,
+        "margin": 4.622952371032673,
+        "elbow_internal_degrees": 89.48002121815384
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.471502117799767,
+        "margin": 7.8811805516433875,
+        "elbow_internal_degrees": 57.98130758563595
+      }
+    },
+    {
+      "phase": 0.1125,
+      "primary": [
+        23.927763446813472,
+        25.90604011928461
+      ],
+      "grip_secondary": [
+        31.102745379074978,
+        22.367730597532603
+      ],
+      "free_secondary": [
+        38.70846862259186,
+        25.455737237939637
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.287088927162962,
+        "margin": 4.580306916508249,
+        "elbow_internal_degrees": 89.92326047701347
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.521975446891481,
+        "margin": 7.830707222551674,
+        "elbow_internal_degrees": 58.415310186647275
+      }
+    },
+    {
+      "phase": 0.11406250000000001,
+      "primary": [
+        23.955986470957978,
+        25.756905492256113
+      ],
+      "grip_secondary": [
+        31.159675688840885,
+        22.277413912706375
+      ],
+      "free_secondary": [
+        38.59829884483185,
+        25.33341691284058
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.330147739050593,
+        "margin": 4.537248104620618,
+        "elbow_internal_degrees": 90.37249374988461
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.575690373472128,
+        "margin": 7.776992295971027,
+        "elbow_internal_degrees": 58.87816381939381
+      }
+    },
+    {
+      "phase": 0.115625,
+      "primary": [
+        23.985886813219683,
+        25.6077040048961
+      ],
+      "grip_secondary": [
+        31.21780115820723,
+        22.187263257453843
+      ],
+      "free_secondary": [
+        38.488129067071846,
+        25.211096587741523
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.373623829565537,
+        "margin": 4.493772014105675,
+        "elbow_internal_degrees": 90.82783944361827
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.6325784587861465,
+        "margin": 7.720104210657008,
+        "elbow_internal_degrees": 59.369475849486314
+      }
+    },
+    {
+      "phase": 0.1171875,
+      "primary": [
+        24.017464964459034,
+        25.458449381815804
+      ],
+      "grip_secondary": [
+        31.277120388865583,
+        22.097288403986184
+      ],
+      "free_secondary": [
+        38.37795928931184,
+        25.08877626264247
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.417521140322032,
+        "margin": 4.449874703349179,
+        "elbow_internal_degrees": 91.28941961016547
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.69256930472923,
+        "margin": 7.660113364713925,
+        "elbow_internal_degrees": 59.88884800637247
+      }
+    },
+    {
+      "phase": 0.11875000000000001,
+      "primary": [
+        24.050721303237093,
+        25.309155351182937
+      ],
+      "grip_secondary": [
+        31.3376319026065,
+        22.00749911274778
+      ],
+      "free_secondary": [
+        38.26778951155183,
+        24.96645593754341
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.461843630185765,
+        "margin": 4.405552213485446,
+        "elbow_internal_degrees": 91.75736009042528
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.7555909104546314,
+        "margin": 7.597091758988523,
+        "elbow_internal_degrees": 60.435879265529955
+      }
+    },
+    {
+      "phase": 0.1203125,
+      "primary": [
+        24.08565609579017,
+        25.159835643802865
+      ],
+      "grip_secondary": [
+        31.399334141418414,
+        21.917905131762947
+      ],
+      "free_secondary": [
+        38.157619733791826,
+        24.844135612444354
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.506595272205333,
+        "margin": 4.360800571465878,
+        "elbow_internal_degrees": 92.23179066894433
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.821570016072138,
+        "margin": 7.531112653371017,
+        "elbow_internal_degrees": 61.010168654336354
+      }
+    },
+    {
+      "phase": 0.12187500000000001,
+      "primary": [
+        24.12226949601206,
+        25.01050399219953
+      ],
+      "grip_secondary": [
+        31.462225467591992,
+        21.828516195983443
+      ],
+      "free_secondary": [
+        38.04744995603182,
+        24.721815287345297
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.551780050575392,
+        "margin": 4.315615793095819,
+        "elbow_internal_degrees": 92.71284524031796
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.890432430864544,
+        "margin": 7.462250238578611,
+        "elbow_internal_degrees": 61.61131796457307
+      }
+    },
+    {
+      "phase": 0.1234375,
+      "primary": [
+        24.16056154544368,
+        24.86117412969635
+      ],
+      "grip_secondary": [
+        31.526304163829664,
+        21.739342026636926
+      ],
+      "free_secondary": [
+        37.93728017827181,
+        24.599494962246244
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.597401957633053,
+        "margin": 4.269993886038158,
+        "elbow_internal_degrees": 93.2006619882239
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 7.962103343934141,
+        "margin": 7.390579325509014,
+        "elbow_internal_degrees": 62.23893435846574
+      }
+    },
+    {
+      "phase": 0.125,
+      "primary": [
+        24.200532173270354,
+        24.711859789496962
+      ],
+      "grip_secondary": [
+        31.59156843336065,
+        21.650392330576246
+      ],
+      "free_secondary": [
+        37.827110400511806,
+        24.477174637147186
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.643464990888866,
+        "margin": 4.223930852782345,
+        "elbow_internal_degrees": 93.69538357810563
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.036507615666372,
+        "margin": 7.316175053776783,
+        "elbow_internal_degrees": 62.89263285902129
+      }
+    },
+    {
+      "phase": 0.1265625,
+      "primary": [
+        24.242181196326506,
+        24.562574703766103
+      ],
+      "grip_secondary": [
+        31.658016400061168,
+        21.561676799629797
+      ],
+      "free_secondary": [
+        37.7169406227518,
+        24.354854312048133
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.689973150093891,
+        "margin": 4.17742269357732,
+        "elbow_internal_degrees": 94.19715736462284
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.113570048848285,
+        "margin": 7.23911262059487,
+        "elbow_internal_degrees": 63.572038719107724
+      }
+    },
+    {
+      "phase": 0.12812500000000002,
+      "primary": [
+        24.28550831910792,
+        24.413332602710398
+      ],
+      "grip_secondary": [
+        31.725646108580015,
+        21.47320510995277
+      ],
+      "free_secondary": [
+        37.60677084499179,
+        24.232533986949072
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.736930434344375,
+        "margin": 4.1304654093268365,
+        "elbow_internal_degrees": 94.70613561509663
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.193215638697696,
+        "margin": 7.159467030745459,
+        "elbow_internal_degrees": 64.27678966718607
+      }
+    },
+    {
+      "phase": 0.1296875,
+      "primary": [
+        24.330513133791545,
+        24.264147213659466
+      ],
+      "grip_secondary": [
+        31.794455524469456,
+        21.38498692137956
+      ],
+      "free_secondary": [
+        37.496601067231786,
+        24.11021366185002
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.784340839225134,
+        "margin": 4.083055004446077,
+        "elbow_internal_degrees": 95.2224757502962
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.275369801438544,
+        "margin": 7.077312868004611,
+        "elbow_internal_degrees": 65.00653803079659
+      }
+    },
+    {
+      "phase": 0.13125,
+      "primary": [
+        24.377195120262794,
+        24.115032260147032
+      ],
+      "grip_secondary": [
+        31.864442534321398,
+        21.29703187677716
+      ],
+      "free_secondary": [
+        37.38643128947178,
+        23.987893336750965
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.83220835399336,
+        "margin": 4.035187489677851,
+        "elbow_internal_degrees": 95.7463406040569
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.359958581395576,
+        "margin": 6.992724088047579,
+        "elbow_internal_degrees": 65.76095274181135
+      }
+    },
+    {
+      "phase": 0.1328125,
+      "primary": [
+        24.4255536461503,
+        23.966001460992423
+      ],
+      "grip_secondary": [
+        31.935604945908803,
+        21.20934960139978
+      ],
+      "free_secondary": [
+        37.27626151171177,
+        23.865573011651907
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.880536958803948,
+        "margin": 3.9868588848672637,
+        "elbow_internal_degrees": 96.27789870336781
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.446908836874362,
+        "margin": 6.9057738325687925,
+        "elbow_internal_degrees": 66.53972123007655
+      }
+    },
+    {
+      "phase": 0.134375,
+      "primary": [
+        24.47558796686832,
+        23.817068529382347
+      ],
+      "grip_secondary": [
+        32.00794048833249,
+        21.121949702244585
+      ],
+      "free_secondary": [
+        37.16609173395177,
+        23.74325268655285
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.929330621977622,
+        "margin": 3.9380652216935896,
+        "elbow_internal_degrees": 96.81732457074158
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.536148405341304,
+        "margin": 6.8165342641018505,
+        "elbow_internal_degrees": 67.34255121439615
+      }
+    },
+    {
+      "phase": 0.13593750000000002,
+      "primary": [
+        24.527297225666526,
+        23.66824717195301
+      ],
+      "grip_secondary": [
+        32.081446812173056,
+        21.034841767408697
+      ],
+      "free_secondary": [
+        37.05592195619176,
+        23.620932361453793
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 11.978593297313342,
+        "margin": 3.8888025463578693,
+        "elbow_internal_degrees": 97.36479905087556
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.627606248623291,
+        "margin": 6.725076420819864,
+        "elbow_internal_degrees": 68.16917240186974
+      }
+    },
+    {
+      "phase": 0.1375,
+      "primary": [
+        24.580680453687336,
+        23.519551087872728
+      ],
+      "grip_secondary": [
+        32.15612148964818,
+        20.948035365447435
+      ],
+      "free_secondary": [
+        36.94575217843175,
+        23.49861203635474
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.028328921445985,
+        "margin": 3.8390669222252267,
+        "elbow_internal_degrees": 97.92050966382776
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.721212579010125,
+        "margin": 6.63147009043303,
+        "elbow_internal_degrees": 69.01933810841929
+      }
+    },
+    {
+      "phase": 0.1390625,
+      "primary": [
+        24.63573657003081,
+        23.370993967924992
+      ],
+      "grip_secondary": [
+        32.23196201477511,
+        20.86154004473386
+      ],
+      "free_secondary": [
+        36.83558240067175,
+        23.376291711255682
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.07854141125058,
+        "margin": 3.7888544324206315,
+        "elbow_internal_degrees": 98.48465098718084
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.8168989672681,
+        "margin": 6.535783702175054,
+        "elbow_internal_degrees": 69.89282681496368
+      }
+    },
+    {
+      "phase": 0.140625,
+      "primary": [
+        24.69246438182697,
+        23.222589493592128
+      ],
+      "grip_secondary": [
+        32.308965803538364,
+        20.7753653328197
+      ],
+      "free_secondary": [
+        36.72541262291174,
+        23.25397138615663
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.129234661294305,
+        "margin": 3.7381611823769063,
+        "elbow_internal_degrees": 99.05742506994666
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 8.914598433663189,
+        "margin": 6.438084235779966,
+        "elbow_internal_degrees": 70.78944367516519
+      }
+    },
+    {
+      "phase": 0.1421875,
+      "primary": [
+        24.75086258431563,
+        23.074351336139554
+      ],
+      "grip_secondary": [
+        32.387130194062735,
+        20.689520735797636
+      ],
+      "free_secondary": [
+        36.615242845151734,
+        23.13165106105757
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.180412541337235,
+        "margin": 3.686983302333976,
+        "elbow_internal_degrees": 99.63904188127808
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.014245523151406,
+        "margin": 6.338437146291749,
+        "elbow_internal_degrees": 71.70902199203064
+      }
+    },
+    {
+      "phase": 0.14375000000000002,
+      "primary": [
+        24.81092976093373,
+        22.926293155700762
+      ],
+      "grip_secondary": [
+        32.4664524467914,
+        20.604015737665062
+      ],
+      "free_secondary": [
+        36.50507306739173,
+        23.009330735958514
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.232078893882996,
+        "margin": 3.6353169497882156,
+        "elbow_internal_degrees": 100.22971979741692
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.115776365925626,
+        "margin": 6.236906303517529,
+        "elbow_internal_degrees": 72.6514246819515
+      }
+    },
+    {
+      "phase": 0.1453125,
+      "primary": [
+        24.87266438341016,
+        22.778428600362954
+      ],
+      "grip_secondary": [
+        32.54692974466931,
+        20.518859799689253
+      ],
+      "free_secondary": [
+        36.39490328963172,
+        22.88701041085946
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.284237531780281,
+        "margin": 3.58315831189093,
+        "elbow_internal_degrees": 100.82968613071395
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.219128724516718,
+        "margin": 6.133553944926437,
+        "elbow_internal_degrees": 73.61654574607206
+      }
+    },
+    {
+      "phase": 0.146875,
+      "primary": [
+        24.936064811868082,
+        22.63077130525361
+      ],
+      "grip_secondary": [
+        32.628559193331775,
+        20.434062359774153
+      ],
+      "free_secondary": [
+        36.284733511871714,
+        22.764690085760403
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.336892235876196,
+        "margin": 3.5305036077950156,
+        "elbow_internal_degrees": 101.4391777050246
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.324242028635808,
+        "margin": 6.0284406408073465,
+        "elbow_internal_degrees": 74.60431177024037
+      }
+    },
+    {
+      "phase": 0.1484375,
+      "primary": [
+        25.001129294934625,
+        22.48333489162784
+      ],
+      "grip_secondary": [
+        32.711337821298144,
+        20.349632831828654
+      ],
+      "free_secondary": [
+        36.17456373411171,
+        22.642369760661346
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.390046752722427,
+        "margin": 3.4773490909487847,
+        "elbow_internal_degrees": 102.05844148231891
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.431057398917453,
+        "margin": 5.921625270525702,
+        "elbow_internal_degrees": 75.61468347629047
+      }
+    },
+    {
+      "phase": 0.15000000000000002,
+      "primary": [
+        25.06785596985814,
+        22.336132965956658
+      ],
+      "grip_secondary": [
+        32.795262580170686,
+        20.265580605136492
+      ],
+      "free_secondary": [
+        36.0643939563517,
+        22.52004943556229
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.443704792335032,
+        "margin": 3.4236910513361796,
+        "elbow_internal_degrees": 102.68773524595453
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.539517660683947,
+        "margin": 5.813165008759208,
+        "elbow_internal_degrees": 76.64765734909905
+      }
+    },
+    {
+      "phase": 0.15156250000000002,
+      "primary": [
+        25.136242862632887,
+        22.189179119016302
+      ],
+      "grip_secondary": [
+        32.88033034483867,
+        20.181915043727823
+      ],
+      "free_secondary": [
+        35.954224178591694,
+        22.39772911046323
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.497870026008624,
+        "margin": 3.3695258176625877,
+        "elbow_internal_degrees": 103.3273283467657
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.649567348801408,
+        "margin": 5.703115320641746,
+        "elbow_internal_degrees": 77.70326736582925
+      }
+    },
+    {
+      "phase": 0.153125,
+      "primary": [
+        25.206287888131147,
+        22.04248692497857
+      ],
+      "grip_secondary": [
+        32.966537913687496,
+        20.098645485752456
+      ],
+      "free_secondary": [
+        35.84405440083169,
+        22.275408785364178
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.552546084185824,
+        "margin": 3.314849759485387,
+        "elbow_internal_degrees": 103.9775025189335
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.76115270464178,
+        "margin": 5.591529964801374,
+        "elbow_internal_degrees": 78.78158685611295
+      }
+    },
+    {
+      "phase": 0.1546875,
+      "primary": [
+        25.277988850242792,
+        21.896069940502244
+      ],
+      "grip_secondary": [
+        33.05388200881303,
+        20.01578124285483
+      ],
+      "free_secondary": [
+        35.73388462307168,
+        22.153088460265124
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.607736554382624,
+        "margin": 3.259659289288587,
+        "elbow_internal_degrees": 104.63855277353782
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.874221666103356,
+        "margin": 5.478461003339799,
+        "elbow_internal_degrees": 79.88273052472849
+      }
+    },
+    {
+      "phase": 0.15625,
+      "primary": [
+        25.351343442022277,
+        21.749941703825762
+      ],
+      "grip_secondary": [
+        33.142359276240946,
+        19.933331599550776
+      ],
+      "free_secondary": [
+        35.623714845311675,
+        22.030768135166067
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.66344497917028,
+        "margin": 3.203950864500932,
+        "elbow_internal_degrees": 105.3107883787778
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 9.988723851577959,
+        "margin": 5.363958817865196,
+        "elbow_internal_degrees": 81.00685667172233
+      }
+    },
+    {
+      "phase": 0.15781250000000002,
+      "primary": [
+        25.42634924584302,
+        21.604115733861015
+      ],
+      "grip_secondary": [
+        33.23196628615125,
+        19.851305812606057
+      ],
+      "free_secondary": [
+        35.51354506755167,
+        21.90844781006701
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.719674854214421,
+        "margin": 3.14772098945679,
+        "elbow_internal_degrees": 105.99453393711089
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 10.104610538687178,
+        "margin": 5.248072130755977,
+        "elbow_internal_degrees": 82.15416964904425
+      }
+    },
+    {
+      "phase": 0.15937500000000002,
+      "primary": [
+        25.503003733559254,
+        21.458605529288562
+      ],
+      "grip_secondary": [
+        33.32269953310783,
+        19.76971311041684
+      ],
+      "free_secondary": [
+        35.40337528979166,
+        21.786127484967952
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.77642962637179,
+        "margin": 3.090966217299421,
+        "elbow_internal_degrees": 106.69013057102988
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 10.221834638544179,
+        "margin": 5.130848030898976,
+        "elbow_internal_degrees": 83.32492259778257
+      }
+    },
+    {
+      "phase": 0.1609375,
+      "primary": [
+        25.581304266675243,
+        21.313424567654085
+      ],
+      "grip_secondary": [
+        33.414555436293114,
+        19.688562692391983
+      ],
+      "free_secondary": [
+        35.37172051621883,
+        21.59659321074513
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.833712691845175,
+        "margin": 3.033683151826036,
+        "elbow_internal_degrees": 107.39793723092112
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 10.410045579385919,
+        "margin": 4.942637090057236,
+        "elbow_internal_degrees": 85.22712872940991
+      }
+    },
+    {
+      "phase": 0.1625,
+      "primary": [
+        25.661248096521867,
+        21.168586304466306
+      ],
+      "grip_secondary": [
+        33.50753033974771,
+        19.60786372833728
+      ],
+      "free_secondary": [
+        35.392409078770775,
+        21.36224963710646
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.891527394396975,
+        "margin": 2.9758684492742358,
+        "elbow_internal_degrees": 108.11833214046656
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 10.644985564496713,
+        "margin": 4.707697104946442,
+        "elbow_internal_degrees": 87.6429750649793
+      }
+    },
+    {
+      "phase": 0.1640625,
+      "primary": [
+        25.74283236444056,
+        21.024104172296422
+      ],
+      "grip_secondary": [
+        33.601620512615085,
+        19.527625357841767
+      ],
+      "free_secondary": [
+        35.41309764132272,
+        21.127906063467787
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 12.949877023621651,
+        "margin": 2.91751882004956,
+        "elbow_internal_degrees": 108.85171439742989
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 10.879939164629869,
+        "margin": 4.472743504813286,
+        "elbow_internal_degrees": 90.10858277371996
+      }
+    },
+    {
+      "phase": 0.16562500000000002,
+      "primary": [
+        25.826054101974723,
+        20.879991579879015
+      ],
+      "grip_secondary": [
+        33.696822149391345,
+        19.447856689665954
+      ],
+      "free_secondary": [
+        35.43378620387466,
+        20.893562489829115
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.00876481327739,
+        "margin": 2.8586310303938216,
+        "elbow_internal_degrees": 109.59850575048128
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 11.114905516377673,
+        "margin": 4.2377771530654815,
+        "elbow_internal_degrees": 92.62839732440294
+      }
+    },
+    {
+      "phase": 0.16718750000000002,
+      "primary": [
+        25.91091023106836,
+        20.736261911214534
+      ],
+      "grip_secondary": [
+        33.79313137017989,
+        19.368566801132125
+      ],
+      "free_secondary": [
+        35.45447476642661,
+        20.659218916190444
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.068193939677359,
+        "margin": 2.7992019039938523,
+        "elbow_internal_degrees": 110.35915257605426
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 11.34988382778481,
+        "margin": 4.002798841658345,
+        "elbow_internal_degrees": 95.20748481792936
+      }
+    },
+    {
+      "phase": 0.16875,
+      "primary": [
+        25.997397564272102,
+        20.592928524673564
+      ],
+      "grip_secondary": [
+        33.890544220951135,
+        19.289764737516855
+      ],
+      "free_secondary": [
+        35.47516332897855,
+        20.424875342551772
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.128167520140472,
+        "margin": 2.739228323530739,
+        "elbow_internal_degrees": 111.13412808319902
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 11.584873371110792,
+        "margin": 3.767809298332363,
+        "elbow_internal_degrees": 97.85166264483476
+      }
+    },
+    {
+      "phase": 0.1703125,
+      "primary": [
+        26.085512804956576,
+        20.45000475210262
+      ],
+      "grip_secondary": [
+        33.989056673807156,
+        19.21145951144549
+      ],
+      "free_secondary": [
+        35.4958518915305,
+        20.190531768913104
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.188688611502043,
+        "margin": 2.6787072321691685,
+        "elbow_internal_degrees": 111.92393477916059
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 11.81987347645418,
+        "margin": 3.5328091929889744,
+        "elbow_internal_degrees": 100.5676675445858
+      }
+    },
+    {
+      "phase": 0.171875,
+      "primary": [
+        26.175252547533017,
+        20.30750389793189
+      ],
+      "grip_secondary": [
+        34.08866462725126,
+        19.133660102288996
+      ],
+      "free_secondary": [
+        35.516540454082445,
+        19.956188195274432
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.249760208684165,
+        "margin": 2.617635634987046,
+        "elbow_internal_degrees": 112.72910723412078
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 12.054883526121298,
+        "margin": 3.297799143321857,
+        "elbow_internal_degrees": 103.36337505453277
+      }
+    },
+    {
+      "phase": 0.17343750000000002,
+      "primary": [
+        26.266613277681234,
+        20.165439238284737
+      ],
+      "grip_secondary": [
+        34.18936390646255,
+        19.056375455562925
+      ],
+      "free_secondary": [
+        35.53722901663439,
+        19.721844621635757
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.311385243325963,
+        "margin": 2.556010600345248,
+        "elbow_internal_degrees": 113.55021519044907
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 12.28990294963995,
+        "margin": 3.0627797198032045,
+        "elbow_internal_degrees": 106.24809096798832
+      }
+    },
+    {
+      "phase": 0.17500000000000002,
+      "primary": [
+        26.359591372584827,
+        20.023824020089044
+      ],
+      "grip_secondary": [
+        34.29115026357531,
+        18.979614482328632
+      ],
+      "free_secondary": [
+        35.55791757918634,
+        19.48750104799709
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.373566582473593,
+        "margin": 2.493829261197618,
+        "elbow_internal_degrees": 114.38786707017951
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 12.524931219333665,
+        "margin": 2.8277514501094902,
+        "elbow_internal_degrees": 109.2329459677821
+      }
+    },
+    {
+      "phase": 0.1765625,
+      "primary": [
+        26.454183101173676,
+        19.88267146019062
+      ],
+      "grip_secondary": [
+        34.39401937796335,
+        18.903386058596887
+      ],
+      "free_secondary": [
+        35.578606141738284,
+        19.253157474358417
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.436307027329836,
+        "margin": 2.4310888163413757,
+        "elbow_internal_degrees": 115.24271394464068
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 12.75996784638433,
+        "margin": 2.5927148230588255,
+        "elbow_internal_degrees": 112.33144190916553
+      }
+    },
+    {
+      "phase": 0.178125,
+      "primary": [
+        26.550384624373677,
+        19.74199474446856
+      ],
+      "grip_secondary": [
+        34.49796685652923,
+        18.82769902473379
+      ],
+      "free_secondary": [
+        35.59929470429023,
+        19.01881390071975
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.499609312063132,
+        "margin": 2.367786531608079,
+        "elbow_internal_degrees": 116.11545404268874
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 12.995012377321428,
+        "margin": 2.3576702921217265,
+        "elbow_internal_degrees": 115.56022766895423
+      }
+    },
+    {
+      "phase": 0.1796875,
+      "primary": [
+        26.648191995363668,
+        19.601807026952663
+      ],
+      "grip_secondary": [
+        34.60298823399821,
+        18.752562184869003
+      ],
+      "free_secondary": [
+        35.61998326684217,
+        18.784470327081078
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.563476102675912,
+        "margin": 2.3039197409952994,
+        "elbow_internal_degrees": 117.0068378894316
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.230064390885058,
+        "margin": 2.1226182785580967,
+        "elbow_internal_degrees": 118.94023470571423
+      }
+    },
+    {
+      "phase": 0.18125000000000002,
+      "primary": [
+        26.747601159839608,
+        19.46212142894303
+      ],
+      "grip_secondary": [
+        34.70907897321718,
+        18.677984306306545
+      ],
+      "free_secondary": [
+        35.651602779845156,
+        18.680863213708918
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.627909995931711,
+        "margin": 2.2394858477395,
+        "elbow_internal_degrees": 117.91767418648628
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.335066213357708,
+        "margin": 2.017616456085447,
+        "elbow_internal_degrees": 120.50579351101592
+      }
+    },
+    {
+      "phase": 0.18281250000000002,
+      "primary": [
+        26.84860795628599,
+        19.322951038131826
+      ],
+      "grip_secondary": [
+        34.81623446545837,
+        18.603974118937945
+      ],
+      "free_secondary": [
+        35.685955030460896,
+        18.609940215403387
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.69291351834089,
+        "margin": 2.174482325330322,
+        "elbow_internal_degrees": 118.84883656873258
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.407618555839292,
+        "margin": 1.9450641136038627,
+        "elbow_internal_degrees": 121.60972991763914
+      }
+    },
+    {
+      "phase": 0.184375,
+      "primary": [
+        26.951208116254296,
+        19.18430890772725
+      ],
+      "grip_secondary": [
+        34.92445003072774,
+        18.5305403146579
+      ],
+      "free_secondary": [
+        35.720307281076636,
+        18.539017217097857
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.758489125204589,
+        "margin": 2.1089067184666224,
+        "elbow_internal_degrees": 119.80127140259773
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.480241098020462,
+        "margin": 1.8724415714226925,
+        "elbow_internal_degrees": 122.73411298665681
+      }
+    },
+    {
+      "phase": 0.1859375,
+      "primary": [
+        27.055397264648768,
+        19.046208055579914
+      ],
+      "grip_secondary": [
+        35.03372091807829,
+        18.457691546782574
+      ],
+      "free_secondary": [
+        35.754659531692376,
+        18.468094218792327
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.824639199716222,
+        "margin": 2.0427566439549896,
+        "elbow_internal_degrees": 120.77600682898466
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.55293271141917,
+        "margin": 1.799749958023984,
+        "elbow_internal_degrees": 123.88015631705309
+      }
+    },
+    {
+      "phase": 0.1875,
+      "primary": [
+        27.161170920019202,
+        18.90866146331151
+      ],
+      "grip_secondary": [
+        35.14404230592803,
+        18.385436429470367
+      ],
+      "free_secondary": [
+        35.789011782308116,
+        18.397171220486797
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.891366052120258,
+        "margin": 1.9760297915509533,
+        "elbow_internal_degrees": 121.77416330256597
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.62569229057275,
+        "margin": 1.7269903788704042,
+        "elbow_internal_degrees": 125.04919991227801
+      }
+    },
+    {
+      "phase": 0.18906250000000002,
+      "primary": [
+        27.2685244948609,
+        18.771682075445895
+      ],
+      "grip_secondary": [
+        35.25540930238268,
+        18.313783537145348
+      ],
+      "free_secondary": [
+        35.823364032923855,
+        18.326248222181267
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 13.958671918927637,
+        "margin": 1.9087239247435743,
+        "elbow_internal_degrees": 122.79696594170467
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.69851875248246,
+        "margin": 1.6541639169606945,
+        "elbow_internal_degrees": 126.24272922306646
+      }
+    },
+    {
+      "phase": 0.19062500000000002,
+      "primary": [
+        27.377453295921743,
+        18.635282798542725
+      ],
+      "grip_secondary": [
+        35.36781694556312,
+        18.24274140392338
+      ],
+      "free_secondary": [
+        35.857716283539595,
+        18.255325223875737
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.026558962187098,
+        "margin": 1.8408368814841136,
+        "elbow_internal_degrees": 123.84575908446178
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.771411036073085,
+        "margin": 1.5812716333700703,
+        "elbow_internal_degrees": 127.46239805015162
+      }
+    },
+    {
+      "phase": 0.1921875,
+      "primary": [
+        27.48795252451633,
+        18.49947650033355
+      ],
+      "grip_secondary": [
+        35.481260203937524,
+        18.172318523040882
+      ],
+      "free_secondary": [
+        35.892068534155335,
+        18.184402225570206
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.09502926881198,
+        "margin": 1.772366574859232,
+        "elbow_internal_degrees": 124.92202355258532
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.844368101667172,
+        "margin": 1.508314567775983,
+        "elbow_internal_degrees": 128.71005630793022
+      }
+    },
+    {
+      "phase": 0.19375,
+      "primary": [
+        27.600017276847108,
+        18.3642760088606
+      ],
+      "grip_secondary": [
+        35.59573397665803,
+        18.10252334628639
+      ],
+      "free_secondary": [
+        35.92642078477108,
+        18.113479227264676
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.164084849961586,
+        "margin": 1.703310993709625,
+        "elbow_internal_degrees": 126.02739726629585
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.917388930473471,
+        "margin": 1.4352937389696834,
+        "elbow_internal_degrees": 129.98778397221173
+      }
+    },
+    {
+      "phase": 0.1953125,
+      "primary": [
+        27.713642544332654,
+        18.229694111618134
+      ],
+      "grip_secondary": [
+        35.71123309390229,
+        18.033364283434835
+      ],
+      "free_secondary": [
+        35.96077303538682,
+        18.042556228959146
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.233727640476511,
+        "margin": 1.6336682031947003,
+        "elbow_internal_degrees": 127.16370004137357
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 13.990472524089153,
+        "margin": 1.3622101453540019,
+        "elbow_internal_degrees": 131.2979329830731
+      }
+    },
+    {
+      "phase": 0.19687500000000002,
+      "primary": [
+        27.82882321394287,
+        18.095743554696558
+      ],
+      "grip_secondary": [
+        35.827752317219364,
+        17.964849701684663
+      ],
+      "free_secondary": [
+        35.99512528600256,
+        17.971633230653616
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.303959498367082,
+        "margin": 1.5634363453041296,
+        "elbow_internal_degrees": 128.33296365570962
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 14.063617904015437,
+        "margin": 1.2890647654277174,
+        "elbow_internal_degrees": 132.64317950633819
+      }
+    },
+    {
+      "phase": 0.19843750000000002,
+      "primary": [
+        27.945554068541252,
+        17.96243704192931
+      ],
+      "grip_secondary": [
+        35.94528633988046,
+        17.89698792509781
+      ],
+      "free_secondary": [
+        36.0294775366183,
+        17.900710232348086
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.374782204354066,
+        "margin": 1.4926136393171454,
+        "elbow_internal_degrees": 129.53746862341538
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 14.136824111186206,
+        "margin": 1.215858558256949,
+        "elbow_internal_degrees": 134.02658986557537
+      }
+    },
+    {
+      "phase": 0.2,
+      "primary": [
+        28.06382978723404,
+        17.829787234042556
+      ],
+      "grip_secondary": [
+        36.06382978723404,
+        17.829787234042556
+      ],
+      "free_secondary": [
+        36.06382978723404,
+        17.829787234042556
+      ],
+      "primary_chain": {
+        "reachable": true,
+        "distance": 14.446197461460862,
+        "margin": 1.421198382210349,
+        "elbow_internal_degrees": 130.77978960316872
+      },
+      "free_secondary_chain": {
+        "reachable": true,
+        "distance": 14.210090205509244,
+        "margin": 1.1425924639339105,
+        "elbow_internal_degrees": 135.4517047856301
+      }
+    }
+  ],
+  "sources": {
+    "static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+    "grip_revision_02/contact_body/contact_body.png": "9288728b1e1956a10e102a0e16a46a30c876208de9e8602714de0967fc528474",
+    "grip_revision_02/geometry_analysis.json": "c047a6ab38895b3143bddb01e8e4d3626c61f08a187e43fe58156b83c22c6b43"
+  }
+}

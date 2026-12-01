@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_west_Run2_R3_W0_AI_terminal_proposal01",
+  "direction": "left",
+  "source_frame": 2,
+  "review_status": "pending_independent_source_and_prefix_QA",
+  "duration_seconds": 0.235,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/02.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.1276595744680851,
+      0.2978723404255319,
+      0.44680851063829785,
+      0.6170212765957447,
+      0.7446808510638298
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        2
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "Run2_literal_reg2",
+      "Run3_literal_reg2",
+      "W0_original_reg1",
+      "AI1_raw_reg0",
+      "AI4_raw_reg0",
+      "Idle_literal_reg0"
+    ],
+    "holds_ms": [
+      30,
+      40,
+      35,
+      40,
+      30,
+      60
+    ],
+    "starts_ms": [
+      0,
+      30,
+      70,
+      105,
+      145,
+      175
+    ],
+    "excluded_run_frames": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "excluded_generated_indices": [
+      2,
+      3
+    ],
+    "reason": "Actual adjacent Run2 to Run3 lowers arms and retracts free leg before W0. R4 reopens propulsion and is excluded. Opaque boot coordinates are not physical load measurements. Prefix remains pending independent source and temporal review.",
+    "duration_rationale": "235ms authorial hypothesis:30ms initial actualRun2 plus205ms terminal clock proposed previously for a different release. Retaining those terminal holds is not inherited timing acceptance; keep only if Run2 full recovery works. Do not lengthen hold or blend to hide anatomical discontinuity.",
+    "scope": "ONE real Run2/left release only; does not approve Run3 or any other source in this proposal."
+  },
+  "source_hashes": {
+    "res://assets/art/motion_v3/hero/dash/left/02.png": "0685d49528a10ea0918bd452903ca78c853c0aa51559772ba71e7ea30f5b0732",
+    "res://assets/art/motion_v3/hero/dash/left/03.png": "8aed3378a8f7da07097c1e5556be0a3b140abd3f0e9d50a5345651220db55ca0",
+    "res://assets/art/motion_v3/hero/walk/left/00.png": "eb110ff7f3d6d0840431f346a0151c8b86b79611bfc185e017121462b081bc76",
+    "res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_01.png": "56e271dd945b115bdb4b18061bb666793c929835610849f632ec472603dbf0bf",
+    "res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_04.png": "6bc8879a7f059ecb99bb0fa51357ae9fe6e981797004a81a9d0b1a5936d8b170",
+    "res://assets/art/motion_v3/hero/idle/left/00.png": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e"
+  },
+  "source_catalogs": [
+    {
+      "path": "assets/art/motion_v3/catalog.json",
+      "sha256": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e"
+    },
+    {
+      "path": "assets/art/motion_v3/actions.json",
+      "sha256": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40"
+    },
+    {
+      "path": "assets/art/motion_v4/catalog.json",
+      "sha256": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56"
+    },
+    {
+      "path": "assets/art/motion_v5/catalog.json",
+      "sha256": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1"
+    }
+  ],
+  "static_hypothesis_gate": {
+    "path": "res://docs/evidence/e1_closure_20261023/W0_interpolation_AI01_hypothesis02_qa/review01.json",
+    "sha256": "c87317f08b4408f7197c96969b0174597530f922f609c0f0e61d2163161097b3",
+    "scope": "Timing planning only, not prefix/controller acceptance."
+  },
+  "normalization_note": "W0 runtime uses original walk00 at literalreg0,1. AI conditioning raw00/registerednative atreg0,0 has proven fixed +1 native-row equivalence only; no GPU/fractional-rounding equality inferred. AI1/4 use literalreg0,0.",
+  "hand_metadata_note": "Run3/W0/idle frame metadata copied literally. AI1/4 carry the idle non-authored hand defaults; no measured bone/palm or equipment grip claimed, hand_authored=false. No tool overlays belong to this stop candidate.",
+  "author_role": "Candidate author; not independent QA.",
+  "terminal_reuse_scope": "Only literal selected W0/AI1/AI4/idle sources and static plan hypothesis reused. Run3 controller gate75cc is historical comparison only and cannot authorize this source2 probe.",
+  "approval_inherited": false,
+  "approved_controller": false,
+  "independent_source_QA": false,
+  "coverage_added": 0,
+  "publication": false
+}

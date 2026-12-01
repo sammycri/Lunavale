@@ -1,0 +1,241 @@
+{
+  "schema": "author_SW7_retained_source_plan01",
+  "direction": "down_left",
+  "source_frame": 7,
+  "status": "RETAINED_BEFORE_CONTROLLER",
+  "approved_for_controller": false,
+  "publication": false,
+  "diagnostic_route": [
+    "R7",
+    "W7",
+    "Idle"
+  ],
+  "sources": [
+    {
+      "key": "R7",
+      "metadata": {
+        "path": "res://assets/art/motion_v3/hero/dash/down_left/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "sha256": "9c3f30bbd48e429810fe09d19c1b9fcbf82039083277be5406d5a00f569f36c6",
+      "alpha_bbox_exclusive": [
+        18,
+        6,
+        48,
+        54
+      ],
+      "registered_bbox_relative_to_feet": [
+        -14.0,
+        -50.0,
+        16.0,
+        -2.0
+      ],
+      "bbox_is_not_ground_or_anatomy_measurement": true
+    },
+    {
+      "key": "W7",
+      "metadata": {
+        "path": "res://assets/art/motion_v3/hero/walk/down_left/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "sha256": "94a890d70f1dabc4c48193df83d9eaeeff3785de004c379c548b709be02a6385",
+      "alpha_bbox_exclusive": [
+        22,
+        5,
+        46,
+        57
+      ],
+      "registered_bbox_relative_to_feet": [
+        -10.0,
+        -52.0,
+        14.0,
+        0.0
+      ],
+      "bbox_is_not_ground_or_anatomy_measurement": true
+    },
+    {
+      "key": "W4",
+      "metadata": {
+        "path": "res://assets/art/motion_v3/hero/walk/down_left/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "sha256": "019461a175c048da0c973b33d66c543b8fbe8ed738158236886931c0dc2a0cca",
+      "alpha_bbox_exclusive": [
+        21,
+        5,
+        45,
+        58
+      ],
+      "registered_bbox_relative_to_feet": [
+        -11.0,
+        -53.0,
+        13.0,
+        0.0
+      ],
+      "bbox_is_not_ground_or_anatomy_measurement": true
+    },
+    {
+      "key": "W0",
+      "metadata": {
+        "path": "res://assets/art/motion_v3/hero/walk/down_left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "sha256": "7c3f38558fd8397baaa4d86b669431f6f30313a4914475d692650a612d0e266d",
+      "alpha_bbox_exclusive": [
+        19,
+        5,
+        46,
+        59
+      ],
+      "registered_bbox_relative_to_feet": [
+        -13.0,
+        -54.0,
+        14.0,
+        0.0
+      ],
+      "bbox_is_not_ground_or_anatomy_measurement": true
+    },
+    {
+      "key": "Idle",
+      "metadata": {
+        "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11",
+      "alpha_bbox_exclusive": [
+        17,
+        5,
+        46,
+        60
+      ],
+      "registered_bbox_relative_to_feet": [
+        -15.0,
+        -55.0,
+        14.0,
+        0.0
+      ],
+      "bbox_is_not_ground_or_anatomy_measurement": true
+    }
+  ],
+  "concrete_author_concern": "W7→idle concentra extensão de3px no topo enquanto muda ombro/face e a abertura das botas. A largura de alpha24→29px acompanha essa leitura, mas não é prova isolada de volume. W4/W0 alternativas acrescentam transferência de apoio/torção em vez de uma ponte convincente. Não entrego uma candidata executável para mascarar isso por tempo.",
+  "new_body_bridge_plan": {
+    "target": "Receber o apoio deR7, abaixar contrabraços e girar ombro/cabeça ao idleSW progressivamente, conservando o pé já plantado e a identidade.",
+    "existing_intermediate": "W7 é referência corporal e de registro, não ponte aprovada.",
+    "needed_art": "Uma pose corporal SW própria entre recepção e idle, eventualmente duas se uma só não resolver torso/cabeça. Primeiro e último quadros originais continuam literais.",
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_policy": "Registro da nova pose será autoria explícita após desenho, sem alinhar porbbox, reescalar, espelhar outra vista ou deslocar o ator.",
+    "must_review": "Cabeça/olhos/franja, ombro/pelve, duas botas e bolsa na escala47px, depois sequência própria antes decontroller.",
+    "new_art_started": false
+  },
+  "new_game_pixels": 0,
+  "new_jobs": 0,
+  "engine_calls": 0,
+  "other_direction_approval_used": false
+}

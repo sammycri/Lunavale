@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_north_source0_remaining_CPU_proposal01",
+  "direction": "up",
+  "source_frame": 0,
+  "duration_seconds": 0.17,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.23529411764705882,
+      0.5882352941176471
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        0
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R0",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      60,
+      70
+    ],
+    "source_keys": [
+      {
+        "state": "run",
+        "index": 0
+      },
+      {
+        "state": "walk",
+        "index": 0
+      },
+      {
+        "state": "idle",
+        "index": 0
+      }
+    ],
+    "reason": "Right image boot stays at59; left image boot lowers54 ->56 ->59. R1 would retain the same raised foot and raised counter-arm without settling; no extra run step selected.",
+    "rejected_adjacent": "Previous R7 is the other loading side; next R1 does not reduce the free-foot lift.",
+    "scope": "CPU native literal-source proposal only; no controller, cadence or publication approval",
+    "new_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false,
+    "missing_pose_conditional": "If final3px free-boot landing or head/shoulder settling snaps at native playback, request one source-specific settle pose; do not offset existing sprites."
+  }
+}

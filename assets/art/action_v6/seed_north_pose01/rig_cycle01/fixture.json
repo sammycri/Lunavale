@@ -1,0 +1,1056 @@
+{
+  "schema_version": 1,
+  "scope": "Own N source cycle only; not Main/inventory/planting/publication",
+  "actors": {
+    "hero": {
+      "families": {
+        "seed": {
+          "directions": {
+            "up": {
+              "revision": 1,
+              "dataset_id": "hero_seed_N_cycle01_bodyonly",
+              "review_status": "pending_own_N_cycle_native_optical_gate",
+              "equipment_mode": "none",
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                2
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                32,
+                28.21276595744681
+              ],
+              "duration_ms": 320,
+              "contact_ms": 160,
+              "contact_frame": 5,
+              "contact_phase": 0.5,
+              "release_socket": [
+                16,
+                20
+              ],
+              "frames": [
+                {
+                  "start_ms": 0,
+                  "duration_ms": 20,
+                  "start_phase": 0.0,
+                  "key": "idle_start",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    18,
+                    42
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      0,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 20,
+                  "duration_ms": 30,
+                  "start_phase": 0.0625,
+                  "key": "reach_pouch",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    20,
+                    41
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      64,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 50,
+                  "duration_ms": 30,
+                  "start_phase": 0.15625,
+                  "key": "touch_pouch",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    20,
+                    43
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      128,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 80,
+                  "duration_ms": 40,
+                  "start_phase": 0.25,
+                  "key": "pinch_accepted",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    21,
+                    43
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": true,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      192,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": 0
+                },
+                {
+                  "start_ms": 120,
+                  "duration_ms": 40,
+                  "start_phase": 0.375,
+                  "key": "lift_pinched",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    16,
+                    28
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "behind_body_head",
+                  "held_grain_visible": true,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      256,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": -10
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 160,
+                  "duration_ms": 30,
+                  "start_phase": 0.5,
+                  "key": "release_accepted",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    16,
+                    23
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "behind_body_head",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      320,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": -10
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": 1
+                },
+                {
+                  "start_ms": 190,
+                  "duration_ms": 30,
+                  "start_phase": 0.59375,
+                  "key": "follow_release",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    17,
+                    25
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "behind_body_head",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      384,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": -10
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 220,
+                  "duration_ms": 30,
+                  "start_phase": 0.6875,
+                  "key": "retract_open",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    17,
+                    31
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "behind_body_head",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      448,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": -10
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 250,
+                  "duration_ms": 30,
+                  "start_phase": 0.78125,
+                  "key": "lower_hand",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    18,
+                    37
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      512,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 280,
+                  "duration_ms": 20,
+                  "start_phase": 0.875,
+                  "key": "relax_hand",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    18,
+                    41
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      576,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                },
+                {
+                  "start_ms": 300,
+                  "duration_ms": 20,
+                  "start_phase": 0.9375,
+                  "key": "idle_end",
+                  "layers": [
+                    {
+                      "id": "far_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -20
+                    },
+                    {
+                      "id": "far_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "id": "body_base",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "id": "near_arm",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "id": "near_hand",
+                      "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "primary_hand": [
+                    18,
+                    42
+                  ],
+                  "secondary_hand": [
+                    44,
+                    40
+                  ],
+                  "secondary_active": false,
+                  "hand_plane": "front_pouch",
+                  "held_grain_visible": false,
+                  "held_grain_layer": {
+                    "path": "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png",
+                    "rect": [
+                      640,
+                      0,
+                      64,
+                      64
+                    ],
+                    "depth": 30
+                  },
+                  "release_socket": [
+                    16,
+                    20
+                  ],
+                  "accepted_still": null
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "seed_vfx": {
+    "path": "res://assets/art/action_v6/seed_south_pose01/grain01/full.png",
+    "sha256": "f17c84311d6735781ce3da9d2acfef6c9169800c75a98388eb4aa589e6331ed8",
+    "rect": [
+      0,
+      0,
+      8,
+      8
+    ],
+    "grains_require_captured_availability": true,
+    "flight_ms": [
+      160,
+      250
+    ],
+    "flight_depth": -10,
+    "plane": "behind_all_body_head",
+    "commands_sorted_before_drawing": true,
+    "new_sprout_reveal": "FutureMain only: wait for actual grain.visible false; native plant/cost160 unchanged"
+  },
+  "source_hashes": {
+    "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/body_base.png": "7afa7e4a62007af8ad9edaef9620c55f800bec20a6fbd6d5e089b80713327565",
+    "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_arm.png": "5cb6a66d00c527a3d32a8b0e92de0a058fecd95b35787e02a6811ae4e71feb2e",
+    "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/far_hand.png": "107357375577b80b0ea31b2f2880abec4a8ba10a2498787619605766b85e8c0d",
+    "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/held_grain.png": "c6ad85165978691134aab9a3352fed36eca7595b4afa99d3fc9f5248ac3a4a8d",
+    "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_arm.png": "7f2bc7fcf6952f39d2364f5cb32284e9052a4b07212b786914b8bbc11db2e31e",
+    "res://assets/art/action_v6/seed_north_pose01/rig_cycle01/near_hand.png": "121f1e4ce54183a44cbf91ec5263b516aee1ab3a09eeb57e2884fd75c94399e1",
+    "res://assets/art/motion_v3/hero/idle/up/00.png": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+    "res://assets/art/action_v6/seed_south_pose01/grain01/full.png": "f17c84311d6735781ce3da9d2acfef6c9169800c75a98388eb4aa589e6331ed8"
+  },
+  "normal_publication": false
+}

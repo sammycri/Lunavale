@@ -1,0 +1,64 @@
+{
+  "schema": "mining_v3_release_test_successors_source_QA01",
+  "scope": "Source-only independent inspection. ROOT reports all three --check-only exit0; no reviewer Godot/GUI and no functional results inferred.",
+  "handoff": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_v3_human_and_publication_tests01/source_handoff01.json",
+    "sha256": "6c1e17209327be94ff975d9e1c099dbf70815bdb60cf4a8c97e896855112009c"
+  },
+  "sources": [
+    {
+      "path": "res://tests/test_mining_v3_human_tiers.gd",
+      "sha256": "ce1ee97827655b0c12fe7b831a01395aa355e8cbace392bb549985239968edce"
+    },
+    {
+      "path": "res://tests/test_mining_family_publication_v3.gd",
+      "sha256": "f018e5d4eba68294569fb152f36ff1fbc802cb4afe460f08b39d9fdb5fd4a093"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3_production_flow.gd",
+      "sha256": "c9446cff31fb87306ce325bbfc5b4ab67d77bdd04d0f33243f204f094ed9c6df"
+    }
+  ],
+  "pins": {
+    "res://docs/evidence/e1_closure_20261024/mining_v3_human_and_publication_tests01/source_handoff01.json": "6c1e17209327be94ff975d9e1c099dbf70815bdb60cf4a8c97e896855112009c",
+    "res://tests/test_mining_v3_human_tiers.gd": "ce1ee97827655b0c12fe7b831a01395aa355e8cbace392bb549985239968edce",
+    "res://tests/test_mining_family_publication_v3.gd": "f018e5d4eba68294569fb152f36ff1fbc802cb4afe460f08b39d9fdb5fd4a093",
+    "res://tests/test_mining_family_v3_production_flow.gd": "c9446cff31fb87306ce325bbfc5b4ab67d77bdd04d0f33243f204f094ed9c6df",
+    "res://tests/playtest_mining_family_v3_tiers.gd": "e9572a046aee301a04bdf743ad0676cc69c692a4de66c91793182754ec78ca15",
+    "res://tests/playtest_mining_family_v3.gd": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d",
+    "res://tests/test_mining_family_publication.gd": "854405d68c253af7df3d43e33b9d2e750fc5fd2fd012762239dfefd13115e887",
+    "res://tests/test_mining_family_v3_flow.gd": "3cdc683810ff8634a2aa6dacd857abaf0b14a401d18c886a2ca326c8937eda94",
+    "res://tests/normal_mining_test_contract.gd": "fe4f1b22e55b2e12b332765ccd624208218718e9d4ccfae00922da0f86d78aff",
+    "res://tests/fixtures/mining_family_v3_review_main.gd": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9",
+    "res://scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "res://scripts/mining_family_catalog.gd": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6",
+    "res://scripts/review/mining_family.gd": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a",
+    "res://scripts/review/mining_family_v3.gd": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34",
+    "res://scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+    "res://scenes/main.tscn": "184e520204960312e73c7da8115ff8ea34278048ed100e7c219b0b12c9cc3950",
+    "res://assets/art/action_v6/mining_publication.json": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+    "res://docs/evidence/e1_closure_20261024/mining_v3_human_and_publication_tests01/production_start_delta01.patch": "5c63998df2e7d67373e0774a48fd50a51ffa25a1c1edb5144fcee068ddfbe934",
+    "res://tests/playtest_north_human_main.gd": "6a90a172aaa080c9997857ca92a005abbf7d6fac90960fabee54bda39fc406a1",
+    "res://tests/real_input_driver.gd": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+    "res://tests/scene_shutdown.gd": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b",
+    "res://scripts/game_state.gd": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+    "res://project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06"
+  },
+  "failures": [],
+  "source_gate": {
+    "allow_ROOT_human_functional_GPU_on_isolated_review_profile": true,
+    "allow_ROOT_publication_positive_with_real_final_gated_profile": true,
+    "allow_ROOT_actual_Main_production64CPU_and8GPU_after_transaction": true,
+    "publication_approval": false
+  },
+  "findings": [],
+  "execution_requirements": [
+    "Human control report failures_before_teardown is not final: require inherited exclusive-slot review_session.json for hash stability,Main/audio release and restored override.",
+    "Publication positive must consume real final QA-gated profile; do not substitute review-only profile or fabricate approvals.",
+    "Production test intentionally requires already installed pointer/catalog; do not run against review adapter or pending candidate. Its inherited case/frame clocks/effects remain frozen; review-factory guard methods are deliberately omitted and separately covered by focusedM5.",
+    "Keep candidate v1 compatibility,unsupported-reader/review-only rejection receipts with new approved-v3 positive32captures; new schema-aware publication test does not replace candidate dispatch negatives.",
+    "After normal deployment run required regression suite and rollback proof; source and parse passes do not certify release."
+  ],
+  "older_gates_modified": false,
+  "publication": false
+}

@@ -1,0 +1,30 @@
+{
+  "task": "BL-010 small material-transition proof, not regional kit",
+  "budget_expected_max": 4,
+  "request": {
+    "lower_description": "Warm ochre compacted dirt walking path, very subtle small irregular clay clusters, clean native32 pixel RPG ground, honey brown, no rocks, flat even surface, sparse texture",
+    "upper_description": "Muted olive green meadow grass, clean native32 pixel RPG ground, small soft leaf clusters only near edge, quiet low contrast olive green center, no flowers or objects, warm upper left light",
+    "transition_description": "Organic slightly irregular grass blades meet the earth, shallow soft boundary, no cliff, narrow transition, no black outline",
+    "tile_size": {
+      "width": 32,
+      "height": 32
+    },
+    "mode": "standard",
+    "transition_size": 0.25,
+    "view": "low top-down",
+    "outline": "lineless",
+    "shading": "basic shading",
+    "detail": "low detail",
+    "text_guidance_scale": 8,
+    "raggedness": 0.35
+  },
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "id: 35d146dd-353c-4ad7-b552-fd90e9248d01\nterrain: Warm ochre compacted dirt walking path, very subtle small irregular clay clusters, clean native32 pixel RPG ground, honey brown, no rocks, flat even surface, sparse texture → Muted olive green meadow grass, clean native32 pixel RPG ground, small soft leaf clusters only near edge, quiet low contrast olive green center, no flowers or objects, warm upper left light\ntransition: Organic slightly irregular grass blades meet the earth, shallow soft boundary, no cliff, narrow transition, no black outline (size=0.25)\ntiles: 16 (generating ~100s)\n\nbase_tile_ids:\n  lower (Warm ochre compacted dirt walking path, very subtle small irregular clay clusters, clean native32 pixel RPG ground, honey brown, no rocks, flat even surface, sparse texture): af905ede-c428-49a1-b75f-01ba03349fe6\n  upper (Muted olive green meadow grass, clean native32 pixel RPG ground, small soft leaf clusters only near edge, quiet low contrast olive green center, no flowers or objects, warm upper left light): e53f0f67-f565-4bce-affc-45406cfe7ec2\n\nhint: get_topdown_tileset(\"35d146dd-353c-4ad7-b552-fd90e9248d01\")\nresource: pixellab://docs/godot/wang-tilesets"
+      }
+    ],
+    "isError": false
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_down_right_R7_own_AI1_AI4_selection01",
+  "direction": "down_right",
+  "source_frame": 7,
+  "duration_seconds": 0.205,
+  "review_status": "pending_independent_own_source_review",
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down_right/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_southeast/settle_bridge_run7_source01/raw01/frame_01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_southeast/settle_bridge_run7_source01/raw01/frame_04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.1951219512195122,
+      0.4146341463414634,
+      0.6341463414634146
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R7",
+      "AI1",
+      "AI4",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      45,
+      45,
+      75
+    ],
+    "own_support": "SE7",
+    "full_generated_sequence_retained": true,
+    "excluded_generated_indices": [
+      2,
+      3
+    ],
+    "approval_inherited": false,
+    "reason": "A sequência integral reabre passada nos gerados2/3; selecionar somente recepção1 e vizinho final4 é uma hipótese nova, não aceite da geração completa.",
+    "open_visual_gate": "Confirmar orientação da face/bolsa, apoio1→4 sem troca instantânea ou movimento ausente e volume4→idle. SW7 começa com chão opaco57 e deve concluir descida a59 sem novo impulso.",
+    "new_jobs": 0,
+    "game_pixel_edits": 0,
+    "registration_changes": 0
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema": "tier03_recipe_source_independent_QA01",
+  "scope": "Source proposal only, E/S/N x copper/iron/lunar. Allows exactly3root free native draw calls, one per pinned request, each3views x5frames. NoAI, automatic retry, new direction expansion, GPU/material/family/publication acceptance.",
+  "approved_for_three_native_calls": true,
+  "native_calls_limit": 3,
+  "AI_calls_allowed": 0,
+  "automatic_retry_allowed": false,
+  "expansion_allowed": false,
+  "approved_material_identity": false,
+  "approved_output_alpha_geometry": false,
+  "approved_complete_family": false,
+  "approved_rig": false,
+  "publication": false,
+  "failures": [],
+  "master_gate_sha256": "17b7fe418395c182c7e3cc7a90ca833c14b6594b6fd759e822b467616554a66c",
+  "findings": [
+    "Pinned requests parse to the exact expanded authored recipes, draw-only argv, low mode,3native views each. Current E02/S03/N fixtures, source recipes and source PNGs match declared pins; equipment/clip/clock declarations are literal.",
+    "All pre-existing primitive coordinates, outlines, widths and draw order are preserved. Wood/ink tokens and colors are literal. Copper/iron/lunar have own ramps, redistributed dark closed eye and36pose-specific internal1px paths;9node defaults repeat their raised pose path. This is more than an unmodified global palette map in recipe operations, but meaningful construction/identity at1x is not established before actual pixels.",
+    "Integer-support readback of36pose marks lies inside existing opaque metal, excluding wood and ink. This checks intent only; no local recipe raster or sprite painting occurred. No new U/clamp/flare/claw primitive or expanded silhouette is present in the proposal.",
+    "Native durations/canvas5keys remain literal480ms transport; gameplay475ms and contacts140msE/N,190msS remain in pinned fixture. No clock substitution. N48x64 is preserved."
+  ],
+  "material_risks": [
+    "Thin internal marks may disappear at47px, and iron/lunar may still be insufficiently distinct from starter despite palette differences. New composition review must decide.",
+    "Dark closed eye may still read as a strong clamp at1x, and lunar facet may look noisy rather than integrated. Retain if observed; source intent is not acceptance."
+  ],
+  "calls": [
+    {
+      "direction": "E",
+      "service_call_path": "assets/art/action_v6/mining_lunavale_tiers03/E/service_call01.json",
+      "service_call_sha256": "ec80424e88a47091650c8ac0ac15a811f4184200620b4b3734263cac54826336",
+      "candidate_recipe_path": "assets/art/action_v6/mining_lunavale_tiers03/E/recipe_authored01.json",
+      "candidate_recipe_sha256": "8075287642896f3cc1bd08878f227074930ff747b90218a2a2de2646eebb9b97",
+      "operation": "pixelart_workbench draw --recipe",
+      "mode": "low",
+      "native_view_ids": [
+        "e-copper03",
+        "e-iron03",
+        "e-lunar03"
+      ],
+      "frames_per_view": 5,
+      "canvas": [
+        40,
+        56
+      ]
+    },
+    {
+      "direction": "S",
+      "service_call_path": "assets/art/action_v6/mining_lunavale_tiers03/S/service_call01.json",
+      "service_call_sha256": "f56b4cd3756737c85511c85b2810bea9475dfc9e143a17902d7dda20ae14afb7",
+      "candidate_recipe_path": "assets/art/action_v6/mining_lunavale_tiers03/S/recipe_authored01.json",
+      "candidate_recipe_sha256": "308dcffc170533b14d80346ae51145a5fdafe492e7ede9e042e73480b4768331",
+      "operation": "pixelart_workbench draw --recipe",
+      "mode": "low",
+      "native_view_ids": [
+        "s-copper03",
+        "s-iron03",
+        "s-lunar03"
+      ],
+      "frames_per_view": 5,
+      "canvas": [
+        40,
+        56
+      ]
+    },
+    {
+      "direction": "N",
+      "service_call_path": "assets/art/action_v6/mining_lunavale_tiers03/N/service_call01.json",
+      "service_call_sha256": "5948961d150a2eb373cc3e7661cfb7555ed122cc3b0097ed49837865117b0925",
+      "candidate_recipe_path": "assets/art/action_v6/mining_lunavale_tiers03/N/recipe_authored01.json",
+      "candidate_recipe_sha256": "c31ca3ab1546cab874d92476c9d442e124e9e954fecbece9c9d242d635638274",
+      "operation": "pixelart_workbench draw --recipe",
+      "mode": "low",
+      "native_view_ids": [
+        "n-copper03",
+        "n-iron03",
+        "n-lunar03"
+      ],
+      "frames_per_view": 5,
+      "canvas": [
+        48,
+        64
+      ]
+    }
+  ],
+  "next_gate": "After actual native receipt/originals: verify PNG/NPZ alpha, wood/ink/working-edge/density and canonical descriptors. Emit separate mining_material_bytes_QA01 with allowed_sources for nine real sources only if bytes pass, then isolated loader composition. That bytes gate will not accept material identity.",
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_closure_20261024/tier_pipeline_qa01/master_dependency01.json",
+      "sha256": "f9e159f478c0ea4c2ddf77af935351654c542e911bf2d2a2f962231a5ee6b1b7"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261024/tier_pipeline_qa01/criteria_matrix01.json",
+      "sha256": "aa8234047caa9e372df76d6da278753f0edd885cb829435c8b7ac03c3237de3c"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261024/tier_pipeline_qa01/checklist01.txt",
+      "sha256": "ee86c92bcd9de538c81ed6bc4724159ae78025d3be0e603c804338455977409f"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261024/tier_pipeline_qa01/proposal_source_pins01.json",
+      "sha256": "101c22740e299c48949091ceba5993e869e6958db5fd6ccce786aa3b8a52febf"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261024/tier_pipeline_qa01/proposal_geometry_intent02.json",
+      "sha256": "6dfc41c471cc715e586c5dc6662a016c54492c6ffc40a308f62e24e9dc7ddfba"
+    },
+    {
+      "path": "assets/art/action_v6/mining_lunavale_tiers03/source_bindings01.json",
+      "sha256": "de1333c974ffc9917f5de2fd88b93c43871cbbb74d55a860cfb01776cebd8768"
+    },
+    {
+      "path": "assets/art/action_v6/mining_lunavale_tiers03/preflight01.json",
+      "sha256": "e05320a1f4c488aecb819877de48ed8d6ea2987712d481d6c13becbd4916799f"
+    },
+    {
+      "path": "assets/art/action_v6/mining_lunavale_tiers03/PLAN01.md",
+      "sha256": "83727d423d671a5dca87d02e79f622e8f90d4c987c24a2ed8e18fe5f5ff39951"
+    }
+  ],
+  "QA_attempt_note": "proposal_geometry_intent01 preserved one QA assumption failure about default node paths; corrected by direct exact default=raised comparison in intent02, with no author recipe change."
+}

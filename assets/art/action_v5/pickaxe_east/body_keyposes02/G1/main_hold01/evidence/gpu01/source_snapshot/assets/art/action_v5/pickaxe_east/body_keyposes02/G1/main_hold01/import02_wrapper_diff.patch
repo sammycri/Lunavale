@@ -1,0 +1,17 @@
+--- run_import.py_preserved
++++ run_import02.py
+@@ -12,12 +12,12 @@
+ SOURCE=HERE.parent/'revision01'
+ ENGINE=r'C:\Users\Sammy\AppData\Local\Microsoft\WinGet\Packages\GodotEngine.GodotEngine_Microsoft.Winget.Source_8wekyb3d8bbwe\Godot_v4.7.2-stable_win64_console.exe'
+ assert '--coordination-released' in sys.argv,'Do not run import before explicit coordination release'
+-attempt=HERE/'evidence/import01'
++attempt=HERE/'evidence/import02'
+ attempt.mkdir(parents=True,exist_ok=False)
+ sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+ index=SOURCE/'handoff_index.json'
+ paths=[index]+[SOURCE/e['path'] for e in json.loads(index.read_text())['files']]
+-paths += list((ROOT/'scripts').glob('*.gd'))+[ROOT/'project.godot',HERE/'run_import.py',HERE/'fixture.json']
++paths += list((ROOT/'scripts').glob('*.gd'))+[ROOT/'project.godot',HERE/'run_import02.py',HERE/'fixture.json']
+ paths += [HERE.parents[1]/'main_holds01/fixture.json',HERE.parents[1]/'trajectory_proposal02/profile.gd']
+ paths=sorted(set(paths))
+ before={p.relative_to(ROOT).as_posix():sha(p) for p in paths}

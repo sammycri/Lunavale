@@ -1,0 +1,367 @@
+{
+  "revision": 1,
+  "dataset_id": "BL01105_family01_up_raw01",
+  "review_status": "pending",
+  "rigid_trajectory": "",
+  "contact_phase": 0.2947368421052632,
+  "contact_frame": 2,
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "contact_native": [
+    32.0,
+    15.914893617021278
+  ],
+  "frames": [
+    {
+      "start_phase": 0.0,
+      "authored_key": "load",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/body_base.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/hands_front.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          35,
+          9
+        ],
+        "secondary_hand": [
+          0,
+          0
+        ],
+        "secondary_active": false
+      },
+      "tool": {
+        "view_id": "up_north_long",
+        "visible": true,
+        "origin": [
+          35,
+          9
+        ],
+        "rotation": 0.0,
+        "depth": -10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            35,
+            9
+          ],
+          "rgba": "#fdb77dff",
+          "observed": true,
+          "note": "Visible palm skin, read from source crop."
+        },
+        "secondary": {
+          "pixel": null,
+          "rgba": null,
+          "active": false,
+          "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+        },
+        "hidden_primary": false
+      }
+    },
+    {
+      "start_phase": 0.21052631578947367,
+      "authored_key": "advance",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/body_base.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/hands_front.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          38,
+          7
+        ],
+        "secondary_hand": [
+          0,
+          0
+        ],
+        "secondary_active": false
+      },
+      "tool": {
+        "view_id": "up_north_long",
+        "visible": true,
+        "origin": [
+          38,
+          7
+        ],
+        "rotation": 0.0,
+        "depth": -10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            38,
+            7
+          ],
+          "rgba": "#fdb77dff",
+          "observed": true,
+          "note": "Visible palm skin, read from source crop."
+        },
+        "secondary": {
+          "pixel": null,
+          "rgba": null,
+          "active": false,
+          "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+        },
+        "hidden_primary": false
+      }
+    },
+    {
+      "start_phase": 0.29473684210526313,
+      "authored_key": "contact",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/body_base.png",
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/hands_front.png",
+          "rect": [
+            128,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          33,
+          35
+        ],
+        "secondary_hand": [
+          0,
+          0
+        ],
+        "secondary_active": false
+      },
+      "tool": {
+        "view_id": "up_north_short",
+        "visible": false,
+        "origin": [
+          33,
+          35
+        ],
+        "rotation": 0.0,
+        "depth": -10,
+        "visibility_reason": "authored_occluded"
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            33,
+            35
+          ],
+          "rgba": null,
+          "observed": false,
+          "note": "Occluded projected guide only, never certified as a palm pixel."
+        },
+        "secondary": {
+          "pixel": null,
+          "rgba": null,
+          "active": false,
+          "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+        },
+        "hidden_primary": true
+      }
+    },
+    {
+      "start_phase": 0.37894736842105264,
+      "authored_key": "followthrough",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/body_base.png",
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/hands_front.png",
+          "rect": [
+            192,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          33,
+          36
+        ],
+        "secondary_hand": [
+          0,
+          0
+        ],
+        "secondary_active": false
+      },
+      "tool": {
+        "view_id": "up_north_short",
+        "visible": false,
+        "origin": [
+          33,
+          36
+        ],
+        "rotation": 0.0,
+        "depth": -10,
+        "visibility_reason": "authored_occluded"
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            33,
+            36
+          ],
+          "rgba": null,
+          "observed": false,
+          "note": "Occluded projected guide only, never certified as a palm pixel."
+        },
+        "secondary": {
+          "pixel": null,
+          "rgba": null,
+          "active": false,
+          "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+        },
+        "hidden_primary": true
+      }
+    },
+    {
+      "start_phase": 0.8421052631578947,
+      "authored_key": "recover",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/body_base.png",
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/up/layers/hands_front.png",
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          43,
+          41
+        ],
+        "secondary_hand": [
+          0,
+          0
+        ],
+        "secondary_active": false
+      },
+      "tool": {
+        "view_id": "up_north_short",
+        "visible": false,
+        "origin": [
+          43,
+          41
+        ],
+        "rotation": 0.0,
+        "depth": -10,
+        "visibility_reason": "authored_occluded"
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            43,
+            41
+          ],
+          "rgba": "#c95125ff",
+          "observed": true,
+          "note": "Visible palm skin, read from source crop."
+        },
+        "secondary": {
+          "pixel": null,
+          "rgba": null,
+          "active": false,
+          "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+        },
+        "hidden_primary": false
+      }
+    }
+  ],
+  "provenance": {
+    "raw_sources": {
+      "assets/art/action_v6/mining_family01/body/up/raw01/00.png": "09db37f62f13a8730753a4fd54450ca8f955b30417309d413ca566cf0618bf0b",
+      "assets/art/action_v6/mining_family01/body/up/raw01/01.png": "7cab79b86b62710b23897b56a8d4e7483954c48fa58fe1efb78e59ffbf69aaaa",
+      "assets/art/action_v6/mining_family01/body/up/raw01/02.png": "b64109a0ddf153c69bbca0313245b83ddae25391c210043e974a8a5522e88f43",
+      "assets/art/action_v6/mining_family01/body/up/raw01/03.png": "776537ef9d23d4edd0813891f345baa8a479916fafdf662467387d6ff97a4f45",
+      "assets/art/action_v6/mining_family01/body/up/raw01/04.png": "51f02c3f43c56027f9246f19b7f4e7ab812fede78f9df58fb5982ec8d3b9f103"
+    },
+    "palm_observations": "palm_observations.json",
+    "body_QA": "docs/evidence/e1_mining_family_20261021/qa_raw01.md",
+    "phase": "experimental assembly, awaiting composition and Main gates"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "poses": 3,
+  "outputs_per_pose": [
+    "core",
+    "left-arm",
+    "right-arm",
+    "arms",
+    "body"
+  ],
+  "actual_artwork_renderer": "PixelLab Workbench, free exact draw; script only packages explicit author coordinates and literal source cuts.",
+  "source_sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+  "protected": "Only source soles y56..57, all newly drawn commands above y56.",
+  "head_cut": "Exact literal crown/hair/ear clusters plus manually segmented nape; excludes diagonal strap/cloth in rows25..28.",
+  "head_cluster_offsets": {
+    "A_load": [
+      3,
+      -1
+    ],
+    "B_bridge_inert": [
+      2,
+      0
+    ],
+    "C_drive": [
+      -2,
+      3
+    ]
+  },
+  "body_rebuilt": "All pants/bootshaft, pelvis, torso, shoulder neckline, strap and pouch authored separately for the three anatomies; old y44..63 freeze not reused.",
+  "arms": "Each complete arm includes sleeve, elbow, cuff, skin forearm and actual palm; whole limb exists in exported view even where core occludes it in body.",
+  "final_depth": "N arms in front of actor in world, hence behind back torso/head on screen. No alpha windows, no skin copied onto core/hair. A left palm is free; B uses middle in inert study; C uses canonical short reference.",
+  "tool_bitmap_in_body": false,
+  "normal_runtime_changed": false,
+  "cost": {
+    "generation_jobs": 0,
+    "included": 0,
+    "usd": 0
+  },
+  "proposal": "../layered_keypose_proposal01/README.md",
+  "gate": "Static art review only. No new curve/canonical bridge/Main/GPU."
+}

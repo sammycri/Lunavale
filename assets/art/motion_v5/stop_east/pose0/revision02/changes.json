@@ -1,0 +1,242 @@
+[
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "boots_cuff",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        24,
+        52,
+        40,
+        60
+      ]
+    },
+    "reason": "Only boot sole/support fix, original register untouched."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "boots_cuff",
+    "combine": "add",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        34,
+        40,
+        36,
+        43
+      ]
+    },
+    "reason": "Restore original cream cuff between sleeve and palm."
+  },
+  {
+    "operation": "patch_pixels",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "mask": "boots_cuff",
+    "pixels": [
+      [
+        28,
+        59,
+        "#060303ff",
+        "#00000000"
+      ],
+      [
+        29,
+        59,
+        "#3d1e17ff",
+        "#00000000"
+      ],
+      [
+        30,
+        59,
+        "#3d1e17ff",
+        "#00000000"
+      ],
+      [
+        31,
+        59,
+        "#5a2e20ff",
+        "#00000000"
+      ],
+      [
+        32,
+        59,
+        "#5a2e20ff",
+        "#00000000"
+      ],
+      [
+        33,
+        59,
+        "#5a2e20ff",
+        "#00000000"
+      ],
+      [
+        34,
+        59,
+        "#5a2e20ff",
+        "#00000000"
+      ],
+      [
+        35,
+        59,
+        "#060303ff",
+        "#00000000"
+      ],
+      [
+        29,
+        60,
+        "#060303ff",
+        "#00000000"
+      ],
+      [
+        30,
+        60,
+        "#060303ff",
+        "#00000000"
+      ],
+      [
+        31,
+        60,
+        "#060303ff",
+        "#00000000"
+      ],
+      [
+        32,
+        60,
+        "#060303ff",
+        "#00000000"
+      ],
+      [
+        28,
+        58,
+        "#3d1e17ff",
+        "#060303ff"
+      ],
+      [
+        29,
+        58,
+        "#4f291eff",
+        "#060303ff"
+      ],
+      [
+        30,
+        58,
+        "#4f291eff",
+        "#060303ff"
+      ],
+      [
+        31,
+        58,
+        "#4f291eff",
+        "#060303ff"
+      ],
+      [
+        32,
+        58,
+        "#4f291eff",
+        "#060303ff"
+      ],
+      [
+        33,
+        58,
+        "#4f291eff",
+        "#060303ff"
+      ],
+      [
+        34,
+        58,
+        "#3d1e17ff",
+        "#060303ff"
+      ],
+      [
+        37,
+        55,
+        "#00000000",
+        "#060303ff"
+      ],
+      [
+        38,
+        55,
+        "#00000000",
+        "#060303ff"
+      ],
+      [
+        39,
+        55,
+        "#00000000",
+        "#060303ff"
+      ],
+      [
+        35,
+        40,
+        "#7e572eff",
+        "#f3ede7ff"
+      ],
+      [
+        36,
+        40,
+        "#14655bff",
+        "#909d91ff"
+      ],
+      [
+        34,
+        41,
+        "#7e572eff",
+        "#909d91ff"
+      ],
+      [
+        35,
+        41,
+        "#7e572eff",
+        "#fcf9f4ff"
+      ],
+      [
+        36,
+        41,
+        "#060303ff",
+        "#f3ede7ff"
+      ],
+      [
+        34,
+        42,
+        "#7e572eff",
+        "#909d91ff"
+      ],
+      [
+        35,
+        42,
+        "#d5b363ff",
+        "#f3ede7ff"
+      ],
+      [
+        36,
+        42,
+        "#060303ff",
+        "#f0d7b3ff"
+      ],
+      [
+        35,
+        43,
+        "#7e572eff",
+        "#909d91ff"
+      ],
+      [
+        36,
+        43,
+        "#060303ff",
+        "#909d91ff"
+      ]
+    ],
+    "reason": "Dark native sole ends at y58 like original E0; restore cream cuff from observed original source colors."
+  }
+]

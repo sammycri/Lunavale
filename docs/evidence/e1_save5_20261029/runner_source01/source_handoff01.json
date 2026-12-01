@@ -1,0 +1,40 @@
+{
+  "schema": "save5_release73_runner_source_handoff01",
+  "status": "source proposal; no Godot, regression73, runtime/art/release approval",
+  "python_ast": true,
+  "shared_helper_objects_exact": 5,
+  "historical_rows_and_source_pins_exact": 70,
+  "suites": 73,
+  "dynamic_source_pins_pending": 5,
+  "malformed_controls_rejected": [
+    "state",
+    "expected_suites",
+    "focused_suites",
+    "transaction_helper",
+    "source_successors",
+    "(0, 'suite')",
+    "(0, 'source_sha256')",
+    "(2, 'fixed_files')",
+    "(69, 'source')",
+    "(0, 'suite')",
+    "(2, 'fixed_files')",
+    "(0, 'mode')",
+    "(70, 'source')"
+  ],
+  "original_fixed_reports": 24,
+  "executed_fixed_reports": 24,
+  "before_after_fixed_path_union": 25,
+  "no_social_phantom_output": true,
+  "engine_invocations": 0,
+  "source_pins": {
+    "tools/run_save5_release_regressions.py": "8c0e5c9e41b79a6b000c46b514eb064fd532a32a72a1fa95b3af0ed9975ff2de",
+    "tools/test-save5.ps1": "c8902daed4cca6c14f0a109e5564b15f88c805dbf34daaa5a903adc9ba991241",
+    "docs/evidence/e1_save5_20261029/runner_source01/output_inventory05.json": "98b27ebd671d9d982578f69ca093876d5ca2c6347058bbe4d9ed04151982f2ae",
+    "tools/run_mining_release_regressions.py": "2606dd9d1c551a96ded92a845f545355c04ac55ff60ab3a224a683edca012a43",
+    "tools/test.ps1": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141",
+    "tools/fixtures/test_manifest70_v1.ps1.txt": "96e39428455b30fe96d3919ef569faadbd8ad4f0decbe86d1271184dd352d53a",
+    "docs/evidence/e1_closure_20261024/mining_release_tools_source_revision04/suite_output_inventory04.json": "b34efd25ece131564d67346d942a6035e5a417f2d6fbc107c298bbf4263c8b29"
+  },
+  "final_inventory_emitted": false,
+  "pending_reason": "Finalization is root-owned after worktree sources/fixes become stable; no dynamic pins are fabricated here."
+}

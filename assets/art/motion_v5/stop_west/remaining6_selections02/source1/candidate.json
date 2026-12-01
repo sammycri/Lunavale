@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_west_source1_own_support_selection02",
+  "direction": "left",
+  "source_frame": 1,
+  "review_status": "pending_independent_source_and_prefix_review",
+  "duration_seconds": 0.24,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_west/whole_body_interpolation_source01/raw01/frame_04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.14583333333333334,
+      0.3125,
+      0.4583333333333333,
+      0.625,
+      0.75
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        1
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R1",
+      "W1",
+      "W0",
+      "A01",
+      "A04",
+      "Idle"
+    ],
+    "holds_ms": [
+      35,
+      40,
+      35,
+      40,
+      30,
+      60
+    ],
+    "reason": "R1 desce a bota dianteira; W1 recebe essa base e W0 recolhe a livre. Usa os mesmos insumos próprios da ponteW0 já revistos, mas o prefixoR1 é novo.",
+    "open_visual_gate": "W1→W0 pode parecer arrasto. O aceite do terminal em outra entrada não aprova esse prefixo ou a sua temporização.",
+    "new_jobs": 0,
+    "new_game_pixel_edits": 0,
+    "registration_changes": 0,
+    "approval_inherited": false,
+    "full_W4_AI_sequence_retained": true,
+    "W4_AI_selected_indices": [],
+    "W4_AI_excluded_indices": [],
+    "scope": "Explicit own-source hypothesis; no temporal acceptance or coverage increase"
+  }
+}

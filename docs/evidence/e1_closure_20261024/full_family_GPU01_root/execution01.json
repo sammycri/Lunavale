@@ -1,0 +1,27 @@
+{
+  "schema": "root_full_family_GPU_execution01",
+  "date": "2026-10-24",
+  "engine": "Godot4.7.2.stable.official.ed1daf0bf",
+  "renderer": "OpenGL3.3.0 NVIDIA616.92 Compatibility RTX3060Ti",
+  "script": "res://tests/playtest_mining_family_v3_board.gd",
+  "script_sha256": "911e3feca82db86afe5dc013e16988ad0200dd1dd47d8c4ff0c8369d1fbe4299",
+  "profile": "res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json",
+  "profile_sha256": "a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e",
+  "authority_sha256": "49fe89493a45f4d43e40fed88e8b70649552f2a8a926872dd1f91c8fafa0376d",
+  "command_suffix": "--tier=<tier> --capture-cycle --evidence-root=res://test-results/mining_v3_family_GPU01_<tier>",
+  "runs": [
+    {"tier":"starter","exit_code":0,"frames":73,"wall_seconds":4.7083241},
+    {"tier":"copper","exit_code":0,"frames":73,"wall_seconds":4.9055728},
+    {"tier":"iron","exit_code":0,"frames":73,"wall_seconds":4.8676529},
+    {"tier":"lunar","exit_code":0,"frames":73,"wall_seconds":4.8460325}
+  ],
+  "stdout_pattern": "V3 FAMILY BOARD | tier=<tier> | frames=73 | publication=false",
+  "native_GPU_rate":60,
+  "all_other_agents_tools_paused":true,
+  "transcribed_from_actual_tool_results":true,
+  "full_CPU_checks":8225,
+  "full_CPU_failures":0,
+  "negative_test01": {"cases":34,"checks":36,"failures":1,"status":"Retained. Clock mutation JSON roundtrip mismatch in test envelope; separate fix required. No publication inferred."},
+  "publication":false,
+  "scope":"Four original full runtime-reader tier boards, not Main effects, large stones, devices, independent visual approval or publication acceptance."
+}

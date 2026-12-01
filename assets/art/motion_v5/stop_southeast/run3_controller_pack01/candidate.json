@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_southeast_R3_AI1_AI4_settle_selection01",
+  "direction": "down_right",
+  "source_frame": 3,
+  "duration_seconds": 0.205,
+  "review_status": "pending_independent_source_and_temporal_review",
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down_right/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.1951219512195122,
+      0.4146341463414634,
+      0.6341463414634146
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        3
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R3",
+      "AI1",
+      "AI4",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      45,
+      45,
+      75
+    ],
+    "full_generated_sequence_retained": true,
+    "excluded_generated_indices": [
+      2,
+      3
+    ],
+    "new_approval_inherited": false,
+    "reason": "AI2/3 reabrem passo e viram a face mais frontal; esta hipótese mantém apenas recepção1 e vizinho final4 antes do idle literal.",
+    "open_visual_gate": "AI1 deve recolher sem propulsão ou giro facial excessivo; AI1→AI4 não pode trocar a perna de apoio instantaneamente. AI4→idle deve preservar volume/roupa e o mesmo chão. Fonte continua sem aceite até revisão independente.",
+    "new_jobs": 0,
+    "new_game_pixel_edits": 0,
+    "registration_changes": 0
+  }
+}

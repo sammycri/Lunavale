@@ -1,0 +1,74 @@
+[
+  {
+    "shim": "caller_fixed.ps1",
+    "mode": "return",
+    "expected": 0,
+    "actual": 0,
+    "passed": true,
+    "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\nobserved=0\n",
+    "stderr": ""
+  },
+  {
+    "shim": "caller_fixed.ps1",
+    "mode": "exit0",
+    "expected": 0,
+    "actual": 0,
+    "passed": true,
+    "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\"}\nobserved=0\n",
+    "stderr": ""
+  },
+  {
+    "shim": "caller_fixed.ps1",
+    "mode": "exit7",
+    "expected": 7,
+    "actual": 0,
+    "passed": false,
+    "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\"}\nobserved=0\n",
+    "stderr": ""
+  },
+  {
+    "shim": "caller_fixed.ps1",
+    "mode": "throw",
+    "expected": 1,
+    "actual": 1,
+    "passed": true,
+    "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\"}\n",
+    "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_protocol02\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+  },
+  {
+    "shim": "caller_fixed_global.ps1",
+    "mode": "return",
+    "expected": 0,
+    "actual": 0,
+    "passed": true,
+    "stdout": "{\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\nobserved=0\n",
+    "stderr": ""
+  },
+  {
+    "shim": "caller_fixed_global.ps1",
+    "mode": "exit0",
+    "expected": 0,
+    "actual": 0,
+    "passed": true,
+    "stdout": "{\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\nobserved=0\n",
+    "stderr": ""
+  },
+  {
+    "shim": "caller_fixed_global.ps1",
+    "mode": "exit7",
+    "expected": 7,
+    "actual": 7,
+    "passed": true,
+    "stdout": "{\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\",\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\"}\nobserved=7\n",
+    "stderr": ""
+  },
+  {
+    "shim": "caller_fixed_global.ps1",
+    "mode": "throw",
+    "expected": 1,
+    "actual": 1,
+    "passed": true,
+    "stdout": "{\"EvidenceRoot\":\"res://test-results/shim_protocol_no_engine\",\"InventorySha256\":\"4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3\",\"GodotPath\":\"PROBE_ONLY_NO_ENGINE\",\"InventoryReference\":\"res://docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json\"}\n",
+    "stderr": "Exception: C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\.local-checkpoints\\qa_shim_protocol02\\test-save5-v6.ps1:5\nLine |\n   5 |   \"throw\" { throw \"controlled expected mock failure; no Godot\" }\n     |             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n     | controlled expected mock failure; no Godot\n"
+  }
+]

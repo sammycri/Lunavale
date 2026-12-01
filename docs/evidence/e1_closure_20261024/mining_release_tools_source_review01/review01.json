@@ -1,0 +1,37 @@
+{
+  "scope": "Independent source-only review; no engine, suites, archive restore or mutations executed",
+  "runner": {
+    "path": "res://tools/run_mining_release_regressions.py",
+    "sha256": "e005e4fafb6f2747d3248b71c5e4c92f92eef4ff40d0b954b31032ad3cec28a5"
+  },
+  "restore": {
+    "path": "res://tools/restore_mining_runtime_evidence.py",
+    "sha256": "4d67e9f7236451122eeb145c3cafc0cc2e2a2ac2e69c466c9b4fe4d3bf73e04d"
+  },
+  "inventory": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_review01/suite_output_inventory01.json",
+    "sha256": "f505652adc73d4f22414164496da33517235678b6d6315bbd70658af1545b806"
+  },
+  "strategy": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_review01/scoped_runner_strategy01.md",
+    "sha256": "ca06842e6088cf4bf9b2b07a8bf645a7460dead21f53f6cfdde095334e8da588"
+  },
+  "runner_approved_for_execution": false,
+  "runner_blockers": [
+    {
+      "id": "FIXED_REPORT_OVERWRITE",
+      "detail": "22of70 suites ignore evidence-root and write24fixed reports; one further suite needs report-path. Current runner can overwrite historical evidence."
+    },
+    {
+      "id": "INCOMPLETE_METADATA_FREEZE",
+      "detail": "Snapshot omits starter pins, fixture/Main gates and native/material bytes gates; add explicit referenced JSONs for claimed full dependency freeze."
+    },
+    {
+      "id": "TIMEOUT_LOSES_FINAL_RECEIPT",
+      "detail": "Uncaught subprocess timeout can prevent report/log write and would prevent transactional restoration after proposed output backups; use complete log streaming and try/finally."
+    }
+  ],
+  "restore_source_review_favorable": true,
+  "restore_limits": "Trusted checked-in-style receipt and exact archive; source review only, no restore executed or artifact approval. Existing divergent files must continue to refuse.",
+  "publication": false
+}

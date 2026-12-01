@@ -1,0 +1,3 @@
+Tentativa de observador CPU `independent_observer.py` preservada sem alteração. O primeiro uso terminou por `AssertionError` na linha 38, pois exigia igualdade binária `energy_before == 100`. Alguns registros de 60 Hz têm 99,9999999999998 após regeneração. Isso é erro da expectativa do observador, não falha da matriz/runtime. Não produziu JSON de aprovação.
+
+`independent_observer02.py` é uma saída nova: só troca o destino do relatório e usa distância de 1e-8 da capacidade, além da tolerância já existente de 1e-6 para a transação de quatro unidades. Nenhuma execução Godot, dado original ou regra runtime foi alterada para esse reteste CPU.

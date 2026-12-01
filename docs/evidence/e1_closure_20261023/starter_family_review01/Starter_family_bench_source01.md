@@ -1,0 +1,7 @@
+A fonte01 `c7a9af71…fdacaf` ficou retida para captura por uma condição de inicialização: o painel entrava na árvore repetindo e processava cinco frames antes de o capturador desativá-lo. Numa abertura lenta, isso poderia iniciar ação antes do suposto primeiro idle. Nenhuma execução GPU desta versão foi aceita por esta QA.
+
+A revisão02 `334c9944…e46543` congelou processamento/input/repetição/active/elapsed antes de inserir o painel, reafirmando o idle antes do primeiro readback. Também explicitou que o loader valida os gates Main/fixtures/PNGs, sem validar recursivamente seus `evidence_refs`.
+
+Na análise do layout original, a faixa inferior da ferramenta S K2/K32× alcançava o rótulo2×. Foram encontrados35 centros opacos dentro de uma caixa aproximada desse texto por pose. As reservas iniciais por envelope amplo para SW não demonstravam colisão com o texto; a lâmina estava em outra coordenada horizontal. Esse diagnóstico não foi apresentado como captura GPU ou medida exata de glyph. A revisão03 deslocou somente os rótulos inferiores aos cantos x10/x210, preservando atores, escalas, arte e relógios. Os snapshots01/02 foram preservados e este registro não os aprova retroativamente.
+
+O parecer vigente para captura da revisão03 fica em `Starter_family_bench_source03.json`. A aprovação ali é de fonte e dados para obter evidência visual; não é aprovação artística de família, tiers ou publicação.

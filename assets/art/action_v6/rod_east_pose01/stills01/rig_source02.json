@@ -1,0 +1,185 @@
+{
+  "schema": "lv_rod_e_starter_source_stills02",
+  "status": "PENDING_INDEPENDENT_ART_REVIEW",
+  "scope": "Two authored static source poses; not a clip, session reader, Main integration or tier family",
+  "source_idle": {
+    "path": "assets/art/motion_v3/hero/idle/right/00.png",
+    "sha256": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528"
+  },
+  "poses": [
+    {
+      "id": "rod-e-prepare01",
+      "view": "right",
+      "equipment_tier": 0,
+      "dataset_id": "rod-e-prepare01-source02",
+      "source_canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "scale_height": 56,
+      "target_body_height": 47,
+      "preview_canvas": [
+        54,
+        54
+      ],
+      "layer_order": [
+        "body",
+        "rod",
+        "head",
+        "fararm",
+        "neararm"
+      ],
+      "layers": {
+        "body": "exports/rod-e-prepare01/body.png",
+        "rod": "exports/rod-e-prepare01/rod.png",
+        "head": "exports/rod-e-prepare01/head.png",
+        "fararm": "exports/rod-e-prepare01/fararm.png",
+        "neararm": "exports/rod-e-prepare01/neararm.png"
+      },
+      "equipment_projection_id": "rod-e-prepare01-starter-rod02",
+      "equipment_path": "exports/rod-e-prepare01/rod.png",
+      "equipment_origin": [
+        0,
+        0
+      ],
+      "equipment_rotation_degrees": 0,
+      "anchors_native": {
+        "primary": [
+          37,
+          36
+        ],
+        "support": [
+          32,
+          33
+        ],
+        "reel": [
+          39,
+          40
+        ],
+        "line_tip": [
+          6,
+          18
+        ],
+        "butt": [
+          40,
+          38
+        ]
+      },
+      "hand_layers": {
+        "primary": "neararm",
+        "support": "fararm"
+      },
+      "head_and_boots_preservation": {
+        "head": {
+          "source_opaque_pixels": 473,
+          "visible_RGB_changes": 0,
+          "alpha_changes": 0
+        },
+        "lower_body_and_boots": {
+          "source_opaque_pixels": 121,
+          "visible_RGB_changes": 0,
+          "alpha_changes": 0
+        }
+      },
+      "tool_alpha_pixels": 168
+    },
+    {
+      "id": "rod-e-hold01",
+      "view": "right",
+      "equipment_tier": 0,
+      "dataset_id": "rod-e-hold01-source02",
+      "source_canvas": [
+        64,
+        64
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "scale_height": 56,
+      "target_body_height": 47,
+      "preview_canvas": [
+        54,
+        54
+      ],
+      "layer_order": [
+        "body",
+        "rod",
+        "head",
+        "fararm",
+        "neararm"
+      ],
+      "layers": {
+        "body": "exports/rod-e-hold01/body.png",
+        "rod": "exports/rod-e-hold01/rod.png",
+        "head": "exports/rod-e-hold01/head.png",
+        "fararm": "exports/rod-e-hold01/fararm.png",
+        "neararm": "exports/rod-e-hold01/neararm.png"
+      },
+      "equipment_projection_id": "rod-e-hold01-starter-rod02",
+      "equipment_path": "exports/rod-e-hold01/rod.png",
+      "equipment_origin": [
+        0,
+        0
+      ],
+      "equipment_rotation_degrees": 0,
+      "anchors_native": {
+        "primary": [
+          38,
+          39
+        ],
+        "support": [
+          42,
+          34
+        ],
+        "reel": [
+          35,
+          43
+        ],
+        "line_tip": [
+          60,
+          8
+        ],
+        "butt": [
+          36,
+          44
+        ]
+      },
+      "hand_layers": {
+        "primary": "neararm",
+        "support": "fararm"
+      },
+      "head_and_boots_preservation": {
+        "head": {
+          "source_opaque_pixels": 473,
+          "visible_RGB_changes": 0,
+          "alpha_changes": 0
+        },
+        "lower_body_and_boots": {
+          "source_opaque_pixels": 121,
+          "visible_RGB_changes": 0,
+          "alpha_changes": 0
+        }
+      },
+      "tool_alpha_pixels": 179
+    }
+  ],
+  "world_anchor_contract": "feet + (native_anchor - pivot + registration_offset) * 47 / 56; diagnostic only, not executed in Main",
+  "line_or_bobber_in_source": false,
+  "future_line_origin": "line_tip",
+  "gameplay_timing_modified": false,
+  "preview_limit": "density47 previews use nearest64->54 target rectangle, then literal2x/4x; they are offline source previews, not native Main/GPU/F32 evidence",
+  "reader_or_GD_created": false
+}

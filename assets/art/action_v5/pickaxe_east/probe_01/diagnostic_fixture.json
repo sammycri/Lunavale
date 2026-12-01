@@ -1,0 +1,208 @@
+{
+  "schema_version": 1,
+  "scope": "Rejected-source visual diagnostic. Tool/grips/M/pivot unchanged; sources not repaired. No family publication, approval or heavy_strike cycle claim.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "hero_pickaxe_e_probe01_REJECTED_diagnostic",
+              "review_status": "rejected_missing_actual_grips",
+              "contact_phase": 0.5,
+              "contact_frame": 1,
+              "canvas": [
+                96,
+                112
+              ],
+              "pivot": [
+                48,
+                84
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                77.7872340425532,
+                69.70212765957447
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/probe_01/source_frames/00.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        112
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      48,
+                      48
+                    ],
+                    "secondary_hand": [
+                      41.11708276378745,
+                      38.1701754685321
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      48,
+                      48
+                    ],
+                    "rotation": -0.6108652381980153,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/probe_01/source_frames/01.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        112
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      48.99467547584405,
+                      54.47095662177755
+                    ],
+                    "secondary_hand": [
+                      60.81236851199054,
+                      56.554734753780714
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      48.99467547584405,
+                      54.47095662177755
+                    ],
+                    "rotation": 1.7453292519943295,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.75,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/probe_01/source_frames/02.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        112
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      47,
+                      53
+                    ],
+                    "secondary_hand": [
+                      58.954336377100944,
+                      54.0458689129719
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      47,
+                      53
+                    ],
+                    "rotation": 1.6580627893946132,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "east": {
+          "id": "pickaxe_starter",
+          "dataset_id": "hero_pickaxe_e_probe01_REJECTED_diagnostic",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            40
+          ],
+          "grip_secondary": [
+            14,
+            28
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                41
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                41,
+                40,
+                15
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  }
+}

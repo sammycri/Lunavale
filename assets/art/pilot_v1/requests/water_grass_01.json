@@ -1,0 +1,32 @@
+{
+  "task": "BL010 pond material chained to candidate grass, original base preserved",
+  "quoted_cost_max": 4,
+  "budget_ceiling": 60,
+  "request": {
+    "lower_description": "Calm deep desaturated petrol teal pond water viewed from above. Low contrast broad dark blue green color field, very sparse short soft horizontal ripples. Quiet modern cozy RPG nativepixelart, no bright blue, no cyan highlights, no noise, no foamy waves.",
+    "upper_description": "Exact same muted olive grass of connected upper base tile, do not change grass pixels or palette.",
+    "upper_base_tile_id": "ebb2f2d5-4729-4296-947c-007b02ce3b98",
+    "transition_description": "Soft low rounded earth bank between muted olive grass and calm petrol teal water. Narrow warm ochre soil rim, gentle shallow shore, no tall cliff, no black band, no plants or rocks. Reuse existing grass texture.",
+    "tile_size": {
+      "width": 32,
+      "height": 32
+    },
+    "mode": "standard",
+    "transition_size": 0.25,
+    "view": "low top-down",
+    "outline": "lineless",
+    "shading": "basic shading",
+    "detail": "low detail",
+    "text_guidance_scale": 8,
+    "raggedness": 0.25
+  },
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "id: 5fe96368-05ad-4518-a58f-2ef495f5f486\nterrain: Calm deep desaturated petrol teal pond water viewed from above. Low contrast broad dark blue green color field, very sparse short soft horizontal ripples. Quiet modern cozy RPG nativepixelart, no bright blue, no cyan highlights, no noise, no foamy waves. → Exact same muted olive grass of connected upper base tile, do not change grass pixels or palette.\ntransition: Soft low rounded earth bank between muted olive grass and calm petrol teal water. Narrow warm ochre soil rim, gentle shallow shore, no tall cliff, no black band, no plants or rocks. Reuse existing grass texture. (size=0.25)\ntiles: 16 (generating ~100s)\n\nbase_tile_ids:\n  lower (Calm deep desaturated petrol teal pond water viewed from above. Low contrast broad dark blue green color field, very sparse short soft horizontal ripples. Quiet modern cozy RPG nativepixelart, no bright blue, no cyan highlights, no noise, no foamy waves.): fcfe76f2-4969-46ba-9d07-6ff30722a20f\n  upper (Exact same muted olive grass of connected upper base tile, do not change grass pixels or palette.): ebb2f2d5-4729-4296-947c-007b02ce3b98\n\nhint: get_topdown_tileset(\"5fe96368-05ad-4518-a58f-2ef495f5f486\")\nresource: pixellab://docs/godot/wang-tilesets"
+      }
+    ],
+    "isError": false
+  }
+}

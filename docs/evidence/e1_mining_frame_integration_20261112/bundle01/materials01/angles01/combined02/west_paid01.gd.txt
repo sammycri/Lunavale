@@ -1,0 +1,47 @@
+func _west_recovery_complete(family: RefCounted, feet: Vector2, tier: int) -> bool:
+	for milliseconds: int in range(180,261):
+		var phase: float = family.phase_for_elapsed(float(milliseconds)/1000.0)
+		var pose: Dictionary = main.semantic_action_pose("hero",feet,Vector2.LEFT,"pickaxe",phase,47,tier).get("prepared",{})
+		if pose.is_empty() or pose.has("west_recovery_missing"):
+			return false
+	return true
+
+func _west_paid() -> void:
+	var direction := Vector2.LEFT
+	var rows: Array[Dictionary] = []
+	sword_diagnostics["west_paid"] = rows
+	main.set_region("mine",Vector2.ZERO,false,5,false)
+	var plan := _material_corridor_plan("iron",4,7)
+	if not _mine_verify(not plan.is_empty(),"West paid corridor is available"):
+		return
+	var checkpoint: Dictionary = game.pack().duplicate(true)
+	for tier: int in range(4):
+		main.set_region("mine",plan.start,false,5,false)
+		game.equipment = tier
+		await combat_input.tap_key(KEY_4)
+		for step: int in 11:
+			combat_input.steer(direction)
+			combat_input.step()
+			combat_input.release_all()
+		var ore: Dictionary = {}
+		for resource: Dictionary in main.world.resources:
+			if resource.id==plan.id:
+				ore = resource
+				break
+		var preview: Dictionary = main.mining_preview()
+		if not _mine_verify(not ore.is_empty() and preview.get("resource_id")==plan.id,
+			"West input reaches the first selected iron position"):
+			return
+		var hp: int = game.get_resource_hp(ore.id,ore.hp)
+		var loot: int = game.count(ore.kind)
+		var xp: int = int(game.skills.mining)
+		combat_input.press_key(KEY_SPACE)
+		combat_input.release_key(KEY_SPACE)
+		var point: Vector2 = main._frame_contact_point(ore)
+		var family: RefCounted = main.active_mining_family
+		if not _mine_verify(point.is_finite() and MineGrid.cell_at(point)==preview.cell and not family._west_reach.is_empty()
+			and _west_recovery_complete(family,main.hero,tier),"West uses the authored contact and recovery on the frozen cell"):
+			return
+		rows.append(await _south_paid_recheck(ore,point,hp,loot,xp))
+		if failed or not _mine_verify(game.unpack(checkpoint.duplicate(true)),"Reset disposable iron before the next tier"):
+			return

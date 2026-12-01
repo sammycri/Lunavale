@@ -1,0 +1,917 @@
+{
+  "schema": "lv_sword_family32_fixed_routes01",
+  "scope": "All 32 view/material pairs, centered approach and deliberate stop-short miss. Fixed arena, not an intact mine encounter. The actor follows native input; neither actor nor enemy is relocated during the route.",
+  "frozen_start": {
+    "arrival": [
+      640.125,
+      640.375
+    ],
+    "initial_spacing": 128.0,
+    "walk_speed": 112.0,
+    "max_30Hz_step": 3.7333333333333334
+  },
+  "basis": {
+    "E": "Accepted E05 axis and radius",
+    "S": "Accepted S01 axis and radius",
+    "six": "Pure approved Arc6 Profile01, North source03",
+    "verification": "Independent direct segment/rect world-F32 oracle over threshold-4 through threshold+0.125. Predicate consistent throughout."
+  },
+  "cases": [
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 24,
+      "independent_min_capsule_boundary_margin": 3.0
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 62,
+      "independent_min_capsule_boundary_margin": 12.0
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 27,
+      "independent_min_capsule_boundary_margin": 3.0
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 62,
+      "independent_min_capsule_boundary_margin": 15.027756377319946
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 30,
+      "independent_min_capsule_boundary_margin": 3.0
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 66,
+      "independent_min_capsule_boundary_margin": 14.0
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 48,
+      "independent_min_capsule_boundary_margin": 3.0
+    },
+    {
+      "view": "right",
+      "axis": [
+        1.0,
+        0.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 82,
+      "independent_min_capsule_boundary_margin": 13.0
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 24,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 51,
+      "independent_min_capsule_boundary_margin": 7.848311941964286
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 28,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 59,
+      "independent_min_capsule_boundary_margin": 8.145372584059459
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 29,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 58,
+      "independent_min_capsule_boundary_margin": 6.799457687643073
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 50,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_right",
+      "axis": [
+        0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 97,
+      "independent_min_capsule_boundary_margin": 8.90934102946018
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 23,
+      "independent_min_capsule_boundary_margin": 3.357142857142857
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 46,
+      "independent_min_capsule_boundary_margin": 10.571446010044642
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 27,
+      "independent_min_capsule_boundary_margin": 3.357142857142857
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 58,
+      "independent_min_capsule_boundary_margin": 15.571446010044642
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 28,
+      "independent_min_capsule_boundary_margin": 3.357142857142857
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 57,
+      "independent_min_capsule_boundary_margin": 15.571446010044642
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 48,
+      "independent_min_capsule_boundary_margin": 3.357142857142857
+    },
+    {
+      "view": "down",
+      "axis": [
+        0.0,
+        1.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 85,
+      "independent_min_capsule_boundary_margin": 11.571446010044642
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 24,
+      "independent_min_capsule_boundary_margin": 2.454173616739739
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 51,
+      "independent_min_capsule_boundary_margin": 7.848311941964286
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 28,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 59,
+      "independent_min_capsule_boundary_margin": 6.505172293526786
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 29,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 58,
+      "independent_min_capsule_boundary_margin": 6.798080008370536
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 50,
+      "independent_min_capsule_boundary_margin": 3.189285714285714
+    },
+    {
+      "view": "down_left",
+      "axis": [
+        -0.7071067811865475,
+        0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 103,
+      "independent_min_capsule_boundary_margin": 9.640220178410086
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 28,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 63,
+      "independent_min_capsule_boundary_margin": 8.210688127790178
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 29,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 61,
+      "independent_min_capsule_boundary_margin": 9.210688127790178
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 31,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 67,
+      "independent_min_capsule_boundary_margin": 10.210688127790178
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 48,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "left",
+      "axis": [
+        -1.0,
+        0.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 84,
+      "independent_min_capsule_boundary_margin": 10.210688127790178
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 36,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 71,
+      "independent_min_capsule_boundary_margin": 7.178379562996393
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 37,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 67,
+      "independent_min_capsule_boundary_margin": 8.206567639778243
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 38,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 72,
+      "independent_min_capsule_boundary_margin": 8.515699680600257
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 44,
+      "independent_min_capsule_boundary_margin": 3.0214285714285714
+    },
+    {
+      "view": "up_left",
+      "axis": [
+        -0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 82,
+      "independent_min_capsule_boundary_margin": 7.972162737165179
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 36,
+      "independent_min_capsule_boundary_margin": 3.4410714285714286
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 69,
+      "independent_min_capsule_boundary_margin": 8.166045270647322
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 37,
+      "independent_min_capsule_boundary_margin": 3.4410714285714286
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 65,
+      "independent_min_capsule_boundary_margin": 9.166045270647322
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 38,
+      "independent_min_capsule_boundary_margin": 3.4410714285714286
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 66,
+      "independent_min_capsule_boundary_margin": 9.166045270647322
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 42,
+      "independent_min_capsule_boundary_margin": 3.4410714285714286
+    },
+    {
+      "view": "up",
+      "axis": [
+        0.0,
+        -1.0
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 75,
+      "independent_min_capsule_boundary_margin": 14.166045270647322
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 36,
+      "independent_min_capsule_boundary_margin": 2.8535714285714286
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 0,
+      "material": "starter",
+      "species": "slime",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 72,
+      "independent_min_capsule_boundary_margin": 7.176731938899869
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 37,
+      "independent_min_capsule_boundary_margin": 2.8535714285714286
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 1,
+      "material": "copper",
+      "species": "bat",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 66,
+      "independent_min_capsule_boundary_margin": 7.397352698696401
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 38,
+      "independent_min_capsule_boundary_margin": 2.8535714285714286
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 2,
+      "material": "iron",
+      "species": "machine",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 67,
+      "independent_min_capsule_boundary_margin": 6.569158063616071
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "hit",
+      "expects_hit": true,
+      "approach_stop": 44,
+      "independent_min_capsule_boundary_margin": 2.8535714285714286
+    },
+    {
+      "view": "up_right",
+      "axis": [
+        0.7071067811865475,
+        -0.7071067811865475
+      ],
+      "tier": 3,
+      "material": "lunar",
+      "species": "guardian",
+      "outcome": "miss",
+      "expects_hit": false,
+      "approach_stop": 75,
+      "independent_min_capsule_boundary_margin": 8.226018415178572
+    }
+  ]
+}

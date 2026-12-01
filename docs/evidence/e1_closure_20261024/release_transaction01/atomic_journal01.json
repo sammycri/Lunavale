@@ -1,0 +1,80 @@
+{
+  "schema": "actual_atomic_mining_pointer_trial01",
+  "old_pointer_sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+  "new_pointer_sha256": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b",
+  "approved_profile_sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+  "profile_path": "res://assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json",
+  "catalog_sha256": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+  "protected_before": {
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+    "scripts/mining_family_catalog.gd": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+    "scripts/review/mining_family.gd": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a",
+    "scripts/review/mining_family_v2.gd": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88",
+    "scripts/review/mining_family_v3.gd": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  },
+  "steps": [
+    {
+      "label": "trial_v3",
+      "pointer_sha256": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b",
+      "command": [
+        "C:\\Users\\Sammy\\Downloads\\Godot_v4.7.2-stable_win64.exe\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game",
+        "--script",
+        "tests/test_mining_family_publication_v3.gd"
+      ],
+      "log": "res://docs/evidence/e1_closure_20261024/release_transaction01/trial_v301.txt",
+      "log_sha256": "8ccde51d07c14f863f6a63a061d96f889d20738f2f16b97f09318d96b7c70a23",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "label": "rollback_v1",
+      "pointer_sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+      "command": [
+        "C:\\Users\\Sammy\\Downloads\\Godot_v4.7.2-stable_win64.exe\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game",
+        "--script",
+        "tests/test_mining_family_publication_v3.gd"
+      ],
+      "log": "res://docs/evidence/e1_closure_20261024/release_transaction01/rollback_v101.txt",
+      "log_sha256": "8ccde51d07c14f863f6a63a061d96f889d20738f2f16b97f09318d96b7c70a23",
+      "exit_code": 0,
+      "passed": true
+    },
+    {
+      "label": "final_v3",
+      "pointer_sha256": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b",
+      "command": [
+        "C:\\Users\\Sammy\\Downloads\\Godot_v4.7.2-stable_win64.exe\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game",
+        "--script",
+        "tests/test_mining_family_publication_v3.gd"
+      ],
+      "log": "res://docs/evidence/e1_closure_20261024/release_transaction01/final_v301.txt",
+      "log_sha256": "8ccde51d07c14f863f6a63a061d96f889d20738f2f16b97f09318d96b7c70a23",
+      "exit_code": 0,
+      "passed": true
+    }
+  ],
+  "failures": [],
+  "status": "normal_v3_selected_pending_postchecks",
+  "postpublication_regressions_pending": true,
+  "scope": "Actual normal pointer complete-v3 trial, actual legacy rollback validation and final complete-v3 selection. Main/world/regression release checks are separate and still required.",
+  "protected_after": {
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+    "scripts/mining_family_catalog.gd": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+    "scripts/review/mining_family.gd": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a",
+    "scripts/review/mining_family_v2.gd": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88",
+    "scripts/review/mining_family_v3.gd": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  }
+}

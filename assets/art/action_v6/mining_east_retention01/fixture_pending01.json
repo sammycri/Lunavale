@@ -1,0 +1,636 @@
+{
+  "schema_version": 1,
+  "dataset_id": "BL01105_E_own_retention01",
+  "actor": "hero",
+  "family": "pickaxe",
+  "direction": "right",
+  "tier": "starter",
+  "tier_index": 0,
+  "review_status": "pending",
+  "duration_seconds": 0.475,
+  "contact_seconds": 0.14,
+  "idle_path": "res://assets/art/motion_v3/hero/idle/right.png",
+  "clip": {
+    "revision": 2,
+    "dataset_id": "BL01105_E_own_retention01",
+    "review_status": "pending",
+    "rigid_trajectory": "",
+    "contact_phase": 0.2947368421052632,
+    "contact_frame": 2,
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "scale_height": 56,
+    "contact_native": [
+      61.787234042553195,
+      45.70212765957447
+    ],
+    "frames": [
+      {
+        "start_phase": 0.0,
+        "authored_key": "load",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fdb77dff",
+          "secondary": {
+            "interior_skin_pixel": [
+              41,
+              9
+            ],
+            "rgba": "#f39050ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      {
+        "start_phase": 0.21052631578947367,
+        "authored_key": "advance",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fac891ff",
+          "secondary": {
+            "interior_skin_pixel": [
+              48,
+              9
+            ],
+            "rgba": "#df8950ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      {
+        "start_phase": 0.29473684210526313,
+        "authored_key": "contact",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+          "source_frame_index": 3,
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                40
+              ],
+              "rgba": "#fac891ff",
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                40
+              ],
+              "rgba": "#ffa36cff",
+              "visible": true
+            }
+          ]
+        }
+      },
+      {
+        "start_phase": 0.37894736842105264,
+        "authored_key": "settle",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+          "body_source_sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+          "drawing_id": "19ea9f16-12da-4411-bd6d-a4e24c39a0a2",
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                42
+              ],
+              "actual_rgba": "#fac891ff",
+              "source_pixel_translated_rigidly": [
+                36,
+                40
+              ],
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                42
+              ],
+              "actual_rgba": "#ffa36cff",
+              "source_pixel_translated_rigidly": [
+                44,
+                40
+              ],
+              "visible": true
+            }
+          ],
+          "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+          "partitions_literal_complementary": true
+        }
+      },
+      {
+        "start_phase": 0.8421052631578947,
+        "authored_key": "recover",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#f39050ff",
+          "secondary": {
+            "interior_skin_pixel": null,
+            "role": "inactive; no distinct bare far palm observed; do not use the cream vertical garment/strap as a palm"
+          },
+          "inactive_secondary_placeholder": true,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      }
+    ],
+    "provenance": {
+      "ew_contact_integration01": {
+        "basis_profile_sha256": "a07158b4d2f99616b7927813706bf73de323761fd7fb76954c3c311a55594241",
+        "clip_patch_sha256": "da3a7e76bd7a7115115d1e61be41b970f4c57437e99aff42bd84641add2b0b1c",
+        "partition_rig_QA": {
+          "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_ew_partition_rig01.json",
+          "sha256": "62b0416987d0d4a16db22cfda1225cf7f9a6f0ca608486c5b7e312c8a717c43b"
+        },
+        "role_change": "OriginalK3 body becomesK2; new distinct authored settlement becomesK3",
+        "prior_clip_review_status": "approved",
+        "new_contact_cycle_approved": false,
+        "dataset_binding_preserved": true
+      }
+    }
+  },
+  "equipment": {
+    "e_load": {
+      "id": "short_right_canonical_east_starter",
+      "dataset_id": "BL01105_E_reference_pilot01_raw02_rig01",
+      "review_status": "approved",
+      "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+      "rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        24,
+        9
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "e_advance": {
+      "id": "short_right_canonical_east_starter",
+      "dataset_id": "BL01105_E_reference_pilot01_raw02_rig01",
+      "review_status": "approved",
+      "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+      "rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        24,
+        9
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "e_contact": {
+      "id": "short_right_canonical_east_starter",
+      "dataset_id": "BL01105_E_reference_pilot01_raw02_rig01",
+      "review_status": "approved",
+      "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+      "rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        24,
+        9
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "e_settle": {
+      "id": "short_right_canonical_east_starter",
+      "dataset_id": "BL01105_E_reference_pilot01_raw02_rig01",
+      "review_status": "approved",
+      "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+      "rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        24,
+        9
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    },
+    "e_recover": {
+      "id": "short_right_canonical_east_starter",
+      "dataset_id": "BL01105_E_reference_pilot01_raw02_rig01",
+      "review_status": "approved",
+      "path": "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png",
+      "rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "grip_primary": [
+        14,
+        32
+      ],
+      "grip_secondary": [
+        14,
+        24
+      ],
+      "working_edge": [
+        24,
+        9
+      ],
+      "working_polygon": [],
+      "scale_height": 56,
+      "segments": [
+        {
+          "rect": [
+            0,
+            0,
+            40,
+            33
+          ],
+          "depth_offset": 0
+        },
+        {
+          "rect": [
+            0,
+            33,
+            40,
+            23
+          ],
+          "depth_offset": -20
+        }
+      ]
+    }
+  },
+  "source_hashes": {
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png": "744523ff5662e4f86061f6d92c19c74649e1ea528d3c28f460d4c19de66db215",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png": "a1ac2ec36ebb605e791bb7f9081da32e0ea50269284b497f4c74e5f88601b84a",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "res://assets/art/motion_v3/hero/idle/right.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528"
+  },
+  "provenance": {
+    "body_profile_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration03/profile_pending01.json",
+    "body_profile_sha256": "59858d453d49fc41a59b4ff92dd54a82de9588cc57995f20daac1102683687ec",
+    "tool_source_retention": "Exact approved own east744523, no new bitmap, palette or geometry",
+    "source_context": "Same original E side projection in five physical rigid rotations, unlike newly authored back/front projections."
+  },
+  "scope": "Audit retention of approved own E/starter source in renewed family; no new raster or previous approval transfer to fresh scene tests.",
+  "artistic_cycle_approval": false,
+  "rig_approval": false,
+  "approved_contact": false,
+  "approved_for_isolated_Main_playtest": false,
+  "approved_complete_family": false,
+  "publication": false
+}

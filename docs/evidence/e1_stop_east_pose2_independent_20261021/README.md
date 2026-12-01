@@ -1,0 +1,15 @@
+# Parada E / pose 2 — revisão independente de 21/10/2026
+
+**Parecer favorável à candidata de autoria estacionária** `hero_stop_east_phase2_selection01`: corrida E/source2 original → fontes1/2/7 → idle original, duração 0,18s. Pode seguir para o gate próprio de controlador/entrada da mesma origem E/2. Esta revisão não autoriza publicação, empréstimo a outra pose/direção ou novas gerações.
+
+A análise usa imagens efetivamente renderizadas pelo Main na bancada `assets/art/motion_v5/evidence/stop_east_pose2/`, sem executar outro Godot. Conferi a prancha de poses, os quadros consecutivos24–35 em tamanho nativo e os estados da sequência de180quadros/6s/30fps. O contato com a linha de apoio foi observado em posição fracionária fixa `(250,25;350,25)`; não se afirma deslocamento físico ou resposta à soltura real.
+
+Na sequência26–33, a perna recolhe a extensão inicial, os braços retornam ao repouso e a inclinação do tronco diminui. Cabeça, cabelo, roupa e volume permanecem reconhecíveis em47px. Fonte7 faz o assentamento curto antes do neutro. A seleção não reabre a passada comprida que existe nas fontes brutas3–6; não identifiquei bloqueador anatômico ou uma nova passada nos intermediários1/2/7. A entrada mantém a pose e a saída termina no idle autoral, sem drift do último bitmap gerado.
+
+[Sequência independente em1×](entry_settle_idle_1x.png). A prancha original `strip_1x.png` mostra os cinco elementos; `seam_24_35_1x.png` mostra os vizinhos temporais. O filme revisado tem SHA `c83dad83fd090796a73a53eea3a8e3e7cad0ec42e9710247fd3a3a83b2b198f5`,960×540,180quadros a30fps. O close3× é somente uma ampliação dos mesmos pixels; o parecer visual considera também o tamanho nativo.
+
+O dicionário completo de entrada coincide com run/right/frame2 do v4, incluindo registro `(0,1)`. A saída coincide com idle/right/frame0 do v3, registro `(0,0)`. Nos recortes fixos nativos de96×100, as emendas26→27,32→33,80→81,86→87 e140→141 têm **zero pixels diferentes**. Isso confirma as emendas observadas; não é prova de fluidez durante translação. A terceira repetição da bancada não amostra a fase zero exata por limite de ponto flutuante; as duas primeiras contêm a entrada explícita e suportam essa comparação.
+
+Quinze snapshots coincidem byte a byte com os hashes antes/depois; os nove PNGs remotos continuam intactos. Os três intermediários usam recorte comum `(0,8,64,64)`, pivô `(32,60)`, registro `(0,0)` e densidade comum56→47; as margens de8px estão vazias. Fonte bruta8, que diverge do idle, permanece fora da candidata. Não foram alterados fontes, metadata, runtime, testes, runner ou `project.godot` pelo QA.
+
+`audit_review.py`, `audit.json` e `index.json` registram as conferências de hashes, PNGs, filme, dicionários e emendas. O log gráfico original está sem erros/avisos. Contagens e equivalência de pixels sustentam a rastreabilidade; o parecer de gesto vem da inspeção das poses em sequência. Ainda falta o teste de soltura real em30/60/144Hz, translação/bloqueio/pausa, outras fases e o gate de publicação. Nenhum desses resultados foi inferido desta bancada.

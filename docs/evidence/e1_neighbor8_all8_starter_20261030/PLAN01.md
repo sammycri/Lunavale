@@ -1,0 +1,17 @@
+# Candidato isolado neighbor8 — oito vistas starter
+
+Escopo: os72 casos originais (oito vistas ×três pontos conservados ×30/60/144) e24GPU a60, com o mesmo minério2×2 HP2, ID, seed81427/effective82424, equipamento0 e gesto nativo. Nenhuma nova rota, tier, corrida ou entrada externa; não há fitting ou deslocamento de ator/pedra.
+
+A admissão neighbor8 e a cápsula fechada de contextoR2 são herdadas literalmente do pilotoE/W aceito. **O R2 antigo é usado apenas pelo TESTE para reencontrar as paradas anteriores.** Como neighbor8 admite já no centro, reutilizar sua elegibilidade como condição de parada perderia o segundo ponto histórico. O relatório chama esse ponto `former_R2_eligible` e verifica os24pés serializados antes de cada golpe. Essa métrica não rege dano nem seleção.
+
+S/SE continuam com fontes/caches aceitos; SW usa somente o ciclo starter de fonte aprovado404/0, com repousos64 originais e ações96. As outras cinco vistas são os sprites/rigs publicados literais. Fonte/ciclo/tiers não recebem aceite de Main por herança. O novo shelfSW é clone mínimo do shelfSE, com texturas fortes, arquivo/helper/gate/fontes verificados uma vez. Nenhuma imagem foi criada/modificada neste lote.
+
+O pontoFX é preparado no callback nativo real, sem autorizar/impedir HP ou energia. S/SE mantêm literalmente o caminho de witness aceito; as outras seis vistas preparam a pose efetivamente usada e avaliam um sucessor puro do mesmo raster. O sucessor aceita somente profundidades oficiais10/−10 e respeita corpo posterior e eventual alvo opaco desenhado depois. Métodos de máscara, visibilidade e desempate permanecem literais. A paleta regional de metal aceita inclui o contorno autoral; a sensibilidade de preenchimento aço permanece separada no diagnóstico.
+
+Cada golpe tem apenas uma resolução nativa e uma linha unificada de FX. Um contato fechado pode gerar uma marca na interseção de pixels; sem contato, o ponto éINF para suprimir somente uma faísca distante. HP2→1/custo4 permanecem nativos. O relatório contém **achados visuais explícitos**: contato fechado, vão positivo, ou oclusão/indeterminado com gapnull. Cabeça norte oculta nunca vira distância0. Diagnóstico não escolhe o pontoFX. Recusa técnica de fonte/rig falha a coleta; os vãos esperados são registrados sem interromper os demais casos, mas retêm qualquer publicação.
+
+A capturaSW60 é contínua do controlador real: repouso anterior, K0 após entrada, cada passo60Hz da ação até encerrar475ms e repousos posteriores. Prevê32PNG por casoSW,96 ao todo; as outras21execuções mantêm cincoPNG (105), total201. Cada arquivo vem de novo readback do viewport após o passo real, com tick/elapsed/fase e relógio de parede no JSON. Não há filme reconstruído por repetição de estáticos, retiming ou promessa de FPS real. Os cinco sprites podem naturalmente persistir por vários passos; isso será julgado na sequência real do Main.
+
+Mantêm-se as guardas aceitas de contexto, ponteiro, slot, falsa entrada, pausa, cancelamento, mapa, nova história e Save5 privado. Há uma pequena guarda sintética do raster para profundidade positiva/negativa e oclusão, sem relação com aceite de arte real.
+
+Este lote só prepara fontes/harness/coorte/diffs/inversas. Autor não executa Godot, não altera produção, README ou backlog e não publica família parcial. O resultado72/24 ainda é pendente. Mesmo com coleta mecânica válida, vãos, fluidezSW, pegas, norte oculto, outros acessos, domínio contínuo, corridas e materiais exigem seus próprios gates; nenhum aceite global, encerramento de cartão ou E1 é afirmado.

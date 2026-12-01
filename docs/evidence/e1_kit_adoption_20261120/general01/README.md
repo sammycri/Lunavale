@@ -1,0 +1,11 @@
+# Kit exterior — leitura integrada atual
+
+**Parecer favorável no escopo da pequena composição.** [Vista1×](pilot_start.png): casa/oficina têm fachadas horizontais e topo visível, telhados petróleo, madeira mel e pedra oliva. O arco e o poço repetem a linguagem de alvenaria; a árvore madura tem porte próprio e não resulta da ampliação da ornamental. As fontes mantêm uma escala comum com o corpo47 lógico.
+
+O caminho conecta portas, poço e arco; a margem da água usa os mesmos Wang tiles e máscara da colisão. Não vejo emendas transparentes ou uma construção isométrica deslocada entre essas fontes. A textura de grama permanece secundária ao personagem; a pequena lagoa tem contorno intencionalmente modular. Esta bancada não demonstra variedade suficiente para um mapa regional inteiro.
+
+[Arco](arch_passage.png), [poço](well_support.png), [tronco](tree_support.png), [casa por trás](house_rear.png), [copa por trás](tree_rear.png) e [margem](shore_north.png) correspondem às posições obtidas por teclado. O ator atravessa o vão sem interação, para nas bases e passa atrás dos volumes altos; o fade preserva sua leitura. Não há colisão de telhado ou copa no percurso mostrado. As portas são aproximações de bancada, sem alegação de transição para interiores.
+
+Trechos contínuos, todos30fps e sem interpolação: [passagem pelo arco](arch_passage.mp4), [contorno da árvore](tree_rear_entry.mp4), [entrada atrás da copa](tree_rear.mp4). São três trechos separados; não fingem um percurso contínuo entre cortes. Foram85 quadros/2,83segundos somados, extraídos a cada dois passos da simulação60Hz. A parte funcional inclui o percurso completo entre todos os pontos, com2.886 eventos de teclado e35,25segundos simulados registrados no [recibo](receipt.json).
+
+Fixture explícita: Main normal/título/prólogo, save exclusivo, composição aprovada colocada em960×540, roster/portais substituídos para a bancada e um ponto inicial do ator. A segunda arena mineral tem seu próprio início declarado. Nenhuma dessas fixtures é progresso de campanha. Chão/colisão/profundidade/input são do jogo; apresentação é composição CPU offline dos comandos capturados, com UI/texto fora do escopo. [Comandos compactados](draw_calls.json.gz).

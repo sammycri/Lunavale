@@ -1,0 +1,1286 @@
+{
+  "schema_version": 1,
+  "scope": "Approved production motion overlay; dash only. Empty/unreviewed actions and partial stop pilots are not published.",
+  "review_evidence": [
+    "res://docs/evidence/e1_dash_review/retake02/README.md",
+    "res://docs/evidence/e1_motion_independent_20261021/README.md",
+    "res://docs/evidence/e1_motion_independent_20261021/retakes/README.md"
+  ],
+  "source_hashes": {
+    "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png": "7701da226209289367b7b3b3d8bb2b4f046b59a342bd4c8f06b5f9c4cd230c89",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/02.png": "1adde20e339c98012cdcb6d08fbf9f84f0bfb1975a2bb9aa7851e5dc41600ee6",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/03.png": "d72be37b5685a53506df2e838c6c3cde7f0904255e836684599a19551594019a",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/04.png": "796aa0ed4b54c93d06de4c8d89b645db9cfba430bc0fc10f69b81dc76535ce5c",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/05.png": "df31b28cbd9e5d503679a960dd235f794ea48fe607e66c37606fd8e5be3acdcc",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/06.png": "5bc2e56072d6b372e43d7569f118cadaa184eaf02c865f4707e83071a785e055",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/07.png": "133800c2891bb034110b6e4cd1b4460b18f74cf392accc2acb68b7004d21216f",
+    "res://assets/art/motion_v5/directions/south/retry_02/source_frames/00.png": "8ea8a36b78af133243c986ccae989b290e203fa6177723d1d47298e3d182be5e",
+    "res://assets/art/motion_v5/directions/south-east/source_frames/03.png": "d3b64bcc535860a3716c611f0c394e0b787b460b8a30d919ba63aa048c536bb7",
+    "res://assets/art/motion_v5/directions/south-east/source_frames/04.png": "ea434b65ad23d500d4fa1ed35bb54c6ea4efce623662d50286707b4cd307a570",
+    "res://assets/art/motion_v5/directions/south-east/source_frames/05.png": "7de69e206c55b5853e14f5b1a31bc4f06bc1e18915518ec0f6e2ef396aa019f6",
+    "res://assets/art/motion_v5/directions/south-east/source_frames/06.png": "0c73702ab13ff4f61acf08798cf9823b27fafa8c0251a11c8f5b4680f0305573",
+    "res://assets/art/motion_v5/directions/south-east/source_frames/07.png": "e914aa26a5c08dfe0b17bcada3312cf85feea49e236cb9e1e6dfbd15e78c0511",
+    "res://assets/art/motion_v5/directions/south-east/source_frames/00.png": "58c98f3aef56c155a7ed4624bcf930501d4bf9ea35788c7b34b042bc397a2b45",
+    "res://assets/art/motion_v5/directions/south-west/source_frames/03.png": "8a55489db4e101f506ace2243f0dc016b19fa926628558d1b4454b2a2fcb4b8e",
+    "res://assets/art/motion_v5/directions/south-west/source_frames/04.png": "2cf8102cbf5faca9c2b62aff9e4761bba817fb85b39bebd442b47d4b5095dfca",
+    "res://assets/art/motion_v5/directions/south-west/source_frames/05.png": "1976ec403345cdfa3cc3f689a78c174cc8756de8eb964e5871840edc2144e360",
+    "res://assets/art/motion_v5/directions/south-west/source_frames/06.png": "fcf28c29442a3126abdf2a702cead1ced784e7f5d8a732e7121326416792afa1",
+    "res://assets/art/motion_v5/directions/south-west/source_frames/07.png": "786d1f1b9f53901fc18347c3fbdc1a7245f81d10ef0b28ccd7f9ef022ccb7f38",
+    "res://assets/art/motion_v5/directions/south-west/source_frames/00.png": "b616e7dddbae58999cc9b3a6915d700a39b9b95331b29934845b98dd13d63271",
+    "res://assets/art/motion_v5/directions/west/source_frames/03.png": "b7ac5cc3a3bf4615c66b113f13bcd1fd994fccae419f82cf2c4c4caa23fd7e38",
+    "res://assets/art/motion_v5/directions/west/source_frames/04.png": "9a4fddd46a2a134f757de031764d175cfa5b8b5d259c63b5f758cf88a76b4aff",
+    "res://assets/art/motion_v5/directions/west/source_frames/05.png": "52352260e389e9ef75bac11a4e5de5d3bacef7ab0ccedc41a7b841d79c0e3208",
+    "res://assets/art/motion_v5/directions/west/source_frames/06.png": "99457f4bd02dd43dbf27e1393fe2357a8c2dc7ee52f9c860ac8a430280440dd9",
+    "res://assets/art/motion_v5/directions/west/source_frames/07.png": "d3e9263e202692003be4138d1cac28e7bb56725e6cf4a5d5e3af6987473b4c5f",
+    "res://assets/art/motion_v5/directions/west/source_frames/00.png": "a774772cee2cdf42e29cd53ac76b038fe3459f5974df3b2f2d523caece2ffe24",
+    "res://assets/art/motion_v5/directions/north-west/source_frames/03.png": "c1d5004130c0329530589e9531b8ae980ba78d096bbd0cf127fc7b5c8b836c57",
+    "res://assets/art/motion_v5/directions/north-west/source_frames/04.png": "dc2f0c37b3d29fa186b852f817a41e315cb6b649433c1e00c42184b45b6f7c4e",
+    "res://assets/art/motion_v5/directions/north-west/source_frames/05.png": "46f711dd512aa2f72ecceb87f0accf888772e85ab677ce6a937a359ebd8f3a6c",
+    "res://assets/art/motion_v5/directions/north-west/source_frames/06.png": "6fcc2ba789eae19d321c0e2b43c4a7734c80668a4e48c6c13a5363b3aeeabb0f",
+    "res://assets/art/motion_v5/directions/north-west/source_frames/07.png": "bda8fb635d92e4bef69d9e16c9f25c2452001fd7fa6997644de43b60d5989f7f",
+    "res://assets/art/motion_v5/directions/north-west/source_frames/00.png": "36374e86f2ca4a432927d8ab9d04485eb9ad38e6904d51c598669b3455fc243b",
+    "res://assets/art/motion_v5/directions/north/source_frames/03.png": "0e0d2a2ce1d4ca6fffbc54948f4de46f1e5068f47f40713d3f06f17c450a2ac6",
+    "res://assets/art/motion_v5/directions/north/source_frames/04.png": "39b7bc116f47c1ede5f2fef40922f5e98188a60d8efb33e702859cff82577d8e",
+    "res://assets/art/motion_v5/directions/north/source_frames/05.png": "c9465efda5f0b29b0553cb4e39738f7fb87570058f1c47e0166295469f4806b0",
+    "res://assets/art/motion_v5/directions/north/source_frames/06.png": "2b0567e0afb2e72a510ae1ad62c25f2adafd2d5234d768d4233fed27af04e2b6",
+    "res://assets/art/motion_v5/directions/north/source_frames/07.png": "d8772bea64334d3c97046ca2473646c5ee01221b2ad2b5b1aae0fec21497c007",
+    "res://assets/art/motion_v5/directions/north/source_frames/00.png": "b38bdfd8f5451500abefc6c6675c168ba2fc6cfda2048fb692791333d018622d",
+    "res://assets/art/motion_v5/directions/north-east/source_frames/03.png": "59699b7a6e4a9879d9c8598a5ae2ef0d109aab4e9149d775d31772ea6e4b56c1",
+    "res://assets/art/motion_v5/directions/north-east/source_frames/04.png": "791cce94f2fa20d7494b5ea587efbb4ec1d6003e6b6f884298cf3f6e6402f1cc",
+    "res://assets/art/motion_v5/directions/north-east/source_frames/05.png": "e0d941b1064a974d02a2d102f2a37a83d5b2710752d6c2a16f6d16df0b0246b4",
+    "res://assets/art/motion_v5/directions/north-east/source_frames/06.png": "cefb62746d127a0f6ac248a6953b12764e91ac3e1d9a26daa3dbe498d28c4add",
+    "res://assets/art/motion_v5/directions/north-east/source_frames/07.png": "92d43e4e6c0caa2330afbd1a0b66cd6bd7e6f8a61a7116fb5e49f92708c6dd3b",
+    "res://assets/art/motion_v5/directions/north-east/source_frames/00.png": "aea84cd3ad73896fbf46c730a09ed81082f115d1edc355ae555ffdf8882c112c"
+  },
+  "actors": {
+    "hero": {
+      "states": {
+        "dash": {
+          "right": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+                "rect": [
+                  0,
+                  88,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32,
+                  60
+                ],
+                "registration_offset": [
+                  0,
+                  0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+                "rect": [
+                  64,
+                  88,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32,
+                  60
+                ],
+                "registration_offset": [
+                  0,
+                  0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+                "rect": [
+                  128,
+                  88,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32,
+                  60
+                ],
+                "registration_offset": [
+                  0,
+                  0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+                "rect": [
+                  0,
+                  168,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32,
+                  60
+                ],
+                "registration_offset": [
+                  0,
+                  0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+                "rect": [
+                  64,
+                  168,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32,
+                  60
+                ],
+                "registration_offset": [
+                  0,
+                  0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/dash_east/retry_02/palette_sheet.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32,
+                  60
+                ],
+                "registration_offset": [
+                  0,
+                  0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_east_controller_03",
+            "source_candidate": "res://assets/art/motion_v5/dash_east/candidate_controller.json",
+            "source_candidate_sha256": "180ccb7283b688e6e7370683761fdc9d3b834b3983d6738a8ecba3f0cdd433c0"
+          },
+          "down": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/02.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/03.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/04.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/05.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/06.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/07.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south/retry_02/source_frames/00.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.16,
+              0.36,
+              0.58,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_south_retry_02_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/south/retry_02/candidate_controller.json",
+            "source_candidate_sha256": "1fabbfe141bd28485e377e0e5d27ebe3f3183d0bf6497762fb4e12f1ca5bc64e"
+          },
+          "down_right": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/south-east/source_frames/03.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-east/source_frames/04.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-east/source_frames/05.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-east/source_frames/06.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-east/source_frames/07.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-east/source_frames/00.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_south_east_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/south-east/candidate_controller.json",
+            "source_candidate_sha256": "cc3ccbd8e4513d08131e09f7aa27fea69870d74b43050ffd5a68cc9369c784fc"
+          },
+          "down_left": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/south-west/source_frames/03.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-west/source_frames/04.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-west/source_frames/05.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-west/source_frames/06.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-west/source_frames/07.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/south-west/source_frames/00.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_south_west_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/south-west/candidate_controller.json",
+            "source_candidate_sha256": "ba7095e5f9ed74d570c712d456703129ce550bcddf6a5504f314e390baa02918"
+          },
+          "left": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/west/source_frames/03.png",
+                "rect": [
+                  0,
+                  10,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/west/source_frames/04.png",
+                "rect": [
+                  0,
+                  10,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/west/source_frames/05.png",
+                "rect": [
+                  0,
+                  10,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/west/source_frames/06.png",
+                "rect": [
+                  0,
+                  10,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/west/source_frames/07.png",
+                "rect": [
+                  0,
+                  10,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/west/source_frames/00.png",
+                "rect": [
+                  0,
+                  10,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_west_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/west/candidate_controller.json",
+            "source_candidate_sha256": "9f78ff160d37377b68d305f5af0ffc70ed86370cf3ce4b6095a54d199b8e304c"
+          },
+          "up_left": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/north-west/source_frames/03.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-west/source_frames/04.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-west/source_frames/05.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-west/source_frames/06.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-west/source_frames/07.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-west/source_frames/00.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_north_west_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/north-west/candidate_controller.json",
+            "source_candidate_sha256": "121def349df94e018eed33d8328b3f8e5366aea3cf79269f9edb2abf4160687a"
+          },
+          "up": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/north/source_frames/03.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  2.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north/source_frames/04.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  2.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north/source_frames/05.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  2.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north/source_frames/06.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  2.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north/source_frames/07.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  2.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north/source_frames/00.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  2.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_north_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/north/candidate_controller.json",
+            "source_candidate_sha256": "d5400a2e0792a3b4ccb2a893336f4abaa1f60c964e3a875094c44a370f86ad6f"
+          },
+          "up_right": {
+            "fps": 30,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v5/directions/north-east/source_frames/03.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-east/source_frames/04.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-east/source_frames/05.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-east/source_frames/06.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-east/source_frames/07.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              },
+              {
+                "path": "res://assets/art/motion_v5/directions/north-east/source_frames/00.png",
+                "rect": [
+                  0,
+                  8,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0.0,
+                  0.0
+                ],
+                "hand": [
+                  32,
+                  42
+                ],
+                "hand_authored": false
+              }
+            ],
+            "phase_starts": [
+              0,
+              0.18,
+              0.48,
+              0.8,
+              0.88,
+              0.96
+            ],
+            "review_status": "approved",
+            "approval_date": "2026-10-21",
+            "dataset_id": "hero_dash_v5_north_east_01__controller",
+            "source_candidate": "res://assets/art/motion_v5/directions/north-east/candidate_controller.json",
+            "source_candidate_sha256": "cef2d85dbd08639853cdbc032636465a680046de9fbf69a31a50e03950f31612"
+          }
+        }
+      }
+    }
+  }
+}

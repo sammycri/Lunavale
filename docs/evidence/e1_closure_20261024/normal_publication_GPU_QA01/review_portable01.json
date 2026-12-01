@@ -1,0 +1,143 @@
+{
+  "schema": "mining_normal_publication_independent_visual_bridge01",
+  "date": "2026-10-24",
+  "approved_normal_Main_visual": true,
+  "approved_review_to_normal_visual_bridge": true,
+  "observed_normal_v3_selected": true,
+  "approved_release_final": false,
+  "regression70_reviewed_by_this_gate": false,
+  "publication_action_by_reviewer": false,
+  "profile_sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+  "family_id": "Lunavale_family_review03",
+  "scope": "Real scenes/main.tscn, normal selected V3, lunar/normal stone/ore,8views60Hz,two cycles,47px body parameter/world1x; no review adapter or family injection. Independent visual bridge only for final RELEASE input.",
+  "integrity": {
+    "original_PNG_readbacks": 704,
+    "current_frozen_pins": 126,
+    "GPU_cases": 8,
+    "GPU_reported_checks": 4651,
+    "failures": [],
+    "sticky_focus_armed_no_loss": true,
+    "progress_restored_teardown_released": true,
+    "CPU_normal64_receipt": {
+      "report": {
+        "path": "test-results/mining_v3_normal_CPU01/timeline.json",
+        "sha256": "d6c2b530127f3ca93529da2f9a2d3ad26880bbc7187a2c9547fee93319681213"
+      },
+      "checks": 20208,
+      "cases": 64,
+      "conditions": [
+        "empty",
+        "ore"
+      ],
+      "all32_direction_tier_pairs": true,
+      "review_injection": false,
+      "failures": 0
+    }
+  },
+  "fresh_visual_read": {
+    "native_selected_states": 48,
+    "cases": 8,
+    "keys": [
+      "K0",
+      "K1",
+      "K2",
+      "K3",
+      "K4",
+      "idle_after"
+    ],
+    "native_boards": 2,
+    "full_original_contexts": 4,
+    "all704_personally_viewed": false,
+    "decision": "Preparation, corrected E/S silhouettes, lunar material planes, directional descent/recovery and idle match the accepted family. No new visible grip drift, orphan tool or depth inversion observed in normal Main. N/back tool and palm occlusion remain legitimate; exact hidden tip/palm contact is not certified."
+  },
+  "review_to_normal_bridge": {
+    "review_profile": {
+      "path": "assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json",
+      "sha256": "a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e"
+    },
+    "approved_profile": {
+      "path": "assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json",
+      "sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae"
+    },
+    "payload_equal_except_family_gate": true,
+    "actual_actor_pose_groups_equal_to_M3": 40,
+    "compared_fields": [
+      "actual_feet",
+      "camera_position",
+      "canvas_transform",
+      "body_destinations",
+      "command_bounds_screen",
+      "equipment_path",
+      "primary_error",
+      "secondary_error",
+      "tool_depth",
+      "tool_visible",
+      "secondary_hand_active",
+      "captured_tier"
+    ],
+    "M3_comparison": {
+      "path": "test-results/mining_v3_M3_normal_crystal_GPU01/timeline.json",
+      "sha256": "d0cd925ffd037817dd19674508d4af22d42dfb8367d6cfdfd0a55082df004b48"
+    },
+    "limits": "M3 lunar60 comparison target is crystal, current target is stone; actor/body/tool preparation fields match exactly, not a whole-viewport pixel-identity claim. Current normal stone was freshly read in all8views.",
+    "common_source_changes": [
+      {
+        "path": "res://assets/art/action_v6/mining_publication.json",
+        "review_sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+        "normal_sha256": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b"
+      },
+      {
+        "path": "res://scripts/mining_family_catalog.gd",
+        "review_sha256": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6",
+        "normal_sha256": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97"
+      }
+    ],
+    "unchanged_common_runtime_and_art": "Main,renderer,V3reader,body/equipment/mineral images and pose/clock data remain literal. The changed catalog and normal pointer are expected dispatch/selection transitions; this visual gate does not replace their independent technical/release review."
+  },
+  "transaction_receipt": {
+    "journal": {
+      "path": "docs/evidence/e1_closure_20261024/release_transaction01/atomic_journal01.json",
+      "sha256": "cecbf0e0b847d3ceb99033369fc1b57d69caa039ff2b95d6d4b100b1e01159e2"
+    },
+    "observed_steps": [
+      "trial_v3",
+      "rollback_v1",
+      "final_v3"
+    ],
+    "observed_status": "normal_v3_selected_pending_postchecks",
+    "scope": "Read receipt and clean process statuses only; no reviewer transaction/engine execution."
+  },
+  "release_remaining": [
+    "Complete and independently assess the required70 regression receipt and other outstanding release conditions.",
+    "Final RELEASE gate decides deployment completion; this visual bridge does not claim regressions or future gameplay certification."
+  ],
+  "prior_family_decision": {
+    "path": "docs/evidence/e1_closure_20261024/full_family_final_visual_QA01/review_portable01.json",
+    "sha256": "4bf0acbb0c4de278123b5839d52219ae6af5bae7ac1a37757ddda8bdf324b3af"
+  },
+  "evidence": {
+    "GPU_report": {
+      "path": "test-results/mining_v3_normal_GPU01/timeline.json",
+      "sha256": "5aeb6d507ade7b44691d37e127298f9f4c359d817654d5d1148e309dd50a51db"
+    },
+    "integrity": {
+      "path": "docs/evidence/e1_closure_20261024/normal_publication_GPU_QA01/integrity01.json",
+      "sha256": "a39cc2a4535916883040d29fb49b58559ba2854968010d37a03d7a80cc41c11f"
+    },
+    "native_boards": [
+      {
+        "path": "docs/evidence/e1_closure_20261024/normal_publication_GPU_QA01/normal_all8_native_01.png",
+        "sha256": "5d228b15067fd9a077c329b0face571d130a701358d3b33e131615facee5ea99"
+      },
+      {
+        "path": "docs/evidence/e1_closure_20261024/normal_publication_GPU_QA01/normal_all8_native_02.png",
+        "sha256": "1ba554d4f64491974e597e062953ba8d05d3f0e437d7605c05506e97b355b3ba"
+      }
+    ],
+    "auditor": {
+      "path": "docs/evidence/e1_closure_20261024/normal_publication_GPU_QA01/audit_and_crops01.py",
+      "sha256": "612598d4e6ab35c9afce0a9167b1a329713e20efd4d880f88199b6d5e63904ff"
+    }
+  },
+  "operations": "Filesystem/Pillow/original image viewing only. No engine,GUI,service,art/source/profile/project/pointer mutation."
+}

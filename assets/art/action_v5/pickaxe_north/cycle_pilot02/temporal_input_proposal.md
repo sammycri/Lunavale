@@ -1,0 +1,11 @@
+# Próxima prova temporal — contrato proposto
+
+As47fontes têm646checks de origem e151784checks de denseMain aprovados, sem alteração de runtime ou matriz física nova. A captura seguinte ainda precisa de coordenação da janelaGPU e do observador de input.
+
+Uma rota explícita remota em direçãoN caminha normalmente até a base real do cobre03b, seleciona picareta pelo atalho4 e acionaEspaço. Sem atribuir posição após o único spawn, mover ator por alvo, chamar resolve_hit ou escreverenergia/progresso. O perfilN03 e os quatro perfis físicos candidatos permanecem referências explícitas; apenas esta fixture corporal47fontes é opt-in em memória. A ação vazia vem de recuo/caminhada normal e uma viradaN por input, não de um ponto ideal atribuído ao ator.
+
+O desenho deve passar porMain.draw_character/draw_semantic_action eMain.motion_snapshot.phase real, comMiningPose.bind apenas noMain. O relógio corporal vem doMiningStroke.visual_time da ação capturada, incluindo a retirada pelo prefixo alcançado após o toque. Não se desenha um cache alternativo do corpo, não se usa o tempo de100ms da folha de serviço e não se monta novamente quatroholds para parecer um ciclo.
+
+Escopo proporcional inicial: um golpe natural com toque e um vazio,60updates e saída30fps, seguidos de neutro claro. Guardar todos os quadros contínuos, campos1×47px e cortes4×nearest dos mesmos pixels de viewport. Acrescentar pausa e retomada somente se a coordenação solicitar; as matrizes4materiais/3lanes/3taxas já verdes tratam físicaN03, não este corpo. Taxas adicionais ficam para um defeito temporal constatado ou critério de integração, não para repetir testes sem motivo.
+
+O observador registra origem realmente caminhado, estado/phase/frame, tempo de contato, contagem do callback, finalização da ação, HP/energia observados e estabilidade dos hashes. A prova não será aprovada por contagem: avaliar em sequência as mechas e nuca0→inclinado, apoio dos pés, esforço do tronco, cotovelo/palma/haste, legibilidade do metal na preparação/trecho ativo/retirada, ausência de colagem ou furos e retorno legível. O cabeçote quase oculto.20.. .28945 é um gate aberto; não deslocar ferramenta à frente nem reduzir corpo para escondê-lo.

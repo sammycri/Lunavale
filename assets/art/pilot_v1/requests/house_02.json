@@ -1,0 +1,41 @@
+{
+  "task": "BL-010 house proportional correction after integrated first-house rejection",
+  "quoted_cost": 6,
+  "total_charged_before": 6,
+  "budget_ceiling": 60,
+  "request": {
+    "source_image_id": "1a72d869-9f03-50bb-b392-6bb2647d1e49",
+    "method": "text",
+    "description": "Correct the architectural proportions for a 56-pixel-tall adult game character, keeping the current warm honey timber, cream plaster, petrol roof, crisp native 1-pixel clusters, horizontal south-facing front and upper-left light. Enlarge the FRONT WALL VERTICALLY, not the pixel size. Redraw with native pixels on the SAME192x192 canvas: building now fills almost the complete canvas height, top about y8 and stone threshold about y181. Keep full roof and chimney visible. The door must be a tall adult doorway with its opening at least60pixels HIGH and30pixels WIDE, approximately x80..112 and y116..178. Window sills around y151, their tops around y116; front wall extends from y99 to179. Reduce excess transparent top/bottom margin; roof remains wide, cosy and structurally plausible above a taller single ground-floor facade. Preserve refined raster materials and palette, asymmetry of greenery, camera tilt and horizontal eaves. Do not upscale or enlarge pixels, no new story, no characters, no text, no ground patch. All geometry remains centered, whole building completely inside transparent192x192canvas. This is to fix a tiny dollhouse door; prioritize human-scale entrance while retaining the original visual language.",
+    "no_background": true,
+    "use_color_palette_correction": true,
+    "seed": 202610202
+  },
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"background_job_id\": \"791efefe-f949-4220-8344-95282a9d33c6\",\n  \"image_id\": \"e5c66161-957f-5401-8bbc-e63b1b4fb3bb\",\n  \"status\": \"processing\",\n  \"source_image_id\": \"e5c66161-957f-5401-8bbc-e63b1b4fb3bb\",\n  \"job_id\": \"791efefe-f949-4220-8344-95282a9d33c6\",\n  \"description\": \"Correct the architectural proportions for a 56-pixel-tall adult game character, keeping the current warm honey timber, cream plaster, petrol roof, crisp native 1-pixel clusters, horizontal south-facing front and upper-left light. Enlarge the FRONT WALL VERTICALLY, not the pixel size. Redraw with native pixels on the SAME192x192 canvas: building now fills almost the complete canvas height, top about y8 and stone threshold about y181. Keep full roof and chimney visible. The door must be a tall adult doorway with its opening at least60pixels HIGH and30pixels WIDE, approximately x80..112 and y116..178. Window sills around y151, their tops around y116; front wall extends from y99 to179. Reduce excess transparent top/bottom margin; roof remains wide, cosy and structurally plausible above a taller single ground-floor facade. Preserve refined raster materials and palette, asymmetry of greenery, camera tilt and horizontal eaves. Do not upscale or enlarge pixels, no new story, no characters, no text, no ground patch. All geometry remains centered, whole building completely inside transparent192x192canvas. This is to fix a tiny dollhouse door; prioritize human-scale entrance while retaining the original visual language.\",\n  \"seed\": 202610202,\n  \"image_size\": {\n    \"width\": 192,\n    \"height\": 192\n  },\n  \"output_count\": 1,\n  \"estimated_generations\": 6,\n  \"pricing_provisional\": true,\n  \"poll_tool\": \"get_image\",\n  \"download_path\": \"/mcp/images/791efefe-f949-4220-8344-95282a9d33c6/download\"\n}\nPoll get_image(job_id=\"791efefe-f949-4220-8344-95282a9d33c6\"). The source_image_id is usable after completion; it is an image ID, not a character/object ID. Actual usage is reported on completion. cancel_job(job_id=...) cancels unfinished work."
+      }
+    ],
+    "structuredContent": {
+      "background_job_id": "791efefe-f949-4220-8344-95282a9d33c6",
+      "image_id": "e5c66161-957f-5401-8bbc-e63b1b4fb3bb",
+      "status": "processing",
+      "source_image_id": "e5c66161-957f-5401-8bbc-e63b1b4fb3bb",
+      "job_id": "791efefe-f949-4220-8344-95282a9d33c6",
+      "description": "Correct the architectural proportions for a 56-pixel-tall adult game character, keeping the current warm honey timber, cream plaster, petrol roof, crisp native 1-pixel clusters, horizontal south-facing front and upper-left light. Enlarge the FRONT WALL VERTICALLY, not the pixel size. Redraw with native pixels on the SAME192x192 canvas: building now fills almost the complete canvas height, top about y8 and stone threshold about y181. Keep full roof and chimney visible. The door must be a tall adult doorway with its opening at least60pixels HIGH and30pixels WIDE, approximately x80..112 and y116..178. Window sills around y151, their tops around y116; front wall extends from y99 to179. Reduce excess transparent top/bottom margin; roof remains wide, cosy and structurally plausible above a taller single ground-floor facade. Preserve refined raster materials and palette, asymmetry of greenery, camera tilt and horizontal eaves. Do not upscale or enlarge pixels, no new story, no characters, no text, no ground patch. All geometry remains centered, whole building completely inside transparent192x192canvas. This is to fix a tiny dollhouse door; prioritize human-scale entrance while retaining the original visual language.",
+      "seed": 202610202,
+      "image_size": {
+        "width": 192,
+        "height": 192
+      },
+      "output_count": 1,
+      "estimated_generations": 6,
+      "pricing_provisional": true,
+      "poll_tool": "get_image",
+      "download_path": "/mcp/images/791efefe-f949-4220-8344-95282a9d33c6/download"
+    },
+    "isError": false
+  }
+}

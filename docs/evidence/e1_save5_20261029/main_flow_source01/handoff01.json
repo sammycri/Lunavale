@@ -1,0 +1,32 @@
+{
+  "schema": "lv_save5_main_flow_source_handoff01",
+  "status": "authored, no engine execution by this agent",
+  "script": "tests/test_dungeon_save5_main_flow.gd",
+  "script_sha256": "4196374a36c8a6952e1ce5da5432aa82ce5bfe6b2e920b26536c1f26cac0477d",
+  "scope_guards": [
+    "\\.resources\\.(?:clear|assign)\\(",
+    "\\.enemies\\.clear\\(",
+    "\\.hero\\s*=(?!=)",
+    "game\\.(?:hp|energy|equipment)\\s*=(?!=)",
+    "configure_mining_family_review\\(",
+    "func\\s+update_enemies\\("
+  ],
+  "static_guards_passed": true,
+  "engine_or_runtime_pass_claimed": false,
+  "API_required": [
+    "Game.select_dungeon_generation(2,capability_keys,requested_sizes,false) -> valid/reason_code, before first floor only",
+    "World.data remains canonical V2; World.configure/build_mine consumes Game.prepare_dungeon_floor -> data/view",
+    "Main.set_region consumes world.dungeon_view.enemies instead of e.cell for V2",
+    "Game save_game/load_game support Save5 + persisted version/spec/layout/deltas"
+  ],
+  "fixtures": [
+    "normal scenes/main.tscn with mineral_profile_fixture=true",
+    "ResourceGeometry.use_legacy_fixture; no copper2x2 PNG/visual approval",
+    "public set_region mine1 ZERO uses real generated spawn; not unlock/discovery test",
+    "exclusive fresh user save/preferences namespace; files retained for root audit"
+  ],
+  "no_enemy_override": true,
+  "no_roster_or_actor_or_hp_mutation": true,
+  "new_art_or_generation": false,
+  "personal_save_accessed": false
+}

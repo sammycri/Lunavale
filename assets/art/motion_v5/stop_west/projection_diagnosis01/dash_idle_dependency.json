@@ -1,0 +1,105 @@
+{
+  "alpha_equal": true,
+  "visible_RGBA_difference": 0,
+  "transparent_RGB_difference": 3198,
+  "PNG_bytes_equal": false,
+  "dash_source": {
+    "state": "dash",
+    "direction": "left",
+    "index": 5,
+    "owner": "assets/art/motion_v5/catalog.json",
+    "path": "assets/art/motion_v5/directions/west/source_frames/00.png",
+    "sha256": "a774772cee2cdf42e29cd53ac76b038fe3459f5974df3b2f2d523caece2ffe24",
+    "source_canvas": [
+      64,
+      84
+    ],
+    "rect": [
+      0,
+      10,
+      64,
+      64
+    ],
+    "registration": [
+      0.0,
+      0.0
+    ],
+    "pivot": [
+      32.0,
+      60.0
+    ],
+    "frame_literal": {
+      "path": "res://assets/art/motion_v5/directions/west/source_frames/00.png",
+      "rect": [
+        0,
+        10,
+        64,
+        64
+      ],
+      "pivot": [
+        32.0,
+        60.0
+      ],
+      "registration_offset": [
+        0.0,
+        0.0
+      ],
+      "hand": [
+        32,
+        42
+      ],
+      "hand_authored": false
+    }
+  },
+  "idle_source": {
+    "state": "idle",
+    "direction": "left",
+    "index": 0,
+    "owner": "assets/art/motion_v3/catalog.json",
+    "path": "assets/art/motion_v3/hero/idle/left/00.png",
+    "sha256": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e",
+    "source_canvas": [
+      64,
+      64
+    ],
+    "rect": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "registration": [
+      0,
+      0.0
+    ],
+    "pivot": [
+      32.0,
+      60.0
+    ],
+    "frame_literal": {
+      "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "pivot": [
+        32.0,
+        60.0
+      ],
+      "registration_offset": [
+        0,
+        0.0
+      ],
+      "hand": [
+        24.0,
+        42.0
+      ],
+      "hand_angle": 0,
+      "hand_authored": false,
+      "equipment_behind": false
+    }
+  },
+  "dependency": "Normal dash west terminal source00 literal crop reproduces the current idle visible pixels. Replacing base idle requires deliberate bookend/recovery review; not just catalog repointing."
+}

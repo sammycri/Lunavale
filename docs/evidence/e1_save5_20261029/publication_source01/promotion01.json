@@ -1,0 +1,414 @@
+{
+  "schema": "save5_exact_promotion01",
+  "date": "2026-10-29",
+  "candidate_gate_sha256": "249a258d76f02c54669c15f33b31b8417f59561ab6ccf51c38e9f5e56b95f8e2",
+  "source_root": "C:\\Users\\Sammy\\.codex\\worktrees\\e1-save5-consumers\\Lunavale Game",
+  "destination_root": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game",
+  "runtime_and_tests": [
+    {
+      "path": "scripts/game_state.gd",
+      "before_sha256": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+      "sha256": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014"
+    },
+    {
+      "path": "scripts/main.gd",
+      "before_sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+      "sha256": "c1bf94619336548fb499408567947717bb917d7e42f098c4b5a99d748ee8b8b8"
+    },
+    {
+      "path": "scripts/world.gd",
+      "before_sha256": "793ad905e52d87573b0b6d24a842630437729598fa236ef9ba17037f2275381d",
+      "sha256": "0afd5a481d0d4021fbdd786acb9180f187056af6e1e3c27d3560b823f4db7f27"
+    },
+    {
+      "path": "scripts/dungeon_persistence.gd",
+      "before_sha256": "d11b95cf5bec315d32efea964224d55bd2f9e1d34b7b4ae4755e4fc4e73d7633",
+      "sha256": "e7daea2fc70ad6411593e765a4e84b8490db4c22a8936cdda0db722b6fe41bc5"
+    },
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "before_sha256": "94a08104eb95a42d1ac212dff696742f56a3c1822a97f19f3fc0cfc91c73803c",
+      "sha256": "94a08104eb95a42d1ac212dff696742f56a3c1822a97f19f3fc0cfc91c73803c"
+    },
+    {
+      "path": "scripts/generation/dungeon_layout_codec.gd",
+      "before_sha256": "25aa93b1795fecf73fa4a5827f40383b68c811e33fb2a84d79b2f1088331ba0e",
+      "sha256": "5dde1a34214d327f2720a66546b9087dc3e1766c055662a2235431a47d0ea266"
+    },
+    {
+      "path": "scripts/generation/dungeon_proof_session.gd",
+      "before_sha256": "15cad29fbaa2c2b5b1fab1f5f8fc10ef3796a63fc9acd0e931fac819c7405bde",
+      "sha256": "88c953ea02d91a527bdf6d75b99903432b344928377f4530c9f0c43e42070544"
+    },
+    {
+      "path": "tests/capture_save_v4_compatibility.gd",
+      "before_sha256": "07644bf56fa5bbbf81b48d7e94ad1b8fa74fdb53bc99650e9c5e8f829837510d",
+      "sha256": "07644bf56fa5bbbf81b48d7e94ad1b8fa74fdb53bc99650e9c5e8f829837510d"
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "before_sha256": "ba69f0b6bbe2dc18a6c623abda989da971dc2fa677d889076a57c3ef79f4dde7",
+      "sha256": "ba69f0b6bbe2dc18a6c623abda989da971dc2fa677d889076a57c3ef79f4dde7"
+    },
+    {
+      "path": "tests/test_save_v5.gd",
+      "before_sha256": "5cfc03d67637868d4d86328692d4918e417a5a8f95e96846839d722efa6772bb",
+      "sha256": "5cfc03d67637868d4d86328692d4918e417a5a8f95e96846839d722efa6772bb"
+    },
+    {
+      "path": "tests/test_save_v5_compatibility.gd",
+      "before_sha256": "b63857864fd34e06c3db7a63d3e083114685fc922ad576e2f27a0fd29a859b14",
+      "sha256": "b63857864fd34e06c3db7a63d3e083114685fc922ad576e2f27a0fd29a859b14"
+    },
+    {
+      "path": "tests/test_dungeon_save5_main_flow.gd",
+      "before_sha256": "4196374a36c8a6952e1ce5da5432aa82ce5bfe6b2e920b26536c1f26cac0477d",
+      "sha256": "b9bba52a06b8ec985196c6262e5e31ac1992299117f45780d45bc3707e53bf2d"
+    },
+    {
+      "path": "tests/test_save5_cache_guards.gd",
+      "before_sha256": "66ade89b76c021d6a96e101dbe6a3d7d60e90cc16e9c2d6339c1eb1fbfc8aef6",
+      "sha256": "66ade89b76c021d6a96e101dbe6a3d7d60e90cc16e9c2d6339c1eb1fbfc8aef6"
+    },
+    {
+      "path": "tests/test_save5_unsupported_write_guards.gd",
+      "before_sha256": "a1a7419bea65bd9a915fee81fd5bb35ad7b22b9e0e77ed414dd3f273499dd86a",
+      "sha256": "a1a7419bea65bd9a915fee81fd5bb35ad7b22b9e0e77ed414dd3f273499dd86a"
+    },
+    {
+      "path": "tests/test_dungeon_codec_type_guards.gd",
+      "before_sha256": null,
+      "sha256": "2603b27038d2f98803099da5abdb3b51a59ae1c173ef45a6cbf1040079d60045"
+    },
+    {
+      "path": "tests/test_dungeon_proof_session.gd",
+      "before_sha256": "21f56b4c91f5c380dea499733091b0c484fca2da36784fad0bdf3af4ccaac7c5",
+      "sha256": "c93ea795328921cc6899750d78bcf3ffdb45bc08925d955b04ab51d1353ec933"
+    },
+    {
+      "path": "tests/test_social_state_v5.gd",
+      "before_sha256": null,
+      "sha256": "31d92084ddbc6038c44d7408b7356f3c729a2223487084f81740898c87106cac"
+    },
+    {
+      "path": "tests/test_social_flow_v5.gd",
+      "before_sha256": null,
+      "sha256": "7b8a1c1616ba008727ca01f8d75c7b276094f655b29d326c73a0de5bee51c758"
+    },
+    {
+      "path": "tests/benchmark_dungeon_save5_transactions.gd",
+      "before_sha256": null,
+      "sha256": "99aa9e2b676f316cc01b206a357da08b3097b5f007afe91cf68bbcef26a19657"
+    },
+    {
+      "path": "tools/run_save5_release_regressions.py",
+      "before_sha256": "8c0e5c9e41b79a6b000c46b514eb064fd532a32a72a1fa95b3af0ed9975ff2de",
+      "sha256": "8c0e5c9e41b79a6b000c46b514eb064fd532a32a72a1fa95b3af0ed9975ff2de"
+    },
+    {
+      "path": "tools/test-save5.ps1",
+      "before_sha256": "c8902daed4cca6c14f0a109e5564b15f88c805dbf34daaa5a903adc9ba991241",
+      "sha256": "c8902daed4cca6c14f0a109e5564b15f88c805dbf34daaa5a903adc9ba991241"
+    },
+    {
+      "path": "tools/run_save5_release_regressions_v6.py",
+      "before_sha256": "a627798f1d86f537005c31599cebc3c6c6ddac2dfc8f98fd65a26f6b04914b94",
+      "sha256": "a627798f1d86f537005c31599cebc3c6c6ddac2dfc8f98fd65a26f6b04914b94"
+    },
+    {
+      "path": "tools/test-save5-v6.ps1",
+      "before_sha256": "e4bd474ba87451aa2604d7d975c42cd4235e6893aa2d7aa20ded65e21ee47529",
+      "sha256": "e4bd474ba87451aa2604d7d975c42cd4235e6893aa2d7aa20ded65e21ee47529"
+    },
+    {
+      "path": "scripts/game_state.gd.uid",
+      "before_sha256": "af620be77f6c9d90791bedb8446e92b1b57498ba3294d4d57b0fe2441a8a5036",
+      "sha256": "af620be77f6c9d90791bedb8446e92b1b57498ba3294d4d57b0fe2441a8a5036"
+    },
+    {
+      "path": "scripts/main.gd.uid",
+      "before_sha256": "3218d97a2a14753a0cab2e3cf4458b8396a77c9a11f4eb60cd521e4eaa59acf7",
+      "sha256": "3218d97a2a14753a0cab2e3cf4458b8396a77c9a11f4eb60cd521e4eaa59acf7"
+    },
+    {
+      "path": "scripts/world.gd.uid",
+      "before_sha256": "4674b9e7836a189cb5584795bbfd6e52f30e7afdc7fe5a1b0ad6f6a91bf30548",
+      "sha256": "4674b9e7836a189cb5584795bbfd6e52f30e7afdc7fe5a1b0ad6f6a91bf30548"
+    },
+    {
+      "path": "scripts/dungeon_persistence.gd.uid",
+      "before_sha256": "730a731f005cddab32fac75fa7d75fed5fa038fce25daf76b5aac6047e8c17ce",
+      "sha256": "730a731f005cddab32fac75fa7d75fed5fa038fce25daf76b5aac6047e8c17ce"
+    },
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd.uid",
+      "before_sha256": null,
+      "sha256": "4518af81c32f7ad12ae8cca0302760879d8d4342f072d6f129d4d26fad35866f"
+    },
+    {
+      "path": "scripts/generation/dungeon_layout_codec.gd.uid",
+      "before_sha256": "e1a4d01bf3acccbb2290a2d0970b2fb07b5ba7f2862f92819077db98b7656e8c",
+      "sha256": "e1a4d01bf3acccbb2290a2d0970b2fb07b5ba7f2862f92819077db98b7656e8c"
+    },
+    {
+      "path": "scripts/generation/dungeon_proof_session.gd.uid",
+      "before_sha256": "70e30fc91030d20200d2349e721e58627cb1fbc47dba7a65b76b24c302cdfff9",
+      "sha256": "70e30fc91030d20200d2349e721e58627cb1fbc47dba7a65b76b24c302cdfff9"
+    },
+    {
+      "path": "tests/capture_save_v4_compatibility.gd.uid",
+      "before_sha256": null,
+      "sha256": "43d142d3f7727d5ace6f6f3f6ba53b7f0d5543f2444dbb63a4c1c13f3ff01071"
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd.uid",
+      "before_sha256": null,
+      "sha256": "64ec9ebb4e96183b4c9e96f9b38db5c0428692d5c38d6586f232de65257b4e72"
+    },
+    {
+      "path": "tests/test_save_v5.gd.uid",
+      "before_sha256": null,
+      "sha256": "e556e16d9cc0bc0c710cc869fe12400250959b6812760c87c55cb0dd3af9d967"
+    },
+    {
+      "path": "tests/test_save_v5_compatibility.gd.uid",
+      "before_sha256": null,
+      "sha256": "be62b2c4afa184ca696f1e1d6c1d3043b33abc5f4d80424ca88e5fd3e205967e"
+    },
+    {
+      "path": "tests/test_dungeon_save5_main_flow.gd.uid",
+      "before_sha256": null,
+      "sha256": "ac4f74c83000afd86480c1664ad3754f4b7125a0fe3ca1650c377a5a601623f9"
+    },
+    {
+      "path": "tests/test_save5_cache_guards.gd.uid",
+      "before_sha256": null,
+      "sha256": "f46dac69b5b84e436f0fd5effd52be5a80b9d749302534d22d073418a8ac85d7"
+    },
+    {
+      "path": "tests/test_save5_unsupported_write_guards.gd.uid",
+      "before_sha256": null,
+      "sha256": "b1770c9e18af4034deae96efaba4502c930fad648fb34febacbd9accd2879867"
+    },
+    {
+      "path": "tests/test_dungeon_codec_type_guards.gd.uid",
+      "before_sha256": null,
+      "sha256": "c8c2e30342b61b24d430bf55d71a667a60bdc51ed2a45d2dccc857f27f3242a2"
+    },
+    {
+      "path": "tests/test_dungeon_proof_session.gd.uid",
+      "before_sha256": "278806b1edfc9524672f5dac776d10b73ec981af42719f0d955d2f456339b2c3",
+      "sha256": "278806b1edfc9524672f5dac776d10b73ec981af42719f0d955d2f456339b2c3"
+    },
+    {
+      "path": "tests/test_social_state_v5.gd.uid",
+      "before_sha256": null,
+      "sha256": "b0d63d07b833118a6bd7212cba51159ddb12a292a6984ac7a671ec7e1954a8fd"
+    },
+    {
+      "path": "tests/test_social_flow_v5.gd.uid",
+      "before_sha256": null,
+      "sha256": "f6ef6f7f1aa53ddd0649bf3a6fc2bcb11971b2d3bc24e524ca5dfe3150c031fa"
+    },
+    {
+      "path": "tests/benchmark_dungeon_save5_transactions.gd.uid",
+      "before_sha256": null,
+      "sha256": "e5ac8216873fa494200e0f564ac3ba16e0df07a3009c051f3fe852dd9dc88b91"
+    }
+  ],
+  "new_evidence": [
+    {
+      "path": "docs/evidence/e1_save5_20261029/codec_type_guard01/codec_before25aa.gd.txt",
+      "sha256": "25aa93b1795fecf73fa4a5827f40383b68c811e33fb2a84d79b2f1088331ba0e"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/codec_type_guard01/proof_session_before15cad.gd.txt",
+      "sha256": "15cad29fbaa2c2b5b1fab1f5f8fc10ef3796a63fc9acd0e931fac819c7405bde"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/codec_type_guard01/proof_test_before21f.gd.txt",
+      "sha256": "21f56b4c91f5c380dea499733091b0c484fca2da36784fad0bdf3af4ccaac7c5"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/main_flow_repair02/test_before_numeric_comparison02.gd.txt",
+      "sha256": "4196374a36c8a6952e1ce5da5432aa82ce5bfe6b2e920b26536c1f26cac0477d"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/performance01/benchmark01.json",
+      "sha256": "13c2991c63041988ca63138825ac65f98b572a92a267fe87495ad609202cc897"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/performance01/scripts__game_state.gd.txt",
+      "sha256": "4a6524cb958cc0cdcb770bcb9eeb0c0eedcec6441de105e24eccc0c874fe2375"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/performance01/scripts__generation__dungeon_exploration_state.gd.txt",
+      "sha256": "a5287051bd7f94b31ecb1e6f355a054db66498d37e653e834e700a45a7188b41"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/performance01/tests__benchmark_dungeon_save5_transactions.gd.txt",
+      "sha256": "99aa9e2b676f316cc01b206a357da08b3097b5f007afe91cf68bbcef26a19657"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/release_failures01/game_before_locked_interior01.gd.txt",
+      "sha256": "9d7b271978c34ad525511c98030bc8d25c6384af32955105e9a376066f833509"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/release_failures01/game_before_unknown_write_guard02.gd.txt",
+      "sha256": "47f3d1178e1cb43596b3fec89e1261ab7dccae6dede7aeddf56c5d83881194b6"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/agriculture02.txt",
+      "sha256": "b24e5faa546ae70de889d17c9eb6aa9a9d8baa06491a1a65590d688331ffcbc6"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/benchmark01.txt",
+      "sha256": "e52e095ee39fa425222d8e9c4a5c7797fbc8bf3e569943caeedc66e9c51a8f82"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/benchmark02.txt",
+      "sha256": "da25150042a66416ed7e5e35a6d59bd3cd658f0a10cd6f6b6976899347974de3"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/cache_guards01.txt",
+      "sha256": "5e529b9db9edf3e2871408eeff61f5d4576b30ab9bf09426360f7d47248fe54c"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/codec_regression01.txt",
+      "sha256": "19f2284ff417fdb4e5ad7b3a950b6e6877ee53057d23bb5464bf7bf3c2362831"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/codec_type_probe01.txt",
+      "sha256": "095267ba79c42a82e8357da90383747375ea6275a16b641e6f9c3bae4f7bd2a8"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/codec_types01.txt",
+      "sha256": "686f5ac81e0b109c8d718c230e4de123a0b5d191ace3e4455bff9f31d838ca68"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/compat01.txt",
+      "sha256": "f32eec4a204d4e254639ff6fd2246e09d7c5e7bcb50b0c9ada49620681a000dc"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/compat02.txt",
+      "sha256": "e51a3df5c5731a7d51051a96864624c1f6d5b49916feaab35a74f638100895c5"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/compat03.txt",
+      "sha256": "e51a3df5c5731a7d51051a96864624c1f6d5b49916feaab35a74f638100895c5"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/facade01.txt",
+      "sha256": "0145276a65f9bed5e9cea53bfcbc62ba3aceb8d9afa286a7506f9546a1ce7fc5"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/facade02.txt",
+      "sha256": "2ca749e362e66fe3bddff2ba617826a017a0b4849e422742247540b0099988c8"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/facade03.txt",
+      "sha256": "2587ce45189183c56cf725f8ac037fbffd5fec991e31509ffc250a9a9693f0f1"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/facade04.txt",
+      "sha256": "0684fa7eb198ba04428a604d01c9a2c673c74cdcf6a4e2e553321e4e50ab6229"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/import01.txt",
+      "sha256": "f76a26310ca5b2b2dc30a74ff68f22680200e48c9fdc027d478d2c8fdf5a6a90"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/import02.txt",
+      "sha256": "a5e65767b239c3a8557d8cfc55b0be676fd330efe879e0e7f0d93e9d27402f73"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/load_probe01.txt",
+      "sha256": "ede02b9d5359aa1226b181f3414b3094f110be42448bb8e63f225d8f7735015b"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/main01.txt",
+      "sha256": "fb17c73ea78bf12ae0bdef37ad8f2e15d5a7832cd36dc264b2c06b7d1e1dba08"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/main02.txt",
+      "sha256": "2eb6f10edb8917a64e2fd30904e8a0f98a47665859e7bfe9057d3237829c7953"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/main03.txt",
+      "sha256": "20d4ae9e50c31b9ac4a03c2c81242deaa7665dcee6c11da25b26503477173f67"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/main04.txt",
+      "sha256": "20d4ae9e50c31b9ac4a03c2c81242deaa7665dcee6c11da25b26503477173f67"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/proof_type_guard01.txt",
+      "sha256": "ba58956c7298858925ab1419d5234e2496b4da344ff71d5c0d9594eceae7ad0f"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/save5_01.txt",
+      "sha256": "c442af3542de3ab8feab7d0be2e9a69c403dd2e82f76ceff95f4ff3f5d22053b"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/save5_02.txt",
+      "sha256": "29bf0b254e8188be5e7e46859576d06d8d93ee520672b16b5c6d59b9e6077d55"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/save5_03.txt",
+      "sha256": "29bf0b254e8188be5e7e46859576d06d8d93ee520672b16b5c6d59b9e6077d55"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/social5_01.txt",
+      "sha256": "9a4243d34b6ad02c85db719ca9b5f6cadbbca093b3a66f1eb433663e4fbf5c0f"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/socialflow5_01.txt",
+      "sha256": "1bb3ea41c81ec68bf937f52ddc09027eeb76356244dfda7da6417312a282ec98"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/state_parse01.txt",
+      "sha256": "f36ab77fa62af431e2cf952560be85cd003214bae05886c0f2f870370a8296fe"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/state_parse02.txt",
+      "sha256": "01a0eff18ba25ccb101fe4044bd273d807faf9717fb97ae89cbc39c2c1c840ce"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/state_parse03.txt",
+      "sha256": "de30eb2c607b4a1fa708b979b93345eee32285d568e8b62d6a6f6ec5acc168e9"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/state_parse04.txt",
+      "sha256": "83cf0b082206af2aa236c83064fbcfa76be1e00a4aa3558574b2f65965d9481c"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/unknown_writes01.txt",
+      "sha256": "bfbcaf6ba45592d56aa2c95aff1a33f649f790cc55f52589bf2f8eb398feba25"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/run_logs/unknown_writes02.txt",
+      "sha256": "42f4ff266629c5127fad7b83896befa772f9ca38c383dcc170f20a2302c88db2"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/runner_source01/output_inventory05_final01.json",
+      "sha256": "58232f69a80b728563441b2d0f77da3af67585477fe0dc4dfdf65e980b24fed4"
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/runner_source02/output_inventory06_final01.json",
+      "sha256": "4fe18f5c63b9e338e890fb5aa3fc982c85180612241392c45d04b75421a2b1c3"
+    }
+  ],
+  "existing_document_versions_retained": [],
+  "normal_runner_sha256": "798a23090662ab8fad790240fe72073af81a302b703f18de89e68f6fb35f62fe",
+  "historical_runner_sha256": "77e76cb22d28db3a6404bef4b70aebd353844edb30238ae678507e478ac9a141",
+  "protected_unchanged": {
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "assets/art/action_v6/mining_publication.json": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b"
+  },
+  "exact_candidate_files_copied": true,
+  "normal_checkout_regression_pending": true,
+  "normal_save_version": 5,
+  "normal_generator_version": 1,
+  "mineral_art_published": false,
+  "exported": false
+}

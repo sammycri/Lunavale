@@ -1,0 +1,50 @@
+const DEEP_PATH := "@PATH@"
+const DEEP_BYTE_SHA := "@BYTE@"
+const DEEP_PIXEL_SHA := "@PIXEL@"
+const DEEP_REACHES := [Vector2(7,7),Vector2(7,9),Vector2(7,10),Vector2(7,12)]
+const SOUTH_BASE := preload("res://scripts/review/mining_family.gd")
+
+static func load_deep_atlas() -> Texture2D:
+	if FileAccess.get_sha256(DEEP_PATH) != DEEP_BYTE_SHA:
+		return null
+	var image := Image.load_from_file(ProjectSettings.globalize_path(DEEP_PATH))
+	if image == null or image.is_empty() or image.get_size() != Vector2i(768,96):
+		return null
+	var texture := ImageTexture.create_from_image(image)
+	var signed := SOUTH_BASE.canonical_texture_hash(texture)
+	return texture if signed.get("sha256","") == DEEP_PIXEL_SHA else null
+
+static func choose_deep_large(pose: Dictionary, head: Dictionary, geometry: Dictionary, cell: Vector2i,
+		observer: RefCounted, resolver: Callable) -> int:
+	if not geometry.get("valid",false) or geometry.get("tile_size") != Vector2i(2,2) 		or geometry.get("kind") != "copper" or geometry.get("variant_id") != South.VARIANT 		or geometry.get("source") != South.SURFACE or geometry.get("source_sha256") != COPPER_2X2_SHA 		or geometry.get("source_pixel_sha256") != South.SURFACE_PIXELS:
+		return -1
+	var area: Rect2i = geometry.footprint
+	if area.position != cell or pose.get("start_ms") != 190 or not pose.commands.any(South.body_matches):
+		return -1
+	var bounds := Grid.rect(cell)
+	var before: Dictionary = observer.evaluate(pose,head,geometry,Vector2(pose.feet).y,resolver)
+	if before.get("reason_code") != "PresentationRefused:no_closed_pixel_contact":
+		return -1
+	for index: int in DEEP_REACHES.size():
+		var trial := pose.duplicate(true)
+		apply_deep_large(trial,.190,bounds,index)
+		var witness: Dictionary = observer.evaluate(trial,head,geometry,Vector2(pose.feet).y,resolver)
+		if witness.get("kind") in ["edge","overlap"] and Grid.cell_at(witness.point)==cell:
+			return index
+	return -1
+
+static func apply_deep_large(pose: Dictionary, age: float, bounds: Rect2, index: int) -> void:
+	var reach: Vector2 = DEEP_REACHES[index]
+	var stage := 0
+	if pose.start_ms == 190:
+		pose["contact_bounds"] = bounds
+	elif pose.start_ms == 230 and age < .285:
+		stage = 1 if age < .250 else 2
+		reach = (reach * (.5 if stage == 1 else .25)).round()
+	else:
+		return
+	South.apply_small(pose,reach)
+	for command: Dictionary in pose.commands:
+		if command.kind == "body" and command.depth == 0:
+			command.path = DEEP_PATH
+			command.source = Rect2(float(index*3+stage)*64.0,0.0,64.0,96.0)

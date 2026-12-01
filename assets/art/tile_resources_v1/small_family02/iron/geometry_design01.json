@@ -1,0 +1,233 @@
+{
+  "schema": "design_preflight_vector_only_v1",
+  "kind": "iron",
+  "native_canvas": [
+    40,
+    40
+  ],
+  "planned_draw_size": [
+    34,
+    34
+  ],
+  "nominal_scale": 0.8392857142857143,
+  "raster_scale": [
+    0.85,
+    0.85
+  ],
+  "world_reservation": [
+    -16,
+    -16,
+    16,
+    16
+  ],
+  "ground_anchor_native": [
+    20,
+    26
+  ],
+  "support_polygon_native": [
+    [
+      12,
+      19
+    ],
+    [
+      27,
+      20
+    ],
+    [
+      33,
+      24
+    ],
+    [
+      31,
+      30
+    ],
+    [
+      28,
+      33
+    ],
+    [
+      13,
+      32
+    ],
+    [
+      7,
+      28
+    ],
+    [
+      9,
+      22
+    ]
+  ],
+  "support_centroid_native": [
+    20,
+    26
+  ],
+  "face_polygon_native": [
+    [
+      14,
+      10
+    ],
+    [
+      21,
+      9
+    ],
+    [
+      27,
+      12
+    ],
+    [
+      28,
+      15
+    ],
+    [
+      22,
+      17
+    ],
+    [
+      14,
+      16
+    ],
+    [
+      11,
+      13
+    ]
+  ],
+  "face_height_world": 13,
+  "projected_face_native": [
+    [
+      14,
+      25.294117647058826
+    ],
+    [
+      21,
+      24.294117647058826
+    ],
+    [
+      27,
+      27.294117647058826
+    ],
+    [
+      28,
+      30.294117647058826
+    ],
+    [
+      22,
+      32.294117647058826
+    ],
+    [
+      14,
+      31.294117647058826
+    ],
+    [
+      11,
+      28.294117647058826
+    ]
+  ],
+  "face_projection_inside_support": true,
+  "minimum_projected_face_to_support_edge_native": 0.3052048718149603,
+  "sort_anchor_native": [
+    20,
+    31
+  ],
+  "sort_inside_support": true,
+  "impact_anchor_native": [
+    20,
+    13
+  ],
+  "impact_inside_face": true,
+  "conservative_recipe_pixel_edge_bounds_native": [
+    6,
+    8,
+    35,
+    37
+  ],
+  "conservative_quantization_edges": [
+    {
+      "rounding_offset_world": [
+        -0.5,
+        -0.5
+      ],
+      "conservative_world_rect": [
+        -12.4,
+        -15.799999999999999,
+        12.25,
+        8.85
+      ],
+      "inside_reservation": true
+    },
+    {
+      "rounding_offset_world": [
+        -0.5,
+        0.5
+      ],
+      "conservative_world_rect": [
+        -12.4,
+        -14.799999999999999,
+        12.25,
+        9.85
+      ],
+      "inside_reservation": true
+    },
+    {
+      "rounding_offset_world": [
+        0.5,
+        -0.5
+      ],
+      "conservative_world_rect": [
+        -11.4,
+        -15.799999999999999,
+        13.25,
+        8.85
+      ],
+      "inside_reservation": true
+    },
+    {
+      "rounding_offset_world": [
+        0.5,
+        0.5
+      ],
+      "conservative_world_rect": [
+        -11.4,
+        -14.799999999999999,
+        13.25,
+        9.85
+      ],
+      "inside_reservation": true
+    }
+  ],
+  "actual_anchor_rounding_offset_for_integral_grid_centers": [
+    0,
+    0.09999999999999787
+  ],
+  "pixel_alpha_measured": false,
+  "source_png_exists": false,
+  "source_sha256": null,
+  "rgba_hash": null,
+  "geometry_status": "Planned absolute-native geometry, calculated from intended planes; must be measured against the actual returned PNG before becoming a compileable variant.",
+  "face_scope": "Useful authored closed top/front plane; own height chosen from its planned projection to ground support.",
+  "artistic_intent": "Massa densa inclinada, topo fechado de planos quebrados e duas placas met\u00e1licas opacas embutidas. Frente pesada assim\u00e9trica; sem aro, U, bacia ou cavidade.",
+  "known_visual_risk": "Metal frio n\u00e3o deve virar cromo/brilho pontilhado nem fechar uma borda circular como bacia.",
+  "review_status": "awaiting root explicit visual-gate release; no drawing submitted",
+  "fixture": false,
+  "budget": {
+    "included_AI_generations_limit": 0,
+    "included_AI_generations_spent": 0,
+    "usd_spent": 0,
+    "paid_fallback": false
+  },
+  "post_render_guards": [
+    "Measure actual PNG alpha bounds and canonicalRGBA; source hash must replace null before variant compilation.",
+    "Check face/support/impact/sort against real opaque surface; vector success is not art acceptance.",
+    "Re-run common rounded raster containment including both rounding edges and positive/negative placements.",
+    "Native1x and8x, and entire4material comparison with literal preserved stone, before large variants/publication.",
+    "In real Main, actual metal must meet prism/rock at contact and the spark must remain on that same visible surface. Existing accepted body/tool geometry stays frozen; polygon closure alone is insufficient."
+  ],
+  "variant_id": "iron_1x1_small02_take01",
+  "tile_size": [
+    1,
+    1
+  ],
+  "profile_id": "lv47-pixel-camera1",
+  "planned_source_path": "res://assets/art/tile_resources_v1/small_family02/iron/take01/source.png",
+  "compileable_variant": false
+}

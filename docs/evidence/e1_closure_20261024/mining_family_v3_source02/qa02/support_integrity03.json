@@ -1,0 +1,80 @@
+{
+  "scope": "Source-only successor/type fix and future full32 board/flow review; no engine, GUI or service",
+  "delta03_sha256": "fa1adf036108939f1101d204b51f2d9e52cb94ffbac5196f70d94563cb0a7a3f",
+  "test03_sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2",
+  "type_only_exact": true,
+  "pins": [
+    {
+      "path": "res://tests/playtest_mining_family_v3_board.gd",
+      "sha256": "6e3e5fa3bc858ac48c095118640aba20c343fa4e50c1f21a543c5a7c7c744236"
+    },
+    {
+      "path": "res://tests/playtest_starter_mining_family.gd",
+      "sha256": "21c50040a4c57b6c765283a6bca356bd7f780b2a52572077ddf5c2d147ff0f4f"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3_flow.gd",
+      "sha256": "168e8f2b2e9578ce806c4cee1df11279636616556d12878e7748fa9918a4a449"
+    },
+    {
+      "path": "res://tests/test_mining_family_flow.gd",
+      "sha256": "14c915328f7ac60f0c83fcd4d32c0f5a6d4849d918adaff013166c1ef0004724"
+    },
+    {
+      "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+      "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+    },
+    {
+      "path": "res://tests/fixtures/north_human_playtest_main.gd",
+      "sha256": "4e75dfa281920fb4ad60e9e7a67b1c28b63f87c6b1daa2c6d86e9b63a8ea8bdb"
+    },
+    {
+      "path": "res://tests/mining_direction_review_source.gd",
+      "sha256": "bc4feba8aeb2c29ea0d641c2e83423ce5c1478b61940f05d4bf5f5279985d8db"
+    },
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+    },
+    {
+      "path": "res://scripts/review/mining_family.gd",
+      "sha256": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a"
+    },
+    {
+      "path": "res://scripts/review/mining_family_v2.gd",
+      "sha256": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88"
+    },
+    {
+      "path": "res://scripts/semantic_renderer.gd",
+      "sha256": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687"
+    },
+    {
+      "path": "res://scripts/semantic_motion.gd",
+      "sha256": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4"
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+    },
+    {
+      "path": "res://scripts/mining_family_catalog.gd",
+      "sha256": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033"
+    },
+    {
+      "path": "res://project.godot",
+      "sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06"
+    }
+  ],
+  "failures": [],
+  "gate": {
+    "allow_ROOT_parse_CPU17": true,
+    "future_board_flow_source_no_observed_blocker": true,
+    "allow_execution_of_full32_board_flow_without_real32_data_and_CPU": false,
+    "GPU_or_Main_or_platform_or_visual_approval": false,
+    "publication": false
+  }
+}

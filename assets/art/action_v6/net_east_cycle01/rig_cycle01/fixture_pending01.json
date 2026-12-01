@@ -1,0 +1,1371 @@
+{
+  "schema": "lv_net_E_starter_cycle01",
+  "status": "pending_native_and_independent_review",
+  "scope": "Own E starter nine-key SOURCE cycle only. No Main/capture mechanics/tiers/normal publication.",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "family": "net",
+  "direction": "right",
+  "tier": 0,
+  "duration_ms": 320,
+  "contact_ms": 160,
+  "input_recovery_ms": 360,
+  "idle_reference": "res://assets/art/motion_v3/hero/idle/right/00.png",
+  "accepted_anchors": {
+    "fixture": "res://assets/art/action_v6/net_east_stills01/rig_stills01/fixture_pending01.json",
+    "sha256": "a053a7ac471c3a691838b4fa3d5eaba6b21e177b29a74e190c59feaffc7ce55f",
+    "source_gate": "res://docs/evidence/e1_net_e_stills_20261030/root_native_source_review01/review01.json",
+    "sha256_gate": "35e4487f3f4b31ab3d978e8e403b065e2b953734ac065ac565dbd9bde3fdb0d7"
+  },
+  "rows": [
+    {
+      "visual_index": 0,
+      "key": "idle",
+      "start_ms": 0,
+      "end_ms": 16,
+      "pose": {
+        "anchor_id": "net-e-idle",
+        "native_ms_metadata_only": 0,
+        "body_phase_metadata_only": 0.0,
+        "hand": [
+          35,
+          43
+        ],
+        "counterbalance_hand": [
+          26,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          35,
+          43
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-load01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          52,
+          16
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 95,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "canonical_idle",
+            "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "tool_visible": false
+      }
+    },
+    {
+      "visual_index": 1,
+      "key": "ready16",
+      "start_ms": 16,
+      "end_ms": 40,
+      "pose": {
+        "anchor_id": "ready16",
+        "native_ms_metadata_only": 16,
+        "body_phase_metadata_only": 0.05,
+        "hand": [
+          36,
+          40
+        ],
+        "counterbalance_hand": [
+          26,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          36,
+          40
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-load01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          52,
+          16
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 95,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 2,
+      "key": "load40",
+      "start_ms": 40,
+      "end_ms": 80,
+      "pose": {
+        "anchor_id": "net-e-load40",
+        "native_ms_metadata_only": 40,
+        "body_phase_metadata_only": 0.125,
+        "hand": [
+          39,
+          36
+        ],
+        "counterbalance_hand": [
+          26,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          39,
+          36
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-load01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          52,
+          16
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 95,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/torso.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      },
+      "anchor_row_literal": {
+        "anchor_id": "net-e-load40",
+        "native_ms_metadata_only": 40,
+        "body_phase_metadata_only": 0.125,
+        "hand": [
+          39,
+          36
+        ],
+        "counterbalance_hand": [
+          26,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          39,
+          36
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-load01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          52,
+          16
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 95,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/torso.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_arm.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_hand.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 3,
+      "key": "extend80",
+      "start_ms": 80,
+      "end_ms": 160,
+      "pose": {
+        "anchor_id": "extend80",
+        "native_ms_metadata_only": 80,
+        "body_phase_metadata_only": 0.25,
+        "hand": [
+          43,
+          32
+        ],
+        "counterbalance_hand": [
+          24,
+          43
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          43,
+          32
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-load01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          52,
+          16
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 95,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 4,
+      "key": "sweep160",
+      "start_ms": 160,
+      "end_ms": 200,
+      "pose": {
+        "anchor_id": "net-e-sweep160",
+        "native_ms_metadata_only": 160,
+        "body_phase_metadata_only": 0.5,
+        "hand": [
+          45,
+          37
+        ],
+        "counterbalance_hand": [
+          22,
+          43
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          45,
+          37
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-sweep01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-sweep01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          20
+        ],
+        "opening_centre": [
+          65,
+          27
+        ],
+        "opening_centre_alpha": 0,
+        "opening_clear_pixels_in_11x11": 94,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/torso.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      },
+      "anchor_row_literal": {
+        "anchor_id": "net-e-sweep160",
+        "native_ms_metadata_only": 160,
+        "body_phase_metadata_only": 0.5,
+        "hand": [
+          45,
+          37
+        ],
+        "counterbalance_hand": [
+          22,
+          43
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          45,
+          37
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-sweep01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-sweep01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          20
+        ],
+        "opening_centre": [
+          65,
+          27
+        ],
+        "opening_centre_alpha": 0,
+        "opening_clear_pixels_in_11x11": 94,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/torso.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_arm.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_hand.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 5,
+      "key": "follow200",
+      "start_ms": 200,
+      "end_ms": 240,
+      "pose": {
+        "anchor_id": "follow200",
+        "native_ms_metadata_only": 200,
+        "body_phase_metadata_only": 0.625,
+        "hand": [
+          46,
+          41
+        ],
+        "counterbalance_hand": [
+          22,
+          45
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          46,
+          41
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-sweep01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-sweep01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          20
+        ],
+        "opening_centre": [
+          65,
+          27
+        ],
+        "opening_centre_alpha": 0,
+        "opening_clear_pixels_in_11x11": 94,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_arm.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_hand.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              128,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 6,
+      "key": "recoil240",
+      "start_ms": 240,
+      "end_ms": 280,
+      "pose": {
+        "anchor_id": "recoil240",
+        "native_ms_metadata_only": 240,
+        "body_phase_metadata_only": 0.75,
+        "hand": [
+          39,
+          43
+        ],
+        "counterbalance_hand": [
+          24,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          39,
+          43
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-return01",
+        "gear_path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/net-e-return01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          43,
+          20
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 91,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_arm.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_hand.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 7,
+      "key": "settle280",
+      "start_ms": 280,
+      "end_ms": 310,
+      "pose": {
+        "anchor_id": "settle280",
+        "native_ms_metadata_only": 280,
+        "body_phase_metadata_only": 0.875,
+        "hand": [
+          35,
+          43
+        ],
+        "counterbalance_hand": [
+          26,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          35,
+          43
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-edge01",
+        "gear_path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/net-e-edge01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          21,
+          27
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 53,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "far_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_arm.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": -5
+          },
+          {
+            "id": "body_base",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/body_base.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "id": "torso",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/torso.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 1
+          },
+          {
+            "id": "far_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_hand.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 3
+          },
+          {
+            "id": "primary_arm",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_arm.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 5
+          },
+          {
+            "id": "primary_hand",
+            "path": "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_hand.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ]
+      }
+    },
+    {
+      "visual_index": 8,
+      "key": "idle",
+      "start_ms": 310,
+      "end_ms": 320,
+      "pose": {
+        "anchor_id": "net-e-idle",
+        "native_ms_metadata_only": 310,
+        "body_phase_metadata_only": 0.96875,
+        "hand": [
+          35,
+          43
+        ],
+        "counterbalance_hand": [
+          26,
+          44
+        ],
+        "secondary_active": false,
+        "tool_origin": [
+          35,
+          43
+        ],
+        "tool_rotation": 0.0,
+        "gear_view": "net-e-load01",
+        "gear_path": "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png",
+        "gear_canvas": [
+          80,
+          48
+        ],
+        "gear_grip": [
+          8,
+          32
+        ],
+        "opening_centre": [
+          52,
+          16
+        ],
+        "opening_centre_alpha": 255,
+        "opening_clear_pixels_in_11x11": 95,
+        "working_edge_marker_policy": "Fixed opening centre, may be transparent; presentation only, not capture eligibility",
+        "tool_segments": [
+          {
+            "rect": [
+              0,
+              0,
+              80,
+              48
+            ],
+            "depth": 10
+          }
+        ],
+        "body_layers": [
+          {
+            "id": "canonical_idle",
+            "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "tool_visible": false
+      }
+    }
+  ],
+  "source_authority": {
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-load01.png": {
+      "sha256": "f36034c8248a3229a4a42915c65a75817ee1b706d5b6f27c27d65e71c1fb0a60",
+      "size": [
+        80,
+        48
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_arm.png": {
+      "sha256": "d4fe351dd0d0015688704657a525cbd2df31402c315071a5345ed41967a14f9a",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/body_base.png": {
+      "sha256": "abbce7d0ccf80012e149d18d6ed9ad7b1498cf4d601edd313b35ef5c0d592111",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/torso.png": {
+      "sha256": "4342d95d643553f0a3ff45d1176866fe1756bcb7be86a805d7eaaa4d04dce4be",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/far_hand.png": {
+      "sha256": "398d279f7c92aef1ea34b0b8cb7c94ff8c3c732b425430ff24d6ab9d5e9f640d",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_arm.png": {
+      "sha256": "b5b22135f8f73a7c36bdc1c28a402426c8dde1947083cb859b285da93ed513f7",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/primary_hand.png": {
+      "sha256": "64180291ffb2d9d943eab2d764be70e04a827dc185ed90c33de64e633ba81768",
+      "size": [
+        128,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_stills01/rig_stills01/net-e-sweep01.png": {
+      "sha256": "6a040eb60af3de631caaefc1e548df60739e2675af48382a3bfa38366bc4bd90",
+      "size": [
+        80,
+        48
+      ]
+    },
+    "res://assets/art/motion_v3/hero/idle/right/00.png": {
+      "sha256": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+      "size": [
+        64,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/body_base.png": {
+      "sha256": "55979b291fcd81ce0198fa6ab3b66759994e35f4ac9d7857d047c770d6a930e3",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_arm.png": {
+      "sha256": "e9068cba937292a34e5b6060c0a6400087626c175849bbf4cbd34d30e338346d",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/far_hand.png": {
+      "sha256": "b64b0d6b51c5bd8e4c270dfe19c9872946f8600dbbdb1dbc5dadaa7296994f0b",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/net-e-edge01.png": {
+      "sha256": "05654167184712954746e3d41ed688f931c72cdaefbc9674bb46be5633d517c2",
+      "size": [
+        80,
+        48
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/net-e-return01.png": {
+      "sha256": "b608aee948442eb5473a7979e8dd6b03663bee08bebbb1bb56c1912b0031fb47",
+      "size": [
+        80,
+        48
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_arm.png": {
+      "sha256": "8a93c2f6cb0b0e05a8818929defa5a4834314d291a84fbeafed1e8af6e204d07",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/primary_hand.png": {
+      "sha256": "d8d243779e120606ba4021cfedac843df114dffef74c949307b4bc0bb18683fe",
+      "size": [
+        320,
+        64
+      ]
+    },
+    "res://assets/art/action_v6/net_east_cycle01/rig_cycle01/torso.png": {
+      "sha256": "5dc2082d4e41ba7659b834b59b952f9b1c8d3fbd61c33c6b22ba66a653054b4e",
+      "size": [
+        320,
+        64
+      ]
+    }
+  },
+  "workbench": {
+    "body01": "78e806a3-7caf-4028-af6f-e07354c7a446",
+    "tool02": "26e16a64-7997-46e7-bed4-4c32ce5dfe6d",
+    "paid_jobs": 0
+  },
+  "native_preview_timing": "Workbench5newframes500ms is source-only; controller START_MS totals320ms. No rescaled or retimed source claim."
+}

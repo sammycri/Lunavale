@@ -1,0 +1,15 @@
+# Adapter v2 parcial — QA independente do CPU02 real
+
+23/10/2026. **Aceito o contrato runtime isolado dos oito starters no teste CPU02.** Não é aceite Main/GPU, texturas importadas, PCK, plataformas, novos tiers ou família8×4. Nenhum motor ou desktop foi executado por esta QA.
+
+Conferi o recibo real da coordenação e seus arquivos: parse e CPU retornaram0, os consoles estão sem ERROR/WARNING e o teste executou **1.357 verificações sem falhas**. A auditoria independente do resultado fechou **290 verificações sem falhas**. Os72arquivos externos são iguais antes/depois e aos bytes atuais. Os snapshots do reader/teste coincidem com as fontes `8333d53f…`/`432d0295…`; a coleção mantém `74bd47b0…`. O relatório copiado no dossier é byteidêntico ao output original em `test-results/mining_family_v2_starters02/report01.json`.
+
+O resultado declara8direções,1tier starter,40samples únicos e42hashes finais — coleção+41PNGs. Todos os40IDs, crops e flags secundárias conferem com as direções/chaves reais. As40comparações capturada/direta de sample, equipamento e Renderer.prepare passaram; as partições e resolução das fontes usam o compositor compartilhado. N48×64/P23,58 e ausência de segments foram asserts reais do teste congelado, sem reduzir ao formato antigo.
+
+No limite exercitado, as capturas preservam o subtipo v2, snapshots não alteram o estado privado, direção/tier/origem/região não são retargetados e invalidação impede reutilizar estado anterior na mesma instância. Capturas privadas anteriores permanecem independentes até revogação própria. Os testes recusam aliases de tiers, formato/ID/pin/booleanos/geometria inválidos, textura ausente ou adulterada, inclusive com hash esperado forjado. Isso é validação de dados/captura/preparação, não prova de combate, mineração ou contato artístico no mundo.
+
+O clock herdado foi consultado em grades de tempo30/60/144 e fronteiras±1µs; os contatos e475ms vêm dos fixtures literais. **Essas são amostragens da API de relógio**, não FPS renderizado ou atualização de gameplay Main. O positivo de JSON preserva full_precision e o negativo de stringify padrão arredondado recusa; não houve relaxamento de tolerância ou rig. CPU01 permanece arquivado com1falha/1.356checks e não foi aproveitado para este aceite.
+
+O teste usa ImageTexture em memória criada dos bytes PNG; não instanciou Main nem um slot de save. O autoload Game inicializa valores novos em `_ready`, sem solicitar load/save neste harness; não houve rastreamento externo de acesso ao filesystem. Não há desenho de frame nem timeline de foco. Os scripts de Main/compositor/v1/pointer normal permanecem nos72pins estáveis.
+
+O aceite é suficiente para continuar testes isolados do adapter starter. Não autoriza os nove materiais novos, assembler completo, dispatch normal ou publicação. Permanecem os limites da fonte: CLI duplicada usa último valor, recursos Texture2D seguem referências compartilhadas e o contrato não vigia mutações externas da textura continuamente. A confirmação de textura importada real/exportação precisa de etapas próprias; não pode ser inferida deste CPU.

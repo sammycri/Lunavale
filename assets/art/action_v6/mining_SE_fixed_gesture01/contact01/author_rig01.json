@@ -1,0 +1,156 @@
+{
+  "schema": "lv_SE_fixed_gesture_authoring_rig01",
+  "views": {
+    "se-fixed-contact01": {
+      "label": "fixed_SE01",
+      "canvas": [
+        64,
+        96
+      ],
+      "pivot": [
+        32,
+        60
+      ],
+      "registration_offset": [
+        0,
+        0
+      ],
+      "scale_height": 56,
+      "actual_height": 47,
+      "primary_hand": [
+        52,
+        64
+      ],
+      "secondary_hand": [
+        58.90567493319099,
+        68.03876883679887
+      ],
+      "art_primary_skin_anchor": [
+        52,
+        64
+      ],
+      "art_secondary_skin_anchor": [
+        59,
+        68
+      ],
+      "tool_origin": [
+        52,
+        64
+      ],
+      "tool_rotation": 2.1,
+      "tool_depth": 10,
+      "secondary_active": true,
+      "equipment_published_literal": {
+        "id": "BL01105_SE_Lunavale_starter01_contact",
+        "dataset_id": "BL01105_SE_Lunavale_starter01",
+        "review_status": "pending",
+        "path": "res://assets/art/action_v6/mining_southeast_projection01/tool01/source01.png",
+        "rect": [
+          80,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          14
+        ],
+        "working_polygon": [],
+        "scale_height": 56,
+        "segments": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ]
+      },
+      "joint_design": {
+        "hip_center": [
+          35,
+          47
+        ],
+        "rear_hip": [
+          32,
+          47
+        ],
+        "front_hip": [
+          37,
+          47
+        ],
+        "rear_knee": [
+          28,
+          53
+        ],
+        "front_knee": [
+          40,
+          56
+        ],
+        "rear_ankle": [
+          26,
+          57
+        ],
+        "front_ankle": [
+          42,
+          61
+        ],
+        "rear_sole": [
+          26,
+          60
+        ],
+        "front_sole": [
+          42,
+          64
+        ],
+        "near_shoulder": [
+          44,
+          42
+        ],
+        "near_elbow": [
+          49,
+          52
+        ],
+        "near_wrist": [
+          52,
+          64
+        ],
+        "far_shoulder": [
+          49,
+          43
+        ],
+        "far_elbow": [
+          55,
+          54
+        ],
+        "far_wrist": [
+          59,
+          68
+        ]
+      },
+      "head_reference": "Literal own far03 grid/head translated(+2,+3); no reshape/recolor/flatten/rotation.",
+      "foot_contract_change": "This isolated source only: rear26,60 unchanged, front42,64(+2,0). Root/P32,60 and actor/collider/world untouched. Requires native/context review before any runtime use.",
+      "scope": "One fixed human whole-body correction; no Point25 bands, target fitting or contact authority."
+    }
+  }
+}

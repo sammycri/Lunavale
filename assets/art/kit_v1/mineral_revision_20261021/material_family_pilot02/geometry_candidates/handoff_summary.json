@@ -1,0 +1,95 @@
+{
+  "scope": "Three candidate value-only profiles and pure geometry audit; no World/LOS/input/usability acceptance. BL-007.04 close approach blocks BL-011.02. No further origin search or source edits after freeze.",
+  "checks": 173,
+  "failures": [],
+  "source_hashes_stable": true,
+  "source_snapshot_records": 12,
+  "source_snapshot": "evidence/final_snapshot_manifest.json",
+  "profiles": [
+    {
+      "kind": "stone",
+      "path": "stone_01.json",
+      "metadata_sha256": "d3c3c13b4bbcec7f5747bbd6bca8b48d0174dc34293f7501c8f22f503d78830c",
+      "revision": "mineral_product_stone_01_20261021_candidate03",
+      "source_sha256": "71218977c1d545207bedc2811a9ede20826d73c052ffd846872ad422d12cd400",
+      "pivot_native": [
+        20,
+        33
+      ],
+      "sort_offset_native": [
+        0,
+        -1
+      ],
+      "face_area_world": 20.4276161193848,
+      "footprint_bounds_world": "[P: (-10.07143, -7.553572), S: (19.30357, 7.133929)]",
+      "face_bounds_world": "[P: (-5.875, -16.78572), S: (9.232142, 3.357143)]",
+      "min_projection_clearance_world": 0.527073502540588,
+      "quarter_pixel_samples": 2458,
+      "transparent_samples": 0,
+      "shadow_samples": 0,
+      "ideal_headings": 8,
+      "highest_intersection_origins_with_all8_offset2_5": 8,
+      "origins_found_with_all8_offset2_5": 8,
+      "near_body_geometry_samples_out_of_contact": 7,
+      "world_los_movement_input_proven": false
+    },
+    {
+      "kind": "iron",
+      "path": "iron_02.json",
+      "metadata_sha256": "75495a21934f0cff0bc9833766093f1ad9359ec3a6ec7cfd10636ee872f9dcb5",
+      "revision": "mineral_product_iron_02_20261021_candidate03",
+      "source_sha256": "cbd719615685c5f92e7dadd6f6be572c89fd78298e4b9515a4c0cdb362b00baa",
+      "pivot_native": [
+        20,
+        33
+      ],
+      "sort_offset_native": [
+        0,
+        -1
+      ],
+      "face_area_world": 5.19495105743408,
+      "footprint_bounds_world": "[P: (-10.07143, -6.714286), S: (18.46429, 6.294643)]",
+      "face_bounds_world": "[P: (1.678571, -15.94643), S: (4.196428, 3.357143)]",
+      "min_projection_clearance_world": 0.0857143402099609,
+      "quarter_pixel_samples": 1977,
+      "transparent_samples": 0,
+      "shadow_samples": 0,
+      "ideal_headings": 8,
+      "highest_intersection_origins_with_all8_offset2_5": 7,
+      "origins_found_with_all8_offset2_5": 8,
+      "near_body_geometry_samples_out_of_contact": 7,
+      "world_los_movement_input_proven": false
+    },
+    {
+      "kind": "crystal",
+      "path": "crystal_02.json",
+      "metadata_sha256": "f4ec58c205e47c67b9b12bece95052c98dc1bbf6bad2954698efa4fab1341181",
+      "revision": "mineral_product_crystal_02_20261021_candidate01",
+      "source_sha256": "0119cd722b6d24dcca885ef7b1f7a0db117d9171633f09c77c51cb62d5046d53",
+      "pivot_native": [
+        20,
+        33
+      ],
+      "sort_offset_native": [
+        0,
+        -1
+      ],
+      "face_area_world": 8.80500888824463,
+      "footprint_bounds_world": "[P: (-8.392858, -7.553572), S: (15.94643, 7.133929)]",
+      "face_bounds_world": "[P: (-2.517857, -14.6875), S: (5.875, 2.098214)]",
+      "min_projection_clearance_world": 0.141151502728462,
+      "quarter_pixel_samples": 2004,
+      "transparent_samples": 0,
+      "shadow_samples": 0,
+      "ideal_headings": 8,
+      "highest_intersection_origins_with_all8_offset2_5": 8,
+      "origins_found_with_all8_offset2_5": 8,
+      "near_body_geometry_samples_out_of_contact": 8,
+      "world_los_movement_input_proven": false
+    }
+  ],
+  "normal_catalog_published": false,
+  "included_generations": 0,
+  "usd": 0,
+  "total_quarter_pixel_samples": 6439
+}

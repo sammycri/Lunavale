@@ -1,0 +1,7 @@
+# E/W — composição estática 01, parecer autoral
+
+Favorável à captura focal no Main. Li integralmente as oito pranchas originais de 1100×600: E/W × starter/copper/iron/lunar, cinco poses a 56 e a 47, total de 80 composições. O perfil é `7eecb56ff9c8f144efa5d3dcb03e05b0a3a23ba80b19035dd2e9a9c75b3cfb60`; as 48 fontes e todos os hashes antes/depois/atuais do relatório estão preservados.
+
+Em E, K2 e o novo K3 mantêm as duas mãos no cabo horizontal, com pele/cuffs à frente e cabeça afastada da lâmina. O assentamento baixa os braços conectados e comprime cabeça/tronco sem duplicar a pose de contato. Em W, a pega compacta e o cabo curto inclinado permanecem ligados aos punhos; a bolsa acompanha o tronco sem gancho posterior. Não vi rasgo novo nos ombros/cintura, mão dupla, corte de antebraço, lâmina na face, cauda longa ou pé deslocado nas duas escalas e nos quatro materiais. A 47 os pequenos agrupamentos dos punhos ficam menos detalhados, mas a continuidade da pega continua legível. A mão secundária liberada em K4 é a recuperação histórica, não uma pega ativa faltante.
+
+Essas pranchas não contêm minério/faísca e não validam contato, posição do marcador nem passagem K1→K2→K3. A revisão foi de imagens estáticas, sem afirmar reprodução de vídeo. O próximo gate continua sendo Main nas quatro fontes 1×1, nas duas linhas da 2×2 e nos ciclos com retorno ao repouso. Nenhuma arte, perfil, runtime, PNG ou NPZ foi alterado nesta leitura; 0 IA/US$ 0. A lista exata de oito pranchas e hashes está no JSON irmão.

@@ -1,0 +1,5 @@
+As quatro pranchas foram lidas em tamanho nativo, totalizando 40 composições dos quatro tiers em 47 e 56 px. Também conferi os 16 recortes literais de K2/K3 ampliados 4×, sem alterar as fontes.
+
+Parecer favorável apenas ao piloto Main. A lâmina inteira e a haste agora são legíveis no flanco esquerdo em K2/K3; as duas pegas chegam às regiões reais de pele e cuffs. A cauda termina perto da mão, e não aparece novo corte na manga, alça ou bolsa. No assentamento, o instrumento fica plantado enquanto cabeça e ombros comprimem discretamente, com o apoio exposto preservado. Os quatro materiais mantêm a mesma leitura.
+
+A composição baixa distingue o impacto da carga, mas a lâmina ainda fica próxima da altura do ombro nesta projeção. Isso exige conferir descida, força e contato na cadência real; a estática não os certifica. Não há alvo nestas pranchas, não assisti reprodução, e as transições das fontes antigas K0/K1/K4 para os novos quadros seguem pendentes. Nenhum asset, metadado ou consumidor foi alterado.

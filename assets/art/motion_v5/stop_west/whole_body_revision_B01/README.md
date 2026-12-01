@@ -1,0 +1,13 @@
+# W0 — B02 própria renderizada e entregue para QA
+
+23/10/2026. Root autorizou até dois renders nativosB apósQA estáticoA04. [PLAN.md](PLAN.md) define a abertura real de cabeça/gola/peito/cintura e o braço3/4, com adendo explícito de paleta. O próximo gate continua fonte estática, sem timing, controlador, cobertura ou publicação.
+
+[candidate_original02.png](candidate_original02.png) é o primeiro render nativoB, executado porRoot a partir de[request02.json](request02.json). View`west-b`, duas camadas complementares com prefixoBody, fonteW0 literal e estática100ms apenas transporte. [manual_recipe01.json](manual_recipe01.json) lista grupos autorados e diferenças planejadas, sem copiar o bitmap do idle ou transformar imagem. [source_preflight01.json](source_preflight01.json) preserva o preparo inicial; [source_witness02.json](source_witness02.json) verifica o export real, sem aprovar anatomia ou qualidade.
+
+O serviço recebe`body_palette_exact:false` de forma declarada. O controle independente é mais específico ao desenho: união exata das paletas própriasW0/A04/idle pinadas e cada novo tom do idle restrito à frente da gola/peito ou cap do ombro. Há64 coordenadas planejadas com esses tons; nenhuma fora dasROIs. Isso precisa ler como superfícies reveladas, sem troca de tecido. Não há liberação de tintglobal ou cor arbitrária.
+
+O export preserva máscara1130/2966 e cinco solas; core660 opacos (655 autorados+5 protegidos) e braço117, sem sobreposição. PNG/NPZ reais passaram cópia protegida, paleta/ROI e recomposição. Houve um render nativo e uma recusa de transporte anterior, zero geraçõesAI/US$0. As contagens são somente integridade, não aprovação artística.
+
+Request01 foi recusado antes do render por deixar667 pixels visíveis da fonte sem seleção. O [diagnóstico de partição](partition02_receipt.json) demonstra672opacosW0=5protegidos+667editáveis. Request02 somente acrescenta a seleçãofonte`editable` dos1130 pontos, formando4096 coordenadas cobertas uma vez; nodes/pixels/paleta/cores/fontes permanecem idênticos ao desenho01. A recusa não foi disfarçada como erro de desenho ou motivo para relaxar paleta.
+
+O compilador só lêRGBA de fontes próprias e emite JSON de comandos manuais; não pintaPNG. Sua notação final de linhas foi confrontada com as linhas do manual preparado, incluindo cabeça/core/braço, sem alterar o request. Root executou oWorkbench; este agente criou somente[comparações analíticas](comparison_native02_3x.png), incluindo[CPU47](comparison_CPU47_02_3x.png) que não érendererGodot. A [leitura do autor](AUTHOR_REVIEW02.md) entrega a fonte aoQA, sem autoaceite. Segunda passagem exige coordenação; timing/controlador/cobertura/publicação continuam fora deste lote.

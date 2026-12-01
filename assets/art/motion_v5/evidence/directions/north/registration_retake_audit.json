@@ -1,0 +1,65 @@
+{
+  "scope": "Native actual Main bench pixels at a single fixed crop, no source edits or re-registration; source00 exact neutral at entry and closure. This tests a stationary rendering boundary, not controller movement.",
+  "fixed_crop_ltrb": [
+    400,
+    245,
+    480,
+    335
+  ],
+  "before_constant_offset": [
+    0,
+    0
+  ],
+  "after_inherited_constant_offset": [
+    0,
+    2
+  ],
+  "old": {
+    "entry": {
+      "frames": [
+        10,
+        11
+      ],
+      "changed_native_pixels": 568,
+      "frame_sha256": [
+        "6ba6f3405cde04d0b34214b6634b9613e5cb13490ab98ebd0f2bd37818c6226b",
+        "39a5b775e0a956a1db2e7cd36191bb28c8712c99a98b989ec17f772564301749"
+      ]
+    },
+    "exit": {
+      "frames": [
+        19,
+        20
+      ],
+      "changed_native_pixels": 568,
+      "frame_sha256": [
+        "532df3272c717ce7440e478c65dfd1d69724a8736ed27d8ccf65a3d1c2eb2e88",
+        "43f98da323b7268b1b2d60ca1d3d9641e9a51414678787112009be691faf2dfb"
+      ]
+    }
+  },
+  "new": {
+    "entry": {
+      "frames": [
+        10,
+        11
+      ],
+      "changed_native_pixels": 0,
+      "frame_sha256": [
+        "6ba6f3405cde04d0b34214b6634b9613e5cb13490ab98ebd0f2bd37818c6226b",
+        "86b70502d9a531fa6367f945eae8995ae94a2d7c962645434ba2309ce582839a"
+      ]
+    },
+    "exit": {
+      "frames": [
+        19,
+        20
+      ],
+      "changed_native_pixels": 0,
+      "frame_sha256": [
+        "a10f089ae10a653003461aaa13d703a252eea9f11aec76f5507264eb926bd656",
+        "43f98da323b7268b1b2d60ca1d3d9641e9a51414678787112009be691faf2dfb"
+      ]
+    }
+  }
+}

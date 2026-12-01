@@ -1,0 +1,9 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "- `animate_with_skeleton_v3`: at 64×64, **3 frames is the minimum and costs 2 generations per call**; canvas size does not change that. Two separate calls would cost 4 generations. It requires a first-frame sprite plus skeleton keypoints for that frame and each generated frame (3–15 total); it is an animation workflow, not a one-shot redraw of a bitmap into another facing.\n- **No supported one-direction character rotation/view-change tool** is documented for taking a north-west, low-strike bitmap and producing only a north-east view with the same pose and identity. `create_character(mode=\"v3\", reference_image_url=...)` rotates a south-facing reference into a direction set; it does not accept a NW anchor for a single NE output. `create_8_direction_object` is for objects, not character rotation.\n- `create_character(mode=\"v3\")` is **8 directions**, not one; `n_directions` is ignored without a reference and v3 from scratch is always 8. At size 64, its cost is 2 generations, but it is not a single-view solution.\n- `edit_image_pixen` is a **1-generation** whole-image edit, but the docs do not promise control over the resulting facing/pose. The wrong front-facing result you saw is consistent with that limitation; there is no documented parameter to force NE while preserving the strike pose.\n\nNo artwork was created or submitted."
+    }
+  ],
+  "isError": false
+}

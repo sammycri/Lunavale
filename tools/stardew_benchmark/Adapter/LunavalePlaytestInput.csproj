@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>LunavalePlaytestInput</AssemblyName>
+    <GameDir Condition="'$(GameDir)' == ''">$(MSBuildThisFileDirectory)../Game</GameDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="StardewModdingAPI" HintPath="$(GameDir)/StardewModdingAPI.dll" Private="false" />
+    <Reference Include="Stardew Valley" HintPath="$(GameDir)/Stardew Valley.dll" Private="false" />
+    <Reference Include="MonoGame.Framework" HintPath="$(GameDir)/MonoGame.Framework.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(GameDir)/smapi-internal/0Harmony.dll" Private="false" />
+    <None Update="manifest.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

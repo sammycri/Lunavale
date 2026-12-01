@@ -1,0 +1,1129 @@
+{
+  "scope": "CONTINUOUS real-fixed-socket mathematical enclosure, separate from dense empirical Main checks. Every interval is partitioned into exact h3 pieces and conservatively enclosed with sin/cos extrema, outward raster floor/ceil bounds; no grid extrapolation.",
+  "okay": true,
+  "body_cells": 39,
+  "fixture_sha256": "fcbc4dc886e14c0f412e13c14da8a94cc7315ffffa35d4470f0d113c82715d75",
+  "h3_keys": [
+    [
+      0,
+      [
+        12,
+        -33
+      ],
+      0.5235987755982988
+    ],
+    [
+      0.2,
+      [
+        16,
+        -27
+      ],
+      1.5707963267948966
+    ],
+    [
+      0.35,
+      [
+        16,
+        -13
+      ],
+      2.6179938779914944
+    ],
+    [
+      0.5,
+      [
+        25,
+        -12
+      ],
+      1.7453292519943295
+    ]
+  ],
+  "all_fractional_actor_x_y": true,
+  "declared_float_domain": {
+    "max_absolute_world_feet_coordinate": 8192,
+    "geometric_rounding_guard_pixels": 0.01,
+    "hand_coordinate_guard_pixels": 0.0001,
+    "note": "Conservative .01pixel guard exceeds accumulated float32 source/rigid-transform cancellation error in this stated world domain. Does not assert unbounded-world or arbitrary shader transforms."
+  },
+  "limit": 2.0,
+  "worst_primary_bound": 1.9845713373566392,
+  "worst_active_secondary_bound": 1.9941435686973314,
+  "certified_leaf_intervals": 94,
+  "intervals": [
+    {
+      "frame": 0,
+      "selection_interval": {
+        "from_inclusive": 0.0,
+        "to_exclusive": 0.0071975500000000005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.0,
+          "to_inclusive": 0.0071975500000000005,
+          "primary_bound": 1.4784929993033027,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.4784929993033027,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 1,
+      "selection_interval": {
+        "from_inclusive": 0.0071975500000000005,
+        "to_exclusive": 0.02203,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.0071975500000000005,
+          "to_inclusive": 0.02203,
+          "primary_bound": 1.9380726944056101,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.9380726944056101,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 2,
+      "selection_interval": {
+        "from_inclusive": 0.02203,
+        "to_exclusive": 0.03689755,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.029463775,
+          "to_inclusive": 0.03689755,
+          "primary_bound": 1.5830036846352298,
+          "active_secondary_bound": 0.0
+        },
+        {
+          "from_inclusive": 0.02203,
+          "to_inclusive": 0.029463775,
+          "primary_bound": 1.5830036846352298,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.5830036846352298,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 3,
+      "selection_interval": {
+        "from_inclusive": 0.03689755,
+        "to_exclusive": 0.05102505,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.03689755,
+          "to_inclusive": 0.05102505,
+          "primary_bound": 1.8836429084098936,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.8836429084098936,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 4,
+      "selection_interval": {
+        "from_inclusive": 0.05102505,
+        "to_exclusive": 0.07375005000000001,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.06238755000000001,
+          "to_inclusive": 0.07375005000000001,
+          "primary_bound": 1.9388961363110717,
+          "active_secondary_bound": 0.0
+        },
+        {
+          "from_inclusive": 0.05102505,
+          "to_inclusive": 0.06238755000000001,
+          "primary_bound": 1.9388961363110717,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.9388961363110717,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 5,
+      "selection_interval": {
+        "from_inclusive": 0.07375005000000001,
+        "to_exclusive": 0.09038000000000002,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.08206502500000001,
+          "to_inclusive": 0.09038000000000002,
+          "primary_bound": 1.7630466667744868,
+          "active_secondary_bound": 0.0
+        },
+        {
+          "from_inclusive": 0.07375005000000001,
+          "to_inclusive": 0.08206502500000001,
+          "primary_bound": 1.8577383324982237,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.8577383324982237,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 6,
+      "selection_interval": {
+        "from_inclusive": 0.09038000000000002,
+        "to_exclusive": 0.1030075,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.09038000000000002,
+          "to_inclusive": 0.1030075,
+          "primary_bound": 1.521915506225718,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.521915506225718,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 7,
+      "selection_interval": {
+        "from_inclusive": 0.1030075,
+        "to_exclusive": 0.11563005000000001,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.1030075,
+          "to_inclusive": 0.11563005000000001,
+          "primary_bound": 1.5893087531508354,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.5893087531508354,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 8,
+      "selection_interval": {
+        "from_inclusive": 0.11563005000000001,
+        "to_exclusive": 0.12800250000000002,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.11563005000000001,
+          "to_inclusive": 0.12800250000000002,
+          "primary_bound": 1.7496409060755955,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.7496409060755955,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 9,
+      "selection_interval": {
+        "from_inclusive": 0.12800250000000002,
+        "to_exclusive": 0.14052005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.12800250000000002,
+          "to_inclusive": 0.14052005,
+          "primary_bound": 1.9845713373566392,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.9845713373566392,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 10,
+      "selection_interval": {
+        "from_inclusive": 0.14052005,
+        "to_exclusive": 0.15315,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.14052005,
+          "to_inclusive": 0.15315,
+          "primary_bound": 1.51269936453389,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.51269936453389,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 11,
+      "selection_interval": {
+        "from_inclusive": 0.15315,
+        "to_exclusive": 0.16622255000000002,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.15315,
+          "to_inclusive": 0.16622255000000002,
+          "primary_bound": 1.871441828668129,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.871441828668129,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 12,
+      "selection_interval": {
+        "from_inclusive": 0.16622255000000002,
+        "to_exclusive": 0.17622500000000002,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.16622255000000002,
+          "to_inclusive": 0.17622500000000002,
+          "primary_bound": 1.558653319007962,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.558653319007962,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 13,
+      "selection_interval": {
+        "from_inclusive": 0.17622500000000002,
+        "to_exclusive": 0.18550005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.17622500000000002,
+          "to_inclusive": 0.18550005,
+          "primary_bound": 1.5962386562324054,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.5962386562324054,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 14,
+      "selection_interval": {
+        "from_inclusive": 0.18550005,
+        "to_exclusive": 0.19525255000000002,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.18550005,
+          "to_inclusive": 0.19525255000000002,
+          "primary_bound": 1.7208822655200862,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.7208822655200862,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 15,
+      "selection_interval": {
+        "from_inclusive": 0.19525255000000002,
+        "to_exclusive": 0.2,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.19525255000000002,
+          "to_inclusive": 0.2,
+          "primary_bound": 1.245344221431065,
+          "active_secondary_bound": 0.0
+        }
+      ],
+      "worst_primary_bound": 1.245344221431065,
+      "worst_secondary_bound": 0.0
+    },
+    {
+      "frame": 16,
+      "selection_interval": {
+        "from_inclusive": 0.2,
+        "to_exclusive": 0.21418750000000003,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.21064062500000003,
+          "to_inclusive": 0.21418750000000003,
+          "primary_bound": 1.6839195810322016,
+          "active_secondary_bound": 1.4106457495115403
+        },
+        {
+          "from_inclusive": 0.20709375000000002,
+          "to_inclusive": 0.21064062500000003,
+          "primary_bound": 1.6839195810322016,
+          "active_secondary_bound": 1.9357568557793565
+        },
+        {
+          "from_inclusive": 0.20354687500000002,
+          "to_inclusive": 0.20709375000000002,
+          "primary_bound": 1.6839195810322016,
+          "active_secondary_bound": 1.8187306983696914
+        },
+        {
+          "from_inclusive": 0.2,
+          "to_inclusive": 0.20354687500000002,
+          "primary_bound": 1.245344221431065,
+          "active_secondary_bound": 1.3317705962348296
+        }
+      ],
+      "worst_primary_bound": 1.6839195810322016,
+      "worst_secondary_bound": 1.9357568557793565
+    },
+    {
+      "frame": 17,
+      "selection_interval": {
+        "from_inclusive": 0.21418750000000003,
+        "to_exclusive": 0.2272,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.22069375000000002,
+          "to_inclusive": 0.2272,
+          "primary_bound": 1.6979348943739474,
+          "active_secondary_bound": 1.7741001056105157
+        },
+        {
+          "from_inclusive": 0.21744062500000003,
+          "to_inclusive": 0.22069375000000002,
+          "primary_bound": 1.6979348943739474,
+          "active_secondary_bound": 1.854719925708699
+        },
+        {
+          "from_inclusive": 0.21418750000000003,
+          "to_inclusive": 0.21744062500000003,
+          "primary_bound": 1.6979348943739474,
+          "active_secondary_bound": 1.9630681613975718
+        }
+      ],
+      "worst_primary_bound": 1.6979348943739474,
+      "worst_secondary_bound": 1.9630681613975718
+    },
+    {
+      "frame": 18,
+      "selection_interval": {
+        "from_inclusive": 0.2272,
+        "to_exclusive": 0.23865005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.232925025,
+          "to_inclusive": 0.23865005,
+          "primary_bound": 1.5669183539093023,
+          "active_secondary_bound": 1.8035506375919517
+        },
+        {
+          "from_inclusive": 0.2272,
+          "to_inclusive": 0.232925025,
+          "primary_bound": 1.5669183539093023,
+          "active_secondary_bound": 1.6852596579933108
+        }
+      ],
+      "worst_primary_bound": 1.5669183539093023,
+      "worst_secondary_bound": 1.8035506375919517
+    },
+    {
+      "frame": 19,
+      "selection_interval": {
+        "from_inclusive": 0.23865005,
+        "to_exclusive": 0.2491525,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.2465268875,
+          "to_inclusive": 0.2491525,
+          "primary_bound": 1.1053170925261315,
+          "active_secondary_bound": 0.9886920090692073
+        },
+        {
+          "from_inclusive": 0.243901275,
+          "to_inclusive": 0.2465268875,
+          "primary_bound": 1.3402129920797994,
+          "active_secondary_bound": 1.4093590582219677
+        },
+        {
+          "from_inclusive": 0.23865005,
+          "to_inclusive": 0.243901275,
+          "primary_bound": 1.7326408424723239,
+          "active_secondary_bound": 1.7408613314467971
+        }
+      ],
+      "worst_primary_bound": 1.7326408424723239,
+      "worst_secondary_bound": 1.7408613314467971
+    },
+    {
+      "frame": 20,
+      "selection_interval": {
+        "from_inclusive": 0.2491525,
+        "to_exclusive": 0.2677275,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.265405625,
+          "to_inclusive": 0.2677275,
+          "primary_bound": 1.9092298292656238,
+          "active_secondary_bound": 1.8735583775816205
+        },
+        {
+          "from_inclusive": 0.26308375,
+          "to_inclusive": 0.265405625,
+          "primary_bound": 1.9092298292656238,
+          "active_secondary_bound": 1.8642736530128674
+        },
+        {
+          "from_inclusive": 0.25844,
+          "to_inclusive": 0.26308375,
+          "primary_bound": 1.7624643477068955,
+          "active_secondary_bound": 1.9470959831750148
+        },
+        {
+          "from_inclusive": 0.256118125,
+          "to_inclusive": 0.25844,
+          "primary_bound": 0.9963370456950145,
+          "active_secondary_bound": 0.9756364086600173
+        },
+        {
+          "from_inclusive": 0.25379625,
+          "to_inclusive": 0.256118125,
+          "primary_bound": 1.2993132762159612,
+          "active_secondary_bound": 1.3731637006857293
+        },
+        {
+          "from_inclusive": 0.251474375,
+          "to_inclusive": 0.25379625,
+          "primary_bound": 1.2993132762159612,
+          "active_secondary_bound": 1.3843124276180145
+        },
+        {
+          "from_inclusive": 0.2491525,
+          "to_inclusive": 0.251474375,
+          "primary_bound": 1.2993132762159612,
+          "active_secondary_bound": 1.405633529849054
+        }
+      ],
+      "worst_primary_bound": 1.9092298292656238,
+      "worst_secondary_bound": 1.9470959831750148
+    },
+    {
+      "frame": 21,
+      "selection_interval": {
+        "from_inclusive": 0.2677275,
+        "to_exclusive": 0.27650005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.2743069125,
+          "to_inclusive": 0.27650005,
+          "primary_bound": 0.9687800439025342,
+          "active_secondary_bound": 0.9982086392949177
+        },
+        {
+          "from_inclusive": 0.272113775,
+          "to_inclusive": 0.2743069125,
+          "primary_bound": 1.2774511576605865,
+          "active_secondary_bound": 1.3762727645034163
+        },
+        {
+          "from_inclusive": 0.2699206375,
+          "to_inclusive": 0.272113775,
+          "primary_bound": 1.2774511576605865,
+          "active_secondary_bound": 1.346905659469591
+        },
+        {
+          "from_inclusive": 0.2677275,
+          "to_inclusive": 0.2699206375,
+          "primary_bound": 1.2774511576605865,
+          "active_secondary_bound": 1.3484344058920161
+        }
+      ],
+      "worst_primary_bound": 1.2774511576605865,
+      "worst_secondary_bound": 1.3762727645034163
+    },
+    {
+      "frame": 22,
+      "selection_interval": {
+        "from_inclusive": 0.27650005,
+        "to_exclusive": 0.292535,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.29053063125,
+          "to_inclusive": 0.292535,
+          "primary_bound": 1.893406376200458,
+          "active_secondary_bound": 1.757118963033812
+        },
+        {
+          "from_inclusive": 0.2885262625,
+          "to_inclusive": 0.29053063125,
+          "primary_bound": 1.893406376200458,
+          "active_secondary_bound": 1.7694393507889592
+        },
+        {
+          "from_inclusive": 0.284517525,
+          "to_inclusive": 0.2885262625,
+          "primary_bound": 1.65523120140094,
+          "active_secondary_bound": 1.8574504474282056
+        },
+        {
+          "from_inclusive": 0.28050878749999997,
+          "to_inclusive": 0.284517525,
+          "primary_bound": 1.3141221288756095,
+          "active_secondary_bound": 1.4411185898377215
+        },
+        {
+          "from_inclusive": 0.27850441875,
+          "to_inclusive": 0.28050878749999997,
+          "primary_bound": 1.3141221288756095,
+          "active_secondary_bound": 1.3847537494798137
+        },
+        {
+          "from_inclusive": 0.27650005,
+          "to_inclusive": 0.27850441875,
+          "primary_bound": 1.3141221288756095,
+          "active_secondary_bound": 1.3832288360302076
+        }
+      ],
+      "worst_primary_bound": 1.893406376200458,
+      "worst_secondary_bound": 1.8574504474282056
+    },
+    {
+      "frame": 23,
+      "selection_interval": {
+        "from_inclusive": 0.292535,
+        "to_exclusive": 0.30027005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.296402525,
+          "to_inclusive": 0.30027005,
+          "primary_bound": 1.660468508156538,
+          "active_secondary_bound": 1.8405104278099547
+        },
+        {
+          "from_inclusive": 0.292535,
+          "to_inclusive": 0.296402525,
+          "primary_bound": 1.660468508156538,
+          "active_secondary_bound": 1.6605647180818535
+        }
+      ],
+      "worst_primary_bound": 1.660468508156538,
+      "worst_secondary_bound": 1.8405104278099547
+    },
+    {
+      "frame": 24,
+      "selection_interval": {
+        "from_inclusive": 0.30027005,
+        "to_exclusive": 0.30825005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.30027005,
+          "to_inclusive": 0.30825005,
+          "primary_bound": 1.6960175788750376,
+          "active_secondary_bound": 1.918748411234211
+        }
+      ],
+      "worst_primary_bound": 1.6960175788750376,
+      "worst_secondary_bound": 1.918748411234211
+    },
+    {
+      "frame": 25,
+      "selection_interval": {
+        "from_inclusive": 0.30825005,
+        "to_exclusive": 0.31725005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.31275005,
+          "to_inclusive": 0.31725005,
+          "primary_bound": 1.539001260642261,
+          "active_secondary_bound": 1.4907078372235478
+        },
+        {
+          "from_inclusive": 0.30825005,
+          "to_inclusive": 0.31275005,
+          "primary_bound": 1.7707806895707805,
+          "active_secondary_bound": 1.9158165670375065
+        }
+      ],
+      "worst_primary_bound": 1.7707806895707805,
+      "worst_secondary_bound": 1.9158165670375065
+    },
+    {
+      "frame": 26,
+      "selection_interval": {
+        "from_inclusive": 0.31725005,
+        "to_exclusive": 0.32938,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.323315025,
+          "to_inclusive": 0.32938,
+          "primary_bound": 1.6898196206681912,
+          "active_secondary_bound": 1.7848411929603425
+        },
+        {
+          "from_inclusive": 0.3202825375,
+          "to_inclusive": 0.323315025,
+          "primary_bound": 1.4222003704188237,
+          "active_secondary_bound": 1.4274869081986923
+        },
+        {
+          "from_inclusive": 0.31876629375,
+          "to_inclusive": 0.3202825375,
+          "primary_bound": 1.9701530743942617,
+          "active_secondary_bound": 1.978167172977619
+        },
+        {
+          "from_inclusive": 0.31725005,
+          "to_inclusive": 0.31876629375,
+          "primary_bound": 1.9701530743942617,
+          "active_secondary_bound": 1.9574398884504163
+        }
+      ],
+      "worst_primary_bound": 1.9701530743942617,
+      "worst_secondary_bound": 1.978167172977619
+    },
+    {
+      "frame": 27,
+      "selection_interval": {
+        "from_inclusive": 0.32938,
+        "to_exclusive": 0.33650005000000005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.33294002500000003,
+          "to_inclusive": 0.33650005000000005,
+          "primary_bound": 1.8302456880383926,
+          "active_secondary_bound": 1.95750585648819
+        },
+        {
+          "from_inclusive": 0.32938,
+          "to_inclusive": 0.33294002500000003,
+          "primary_bound": 1.8302456880383926,
+          "active_secondary_bound": 1.9429398916470308
+        }
+      ],
+      "worst_primary_bound": 1.8302456880383926,
+      "worst_secondary_bound": 1.95750585648819
+    },
+    {
+      "frame": 28,
+      "selection_interval": {
+        "from_inclusive": 0.33650005000000005,
+        "to_exclusive": 0.34536500000000003,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.34093252500000004,
+          "to_inclusive": 0.34536500000000003,
+          "primary_bound": 1.417754976155279,
+          "active_secondary_bound": 1.480698446117528
+        },
+        {
+          "from_inclusive": 0.33650005000000005,
+          "to_inclusive": 0.34093252500000004,
+          "primary_bound": 1.7097435800365302,
+          "active_secondary_bound": 1.7470362488480637
+        }
+      ],
+      "worst_primary_bound": 1.7097435800365302,
+      "worst_secondary_bound": 1.7470362488480637
+    },
+    {
+      "frame": 29,
+      "selection_interval": {
+        "from_inclusive": 0.34536500000000003,
+        "to_exclusive": 0.36007255000000005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.355036275,
+          "to_inclusive": 0.36007255000000005,
+          "primary_bound": 1.7706348732371238,
+          "active_secondary_bound": 1.7193865674282183
+        },
+        {
+          "from_inclusive": 0.35,
+          "to_inclusive": 0.355036275,
+          "primary_bound": 1.7706348732371238,
+          "active_secondary_bound": 1.8311407359069436
+        },
+        {
+          "from_inclusive": 0.3476825,
+          "to_inclusive": 0.35,
+          "primary_bound": 0.8699462049480943,
+          "active_secondary_bound": 0.9383248572433964
+        },
+        {
+          "from_inclusive": 0.34652375,
+          "to_inclusive": 0.3476825,
+          "primary_bound": 1.7706348732371238,
+          "active_secondary_bound": 1.7375464297088679
+        },
+        {
+          "from_inclusive": 0.34536500000000003,
+          "to_inclusive": 0.34652375,
+          "primary_bound": 1.7706348732371238,
+          "active_secondary_bound": 1.7055191653759731
+        }
+      ],
+      "worst_primary_bound": 1.7706348732371238,
+      "worst_secondary_bound": 1.8311407359069436
+    },
+    {
+      "frame": 30,
+      "selection_interval": {
+        "from_inclusive": 0.36007255000000005,
+        "to_exclusive": 0.3832725,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.3774725125,
+          "to_inclusive": 0.3832725,
+          "primary_bound": 1.7149940152888894,
+          "active_secondary_bound": 1.438969891273454
+        },
+        {
+          "from_inclusive": 0.37167252500000003,
+          "to_inclusive": 0.3774725125,
+          "primary_bound": 1.8211921353940779,
+          "active_secondary_bound": 1.932179663076417
+        },
+        {
+          "from_inclusive": 0.36587253750000004,
+          "to_inclusive": 0.37167252500000003,
+          "primary_bound": 1.8211921353940779,
+          "active_secondary_bound": 1.9866514560579345
+        },
+        {
+          "from_inclusive": 0.36007255000000005,
+          "to_inclusive": 0.36587253750000004,
+          "primary_bound": 1.8924345800442943,
+          "active_secondary_bound": 1.771990405457306
+        }
+      ],
+      "worst_primary_bound": 1.8924345800442943,
+      "worst_secondary_bound": 1.9866514560579345
+    },
+    {
+      "frame": 31,
+      "selection_interval": {
+        "from_inclusive": 0.3832725,
+        "to_exclusive": 0.4024375,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.39764625,
+          "to_inclusive": 0.4024375,
+          "primary_bound": 1.53876067902275,
+          "active_secondary_bound": 1.3333799967214608
+        },
+        {
+          "from_inclusive": 0.392855,
+          "to_inclusive": 0.39764625,
+          "primary_bound": 1.5759396868487219,
+          "active_secondary_bound": 1.7007217536910564
+        },
+        {
+          "from_inclusive": 0.38806375000000004,
+          "to_inclusive": 0.392855,
+          "primary_bound": 1.5759396868487219,
+          "active_secondary_bound": 1.7133864395992855
+        },
+        {
+          "from_inclusive": 0.3832725,
+          "to_inclusive": 0.38806375000000004,
+          "primary_bound": 1.5759396868487219,
+          "active_secondary_bound": 1.751682282185154
+        }
+      ],
+      "worst_primary_bound": 1.5759396868487219,
+      "worst_secondary_bound": 1.751682282185154
+    },
+    {
+      "frame": 32,
+      "selection_interval": {
+        "from_inclusive": 0.4024375,
+        "to_exclusive": 0.418785,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.41061125,
+          "to_inclusive": 0.418785,
+          "primary_bound": 1.626658307328598,
+          "active_secondary_bound": 1.836817533458721
+        },
+        {
+          "from_inclusive": 0.4024375,
+          "to_inclusive": 0.41061125,
+          "primary_bound": 1.626658307328598,
+          "active_secondary_bound": 1.8445159629316352
+        }
+      ],
+      "worst_primary_bound": 1.626658307328598,
+      "worst_secondary_bound": 1.8445159629316352
+    },
+    {
+      "frame": 33,
+      "selection_interval": {
+        "from_inclusive": 0.418785,
+        "to_exclusive": 0.445585,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.438885,
+          "to_inclusive": 0.445585,
+          "primary_bound": 1.8036699704522914,
+          "active_secondary_bound": 1.6035872349797338
+        },
+        {
+          "from_inclusive": 0.43218500000000004,
+          "to_inclusive": 0.438885,
+          "primary_bound": 1.8036699704522914,
+          "active_secondary_bound": 1.8602074426196857
+        },
+        {
+          "from_inclusive": 0.428835,
+          "to_inclusive": 0.43218500000000004,
+          "primary_bound": 1.3487868498296005,
+          "active_secondary_bound": 1.4533236940808694
+        },
+        {
+          "from_inclusive": 0.42716,
+          "to_inclusive": 0.428835,
+          "primary_bound": 1.0363290957235767,
+          "active_secondary_bound": 0.8760156031971813
+        },
+        {
+          "from_inclusive": 0.425485,
+          "to_inclusive": 0.42716,
+          "primary_bound": 1.8322799975507869,
+          "active_secondary_bound": 1.5913489774078748
+        },
+        {
+          "from_inclusive": 0.42213500000000004,
+          "to_inclusive": 0.425485,
+          "primary_bound": 1.8322799975507869,
+          "active_secondary_bound": 1.52706978618891
+        },
+        {
+          "from_inclusive": 0.418785,
+          "to_inclusive": 0.42213500000000004,
+          "primary_bound": 1.8322799975507869,
+          "active_secondary_bound": 1.4023635153069276
+        }
+      ],
+      "worst_primary_bound": 1.8322799975507869,
+      "worst_secondary_bound": 1.8602074426196857
+    },
+    {
+      "frame": 34,
+      "selection_interval": {
+        "from_inclusive": 0.445585,
+        "to_exclusive": 0.45725000000000005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.45433375000000004,
+          "to_inclusive": 0.45725000000000005,
+          "primary_bound": 1.7463383954265714,
+          "active_secondary_bound": 1.6808621186265575
+        },
+        {
+          "from_inclusive": 0.4514175,
+          "to_inclusive": 0.45433375000000004,
+          "primary_bound": 1.226536159549709,
+          "active_secondary_bound": 1.3423068780347565
+        },
+        {
+          "from_inclusive": 0.445585,
+          "to_inclusive": 0.4514175,
+          "primary_bound": 1.8755043523091073,
+          "active_secondary_bound": 1.9941435686973314
+        }
+      ],
+      "worst_primary_bound": 1.8755043523091073,
+      "worst_secondary_bound": 1.9941435686973314
+    },
+    {
+      "frame": 35,
+      "selection_interval": {
+        "from_inclusive": 0.45725000000000005,
+        "to_exclusive": 0.46822005,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.45725000000000005,
+          "to_inclusive": 0.46822005,
+          "primary_bound": 1.6203004694466432,
+          "active_secondary_bound": 1.850625128873715
+        }
+      ],
+      "worst_primary_bound": 1.6203004694466432,
+      "worst_secondary_bound": 1.850625128873715
+    },
+    {
+      "frame": 36,
+      "selection_interval": {
+        "from_inclusive": 0.46822005,
+        "to_exclusive": 0.47849505000000003,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.47335755,
+          "to_inclusive": 0.47849505000000003,
+          "primary_bound": 1.5856572686087338,
+          "active_secondary_bound": 1.749092074871161
+        },
+        {
+          "from_inclusive": 0.46822005,
+          "to_inclusive": 0.47335755,
+          "primary_bound": 1.5856572686087338,
+          "active_secondary_bound": 1.5655176700358013
+        }
+      ],
+      "worst_primary_bound": 1.5856572686087338,
+      "worst_secondary_bound": 1.749092074871161
+    },
+    {
+      "frame": 37,
+      "selection_interval": {
+        "from_inclusive": 0.47849505000000003,
+        "to_exclusive": 0.48830505,
+        "last_endpoint_inclusive": false
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.48340005,
+          "to_inclusive": 0.48830505,
+          "primary_bound": 1.3285248398051592,
+          "active_secondary_bound": 1.5116963008297977
+        },
+        {
+          "from_inclusive": 0.47849505000000003,
+          "to_inclusive": 0.48340005,
+          "primary_bound": 1.3285248398051592,
+          "active_secondary_bound": 1.381984263017907
+        }
+      ],
+      "worst_primary_bound": 1.3285248398051592,
+      "worst_secondary_bound": 1.5116963008297977
+    },
+    {
+      "frame": 38,
+      "selection_interval": {
+        "from_inclusive": 0.48830505,
+        "to_exclusive": 0.5,
+        "last_endpoint_inclusive": true
+      },
+      "proof_endpoint_policy": "Closed enclosures are stronger than each half-open selection interval; last includes .50.",
+      "certified_subintervals": [
+        {
+          "from_inclusive": 0.494152525,
+          "to_inclusive": 0.5,
+          "primary_bound": 1.728784139627104,
+          "active_secondary_bound": 1.7999296507381566
+        },
+        {
+          "from_inclusive": 0.4912287875,
+          "to_inclusive": 0.494152525,
+          "primary_bound": 1.9508589269780379,
+          "active_secondary_bound": 1.7655870251768413
+        },
+        {
+          "from_inclusive": 0.48830505,
+          "to_inclusive": 0.4912287875,
+          "primary_bound": 1.9508589269780379,
+          "active_secondary_bound": 1.6704854810471355
+        }
+      ],
+      "worst_primary_bound": 1.9508589269780379,
+      "worst_secondary_bound": 1.7999296507381566
+    }
+  ],
+  "failures": [],
+  "not_anatomy_or_temporal_acceptance": true,
+  "normal_publication": false,
+  "included_cost": 0,
+  "usd": 0
+}

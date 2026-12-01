@@ -1,0 +1,192 @@
+{
+  "status": "executed_free_exact_edit; candidate_root_art_review_pass; independent_review_pending",
+  "source_drawing": "a0925d9a-1369-4bea-a711-ed9ce316ce7e",
+  "source_flattened_inspection": "deb74c65-c8de-4cc2-821a-d29cf896f922",
+  "source_sha256": "9bdb16adcbd77c88659a26bcd2d5e5662e4fe3ad898a8e8e5f129546d4ad850c",
+  "kind": "iron",
+  "operations": [
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "iron_seam_1",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            9,
+            12
+          ],
+          [
+            12,
+            11
+          ],
+          [
+            16,
+            13
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            13,
+            17
+          ],
+          [
+            10,
+            17
+          ],
+          [
+            9,
+            15
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal iron seam; selection1 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "iron_seam_1",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#4b5b61",
+        "#566861": "#4b5b61",
+        "#6e7b70": "#86999a",
+        "#879184": "#86999a",
+        "#a0a58e": "#bec8bc",
+        "#b8b69a": "#bec8bc"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for iron; only internal selected opaque ramp pixels change, not alpha or outline."
+    },
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "iron_seam_2",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            18,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            22,
+            11
+          ],
+          [
+            22,
+            13
+          ],
+          [
+            20,
+            12
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal iron seam; selection2 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "iron_seam_2",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#4b5b61",
+        "#566861": "#4b5b61",
+        "#6e7b70": "#86999a",
+        "#879184": "#86999a",
+        "#a0a58e": "#bec8bc",
+        "#b8b69a": "#bec8bc"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for iron; only internal selected opaque ramp pixels change, not alpha or outline."
+    },
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "iron_seam_3",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            20,
+            23
+          ],
+          [
+            23,
+            23
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            22,
+            29
+          ],
+          [
+            20,
+            28
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal iron seam; selection3 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "iron_seam_3",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#4b5b61",
+        "#566861": "#4b5b61",
+        "#6e7b70": "#86999a",
+        "#879184": "#86999a",
+        "#a0a58e": "#bec8bc",
+        "#b8b69a": "#bec8bc"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for iron; only internal selected opaque ramp pixels change, not alpha or outline."
+    }
+  ]
+}

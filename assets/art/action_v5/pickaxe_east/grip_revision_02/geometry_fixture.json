@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "scope": "GEOMETRY PROPOSAL ONLY. Reference body11 does not have fists at new grips and is not accepted as matching art. No generation, source changes or production publication.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "pickaxe_e_grip_revision02_GEOMETRY_ONLY",
+              "review_status": "proposed_geometry_no_compatible_body_approval",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                45.70212765957447
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/hoe_east/skeleton_02/sequence/body_atlas.png",
+                      "rect": [
+                        64,
+                        128,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      40.873137499941706,
+                      31.860142043112994
+                    ],
+                    "secondary_hand": [
+                      48.75159952403937,
+                      33.249327464448434
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      40.873137499941706,
+                      31.860142043112994
+                    ],
+                    "rotation": 1.7453292519943295,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "east": {
+          "id": "pickaxe_starter",
+          "dataset_id": "pickaxe_e_grip_revision02_GEOMETRY_ONLY",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  }
+}

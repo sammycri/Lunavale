@@ -1,0 +1,178 @@
+{
+  "scope": "Only endpoint2D length feasibility for proposed drawn north torso lean; no accepted body, anatomy, palms, occlusion, connected trajectory or near8production range.",
+  "body_registration_preserved": [
+    0,
+    2
+  ],
+  "feet_pivot_fixed": [
+    32,
+    60
+  ],
+  "proposed_torso_shift_world": [
+    5,
+    0
+  ],
+  "uniform_source_scale": 0.8392857142857143,
+  "grip_separation_native": 5.0,
+  "shaft_grips_eye_collinear": true,
+  "east_nominal_grip_separation_native": 8,
+  "projection_ratio_hypothesis": 0.625,
+  "angles_not_chosen_by_target": true,
+  "rows": [
+    {
+      "name": "near_stress_hypothesis_not_approved_range",
+      "reach_hypothesis": 8,
+      "tip_world": [
+        0,
+        -20
+      ],
+      "tool_rotation_degrees_hypothesis": 0,
+      "arms": {
+        "grip_primary": {
+          "physical_hand_hypothesis": "left",
+          "wrist_world": [
+            0.8392857142857143,
+            -10.767857142857142
+          ],
+          "wrist_native": [
+            33.0,
+            45.170212765957444
+          ],
+          "proposed_shoulder_native": [
+            29.95744680851064,
+            31.0
+          ],
+          "chain_reference_native": {
+            "upper": 7.0178344238090995,
+            "forearm": 8.84956141986211
+          },
+          "shoulder_wrist_distance_native": 14.493172867096613,
+          "reach_limit_native": 15.867395843671211,
+          "remaining_length_native": 1.3742229765745986,
+          "elbow_circle_candidates_native": [
+            [
+              28.13587833198372,
+              37.7773068607909
+            ],
+            [
+              34.400572798562216,
+              36.43218477562465
+            ]
+          ],
+          "two_link_length_feasible": true
+        },
+        "grip_secondary": {
+          "physical_hand_hypothesis": "right",
+          "wrist_world": [
+            3.357142857142857,
+            -14.125
+          ],
+          "wrist_native": [
+            36.0,
+            41.170212765957444
+          ],
+          "proposed_shoulder_native": [
+            45.95744680851064,
+            31.0
+          ],
+          "chain_reference_native": {
+            "upper": 8.06225774829855,
+            "forearm": 7.290424921144606
+          },
+          "shoulder_wrist_distance_native": 14.233199733340443,
+          "reach_limit_native": 15.352682669443155,
+          "remaining_length_native": 1.1194829361027114,
+          "elbow_circle_candidates_native": [
+            [
+              38.63440908663972,
+              34.37240545072142
+            ],
+            [
+              42.74059874982237,
+              38.3926915644651
+            ]
+          ],
+          "two_link_length_feasible": true
+        }
+      }
+    },
+    {
+      "name": "maximum_reference",
+      "reach_hypothesis": 25,
+      "tip_world": [
+        0,
+        -37
+      ],
+      "tool_rotation_degrees_hypothesis": 0,
+      "arms": {
+        "grip_primary": {
+          "physical_hand_hypothesis": "left",
+          "wrist_world": [
+            0.8392857142857143,
+            -27.767857142857142
+          ],
+          "wrist_native": [
+            33.0,
+            24.914893617021278
+          ],
+          "proposed_shoulder_native": [
+            29.95744680851064,
+            31.0
+          ],
+          "chain_reference_native": {
+            "upper": 7.0178344238090995,
+            "forearm": 8.84956141986211
+          },
+          "shoulder_wrist_distance_native": 6.803355761329146,
+          "reach_limit_native": 15.867395843671211,
+          "remaining_length_native": 9.064040082342064,
+          "elbow_circle_candidates_native": [
+            [
+              36.697472378333515,
+              32.955007753983054
+            ],
+            [
+              24.349425263430472,
+              26.780984196531534
+            ]
+          ],
+          "two_link_length_feasible": true
+        },
+        "grip_secondary": {
+          "physical_hand_hypothesis": "right",
+          "wrist_world": [
+            3.357142857142857,
+            -31.125
+          ],
+          "wrist_native": [
+            36.0,
+            20.914893617021278
+          ],
+          "proposed_shoulder_native": [
+            45.95744680851064,
+            31.0
+          ],
+          "chain_reference_native": {
+            "upper": 8.06225774829855,
+            "forearm": 7.290424921144606
+          },
+          "shoulder_wrist_distance_native": 14.172512751813521,
+          "reach_limit_native": 15.352682669443155,
+          "remaining_length_native": 1.1801699176296339,
+          "elbow_circle_candidates_native": [
+            [
+              42.7821439833556,
+              23.589368989852318
+            ],
+            [
+              38.58786514315481,
+              27.730555692835388
+            ]
+          ],
+          "two_link_length_feasible": true
+        }
+      }
+    }
+  ],
+  "occlusion_limit": "Mnear(0,-20) overlaps torso; Mfar(0,-37) overlaps hair. Steel head extends laterally, but actual normal-depth body guide must show ingress/contact/egress. No always-visible working point promise."
+}

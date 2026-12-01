@@ -1,0 +1,39 @@
+{
+  "scope": "TEST_ONLY envelope String-key repair and per-case context self-check; reader and34 exact negative reasons unchanged",
+  "source": {
+    "path": "res://tests/test_mining_family_v3_full_negatives.gd",
+    "sha256": "f5019b53b7b5f9e892a762a3c5f5d289f9081e97b2bc4d36228d732fde76551b"
+  },
+  "preserved_source05": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source06/test_mining_family_v3_full_negatives_v05.gd",
+    "sha256": "bc97f103c838d4125e8bef9e97e24f3bc387a1aa1c3053618e8f7bcd51d2fbed"
+  },
+  "delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source06/delta06.patch",
+    "sha256": "84d34ccc06f84b785a5e63f5ba06036faddf6092770452b738064ec0c73fe2e4"
+  },
+  "reader_unchanged": {
+    "path": "res://scripts/review/mining_family_v3.gd",
+    "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  },
+  "positive_test03_unchanged": {
+    "path": "res://tests/test_mining_family_v3.gd",
+    "sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2"
+  },
+  "root_failed_attempt02_preserved": {
+    "report": {
+      "path": "res://test-results/mining_v3_full_negatives02/report01.json",
+      "sha256": "66f5ffd32f1f592f289faf56ca2a538a8d611b788520c9f4eee89d3c861ecf90"
+    },
+    "case_count": 34,
+    "actual_reason_code_for_all": "invalid_v3_context",
+    "executed_by_root": true
+  },
+  "actual_change": [
+    "Use explicit String-key bracket insertion for the two keys absent from parsed payload: authority and family_gate. Dot insertion introduced StringName keys rejected by the unchanged JSON guard.",
+    "Before each intended negative validation, independently require V3._json_values(wrapped) and exact equality of stripped payload with reread pinned serialized authority. Failure records a context error and skips that case reader call."
+  ],
+  "expected_next_run": "34 cases,70 checks if all context checks and intended guards pass (previous36 checks plus34 context checks). No pass claimed before root execution.",
+  "verification_limit": "Source diff only; no engine/parse/CPU/GPU executed by this agent. Root must rerun in fresh bounded test-results output.",
+  "publication": false
+}

@@ -1,0 +1,3816 @@
+{
+  "direction": "right",
+  "direction_name": "E",
+  "fixture": "assets/art/action_v6/mining_east_physical_repair01/fixture_pending02.json",
+  "fixture_sha256": "8716a46bb58d4cdd54b3769059d86764fd73064b22b6c3c52d83d217a3e77c5d",
+  "revision": 3,
+  "source_refs": {
+    "assets/art/action_v6/mining_lunavale_tiers03/source_bindings01.json": "de1333c974ffc9917f5de2fd88b93c43871cbbb74d55a860cfb01776cebd8768",
+    "assets/art/action_v6/mining_lunavale_tiers03/preflight01.json": "e05320a1f4c488aecb819877de48ed8d6ea2987712d481d6c13becbd4916799f",
+    "docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/review01.json": "17b7fe418395c182c7e3cc7a90ca833c14b6594b6fd759e822b467616554a66c",
+    "docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a",
+    "assets/art/action_v6/mining_east_physical_repair01/fixture_pending02.json": "8716a46bb58d4cdd54b3769059d86764fd73064b22b6c3c52d83d217a3e77c5d",
+    "assets/art/action_v6/mining_east_physical_repair01/tool02/recipe_native01.json": "566e69fea69299c4f3dafc66ddc848bec470e5d30a94d9aea9e083b5368935f7",
+    "assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png": "4cbf58068a49bf8e221dde9145617fea0565c4b2154199cf4398962193786313",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/recipe_authored01.json": "8075287642896f3cc1bd08878f227074930ff747b90218a2a2de2646eebb9b97",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/service_call01.json": "ec80424e88a47091650c8ac0ac15a811f4184200620b4b3734263cac54826336",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/download_receipt01.json": "d4c5e9fffe4665caa232b28065f2ea873d039df860278a232a52ba03242d35dd",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/recipe_native01.json": "94f0a2b9eaf53d1ec101aeadb0bd0a28c19fbd16da03be4c8b24060d48cb7751",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/layers.npz": "c250c7d44b7659fdd8910c5fe79252629e27addf7a3d22dcb251343984e6598d",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/animation.gif": "0362f1f657a544c914fc4002048c9a22a9bf9b3c21b819015dc53db3bbeb2638",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/layers.npz": "5f72328d632e208a41f85a49ce7096b2d629fc208bd427c0c3af88b9036dccad",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/animation.gif": "929f86706757860bc6eda954bb20f27254ff2c5ed6be19fc964b6a40bfa054ad",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/layers.npz": "d01ec72cb6578b726abb25caaa8b1049eb0f90820f92dfa9079fe0054102c09a",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/animation.gif": "8a000be1fa140bd9f3ad9e0f93884a7517af56dfe3f738bbf07b715bce947708",
+    "assets/art/action_v6/mining_east_pilot01/layers01/body_base.png": "a1ac2ec36ebb605e791bb7f9081da32e0ea50269284b497f4c74e5f88601b84a",
+    "assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+    "assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "assets/art/motion_v3/hero/idle/right.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528"
+  },
+  "slot": [
+    40,
+    56
+  ],
+  "atlas_each_view": [
+    200,
+    56
+  ],
+  "views": [
+    "e-copper03",
+    "e-iron03",
+    "e-lunar03"
+  ],
+  "tiers": [
+    "copper",
+    "iron",
+    "lunar"
+  ],
+  "keys": [
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_copper03",
+      "key": 0,
+      "native_view_id": "e-copper03",
+      "pose": "raised",
+      "starter_equipment_literal": {
+        "key": 0,
+        "view_id": "e_load",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_load",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          0,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          24,
+          16
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          7,
+          10,
+          25,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.0,
+        "authored_key": "load",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fdb77dff",
+          "secondary": {
+            "interior_skin_pixel": [
+              41,
+              9
+            ],
+            "rgba": "#f39050ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_load",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            16
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "source_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "source_rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            17,
+            11
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_copper03",
+      "key": 1,
+      "native_view_id": "e-copper03",
+      "pose": "advance",
+      "starter_equipment_literal": {
+        "key": 1,
+        "view_id": "e_advance",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          40,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          23,
+          17
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          11,
+          24,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.21052631578947367,
+        "authored_key": "advance",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fac891ff",
+          "secondary": {
+            "interior_skin_pixel": [
+              48,
+              9
+            ],
+            "rgba": "#df8950ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            40,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            23,
+            17
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "source_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "source_rect": [
+        40,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            17,
+            12
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_copper03",
+      "key": 2,
+      "native_view_id": "e-copper03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 2,
+        "view_id": "e_contact",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          80,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          6
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          5,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.29473684210526313,
+        "authored_key": "contact",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+          "source_frame_index": 3,
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                40
+              ],
+              "rgba": "#fac891ff",
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                40
+              ],
+              "rgba": "#ffa36cff",
+              "visible": true
+            }
+          ]
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            80,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "source_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "source_rect": [
+        80,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            13,
+            7
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            18,
+            6
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_copper03",
+      "key": 3,
+      "native_view_id": "e-copper03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 3,
+        "view_id": "e_settle",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          120,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          6
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          5,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.37894736842105264,
+        "authored_key": "settle",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+          "body_source_sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+          "drawing_id": "19ea9f16-12da-4411-bd6d-a4e24c39a0a2",
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                42
+              ],
+              "actual_rgba": "#fac891ff",
+              "source_pixel_translated_rigidly": [
+                36,
+                40
+              ],
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                42
+              ],
+              "actual_rgba": "#ffa36cff",
+              "source_pixel_translated_rigidly": [
+                44,
+                40
+              ],
+              "visible": true
+            }
+          ],
+          "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+          "partitions_literal_complementary": true
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            120,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "source_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "source_rect": [
+        120,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            13,
+            7
+          ],
+          [
+            15,
+            6
+          ],
+          [
+            18,
+            6
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_copper03",
+      "key": 4,
+      "native_view_id": "e-copper03",
+      "pose": "recover",
+      "starter_equipment_literal": {
+        "key": 4,
+        "view_id": "e_recover",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          160,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          12
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          12,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.8421052631578947,
+        "authored_key": "recover",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#f39050ff",
+          "secondary": {
+            "interior_skin_pixel": null,
+            "role": "inactive; no distinct bare far palm observed; do not use the cream vertical garment/strap as a palm"
+          },
+          "inactive_secondary_placeholder": true,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            160,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            12
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+      "source_sha256": "614dde8df148361d7513b571c3a1a203800c1d29c7b8529fa95f95ebc56626f1",
+      "source_rect": [
+        160,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            19,
+            14
+          ],
+          [
+            18,
+            16
+          ],
+          [
+            17,
+            17
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_iron03",
+      "key": 0,
+      "native_view_id": "e-iron03",
+      "pose": "raised",
+      "starter_equipment_literal": {
+        "key": 0,
+        "view_id": "e_load",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_load",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          0,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          24,
+          16
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          7,
+          10,
+          25,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.0,
+        "authored_key": "load",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fdb77dff",
+          "secondary": {
+            "interior_skin_pixel": [
+              41,
+              9
+            ],
+            "rgba": "#f39050ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_load",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            16
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "source_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "source_rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            18,
+            12
+          ],
+          [
+            20,
+            12
+          ],
+          [
+            21,
+            13
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_iron03",
+      "key": 1,
+      "native_view_id": "e-iron03",
+      "pose": "advance",
+      "starter_equipment_literal": {
+        "key": 1,
+        "view_id": "e_advance",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          40,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          23,
+          17
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          11,
+          24,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.21052631578947367,
+        "authored_key": "advance",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fac891ff",
+          "secondary": {
+            "interior_skin_pixel": [
+              48,
+              9
+            ],
+            "rgba": "#df8950ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            40,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            23,
+            17
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "source_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "source_rect": [
+        40,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            18,
+            13
+          ],
+          [
+            19,
+            13
+          ],
+          [
+            20,
+            14
+          ],
+          [
+            21,
+            15
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_iron03",
+      "key": 2,
+      "native_view_id": "e-iron03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 2,
+        "view_id": "e_contact",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          80,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          6
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          5,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.29473684210526313,
+        "authored_key": "contact",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+          "source_frame_index": 3,
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                40
+              ],
+              "rgba": "#fac891ff",
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                40
+              ],
+              "rgba": "#ffa36cff",
+              "visible": true
+            }
+          ]
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            80,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "source_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "source_rect": [
+        80,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_iron03",
+      "key": 3,
+      "native_view_id": "e-iron03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 3,
+        "view_id": "e_settle",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          120,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          6
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          5,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.37894736842105264,
+        "authored_key": "settle",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+          "body_source_sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+          "drawing_id": "19ea9f16-12da-4411-bd6d-a4e24c39a0a2",
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                42
+              ],
+              "actual_rgba": "#fac891ff",
+              "source_pixel_translated_rigidly": [
+                36,
+                40
+              ],
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                42
+              ],
+              "actual_rgba": "#ffa36cff",
+              "source_pixel_translated_rigidly": [
+                44,
+                40
+              ],
+              "visible": true
+            }
+          ],
+          "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+          "partitions_literal_complementary": true
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            120,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "source_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "source_rect": [
+        120,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            12,
+            9
+          ],
+          [
+            12,
+            10
+          ],
+          [
+            13,
+            11
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_iron03",
+      "key": 4,
+      "native_view_id": "e-iron03",
+      "pose": "recover",
+      "starter_equipment_literal": {
+        "key": 4,
+        "view_id": "e_recover",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          160,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          12
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          12,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.8421052631578947,
+        "authored_key": "recover",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#f39050ff",
+          "secondary": {
+            "interior_skin_pixel": null,
+            "role": "inactive; no distinct bare far palm observed; do not use the cream vertical garment/strap as a palm"
+          },
+          "inactive_secondary_placeholder": true,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            160,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            12
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+      "source_sha256": "d5d919b5653bdc77e591ea312049559051cf332511539fbbe4f751b8f54b840f",
+      "source_rect": [
+        160,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            19,
+            15
+          ],
+          [
+            18,
+            17
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+      "key": 0,
+      "native_view_id": "e-lunar03",
+      "pose": "raised",
+      "starter_equipment_literal": {
+        "key": 0,
+        "view_id": "e_load",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_load",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          0,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          24,
+          16
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          7,
+          10,
+          25,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.0,
+        "authored_key": "load",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fdb77dff",
+          "secondary": {
+            "interior_skin_pixel": [
+              41,
+              9
+            ],
+            "rgba": "#f39050ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_load",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            16
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_load",
+          "visible": true,
+          "origin": [
+            43,
+            17
+          ],
+          "rotation": -0.24497866312686414,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            43,
+            17
+          ],
+          "secondary_hand": [
+            41,
+            9
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "source_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "source_rect": [
+        0,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            19,
+            11
+          ],
+          [
+            17,
+            11
+          ],
+          [
+            18,
+            12
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+      "key": 1,
+      "native_view_id": "e-lunar03",
+      "pose": "advance",
+      "starter_equipment_literal": {
+        "key": 1,
+        "view_id": "e_advance",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          40,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          23,
+          17
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          11,
+          24,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.21052631578947367,
+        "authored_key": "advance",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              64,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#fac891ff",
+          "secondary": {
+            "interior_skin_pixel": [
+              48,
+              9
+            ],
+            "rgba": "#df8950ff",
+            "role": "far hand, active secondary grip"
+          },
+          "inactive_secondary_placeholder": false,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            40,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            23,
+            17
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_advance",
+          "visible": true,
+          "origin": [
+            45,
+            17
+          ],
+          "rotation": 0.35877067027057225,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            45,
+            17
+          ],
+          "secondary_hand": [
+            48,
+            9
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "source_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "source_rect": [
+        40,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            18,
+            12
+          ],
+          [
+            17,
+            12
+          ],
+          [
+            18,
+            13
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+      "key": 2,
+      "native_view_id": "e-lunar03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 2,
+        "view_id": "e_contact",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          80,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          6
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          5,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.29473684210526313,
+        "authored_key": "contact",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              192,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+          "source_frame_index": 3,
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                40
+              ],
+              "rgba": "#fac891ff",
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                40
+              ],
+              "rgba": "#ffa36cff",
+              "visible": true
+            }
+          ]
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            80,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_contact",
+          "visible": true,
+          "origin": [
+            36,
+            40
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            36,
+            40
+          ],
+          "secondary_hand": [
+            44,
+            40
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "source_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "source_rect": [
+        80,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            16,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+      "key": 3,
+      "native_view_id": "e-lunar03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 3,
+        "view_id": "e_settle",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          120,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          6
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          5,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.37894736842105264,
+        "authored_key": "settle",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "tool": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+          "body_source_sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+          "drawing_id": "19ea9f16-12da-4411-bd6d-a4e24c39a0a2",
+          "witnesses": [
+            {
+              "role": "primary",
+              "native": [
+                36,
+                42
+              ],
+              "actual_rgba": "#fac891ff",
+              "source_pixel_translated_rigidly": [
+                36,
+                40
+              ],
+              "visible": true
+            },
+            {
+              "role": "secondary",
+              "native": [
+                44,
+                42
+              ],
+              "actual_rgba": "#ffa36cff",
+              "source_pixel_translated_rigidly": [
+                44,
+                40
+              ],
+              "visible": true
+            }
+          ],
+          "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+          "partitions_literal_complementary": true
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            120,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_settle",
+          "visible": true,
+          "origin": [
+            36,
+            42
+          ],
+          "rotation": 1.5707963267948966,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            36,
+            42
+          ],
+          "secondary_hand": [
+            44,
+            42
+          ],
+          "secondary_active": true
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "source_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "source_rect": [
+        120,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            16,
+            6
+          ],
+          [
+            14,
+            6
+          ],
+          [
+            13,
+            7
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+      "key": 4,
+      "native_view_id": "e-lunar03",
+      "pose": "recover",
+      "starter_equipment_literal": {
+        "key": 4,
+        "view_id": "e_recover",
+        "equipment_id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+        "equipment_dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "source": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "rect": [
+          160,
+          0,
+          40,
+          56
+        ],
+        "grip_primary": [
+          14,
+          32
+        ],
+        "grip_secondary": [
+          14,
+          24
+        ],
+        "working_edge": [
+          20,
+          12
+        ],
+        "scale_height": 56,
+        "segments_present": true,
+        "segments_literal": [
+          {
+            "rect": [
+              0,
+              0,
+              40,
+              33
+            ],
+            "depth_offset": 0
+          },
+          {
+            "rect": [
+              0,
+              33,
+              40,
+              23
+            ],
+            "depth_offset": -20
+          }
+        ],
+        "tool_literal": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          8,
+          12,
+          21,
+          35
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "start_phase": 0.8421052631578947,
+        "authored_key": "recover",
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          },
+          {
+            "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+            "rect": [
+              256,
+              0,
+              64,
+              64
+            ],
+            "depth": 20
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "palm_provenance": {
+          "primary_rgba": "#f39050ff",
+          "secondary": {
+            "interior_skin_pixel": null,
+            "role": "inactive; no distinct bare far palm observed; do not use the cream vertical garment/strap as a palm"
+          },
+          "inactive_secondary_placeholder": true,
+          "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            160,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            12
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "body_tool_transform_literal": {
+          "view_id": "e_recover",
+          "visible": true,
+          "origin": [
+            29,
+            45
+          ],
+          "rotation": 1.3089969389957472,
+          "depth": 10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            29,
+            45
+          ],
+          "secondary_hand": [
+            29,
+            45
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+      "source_sha256": "91d20038ed62214f34d12f3fd598455df1c22d6c3fe390871c2e09fe8e02de18",
+      "source_rect": [
+        160,
+        0,
+        40,
+        56
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            19,
+            14
+          ],
+          [
+            18,
+            15
+          ],
+          [
+            18,
+            16
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    }
+  ],
+  "native_transport_ms": [
+    100,
+    40,
+    40,
+    220,
+    80
+  ],
+  "gameplay_duration_contact_ms": [
+    475,
+    140
+  ],
+  "palette": {
+    "ink": "#242a2a",
+    "wood_dark": "#593b29",
+    "wood_mid": "#8b5b34",
+    "wood_light": "#bd8a4e",
+    "copper_steel_dark": "#a4542e",
+    "copper_steel_mid": "#e9934e",
+    "copper_steel_light": "#ffd48a",
+    "copper_facet": "#c36a36",
+    "copper_eye": "#7f442c",
+    "iron_steel_dark": "#566873",
+    "iron_steel_mid": "#c2cfd4",
+    "iron_steel_light": "#f0eee0",
+    "iron_facet": "#8095a2",
+    "iron_eye": "#46575f",
+    "lunar_steel_dark": "#414968",
+    "lunar_steel_mid": "#8d96c6",
+    "lunar_steel_light": "#d6dcf1",
+    "lunar_facet": "#63dcd3",
+    "lunar_eye": "#53577d"
+  },
+  "allowed_changes": "Authored internal metal color planes only; exact alpha, wood, ink, anchors, edge, body and assembly contract.",
+  "mask_implementation": "Single native tool layer; no collar, overlay raster, added body or local renderer.",
+  "model_not_native_output": false,
+  "postraster_and_artistic_QA_pending": true,
+  "publication": false
+}

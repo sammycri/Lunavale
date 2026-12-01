@@ -1,0 +1,88 @@
+{
+  "kind": "stone",
+  "footprint": "2x2",
+  "intent": "One wide asymmetric boulder with a long broken rear ridge, unequal connected crown planes, distinct left dark/front middle/right deep faces and1px authored fracture landmarks. Same own stone light/ramps/density; no resize, mirror, tiling or four repeated small rocks.",
+  "own_mass_outline_native": [
+    [
+      5,
+      36
+    ],
+    [
+      8,
+      22
+    ],
+    [
+      16,
+      12
+    ],
+    [
+      28,
+      9
+    ],
+    [
+      43,
+      10
+    ],
+    [
+      59,
+      11
+    ],
+    [
+      68,
+      19
+    ],
+    [
+      74,
+      30
+    ],
+    [
+      76,
+      43
+    ],
+    [
+      73,
+      55
+    ],
+    [
+      65,
+      64
+    ],
+    [
+      52,
+      72
+    ],
+    [
+      36,
+      74
+    ],
+    [
+      22,
+      70
+    ],
+    [
+      11,
+      61
+    ],
+    [
+      6,
+      49
+    ]
+  ],
+  "design_constraints": [
+    "One continuous native80px mass, no reused small pixels or repeated silhouette quadrants.",
+    "All alpha will fit64x64 reservation after single global raster transform; support centroid maps to exact reservation center.",
+    "Native opaque span must exceed32world along both axes; large canvas alone is not size proof.",
+    "Geometry follows actual returned opaque stone surface, not the tile marker, tool arc or desired spark coordinate.",
+    "Sort uses front ground-support edge, not canvas-bottom or roof-like alpha. Candidate40,68 must be confirmed against returned pixels.",
+    "Fracture nodes provide future E2 landmarks only; no damaged/broken/drop states authored now."
+  ],
+  "known_risks": [
+    "Four planned cell clamped points are distinct, but mathematicalclamp is not visual metal/spark approval.",
+    "NW/NE clamp distances about1.79/1.99world in the planned shape; verify actual alpha/margin and geometry at the corresponding edges.",
+    "A broad crown must read as natural rock volume in1x, not a cube, button, four pebbles or flat terrain plate.",
+    "New sort and footprint require real approach/counterplane/occlusion cases; old small±4 cases cannot automatically prove opposite planes.",
+    "Keep all small sources, body profile, Main, tests and normal catalogs unchanged."
+  ],
+  "blocked_until": "Root explicit drawing release after the three small materials pass actualMain contact. Snapshot69 ended; JSONpreparation is authorized, not PixelLab.",
+  "source_policy": "Only original deterministic native polygon/path recipe and own preserved stone palette. Previous stone1x1 supplies language, never scaled/copied pixel data."
+}

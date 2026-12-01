@@ -1,0 +1,38 @@
+{
+  "status": "REJECTED_BEFORE_RENDER_NO_ID_OR_OUTPUT",
+  "operation_type": "pixelart_workbench.draw",
+  "request": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native05/request_proposed01.json",
+    "sha256": "7e3cf16d5429775b2a694549343fa1ffa5c01ce540c56c2f38bf95602536a3dd"
+  },
+  "receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native05/receipt_draw01.json",
+    "sha256": "ea63a3c7e52b7953fea66836c0615f14fa4adcc1e5976960f38f0c60862dd674"
+  },
+  "source": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/candidate01.png",
+    "sha256": "9e8841fe7dc9a2ab5ed527a17b1db311a5ece245d5da1a443db79c70db9b1ea1"
+  },
+  "exact_error": "Source partition leaves 3 visible pixels unassigned",
+  "service_statement": "nothing was rendered",
+  "source_operation_id": null,
+  "output_PNG": null,
+  "output_NPZ": null,
+  "operations_sent": 1,
+  "AI": 0,
+  "included_generations": 0,
+  "USD": 0,
+  "automatic_retry": false,
+  "before": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native05/balance_before01.json",
+    "sha256": "4c3877fa7b0ec0d73e0866126eb9accda2b29ce3a357c4f3fd68a03dc68b063c"
+  },
+  "after": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native05/balance_after01.json",
+    "sha256": "4c3877fa7b0ec0d73e0866126eb9accda2b29ce3a357c4f3fd68a03dc68b063c"
+  },
+  "preflight_limit": "The proposal matched FIRST ownership and protected complement but did not test the renderer requirement that every visible source pixel belongs to some part, including the discarded three. Omission of a part is rejected even when intentionally removing pixels.",
+  "root_notified": true,
+  "no_atlas_profile_engine": true,
+  "no_followup_operation_authorized": true
+}

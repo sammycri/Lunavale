@@ -1,0 +1,98 @@
+{
+  "status": "CONTRACT_CAUSE_CONFIRMED_NO_ART_OPERATION",
+  "describe_draw": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native_plan02/describe_draw01.json",
+    "sha256": "0a2b64ca1e8a9205bb3d577de3772d61db6d7ebdac589974b1aa8e5febf7f6df"
+  },
+  "contract_quote": "each visible pixel belongs to the FIRST selection that matches it",
+  "failure_receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native01/receipt_draw01.json",
+    "sha256": "013f67d8d981f92d9fb03d9ec9dd73f9051899fff545b8db74862d94a5b0eba8"
+  },
+  "actual_error": "Empty source part: neck_join; nothing rendered; no ID",
+  "source_row30_opaque_count": 15,
+  "source_row43_x0_to39_opaque_count": 18,
+  "old_firstmatch_resolved_counts": {
+    "head_neck": 411,
+    "torso_shoulders": 214,
+    "literal_lower": 238,
+    "neck_join": 0,
+    "waist_join": 0,
+    "retracted_arms": 189
+  },
+  "causal_mechanism": "Original selections claimed row30 in torso_shoulders and row43 in literal_lower before later neck_join/waist_join; parser empties neck_join. Emptywaist is additionally predicted from the same documented rule, not a second observed server rejection.",
+  "why_previous_local_preflight_missed": "It extracted every selected region independently and composited those layers; it therefore permitted shared source pixels contrary to FIRST-match ownership. Coverage of the four main masks did not validate the two duplicate seam selections.",
+  "successful_NW_reference": {
+    "recipe_server": {
+      "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/settle03_native01/recipe_server01.json",
+      "sha256": "c76e118b5e06ddd63dd97599f243a081c4d9332cea185da26dc66d98d20fddca"
+    },
+    "receipt": {
+      "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/settle03_native01/receipt_draw01.json",
+      "sha256": "2b944d05babf584255d4ce1bfada7a85a46c58d77144109fec6110099088d853"
+    },
+    "actual_native_PNG": {
+      "path": "res://assets/art/action_v6/mining_northwest_lowered_pilot01/settle03_native01/candidate01.png",
+      "sha256": "738c8c82a66d5965f39021330625936c77ad741161268cef909233c32240d805"
+    },
+    "drawing_id": "60513e20-2418-4124-8780-913b99721a6a",
+    "selection_regions": {
+      "upper_body": {
+        "regions": [
+          [
+            0,
+            0,
+            63,
+            33
+          ]
+        ]
+      },
+      "literal_lower": {
+        "regions": [
+          [
+            0,
+            35,
+            63,
+            63
+          ]
+        ]
+      },
+      "discarded_compression_row": {
+        "regions": [
+          [
+            0,
+            34,
+            63,
+            34
+          ]
+        ]
+      }
+    },
+    "manual_seam_draw": [
+      {
+        "op": "pixels",
+        "pixels": [
+          [
+            19,
+            34,
+            "own_source_seam_ink"
+          ]
+        ]
+      }
+    ],
+    "difference": "Disjoint source selections; its extra seam was a native pixel command, not a second overlapping selection."
+  },
+  "correction02": "Remove only the two duplicate selections, keep their nodes/layers/at unchanged, replace their copy commands with33literal native pixel writes. Existing four source masks are unchanged and disjoint.",
+  "not_changed": [
+    "sourceRGBA",
+    "sourceparts4",
+    "alloffsets",
+    "bodyandarmgeometry",
+    "nativeprotected_regions",
+    "expectedcompositeRGBA",
+    "timing",
+    "equipment",
+    "actor/target"
+  ],
+  "no_retry_or_draw_performed": true
+}

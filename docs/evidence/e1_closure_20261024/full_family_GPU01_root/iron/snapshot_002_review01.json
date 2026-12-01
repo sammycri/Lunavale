@@ -1,0 +1,104 @@
+{
+  "schema": "eight_starter_joint_GPU_visual_qa01",
+  "scope": "Joint visual review of eight starter-only directions from pinned manifest_ready04, real GPU board960x540, literal1x/2x slots, two60Hz sampled cycles. This is a starter visual basis, not the complete8views x4tiers family.",
+  "manifest_path": "docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json",
+  "manifest_sha256": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a",
+  "bench_sha256": "21c50040a4c57b6c765283a6bca356bd7f780b2a52572077ddf5c2d147ff0f4f",
+  "approved_starter_master_visual": true,
+  "approved_starter_family_visual": true,
+  "approved_for_next_tier_derivation": true,
+  "approved_complete_family": false,
+  "approved_family_visual": false,
+  "approved_rig": false,
+  "approved_other_tiers": false,
+  "approved_master": false,
+  "approved_world_contact": false,
+  "approved_devices": false,
+  "publication": false,
+  "integrity": {
+    "passed": true,
+    "failures": [],
+    "PNGs_and_readback_verified": 73,
+    "external_sources_verified": 269,
+    "internal_pins_verified": 74,
+    "snapshots_verified": 5,
+    "direction_key_bindings": 40,
+    "cycles_pixel_identical": true,
+    "idle_restored": true,
+    "expected_headless_exit": 1,
+    "headless_result": "Graphical renderer required after pinned gate validation. Expected refusal after loader validation, not an art failure.",
+    "GPU_exit": 0,
+    "GPU_log_clean": true
+  },
+  "focus": {
+    "sampled_window_focused_true": 73,
+    "sample_count": 73,
+    "continuous_focus_acquisition_or_loss_latch": false,
+    "limit": "The immutable bench only samples DisplayServer.window_is_focused at captures. No initial acquisition or sticky continuous loss latch is present; no Main v2 focus guarantee is inherited."
+  },
+  "personal_visual_inspection": {
+    "original_full_board_frames": [
+      0,
+      1,
+      7,
+      10,
+      13,
+      15,
+      25,
+      29,
+      30
+    ],
+    "full_board_scale": "Actual viewport slots at1x and2x, shown at native960x540.",
+    "ES_critical_crops": "12selected E/S states: K0,K1,K2,K3,K4,idle, literal native1x screen crops and NEAREST3x enlargement. Same fixed crop rectangle per direction, no pose fitting or art edit.",
+    "coverage_limit": "Representative all-key comparisons of all8 directions; not a claim to visually inspect all73 originals individually or conduct separate live playback. The second captured cycle was verified pixel-identical."
+  },
+  "visual_findings": {
+    "identity_silhouette_projection": "The same hero reads consistently across the8 orientations, with comparable body scale and distinct facing. Metal head and shaft remain recognizable as the starter pickaxe across the joint key comparisons; directional foreshortening changes the visible head profile without a detached or stretched head in the inspected samples.",
+    "ES": "E K0/K1 show the raised shaft and curved metal head; K2/K3 keep a compact side profile beyond the hands. S K0/K1 show the curved mass to the right of the hair, and K2/K3 show the shaft descending to the lower/front head. The isolated tool reading survives the joint comparison and native1x view.",
+    "occlusions": "N has substantial tool occlusion by the back/body in K2/K3/K4; S hides the tool in authored K4 recovery. These are plausible directional/self-occlusions in this bench. No claim of complete tool visibility, exact palm coverage or exact optical world contact is made.",
+    "phase_order_idle": "The5 authored held keys follow preparation, downstroke/contact hold and recovery in the inspected joint sequence. Abrupt pose changes remain the authored discrete-key style; continuous arc/temporal smoothness is not certified by still inspection. Return to own idle is visually clean; no floating duplicate or residue is seen, and idle byte equality was verified.",
+    "other_six": "SE,SW,W,NW,N,NE were compared beside revised E/S for identity, silhouette, projection and phase order despite being literal prior inputs. Their acceptance here is a new joint visual comparison, not automatic transfer of previous gates.",
+    "separate_tool_substitution": "All8 fixtures keep tool projection PNGs disjoint from body-layer textures, and the captured40direction/key bindings resolve the pinned candidates. A tool can be replaced through its separate equipment source without repainting the body; any future tier still needs its own anchor, projection, occlusion and visual validation."
+  },
+  "limits": "This board has no arena/mineral, HP/energy/rewards, save/catalog integration, Main gameplay, world-contact optics or device matrix.140/190ms are logical board markers first sampled at150/200ms;475ms endpoint first sampled483.333ms. Acceptance authorizes only the next tier derivation from this starter visual basis; resulting tiers, full family, rig, world/device checks and normal publication remain unapproved.",
+  "blockers": [],
+  "evidence_refs": [
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU01_root/report01.json",
+      "sha256": "21f542dc7d62ee2b28fd9c0ba08562a8a389c791834c1063fb5aef38a2be4737"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU01_root/execution01.json",
+      "sha256": "b24fbc000364c56dc1b54bc0874ec72d1e66a9920f28da9f477f26763d848eae"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU01_root/GPU_console01.txt",
+      "sha256": "1e60ce3a15adf5d15c5e557367167ffd13a831bb99217d2ad8106906b366de32"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU01_root/pinned_loader_headless_console01.txt",
+      "sha256": "1d921462e6abaeadcdd71492ff9ae6a7aac85a8d62bcde95a367a57eb263a6ab"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json",
+      "sha256": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/source_qa01/review01.json",
+      "sha256": "44d0e8f8e99b3b6154b110f15a05964a647e25389e9a602b2e8b76ee0ad3897b"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/integrity01.json",
+      "sha256": "cff7300e11e9edf440d1767d473d526c22388eae96325a4e454b4e5c32a68112"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/ES_critical_literal_native01.png",
+      "sha256": "6201722d78a8436653d872b9741a7f67261d877b54bcd8d537994c04a8c64b99"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/ES_critical_literal_nearest3x01.png",
+      "sha256": "a2d5d228d0744c0c3c1c29c786f164bb5fb36ffcf86f3625cc4e1c842c0c7f48"
+    }
+  ],
+  "reviewer_actions": "Filesystem, Pillow literal evidence crops and local image inspection only. No engine, desktop, service, source/fixture/art edit, prior gate change or publication action."
+}

@@ -1,0 +1,11 @@
+# E/source4 — revisão independente da seleção01
+
+21/10/2026. **Parecer favorável de autoria temporal restrita pelos dois primeiros loops; pode seguir ao controlador.** Não aprova deslocamento, seleção de fase, cobertura adicional ou publicação. A terceira repetição tem uma falha de fronteira do harness e fica excluída deste aceite.
+
+Li `candidate.json`, a strip nativa, os PNGs consecutivos25–35 e133–143 e a sequência do filme30Hz por esses quadros/timestamps. Original4→fonte1→4→5→6→7→idle faz uma única descida/plantada: a ligação1→4 é o maior salto, mas o pé avançado chega ao chão e o joelho traseiro se recolhe, sem reabrir a passada2/3 excluída. Em6→7 o tronco se ergue enquanto o apoio fica na linha; não vi sola deslizando, uma nova passada ou perda de volume que obrigue outra geração. Braços fecham progressivamente, e cabeça, jaqueta e botas mantêm identidade em1×. É uma sequência curta; a ligação1→4 deve voltar a ser observada com a câmera em movimento e a origem real do controlador, sem compensar seus pixels ou registro.
+
+As entradas26→27 e80→81 têm diferença zero no crop fixo `(202,270,96,100)`, ocupado por612pixels que não são fundo/linhas; não são comparações de vazio. Saída33 já usa idle original e34 mantém o mesmo desenho. Os17arquivos acompanhados coincidem antes/depois/snapshot/disco desta revisão;180PNGs e filme180quadros/30fps/6s. Metadados completos da origem e saída permanecem intactos, inclusive registro0,1 da corrida e0,0 do idle.
+
+**Limite real da terceira repetição:** por arredondamento de `fposmod`,135 continua `run/source5`, em vez de entrar em candidata0/original4;136 já mostra candidata1. A comparação134→135 tem591pixels diferentes. Não existem três emendas iguais nesta tomada. Isso é um defeito da bancada histórica, não evidência de um defeito novo do controlador, e não foi corrigido/reexecutado sobre o registro. Os dois primeiros loops contêm todos os sete desenhos na ordem proposta e sustentam apenas o parecer restrito acima.
+
+Leitura rastreável em `independent_temporal_review/audit.json`, `ffprobe.json`, `consecutive25_35_1x.png` e `selected_4x.png`. A ampliação nearest serve para inspecionar os mesmos pixels renderizados; o julgamento de legibilidade também usou as pranchas1×. Nenhuma fonte, metadata, Main, teste normal ou arte foi alterada.

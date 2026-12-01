@@ -1,0 +1,11 @@
+# Matriz real de cobre 2×2 — starter60, 12 pares
+
+A fonte `tests/test_copper_large_visual_matrix.gd` é um sibling novo que herda a fonte Main02 executada e congelada (`84f2…`). A execução funcional Main02 teve383 verificações, quatro gestos, três cenas e nenhuma falha, com revisão independente62/0. Ela já prova os saves parcial/removido e os dois Continue para os mesmos PNGs e família. O [adendo02](../../e1_copper2x2_20261029/runtime_art_QA01/addendum02.md) mantém esse fluxo separado da matriz visual.
+
+A matriz percorre os12 pares do protocolo em cenas e progressos novos. Mapeia os caminhos exteriores de todos os minérios grandes realmente gerados antes de escolher um com perímetro completo. O mesmo ordinal precisa atender às quatro células em todos os casos. As duas picaretadas usam o HP2 real, seguido de gesto vazio; não há arena, HP20, reposicionamento ou alteração de inimigos. O Main normal usa a família publicada8×4, tier starter e60 atualizações por segundo. A revisão explícita instala as duas variantes cobre1×1 e2×2 em cada cena.
+
+O autor não executou motor. A fonte fica pronta para a coordenação executar primeiro em headless, apenas com `--evidence-root=res://test-results/<pasta-nova>`. Esse modo registra cronologia e comportamento, sem PNGs nem prova GPU. Um acesso bloqueado ou interrompido é falha/incompleto; a consulta não aprova a direção.
+
+`--capture` exige renderer gráfico e janela em foco. Registra todos os ticks dos três ciclos e o idle de aproximação no viewport original960×540. Preserva pixels, formato, SHA antes do encoder, PNG integral, conferência de reabertura e guarda persistente de foco. A cronologia registra phase/key reais, origem/heading/célula do intent, pés/câmera, reserva/face/sort, feedback, tokens, pendências e partição de oclusão. A geometria do minério antes da quebra é uma referência explicitamente nomeada nos quadros posteriores; não é uma entidade sintética redesenhada após a remoção.
+
+O desktop continua ocupado. Não há captura autorizada agora. Mesmo uma execução headless verde não aprova contato óptico, faísca, oclusão ou publicação; a revisão precisará abrir os PNGs GPU reais quando a janela estiver livre. Não se altera a arte, o catálogo normal, o gerador padrão, a família de mineração nem os testes anteriores.

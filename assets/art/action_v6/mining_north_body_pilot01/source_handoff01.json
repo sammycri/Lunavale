@@ -1,0 +1,36 @@
+{
+  "profile_source": {
+    "path": "res://assets/art/action_v6/mining_nw_contact01/integration01/profile_pending01.json",
+    "sha256": "6f953cdabc391405d3570c3866f8e145038761a5b7bff860a54aadb6a2bb47a6"
+  },
+  "clip_patch": {
+    "path": "res://assets/art/action_v6/mining_north_body_pilot01/clip_patch_handoff01.json",
+    "sha256": "973b05eb11b9102ec024928552100525e2dd7c52947bac5e67b295793caf6447"
+  },
+  "dataset_id": "BL01105_north_body_pilot01",
+  "scope": "ONE new N five-pose body atlas and fixed behind-body tool composition proposal. No profile built, no runtime/pointer/publication change.",
+  "source_count_before": 50,
+  "source_count_expected_after": 49,
+  "source_manifest": {
+    "path": "res://assets/art/action_v6/mining_north_body_pilot01/raw01_manifest.json",
+    "sha256": "0df2c879bcc604368617ae39ee725e4983e4c9df64c0263abda289637aed362c"
+  },
+  "atlas_guards": {
+    "path": "res://assets/art/action_v6/mining_north_body_pilot01/atlas01/guards01.json",
+    "sha256": "8dad7903508b9dc7fe0041871cee015368f202723c9c2184c637e79a8dd0ed3f"
+  },
+  "AI_cost_included": 3,
+  "AI_cost_usd": 0,
+  "native_free_operations": 1,
+  "native_usd": 0,
+  "source_layers_and_experimental_rig_approved": false,
+  "publication_approved": false,
+  "reason_single_body_layer": "Raw source already contains complete anatomical occlusion of the behind-body shaft. No arbitrary cuff/torso split and no empty front layer.",
+  "limits": [
+    "K2/3 primary positions are explicitly occluded projections, never observed palms.",
+    "All tool.visible flags are true: post-stroke hiding is intended to follow actual body occlusion, not a visibility flag.",
+    "47/56 actual composition may retain tiny metal/shaft residue, especially K3/K4; this must be read and can retain the proposal.",
+    "Nlong K2 is a projection hypothesis based on the forward arm stroke, not a target-fit or contact approval.",
+    "No actual composed PNGs or Main cycle exist for this proposal."
+  ]
+}

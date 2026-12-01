@@ -1,0 +1,19 @@
+{
+  "source_id": "60ded32c-8f35-4549-b809-8becab0a855d",
+  "status": "prepared_not_sent",
+  "affected_existing_cells": [
+    {
+      "id": "N39",
+      "phase": 0.4,
+      "frame": 1
+    },
+    {
+      "id": "N45",
+      "phase": 0.475,
+      "frame": 7
+    }
+  ],
+  "included": 0,
+  "usd": 0,
+  "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+}

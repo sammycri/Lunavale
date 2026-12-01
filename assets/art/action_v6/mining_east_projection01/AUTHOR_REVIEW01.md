@@ -1,0 +1,17 @@
+# E nova — leitura autoral do primeiro raster
+
+23/10/2026. Fonte nativa `tool01/source01.png`, SHA `2747b36c27e895ccdd0572be11bcd7b3d68d3708981dd45e916195a6faa25820`, drawing `3c4dd82f-04ae-4ea3-8ca2-45f3bbdbc71b`. Root executou uma operação nativa gratuita: recibo real confirma1native/0AI/US$0 e o pin exato do service_call. A receita e o pedido não foram modificados depois de enviados.
+
+Li a fonte real e a pranchaE nova/W/SW/E antiga em1×, além da ampliação nativa8×. A nova E parece próxima da família em massa visual: cabeça compacta no preparo, volume oblíquo distinto no contato e projeção curta no recolhimento. Mantém ponta curva longa, contraponta menor e encaixe; não é a mesma cabeça aberta/haste longa repetida do antigo744523. A cauda termina perto da pega. Essa leitura isolada não permite afirmar que a discrepância em composição com os corpos está resolvida, nem que a mudançaK1→K2 ouK3→K4 seja temporalmente natural.
+
+O PNG200×56RGBA contém quatro desenhos em cinco slots40×56; K2/K3 são literalmente iguais como planejado. Cada quadro tem um componente8conexo, sete cores próprias exatas, alpha binário e borda livre. NPZ de uma camada5×56×40×4 recompõe todos os pixels do PNG. Os dois grips locais14,32/14,24 são `wood_mid` opaco nas cinco chaves. A flag corporal da segunda mão continua ativa nas quatro primeiras e inativa emK4; opacidade da guia não inventa mão corporal.
+
+O último contorno está emy34, duas linhas apósP32. A madeira propriamente dita se projeta1pixel além deP; o contorno completo estende2, sem alegar o mesmo comprimento euclidiano de todo raster oblíquo de outra vista. Pixels opacos por pose163/149/147/147/122 e aço26/23/28/28/27 são observações, não alvos de equivalência ou aprovação. Não reduzi a fonte por escala nem reproduzi contagens daW.
+
+Após ler os pixels reais, selecionei os endpoints opacos da ponta longa como working-edge: [24,16], [23,17], [20,6], [20,6], [20,12]. Todos são contorno242a2a opaco ligado à face de aço em até dois passos8conexos. São fatos do desenho; **não conferem contato visual no mundo**, nem foram calculados para coincidir com alvo/célula. Aresta nova precisa de bancada/ciclo/Main próprio, mantendo o corpo/rig59858 sem fitting.
+
+`source_receipt01.json` contém a inspeção detalhada por chave. `receipt01.json` é sua adaptação declarada ao esquema do builderv3, com PNGSHA, hashesRGBA dos slots, crops e P/S/arestas factuais. Não foi gerado fixture por esta frente e esses recibos não têm aceite artístico embutido. Transporte480ms é separado de gameplay475/140ms.
+
+O recibo de organização da preparação foi finalizado depois que o resultado da root chegou simultaneamente: a asserção anterior de fonte ausente falhou e não produziu documento com datação falsa. O pin do pedido já enviado e verificado no reciboMCP permaneceu igual. Um primeiro lookup do auditor pediu o clock no manual em vez de constraints; foi corrigido sem mudar PNG, pedido ou regra. Ambas as ocorrências estão registradas em arquivos próprios.
+
+Encaminho a fonte para montagem e QA independente, sem autoaprovação. O próximo gate deve julgar a escala aparente com mãos/oclusão, head pitch, contato e retirada no corpo47; depois repetir a revisão conjunta dos oito starters. A fonteE744523, seus aceites focais e o master antigo retido continuam preservados. Sem outra operação, nova geração, corpo, timing/controller, tier, reader familiar, cobertura ou publicação.

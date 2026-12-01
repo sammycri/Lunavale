@@ -1,0 +1,3 @@
+Meu parecer estático anterior fica retido por um defeito corporal que não identifiquei na leitura: os três pixels de contorno em(42,51),(43,51),(44,51), todos #060303ff, formam um componente8 separado do corpo de1.032 pixels. A fonte03 e a04 são byte idênticas; a correção de classificação Body não causou nem removeu esse resíduo.
+
+Preservo o parecer anterior como histórico. As observações sobre pegas e posição da ferramenta não bastavam para declarar o corpo limpo. Proponho somente a cópia nativa literal dos4.093 RGBA restantes, sem os três pixels soltos, numa camada Body própria; nenhuma pose, ferramenta, alvo, pivô ou tempo muda. Pedido e fonte exatos estão no plano sibling. Nenhuma operação de arte foi enviada nesta preparação.

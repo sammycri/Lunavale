@@ -1,0 +1,18 @@
+{
+  "method": "PixelLab v3 reference, then temporal template animation; existing included generations only",
+  "creation_parameters": {"mode": "v3", "body_type": "humanoid", "size": 64, "view": "low top-down"},
+  "hero": {
+    "reference": "res://assets/art/motion_v3/hero_reference64.png",
+    "description": "Same exact young adult male farmer hero from reference, tousled brown hair, teal open jacket with gold cuff edges, cream shirt, olive brown trousers, brown leather boots, brown shoulder satchel. Empty hands, no tool and no weapon. Keep exact identity and pixel style. Neutral idle standing straight, both feet planted close beneath hips, arms relaxed. Eight correct low top-down orientations, consistent scale and foot baseline."
+  },
+  "rony": {
+    "reference": "res://assets/art/motion_v3/rony_reference64.png",
+    "description": "Same exact individual Rony the frog knight from reference. Green frog, big golden orange eyes, cream mouth, red scarf, navy blue tunic with gold trim and tiny gold emblem, small silver shoulder plates, brown belt, empty hands. Neutral idle, two feet planted next to one another under hips, no raised knee and no wide stance. Preserve identity and native pixel palette in all eight directions, low top-down 2D RPG."
+  },
+  "clovis": {
+    "reference": "res://assets/art/motion_v3/clovis_reference64.png",
+    "description": "Preserve this exact individual: Clovis, friendly ancient round bipedal robot from Lunavale. Ivory cream rounded armor shells with bronze brown joints and hands, two glowing cyan eyes, cyan diamond crystal in chest, small moss patch and pink flowers on his right shoulder. Empty hands relaxed down; both feet planted close beneath hips, neutral idle. Eight true low top-down orientations, no weapon and no wide gait stance. Keep identity, palette and proportions from reference."
+  },
+  "walk": {"mode": "template", "template_animation_id": "walking-8-frames", "animation_name": "walk", "characters": ["hero", "rony", "clovis"], "directions": ["south", "south-east", "east", "north-east", "north", "north-west", "west", "south-west"]},
+  "dash": {"mode": "template", "template_animation_id": "running-8-frames", "animation_name": "dash", "characters": ["hero"], "directions": ["south", "south-east", "east", "north-east", "north", "north-west", "west", "south-west"]}
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "release70_fail_closed_rollback01",
+  "failed_run": "res://test-results/mining_v3_release70_01/report01.json",
+  "failed_suite": "test_mining_family_precision",
+  "cause": "Legacy precision harness validates actual v3 raw profile with v1-only Family.validate_profile, rejecting invalid_schema before the precision sweep. Preserve test and add schema-aware successor with unchanged sweep.",
+  "old_pointer_restored": true,
+  "restored_sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+  "normal_catalog_still_exact_v1_v3": true,
+  "report_files_restored_by_runner": true
+}

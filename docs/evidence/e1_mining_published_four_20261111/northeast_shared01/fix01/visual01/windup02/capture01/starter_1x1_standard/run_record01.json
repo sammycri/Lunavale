@@ -1,0 +1,55 @@
+{
+  "script": "res://tests/test_mining_ne_windup_visual02.gd",
+  "source_sha256": "1a8de5aadd66214bbca74e3ba5c49c67af2104099083a7a252260e630d7301dd",
+  "mode": "gpu",
+  "capture_flag": "--capture",
+  "records": [
+    {
+      "suite": "syntax",
+      "source_sha256": "1a8de5aadd66214bbca74e3ba5c49c67af2104099083a7a252260e630d7301dd",
+      "command": [
+        "C:\\Users\\Sammy\\Downloads\\Godot_v4.7.2-stable_win64.exe\\Godot_v4.7.2-stable_win64_console.exe",
+        "--headless",
+        "--path",
+        "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game",
+        "--check-only",
+        "--script",
+        "res://tests/test_mining_ne_windup_visual02.gd"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "fixed_reports": [],
+      "fixed_reports_restored": true,
+      "seconds": 0.563,
+      "log": "test-results/e1_ne_windup02_gpu02/starter_1x1_standard/syntax/syntax.txt",
+      "log_sha256": "83cf0b082206af2aa236c83064fbcfa76be1e00a4aa3558574b2f65965d9481c",
+      "passed": true
+    },
+    {
+      "suite": "execution",
+      "source_sha256": "1a8de5aadd66214bbca74e3ba5c49c67af2104099083a7a252260e630d7301dd",
+      "command": [
+        "C:\\Users\\Sammy\\Downloads\\Godot_v4.7.2-stable_win64.exe\\Godot_v4.7.2-stable_win64_console.exe",
+        "--path",
+        "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game",
+        "--script",
+        "res://tests/test_mining_ne_windup_visual02.gd",
+        "--",
+        "--capture",
+        "--only-60",
+        "--evidence-root=res://test-results/e1_ne_windup02_gpu02/starter_1x1_standard/native"
+      ],
+      "exit_code": 0,
+      "timed_out": false,
+      "fixed_reports": [],
+      "fixed_reports_restored": true,
+      "seconds": 16.985,
+      "log": "test-results/e1_ne_windup02_gpu02/starter_1x1_standard/execution/execution.txt",
+      "log_sha256": "5cbebd760c582c9429d369fd1a8eed174fc766f95953b365389c79071f34a4da",
+      "passed": true
+    }
+  ],
+  "project_before": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+  "project_after": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+  "build_exported": false
+}

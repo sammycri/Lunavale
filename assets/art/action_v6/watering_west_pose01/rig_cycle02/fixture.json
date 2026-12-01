@@ -1,0 +1,1272 @@
+{
+  "schema_version": 1,
+  "scope": "Complete own west starter source cycle only; no Main/tiers/normal publication",
+  "authoring_clock": {
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "executed": false
+  },
+  "timeline": [
+    {
+      "key": 0,
+      "start_ms": 0,
+      "duration_ms": 30,
+      "flow": false
+    },
+    {
+      "key": 1,
+      "start_ms": 30,
+      "duration_ms": 40,
+      "flow": false
+    },
+    {
+      "key": 2,
+      "start_ms": 70,
+      "duration_ms": 40,
+      "flow": false
+    },
+    {
+      "key": 3,
+      "start_ms": 110,
+      "duration_ms": 30,
+      "flow": false
+    },
+    {
+      "key": 4,
+      "start_ms": 140,
+      "duration_ms": 30,
+      "flow": false
+    },
+    {
+      "key": 5,
+      "start_ms": 170,
+      "duration_ms": 40,
+      "flow": false
+    },
+    {
+      "key": 6,
+      "start_ms": 210,
+      "duration_ms": 40,
+      "flow": true
+    },
+    {
+      "key": 7,
+      "start_ms": 250,
+      "duration_ms": 40,
+      "flow": true
+    },
+    {
+      "key": 8,
+      "start_ms": 290,
+      "duration_ms": 40,
+      "flow": false
+    },
+    {
+      "key": 9,
+      "start_ms": 330,
+      "duration_ms": 40,
+      "flow": false
+    },
+    {
+      "key": 10,
+      "start_ms": 370,
+      "duration_ms": 30,
+      "flow": false
+    },
+    {
+      "key": 11,
+      "start_ms": 400,
+      "duration_ms": 20,
+      "flow": false
+    }
+  ],
+  "fluid": {
+    "order": "behind_all_body_tool_head",
+    "start_seconds": 0.21,
+    "end_seconds": 0.29,
+    "keys": [
+      6,
+      7
+    ],
+    "frame_visible": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false,
+      true,
+      true,
+      false,
+      false,
+      false,
+      false
+    ],
+    "spout": "equipment.working_edge",
+    "landing": "clip.contact_native",
+    "spout_is_not_landing": true,
+    "authority": "source presentation only; no real watering event",
+    "executed": false
+  },
+  "actors": {
+    "hero": {
+      "families": {
+        "watering": {
+          "directions": {
+            "left": {
+              "revision": 3,
+              "dataset_id": "hero_watering_west_cycle02",
+              "review_status": "pending_source_cycle_QA",
+              "rigid_trajectory": "",
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                2.212765957446809,
+                60.0
+              ],
+              "contact_frame": 6,
+              "contact_phase": 0.5,
+              "frames": [
+                {
+                  "start_phase": 0.0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      35,
+                      43
+                    ],
+                    "secondary_hand": [
+                      35,
+                      43
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "origin": [
+                      35,
+                      43
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": false
+                  }
+                },
+                {
+                  "start_phase": 0.07142857142857142,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        64,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      31,
+                      43
+                    ],
+                    "secondary_hand": [
+                      29,
+                      48
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "origin": [
+                      31,
+                      43
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": false
+                  }
+                },
+                {
+                  "start_phase": 0.16666666666666666,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        128,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      31,
+                      32
+                    ],
+                    "secondary_hand": [
+                      22,
+                      50
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      31,
+                      32
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.2619047619047619,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        192,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      30,
+                      32
+                    ],
+                    "secondary_hand": [
+                      21,
+                      50
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      30,
+                      32
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.3333333333333333,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        256,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      28,
+                      32
+                    ],
+                    "secondary_hand": [
+                      19,
+                      50
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      28,
+                      32
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.40476190476190477,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        320,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      29,
+                      32
+                    ],
+                    "secondary_hand": [
+                      18,
+                      49
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      29,
+                      32
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_pour_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        384,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      28,
+                      31
+                    ],
+                    "secondary_hand": [
+                      17,
+                      48
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      28,
+                      31
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_pour_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.5952380952380952,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        448,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      28,
+                      31
+                    ],
+                    "secondary_hand": [
+                      17,
+                      48
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      28,
+                      31
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_pour_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.6904761904761905,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        512,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      29,
+                      32
+                    ],
+                    "secondary_hand": [
+                      20,
+                      50
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      29,
+                      32
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.7857142857142857,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        576,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      31,
+                      32
+                    ],
+                    "secondary_hand": [
+                      22,
+                      50
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "origin": [
+                      31,
+                      32
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": true
+                  }
+                },
+                {
+                  "start_phase": 0.8809523809523809,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        640,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      32,
+                      43
+                    ],
+                    "secondary_hand": [
+                      29,
+                      48
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "origin": [
+                      32,
+                      43
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": false
+                  }
+                },
+                {
+                  "start_phase": 0.9523809523809523,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png",
+                      "rect": [
+                        704,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png",
+                      "rect": [
+                        704,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -5
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png",
+                      "rect": [
+                        704,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png",
+                      "rect": [
+                        704,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png",
+                      "rect": [
+                        704,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png",
+                      "rect": [
+                        704,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 30
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      35,
+                      43
+                    ],
+                    "secondary_hand": [
+                      35,
+                      43
+                    ],
+                    "secondary_active": false
+                  },
+                  "tool": {
+                    "origin": [
+                      35,
+                      43
+                    ],
+                    "rotation": 0,
+                    "view_id": "w_water_prepare_cycle01",
+                    "depth": -10,
+                    "visible": false
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "watering": {
+      "starter": {
+        "w_water_prepare_cycle01": {
+          "id": "w_watering_starter_prepare_cycle01",
+          "dataset_id": "hero_watering_west_cycle02",
+          "path": "res://assets/art/action_v6/watering_west_pose01/rig_stills02/tool_atlas.png",
+          "rect": [
+            0,
+            0,
+            40,
+            36
+          ],
+          "grip_primary": [
+            25,
+            4
+          ],
+          "grip_secondary": [
+            16,
+            22
+          ],
+          "working_edge": [
+            3,
+            17
+          ],
+          "working_polygon": [],
+          "scale_height": 56
+        },
+        "w_water_pour_cycle01": {
+          "id": "w_watering_starter_pour_cycle01",
+          "dataset_id": "hero_watering_west_cycle02",
+          "path": "res://assets/art/action_v6/watering_west_pose01/rig_stills02/tool_atlas.png",
+          "rect": [
+            40,
+            0,
+            40,
+            36
+          ],
+          "grip_primary": [
+            28,
+            4
+          ],
+          "grip_secondary": [
+            17,
+            21
+          ],
+          "working_edge": [
+            3,
+            20
+          ],
+          "working_polygon": [],
+          "scale_height": 56
+        }
+      }
+    }
+  },
+  "idle_reference": {
+    "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+    "sha256": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e",
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "scale_height": 56
+  },
+  "accepted_stills": {
+    "path": "res://assets/art/action_v6/watering_west_pose01/rig_stills02/fixture.json",
+    "sha256": "4831c8bf7e643478ddeeadc24a6de7d274d1be7f3efa187214539ac20e3a30ea",
+    "keys": {
+      "4": 0,
+      "6": 1,
+      "7": 1
+    }
+  },
+  "source_hashes": {
+    "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_arm.png": "287f2ca7501f6d33cdfd6141b4defc0d56066ca8911fde37a162a464ace4ca76",
+    "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/far_palm.png": "900b1965e8071fdd1cfdbc229bc89ad986e0bd40dbda68aea2aff6d7ecf2d217",
+    "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/body.png": "bfec887b573e98607141eed64d2d66a6b7ba708a0887a96e5c354c4e0955d4cc",
+    "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_arm.png": "61c765abf4152ccc92fc3b019c5daf2d5dc98e8d2495550274cf658e1b3ba862",
+    "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/near_palm.png": "b57f42caee23d76f8b1cf6ee1b3b509eb05b055687b45098e11ee5497cfc2fdf",
+    "res://assets/art/action_v6/watering_west_pose01/rig_cycle02/head.png": "ff77228be20b6ac115917219911f2c90a0113b486532a22d5af5a45243f0e1c1",
+    "res://assets/art/motion_v3/hero/idle/left/00.png": "9ee1831dc84a72e2b516f56bd5394abed034eb805e9075646a754f0673681b1e",
+    "res://assets/art/action_v6/watering_west_pose01/rig_stills02/tool_atlas.png": "a048318ea38146c07a777cf7ef6a2fee18722a10d6044e17accb93e2a2748f89"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "tool": "mcp__pixellab__pixelart_workbench",
+  "argv": [
+    "draw",
+    "--drawing",
+    "a2e6864d-d698-4285-b7fc-60f1b83e9be1",
+    "--changes",
+    "[{\"operation\":\"set_node\",\"view\":\"south\",\"node\":\"magnetite\",\"frames\":[1],\"values\":{\"draw\":[{\"op\":\"polygon\",\"points\":[[15,17],[18,15],[20,15],[22,16],[21,17],[18,19],[16,18]],\"color\":\"iron_mid\"},{\"op\":\"polygon\",\"points\":[[16,18],[18,18],[21,16],[22,16],[20,18],[18,19]],\"color\":\"iron_dark\"},{\"op\":\"polygon\",\"points\":[[21,28],[23,26],[26,24],[27,25],[26,27],[23,29],[21,29]],\"color\":\"iron_mid\"},{\"op\":\"polygon\",\"points\":[[22,28],[25,27],[27,25],[26,27],[23,29],[21,29]],\"color\":\"iron_dark\"},{\"op\":\"polygon\",\"points\":[[27,14],[28,13],[29,14],[28,16],[27,16]],\"color\":\"iron_mid\"}]},\"reason\":\"Root rejected source03 two ring/cavity patches reading like a face. Replace only ore node with unequal elongated oblique filled magnetite facets; remove closed light rims and recessed dark centers. Original body/top/front/support/fracture layers stay identical.\"},{\"operation\":\"set_node\",\"view\":\"south\",\"node\":\"glints\",\"frames\":[1],\"values\":{\"draw\":[{\"op\":\"pixels\",\"pixels\":[[18,15,\"iron_lit\"],[17,16,\"iron_lit\"],[24,26,\"iron_lit\"],[28,13,\"iron_lit\"],[28,12,\"host_lit\"]]}]},\"reason\":\"Break closed rim/washer appearance: tiny restricted glints at one upper-left corner, no long bright outline. Preserve the existing host-light pixel28,12 and ridge inclusion; no alpha/plane/support modification.\"}]"
+  ],
+  "mode": "high",
+  "notes": "Source03 native1x/8x has a genuinely broader central top but root and independent self-review both see two ring/cavity inclusions and a face-like reading. Root authorized exactly ONE free inclusion-only correction03b,0included/USD0. Replace magnetite/glints nodes only: asymmetric elongated oblique filled dark metal flakes with one tiny upper-left glint each, no closed pale ring or recessed center. All other nodes/layers must remain exactly source03, alpha identical; source03 intact. No GPU or geometry until art review. Do not auto-edit again.",
+  "authorization": "Root accepted source03 retention, authorized one free restricted inclusion correction preserving alpha/planes/support; review1x/8x withoutGPU first.",
+  "included_ceiling": 0,
+  "usd_ceiling": 0
+}

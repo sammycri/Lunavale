@@ -1,0 +1,81 @@
+{
+  "task": "BL010 finish true empty passage; color-guarded speck cleanup",
+  "source_id": "06c11b13-de8a-4593-b1c9-83336ef05aab",
+  "cost": 0,
+  "changes": [
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "opening_cleanup",
+      "selector": {
+        "kind": "rectangle",
+        "region": [
+          39,
+          44,
+          88,
+          118
+        ]
+      },
+      "reason": "The observed rectangular passage is empty; remove remaining interior specks only."
+    },
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "opening_cleanup",
+      "combine": "add",
+      "selector": {
+        "kind": "color",
+        "colors": [
+          "#42ffc4ff"
+        ],
+        "region": [
+          30,
+          24,
+          95,
+          118
+        ]
+      },
+      "reason": "Remove36 floating cyan background specks, not stone detail."
+    },
+    {
+      "operation": "brush",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "opening_cleanup",
+      "points": [
+        [
+          63,
+          40
+        ],
+        [
+          63,
+          118
+        ]
+      ],
+      "size": 64,
+      "shape": "square",
+      "mode": "erase",
+      "region": [
+        30,
+        24,
+        95,
+        118
+      ],
+      "reason": "Finish transparent opening while leaving pillar edges and arch untouched."
+    }
+  ],
+  "response": [
+    {
+      "type": "text",
+      "text": "image_id: 7f5dad5c-28bb-48d8-9372-2c1c61e7cdc0  (edited from 06c11b13-de8a-4593-b1c9-83336ef05aab)\ncanvas: 128x128, 1 frame(s)\n1. select_mask: 0 px changed, 3750 matched\n2. select_mask: 0 px changed, 3786 matched\n3. brush: 76 px changed, 3786 matched\nsheet rows: frames [1]\npalette (56): #aa9275ff x392, #84735bff x306, #a68e71ff x230, #ae9679ff x224, #5b462eff x223, #d4bda4ff x204, #cbb39aff x202, #5f4931ff x197, #56412bff x166, #9d8971ff x159, #6e5c46ff x157, #62513cff x156, #433425ff x152, #dcc3a9ff x152, #907a5dff x143, #685741ff x137, … +40 more\ndownload https://api.pixellab.ai/mcp/pixel-tools/7f5dad5c-28bb-48d8-9372-2c1c61e7cdc0/: image.png, frames.png, animation.gif\nnext: edit 7f5dad5c-28bb-48d8-9372-2c1c61e7cdc0 --changes […]"
+    }
+  ]
+}

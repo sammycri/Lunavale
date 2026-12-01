@@ -1,0 +1,43 @@
+{
+  "schema": "lv_run_stop_complete_normal_candidate_handoff01",
+  "status": "unpublished_ready_for_standard_controller_rehearsal",
+  "normal_publication": false,
+  "engine_or_window_run_by_integrator": false,
+  "manifest": {
+    "path": "assets/art/motion_v5/run_stop_family_review01/catalog_candidate01.json",
+    "sha256": "0b7ed20523e57fa0b4f603c17d4e83eed26e0175cb5bf7958192f67cbafbbb61"
+  },
+  "helper": {
+    "path": "scripts/review/run_stop_family_candidate.gd",
+    "sha256": "6f3741582172b5c84ff6b633e5444c506ca86c7e3b42892809c51a6ed897936d"
+  },
+  "current_production_catalog": {
+    "path": "assets/art/motion_v5/catalog.json",
+    "sha256": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+    "changed": false
+  },
+  "session64_source": {
+    "path": "tests/playtest_animation.gd",
+    "sha256": "f2c9c89211f6ae9478cd362ca469946c81a6c0970a6bc829fe91dbd903bd8f5e"
+  },
+  "static_CPU_witness": {
+    "unique_direction_source_pairs": 64,
+    "entry_bitmap_rect_pivot_registration_match_all64": true,
+    "referenced_pins_verified": 235,
+    "v5_dash_and_run_literal": true,
+    "native_standard_controller_executed": false
+  },
+  "API": {
+    "prepare(normal_actor:Dictionary)": "Returns validated isolated actor clone and64 choices using ActorTransitions.choose defaultallow_pendingfalse; does not install",
+    "install()": "Explicit rehearsal only; reload normal, validate immutable source set, merge frozen candidate in memory with existing ActorMotionCatalog._merge_overlay, verify full actor match; caller must restore",
+    "restore()": "ActorMotionCatalog.reload, normal paths only"
+  },
+  "metadata_note": "Each copied clip uses review_status approved solely to rehearse ordinary default-false controller. Top publicationfalse; no source candidate or normal catalog is rewritten. Successful choose/install is not family/gameplay/promotion approval.",
+  "next_gates": [
+    "Root native helper/manifest parse and64 choices with defaultfalse",
+    "Root standardMain Input flow at30/60/144; main.motion_transition_preview staysfalse",
+    "Additional tool/menu/interaction/touch/collision interruption matrix described in plan01.md",
+    "Review complete functional/optical family then single production catalog change preserving dash/run and metadata provenance",
+    "Rerun normal regression/campaign and verify reload/restoration; no partial family publication"
+  ]
+}

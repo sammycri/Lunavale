@@ -1,0 +1,32 @@
+{
+  "scope": "Author review of original isolated north pickaxe only; not independent, body, occlusion, trajectory or production acceptance.",
+  "status": "ready_for_coordination_static_art_and_rig_review",
+  "reviewed_images": [
+    "pickaxe_starter_north.png",
+    "evidence/isolated_north_8x.png",
+    "evidence/east_north_native_1x.png",
+    "evidence/east_north_native_8x.png"
+  ],
+  "observations": [
+    "Recognizable single connected wood/steel pickaxe; no detached head or missing opaque anchors observed.",
+    "Own short diagonal projected shaft and shallow metal head differ from the long vertical east view; original recipe uses new shapes, no source bitmap.",
+    "Seven-color palette exactly matches the current east family.",
+    "The isolated image alone does not establish north camera, human palms or the visibility of a heavy strike."
+  ],
+  "open_risks": [
+    "Working point at north maximum y=-37 overlaps hair; near stress y=-20 overlaps torso. Correct normal occlusion must be tested on an authored body guide.",
+    "The 5-logical-pixel drawn torso lean and nominal shoulders are hypotheses, not measured existing source joints or accepted anatomy.",
+    "Right arm endpoint length margin is only about 1.12 native pixels. Two-link length solutions do not prove natural elbows or a connected path.",
+    "Near r8 is a stress hypothesis, not a selected production minimum or a completed trajectory.",
+    "Material tiers and seven other tool views remain unimplemented."
+  ],
+  "correction_decision": "No source-only defect established that warrants spending the single local correction before coordination/body-guide review.",
+  "forbidden_workarounds": [
+    "actor or feet displacement by target",
+    "removing north registration offset",
+    "stretching or per-frame source scale",
+    "hidden working collider enlargement or aim correction",
+    "painting the whole tool ahead of the body or cutting body transparency"
+  ],
+  "next_gate": "Coordination static-art review, then separately authorized authored north body/normal-depth guide with visible preparation and ingress/contact/egress."
+}

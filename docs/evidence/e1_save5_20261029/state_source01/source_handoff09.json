@@ -1,0 +1,32 @@
+{
+  "schema": "lv_exploration_state_source_handoff_9",
+  "date": "2026-10-29",
+  "stage": "private_delta_binding_with_registered_context_checker_ready_for_native_validation",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "94a08104eb95a42d1ac212dff696742f56a3c1822a97f19f3fc0cfc91c73803c",
+      "bytes": 30412
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "ba69f0b6bbe2dc18a6c623abda989da971dc2fa677d889076a57c3ef79f4dde7",
+      "bytes": 33663
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/state_before_context_checker09.gd.txt",
+      "sha256": "4df5827cf0b8ab06915772efecd133eb39d6ce169f304776d25414310f35c953",
+      "bytes": 27142
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_context_checker09.gd.txt",
+      "sha256": "29d14fc9deb15f81efc5b40c878a37434f6216db30ff58cd7f72ea7d1faf1d76",
+      "bytes": 31100
+    }
+  ],
+  "new_api": "binding_matches_context(binding:Variant,expected_context:Dictionary)->bool",
+  "strict_public_apis_changed": false,
+  "trust_boundary": "Expected context must be independently held fully validated registered floor context. Helper checks full numerical-JSON context and structural types but is not provenance of attacker-supplied binding+expected pair. Game attestation/private cache/invalidation required.",
+  "agent_ran_godot": false,
+  "post_fix_performance_measured": false
+}

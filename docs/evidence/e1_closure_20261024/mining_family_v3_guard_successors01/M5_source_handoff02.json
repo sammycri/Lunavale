@@ -1,0 +1,45 @@
+{
+  "scope": "M5 revision02 independent legitimate regeneration oracle and full viewport PNG checks",
+  "source": {
+    "path": "res://tests/test_mining_family_v3_guards.gd",
+    "sha256": "391418471d5b7532d347d78e2f004426f0c7d234c60e8e2bb2471d63fb3275c1"
+  },
+  "preserved_source01": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_guard_successors01/M5_guards_source01.gd",
+    "sha256": "f1175a5f3c7f705f046c9fc9a5d74f926040c65f6e94e1ce610a09357e3142e5"
+  },
+  "previous_handoff_preserved": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_guard_successors01/M5_source_handoff01.json",
+    "sha256": "c634de060473aebe2117ae5ae644a2d4461066fa9b745624ed02ccaf6cc63ae5"
+  },
+  "root_actual_failed_attempt": {
+    "path": "res://test-results/mining_v3_M5_CPU01/timeline.json",
+    "sha256": "0a1087943733752bb09b04af333355549aed442d252481d02a06cfab390eb640"
+  },
+  "root_failure_summary": "202 checks/3 cases/45 rows;3 failures only fixed energy92 expectation, actualHP15 and energy92.5 after legitimate natural recovery. No production change.",
+  "changes": [
+    "Replace only next-lunar advance(.5)/energy92 shortcut with30 independent steps: hunger -.035/sec; rest -dt; normal branch +6/sec capped100 when rest<=0; one contact at pinned profile contact_seconds costs4/rest=.7. Assert fresh house0/no buff/hunger branch, HP and energy within1e-9 and one observed contact. Record expected/actual before/effect/end.",
+    "Freeze game_state.gd, source of the independent regeneration model.",
+    "Require960x540 original readback, actual Main body/tool bounds inside viewport and saved PNG decode pixel equality with immutable readback."
+  ],
+  "delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_guard_successors01/M5_delta02.patch",
+    "sha256": "9b2e2d8943f7fc51f616707581efcfa9ae99503364293f665ed8c751e5fb86b2"
+  },
+  "runtime_untouched": [
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+    },
+    {
+      "path": "res://scripts/game_state.gd",
+      "sha256": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88"
+    },
+    {
+      "path": "res://tests/test_mining_family_v3_flow.gd",
+      "sha256": "3cdc683810ff8634a2aa6dacd857abaf0b14a401d18c886a2ca326c8937eda94"
+    }
+  ],
+  "author_execution": "Source only; no Godot parse/headless/GPU run. Root repeat and independent QA required.",
+  "publication": false
+}

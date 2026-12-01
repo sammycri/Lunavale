@@ -1,0 +1,143 @@
+{
+  "scope": "S isolated tool/rig DESIGN GOALS only. No sprite, source alpha, approved anchors, physical path, body, cycle, test execution or runtime profile.",
+  "direction": "down",
+  "canvas_proposed": [
+    40,
+    56
+  ],
+  "scale_height": 56,
+  "world_per_native": 0.8392857142857143,
+  "body_reference": {
+    "source": "assets/art/motion_v3/hero/idle/down/00.png",
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "boot_contact_reference_native": [
+      [
+        25.5,
+        59
+      ],
+      [
+        35.5,
+        58
+      ]
+    ],
+    "contacts_are_drawn_boot_samples_not_measured_joints": true,
+    "feet_world_fixed": true
+  },
+  "planned_anchors_native_not_existing": {
+    "primary": [
+      18.0,
+      22.0
+    ],
+    "secondary": [
+      18.666666666666668,
+      29.0
+    ],
+    "working_edge": [
+      30.0,
+      44.0
+    ],
+    "eye_nominal": [
+      20.0,
+      43.0
+    ],
+    "butt_nominal": [
+      16.25,
+      3.625
+    ]
+  },
+  "planned_material_zones": {
+    "primary_wood": [
+      17,
+      21,
+      20,
+      24
+    ],
+    "secondary_wood": [
+      18,
+      28,
+      21,
+      31
+    ],
+    "working_metal": [
+      29,
+      43,
+      31,
+      45
+    ]
+  },
+  "shaft": {
+    "axis_from_butt_to_eye": [
+      [
+        16.25,
+        3.625
+      ],
+      [
+        20.0,
+        43.0
+      ]
+    ],
+    "width_native_goal": 3,
+    "projection_ratio_from_literal_E_P_to_eye": 0.8789592962387078,
+    "grip_ratio_from_literal_E": 0.8789592962387078,
+    "butt_to_primary_ratio_from_literal_E": 0.8789592962387077,
+    "P_edge_native": 25.059928172283335,
+    "E_P_edge_native": 25.079872407968907,
+    "description": "Same nominal material positions along shaft: eye24/secondary8/butt21 from E primary, uniformly projected0.87896 along its own S axis. Metal crown is a design projection, not calibrated3D."
+  },
+  "canonical_envelope_rotation_degrees_goal": 28.61045966596522,
+  "rotation_is_one_global_design_goal_not_target_selected": true,
+  "planned_opaque_envelope_not_alpha": [
+    8,
+    2,
+    32,
+    49
+  ],
+  "planned_depth_partition_not_installed": {
+    "rear_source_rect": [
+      0,
+      0,
+      40,
+      21
+    ],
+    "front_source_rect": [
+      0,
+      21,
+      40,
+      35
+    ],
+    "reason": "Butt passes behind head/torso, emerges just above primary grip; own palms/cuffs only in front. Whole PNG remains one transform; all source pixels conserved."
+  },
+  "palette_E_N_exact_goal": {
+    "ink": "#242a2a",
+    "wood_dark": "#593b29",
+    "wood": "#8b5b34",
+    "wood_light": "#bd8a4e",
+    "steel_dark": "#49585d",
+    "steel": "#788c8f",
+    "steel_light": "#b9c8bd"
+  },
+  "new_game_pixels": 0,
+  "jobs": 0,
+  "included_cost": 0,
+  "USD": 0,
+  "Godot_Workbench_GPU_runtime_edits": false,
+  "source_hashes": {
+    "assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+    "assets/art/action_v5/pickaxe_east/static_01/geometry_audit.json": "7d8ff2af3cca8ea88a17e0850ef53cdb43ac3309bf6bd9df3ac7e99e77e2d8b6",
+    "assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4",
+    "assets/art/action_v5/pickaxe_north/static_01/tool_contract.json": "9e41d9309312c61334c7b260759152ddf87e6dc5c260e7e41d8615eaf528e74c",
+    "assets/art/motion_v3/hero/idle/down/00.png": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+    "docs/evidence/e1_pickaxe_remaining_views_inventory_20261021/index.json": "ad0a99a1fbd6184897f97b3b064a22e173501e69250cc4a91ce660340396e7ed"
+  }
+}

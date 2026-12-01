@@ -1,0 +1,11 @@
+# QA independente — novo cabeçote S, ciclo01
+
+**Retido artisticamente.** O metal agora fica mais exposto emS0/S1, mas em1× o encaixe/colar retangular ainda domina as extremidades curtas. A leitura continua podendo ser a de pequeno martelo/garfo; a curva do bico e sua relação com a contraponta não ficam suficientemente reconhecíveis sem explicação. Em4× é possível traçar as extremidades, mas isso não substitui a leitura composta no tamanho do jogo. As comparações tool-only1×/6× também foram lidas; estar fora do cabelo não encerra o defeito.
+
+Li todos73estados em sete pranchas de recortes fixos1×/4×, os originais completos001/010/013/015/025/030 e as duas pranchas da ferramenta. A auditoria teve406verificações, zero falhas de dados: arquivos originais/cópias/SHA,21fontes estáveis,smoke/ciclo exit0, corpos/clock/rig literais eK2/K3/K4 nativos inalterados. Os dois ciclos têm36pares de PNGs inteiros idênticos. Esses dados não aprovam arte.
+
+K0→K1 mantém a identidade fraca; não diagnostico um novo clipping. K2/K3 conservam o cabeçote de contato anterior, mas isso não demonstra sozinho que o mesmo sólido gira desde a carga. K4 fica muito ocluído e segue ao idle; não declaro a invisibilidade desse cabeçote errada por si nem invento perda de sprite. A sequência completa fica retida pela identidade de carga/avanço insuficiente, sem aceite de contato real ou playback humano.
+
+A correção precisa estudar o volume projetado e a proporção soquete→bico/contraponta nas faces expostas deS0/S1. Não simplesmente aumentar área metálica/colar, desenhar através do cabelo ou trazer a peça inteira à frente. Revisar as duas fases juntas e compará-las ao contato; apresentar novo plano antes de outra produção.
+
+Limites do capturador legado preservados: não tem aquisição/latch de foco nem hash de pixels pré-encoder, e não alego essas garantias. SHA doPNG não equivale a readback pré-codificação. Os samples30/60/144 são de relógio, não três capturas gráficas emFPS diferentes; os seis idle extras têm labels31..36 depois29, como o código herdado. Sem Main, minério/efeito, palmas escondidas, família, tiers ou publicação aprovados. Nenhum motor/serviço ou arte de jogo criado/alterado por esta QA.

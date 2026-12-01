@@ -1,0 +1,138 @@
+{
+  "dataset_id": "hero_south_source4_direct_cpu01",
+  "direction": "down",
+  "review_status": "cpu_proposal_only_pending_individual_review",
+  "duration_seconds": 0.2,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/run4.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.2,
+      0.45,
+      0.8
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        4
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "run4",
+      "raw2",
+      "raw3",
+      "idle"
+    ],
+    "holds_ms": [
+      40,
+      50,
+      70,
+      40
+    ],
+    "rationale": "Avoid landing the left boot in R7 immediately before transferring to the right boot in raw2. Direct entry may instead show a fast arm/head change and requires independent review.",
+    "approval_inherited": false,
+    "new_pixels": 0,
+    "new_jobs": 0
+  },
+  "scope": "Only this declared Ssource. CPU literal-source proposal; no actor motion/bbox/offset fix, new bitmap, art/controller/identity acceptance or publication. Prefix compatibility must be reviewed independently even where an accepted recovery body is reused."
+}

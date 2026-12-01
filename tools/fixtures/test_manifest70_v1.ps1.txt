@@ -1,0 +1,34 @@
+[CmdletBinding()]
+param([string]$GodotPath = $env:GODOT_BIN)
+$ErrorActionPreference = 'Stop'
+$projectRoot = Split-Path -Parent $PSScriptRoot
+if (-not $GodotPath) {
+    $engine = Get-Command 'Godot*console.exe','godot','godot4' -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+    if (-not $engine) { throw 'Informe -GodotPath com o executável da Godot 4.7.2.' }
+    $GodotPath = $engine.Source
+}
+$reports = Join-Path $projectRoot 'test-results'
+New-Item -ItemType Directory -Path $reports -Force | Out-Null
+New-Item -ItemType File -Path (Join-Path $reports '.gdignore') -Force | Out-Null
+$importOutput = & $GodotPath --headless --path $projectRoot --editor --import 2>&1
+$importExitCode = $LASTEXITCODE
+Set-Content -LiteralPath (Join-Path $reports 'import.log') -Value ($importOutput -join "`n") -Encoding utf8
+if ($importExitCode -ne 0 -or ($importOutput -join "`n") -match 'SCRIPT ERROR:|ERROR:|WARNING:') {
+    $importOutput | Write-Output
+    throw 'Importação ou compilação falhou ou emitiu aviso. Consulte test-results/import.log.'
+}
+# The thin-face walking study test_mining_stroke_flow remains historical source,
+# outside the current gate after the explicit tile-contract change in docs/25.
+# Tile/WorkContact/FreeTool cover current effects;
+# pure sweep/pose/visual guards below still check their independent primitives.
+# Natural approach, explicit pointer input and feedback lifecycle extend the
+# current tile gate; each uses normal input and isolated save slots.
+foreach ($test in @('test_state','test_resource_transactions','test_save_v4','test_agriculture','test_tool_action_rules','test_action_contracts','test_world_grid','test_tile_resource_geometry','test_resource_cell_feedback','test_work_intent','test_tile_tool_flow','test_mining_natural_approach','test_pointer_work_input','test_world_feedback_lifecycle','test_work_contact_flow','test_resource_cell_feedback_main','test_free_tool_flow','test_mining_sweep','test_mining_pose','test_mining_visual','test_mining_visual_integration','test_mining_visual_precision','test_mining_east_pilot','test_mining_east_pilot_flow','test_mining_east_pilot_boundaries','test_mining_family','test_mining_family_flow','test_mining_family_precision','test_mining_family_source_integrity','test_mining_family_publication','test_semantic_motion','test_semantic_renderer','test_semantic_world_order','test_social_catalog','test_social_state','test_npc_routines','test_dungeon','test_dungeon_v1_compatibility','test_pixel_camera','test_visual_prop_geometry','test_resource_geometry','test_resource_profiles','test_imported_texture_reader','test_native_kit_startup','test_native_material_flow','test_world_geometry','test_visual_space_flow','test_outdoor_layouts','test_interiors','test_fishing','test_actor_visuals','test_npc_idle_catalog','test_motion','test_dash_publication','test_motion_transition','test_item_catalog','test_interface','test_touch_controls','test_touch_input_flow','test_app_lifecycle','test_reward_input_flow','test_inventory_flow','test_homestead_flow','test_social_flow','test_npc_flow','test_integration','test_campaign','test_tools_input_flow','test_net_contact','test_dungeon_access_flow')) {
+    $output = & $GodotPath --headless --path $projectRoot --script "tests/$test.gd" 2>&1
+    $exitCode = $LASTEXITCODE
+    $text = $output -join "`n"
+    Set-Content -LiteralPath (Join-Path $reports "$test.log") -Value $text -Encoding utf8
+    $output | Write-Output
+    if ($exitCode -ne 0 -or $text -match 'SCRIPT ERROR:|ERROR:|FAIL:|WARNING:') { throw "Falhou ou emitiu aviso: $test" }
+}
+Write-Host 'Todas as suítes passaram. Os testes usam slots isolados.'

@@ -1,0 +1,74 @@
+{
+  "schema": "mining_catalog_installed_preflight_independent_QA01",
+  "scope": "Independent bytes/source/ROOT159 log review only. No reviewer engine,GUI or publication mutation.",
+  "pins": {
+    "res://docs/evidence/e1_closure_20261024/release_transaction01/catalog_install01.json": "9fc3de3d235e0f5bb7a14080144e1bb1690f029a1093aa6a381affccad3a1afc",
+    "res://docs/evidence/e1_closure_20261024/release_transaction01/baseline01.json": "c36ebc20453910b8664c68fbede77b9d54c3f2c2e1d6140b89fbf5e3dac26b91",
+    "res://docs/evidence/e1_closure_20261024/release_transaction01/catalog_before01.gd.txt": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6",
+    "res://docs/evidence/e1_closure_20261024/release_transaction01/pointer_before01.json": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033",
+    "res://tests/fixtures/mining_family_catalog_v3_candidate.gd": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+    "res://scripts/mining_family_catalog.gd": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+    "res://docs/evidence/e1_closure_20261024/full_family_matrix_QA01/release_preflight_gate02.json": "c2e7a27eb25435b7d3a01b4b2c6ea08c14da886243d7126812cf53ec948b26f6",
+    "res://project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "res://scripts/main.gd": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807",
+    "res://scripts/semantic_renderer.gd": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+    "res://tests/test_mining_family_publication_v3.gd": "f018e5d4eba68294569fb152f36ff1fbc802cb4afe460f08b39d9fdb5fd4a093",
+    "res://assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+    "res://test-results/mining_v3_release_preflight01/installed_catalog_preflight01.txt": "1bd65cc74c74422f47b86dd0be7d2ae3069bb4cb89790f2b0e8a8049ccaf38f7"
+  },
+  "failures": [],
+  "catalog_install": {
+    "path": "res://docs/evidence/e1_closure_20261024/release_transaction01/catalog_install01.json",
+    "sha256": "9fc3de3d235e0f5bb7a14080144e1bb1690f029a1093aa6a381affccad3a1afc"
+  },
+  "normal_catalog": {
+    "path": "res://scripts/mining_family_catalog.gd",
+    "sha256": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97"
+  },
+  "reviewed_candidate": {
+    "path": "res://tests/fixtures/mining_family_catalog_v3_candidate.gd",
+    "sha256": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97"
+  },
+  "old_catalog_snapshot": {
+    "path": "res://docs/evidence/e1_closure_20261024/release_transaction01/catalog_before01.gd.txt",
+    "sha256": "335222681a9e914211cc54e7f995f95016a81033274bd930ec53d97cb07798c6"
+  },
+  "old_pointer_snapshot": {
+    "path": "res://docs/evidence/e1_closure_20261024/release_transaction01/pointer_before01.json",
+    "sha256": "dc0eaa816b06d3cae50b14b24bf61a4e2ad78594cf62672f0a0d6f42c5a74033"
+  },
+  "installed_catalog_preflight": {
+    "log": {
+      "path": "res://test-results/mining_v3_release_preflight01/installed_catalog_preflight01.txt",
+      "sha256": "1bd65cc74c74422f47b86dd0be7d2ae3069bb4cb89790f2b0e8a8049ccaf38f7"
+    },
+    "test": {
+      "path": "res://tests/test_mining_family_publication_v3.gd",
+      "sha256": "f018e5d4eba68294569fb152f36ff1fbc802cb4afe460f08b39d9fdb5fd4a093"
+    },
+    "checks": 159,
+    "failures": 0,
+    "ROOT_declared_optional_actual_profile": {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json",
+      "sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae"
+    },
+    "scope": "Old enabled v1 pointer + exact real approved v3 candidate through the installed normal dispatch. Log is summary-only; CLI path/SHA are reported by ROOT,not serialized in this log."
+  },
+  "decision": {
+    "exact_catalog_install_valid": true,
+    "ROOT_preflight159_pass": true,
+    "ready_for_owner_staged_atomic_pointer_and_real_rollback_proof": true,
+    "release_complete": false
+  },
+  "pending_release_evidence": [
+    "Self-contained pointer trial/oldrollback/final stage commands,exitcodes,profile/catalog/source pins and publication logs.",
+    "Normal realMain production64CPU and8GPU current exact pointer/profile/reader with no review injection.",
+    "Required regression suite70 actual pertest results,stable protected source hashes and fixed-output history preservation.",
+    "Independent final review of all actual receipts; automatically restore old pointer on any required failure perROOT plan."
+  ],
+  "limits": [
+    "The live pointer may be in the owner-controlled transaction while this audit reads static snapshots. This report verifies the immutable old snapshot and install receipt; it does not claim to observe every intermediate pointer state.",
+    "Earlier gates are historical and intentionally remain pinned to the preinstall catalog3352; no earlier gate was edited to disguise this authorized dispatch-only delta."
+  ],
+  "publication": false
+}

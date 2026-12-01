@@ -1,0 +1,13 @@
+drawing_id: 28c7e661-d583-438d-9570-25d1c36b3614
+canvas 40x40, 1 frames, 100 ms, views: south
+state: needs_visual_review
+layers (south): Body - connected angular stone | Body - shallow grounded front planes | Body - oblique top facets | Body - restrained mineral fractures
+nodes (south): detail, front, mass, top
+note: view south: no tracks or poses — every frame is the rest pose
+note: view south: no selections — the source is not cut into parts
+note: view south: no source given — transparent canvas
+images: assets/south/review/full-01.png, palette.png, assets/south/source-10x.png
+download https://api.pixellab.ai/mcp/pixel-tools/28c7e661-d583-438d-9570-25d1c36b3614/: assets/south/animation.gif, assets/south/full.png, assets/south/layers.npz, recipe.json
+next: draw --drawing 28c7e661-d583-438d-9570-25d1c36b3614 --changes […] · draw --drawing 28c7e661-d583-438d-9570-25d1c36b3614 --inspect […] · edit 28c7e661-d583-438d-9570-25d1c36b3614:south --changes […] — keep mode="high"
+
+review before your next call: say what you see in the images — what worked, what is wrong (outline gaps, stray or carried pixels, colours off the palette, parts detached at joints, flicker between neighbouring frames) — then choose: inspect (uncertain), edit (observed defect), or finish. Put that reasoning in `notes`.

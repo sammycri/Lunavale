@@ -1,0 +1,34 @@
+{
+  "schema": "mining_v3_large_deferred_Main_delta03",
+  "date": "2026-10-24",
+  "file": {
+    "path": "res://tests/test_mining_family_v3_large.gd",
+    "sha256": "cf17ca4cb530daab8f403769499bfe71a4e92013060037168a18a616391bc83b"
+  },
+  "before_sha256": "d6b0389e0d5b68c86b7f4c83e448e708fa42e141457778e0cd7097a1803d411e",
+  "baseline": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_v3_large_source01/baseline02/test_mining_family_v3_large.gd",
+    "sha256": "d6b0389e0d5b68c86b7f4c83e448e708fa42e141457778e0cd7097a1803d411e"
+  },
+  "previous_handoff": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_v3_large_source01/handoff02.json",
+    "sha256": "7272cfadacad3fdbc9e7f482e6fe33615648512b276d6b067f3bff4bc6e5fe21"
+  },
+  "changes": [
+    {
+      "removed": "const MainV3Large=preload(\"res://tests/fixtures/mining_family_v3_review_main.gd\")",
+      "reason": "SceneTree --script parse occurs before autoload registration; avoid preloading the Node adapter that references Game."
+    },
+    {
+      "before": "main=MainV3Large.new();root.add_child(main);main.set_process(false)",
+      "after": "main=load(\"res://tests/fixtures/mining_family_v3_review_main.gd\").new();root.add_child(main);main.set_process(false)",
+      "reason": "Resolve adapter locally in _run only after Game lookup and fresh isolated progress setup, matching existing V3 flow."
+    }
+  ],
+  "title_UTF8_preserved": true,
+  "parents_reader_runtime_modified": false,
+  "engine_called": false,
+  "GDScript_compiled": false,
+  "runtime_executed": false,
+  "publication": false
+}

@@ -1,0 +1,45 @@
+{
+  "path": "res://assets/art/e3_lume/lume_motion01.png",
+  "size": [
+    168,
+    84
+  ],
+  "cell": [
+    28,
+    28
+  ],
+  "feet_anchor": [
+    14,
+    25
+  ],
+  "animation": {
+    "rows": [
+      "east",
+      "south",
+      "north"
+    ],
+    "west": "east reflected at the feet anchor",
+    "columns": [
+      "idle",
+      "walk_a",
+      "walk_b",
+      "walk_c",
+      "walk_d",
+      "sniff"
+    ]
+  },
+  "sha256": "82be665e53a6cc00d8634c7d687d357715854bc57649f0a96297df1497f73f3e",
+  "provenance": {
+    "method": "OpenAI built-in ImageGen",
+    "generation_sha256": "eaf4a0abde5f78605137139e2289a237265790dcbc83df2d2bab8ef64678d3d1",
+    "reference": "res://assets/art/homes_lume_atlas_v1.png",
+    "reference_rect": [
+      861,
+      897,
+      125,
+      206
+    ],
+    "prompt": "Use case: stylized-concept. Asset type: one game sprite sheet for Lume, an original small companion cat in the top-down 2D RPG Lunavale. The supplied orange cat is a reference for a small cat's readable head, ears, paws and tail. Use the game's canonical coat design for the NEW sprite: ash-gray medium blue-gray shorthair fur, darker slate gray back, light gray muzzle and paws, subtle cool-blue rim, warm desaturated amber eyes. No equipment and no magic. The cat should keep exactly the same compact natural proportions, shape, markings, size, and style across every frame.\n\nLay out exactly 18 separate pixel-art sprites in a regular STRICTLY ALIGNED landscape grid of SIX COLUMNS and THREE ROWS with wide transparent gutters and generous outer margins. Equal invisible cells, each centered horizontally and sharing its row's common ground baseline. No text, borders, shadows on the ground, props, swatches or additional sprites. Top row faces the right edge (east), middle row faces the bottom edge (south, both eyes and forelegs visible), bottom row faces the top edge (north, back of head and shoulders visible, no eyes or face). All rows use the same 3/4 top-down camera including visible backs. Each row: column 1 relaxed standing/idle with all paws on the ground, columns 2-5 complete slow four-phase feline walking cycle (left reach, passing, right reach, passing; alternating forepaws and hindpaws, planted ground contacts and slight tail sway), column 6 sniffing with distinct lowered head and raised attentive tail. North legs extend away from camera along y and never turn or face sideways. No leap, no stepping uniformly with all four legs. Consistent clean pixel clusters at effective sprite size about 23 by 23 native pixels per pose, 1px silhouette hints, original indie RPG dark slate palette. Truly transparent background. Keep every frame as one connected sprite, wide clear margins above and to either side of paws and tail. Render at nearest-neighbor upscale for packing later.",
+    "native_pack": "Godot RGBA8 transparent cells, connected foreground at alpha 0.42, one nearest-neighbor resampling scale and registered common foot baseline."
+  }
+}

@@ -1,0 +1,2102 @@
+{
+  "revision": 5,
+  "dataset_id": "BL01105_family01_down_left_contact04",
+  "review_status": "pending",
+  "rigid_trajectory": "",
+  "contact_phase": 0.4,
+  "contact_frame": 2,
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "contact_native": [
+    10.937244815719861,
+    66.76488284385461
+  ],
+  "frames": [
+    {
+      "start_phase": 0.0,
+      "authored_key": "load",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/down_left/layers02/body_base.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/down_left/layers02/hands_front.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          25,
+          18
+        ],
+        "secondary_hand": [
+          24,
+          10
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "down_left_canonical_east",
+        "visible": true,
+        "origin": [
+          25,
+          18
+        ],
+        "rotation": -0.12435499454676169,
+        "depth": 10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            25,
+            18
+          ],
+          "rgba": "#fcad6dff",
+          "observed": true,
+          "note": "Visible palm skin, read from source crop."
+        },
+        "secondary": {
+          "pixel": [
+            24,
+            10
+          ],
+          "rgba": "#f39050ff",
+          "active": true,
+          "note": "Two distinct visible hand areas."
+        },
+        "hidden_primary": false
+      },
+      "source_body": {
+        "path": "assets/art/action_v6/mining_family01/body/down_left/raw01/00.png",
+        "sha256": "72835c9b292b487b985cf738022caeb417df8089a1f90e1b5a18144cab40e449",
+        "source_pose": 0,
+        "role": "load"
+      }
+    },
+    {
+      "start_phase": 0.3157894736842105,
+      "authored_key": "advance",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/down_left/layers02/body_base.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/down_left/layers02/hands_front.png",
+          "rect": [
+            64,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          23,
+          17
+        ],
+        "secondary_hand": [
+          20,
+          10
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "down_left_canonical_east",
+        "visible": true,
+        "origin": [
+          23,
+          17
+        ],
+        "rotation": -0.4048917862850834,
+        "depth": 10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            23,
+            17
+          ],
+          "rgba": "#fdb77dff",
+          "observed": true,
+          "note": "Visible palm skin, read from source crop."
+        },
+        "secondary": {
+          "pixel": [
+            20,
+            10
+          ],
+          "rgba": "#fcad6dff",
+          "active": true,
+          "note": "Two distinct visible hand areas."
+        },
+        "hidden_primary": false
+      },
+      "source_body": {
+        "path": "assets/art/action_v6/mining_family01/body/down_left/raw01/01.png",
+        "sha256": "48c1cf3a2df4cd5898f6861eaec5c17460e5b4d4690ba7dca7cdceb1e7331327",
+        "source_pose": 1,
+        "role": "advance"
+      }
+    },
+    {
+      "start_phase": 0.4,
+      "authored_key": "contact",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/body_base.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/hands_front.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          24,
+          51
+        ],
+        "secondary_hand": [
+          19,
+          56
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "down_left_north_long",
+        "visible": true,
+        "origin": [
+          24,
+          51
+        ],
+        "rotation": -2.6,
+        "depth": 10
+      },
+      "palm_provenance": {
+        "pose": 2,
+        "source": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/candidate.png",
+        "sha256": "c9e66616c4155fc6a60f5870fc31ce2c58ed37ca6f989cf54d2450aa7c0f50c1",
+        "primary": {
+          "pixel": [
+            24,
+            51
+          ],
+          "rgba": "#fcad6dff",
+          "visible": true
+        },
+        "secondary": {
+          "pixel": [
+            19,
+            56
+          ],
+          "rgba": "#fcad6dff",
+          "active": true,
+          "visible": true
+        },
+        "front_mask_row_ranges_inclusive": {
+          "48": [
+            [
+              24,
+              30
+            ]
+          ],
+          "49": [
+            [
+              22,
+              31
+            ]
+          ],
+          "50": [
+            [
+              21,
+              31
+            ]
+          ],
+          "51": [
+            [
+              13,
+              19
+            ],
+            [
+              21,
+              31
+            ]
+          ],
+          "52": [
+            [
+              13,
+              20
+            ],
+            [
+              22,
+              31
+            ]
+          ],
+          "53": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              29
+            ]
+          ],
+          "54": [
+            [
+              14,
+              22
+            ],
+            [
+              24,
+              27
+            ]
+          ],
+          "55": [
+            [
+              15,
+              22
+            ]
+          ],
+          "56": [
+            [
+              15,
+              21
+            ]
+          ],
+          "57": [
+            [
+              16,
+              21
+            ]
+          ],
+          "58": [
+            [
+              17,
+              21
+            ]
+          ],
+          "59": [
+            [
+              18,
+              21
+            ]
+          ]
+        },
+        "front_pixel_witnesses": [
+          [
+            24,
+            48,
+            "#b3663dff",
+            "near"
+          ],
+          [
+            25,
+            48,
+            "#f39050ff",
+            "near"
+          ],
+          [
+            26,
+            48,
+            "#2f0f0dff",
+            "near"
+          ],
+          [
+            27,
+            48,
+            "#060303ff",
+            "near"
+          ],
+          [
+            28,
+            48,
+            "#ab8644ff",
+            "near"
+          ],
+          [
+            29,
+            48,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            48,
+            "#795b29ff",
+            "near"
+          ],
+          [
+            22,
+            49,
+            "#3d1e17ff",
+            "near"
+          ],
+          [
+            23,
+            49,
+            "#b3663dff",
+            "near"
+          ],
+          [
+            24,
+            49,
+            "#f39050ff",
+            "near"
+          ],
+          [
+            25,
+            49,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            49,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            27,
+            49,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            28,
+            49,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            29,
+            49,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            49,
+            "#ab8644ff",
+            "near"
+          ],
+          [
+            31,
+            49,
+            "#1b3e3eff",
+            "near"
+          ],
+          [
+            21,
+            50,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            22,
+            50,
+            "#5f2a16ff",
+            "near"
+          ],
+          [
+            23,
+            50,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            24,
+            50,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            25,
+            50,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            50,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            27,
+            50,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            28,
+            50,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            29,
+            50,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            50,
+            "#b6a043ff",
+            "near"
+          ],
+          [
+            31,
+            50,
+            "#4b4e37ff",
+            "near"
+          ],
+          [
+            13,
+            51,
+            "#5f6240ff",
+            "far"
+          ],
+          [
+            14,
+            51,
+            "#253834ff",
+            "far"
+          ],
+          [
+            15,
+            51,
+            "#4b4e37ff",
+            "far"
+          ],
+          [
+            16,
+            51,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            17,
+            51,
+            "#ab8644ff",
+            "far"
+          ],
+          [
+            18,
+            51,
+            "#795b29ff",
+            "far"
+          ],
+          [
+            19,
+            51,
+            "#1c4949ff",
+            "far"
+          ],
+          [
+            21,
+            51,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            22,
+            51,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            23,
+            51,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            24,
+            51,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            25,
+            51,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            51,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            27,
+            51,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            28,
+            51,
+            "#fac891ff",
+            "near"
+          ],
+          [
+            29,
+            51,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            51,
+            "#b6a043ff",
+            "near"
+          ],
+          [
+            31,
+            51,
+            "#5f6240ff",
+            "near"
+          ],
+          [
+            13,
+            52,
+            "#7e572eff",
+            "far"
+          ],
+          [
+            14,
+            52,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            15,
+            52,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            16,
+            52,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            17,
+            52,
+            "#b6a043ff",
+            "far"
+          ],
+          [
+            18,
+            52,
+            "#907b42ff",
+            "far"
+          ],
+          [
+            19,
+            52,
+            "#142527ff",
+            "far"
+          ],
+          [
+            20,
+            52,
+            "#1b3e3eff",
+            "far"
+          ],
+          [
+            22,
+            52,
+            "#060303ff",
+            "near"
+          ],
+          [
+            23,
+            52,
+            "#f39050ff",
+            "near"
+          ],
+          [
+            24,
+            52,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            25,
+            52,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            52,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            27,
+            52,
+            "#2f0f0dff",
+            "near"
+          ],
+          [
+            28,
+            52,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            29,
+            52,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            52,
+            "#907b42ff",
+            "near"
+          ],
+          [
+            31,
+            52,
+            "#795b29ff",
+            "near"
+          ],
+          [
+            13,
+            53,
+            "#0c1418ff",
+            "far"
+          ],
+          [
+            14,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            15,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            16,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            17,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            18,
+            53,
+            "#253834ff",
+            "far"
+          ],
+          [
+            19,
+            53,
+            "#253834ff",
+            "far"
+          ],
+          [
+            20,
+            53,
+            "#1b3e3eff",
+            "far"
+          ],
+          [
+            23,
+            53,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            24,
+            53,
+            "#8f4824ff",
+            "near"
+          ],
+          [
+            25,
+            53,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            26,
+            53,
+            "#2f0f0dff",
+            "near"
+          ],
+          [
+            27,
+            53,
+            "#142527ff",
+            "near"
+          ],
+          [
+            28,
+            53,
+            "#143337ff",
+            "near"
+          ],
+          [
+            29,
+            53,
+            "#0c1418ff",
+            "near"
+          ],
+          [
+            14,
+            54,
+            "#0c1418ff",
+            "far"
+          ],
+          [
+            15,
+            54,
+            "#fac891ff",
+            "far"
+          ],
+          [
+            16,
+            54,
+            "#f7d9aeff",
+            "far"
+          ],
+          [
+            17,
+            54,
+            "#f7d9aeff",
+            "far"
+          ],
+          [
+            18,
+            54,
+            "#fdb77dff",
+            "far"
+          ],
+          [
+            19,
+            54,
+            "#5f2a16ff",
+            "far"
+          ],
+          [
+            20,
+            54,
+            "#7c3c20ff",
+            "far"
+          ],
+          [
+            21,
+            54,
+            "#7c3c20ff",
+            "far"
+          ],
+          [
+            22,
+            54,
+            "#060303ff",
+            "far"
+          ],
+          [
+            24,
+            54,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            25,
+            54,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            26,
+            54,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            27,
+            54,
+            "#253834ff",
+            "near"
+          ],
+          [
+            15,
+            55,
+            "#060303ff",
+            "far"
+          ],
+          [
+            16,
+            55,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            17,
+            55,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            18,
+            55,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            19,
+            55,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            20,
+            55,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            21,
+            55,
+            "#5f2a16ff",
+            "far"
+          ],
+          [
+            22,
+            55,
+            "#4b3020ff",
+            "far"
+          ],
+          [
+            15,
+            56,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            16,
+            56,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            17,
+            56,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            18,
+            56,
+            "#fdb77dff",
+            "far"
+          ],
+          [
+            19,
+            56,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            20,
+            56,
+            "#6c3620ff",
+            "far"
+          ],
+          [
+            21,
+            56,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            16,
+            57,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            17,
+            57,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            18,
+            57,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            19,
+            57,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            20,
+            57,
+            "#dc6c36ff",
+            "far"
+          ],
+          [
+            21,
+            57,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            17,
+            58,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            18,
+            58,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            19,
+            58,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            20,
+            58,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            21,
+            58,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            18,
+            59,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            19,
+            59,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            20,
+            59,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            21,
+            59,
+            "#2f0f0dff",
+            "far"
+          ]
+        ],
+        "front_pixels": 122,
+        "base_pixels": 768,
+        "layer_paths": {
+          "body_base": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/body_base.png",
+          "hands_front": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/hands_front.png"
+        },
+        "source_workbench_id": "9d5263bb-a8ab-412d-acc5-62c7a8aeb616",
+        "rotation": -2.6,
+        "tool_origin": [
+          24,
+          51
+        ],
+        "tool_depth": 10,
+        "view_id": "down_left_north_long",
+        "pose_anatomy_gate": "qa_sw_body03_repair; favorable only for experimental partitions/rig, no tile/cycle/publication acceptance.",
+        "back_assembly": "repair01 mask55 translated\u22123,+7/8;17visible38occluded behind approved forward body.",
+        "no_world_target_fitting": true,
+        "layer_sha256": {
+          "body_base": "263673dec5fc5efa27f81c53caf246aeb1b8dc86b23913cc4ec4d54b290fd806",
+          "hands_front": "1907d7893adb65f688ec9a672af2865f57241fca7d95a5ac78d65e9ea0d8f0a9"
+        }
+      },
+      "source_body": {
+        "path": "assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/candidate.png",
+        "sha256": "c9e66616c4155fc6a60f5870fc31ce2c58ed37ca6f989cf54d2450aa7c0f50c1",
+        "role": "contact",
+        "free_authored_derivative": true,
+        "gate_reference": "SE native qa_se_rig02.json SHA ccd57d0c62acee1ea2e045cf79fa5f07bdf1401c3727c5ea833301c49ff5c97b; SW native qa_sw_rig03.json SHA a5210f2f44b7e5d0b0afe76cbf0b619b9b036a972b58666efb3b55f76c144d45; limited favorable for Main experiment, not tile contact/cycle/publication"
+      }
+    },
+    {
+      "start_phase": 0.4842105263157895,
+      "authored_key": "followthrough",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/body_base.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/hands_front.png",
+          "rect": [
+            0,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          24,
+          52
+        ],
+        "secondary_hand": [
+          19,
+          57
+        ],
+        "secondary_active": true
+      },
+      "tool": {
+        "view_id": "down_left_north_long",
+        "visible": true,
+        "origin": [
+          24,
+          52
+        ],
+        "rotation": -2.6,
+        "depth": 10
+      },
+      "palm_provenance": {
+        "pose": 3,
+        "source": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/candidate.png",
+        "sha256": "e8fa8ebd550b8540c979107a0f5282bac4676fb8a17df12debc5d1d298181364",
+        "primary": {
+          "pixel": [
+            24,
+            52
+          ],
+          "rgba": "#fcad6dff",
+          "visible": true
+        },
+        "secondary": {
+          "pixel": [
+            19,
+            57
+          ],
+          "rgba": "#fcad6dff",
+          "active": true,
+          "visible": true
+        },
+        "front_mask_row_ranges_inclusive": {
+          "49": [
+            [
+              24,
+              30
+            ]
+          ],
+          "50": [
+            [
+              22,
+              31
+            ]
+          ],
+          "51": [
+            [
+              21,
+              31
+            ]
+          ],
+          "52": [
+            [
+              13,
+              19
+            ],
+            [
+              21,
+              31
+            ]
+          ],
+          "53": [
+            [
+              13,
+              20
+            ],
+            [
+              22,
+              31
+            ]
+          ],
+          "54": [
+            [
+              13,
+              20
+            ],
+            [
+              23,
+              29
+            ]
+          ],
+          "55": [
+            [
+              14,
+              22
+            ],
+            [
+              24,
+              27
+            ]
+          ],
+          "56": [
+            [
+              15,
+              22
+            ]
+          ],
+          "57": [
+            [
+              15,
+              21
+            ]
+          ],
+          "58": [
+            [
+              16,
+              21
+            ]
+          ],
+          "59": [
+            [
+              17,
+              21
+            ]
+          ],
+          "60": [
+            [
+              18,
+              21
+            ]
+          ]
+        },
+        "front_pixel_witnesses": [
+          [
+            24,
+            49,
+            "#b3663dff",
+            "near"
+          ],
+          [
+            25,
+            49,
+            "#f39050ff",
+            "near"
+          ],
+          [
+            26,
+            49,
+            "#2f0f0dff",
+            "near"
+          ],
+          [
+            27,
+            49,
+            "#060303ff",
+            "near"
+          ],
+          [
+            28,
+            49,
+            "#ab8644ff",
+            "near"
+          ],
+          [
+            29,
+            49,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            49,
+            "#795b29ff",
+            "near"
+          ],
+          [
+            22,
+            50,
+            "#3d1e17ff",
+            "near"
+          ],
+          [
+            23,
+            50,
+            "#b3663dff",
+            "near"
+          ],
+          [
+            24,
+            50,
+            "#f39050ff",
+            "near"
+          ],
+          [
+            25,
+            50,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            50,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            27,
+            50,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            28,
+            50,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            29,
+            50,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            50,
+            "#ab8644ff",
+            "near"
+          ],
+          [
+            31,
+            50,
+            "#1b3e3eff",
+            "near"
+          ],
+          [
+            21,
+            51,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            22,
+            51,
+            "#5f2a16ff",
+            "near"
+          ],
+          [
+            23,
+            51,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            24,
+            51,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            25,
+            51,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            51,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            27,
+            51,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            28,
+            51,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            29,
+            51,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            51,
+            "#b6a043ff",
+            "near"
+          ],
+          [
+            31,
+            51,
+            "#4b4e37ff",
+            "near"
+          ],
+          [
+            13,
+            52,
+            "#5f6240ff",
+            "far"
+          ],
+          [
+            14,
+            52,
+            "#253834ff",
+            "far"
+          ],
+          [
+            15,
+            52,
+            "#4b4e37ff",
+            "far"
+          ],
+          [
+            16,
+            52,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            17,
+            52,
+            "#ab8644ff",
+            "far"
+          ],
+          [
+            18,
+            52,
+            "#795b29ff",
+            "far"
+          ],
+          [
+            19,
+            52,
+            "#1c4949ff",
+            "far"
+          ],
+          [
+            21,
+            52,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            22,
+            52,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            23,
+            52,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            24,
+            52,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            25,
+            52,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            52,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            27,
+            52,
+            "#f7d9aeff",
+            "near"
+          ],
+          [
+            28,
+            52,
+            "#fac891ff",
+            "near"
+          ],
+          [
+            29,
+            52,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            52,
+            "#b6a043ff",
+            "near"
+          ],
+          [
+            31,
+            52,
+            "#5f6240ff",
+            "near"
+          ],
+          [
+            13,
+            53,
+            "#7e572eff",
+            "far"
+          ],
+          [
+            14,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            15,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            16,
+            53,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            17,
+            53,
+            "#b6a043ff",
+            "far"
+          ],
+          [
+            18,
+            53,
+            "#907b42ff",
+            "far"
+          ],
+          [
+            19,
+            53,
+            "#142527ff",
+            "far"
+          ],
+          [
+            20,
+            53,
+            "#1b3e3eff",
+            "far"
+          ],
+          [
+            22,
+            53,
+            "#060303ff",
+            "near"
+          ],
+          [
+            23,
+            53,
+            "#f39050ff",
+            "near"
+          ],
+          [
+            24,
+            53,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            25,
+            53,
+            "#fcad6dff",
+            "near"
+          ],
+          [
+            26,
+            53,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            27,
+            53,
+            "#2f0f0dff",
+            "near"
+          ],
+          [
+            28,
+            53,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            29,
+            53,
+            "#cb9e49ff",
+            "near"
+          ],
+          [
+            30,
+            53,
+            "#907b42ff",
+            "near"
+          ],
+          [
+            31,
+            53,
+            "#795b29ff",
+            "near"
+          ],
+          [
+            13,
+            54,
+            "#0c1418ff",
+            "far"
+          ],
+          [
+            14,
+            54,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            15,
+            54,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            16,
+            54,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            17,
+            54,
+            "#cb9e49ff",
+            "far"
+          ],
+          [
+            18,
+            54,
+            "#253834ff",
+            "far"
+          ],
+          [
+            19,
+            54,
+            "#253834ff",
+            "far"
+          ],
+          [
+            20,
+            54,
+            "#1b3e3eff",
+            "far"
+          ],
+          [
+            23,
+            54,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            24,
+            54,
+            "#8f4824ff",
+            "near"
+          ],
+          [
+            25,
+            54,
+            "#f38743ff",
+            "near"
+          ],
+          [
+            26,
+            54,
+            "#2f0f0dff",
+            "near"
+          ],
+          [
+            27,
+            54,
+            "#142527ff",
+            "near"
+          ],
+          [
+            28,
+            54,
+            "#143337ff",
+            "near"
+          ],
+          [
+            29,
+            54,
+            "#0c1418ff",
+            "near"
+          ],
+          [
+            14,
+            55,
+            "#0c1418ff",
+            "far"
+          ],
+          [
+            15,
+            55,
+            "#fac891ff",
+            "far"
+          ],
+          [
+            16,
+            55,
+            "#f7d9aeff",
+            "far"
+          ],
+          [
+            17,
+            55,
+            "#f7d9aeff",
+            "far"
+          ],
+          [
+            18,
+            55,
+            "#fdb77dff",
+            "far"
+          ],
+          [
+            19,
+            55,
+            "#5f2a16ff",
+            "far"
+          ],
+          [
+            20,
+            55,
+            "#7c3c20ff",
+            "far"
+          ],
+          [
+            21,
+            55,
+            "#7c3c20ff",
+            "far"
+          ],
+          [
+            22,
+            55,
+            "#060303ff",
+            "far"
+          ],
+          [
+            24,
+            55,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            25,
+            55,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            26,
+            55,
+            "#0e0605ff",
+            "near"
+          ],
+          [
+            27,
+            55,
+            "#253834ff",
+            "near"
+          ],
+          [
+            15,
+            56,
+            "#060303ff",
+            "far"
+          ],
+          [
+            16,
+            56,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            17,
+            56,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            18,
+            56,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            19,
+            56,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            20,
+            56,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            21,
+            56,
+            "#5f2a16ff",
+            "far"
+          ],
+          [
+            22,
+            56,
+            "#4b3020ff",
+            "far"
+          ],
+          [
+            15,
+            57,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            16,
+            57,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            17,
+            57,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            18,
+            57,
+            "#fdb77dff",
+            "far"
+          ],
+          [
+            19,
+            57,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            20,
+            57,
+            "#6c3620ff",
+            "far"
+          ],
+          [
+            21,
+            57,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            16,
+            58,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            17,
+            58,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            18,
+            58,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            19,
+            58,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            20,
+            58,
+            "#dc6c36ff",
+            "far"
+          ],
+          [
+            21,
+            58,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            17,
+            59,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            18,
+            59,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            19,
+            59,
+            "#fcad6dff",
+            "far"
+          ],
+          [
+            20,
+            59,
+            "#f38743ff",
+            "far"
+          ],
+          [
+            21,
+            59,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            18,
+            60,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            19,
+            60,
+            "#0e0605ff",
+            "far"
+          ],
+          [
+            20,
+            60,
+            "#2f0f0dff",
+            "far"
+          ],
+          [
+            21,
+            60,
+            "#2f0f0dff",
+            "far"
+          ]
+        ],
+        "front_pixels": 122,
+        "base_pixels": 760,
+        "layer_paths": {
+          "body_base": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/body_base.png",
+          "hands_front": "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/hands_front.png"
+        },
+        "source_workbench_id": "a9673054-bdb2-4556-b565-db1d8502b548",
+        "rotation": -2.6,
+        "tool_origin": [
+          24,
+          52
+        ],
+        "tool_depth": 10,
+        "view_id": "down_left_north_long",
+        "pose_anatomy_gate": "qa_sw_body03_repair; favorable only for experimental partitions/rig, no tile/cycle/publication acceptance.",
+        "back_assembly": "repair01 mask55 translated\u22123,+7/8;17visible38occluded behind approved forward body.",
+        "no_world_target_fitting": true,
+        "layer_sha256": {
+          "body_base": "5a35a4f41ba2d5206bc47a7e8de74d6739cb53d9e56bfe718bc2c275d40ac1bc",
+          "hands_front": "f20722da77fd7008515d6e0324b6bfde9f6051d8830bec46a8daff8bd0cbd806"
+        }
+      },
+      "source_body": {
+        "path": "assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/candidate.png",
+        "sha256": "e8fa8ebd550b8540c979107a0f5282bac4676fb8a17df12debc5d1d298181364",
+        "role": "settle",
+        "free_authored_derivative": true,
+        "gate_reference": "SE native qa_se_rig02.json SHA ccd57d0c62acee1ea2e045cf79fa5f07bdf1401c3727c5ea833301c49ff5c97b; SW native qa_sw_rig03.json SHA a5210f2f44b7e5d0b0afe76cbf0b619b9b036a972b58666efb3b55f76c144d45; limited favorable for Main experiment, not tile contact/cycle/publication"
+      }
+    },
+    {
+      "start_phase": 0.8421052631578947,
+      "authored_key": "recover",
+      "layers": [
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/down_left/layers02/body_base.png",
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "depth": 0
+        },
+        {
+          "path": "res://assets/art/action_v6/mining_family01/body/down_left/layers02/hands_front.png",
+          "rect": [
+            256,
+            0,
+            64,
+            64
+          ],
+          "depth": 20
+        }
+      ],
+      "sockets": {
+        "primary_hand": [
+          42,
+          44
+        ],
+        "secondary_hand": [
+          0,
+          0
+        ],
+        "secondary_active": false
+      },
+      "tool": {
+        "view_id": "down_left_north_middle",
+        "visible": true,
+        "origin": [
+          42,
+          44
+        ],
+        "rotation": -2.181661564992912,
+        "depth": 10
+      },
+      "palm_provenance": {
+        "primary": {
+          "pixel": [
+            42,
+            44
+          ],
+          "rgba": "#fac891ff",
+          "observed": true,
+          "note": "Visible palm skin, read from source crop."
+        },
+        "secondary": {
+          "pixel": null,
+          "rgba": null,
+          "active": false,
+          "note": "Inactive: opposite hand occluded or released; no extra palm invented."
+        },
+        "hidden_primary": false
+      },
+      "source_body": {
+        "path": "assets/art/action_v6/mining_family01/body/down_left/raw01/04.png",
+        "sha256": "7831206f4574bc883bf566b83c6f7ea7efe80e6ebddf82fa5e1361fe51c1f15e",
+        "source_pose": 4,
+        "role": "recover"
+      }
+    }
+  ],
+  "provenance": {
+    "raw_sources": {
+      "assets/art/action_v6/mining_family01/body/down_left/raw01/00.png": "72835c9b292b487b985cf738022caeb417df8089a1f90e1b5a18144cab40e449",
+      "assets/art/action_v6/mining_family01/body/down_left/raw01/01.png": "48c1cf3a2df4cd5898f6861eaec5c17460e5b4d4690ba7dca7cdceb1e7331327",
+      "assets/art/action_v6/mining_family01/body/down_left/raw01/03.png": "099b456577e5bb5b227dd866d792377126261076a54987a540b3f73d9f7ac60f",
+      "assets/art/action_v6/mining_family01/body/down_left/take02/exact_settle01/candidate.png": "b26d23bd8a466222022017638f2867cf736b9b7c6e91dc85520e566872500bd8",
+      "assets/art/action_v6/mining_family01/body/down_left/raw01/04.png": "7831206f4574bc883bf566b83c6f7ea7efe80e6ebddf82fa5e1361fe51c1f15e"
+    },
+    "palm_observations": "palm_observations.json",
+    "body_QA": "docs/evidence/e1_mining_family_20261021/qa_exact_settle01_body.md",
+    "prior_profile03": "take02/prior_profile03",
+    "role_changes": "old03literal\u2192contact2; ownexactsettle\u2192followthrough3; old0/1/4literal",
+    "phase": "experimental composition; awaiting live contact190ms/precision/capture gates"
+  }
+}

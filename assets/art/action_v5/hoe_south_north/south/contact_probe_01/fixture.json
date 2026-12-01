@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "scope": "One contact probe only, no cycle, gameplay or production publication. Main renderer is exercised with an in-memory authoring manifest.",
+  "actors": {
+    "hero": {
+      "families": {
+        "hoe": {
+          "directions": {
+            "down": {
+              "revision": 1,
+              "dataset_id": "hoe_south_contact_probe_01",
+              "review_status": "authoring_contact_probe_only",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                96,
+                112
+              ],
+              "pivot": [
+                48,
+                72
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                48,
+                101.7872340425532
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/source_frames/01.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        112
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/hoe_south_north/south/contact_probe_01/contact_hands.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        112
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      48,
+                      53.787234042553195
+                    ],
+                    "secondary_hand": [
+                      48,
+                      65.7872340425532
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "south",
+                    "visible": true,
+                    "origin": [
+                      48,
+                      53.787234042553195
+                    ],
+                    "rotation": 0,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "hoe": {
+      "starter": {
+        "south": {
+          "id": "hoe_starter",
+          "dataset_id": "hoe_south_contact_probe_01",
+          "path": "res://assets/art/action_v5/hoe_south_north/tools/south_starter.png",
+          "rect": [
+            0,
+            0,
+            48,
+            80
+          ],
+          "scale_height": 56,
+          "working_polygon": [
+            [
+              18,
+              71
+            ],
+            [
+              30,
+              71
+            ],
+            [
+              29,
+              73
+            ],
+            [
+              19,
+              73
+            ]
+          ],
+          "grip_primary": [
+            24,
+            24
+          ],
+          "grip_secondary": [
+            24,
+            36
+          ],
+          "working_edge": [
+            24,
+            72
+          ],
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                48,
+                24
+              ],
+              "depth_offset": -20
+            },
+            {
+              "rect": [
+                0,
+                24,
+                48,
+                56
+              ],
+              "depth_offset": 0
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Handoff do kit piloto e das famílias publicadas
+
+O [inventário](handoff_inventory01.json) confere 901 arquivos versionados e as sete famílias de ação selecionadas pelos catálogos. A verificação lê os hashes declarados, dimensões, limites de alfa onde constam na fonte, pivôs, bases, faces e encaixes de atlas. Os dois atlas de terreno têm dezesseis encaixes e máscaras de canto distintos de 32×32. A inspeção independente comparou os 901 caminhos aos blobs do checkout e obteve a mesma lista. O arquivo registra os hashes do `project.godot` em uso e do commit, pois os dois arquivos diferem nesta máquina.
+
+- Para a árvore e os props herdados, usar pivô, base e ordenação do `kit_v1` e do `space_v1`. A [composição integrada histórica](../../../assets/art/kit_v1/HANDOFF.md) documenta as fontes, custo, rejeições e a prova de arco, copa e contato.
+- Para terreno, o `grass_tiles` da descrição do kit corresponde ao `path_tiles` assinado no `pilot_v1`. O inventário preserva os dois nomes. O mapa atual usa a pavimentação de `outdoor_v3` e o desenho de água do World. Os dois atlas do piloto são insumos para integração do recorte.
+- Para mineração, usar o [contrato de grade e interação](../../25_grade_e_interacao.md) e os metadados da variante por reserva, apoio e face. As variantes leste e oeste ainda são candidatas. A fase de ampliação deve revisar também dimensões, apoio, travessia e persistência.
+- Para ação e locomoção, usar os seletores do inventário e o [perfil de espaço visual](../../24_espaco_visual.md). O perfil registra 47 unidades lógicas por 56 pixels de fonte. Os testes do corte, toque e troca de família estão no [recibo da espada](../e1_sword_full_gate/local_sword_release01.json).
+
+Para regenerar, executar `python -B docs/evidence/e1_kit_handoff_20261111/prepare_handoff01.py --output CAMINHO_NOVO.json` na raiz do repositório, com Pillow instalado. O aceite de BL-014 ainda exige o kit mineral aprovado, as fontes ligadas no recorte jogável e a repetição da integração por outro agente com as provas de composição. O inventário prepara os dados dessa etapa.

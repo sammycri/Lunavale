@@ -1,0 +1,13 @@
+# SE3 — revisão independente do piloto real
+
+**Favorável somente à entrada SE3 do pacote executado** `run3_controller_pack01/candidate.json`, SHA `efc4a9bfaa1b6d6873b22b0ccb9ac7928d98e45b7502750279c778e8ad450ebf`. R3→AI1→AI4→idle, 40/45/45/75 ms, 205 ms. A candidata estática original `9c8b2737…9497720` serve à linhagem; não recebe retroativamente aceite temporal nem transfere cobertura.
+
+A pose inicial de corrida preserva a emenda. AI1 recolhe o braço e a passada para apoio estreito; AI4 recebe a postura de repouso. Na ordem real em 30/60/144 updates, não vejo troca instantânea da perna de apoio, novo impulso ou passada reaberta como nos intermediários 2/3 retidos. O breve plano facial mais baixo/fechado de AI1 continua legível como parte do assentamento, sem inflar o tronco ou virar a face excessivamente à câmera e voltar. AI4→idle preserva cabelo, roupa, alça, bolsa e chão, sem passo adicional ou salto visível. A mudança é rápida, porém os intermediários realmente aparecem nas três taxas capturadas.
+
+Verifiquei novamente que o pacote altera somente dois caminhos de `clip.frames`, e que AI1/AI4 copiados são byte a byte idênticos aos originais. Primeiro/último quadros, pivôs, registros e temporização coincidem. Esta equivalência prova a linhagem, enquanto a atuação acima foi julgada nas capturas do pacote realmente importado.
+
+Leitura: três sequências finitas 3×, todas as 251 sequenciais em três pranchas 1×, 14 emendas a 60 Hz em uma prancha 3× e o PNG original `60_finite_idle.png` inteiro, 960×540 em 1×. São sete das nove pranchas abertas. Os 293 originais estão pinados; as outras 28 emendas não foram abertas separadamente. As pranchas são recortes fixos `[432,220,560,332]` e nearest; não recentram o ator, alteram pixels ou interpolam. O método temporal usa PNGs ordenados e relógios, sem alegar reprodução de vídeo em interface.
+
+Pausa esconde parte do ator sob o modal; estado congelado é prova funcional e a retomada visível conclui a parada. Novo movimento e dash saem da parada nos trechos observados, sem pose antiga persistir. Parte do fim do dash sai pelo limite inferior do crop e não é certificada. O mapa usa API e pode deixar o ator fora do recorte: não prova navegação/transição de mapa. Arena e calibração inicial não aprovam colisão em obstáculos, cenário ou jogo normal.
+
+GPU: 584 verificações, zero falhas, recibo exit 0, foco verdadeiro e fontes antes/depois/current exatas; o JSON registra também headless, holds e fases reais. Esse placar sustenta procedência/contrato, não qualidade visual por si. O parecer não aprova SE0/1/2/4/5/6/7, família completa, E1 ou publicação normal. Intermediários 2/3 da sequência original continuam retidos. Nenhum motor, janela, sprite, catálogo ou fonte S foi alterado pelo revisor.

@@ -1,0 +1,3 @@
+Conferi as uniões literais das camadas corporais dos 40 quadros do perfil59858 e li a prancha analítica em2×. Todos apresentam um componente alfa8-conectado; não surgiu outro fragmento separado como os três pixels que retiveram a versão anterior de NE K4. As fontes foram comparadas aos hashes do perfil antes de compor os recortes.
+
+Isto é um diagnóstico focal de remanescentes, não uma regra geral de que sprites precisam ter um componente. Conectividade não aprova anatomia ou atuação, e esta prancha sem ferramenta/alvo não substitui Renderer, ciclos, oclusão ou testes da família. Nenhum PNG de gameart, perfil ou runtime foi modificado.

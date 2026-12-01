@@ -1,0 +1,149 @@
+{
+  "status": "single_isolated_tool_art_authorized_hypothesis_not_a_body_or_cycle",
+  "card": "BL-007.04 north view risk gate",
+  "view": "north-foreshortened",
+  "canvas": [
+    40,
+    40
+  ],
+  "density": "47/56",
+  "scale_height": 56,
+  "material_family": {
+    "ink": "#242a2a",
+    "wood_dark": "#593b29",
+    "wood": "#8b5b34",
+    "wood_light": "#bd8a4e",
+    "steel_dark": "#49585d",
+    "steel": "#788c8f",
+    "steel_light": "#b9c8bd"
+  },
+  "anchors_proposed_native": {
+    "working_edge": [
+      13,
+      11
+    ],
+    "grip_primary": [
+      14,
+      22
+    ],
+    "grip_secondary": [
+      17,
+      18
+    ],
+    "nominal_eye": [
+      23,
+      10
+    ],
+    "nominal_butt": [
+      6.125,
+      32.5
+    ]
+  },
+  "working_polygon_proposed_native": [
+    [
+      13,
+      11
+    ],
+    [
+      13.75,
+      11
+    ],
+    [
+      13,
+      11.75
+    ]
+  ],
+  "angle_and_projection": {
+    "canonical_rotation_degrees": 0,
+    "description": "Own rear/north tool view, short projected diagonal shaft toward lower-left, shallow top/near bevel of curved two-point steel head. Not an east bitmap rotation/mirror/recolor. Rigid whole-view transforms only after review, never per-frame stretching.",
+    "nominal_shaft_projection_ratio": 0.625,
+    "basis": "East nominal eye14,8, accepted grips14,32/14,24 imply24/16/8 shaft distances. North nominal eye23,10, grips14,22/17,18 imply15/10/5 projected distances. Same proportional locations on straight shaft under authored north foreshortening; eye centre is a view-design assumption, not a calibrated3D measurement."
+  },
+  "body_hypothesis_only": {
+    "source_idle": "res://assets/art/motion_v3/hero/idle/up/00.png",
+    "body_canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      2
+    ],
+    "feet_fixed": true,
+    "illustrative_tip_world": [
+      {
+        "name": "near_stress_hypothesis_not_approved_range",
+        "reach": 8,
+        "tip": [
+          0,
+          -20
+        ]
+      },
+      {
+        "name": "maximum_reference",
+        "reach": 25,
+        "tip": [
+          0,
+          -37
+        ]
+      }
+    ],
+    "proposed_upper_body_shift_world": [
+      5,
+      0
+    ],
+    "shoulders_native_nominal_before_articulation": {
+      "left": [
+        24,
+        31
+      ],
+      "right": [
+        40,
+        31
+      ]
+    },
+    "hand_mapping": "primary-left / secondary-right as in sourceE two-grip proposal, to be verified by actual authored palms later",
+    "chain_lengths_reference_native": {
+      "left": {
+        "upper": 7.0178344238090995,
+        "forearm": 8.84956141986211
+      },
+      "right": {
+        "upper": 8.06225774829855,
+        "forearm": 7.290424921144606
+      }
+    },
+    "meaning": "Shoulder shift is a proposed drawn torso/neck lean while hip/feet/origin/pivot/registration stay fixed, not actor movement or bitmap registration. IK length feasibility does not approve silhouette, palms, anatomy, occlusion or one connected trajectory. Do not generate body/cycle in this task."
+  },
+  "occlusion": {
+    "risk": "At farM(0,-37), canonical point lies near back-view hair; at nearM(0,-20) it overlaps torso. Do not promise point always visible or paint entire tool in front.",
+    "intent": "Head steel extends to the actor's right of the true working tip, so a lateral part can remain readable; preparation must emerge above/lateral to head, with visible ingress/egress and legitimate temporary overlap. Actual occlusion needs in-memory guide with normal depth and authored body later.",
+    "forbidden": [
+      "Shift feet or remove north registration0,2",
+      "Cut transparency out of body",
+      "Autoaim/target-specific tool or actor placement",
+      "Hidden enlarged working collider or changing physical point",
+      "Stretch shaft or rescale per frame",
+      "Conclude near8/trajectory from isolated tool"
+    ]
+  },
+  "delivery_gate": "One transparent isolated PNG plus static1x/8x views, opaque working edge/grips audit, original recipe/receipt/ID/cost; stop for root review before body/cycle/normal publication.",
+  "authorization": {
+    "free_original_tools": 1,
+    "free_local_corrections_at_most": 1,
+    "included_generations": 0,
+    "usd": 0,
+    "no_body_or_cycle": true,
+    "no_normal_publication": true
+  },
+  "references": [
+    "docs/evidence/e1_mining_stroke_direction_risk_20261021.md",
+    "assets/art/action_v5/pickaxe_east/static_01/tool_recipe.json",
+    "assets/art/action_v5/pickaxe_east/grip_revision_02/geometry_analysis.json",
+    "assets/art/motion_v3/catalog.json"
+  ]
+}

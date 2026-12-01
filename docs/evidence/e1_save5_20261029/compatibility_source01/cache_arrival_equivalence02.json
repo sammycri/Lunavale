@@ -1,0 +1,40 @@
+{
+  "schema": "lv_cache_arrival_fix_equivalence_1",
+  "date": "2026-10-29",
+  "approved_scoped_equivalence": true,
+  "failures": [],
+  "old_game_sha256": "9d7b271978c34ad525511c98030bc8d25c6384af32955105e9a376066f833509",
+  "current_game_sha256": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+  "only_changed_function": [
+    "_unsupported_dungeon_save",
+    "save_game",
+    "_migrate_save_data"
+  ],
+  "unchanged_declarations": true,
+  "exact_function_pins": {
+    "_cache_dungeon_floor": "4884e398e5ca15197e3ea55430d0818aac77944289545e07db6c7313d8f52158",
+    "_attest_dungeon_state": "fd7da8275779f5f32aceaf6ade072a9f199e5c5cf10b59b6381360a8b702b760",
+    "_valid_current_dungeon_id": "dc500ca75459426da05754cdf5b2551e292b14203b19e06606453f7104413008",
+    "_commit_dungeon_delta": "b4d303ad7187ed6df14a26595652f6b6af37f982defd18a4041ecd8b6795d28d",
+    "_mark_dungeon_removed": "3b8803ad823193dda7859963fc9e46a2e0e7ce0b8e84303acabbe52416865ead",
+    "mark_dungeon_removed": "34e479ecac3e354e9d9f920fc87fc59b04440e8920ed6830af02036fcd3bc1c7",
+    "get_resource_hp": "b17e6f83b8b5aad72522dd8b476bada3708ca4cf385af2d6e333434c4a3fb3a7",
+    "_store_resource_hp": "369cc6e3ec9517dcd09681b500c6651529f6cf4acf29e919757d4601c573d87f",
+    "register_resource_damage": "5ca2c9bd57d16fd7542cda7a361c894c18031db78556a33b1eaaf067535114b0",
+    "resource_action_result": "52dfdf00d9fdab394712fc50d6ad76c22ed8f9b36d44142fc14a28060a7f352e",
+    "_prepare_reward": "0633880db6bc6c3717a9ddd4c4f58c1b12a0421b9005a545306c3cd254ac8232",
+    "_commit_reward": "932951f7f053d26caf17390a78d3abe668a0e127722c522df846c66b605b8941",
+    "grant_reward": "b275e59dbb65cac4fd45a4c79c34913a8c192e365e252b8a6ccd4dc4d19b554d",
+    "new_game": "a106d4897fa09f065b7f8e6179e5d2d4d8cadf4914999ce81e7240d4ef4954c4",
+    "select_dungeon_generation": "c71c5a9d75edf64b47786aba2411fe3e66ca716e2d8c3f00eb212e762ba5f041",
+    "prepare_dungeon_floor": "b8a9a677f38cb19e82bb12eda173d4083614e0c560be2685ddbc1036456cbc21",
+    "register_dungeon_floor": "6dc8e02e7dc952f08d64581500f5a9e7a28fcc7d5bfbbbee098bb1e3637744ce"
+  },
+  "scope": "Cache guards and benchmark construct detached fresh Game, select/register floors and perform deltas/rewards; they do not call unpack/load, _migrate_save_data, save_game or _unsupported_dungeon_save. Every other function and declaration remains text-identical after newline decoding. The arrival recovery and unknown-format write fixes require their own migration/agriculture/write-guard/full-suite evidence, never inferred from these focal proofs.",
+  "not_certified": [
+    "Migration or arrival correction",
+    "Whole-script byte equality",
+    "Any later Game edit",
+    "Publication or platform performance"
+  ]
+}

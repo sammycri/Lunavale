@@ -1,0 +1,7 @@
+# NW — controle Main da pedra2×2
+
+Parecer independente **favorável, limitado a starter60**:12 posições de perímetro, dois ciclos por posição, família candidata6f953 e pedra take02. Li as12 pranchas completas (180 células únicas) e quatro comparações K2/K3 a6×: canto NW, leste superior, oeste superior e sul direito. O novo K2 NW encontra a superfície visível; K3, cuffs, cabo curto, bolsa, apoio e retorno permanecem coerentes. Os controles E/W superiores também mantêm contato. O sul direito toca estreitamente a margem superior direita; não observei uma faixa clara de chão separando metal e massa.
+
+A auditoria própria passou9.979 checks/0:1.056 originais/pre-encoder, registros, fontes atuais, recortes fixos com alvo e reserva inteiros,144 pares e relógio/custo/HP. Contato140ms é observado na primeira amostra150ms; nas direções sul190ms torna-se200ms. São24 impactos artísticos. As96 consultas geométricas e o caso lógico separado da mina (HP2→1→0, quatro células liberadas, vizinho intacto, recompensa única e gesto vazio posterior) não contam como ciclos artísticos ou96 caminhadas.
+
+As duas posições norte têm ferramenta oculta: aceito continuidade corporal/ciclo, sem certificar lâmina invisível ou coincidência exata da faísca com a aresta. Não assisti reprodução em tempo real. Outros tiers/taxas visuais, retângulos ainda sem GPU válido, gerador/save, publicação e encerramento de E1 ficam fora deste parecer. O JSON irmão contém hashes e decisão por caso.

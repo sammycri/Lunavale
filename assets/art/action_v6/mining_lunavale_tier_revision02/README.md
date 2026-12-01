@@ -1,0 +1,17 @@
+# Ferro/lunar E/S/N â€” preparaÃ§Ã£o nativa 02
+
+Seis propostas prÃ³prias, em trÃªs operaÃ§Ãµes nativas de duas vistas, ainda sem raster produzido. Esta entrega nÃ£o aprova identidade, composiÃ§Ã£o, expansÃ£o ou publicaÃ§Ã£o. A coorte01 retida, o cobre e os oito starters permanecem intactos.
+
+Cada direÃ§Ã£o reaproveita seus prÃ³prios vetores starter: E/S em 40Ã—56 e N em 48Ã—64, cinco slots horizontais. Os contornos longos do cabeÃ§ote, cabo, pegas, aresta e descritores permanecem literais. O ferro recebe retornos escalonados do colar, com plano escuro e retorno claro contÃ­nuos; o lunar recebe retornos oblÃ­quos assimÃ©tricos, com superfÃ­cie verde contida. As diferenÃ§as de construÃ§Ã£o ficam no colar, com atÃ© dois pixels de distÃ¢ncia da alpha anterior, dentro dos envelopes aprovados. NÃ£o hÃ¡ escala geral, halo, sÃ­mbolo frontal obrigatÃ³rio ou recurso colocado sobre as mÃ£os.
+
+Os desenhos de colar sÃ£o prÃ³prios por perspectiva e pose, nÃ£o espelhamentos. K2/K3 compartilham desenho porque suas projeÃ§Ãµes de ferramenta sÃ£o iguais. Em N K2/K3 nÃ£o hÃ¡ overlay de colar nem nova alpha: a fase realmente ocluÃ­da permanece assim. NÃ£o se promete reconhecimento do material nessa fase. As faces metÃ¡licas prÃ³prias tÃªm rampa controlada; legibilidade sem legenda a 47px ainda depende do raster e da composiÃ§Ã£o com o personagem.
+
+`request01.json` Ã© a receita nativa e `service_call01.json` contÃ©m seu argv literal, em cada diretÃ³rio east01/south01/north01. Transporte nativo termina em 80ms, total480ms; os clocks de jogo475ms e contato E/N140ms, S190ms nÃ£o foram editados. O contrato registra o `material_dataset_id` separado; `starter_equipment_literal.equipment_dataset_id` e o dataset do corpo continuam literais, sem contornar SemanticRenderer.
+
+`preflight01.json` registra 30 modelos de mÃ¡scara 1-bit somente em memÃ³ria, 13 negativas de modelo/dados e 96 referÃªncias estÃ¡veis antes/depois. Nenhum PNG RGBA, mÃ¡scara PNG, operaÃ§Ã£o de serviÃ§o ou motor foi criado. As negativas exercitam envelope, distÃ¢ncia3, madeira, pegas, aresta, avanÃ§o de alcance por produto escalar, alpha proibida N e igualdade dos descritores. Uma negativa pode violar vÃ¡rias guardas; isso estÃ¡ explÃ­cito. NÃ£o sÃ£o negativas nativas ou Godot.
+
+Durante o preparo, o modelo inicialmente rejeitou vÃ©rtices S fora da distÃ¢ncia permitida. A autoria corrigiu os prÃ³prios vÃ©rtices; nÃ£o ampliou distÃ¢ncia, envelope ou proteÃ§Ãµes. A tentativa nÃ£o produziu arte ou chamada. O preparador final passou os 30 modelos e as 13 negativas antes de gravar as receitas.
+
+ApÃ³s uma chamada real, serÃ¡ necessÃ¡rio conferir PNG/NPZ originais, dimensÃµes/alpha/paleta, recomposiÃ§Ã£o, madeira e cabo literais, P/S/aresta, alcance, segmentos e limites de nova alpha por chave, alÃ©m da leitura humana a 1Ã—/47px com corpo e oclusÃ£o. Modelos de Pillow nÃ£o garantem rasterizaÃ§Ã£o idÃªntica do Workbench. O futuro witness e gate `mining_material_bytes_QA01` sÃ³ podem existir apÃ³s bytes reais e QA independente; esta preparaÃ§Ã£o nÃ£o os substitui. O contrato jÃ¡ expÃµe o subconjunto literal comum; o documento definitivo do loader Ã© uma dependÃªncia separada antes do consumo dos rasters.
+
+OrÃ§amento: trÃªs operaÃ§Ãµes nativas previstas, zero executadas nesta entrega; zero chamadas AI, zero geraÃ§Ãµes AI, USD0 previsto e realizado. Nenhum retry automÃ¡tico. Root executarÃ¡ somente apÃ³s revisar os pins e o parecer independente de fonte.

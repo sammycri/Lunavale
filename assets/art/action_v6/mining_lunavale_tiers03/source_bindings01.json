@@ -1,0 +1,3450 @@
+{
+  "schema": "tier03_pilot_source_bindings01",
+  "date": "2026-10-24",
+  "scope": "E/S/N pilots only. No raster output or runtime approval. Geometry declarations copied literally; output alpha/wood/edge equality requires actual service PNG QA.",
+  "sources": [
+    {
+      "direction": "E",
+      "fixture": {
+        "path": "assets/art/action_v6/mining_east_physical_repair01/fixture_pending02.json",
+        "sha256": "8716a46bb58d4cdd54b3769059d86764fd73064b22b6c3c52d83d217a3e77c5d"
+      },
+      "native_recipe": {
+        "path": "assets/art/action_v6/mining_east_physical_repair01/tool02/recipe_native01.json",
+        "sha256": "566e69fea69299c4f3dafc66ddc848bec470e5d30a94d9aea9e083b5368935f7"
+      },
+      "native_png": {
+        "path": "assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+        "sha256": "4cbf58068a49bf8e221dde9145617fea0565c4b2154199cf4398962193786313"
+      },
+      "candidate_recipe": {
+        "path": "assets/art/action_v6/mining_lunavale_tiers03/E/recipe_authored01.json",
+        "sha256": "8075287642896f3cc1bd08878f227074930ff747b90218a2a2de2646eebb9b97"
+      },
+      "service_call": {
+        "path": "assets/art/action_v6/mining_lunavale_tiers03/E/service_call01.json",
+        "sha256": "ec80424e88a47091650c8ac0ac15a811f4184200620b4b3734263cac54826336"
+      },
+      "native_canvas": [
+        40,
+        56
+      ],
+      "native_frames": [
+        "raised",
+        "advance",
+        "contact",
+        "contact",
+        "recover"
+      ],
+      "equipment_contract_literal": {
+        "e_load": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_load",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            16
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "e_advance": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_advance",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            40,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            23,
+            17
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "e_contact": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_contact",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            80,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "e_settle": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_settle",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            120,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            6
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "e_recover": {
+          "id": "BL01105_E_Lunavale_physical_repair02_e_recover",
+          "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png",
+          "rect": [
+            160,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            20,
+            12
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "clip_literal": {
+        "revision": 4,
+        "dataset_id": "BL01105_E_Lunavale_physical_repair02",
+        "review_status": "pending",
+        "rigid_trajectory": "",
+        "contact_phase": 0.2947368421052632,
+        "contact_frame": 2,
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "scale_height": 56,
+        "contact_native": [
+          61.787234042553195,
+          45.70212765957447
+        ],
+        "frames": [
+          {
+            "start_phase": 0.0,
+            "authored_key": "load",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                43,
+                17
+              ],
+              "secondary_hand": [
+                41,
+                9
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "e_load",
+              "visible": true,
+              "origin": [
+                43,
+                17
+              ],
+              "rotation": -0.24497866312686414,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "primary_rgba": "#fdb77dff",
+              "secondary": {
+                "interior_skin_pixel": [
+                  41,
+                  9
+                ],
+                "rgba": "#f39050ff",
+                "role": "far hand, active secondary grip"
+              },
+              "inactive_secondary_placeholder": false,
+              "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+            }
+          },
+          {
+            "start_phase": 0.21052631578947367,
+            "authored_key": "advance",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+                "rect": [
+                  64,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+                "rect": [
+                  64,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                45,
+                17
+              ],
+              "secondary_hand": [
+                48,
+                9
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "e_advance",
+              "visible": true,
+              "origin": [
+                45,
+                17
+              ],
+              "rotation": 0.35877067027057225,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "primary_rgba": "#fac891ff",
+              "secondary": {
+                "interior_skin_pixel": [
+                  48,
+                  9
+                ],
+                "rgba": "#df8950ff",
+                "role": "far hand, active secondary grip"
+              },
+              "inactive_secondary_placeholder": false,
+              "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+            }
+          },
+          {
+            "start_phase": 0.29473684210526313,
+            "authored_key": "contact",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+                "rect": [
+                  192,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+                "rect": [
+                  192,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                36,
+                40
+              ],
+              "secondary_hand": [
+                44,
+                40
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "e_contact",
+              "visible": true,
+              "origin": [
+                36,
+                40
+              ],
+              "rotation": 1.5707963267948966,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+              "source_frame_index": 3,
+              "witnesses": [
+                {
+                  "role": "primary",
+                  "native": [
+                    36,
+                    40
+                  ],
+                  "rgba": "#fac891ff",
+                  "visible": true
+                },
+                {
+                  "role": "secondary",
+                  "native": [
+                    44,
+                    40
+                  ],
+                  "rgba": "#ffa36cff",
+                  "visible": true
+                }
+              ]
+            }
+          },
+          {
+            "start_phase": 0.37894736842105264,
+            "authored_key": "settle",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                36,
+                42
+              ],
+              "secondary_hand": [
+                44,
+                42
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "e_settle",
+              "visible": true,
+              "origin": [
+                36,
+                42
+              ],
+              "rotation": 1.5707963267948966,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+              "body_source_sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+              "drawing_id": "19ea9f16-12da-4411-bd6d-a4e24c39a0a2",
+              "witnesses": [
+                {
+                  "role": "primary",
+                  "native": [
+                    36,
+                    42
+                  ],
+                  "actual_rgba": "#fac891ff",
+                  "source_pixel_translated_rigidly": [
+                    36,
+                    40
+                  ],
+                  "visible": true
+                },
+                {
+                  "role": "secondary",
+                  "native": [
+                    44,
+                    42
+                  ],
+                  "actual_rgba": "#ffa36cff",
+                  "source_pixel_translated_rigidly": [
+                    44,
+                    40
+                  ],
+                  "visible": true
+                }
+              ],
+              "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+              "partitions_literal_complementary": true
+            }
+          },
+          {
+            "start_phase": 0.8421052631578947,
+            "authored_key": "recover",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+                "rect": [
+                  256,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+                "rect": [
+                  256,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                29,
+                45
+              ],
+              "secondary_hand": [
+                29,
+                45
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "e_recover",
+              "visible": true,
+              "origin": [
+                29,
+                45
+              ],
+              "rotation": 1.3089969389957472,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "primary_rgba": "#f39050ff",
+              "secondary": {
+                "interior_skin_pixel": null,
+                "role": "inactive; no distinct bare far palm observed; do not use the cream vertical garment/strap as a palm"
+              },
+              "inactive_secondary_placeholder": true,
+              "note": "Only observed palm pixels authorize grip metadata. E4 secondary is inactive; its placeholder is not a second palm."
+            }
+          }
+        ],
+        "provenance": {
+          "ew_contact_integration01": {
+            "basis_profile_sha256": "a07158b4d2f99616b7927813706bf73de323761fd7fb76954c3c311a55594241",
+            "clip_patch_sha256": "da3a7e76bd7a7115115d1e61be41b970f4c57437e99aff42bd84641add2b0b1c",
+            "partition_rig_QA": {
+              "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_ew_partition_rig01.json",
+              "sha256": "62b0416987d0d4a16db22cfda1225cf7f9a6f0ca608486c5b7e312c8a717c43b"
+            },
+            "role_change": "OriginalK3 body becomesK2; new distinct authored settlement becomesK3",
+            "prior_clip_review_status": "approved",
+            "new_contact_cycle_approved": false,
+            "dataset_binding_preserved": true
+          }
+        }
+      },
+      "duration_seconds": 0.475,
+      "contact_seconds": 0.14,
+      "intended_material_sources": [
+        {
+          "tier": "copper",
+          "material_dataset_id": "BL01105_E_Lunavale_copper03",
+          "native_view_id": "e-copper03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-copper03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        },
+        {
+          "tier": "iron",
+          "material_dataset_id": "BL01105_E_Lunavale_iron03",
+          "native_view_id": "e-iron03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-iron03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        },
+        {
+          "tier": "lunar",
+          "material_dataset_id": "BL01105_E_Lunavale_lunar03",
+          "native_view_id": "e-lunar03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/E/native_sources01/e-lunar03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        }
+      ]
+    },
+    {
+      "direction": "S",
+      "fixture": {
+        "path": "assets/art/action_v6/mining_south_physical_repair01/fixture_pending03.json",
+        "sha256": "38e891ce44961c89846d28666fceec4b8da4988fe4faa10a45e51f7384e5707b"
+      },
+      "native_recipe": {
+        "path": "assets/art/action_v6/mining_south_physical_repair01/tool03/recipe_native01.json",
+        "sha256": "191bd6942aeb3a6773a30fff628f93271138bb92c3f46ee99c6aa9baa498557d"
+      },
+      "native_png": {
+        "path": "assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+        "sha256": "261027ed389cdc18ee4136b2569f2fe5e560d118b54d14c19aa5aaef54bef6eb"
+      },
+      "candidate_recipe": {
+        "path": "assets/art/action_v6/mining_lunavale_tiers03/S/recipe_authored01.json",
+        "sha256": "308dcffc170533b14d80346ae51145a5fdafe492e7ede9e042e73480b4768331"
+      },
+      "service_call": {
+        "path": "assets/art/action_v6/mining_lunavale_tiers03/S/service_call01.json",
+        "sha256": "f56b4cd3756737c85511c85b2810bea9475dfc9e143a17902d7dda20ae14afb7"
+      },
+      "native_canvas": [
+        40,
+        56
+      ],
+      "native_frames": [
+        "raised",
+        "advance",
+        "contact",
+        "contact",
+        "recover"
+      ],
+      "equipment_contract_literal": {
+        "south_load": {
+          "id": "BL01105_S_Lunavale_physical_repair03_south_load",
+          "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            27,
+            8
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "south_advance": {
+          "id": "BL01105_S_Lunavale_physical_repair03_south_advance",
+          "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+          "rect": [
+            40,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            27,
+            8
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "south_contact": {
+          "id": "BL01105_S_Lunavale_physical_repair03_south_contact",
+          "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+          "rect": [
+            80,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "south_settle": {
+          "id": "BL01105_S_Lunavale_physical_repair03_south_settle",
+          "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+          "rect": [
+            120,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        },
+        "south_recover": {
+          "id": "BL01105_S_Lunavale_physical_repair03_south_recover",
+          "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+          "review_status": "pending",
+          "path": "res://assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+          "rect": [
+            160,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            22,
+            14
+          ],
+          "working_polygon": [],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      },
+      "clip_literal": {
+        "revision": 5,
+        "dataset_id": "BL01105_S_Lunavale_physical_repair03",
+        "review_status": "pending",
+        "rigid_trajectory": "",
+        "contact_phase": 0.4,
+        "contact_frame": 2,
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "scale_height": 56,
+        "contact_native": [
+          32,
+          75.48936170212767
+        ],
+        "frames": [
+          {
+            "start_phase": 0.0,
+            "authored_key": "load",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_family01/body/down/layers01/body_base.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                25,
+                13
+              ],
+              "secondary_hand": [
+                33,
+                11
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "south_load",
+              "visible": true,
+              "origin": [
+                25,
+                13
+              ],
+              "rotation": 1.3258176636680326,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "pose": 0,
+              "source": "assets/art/action_v6/mining_family01/body/down/raw01/00.png",
+              "sha256": "a020380ed464b2ed058bb3d9c410462ef793f4c639405543d34ae626cbb89263",
+              "primary": {
+                "pixel": [
+                  25,
+                  13
+                ],
+                "rgba": "#ea894fff"
+              },
+              "secondary": {
+                "active": true,
+                "pixel": [
+                  33,
+                  11
+                ],
+                "rgba": "#fdb77dff"
+              },
+              "mask_regions_inclusive": [],
+              "mask_row_ranges_inclusive": {
+                "8": [
+                  [
+                    31,
+                    34
+                  ]
+                ],
+                "9": [
+                  [
+                    29,
+                    34
+                  ]
+                ],
+                "10": [
+                  [
+                    29,
+                    35
+                  ]
+                ],
+                "11": [
+                  [
+                    22,
+                    26
+                  ],
+                  [
+                    29,
+                    36
+                  ]
+                ],
+                "12": [
+                  [
+                    21,
+                    27
+                  ],
+                  [
+                    30,
+                    37
+                  ]
+                ],
+                "13": [
+                  [
+                    20,
+                    27
+                  ],
+                  [
+                    31,
+                    38
+                  ]
+                ],
+                "14": [
+                  [
+                    20,
+                    27
+                  ],
+                  [
+                    32,
+                    38
+                  ]
+                ],
+                "15": [
+                  [
+                    18,
+                    27
+                  ],
+                  [
+                    33,
+                    38
+                  ]
+                ],
+                "16": [
+                  [
+                    17,
+                    26
+                  ],
+                  [
+                    33,
+                    38
+                  ]
+                ],
+                "17": [
+                  [
+                    16,
+                    25
+                  ],
+                  [
+                    34,
+                    37
+                  ]
+                ],
+                "18": [
+                  [
+                    15,
+                    23
+                  ],
+                  [
+                    34,
+                    35
+                  ]
+                ],
+                "19": [
+                  [
+                    16,
+                    23
+                  ]
+                ]
+              },
+              "foreground_opaque_pixels": 141,
+              "rotation_radians": 1.3258176636680326,
+              "rotation_degrees": 75.96375653207353,
+              "tool_depth": -10,
+              "note": "S4 uses one observed left-screen palm; far resting hand remains inactive. Windup/recovery equipment is behind torso/head by authored fixed order."
+            }
+          },
+          {
+            "start_phase": 0.3157894736842105,
+            "authored_key": "advance",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_family01/body/down/layers01/body_base.png",
+                "rect": [
+                  64,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png",
+                "rect": [
+                  64,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                24,
+                14
+              ],
+              "secondary_hand": [
+                32,
+                12
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "south_advance",
+              "visible": true,
+              "origin": [
+                24,
+                14
+              ],
+              "rotation": 1.3258176636680326,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "pose": 1,
+              "source": "assets/art/action_v6/mining_family01/body/down/raw01/01.png",
+              "sha256": "7d37d0a0b153f183017862d870f7d015801b95f539a8f33f7fef42431d478646",
+              "primary": {
+                "pixel": [
+                  24,
+                  14
+                ],
+                "rgba": "#c87847ff"
+              },
+              "secondary": {
+                "active": true,
+                "pixel": [
+                  32,
+                  12
+                ],
+                "rgba": "#fdb77dff"
+              },
+              "mask_regions_inclusive": [],
+              "mask_row_ranges_inclusive": {
+                "10": [
+                  [
+                    30,
+                    33
+                  ]
+                ],
+                "11": [
+                  [
+                    23,
+                    25
+                  ],
+                  [
+                    29,
+                    34
+                  ]
+                ],
+                "12": [
+                  [
+                    22,
+                    26
+                  ],
+                  [
+                    29,
+                    35
+                  ]
+                ],
+                "13": [
+                  [
+                    21,
+                    26
+                  ],
+                  [
+                    29,
+                    35
+                  ]
+                ],
+                "14": [
+                  [
+                    21,
+                    27
+                  ],
+                  [
+                    29,
+                    36
+                  ]
+                ],
+                "15": [
+                  [
+                    20,
+                    27
+                  ],
+                  [
+                    30,
+                    37
+                  ]
+                ],
+                "16": [
+                  [
+                    18,
+                    27
+                  ],
+                  [
+                    31,
+                    38
+                  ]
+                ],
+                "17": [
+                  [
+                    17,
+                    26
+                  ],
+                  [
+                    33,
+                    38
+                  ]
+                ],
+                "18": [
+                  [
+                    16,
+                    25
+                  ],
+                  [
+                    33,
+                    37
+                  ]
+                ],
+                "19": [
+                  [
+                    16,
+                    24
+                  ],
+                  [
+                    33,
+                    36
+                  ]
+                ],
+                "20": [
+                  [
+                    17,
+                    24
+                  ],
+                  [
+                    34,
+                    35
+                  ]
+                ],
+                "21": [
+                  [
+                    18,
+                    23
+                  ]
+                ]
+              },
+              "foreground_opaque_pixels": 147,
+              "rotation_radians": 1.3258176636680326,
+              "rotation_degrees": 75.96375653207353,
+              "tool_depth": -10,
+              "note": "S4 uses one observed left-screen palm; far resting hand remains inactive. Windup/recovery equipment is behind torso/head by authored fixed order."
+            }
+          },
+          {
+            "start_phase": 0.4,
+            "authored_key": "contact",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/body_base.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/hands_front.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                28,
+                50
+              ],
+              "secondary_hand": [
+                33,
+                56
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "south_contact",
+              "visible": true,
+              "origin": [
+                28,
+                50
+              ],
+              "rotation": 2.5213431676069717,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "pose": 2,
+              "source": "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/candidate.png",
+              "sha256": "05e369ae8e0168aeffb8487c188401153276a0e7d9efb4f51ace0782bac10f43",
+              "primary": {
+                "pixel": [
+                  28,
+                  50
+                ],
+                "rgba": "#fdb77dff",
+                "visible": true
+              },
+              "secondary": {
+                "pixel": [
+                  33,
+                  56
+                ],
+                "rgba": "#fdb77dff",
+                "active": true,
+                "visible": true
+              },
+              "front_mask_row_ranges_inclusive": {
+                "47": [
+                  [
+                    23,
+                    30
+                  ]
+                ],
+                "48": [
+                  [
+                    22,
+                    31
+                  ]
+                ],
+                "49": [
+                  [
+                    21,
+                    31
+                  ]
+                ],
+                "50": [
+                  [
+                    21,
+                    31
+                  ]
+                ],
+                "51": [
+                  [
+                    21,
+                    35
+                  ]
+                ],
+                "52": [
+                  [
+                    22,
+                    30
+                  ],
+                  [
+                    32,
+                    35
+                  ]
+                ],
+                "53": [
+                  [
+                    32,
+                    35
+                  ]
+                ],
+                "54": [
+                  [
+                    30,
+                    36
+                  ]
+                ],
+                "55": [
+                  [
+                    30,
+                    36
+                  ]
+                ],
+                "56": [
+                  [
+                    30,
+                    35
+                  ]
+                ],
+                "57": [
+                  [
+                    30,
+                    35
+                  ]
+                ],
+                "58": [
+                  [
+                    30,
+                    34
+                  ]
+                ],
+                "59": [
+                  [
+                    30,
+                    33
+                  ]
+                ]
+              },
+              "front_pixel_witnesses": [
+                [
+                  23,
+                  47,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  24,
+                  47,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  25,
+                  47,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  26,
+                  47,
+                  "#2b1a13ff",
+                  "near"
+                ],
+                [
+                  27,
+                  47,
+                  "#34251cff",
+                  "near"
+                ],
+                [
+                  28,
+                  47,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  29,
+                  47,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  30,
+                  47,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  22,
+                  48,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  23,
+                  48,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  48,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  25,
+                  48,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  26,
+                  48,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  27,
+                  48,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  28,
+                  48,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  29,
+                  48,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  30,
+                  48,
+                  "#b3663dff",
+                  "near"
+                ],
+                [
+                  31,
+                  48,
+                  "#844424ff",
+                  "near"
+                ],
+                [
+                  21,
+                  49,
+                  "#47593aff",
+                  "near"
+                ],
+                [
+                  22,
+                  49,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  23,
+                  49,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  49,
+                  "#c4a354ff",
+                  "near"
+                ],
+                [
+                  25,
+                  49,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  26,
+                  49,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  27,
+                  49,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  28,
+                  49,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  29,
+                  49,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  30,
+                  49,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  31,
+                  49,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  21,
+                  50,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  22,
+                  50,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  23,
+                  50,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  50,
+                  "#c4a354ff",
+                  "near"
+                ],
+                [
+                  25,
+                  50,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  26,
+                  50,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  27,
+                  50,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  28,
+                  50,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  29,
+                  50,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  30,
+                  50,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  31,
+                  50,
+                  "#844424ff",
+                  "near"
+                ],
+                [
+                  21,
+                  51,
+                  "#47593aff",
+                  "near"
+                ],
+                [
+                  22,
+                  51,
+                  "#9a773fff",
+                  "near"
+                ],
+                [
+                  23,
+                  51,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  51,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  25,
+                  51,
+                  "#dc6c36ff",
+                  "near"
+                ],
+                [
+                  26,
+                  51,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  27,
+                  51,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  28,
+                  51,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  29,
+                  51,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  30,
+                  51,
+                  "#a15c33ff",
+                  "near"
+                ],
+                [
+                  31,
+                  51,
+                  "#46231bff",
+                  "near"
+                ],
+                [
+                  32,
+                  51,
+                  "#9a773fff",
+                  "far"
+                ],
+                [
+                  33,
+                  51,
+                  "#b1904aff",
+                  "far"
+                ],
+                [
+                  34,
+                  51,
+                  "#b1904aff",
+                  "far"
+                ],
+                [
+                  35,
+                  51,
+                  "#b1904aff",
+                  "far"
+                ],
+                [
+                  22,
+                  52,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  23,
+                  52,
+                  "#9a773fff",
+                  "near"
+                ],
+                [
+                  24,
+                  52,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  25,
+                  52,
+                  "#624127ff",
+                  "near"
+                ],
+                [
+                  26,
+                  52,
+                  "#3d1e17ff",
+                  "near"
+                ],
+                [
+                  27,
+                  52,
+                  "#32150dff",
+                  "near"
+                ],
+                [
+                  28,
+                  52,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  29,
+                  52,
+                  "#c25b31ff",
+                  "near"
+                ],
+                [
+                  30,
+                  52,
+                  "#6c3620ff",
+                  "near"
+                ],
+                [
+                  32,
+                  52,
+                  "#7e6630ff",
+                  "far"
+                ],
+                [
+                  33,
+                  52,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  34,
+                  52,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  35,
+                  52,
+                  "#c4a354ff",
+                  "far"
+                ],
+                [
+                  32,
+                  53,
+                  "#a15c33ff",
+                  "far"
+                ],
+                [
+                  33,
+                  53,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  34,
+                  53,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  35,
+                  53,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  30,
+                  54,
+                  "#c87847ff",
+                  "far"
+                ],
+                [
+                  31,
+                  54,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  54,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  33,
+                  54,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  54,
+                  "#f6a164ff",
+                  "far"
+                ],
+                [
+                  35,
+                  54,
+                  "#d9a876ff",
+                  "far"
+                ],
+                [
+                  36,
+                  54,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  30,
+                  55,
+                  "#a15c33ff",
+                  "far"
+                ],
+                [
+                  31,
+                  55,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  55,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  33,
+                  55,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  55,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  35,
+                  55,
+                  "#c87847ff",
+                  "far"
+                ],
+                [
+                  36,
+                  55,
+                  "#a15c33ff",
+                  "far"
+                ],
+                [
+                  30,
+                  56,
+                  "#f6a164ff",
+                  "far"
+                ],
+                [
+                  31,
+                  56,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  32,
+                  56,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  33,
+                  56,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  56,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  35,
+                  56,
+                  "#a24725ff",
+                  "far"
+                ],
+                [
+                  30,
+                  57,
+                  "#c25b31ff",
+                  "far"
+                ],
+                [
+                  31,
+                  57,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  57,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  33,
+                  57,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  57,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  35,
+                  57,
+                  "#b3663dff",
+                  "far"
+                ],
+                [
+                  30,
+                  58,
+                  "#c25b31ff",
+                  "far"
+                ],
+                [
+                  31,
+                  58,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  58,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  33,
+                  58,
+                  "#dc6c36ff",
+                  "far"
+                ],
+                [
+                  34,
+                  58,
+                  "#844424ff",
+                  "far"
+                ],
+                [
+                  30,
+                  59,
+                  "#46231bff",
+                  "far"
+                ],
+                [
+                  31,
+                  59,
+                  "#6c3620ff",
+                  "far"
+                ],
+                [
+                  32,
+                  59,
+                  "#32150dff",
+                  "far"
+                ],
+                [
+                  33,
+                  59,
+                  "#25110dff",
+                  "far"
+                ]
+              ],
+              "front_pixels": 107,
+              "base_pixels": 783,
+              "source_workbench_id": "475f6743-ec19-48d6-afbf-8103daebbdf4",
+              "rotation": 2.5213431676069717,
+              "tool_origin": [
+                28,
+                50
+              ],
+              "tool_depth": 10,
+              "pose_anatomy_gate": "pending composite reading; existing19/31boot occlusions are an explicit risk, not a proof",
+              "no_world_target_fitting": true
+            }
+          },
+          {
+            "start_phase": 0.4842105263157895,
+            "authored_key": "follow_through",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/body_base.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/hands_front.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                28,
+                51
+              ],
+              "secondary_hand": [
+                33,
+                57
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "south_settle",
+              "visible": true,
+              "origin": [
+                28,
+                51
+              ],
+              "rotation": 2.5213431676069717,
+              "depth": 10
+            },
+            "palm_provenance": {
+              "pose": 3,
+              "source": "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/candidate.png",
+              "sha256": "3f57124cfbd87c2e6e120cf6d98336aaf65d87a89bbc5c92da29b16938ac4a10",
+              "primary": {
+                "pixel": [
+                  28,
+                  51
+                ],
+                "rgba": "#fdb77dff",
+                "visible": true
+              },
+              "secondary": {
+                "pixel": [
+                  33,
+                  57
+                ],
+                "rgba": "#fdb77dff",
+                "active": true,
+                "visible": true
+              },
+              "front_mask_row_ranges_inclusive": {
+                "48": [
+                  [
+                    23,
+                    30
+                  ]
+                ],
+                "49": [
+                  [
+                    22,
+                    31
+                  ]
+                ],
+                "50": [
+                  [
+                    21,
+                    31
+                  ]
+                ],
+                "51": [
+                  [
+                    21,
+                    31
+                  ]
+                ],
+                "52": [
+                  [
+                    21,
+                    35
+                  ]
+                ],
+                "53": [
+                  [
+                    22,
+                    22
+                  ],
+                  [
+                    30,
+                    30
+                  ],
+                  [
+                    32,
+                    35
+                  ]
+                ],
+                "54": [
+                  [
+                    32,
+                    36
+                  ]
+                ],
+                "55": [
+                  [
+                    30,
+                    36
+                  ]
+                ],
+                "56": [
+                  [
+                    30,
+                    36
+                  ]
+                ],
+                "57": [
+                  [
+                    30,
+                    35
+                  ]
+                ],
+                "58": [
+                  [
+                    30,
+                    35
+                  ]
+                ],
+                "59": [
+                  [
+                    30,
+                    34
+                  ]
+                ],
+                "60": [
+                  [
+                    30,
+                    33
+                  ]
+                ]
+              },
+              "front_pixel_witnesses": [
+                [
+                  23,
+                  48,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  24,
+                  48,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  25,
+                  48,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  26,
+                  48,
+                  "#2b1a13ff",
+                  "near"
+                ],
+                [
+                  27,
+                  48,
+                  "#34251cff",
+                  "near"
+                ],
+                [
+                  28,
+                  48,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  29,
+                  48,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  30,
+                  48,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  22,
+                  49,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  23,
+                  49,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  49,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  25,
+                  49,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  26,
+                  49,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  27,
+                  49,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  28,
+                  49,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  29,
+                  49,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  30,
+                  49,
+                  "#b3663dff",
+                  "near"
+                ],
+                [
+                  31,
+                  49,
+                  "#844424ff",
+                  "near"
+                ],
+                [
+                  21,
+                  50,
+                  "#47593aff",
+                  "near"
+                ],
+                [
+                  22,
+                  50,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  23,
+                  50,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  50,
+                  "#c4a354ff",
+                  "near"
+                ],
+                [
+                  25,
+                  50,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  26,
+                  50,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  27,
+                  50,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  28,
+                  50,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  29,
+                  50,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  30,
+                  50,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  31,
+                  50,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  21,
+                  51,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  22,
+                  51,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  23,
+                  51,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  51,
+                  "#c4a354ff",
+                  "near"
+                ],
+                [
+                  25,
+                  51,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  26,
+                  51,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  27,
+                  51,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  28,
+                  51,
+                  "#fdb77dff",
+                  "near"
+                ],
+                [
+                  29,
+                  51,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  30,
+                  51,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  31,
+                  51,
+                  "#844424ff",
+                  "near"
+                ],
+                [
+                  21,
+                  52,
+                  "#47593aff",
+                  "near"
+                ],
+                [
+                  22,
+                  52,
+                  "#9a773fff",
+                  "near"
+                ],
+                [
+                  23,
+                  52,
+                  "#ddbc67ff",
+                  "near"
+                ],
+                [
+                  24,
+                  52,
+                  "#b1904aff",
+                  "near"
+                ],
+                [
+                  25,
+                  52,
+                  "#dc6c36ff",
+                  "near"
+                ],
+                [
+                  26,
+                  52,
+                  "#ea894fff",
+                  "near"
+                ],
+                [
+                  27,
+                  52,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  28,
+                  52,
+                  "#f6a164ff",
+                  "near"
+                ],
+                [
+                  29,
+                  52,
+                  "#c87847ff",
+                  "near"
+                ],
+                [
+                  30,
+                  52,
+                  "#a15c33ff",
+                  "near"
+                ],
+                [
+                  31,
+                  52,
+                  "#46231bff",
+                  "near"
+                ],
+                [
+                  32,
+                  52,
+                  "#9a773fff",
+                  "far"
+                ],
+                [
+                  33,
+                  52,
+                  "#b1904aff",
+                  "far"
+                ],
+                [
+                  34,
+                  52,
+                  "#b1904aff",
+                  "far"
+                ],
+                [
+                  35,
+                  52,
+                  "#b1904aff",
+                  "far"
+                ],
+                [
+                  22,
+                  53,
+                  "#7e6630ff",
+                  "near"
+                ],
+                [
+                  30,
+                  53,
+                  "#6c3620ff",
+                  "near"
+                ],
+                [
+                  32,
+                  53,
+                  "#7e6630ff",
+                  "far"
+                ],
+                [
+                  33,
+                  53,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  34,
+                  53,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  35,
+                  53,
+                  "#c4a354ff",
+                  "far"
+                ],
+                [
+                  32,
+                  54,
+                  "#a15c33ff",
+                  "far"
+                ],
+                [
+                  33,
+                  54,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  34,
+                  54,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  35,
+                  54,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  36,
+                  54,
+                  "#c4a354ff",
+                  "far"
+                ],
+                [
+                  30,
+                  55,
+                  "#c87847ff",
+                  "far"
+                ],
+                [
+                  31,
+                  55,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  55,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  33,
+                  55,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  55,
+                  "#f6a164ff",
+                  "far"
+                ],
+                [
+                  35,
+                  55,
+                  "#d9a876ff",
+                  "far"
+                ],
+                [
+                  36,
+                  55,
+                  "#ddbc67ff",
+                  "far"
+                ],
+                [
+                  30,
+                  56,
+                  "#a15c33ff",
+                  "far"
+                ],
+                [
+                  31,
+                  56,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  56,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  33,
+                  56,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  56,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  35,
+                  56,
+                  "#c87847ff",
+                  "far"
+                ],
+                [
+                  36,
+                  56,
+                  "#a15c33ff",
+                  "far"
+                ],
+                [
+                  30,
+                  57,
+                  "#f6a164ff",
+                  "far"
+                ],
+                [
+                  31,
+                  57,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  32,
+                  57,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  33,
+                  57,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  57,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  35,
+                  57,
+                  "#a24725ff",
+                  "far"
+                ],
+                [
+                  30,
+                  58,
+                  "#c25b31ff",
+                  "far"
+                ],
+                [
+                  31,
+                  58,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  58,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  33,
+                  58,
+                  "#fdb77dff",
+                  "far"
+                ],
+                [
+                  34,
+                  58,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  35,
+                  58,
+                  "#b3663dff",
+                  "far"
+                ],
+                [
+                  30,
+                  59,
+                  "#c25b31ff",
+                  "far"
+                ],
+                [
+                  31,
+                  59,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  32,
+                  59,
+                  "#ea894fff",
+                  "far"
+                ],
+                [
+                  33,
+                  59,
+                  "#dc6c36ff",
+                  "far"
+                ],
+                [
+                  34,
+                  59,
+                  "#844424ff",
+                  "far"
+                ],
+                [
+                  30,
+                  60,
+                  "#46231bff",
+                  "far"
+                ],
+                [
+                  31,
+                  60,
+                  "#6c3620ff",
+                  "far"
+                ],
+                [
+                  32,
+                  60,
+                  "#32150dff",
+                  "far"
+                ],
+                [
+                  33,
+                  60,
+                  "#25110dff",
+                  "far"
+                ]
+              ],
+              "front_pixels": 101,
+              "base_pixels": 774,
+              "source_workbench_id": "1b1991b6-78ab-4164-9e6a-aed4f31b73a0",
+              "rotation": 2.5213431676069717,
+              "tool_origin": [
+                28,
+                51
+              ],
+              "tool_depth": 10,
+              "pose_anatomy_gate": "pending composite reading; existing19/31boot occlusions are an explicit risk, not a proof",
+              "no_world_target_fitting": true
+            }
+          },
+          {
+            "start_phase": 0.8421052631578947,
+            "authored_key": "recover",
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_family01/body/down/layers01/body_base.png",
+                "rect": [
+                  256,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png",
+                "rect": [
+                  256,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                18,
+                42
+              ],
+              "secondary_hand": [
+                18,
+                42
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "south_recover",
+              "visible": true,
+              "origin": [
+                18,
+                42
+              ],
+              "rotation": 1.3089969389957472,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "pose": 4,
+              "source": "assets/art/action_v6/mining_family01/body/down/raw01/04.png",
+              "sha256": "c1380ad216ff792fb4fa525d288bed26e350f18cdc175b25cc474e0b96bad6e7",
+              "primary": {
+                "pixel": [
+                  18,
+                  42
+                ],
+                "rgba": "#fac891ff"
+              },
+              "secondary": {
+                "active": false,
+                "pixel": null,
+                "rgba": null
+              },
+              "mask_regions_inclusive": [
+                [
+                  15,
+                  34,
+                  24,
+                  46
+                ]
+              ],
+              "mask_row_ranges_inclusive": {},
+              "foreground_opaque_pixels": 113,
+              "rotation_radians": 1.3089969389957472,
+              "rotation_degrees": 75.0,
+              "tool_depth": -10,
+              "note": "S4 uses one observed left-screen palm; far resting hand remains inactive. Windup/recovery equipment is behind torso/head by authored fixed order."
+            }
+          }
+        ]
+      },
+      "duration_seconds": 0.475,
+      "contact_seconds": 0.19,
+      "intended_material_sources": [
+        {
+          "tier": "copper",
+          "material_dataset_id": "BL01105_S_Lunavale_copper03",
+          "native_view_id": "s-copper03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-copper03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        },
+        {
+          "tier": "iron",
+          "material_dataset_id": "BL01105_S_Lunavale_iron03",
+          "native_view_id": "s-iron03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-iron03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        },
+        {
+          "tier": "lunar",
+          "material_dataset_id": "BL01105_S_Lunavale_lunar03",
+          "native_view_id": "s-lunar03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/S/native_sources01/s-lunar03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        }
+      ]
+    },
+    {
+      "direction": "N",
+      "fixture": {
+        "path": "assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json",
+        "sha256": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2"
+      },
+      "native_recipe": {
+        "path": "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/recipe_native01.json",
+        "sha256": "7573ee4b476628ea937d9620f518bbb64c8c757a32d697cb2ce95118f0188b05"
+      },
+      "native_png": {
+        "path": "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "sha256": "891ecb147e5859f75648ff220ae5db65332c10b6387d25db185bdb49cf497b49"
+      },
+      "candidate_recipe": {
+        "path": "assets/art/action_v6/mining_lunavale_tiers03/N/recipe_authored01.json",
+        "sha256": "c31ca3ab1546cab874d92476c9d442e124e9e954fecbece9c9d242d635638274"
+      },
+      "service_call": {
+        "path": "assets/art/action_v6/mining_lunavale_tiers03/N/service_call01.json",
+        "sha256": "5948961d150a2eb373cc3e7661cfb7555ed122cc3b0097ed49837865117b0925"
+      },
+      "native_canvas": [
+        48,
+        64
+      ],
+      "native_frames": [
+        "raised",
+        "advance",
+        "contact",
+        "contact",
+        "withdraw"
+      ],
+      "equipment_contract_literal": {
+        "north_load": {
+          "id": "north_load",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            19,
+            23
+          ],
+          "scale_height": 56
+        },
+        "north_advance": {
+          "id": "north_advance",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            48,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            29
+          ],
+          "scale_height": 56
+        },
+        "north_contact": {
+          "id": "north_contact",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            96,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "north_settle": {
+          "id": "north_settle",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            144,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "north_recover": {
+          "id": "north_recover",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            192,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            20,
+            34
+          ],
+          "scale_height": 56
+        }
+      },
+      "clip_literal": {
+        "revision": 1,
+        "dataset_id": "BL01105_N_Lunavale_starter01",
+        "review_status": "pending",
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "scale_height": 56,
+        "duration_seconds": 0.475,
+        "contact_seconds": 0.14,
+        "contact_phase": 0.2947368421052632,
+        "contact_frame": 2,
+        "frames": [
+          {
+            "authored_key": "load",
+            "start_phase": 0.0,
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                34,
+                19
+              ],
+              "secondary_hand": [
+                37,
+                13
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "north_load",
+              "visible": true,
+              "origin": [
+                34,
+                19
+              ],
+              "rotation": 0,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "primary_observed": false,
+              "secondary_observed": false,
+              "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+            }
+          },
+          {
+            "authored_key": "advance",
+            "start_phase": 0.2105263157894737,
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                35,
+                25
+              ],
+              "secondary_hand": [
+                38,
+                19
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "north_advance",
+              "visible": true,
+              "origin": [
+                35,
+                25
+              ],
+              "rotation": 0,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "primary_observed": false,
+              "secondary_observed": false,
+              "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+            }
+          },
+          {
+            "authored_key": "contact",
+            "start_phase": 0.2947368421052632,
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                34,
+                33
+              ],
+              "secondary_hand": [
+                36,
+                27
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "north_contact",
+              "visible": true,
+              "origin": [
+                34,
+                33
+              ],
+              "rotation": 0,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "primary_observed": false,
+              "secondary_observed": false,
+              "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+            }
+          },
+          {
+            "authored_key": "settle",
+            "start_phase": 0.37894736842105264,
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                34,
+                35
+              ],
+              "secondary_hand": [
+                36,
+                29
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "north_settle",
+              "visible": true,
+              "origin": [
+                34,
+                35
+              ],
+              "rotation": 0,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "primary_observed": false,
+              "secondary_observed": false,
+              "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+            }
+          },
+          {
+            "authored_key": "recover",
+            "start_phase": 0.8421052631578948,
+            "layers": [
+              {
+                "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                31,
+                41
+              ],
+              "secondary_hand": [
+                34,
+                35
+              ],
+              "secondary_active": false
+            },
+            "tool": {
+              "view_id": "north_recover",
+              "visible": true,
+              "origin": [
+                31,
+                41
+              ],
+              "rotation": 0,
+              "depth": -10
+            },
+            "palm_provenance": {
+              "primary_observed": false,
+              "secondary_observed": false,
+              "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+            }
+          }
+        ],
+        "contact_native": [
+          32,
+          15.914893617021278
+        ]
+      },
+      "duration_seconds": 0.475,
+      "contact_seconds": 0.14,
+      "intended_material_sources": [
+        {
+          "tier": "copper",
+          "material_dataset_id": "BL01105_N_Lunavale_copper03",
+          "native_view_id": "n-copper03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        },
+        {
+          "tier": "iron",
+          "material_dataset_id": "BL01105_N_Lunavale_iron03",
+          "native_view_id": "n-iron03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        },
+        {
+          "tier": "lunar",
+          "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+          "native_view_id": "n-lunar03",
+          "expected_source_path": "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+          "source_sha256": null,
+          "status": "awaiting_root_native_service"
+        }
+      ]
+    }
+  ],
+  "starter_gate": {
+    "path": "docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/review01.json",
+    "sha256": "17b7fe418395c182c7e3cc7a90ca833c14b6594b6fd759e822b467616554a66c"
+  },
+  "starter_manifest": {
+    "path": "docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json",
+    "sha256": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a"
+  }
+}

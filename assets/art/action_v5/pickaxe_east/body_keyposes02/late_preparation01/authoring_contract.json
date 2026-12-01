@@ -1,0 +1,134 @@
+{
+  "core_sha256": "ec3def4dc014795c59225772c013a1432dee60fea9a283f741a021b73633de2a",
+  "masks": {
+    "core": {
+      "source": "../C1/body_base.png",
+      "edits": [],
+      "rule": "Literal RGBA source; no translation or restoration proposed"
+    },
+    "near_arm": {
+      "polygon_native": [
+        [
+          26,
+          31
+        ],
+        [
+          31,
+          30
+        ],
+        [
+          35,
+          31
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          41,
+          33
+        ],
+        [
+          40,
+          36
+        ],
+        [
+          36,
+          38
+        ],
+        [
+          32,
+          42
+        ],
+        [
+          28,
+          42
+        ],
+        [
+          26,
+          38
+        ]
+      ],
+      "scope": "Complete sleeve/elbow/cuff/forearm/primary palm; opaque arm may naturally cover shirt, never head y<=29"
+    },
+    "far_arm": {
+      "polygon_native": [
+        [
+          34,
+          31
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          43,
+          33
+        ],
+        [
+          47,
+          32
+        ],
+        [
+          49,
+          34
+        ],
+        [
+          48,
+          38
+        ],
+        [
+          44,
+          41
+        ],
+        [
+          39,
+          42
+        ],
+        [
+          35,
+          38
+        ]
+      ],
+      "scope": "Complete free-hand chain, behind near arm; not a grip socket and not S=P"
+    },
+    "primary_front": {
+      "rectangle_native": [
+        35,
+        32,
+        40,
+        37
+      ],
+      "rule": "Only exact subset of authored primary palm/cuff permitted above shaft later; no face/core copy"
+    },
+    "protected": {
+      "head_hair_face": "all y0..29 literal",
+      "lower_body": "all y43..63 literal",
+      "core_RGBA": "entire core source unchanged"
+    },
+    "mask_status": "Proposed permissions, not segmentation of nonexistent art; actual masks must be recorded after any later authorization"
+  },
+  "primary_native": [
+    37,
+    34
+  ],
+  "free_palm_native": [
+    45,
+    35
+  ],
+  "tool_geometric_secondary_native": [
+    43.92820323027551,
+    30
+  ],
+  "secondary_active": false,
+  "body_pose_count": 1,
+  "tool_separate": true,
+  "body_RGBA64": true,
+  "visible_finger_to_shaft_gap_required_at47": true,
+  "no_mask_expansion": true,
+  "source_renderer": "PixelLab Workbench explicit artist commands only; no local game-raster painting",
+  "included": 0,
+  "usd": 0,
+  "generation_jobs": 0,
+  "scope": "Static inert approach only, not L to C1 or timing/cycle/Main"
+}

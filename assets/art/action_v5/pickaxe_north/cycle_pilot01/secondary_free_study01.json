@@ -1,0 +1,632 @@
+{
+  "scope": "PLAN ONLY, one free-secondary hypothesis. No PNG/job/capture or new runtime validation. Nominal chains do not approve anatomy.",
+  "trajectory_sha256": "084dd13fe1630506ffadfdef4c86e47f46e308f14e6f42277a93206db34504ea",
+  "reference_idle_sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+  "rest_palm_native": [
+    44.0,
+    40.0
+  ],
+  "rest_reference_rgba": [
+    253,
+    183,
+    125,
+    255
+  ],
+  "primary_active": "all phases, unchanged rigid primary grip",
+  "secondary_free_phase_interval": [
+    0,
+    0.2
+  ],
+  "secondary_arrival_phase_interval": [
+    0.02,
+    0.16
+  ],
+  "secondary_latent_shaft_alignment_interval": [
+    0.16,
+    0.2
+  ],
+  "secondary_required_from": 0.2,
+  "arrival_law": "Smoothstep of normalizedphase(.02.. .16), from actual idle rightpalm reference carried by drawn torso lean toward instantaneous true secondary shaftgrip. This is a body drawing proposal, never a runtime socket correction.",
+  "torso": "Initial linear0->5world byphase.08 is allowed by this hypothesis because secondary is free during the former tight-fold interval; maximum5, fixed feet.",
+  "return": "Same pose selection by reached visualphase backwards. Secondary releases belowphase.20 and progressively returns to rest byphase.02; no new tool path.",
+  "dense_samples": 10001,
+  "chain_failures": [],
+  "minimum_margins": {
+    "left": {
+      "upper_margin_native": {
+        "phase": 0.0,
+        "margin_native": 0.3005740320384316
+      },
+      "lower_margin_native": {
+        "phase": 0.28945,
+        "margin_native": 0.24830775240960712
+      }
+    },
+    "right": {
+      "upper_margin_native": {
+        "phase": 0.2,
+        "margin_native": 0.954304502525714
+      },
+      "lower_margin_native": {
+        "phase": 0.09475,
+        "margin_native": 0.5752287540462853
+      }
+    }
+  },
+  "max_elbow_step_per_phase00005_native": {
+    "left": 0.016434614001949222,
+    "right": 0.07579626984688385
+  },
+  "key_rows": [
+    {
+      "phase": 0,
+      "seconds": 0.0,
+      "torso_lean_world": 0.0,
+      "secondary_active": false,
+      "secondary_arrival_weight": 0.0,
+      "secondary_distance_to_shaft_native": 8.25439995104952,
+      "tool_grips_native": [
+        [
+          38.19591404582105,
+          37.38764163982191
+        ],
+        [
+          40.058415344278174,
+          32.74748119935808
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            38.19591404582105,
+            37.38764163982191
+          ],
+          "shoulder_hypothesis": [
+            24.0,
+            31
+          ],
+          "elbow_fixed_branch": [
+            29.62035551833516,
+            35.20257109963883
+          ],
+          "distance_native": 15.56682181163278,
+          "lower_margin_native": 13.735094815579767,
+          "upper_margin_native": 0.3005740320384316,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            44.0,
+            40.0
+          ],
+          "shoulder_hypothesis": [
+            40.0,
+            31
+          ],
+          "elbow_fixed_branch": [
+            47.60889200675672,
+            33.6654760230611
+          ],
+          "distance_native": 9.848857801796104,
+          "lower_margin_native": 9.07702497464216,
+          "upper_margin_native": 5.503824867647051,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.02,
+      "seconds": 0.0084,
+      "torso_lean_world": 1.25,
+      "secondary_active": false,
+      "secondary_arrival_weight": 0.0,
+      "secondary_distance_to_shaft_native": 9.96792040909619,
+      "tool_grips_native": [
+        [
+          38.95754940840244,
+          35.166178377508444
+        ],
+        [
+          41.504250923661544,
+          30.863352400063274
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            38.95754940840244,
+            35.166178377508444
+          ],
+          "shoulder_hypothesis": [
+            25.48936170212766,
+            31
+          ],
+          "elbow_fixed_branch": [
+            30.171833689509988,
+            36.22727998938069
+          ],
+          "distance_native": 14.097841053319835,
+          "lower_margin_native": 12.266114057266822,
+          "upper_margin_native": 1.7695547903513766,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            45.48936170212766,
+            40.0
+          ],
+          "shoulder_hypothesis": [
+            41.48936170212766,
+            31
+          ],
+          "elbow_fixed_branch": [
+            49.098253708884386,
+            33.6654760230611
+          ],
+          "distance_native": 9.848857801796104,
+          "lower_margin_native": 9.07702497464216,
+          "upper_margin_native": 5.503824867647051,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.04,
+      "seconds": 0.0168,
+      "torso_lean_world": 2.5,
+      "secondary_active": false,
+      "secondary_arrival_weight": 0.0553935860058309,
+      "secondary_distance_to_shaft_native": 11.25461839125946,
+      "tool_grips_native": [
+        [
+          39.66817113077593,
+          32.69272429285088
+        ],
+        [
+          42.839793344982844,
+          28.82738956861946
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            39.66817113077593,
+            32.69272429285088
+          ],
+          "shoulder_hypothesis": [
+            26.97872340425532,
+            31
+          ],
+          "elbow_fixed_branch": [
+            31.584823338873672,
+            36.29469955637794
+          ],
+          "distance_native": 12.80185139484546,
+          "lower_margin_native": 10.97012439879245,
+          "upper_margin_native": 3.065544448825751,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            46.74945322604489,
+            39.38110904315968
+          ],
+          "shoulder_hypothesis": [
+            42.97872340425532,
+            31
+          ],
+          "elbow_fixed_branch": [
+            50.716436289272764,
+            33.26446446406981
+          ],
+          "distance_native": 9.190287927060078,
+          "lower_margin_native": 8.418455099906135,
+          "upper_margin_native": 6.162394742383077,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.08,
+      "seconds": 0.0336,
+      "torso_lean_world": 5.0,
+      "secondary_active": false,
+      "secondary_arrival_weight": 0.3935860058309037,
+      "secondary_distance_to_shaft_native": 9.966995928179523,
+      "tool_grips_native": [
+        [
+          41.09236466122483,
+          26.976511312396195
+        ],
+        [
+          45.27952309688523,
+          24.243801259229564
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            41.09236466122483,
+            26.976511312396195
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            36.14391821083274,
+            34.313241854777715
+          ],
+          "distance_native": 11.839546309127261,
+          "lower_margin_native": 10.00781931307425,
+          "upper_margin_native": 4.02784953454395,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            48.116281499270315,
+            33.79858067054225
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            53.83278079840195,
+            29.273988833274068
+          ],
+          "distance_native": 3.534490202498818,
+          "lower_margin_native": 2.7626573753448747,
+          "upper_margin_native": 11.818192466944337,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.12,
+      "seconds": 0.05039999999999999,
+      "torso_lean_world": 5.0,
+      "secondary_active": false,
+      "secondary_arrival_weight": 0.8017492711370262,
+      "secondary_distance_to_shaft_native": 3.9154335467162547,
+      "tool_grips_native": [
+        [
+          40.496619980373765,
+          23.699915567715344
+        ],
+        [
+          44.683778416034166,
+          20.967205514548716
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            40.496619980373765,
+            23.699915567715344
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            36.929673705123605,
+            31.798781636085092
+          ],
+          "distance_native": 12.820507160990328,
+          "lower_margin_native": 10.988780164937317,
+          "upper_margin_native": 3.0468886826808834,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            45.72928701862425,
+            24.740470893588622
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            38.858531056390945,
+            27.1782994434013
+          ],
+          "distance_native": 6.2636859375077405,
+          "lower_margin_native": 5.491853110353797,
+          "upper_margin_native": 9.088996731935413,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.16,
+      "seconds": 0.0672,
+      "torso_lean_world": 5.0,
+      "secondary_active": false,
+      "secondary_arrival_weight": 1.0,
+      "secondary_distance_to_shaft_native": 0.0,
+      "tool_grips_native": [
+        [
+          39.9008752995227,
+          20.42331982303449
+        ],
+        [
+          44.0880337351831,
+          17.690609769867862
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            39.9008752995227,
+            20.42331982303449
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            36.55844719621465,
+            28.61739766609459
+          ],
+          "distance_native": 14.51681555030874,
+          "lower_margin_native": 12.685088554255728,
+          "upper_margin_native": 1.350580293362471,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            44.0880337351831,
+            17.690609769867862
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            41.29308731808741,
+            24.42400193551589
+          ],
+          "distance_native": 13.440036217833072,
+          "lower_margin_native": 12.668203390679128,
+          "upper_margin_native": 1.9126464516100832,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.2,
+      "seconds": 0.084,
+      "torso_lean_world": 5.0,
+      "secondary_active": true,
+      "secondary_arrival_weight": 1.0,
+      "secondary_distance_to_shaft_native": 0.0,
+      "tool_grips_native": [
+        [
+          32.037481527867506,
+          24.960191038778134
+        ],
+        [
+          35.37468859313338,
+          21.236879474654124
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            32.037481527867506,
+            24.960191038778134
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            36.83492266469309,
+            32.39654067166964
+          ],
+          "distance_native": 6.387944639849812,
+          "lower_margin_native": 4.556217643796801,
+          "upper_margin_native": 9.479451203821398,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            35.37468859313338,
+            21.236879474654124
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            38.559710538905094,
+            27.794770197729562
+          ],
+          "distance_native": 14.39837816691744,
+          "lower_margin_native": 13.626545339763497,
+          "upper_margin_native": 0.954304502525714,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.35,
+      "seconds": 0.147,
+      "torso_lean_world": 5.0,
+      "secondary_active": true,
+      "secondary_arrival_weight": 1.0,
+      "secondary_distance_to_shaft_native": 0.0,
+      "tool_grips_native": [
+        [
+          32.037481527867506,
+          35.08785061324622
+        ],
+        [
+          35.37468859313338,
+          31.36453904912221
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            32.037481527867506,
+            35.08785061324622
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            23.35471390104882,
+            33.3777969115803
+          ],
+          "distance_native": 4.586618260761133,
+          "lower_margin_native": 2.754891264708122,
+          "upper_margin_native": 11.280777582910078,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            35.37468859313338,
+            31.36453904912221
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            40.297712544599094,
+            36.74172518167716
+          ],
+          "distance_native": 10.58903490236338,
+          "lower_margin_native": 9.817202075209437,
+          "upper_margin_native": 4.7636477670797746,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.45,
+      "seconds": 0.189,
+      "torso_lean_world": 5.0,
+      "secondary_active": true,
+      "secondary_arrival_weight": 1.0,
+      "secondary_distance_to_shaft_native": 0.0,
+      "tool_grips_native": [
+        [
+          33.31950885625643,
+          41.76058797329584
+        ],
+        [
+          36.20190083153058,
+          37.67502601673771
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            33.31950885625643,
+            41.76058797329584
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            25.99588865944818,
+            36.79275901722114
+          ],
+          "distance_native": 11.273584822226322,
+          "lower_margin_native": 9.441857826173312,
+          "upper_margin_native": 4.593811021444889,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            36.20190083153058,
+            37.67502601673771
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            43.42621630473095,
+            38.654598104194314
+          ],
+          "distance_native": 11.820602760988846,
+          "lower_margin_native": 11.048769933834903,
+          "upper_margin_native": 3.5320799084543086,
+          "feasible": true
+        }
+      }
+    },
+    {
+      "phase": 0.5,
+      "seconds": 0.21,
+      "torso_lean_world": 5.0,
+      "secondary_active": true,
+      "secondary_arrival_weight": 1.0,
+      "secondary_distance_to_shaft_native": 0.0,
+      "tool_grips_native": [
+        [
+          33.954907868315985,
+          45.04119870221899
+        ],
+        [
+          36.59486899160059,
+          40.79495268160903
+        ]
+      ],
+      "arms": {
+        "left": {
+          "wrist_native": [
+            33.954907868315985,
+            45.04119870221899
+          ],
+          "shoulder_hypothesis": [
+            29.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            28.717992439759627,
+            37.90751423218107
+          ],
+          "distance_native": 14.599142300829058,
+          "lower_margin_native": 12.767415304776048,
+          "upper_margin_native": 1.268253542842153,
+          "feasible": true
+        },
+        "right": {
+          "wrist_native": [
+            36.59486899160059,
+            40.79495268160903
+          ],
+          "shoulder_hypothesis": [
+            45.95744680851064,
+            31
+          ],
+          "elbow_fixed_branch": [
+            43.57882527444642,
+            38.703386242275926
+          ],
+          "distance_native": 13.549869424192105,
+          "lower_margin_native": 12.778036597038161,
+          "upper_margin_native": 1.8028132452510501,
+          "feasible": true
+        }
+      }
+    }
+  ],
+  "restricted_findings": [
+    "Primary neutral left arm still has0.3006native extension margin; drawing/anatomy gate remains.",
+    "Free-secondary IK is only two-link geometry, not proof of a clear elbow plane or hand/tool occlusion.",
+    "First actual sourcecells0/.08/.20 and stable MiningPose/Renderer are required before expanding density.",
+    "Old fully-gripped linear torso attempt remains a failed study, not silently reclassified as passed."
+  ],
+  "cost": {
+    "included": 0,
+    "usd": 0
+  }
+}

@@ -1,0 +1,15 @@
+# Revisão independente da divisão de camadas de mineração
+
+**Resultado: nenhum defeito bloqueador identificado no contrato e na integração analisados.** Trata-se de aceite de código e ordenação, sem aprovação visual de gestos de picareta S/N, que ainda não existem. O teste puro com 121 verificações foi conferido como evidência complementar; sua bancada sintética não representa uma animação final.
+
+Em `SemanticRenderer.resolve_commands`, todas as texturas são resolvidas antes de publicar comandos para desenho. Uma textura ausente recusa o conjunto inteiro. Os comandos originais não são modificados e as duas passagens recebem referências já resolvidas, evitando carregar arquivos ou revelar meio personagem em uma das passagens.
+
+`world_partition` mantém corpo de profundidade zero e haste traseira na ordem dos pés. Só divide quando há corpo base, parte útil em profundidade positiva e o plano do alvo está à frente do personagem. A divisão preserva comandos, transformações rígidas, coordenadas de pega e ordem interna. A antecipação com a ferramenta inteira atrás do corpo não promove as mãos isoladamente. A convenção autoral é essencial: a camada base do corpo tem profundidade zero; as camadas positivas de corpo são os punhos/mãos sobre a ferramenta. A função não reconhece anatomia a partir dos pixels.
+
+Em `Main.semantic_mining_layers`, o plano pertence ao ID do minério capturado na intenção. O recurso precisa continuar presente, não removido e na posição capturada. O código exige picareta, contato permitido, amostra aprovada (ou preview explicitamente autorizado), equipamento do nível congelado e composição válida. O desenho usa a direção e fase comprometidas no início da ação, sem retarget, rotação ou deslocamento para encaixar no minério. Fontes ausentes recusam a composição antes da separação.
+
+Na lista ordenada de Main, corpo e haste permanecem no item do herói. Só o pacote frontal entra no plano de ordenação do minério; `sort_phase=1` o posiciona depois dos itens desse plano, com índice estável para os empates. O minério em si continua na ordem normal da cena. A passagem frontal não altera alcance, corpo físico, seleção de alvo, dano ou recompensas. Os comandos restauram o transform após o desenho, de modo que o pacote não contamine o próximo objeto.
+
+As verificações puras cobrem conservação dos comandos, corpo/haste atrás e mãos/parte útil à frente, alvo atrás ou no mesmo plano, antecipação, ausência de corpo base, planos não finitos, resolução atômica de textura e ausência de mutação do pose capturado. O teste foi executado pelo coordenador, não reexecutado por esta revisão; log e harness foram preservados neste dossiê.
+
+A validação visual futura deve usar picareta S/N real em Main com minério real, revisando as mãos, o topo e as bordas da face durante antecipação, impacto e recolhimento, incluindo canhota/direções diagonais e variantes de equipamento conforme forem produzidas. Também será necessário confirmar que o contrato de profundidade foi respeitado nos arquivos aprovados. Até essa evidência existir, esta API não fecha a pendência visual das ferramentas ou a etapa E1.

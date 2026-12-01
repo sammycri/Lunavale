@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "scope": "Static G1 only; no Main/clip/cycle selection or publication. Measured palms are actual source pixels, separate from geometric grip metadata.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "E_G1_static_native_zero_revision01",
+              "review_status": "pending",
+              "rigid_trajectory": "pickaxe_e_keyposes02_c1_c2_d2_proposal02",
+              "contact_phase": 0.451,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                45.70212765957447
+              ],
+              "canonical_contact_note": "Required reference metadata only. Each key keeps its own static working edge; canonical error is not a collision or reach claim.",
+              "frames": [
+                {
+                  "start_phase": 0.451,
+                  "static_key": "G1",
+                  "sockets": {
+                    "primary_hand": [
+                      28,
+                      40
+                    ],
+                    "secondary_hand": [
+                      36,
+                      37
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "G1_low_split",
+                    "visible": true,
+                    "origin": [
+                      28.092266082763672,
+                      39.547813415527344
+                    ],
+                    "rotation": 1.3089969389957472,
+                    "depth": 10
+                  },
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G1/revision01/body_base_reference.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": -1
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G1/revision01/arms.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/body_keyposes02/G1/revision01/hands_front.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ]
+                }
+              ],
+              "authored_inert_preparation": false,
+              "scope": "One G1 endpoint source only. Not a configured MiningVisual clip: no preparation/boundary/interval coverage is claimed."
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "G1_low_split": {
+          "id": "pickaxe_starter",
+          "dataset_id": "E_G1_static_native_zero_revision01",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  },
+  "native_origin_provenance": {
+    "method": "actual MiningPose.bind at originZERO once",
+    "measurement": "evidence/native_zero_result.json",
+    "per_feet_authoring": false,
+    "fixed_native_origin": [
+      28.092266082763672,
+      39.547813415527344
+    ],
+    "geometric_secondary_NOT_source_socket": [
+      35.819671630859375,
+      37.47726058959961
+    ]
+  }
+}

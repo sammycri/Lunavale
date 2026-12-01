@@ -1,0 +1,13 @@
+# W0 pose A03 — reter antes de B
+
+23/10/2026. **Parecer independente: RETER A03**, PNG `757d0414…f1c4ac`. Vi diretamente W0, a ponte corporal retida d4fc, A03 e o idle literal em1×, em amostragem documental47px e nas juntas ampliadas8×. Também li a camada nativa `near_arm` separada. Não executei engine, desenhei pixels ou alterei as fontes. O parecer do autor foi lido depois da minha decisão visual já comunicada à coordenação.
+
+A03 melhora a abertura de gola/peito e muda a pelve em relação ao W0; não é apenas outra cabeça sobre o mesmo corpo. A identidade do cabelo/rosto permanece reconhecível e a palma continua ligada à manga. Esses ganhos merecem ser preservados numa revisão, mas não resolvem o braço próximo.
+
+O problema está na cadeia **ombro→cotovelo→antebraço**: a região aproximadamente x37..40/y31..36 forma uma cunha grande projetada para trás, seguida de estreitamento abrupto até o cuff. Em1× e47px essa massa lê como aba/capa, bolsa ou cotovelo alto e pontudo, em vez de uma manga que dobra e relaxa junto do corpo. O8× e a camada isolada localizam o desenho responsável; não são a única base do julgamento. A faixa vertical anterior foi substituída por outra silhueta dominante. O plano02 pede pequena tampa curva de ombro e uma cadeia articulada; a candidata ainda não entrega essa leitura.
+
+Recomendo revisar a própria A: reduzir a projeção triangular, definir uma quebra curta de cotovelo e um retorno contínuo do antebraço ao cuff, conservando o giro já iniciado do peito e a conexão da mão. As coordenadas do plano são corredores, não sockets a cumprir mecanicamente. Não alterar máscara, sola, registro, idle, escala ou câmera para resolver a silhueta. B e timing não devem encobrir o defeito de A. A abertura residual até o idle será julgada na futura sequência completa; sua existência nesta estática não autoriza inventar B agora.
+
+Conferi independentemente os dez arquivos fixados,2966RGBA protegidos, cinco solas e ausência de alpha abaixo dey58. NPZ `body_core/near_arm` sem sobreposição compõe exatamente o PNG. As proteções passaram, porém não aprovam anatomia, carga ou fluidez. Os comparativos próprios conservam os registros(0,1)/(0,1)/(0,1)/(0,0);47px é amostragem software documentada, sem alegar equivalência GPU. Não defini duração nem julguei playback humano.
+
+Decisão restrita: **sem aceite de A03, B, timing, controlador, integração, família ou publicação**. W0 continua bloqueado e esta revisão não aumenta a cobertura atual28/64. A03 e a ponte anterior permanecem preservadas, cada uma com sua retenção própria. `audit01.json` fixa fontes e montagens; `review01.json` registra esta decisão.

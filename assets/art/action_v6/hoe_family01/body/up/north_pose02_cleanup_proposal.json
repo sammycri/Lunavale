@@ -1,0 +1,180 @@
+{
+  "status": "proposal_only_not_executed",
+  "scope": "Remove12 externally baked uniform-gray artifact pixels in north source pose2 only; keep historical PNGs/profile/layers01 frozen. Hypothesis after native/10x reading, not a mathematical anatomy certificate.",
+  "source": {
+    "path": "res://assets/art/action_v5/hoe_south_north/north/cycle_01/source_frames/02.png",
+    "sha256": "30d5882e40e989d1cc1e173aa2ca475c04638167a7ff9761dc9152622f9edc9e",
+    "original_source_coords": [
+      [
+        65,
+        37
+      ],
+      [
+        66,
+        37
+      ],
+      [
+        65,
+        38
+      ],
+      [
+        66,
+        38
+      ],
+      [
+        67,
+        38
+      ],
+      [
+        66,
+        39
+      ],
+      [
+        67,
+        39
+      ],
+      [
+        64,
+        40
+      ],
+      [
+        65,
+        40
+      ],
+      [
+        66,
+        40
+      ],
+      [
+        64,
+        41
+      ],
+      [
+        65,
+        41
+      ]
+    ]
+  },
+  "target": {
+    "path": "res://assets/art/action_v6/hoe_family01/body/up/layers01/body_base.png",
+    "sha256": "6a0990e579316ac04d7dcea9e6f1cf5b273f316dbb9782009c92d663d5e7c956",
+    "candidate_path": "res://assets/art/action_v6/hoe_family01/body/up/layers02/body_base.png",
+    "atlas_pose2_rect": [
+      208,
+      14,
+      64,
+      64
+    ]
+  },
+  "changes": [
+    {
+      "operation": "patch_pixels",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "pixels": [
+        [
+          257,
+          37,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          258,
+          37,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          257,
+          38,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          258,
+          38,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          259,
+          38,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          258,
+          39,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          259,
+          39,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          256,
+          40,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          257,
+          40,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          258,
+          40,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          256,
+          41,
+          "#818080ff",
+          "#00000000"
+        ],
+        [
+          257,
+          41,
+          "#818080ff",
+          "#00000000"
+        ]
+      ],
+      "reason": "External flat-gray remnant beyond existing dark wrist/forearm silhouette. Preserve all skin,cuff,wood/clothes,outline and authored sockets. No invented hand or body underpainting is required because the preexisting dark outline remains continuous."
+    }
+  ],
+  "protected": {
+    "all_other_pixels": true,
+    "other14poses": true,
+    "skin_cuff_outline": true,
+    "pivot": [
+      32,
+      58
+    ],
+    "pose2_primary_hand": [
+      32,
+      24.5
+    ],
+    "pose2_secondary_hand": [
+      43.31370849898476,
+      24.5
+    ],
+    "tool_transform": "unchanged",
+    "timing": "unchanged"
+  },
+  "read_only_workbench_inspect_id": "1bbc90e4-d90b-4775-890d-d08b8fd64b98",
+  "expected_change": {
+    "removed_opaque": 12,
+    "added_opaque": 0,
+    "recolored_opaque": 0,
+    "no_new_anatomy": true
+  },
+  "next_gate": "Root/QA preflight before free edit; compare native/8x original/candidate hand silhouette before using layers02 in sibling profile. No AI/credit fallback authorized."
+}

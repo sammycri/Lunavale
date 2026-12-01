@@ -1,0 +1,17 @@
+# QA independente — família corporal e pedra centrada, lote final 02 / 60 Hz
+
+**Aceite favorável restrito à revisão opt-in.** A leitura manual de todas as 40 pranchas nativas (1.948 células únicas, ligadas aos 3.520 originais) não revelou novo defeito bloqueador de alinhamento, contato visível, pega, roupa, assentamento ou retorno ao repouso. O perfil é `mining_tile_contact01/profile_pending02.json`, SHA256 `a07158b4d2f99616b7927813706bf73de323761fd7fb76954c3c311a55594241`.
+
+Foram lidas as 32 combinações de oito direções e quatro materiais (`starter`, `copper`, `iron`, `lunar`), mais oito casos leste/oeste com a relação de profundidade oposta. Cada sequência contém duas ações e repouso antes, entre e depois delas. A pedra mantém o apoio centrado na reserva 1×1; os recortes fixos incluem o raster e a reserva completos, sem deslocamento para acompanhar o ator e sem escala ou alteração de tempo.
+
+Sul, sudeste e sudoeste agora encontram a pedra na pose K2 e assentam em K3. As mãos descem com a flexão do corpo, sem esticar a picareta ou mover o alvo para acomodar o golpe. Em sudoeste, a bolsa acompanha as costas sem o gancho alto anterior; punhos e botas permanecem distinguíveis no tamanho de jogo. Leste/oeste preservam a leitura do cabo curto e do cabeçote nos dois planos observados. Nordeste/noroeste encontram a face visível do minério sem uma nova lacuna aérea.
+
+**Limite norte:** K2/K3/K4 têm ferramenta autoralmente oculta pelo corpo. A composição da oclusão e o retorno foram aceitos; não certifico visualmente contato de lâmina ou pega de palmas que não aparecem. O mesmo cuidado vale para qualquer secundária inativa/oculta. O texto flutuante “tic” ainda cruza a cabeça em algumas sequências e continua como refinamento de feedback BL-011.04.
+
+A auditoria independente verificou SHA dos 3.520 PNGs e os mesmos 3.520 buffers RGBA8 anteriores ao encoder; refez todos os recortes completos, confrontou 1.948 células das pranchas e 480 pares adjacentes, sem divergência. O oráculo inteiro por índice/taxa fez **17.601 verificações / 40 casos / zero falhas**, sem usar o seletor de produção ou o tempo do perfil como resposta esperada. Ele distingue o contato nominal de 140/190 ms da primeira amostra disponível a 60 Hz (150/200 ms) e mantém o término em 475 ms. HP e custo de quatro pontos de energia por contato seguem o material capturado; não há efeito repetido por permanência em K3.
+
+O recibo lógico independente separado `qa_family02_logic60.json` registra 216 casos a 30/60/144 Hz, 72 N/A restritos às arenas e 190.048 verificações sem falha. As 69 fontes da captura continuam byte a byte iguais. As 64 definições de projeção dos equipamentos pertencem a 32 combinações direção/material. O ponteiro normal continua no perfil `mining_family01/profile_approved04.json`; este aceite não o promove.
+
+Pode-se prosseguir à **autoria** dos próximos materiais minerais e footprints com seus próprios gates. Este parecer não publica a nova família, não encerra E1 e não aprova visualmente 30/144 Hz, recursos maiores, outras ferramentas, desempenho ou plataformas. Não houve Godot, edição de arte/runtime/projeto, reprodução de MP4 ou avaliação humana em tempo real por este revisor. Os recibos anteriores, inclusive retenções, permanecem preservados.
+
+O JSON irmão contém os 40 pareceres por caso, SHA de cada prancha e referências completas com hashes. Recibos técnicos principais: `qa_family02_manifest_audit60.json`, `qa_family02_fulltarget_audit60.json`, `qa_boundary_audit_eff70139ec4e.json` e `qa_family02_logic60.json`.

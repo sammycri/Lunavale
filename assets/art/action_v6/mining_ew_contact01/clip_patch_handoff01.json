@@ -1,0 +1,378 @@
+{
+  "schema": "mining_EW_contact_settle_art_fragment_v1",
+  "status": "pending_independent_partition_rigQA_then_rootprofile",
+  "profile_source": {
+    "path": "res://assets/art/action_v6/mining_tile_contact01/profile_pending02.json",
+    "sha256": "a07158b4d2f99616b7927813706bf73de323761fd7fb76954c3c311a55594241"
+  },
+  "direction_patches": {
+    "right": {
+      "source_clip_dataset_id_unchanged": "BL01105_E_reference_pilot01_raw02_rig01",
+      "frames": {
+        "2": {
+          "start_phase": 0.29473684210526313,
+          "authored_key": "contact",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              36,
+              40
+            ],
+            "secondary_hand": [
+              44,
+              40
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "right_canonical_east",
+            "visible": true,
+            "origin": [
+              36,
+              40
+            ],
+            "rotation": 1.5707963267948966,
+            "depth": 10
+          },
+          "palm_provenance": {
+            "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+            "source_frame_index": 3,
+            "witnesses": [
+              {
+                "role": "primary",
+                "native": [
+                  36,
+                  40
+                ],
+                "rgba": "#fac891ff",
+                "visible": true
+              },
+              {
+                "role": "secondary",
+                "native": [
+                  44,
+                  40
+                ],
+                "rgba": "#ffa36cff",
+                "visible": true
+              }
+            ]
+          }
+        },
+        "3": {
+          "start_phase": 0.37894736842105264,
+          "authored_key": "settle",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "path": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              36,
+              42
+            ],
+            "secondary_hand": [
+              44,
+              42
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "right_canonical_east",
+            "visible": true,
+            "origin": [
+              36,
+              42
+            ],
+            "rotation": 1.5707963267948966,
+            "depth": 10
+          },
+          "palm_provenance": {
+            "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+            "body_source_sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+            "drawing_id": "19ea9f16-12da-4411-bd6d-a4e24c39a0a2",
+            "witnesses": [
+              {
+                "role": "primary",
+                "native": [
+                  36,
+                  42
+                ],
+                "actual_rgba": "#fac891ff",
+                "source_pixel_translated_rigidly": [
+                  36,
+                  40
+                ],
+                "visible": true
+              },
+              {
+                "role": "secondary",
+                "native": [
+                  44,
+                  42
+                ],
+                "actual_rgba": "#ffa36cff",
+                "source_pixel_translated_rigidly": [
+                  44,
+                  40
+                ],
+                "visible": true
+              }
+            ],
+            "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+            "partitions_literal_complementary": true
+          }
+        }
+      },
+      "preserve_frames_exact": [
+        0,
+        1,
+        4
+      ],
+      "preserve_clip_fields_exceptframes": true,
+      "source_role_changes": "K2usesactualoldK3body, K3newnativecompressedbody; distinctsourcepixels, no doubledbodykey.",
+      "observed_palms": "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/palm_observations01.json",
+      "observed_palms_sha256": "d5d3bb62dfab966848c8ddebbd642777a2f7f28de76d02afd8ce2445df83e2ac"
+    },
+    "left": {
+      "source_clip_dataset_id_unchanged": "BL01105_family01_left_raw01",
+      "frames": {
+        "2": {
+          "start_phase": 0.29473684210526313,
+          "authored_key": "contact",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_family01/body/left/layers/body_base.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "path": "res://assets/art/action_v6/mining_family01/body/left/layers/hands_front.png",
+              "rect": [
+                192,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              28,
+              41
+            ],
+            "secondary_hand": [
+              20,
+              41
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "left_north_long",
+            "visible": true,
+            "origin": [
+              28,
+              41
+            ],
+            "rotation": -1.849095985800008,
+            "depth": 10
+          },
+          "palm_provenance": {
+            "role_change": "LiteraloldK3body reused at contactK2, as staticGPUgate approved; equipmentprojection/anchors/pixels unchanged.",
+            "source_frame_index": 3,
+            "witnesses": [
+              {
+                "role": "primary",
+                "native": [
+                  28,
+                  41
+                ],
+                "rgba": "#fdb77dff",
+                "visible": true
+              },
+              {
+                "role": "secondary",
+                "native": [
+                  20,
+                  41
+                ],
+                "rgba": "#ffa36cff",
+                "visible": true
+              }
+            ]
+          }
+        },
+        "3": {
+          "start_phase": 0.37894736842105264,
+          "authored_key": "settle",
+          "layers": [
+            {
+              "path": "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/body_base.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 0
+            },
+            {
+              "path": "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/hands_front.png",
+              "rect": [
+                0,
+                0,
+                64,
+                64
+              ],
+              "depth": 20
+            }
+          ],
+          "sockets": {
+            "primary_hand": [
+              28,
+              43
+            ],
+            "secondary_hand": [
+              20,
+              43
+            ],
+            "secondary_active": true
+          },
+          "tool": {
+            "view_id": "left_north_long",
+            "visible": true,
+            "origin": [
+              28,
+              43
+            ],
+            "rotation": -1.849095985800008,
+            "depth": 10
+          },
+          "palm_provenance": {
+            "body_source": "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/candidate01.png",
+            "body_source_sha256": "ae3b52a4fd85c7dc840408a80b08a04b2350e01eea9c5043148317f7d873c864",
+            "drawing_id": "e7066b6e-36be-4e45-b044-9214417786c5",
+            "witnesses": [
+              {
+                "role": "primary",
+                "native": [
+                  28,
+                  43
+                ],
+                "actual_rgba": "#fdb77dff",
+                "source_pixel_translated_rigidly": [
+                  28,
+                  41
+                ],
+                "visible": true
+              },
+              {
+                "role": "secondary",
+                "native": [
+                  20,
+                  43
+                ],
+                "actual_rgba": "#ffa36cff",
+                "source_pixel_translated_rigidly": [
+                  20,
+                  41
+                ],
+                "visible": true
+              }
+            ],
+            "anatomical_native_gate": "qa_ew_settle_source01; sourceonly, before rig/Maincycle",
+            "partitions_literal_complementary": true
+          }
+        }
+      },
+      "preserve_frames_exact": [
+        0,
+        1,
+        4
+      ],
+      "preserve_clip_fields_exceptframes": true,
+      "source_role_changes": "K2usesactualoldK3body, K3newnativecompressedbody; distinctsourcepixels, no doubledbodykey.",
+      "observed_palms": "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/palm_observations01.json",
+      "observed_palms_sha256": "33305645dc82db1ca67dfe060d23633afccf38c47b246dddfcdcaa8aeda1f7d7"
+    }
+  },
+  "source_hashes_added": {
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/body_base.png": "6176ff0542ec15f186723460117686a777e8a832c056537c23f9d15f96a06500",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/hands_front.png": "8cab989474d7d9954f90ac3b051ff7f0916a50761187a7ae4a7093dde27b16bf"
+  },
+  "source_pixel_hashes_added": {
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "97871a2b3cdef0c1058bcaf8d54a7ba459540ac46b7c4ffc58a2fb19e416229f",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "6f3020a5edc7943951a74a1598a03315fff06456ee3be9bd34b8d3a5e4ebd6c7",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/body_base.png": "3d69a4985a7f8d1c4ee996f509ae378ba004712836aabec7c1434008ce6220eb",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/hands_front.png": "fb7e5df660abd27be15dd55733f13aa763e5f1135e1bd378c6546710ce55b44e"
+  },
+  "preserve_other_sixdirections_deep_exact": true,
+  "preserve_all_equipment4tiers_definitions_sources_anchors_exact": true,
+  "clock": {
+    "duration_seconds": 0.475,
+    "contact_seconds": 0.14,
+    "durations_ms": [
+      100,
+      40,
+      40,
+      220,
+      75
+    ],
+    "not_changed": true
+  },
+  "preserve_pivot_registration_canvas_scale_andcontact_native": true,
+  "source_hashes_inherited_count": 44,
+  "expected_profile_source_count_afteradding4": 48,
+  "cost": {
+    "AI": 0,
+    "usd": 0
+  },
+  "not_normalpublication_or_new_maincycle_approval": true
+}

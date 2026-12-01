@@ -1,0 +1,24 @@
+# Próximo piloto de contato: proposta curta, sem autorização de implementação
+
+O R3 conservou as três aproximações e a lógica vizinho8. No grupo `center`, S tem vão2px, SE8,6023px, NE7,0711px, NW4,1231px e SW4,1231px; E/W têm contato fechado. Nas três aproximações N, o resultado é **oculto/indeterminado, distância não determinada (`null`, nunca zero)**. As demais aproximações das cinco vistas com vão fecharam o contato. Portanto, corrigir apenas o centro pode estragar posições que já funcionam. Medidas são as da composição47 do ensaio, não um alcance universal.
+
+Há três grandezas diferentes:
+
+- **Lunavale Q25:** referência contínua de apresentação,25 unidades ao longo do heading; na diagonal, cada componente é≈17,678. Não escolhe o tile nem limita o dano por alfa.
+- **Referência Stardew:** o parecer local extraiu pontos lógicos relativos ao centro da caixa de colisão, não à bota visível. A redução64→32 resulta em32 para N/S e36 para E/W no fallback padrão. Existem outros ramos; não há diagonal demonstrada. Esses números não prescrevem novo Q nem comprimento de braço/ferramenta.
+- **Pés→ponta visível:** não foi certificado numericamente na referência. Os vãos atuais vieram dos nossos sprites compostos/oclusão, não dessa conta32/36. Trocar25 por36 isoladamente não recompõe mãos, perspectiva, cabeça metálica ou ordem de desenho.
+
+| Opção artística própria | O que mudaria | Implicação real |
+| --- | --- | --- |
+| A — novo contato corporal com a ferramenta atual | Quadril e coluna articulados, ombros avançando naturalmente, cotovelos estendendo e duas pegas reais. Mesmos pés/root/pivô; picareta rígida atual. Uma pose fixa por vista, independente do recurso ou distância. | Menor amostra e melhor primeiro piloto. O ponto metálico deve resultar da autoria humana, medido depois; não calculado a partir do vão. Pode não resolver toda posição válida. A pose exige transição posterior com os quadros vizinhos. |
+| B — nova projeção nativa da mesma picareta, combinada a empunhadura própria | Perspectiva/encurtamento próprios para a orientação do golpe, com forma, cabo curto e escala física consistentes. Nova arte da projeção, sem esticar/rotacionar uma imagem inadequada para fingir perspectiva. | Mais autoria e revisão de identidade; só se A exigir braço impossível ou revelar projeção errada. Troca de ângulo não garante alcance. Não gerar tiers antes de aceitar o piloto. |
+
+**Recomendação após o gate temporal SW7:** começar por **SE/starter, opção A**, por ser o maior vão observado. Autorar **uma única nova still de contato SE**, em quarentena, com ferramenta atual e postura humana; não editar o K2 aprovado. Congelar a fonte antes de comparar com o minério. O novo contato visual será consequência dessa pose fixa, com nome próprio; Q25 e a intenção capturada permanecem registrados intactos. Não impor ao novo desenho que sua ponta termine artificialmente no antigo Q25, tampouco mudar esse ponto lógico para encaixá-lo no desenho.
+
+Primeiro gate: anatomia/duas pegas/cabo/perspectiva em47 e ampliações literais. Depois Root compara a mesma still nos **mesmos três pés SE**, minério original e evento190ms, incluindo o centro e as duas posições já fechadas, mais um contraste1×1 sem mover recurso. Guardar fonte antiga e novo resultado lado a lado; registrar vão positivo, contato fechado ou oclusão honestamente. Se funcionar, autorar as transições adjacentes e repetir ciclo real475/190; então avaliar as outras vistas, começando pelo S menor como controle, sem copiar deslocamentos SE para diagonais. SW7 continua com seu K2 literal até decisão separada.
+
+N precisa de outro piloto de leitura, não de um “vão a preencher”: braços humanos por cima/ao lado do ombro e projeção norte própria podem tornar preparação/recolhimento legíveis. Impacto naturalmente oculto continua indeterminado; não trazer a cabeça da ferramenta ou faíscas à frente do cabelo para fabricar contato. Uma nova postura lateralmente legível só se justifica pela anatomia, não pelo pixel de uma pedra específica.
+
+Se uma pose fixa não cobrir todas as origens logicamente válidas de vizinho8, declarar essa incompatibilidade antes de expandir. Os três pontos atuais não certificam o domínio contínuo. Não resolver com ajuste automático de pivô/corpo/pedra/ponta, mudança silenciosa de alcance, poses escolhidas por ocupante, alfa autorizando dano ou efeitos usados como falsa prova de contato. Uma eventual convenção visual mais simbólica exigiria decisão artística própria; não está autorizada por este plano.
+
+Fontes consultadas, sem nova engenharia reversa ou imagem: `independent_Main_review01/review01.json` e `technical_GPU01.json` do R3starter8; `e1_pickaxe_reference_point_20261030/opinion01/opinion01.md` e respectivo recibo. Nenhuma fonte, arte, script, Main ou backlog alterado nesta tarefa; apenas esta proposta e seu handoff.

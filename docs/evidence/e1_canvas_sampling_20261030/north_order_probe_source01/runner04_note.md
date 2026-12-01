@@ -1,0 +1,1 @@
+Runner03 failed at compilation because preloading Main before the SceneTree autoload initialization leaves Game unresolved. Runner04 only defers the gallery Script load; all actual draw functions, case definitions, metadata and source03 pins remain unchanged. Failed headless03 evidence preserved.

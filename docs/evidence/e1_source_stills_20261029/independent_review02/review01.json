@@ -1,0 +1,265 @@
+{
+  "schema": "lv_independent_source_stills_review02",
+  "created_utc": "2026-10-30T01:05:02.066077+00:00",
+  "reviewer": "hoe_next_views",
+  "scope": "Independent whole-figure S03 still review and optical review of actual W two-still GPU47. No engine execution by reviewer.",
+  "method": {
+    "opened_native": [
+      "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/composite.png",
+      "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/equipped_review.png",
+      "test-results/e1_hoe_w_contact_20261029/gpu01/native/two_stills_1x_contact3x.png"
+    ],
+    "opened_auxiliaries": [
+      "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/body_diagnostic_6x.png",
+      "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/equipped_diagnostic_6x.png",
+      "S03_6x01.png",
+      "S03_equipped_6x01.png",
+      "W47_GPU_literal4x01.png"
+    ],
+    "cpu_auxiliaries": "Literal transparent PNG on grey plus integer nearest enlargement; W crop/enlargement comes from original GPU pixels, not reconstructed sprites."
+  },
+  "mining_S_manual03": {
+    "status": "accepted_static_source_for_isolated_raster_context_pilot",
+    "source_static_accepted": true,
+    "release_isolated_pilot": true,
+    "source": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/composite.png",
+    "handoff_sha256": "c81a4f104a3278b00ec79455e972f0dcf26d4efb257a74ea2649be6499d74d03",
+    "observations": [
+      "The bowed crown and fringe hide the eyes and read as a downward look; the neck/shoulder relationship is coherent with the compressed chest. The own hair/color/clothing identity remains legible.",
+      "A visible trouser pelvis connects the compressed shirt to two separate outward thighs. The brown boot shapes remain readable beside/below the torso and create a human braced stance in the body-alone image.",
+      "The wider base reads as a deliberate open support, not a detached torso. Near hands partially occlude the boots but no longer erase their entire support silhouette.",
+      "With equipment the forearms converge toward two distinct grips and the short shaft remains a separate tool; the two boots and hip connection still read at native scale."
+    ],
+    "limits": [
+      "This is approval of the particular static whole figure, not a perfect or finished animation.",
+      "The authored soles at y63 versus pivot y60 and the wider native stance still require collider/support/world-context checks; no inference from isolated grey/transparent backgrounds.",
+      "The 3px reduced native reach and actual mineral contact, LOS, cell eligibility, effect and oclusion remain unproved.",
+      "No GPU raster47/56 for S03, no anticipation/recovery, no other view/tier or normal publication."
+    ],
+    "next_gate": "Import and test the separated body/hands and unchanged rigid own pickaxe in isolated renderer47/56 with fractional feet. Inspect ground/support and equipped silhouette in actual context before a world-contact trial. Author complete anticipation/impact/recovery if the still succeeds; do not substitute only K2 into an old clip."
+  },
+  "hoe_W_real_two_stills": {
+    "status": "accepted_optical_two_stills_height47_only",
+    "actual_gpu47_accepted": true,
+    "actual_gpu56_accepted": false,
+    "numeric_prepared47_56_observed": true,
+    "source_image": "test-results/e1_hoe_w_contact_20261029/gpu01/native/two_stills_1x_contact3x.png",
+    "fixture": "assets/art/action_v6/hoe_west_pose01/rig_stills01/fixture.json",
+    "observations": [
+      "Both real47 poses retain a readable supported left-facing hero. Clothing and boots stay continuous through their static layer composition.",
+      "The shaft passes between two distinct palms, the near arm masks it plausibly, and the short tail does not continue down toward a boot.",
+      "The rotated bitmap still reads as a hoe. The blade is down/left in contact and reaches the constructed brown ground line without a visible detached gap in this displayed sample.",
+      "The contact3x region on the original gallery is a magnification of47 pixels, not another56 sample.",
+      "The preparation and contact are two real stationary drawings. Their existence does not demonstrate a transition, acceleration, impact or return."
+    ],
+    "verified_coverage": {
+      "headless_checks": 32,
+      "headless_failures": [],
+      "gpu_checks": 35,
+      "gpu_failures": [],
+      "focus_lost_recorded": false,
+      "samples": [
+        {
+          "height": 47,
+          "prepared_samples": 6,
+          "primary_secondary_max_error": 1.054386019706726,
+          "contact_max_error": 0.48735976219177246,
+          "actual_gpu_image_available": true
+        },
+        {
+          "height": 56,
+          "prepared_samples": 6,
+          "primary_secondary_max_error": 0.4223632216453552,
+          "contact_max_error": 0.5848690271377563,
+          "actual_gpu_image_available": false
+        }
+      ],
+      "drawn_height_in_harness": 47,
+      "reason_no_optical56": "Gallery._draw calls Render.draw with literal47 for both displayed items;56 is covered by Renderer.prepare rows only."
+    },
+    "limits": [
+      "No optical56 approval from numeric samples or native source.",
+      "Ground line is a diagnostic construction, not live soil/tile interaction.",
+      "No actual420ms/contact210ms clock was played, and no full cycle or fluency was tested.",
+      "No Main/input/save/world interaction, equipment tiers, other directions, complete family or publication."
+    ],
+    "next_gate": "For optical56 coverage obtain an explicitly labelled actual56 renderer sample without replacing47 evidence; then construct and validate a complete authored420ms/contact210ms W cycle with intermediate poses and return. Do not call two static drawings a completed animation.",
+    "independence_disclosure": "Reviewer authored earlier preparation04; its independent source approval remains the other reviewer previous gate. Current decision judges new contact02 and the actual bitmap composition at47, with authorship disclosed."
+  },
+  "normal_publication": false,
+  "family_accepted": false,
+  "engine_executed_by_reviewer": false,
+  "integrity": {
+    "manual_handoff_matches_parent_c81a": true,
+    "hash_rows": 26,
+    "mismatches": [],
+    "gpu_before_after_equal": true
+  },
+  "input_pins": [
+    {
+      "path": "assets/art/action_v5/manifest.json",
+      "sha256": "3d60269f59a20143cda14ea30a4a59d3f4e6edf09124ef0f0b649481e0dbf0f3",
+      "bytes": 158
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/contact_body.png",
+      "sha256": "c7c0693c4f8080bda0863be00ba4e660c4f1dbd42a2d39f201a9537577b458aa",
+      "bytes": 1710
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/contact_hands.png",
+      "sha256": "9734896af9a40e640314fc7c4b0b7ad97113593953db10932f8b7ae551a8ca9e",
+      "bytes": 260
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/contact_near_arm.png",
+      "sha256": "4e6b57ef96131c08863322d32a80ba9d8a409485802709c75e924a4839c52150",
+      "bytes": 293
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/fixture.json",
+      "sha256": "5ac99658bdf738303b86e163138ec0a075f8227fa1861ac66c38aecaa5951c38",
+      "bytes": 6047
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/preparation_body.png",
+      "sha256": "6a36a02101820435deb149868868f74da5fd2b18889fbe08a7b99b4a8c96d052",
+      "bytes": 1752
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/preparation_hands.png",
+      "sha256": "2571fd36b1ef316f077a79435cb614d42f8f8051e385160d871ffb73847ae28b",
+      "bytes": 296
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/rig_stills01/preparation_near_arm.png",
+      "sha256": "392281b73ff03693e889fa70bec05b1ae3fee71efd3b472a003d4bff11c2c84f",
+      "bytes": 339
+    },
+    {
+      "path": "assets/art/action_v6/hoe_west_pose01/tool_short_tail04/full.png",
+      "sha256": "4cc2df71fab303bf84d36dfb3db9467a522699fa3e3eb53c7c1b21fdbd4fbbee",
+      "bytes": 402
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/README.md",
+      "sha256": "d71ced6fd1ad2370aeb512a9e01e59976c1d38b60575fc09256b1474e813f133",
+      "bytes": 3589
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/body_base.layers.npz",
+      "sha256": "1dacc010bb37cc6c3d8730854a146e2c1f37af6541d5cb798ba8d7d315b8ee54",
+      "bytes": 1919
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/body_base.png",
+      "sha256": "5e54412d0e4fa3ec2a7faa38ac845504f32fdc071c4d4919ee78a0bc6284ca18",
+      "bytes": 1964
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/body_diagnostic_6x.png",
+      "sha256": "55e979ae07d7ab19ad5a60a76caf6a2995b41cc2c75dff4914fc88bc9073f9e3",
+      "bytes": 3976
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/composite.png",
+      "sha256": "1c30507e0722a26ebb0b5da3773c9c5af4603a498701fe4d8b62bd1aed7cde6a",
+      "bytes": 1991
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/equipped_diagnostic_6x.png",
+      "sha256": "bdb70085890362aae2ddedb64a430bebd402be49da6867c76b1ef664d416ff49",
+      "bytes": 4742
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/equipped_review.png",
+      "sha256": "2c9ad0e20b573c53fe44737e6039a94c641e101b078813b9442d87a2c858014d",
+      "bytes": 2395
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/hands_front.png",
+      "sha256": "9e380d3cd9a373347e07a6aada595067709edaebfd5d0f402e5d6c9f827d1933",
+      "bytes": 237
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/recipe.json",
+      "sha256": "8fa23e1784dcabd3e2b6b6f76d00e5e12f731f192ea74639ced99720ae80130b",
+      "bytes": 31031
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/rig_still_pending01.json",
+      "sha256": "da9750d6de058b383169d8124ea2fb9248f3ab23e7533a03287472213f294430",
+      "bytes": 4024
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/source_contract02.json",
+      "sha256": "b082108a8a90bc340d8f3435acd6e7e5a3a2e6584911d5ff5a04470caf8503f1",
+      "bytes": 1268
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/source_handoff01.json",
+      "sha256": "c81a4f104a3278b00ec79455e972f0dcf26d4efb257a74ea2649be6499d74d03",
+      "bytes": 4152
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/technical_measurement01.json",
+      "sha256": "89ec648c6c1f6dc2b178dec3bee90a3ff6e509488be46e6f208d9b2f869bdaa9",
+      "bytes": 1592
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/workbench_input02.json",
+      "sha256": "25b1110a59794699316878a5e110abdb6b178436613728e2ae4a5f1e0901fc99",
+      "bytes": 157265
+    },
+    {
+      "path": "assets/art/action_v6/mining_reach_pilot01/body/down/manual03/workbench_ledger01.json",
+      "sha256": "7a280db616dbbc10594826b76cf9add86326c49b8057d611f651d4a3beff6292",
+      "bytes": 786
+    },
+    {
+      "path": "project.godot",
+      "sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "bytes": 1193
+    },
+    {
+      "path": "scripts/game_state.gd",
+      "sha256": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+      "bytes": 66034
+    },
+    {
+      "path": "scripts/main.gd",
+      "sha256": "c1bf94619336548fb499408567947717bb917d7e42f098c4b5a99d748ee8b8b8",
+      "bytes": 143800
+    },
+    {
+      "path": "scripts/semantic_motion.gd",
+      "sha256": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4",
+      "bytes": 8802
+    },
+    {
+      "path": "scripts/semantic_renderer.gd",
+      "sha256": "81ebbe9e27b5d791f7bff5e3cde6bea33c9947bd45156ba8b2753fe9db61d687",
+      "bytes": 11564
+    },
+    {
+      "path": "test-results/e1_hoe_w_contact_20261029/gpu01/native/report01.json",
+      "sha256": "9f731860625b7bf679f2e1c870fa4174c057785aa476f869188d79c4be900a39",
+      "bytes": 22718
+    },
+    {
+      "path": "test-results/e1_hoe_w_contact_20261029/gpu01/native/two_stills_1x_contact3x.png",
+      "sha256": "5086d992644a9f84c04d285c1083d04c9d7263ce723ed2161a21ed094c119ee9",
+      "bytes": 35350
+    },
+    {
+      "path": "test-results/e1_hoe_w_contact_20261029/headless01/native/report01.json",
+      "sha256": "be7802f493d45c62f93c3be6640c3c76cfa27efbdd0fca66d040e8c2af4e7a5c",
+      "bytes": 22634
+    },
+    {
+      "path": "tests/review_hoe_west_stills.gd",
+      "sha256": "1e3565c89436c538bf3da036b5e5e511c78340ccdb330eb1732c8540cd627e25",
+      "bytes": 7155
+    }
+  ]
+}

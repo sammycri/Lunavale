@@ -1,0 +1,158 @@
+{
+  "schema": "lv_authored_contact_still_source01",
+  "status": "pending_whole_pose_anatomy_and_real_renderer_review",
+  "publication": false,
+  "sample": {
+    "valid": true,
+    "dataset_id": "BL00708_S_manual03_contact_still",
+    "family": "pickaxe",
+    "direction": "down",
+    "canvas": [
+      64,
+      96
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "contact_native": [
+      33.23114374347187,
+      85.52825177494587
+    ],
+    "scale_height": 56,
+    "layers": [
+      {
+        "path": "res://assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/body_base.png",
+        "rect": [
+          0,
+          0,
+          64,
+          96
+        ],
+        "depth": 0
+      },
+      {
+        "path": "res://assets/art/action_v6/mining_reach_pilot01/body/down/manual03/render02/hands_front.png",
+        "rect": [
+          0,
+          0,
+          64,
+          96
+        ],
+        "depth": 20
+      }
+    ],
+    "sockets": {
+      "primary_hand": [
+        28,
+        61
+      ],
+      "secondary_hand": [
+        33,
+        67
+      ],
+      "secondary_active": true
+    },
+    "tool": {
+      "origin": [
+        28,
+        61
+      ],
+      "rotation": 2.5213431676069717,
+      "visible": true,
+      "depth": 10
+    }
+  },
+  "equipment": {
+    "id": "BL01105_S_Lunavale_physical_repair03_south_contact",
+    "dataset_id": "BL00708_S_manual03_contact_still",
+    "review_status": "pending_whole_pose_still_review",
+    "path": "res://assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png",
+    "rect": [
+      80,
+      0,
+      40,
+      56
+    ],
+    "grip_primary": [
+      14,
+      32
+    ],
+    "grip_secondary": [
+      14,
+      24
+    ],
+    "working_edge": [
+      24,
+      9
+    ],
+    "working_polygon": [],
+    "scale_height": 56,
+    "segments": [
+      {
+        "rect": [
+          0,
+          0,
+          40,
+          33
+        ],
+        "depth_offset": 0
+      },
+      {
+        "rect": [
+          0,
+          33,
+          40,
+          23
+        ],
+        "depth_offset": -20
+      }
+    ],
+    "valid": true
+  },
+  "equipment_provenance": {
+    "original_dataset_id": "BL01105_S_Lunavale_physical_repair03",
+    "profile_path": "assets/art/action_v6/mining_lunavale_family02/full_approved01/profile_approved01.json",
+    "profile_sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+    "source_png_sha256": "261027ed389cdc18ee4136b2569f2fe5e560d118b54d14c19aa5aaef54bef6eb",
+    "changes": "Review namespace and hand origin only; own source PNG, crop, grips, edge, segments and rotation unchanged. No equipment deformation.",
+    "valid_flag_scope": "Resolved review value object only; not source/anatomy/cycle approval. Native arrays still require decoding before prepare."
+  },
+  "contract": {
+    "schema": "lv_authored_contact_still_review1",
+    "review_id": "S_manual03_contact_still",
+    "family": "pickaxe",
+    "direction": "down",
+    "dataset_id": "BL00708_S_manual03_contact_still",
+    "canvas": [
+      64,
+      96
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "contact_native": [
+      33.23114374347187,
+      85.52825177494587
+    ],
+    "height": 47,
+    "feet_policy": "fixed",
+    "equipment_policy": "rigid",
+    "publication": false
+  },
+  "limits": [
+    "JSON arrays require explicit Vector/Rect decoding before the pure helper; not a production family.",
+    "Whole-figure anatomy and support/collider fit remain pending. Soles redrawn, not constrained to old pixels.",
+    "Palm origin3px nearer than manual02; lost reach is explicit and world contact has not been tested.",
+    "No engine execution,47/56 raster, cycle, other view/tier or normal publication accepted."
+  ]
+}

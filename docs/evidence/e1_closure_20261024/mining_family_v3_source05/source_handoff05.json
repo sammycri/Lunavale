@@ -1,0 +1,49 @@
+{
+  "scope": "TEST_ONLY full-negative authority envelope numeric roundtrip repair; no reader or production change",
+  "source": {
+    "path": "res://tests/test_mining_family_v3_full_negatives.gd",
+    "sha256": "bc97f103c838d4125e8bef9e97e24f3bc387a1aa1c3053618e8f7bcd51d2fbed"
+  },
+  "preserved_source04": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source05/test_mining_family_v3_full_negatives_v04.gd",
+    "sha256": "9e07493a1d4759d0e979a72620a86067d8096b8c0d17a91ce758d384bbfe980f"
+  },
+  "delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source05/delta05.patch",
+    "sha256": "68679e67d67a520c4d7cb55b14e5dfcd14c0d7d276a6d436fdd1493218b2710e"
+  },
+  "reader_unchanged": {
+    "path": "res://scripts/review/mining_family_v3.gd",
+    "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  },
+  "positive_test03_unchanged": {
+    "path": "res://tests/test_mining_family_v3.gd",
+    "sha256": "8e242c9c1533a20e7fe42706dc68ab44b3c629837117e43cb506ae06a1fe7da2"
+  },
+  "root_failed_attempt_preserved": {
+    "report": {
+      "path": "res://test-results/mining_v3_full_negatives01/report01.json",
+      "sha256": "b8fad4a152a63cfd0b5d979f953d1e44fd135926746d35c90cebb21958afbd95"
+    },
+    "case_count": 34,
+    "failed_case": {
+      "TEST_ONLY_review_gate": {
+        "path": "res://test-results/mining_v3_full_negatives01/TEST_ONLY_042_wrong_direction_contact_clock_review_gate.json",
+        "sha256": "caf465304c3b363d5308336dbff3f2eb674d81ae8509d43b6eca1d75cd92ebdd"
+      },
+      "actual_reason_code": "authority_data_mismatch",
+      "authority": {
+        "path": "res://test-results/mining_v3_full_negatives01/TEST_ONLY_041_wrong_direction_contact_clock_authority.json",
+        "sha256": "af5b2c2227aa3e7c023adf7d98beacfcbe0f8afc13c9cb15f2163f1db5f9605b"
+      },
+      "case": "wrong_direction_contact_clock",
+      "exact_expected_guard": false,
+      "expected_reason_code": "literal_body_clock_mismatch:right",
+      "valid": false
+    },
+    "executed_by_root": true
+  },
+  "actual_change": "Read the just-written TEST_ONLY authority via the same JSON read helper, return that parsed payload with its authority reference, bind the TEST_ONLY review gate to its actual SHA/pairs. Clock mutation and all34 exact reason-code assertions remain intact.",
+  "verification_limit": "Static source delta inspected only; no Godot/parse/CPU/GPU executed by this agent. Root must rerun34 negatives in a fresh bounded test-results directory. Positive32 need not be repeated if reader remains unchanged.",
+  "publication": false
+}

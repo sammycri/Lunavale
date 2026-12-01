@@ -1,0 +1,76 @@
+func _continuous_corner_paid(tier: int) -> void:
+	const TARGET := "ore:1:8:false:15"
+	const NEIGHBOR := "ore:1:8:false:8"
+	const TARGET_CELL := Vector2i(15,17)
+	var direction := Vector2(1,-1).normalized()
+	var start := Vector2(443.125,593.125)
+	main.set_region("mine",start,false,8,false)
+	game.equipment = tier
+	var ore: Dictionary = {}
+	var neighbor: Dictionary = {}
+	for row: Dictionary in main.world.resources:
+		if row.id==TARGET:
+			ore = row
+		if row.id==NEIGHBOR:
+			neighbor = row
+	if not _mine_verify(not ore.is_empty() and not neighbor.is_empty()
+			and MineGrid.footprint(ore).position==TARGET_CELL and MineGrid.footprint(neighbor).position==Vector2i(15,18),
+			"Crystal and blocking iron retain their generated footprints"):
+		return
+	await combat_input.tap_key(KEY_4)
+	var outcomes: Array[Dictionary] = []
+	sword_diagnostics["continuous_corner_paid"] = outcomes
+	for step in range(15):
+		combat_input.steer(direction)
+		combat_input.dt = 0.0
+		combat_input.step()
+		combat_input.dt = COMBAT_DT
+		combat_input.release_all()
+		if step>=11:
+			var tick := _material_corridor_tick(ore,step,main.mining_preview())
+			outcomes.append(tick)
+			var admitted := step==14
+			if not _mine_verify(tick.reached==str(TARGET_CELL) and tick.los_to_target==admitted
+					and tick.resource_id==(TARGET if admitted else ""),
+					"Only step 14 admits the crystal without changing the aimed cell"):
+				return
+			var hp: int = game.get_resource_hp(TARGET,int(ore.hp))
+			var neighbor_hp: int = game.get_resource_hp(NEIGHBOR,int(neighbor.hp))
+			var energy: float = game.energy
+			var inventory: Dictionary = game.inventory.duplicate(true)
+			var xp: int = int(game.skills.mining)
+			var position: Vector2 = main.hero
+			var marks := 0
+			var callbacks := 0
+			var elapsed := 0.0
+			combat_input.press_key(KEY_SPACE)
+			combat_input.release_key(KEY_SPACE)
+			if not _mine_verify(main.active_mining_family!=null and main.active_work_intent.get("tier")==tier
+					and main._frame_cell(main.active_work_intent).get("reached")==TARGET_CELL
+					and main.active_mining_contact.get("resource_id","")==(TARGET if admitted else ""),
+					"Input captures a free or targeted gesture on the same cell and tier"):
+				return
+			var peak_marks := 0
+			while main.tool_action_timer>0.0 and elapsed<1.0:
+				var pending: bool = not main.pending_tool_action.is_empty()
+				combat_input.step()
+				elapsed += COMBAT_DT
+				callbacks += int(pending and main.pending_tool_action.is_empty())
+				peak_marks = maxi(peak_marks, main.contact_marks.size())
+			marks = peak_marks
+			var new_hp: int = game.get_resource_hp(TARGET,int(ore.hp))
+			var cost: float = energy-game.energy
+			tick.merge({"tier":tier,"hp_before":hp,"hp_after":new_hp,"iron_hp":neighbor_hp,
+				"iron_hp_after":game.get_resource_hp(NEIGHBOR,int(neighbor.hp)),"energy_cost":cost,
+				"xp":int(game.skills.mining)-xp,"marks":marks,"callbacks":callbacks,
+				"crystal":game.count("crystal")-int(inventory.get("crystal",0))})
+			if not _mine_verify(main.tool_action_timer<=0 and main.hero==position and tick.iron_hp_after==neighbor_hp
+					and (new_hp<hp and absf(cost-4.0)<.001 and callbacks==1 if admitted
+						else new_hp==hp and cost==0.0 and game.inventory==inventory and int(game.skills.mining)==xp and marks==0),
+					"Blocked gestures complete free; the permitted crystal costs one native transaction"):
+				return
+		if step==14:
+			break
+		combat_input.steer(direction)
+		combat_input.step()
+		combat_input.release_all()

@@ -1,0 +1,14 @@
+# Assentamento próprio SE/SW — proposta de pixels 01
+
+Após reprovar os dois retornos Pixen, propomos uma edição gratuita de cada `raw01/03.png` próprio, a ser aplicada somente pelo Workbench após o preflight do QA. Nenhum PNG candidato existe nesta etapa. O novo contato 2 continua sendo o corpo antigo 3 literal; esta proposta cria somente o seguimento 3 e mantém a cadência/efeito.
+
+O script `body/author_contact_settle01.py` lê os pixels e grava os planos/patches, sem produzir raster. As máscaras foram delimitadas por partes visíveis do sprite: cabeça com face/contorno, mangas/braços/palmas, tronco/cintura e botas protegidas. Elas ficam registradas em RLE no `take02/exact_settle01/plan.json` de cada vista. A aplicação move pixels próprios dentro do canvas nativo; não há warp de runtime, redimensionamento ou ajuste ao alvo.
+
+- SE: cabeça avança 1 px e abaixa 2; tronco/cintura avançam 1 e abaixam 1; os braços e mãos avançam 1 e abaixam 2. As guias P `[34,43]`/S `[42,44]` ainda recebem respectivamente a pele real `#fac891ff`/`#fdb77dff` da fonte. O corpo comprime sobre o apoio já dobrado.
+- SW: movimentos equivalentes para a esquerda, com P `[30,44]`/S `[23,47]`, ambos em pele `#fcad6dff` da fonte. O esforço segue o golpe para baixo/esquerda, sem espelhar o bitmap de SE.
+- Pescoço, encontros das mangas com ombros e cintura/coxa recebem sete pixels de junção explicitamente listados por vista, usando cores da paleta própria original. A cabeça assenta um pixel a mais que o tronco; os braços também descem um pixel a mais que o tronco. Por isso, as junções são revistas como anatomia, em vez de deslocar o sprite inteiro.
+- As duas botas de cada vista, incluindo a bota elevada, mantêm seus pixels literalmente. A máscara protege 91 pixels de bota em SE e 84 em SW. Algumas bordas de manga/saída de cintura alcançam a região protegida e ficam atrás dela; os casos exatos estão listados (11/18 pixels-fonte). O QA precisa julgar especialmente a mão distante junto à bota elevada, sem tratar uma lista de pixels ou conectividade como aprovação anatômica.
+
+Planos congelados: SE `take02/exact_settle01/plan.json` SHA-256 `eeaca134557416a24f4b43fe858eee05e1e16d7c2dad80893f7491a1ab455b3d`; SW `23872b1f2668709e75c84f6e0b40a981377f7cd06a49db5a4ce9dd0d31b2f258`. Cada plano inclui o hash do patch e da fonte; o patch contém os RGBA anteriores/novos de todos os 701/708 pixels alterados. A contagem inclui remoção/recolocação dos mesmos pixels em posições vizinhas, não centenas de cores redesenhadas.
+
+Depois do preflight, será criada uma candidata por vista para inspeção ampliada e comparação com contato/recuperação. Se as articulações, palmas ou volume não convencerem, esta alternativa será interrompida; não será promovida por ser gratuita. Os originais, as camadas antigas, os pedidos Pixen rejeitados e o perfil 03 continuam preservados. Nenhuma geração adicional é autorizada por este documento.

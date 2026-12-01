@@ -1,0 +1,699 @@
+{
+  "schema": "south_starter_continuous_head03_preparation",
+  "scope": "One free native S03 starter-only view, no retry/AI. Continuous long primary steel arc with a tapered descending end and a shorter counterpoint, dark rim/mid face/continuous thin edge bevel; keep the compact5x5 eye fromS02. Reauthor complete metal branches S0/S1, no bitmap mask. Wood/short tail/P/S/body/rig/clock and K2/K3/K4 literal. No source/GPU/composite artistic approval; edges only after real raster.",
+  "baseline_request": {
+    "path": "assets/art/action_v6/mining_south_physical_repair01/tool02/request01.json",
+    "sha256": "e02b007f8da66c369cce73788f68204e9e1601ca59414b57f4323402448551f6"
+  },
+  "baseline_fixture": {
+    "path": "assets/art/action_v6/mining_south_physical_repair01/fixture_pending02.json",
+    "sha256": "e95ba3a15a9ba9d87e1b29094e647cdb3caf7e8c8b27b557659dc4e9fae644c6"
+  },
+  "native_view_id": "south-physical03",
+  "native_slot": [
+    40,
+    56
+  ],
+  "native_atlas": [
+    200,
+    56
+  ],
+  "frames": [
+    "raised",
+    "advance",
+    "contact",
+    "contact",
+    "recover"
+  ],
+  "native_transport_ms": [
+    150,
+    40,
+    40,
+    170,
+    80
+  ],
+  "gameplay_duration_contact_ms": [
+    475,
+    190
+  ],
+  "changed_operations": {
+    "raised": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "advance": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "default_matches_raised": true,
+  "before_branches": {
+    "raised": [
+      {
+        "op": "polygon",
+        "points": [
+          [
+            13,
+            10
+          ],
+          [
+            11,
+            9
+          ],
+          [
+            10,
+            6
+          ],
+          [
+            8,
+            5
+          ],
+          [
+            10,
+            5
+          ],
+          [
+            12,
+            6
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            15,
+            10
+          ]
+        ],
+        "color": "steel_dark",
+        "outline": "ink",
+        "stroke_width": 1
+      },
+      {
+        "op": "polygon",
+        "points": [
+          [
+            10,
+            6
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            12,
+            9
+          ]
+        ],
+        "color": "steel_mid"
+      },
+      {
+        "op": "path",
+        "points": [
+          [
+            10,
+            6
+          ],
+          [
+            12,
+            8
+          ]
+        ],
+        "color": "steel_light",
+        "stroke_width": 1
+      },
+      {
+        "op": "polygon",
+        "points": [
+          [
+            14,
+            11
+          ],
+          [
+            13,
+            10
+          ],
+          [
+            14,
+            8
+          ],
+          [
+            16,
+            6
+          ],
+          [
+            18,
+            6
+          ],
+          [
+            20,
+            7
+          ],
+          [
+            21,
+            8
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            15,
+            12
+          ],
+          [
+            14,
+            12
+          ]
+        ],
+        "color": "steel_dark",
+        "outline": "ink",
+        "stroke_width": 1
+      },
+      {
+        "op": "polygon",
+        "points": [
+          [
+            14,
+            10
+          ],
+          [
+            15,
+            8
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            19,
+            8
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            15,
+            11
+          ]
+        ],
+        "color": "steel_mid"
+      },
+      {
+        "op": "path",
+        "points": [
+          [
+            15,
+            8
+          ],
+          [
+            17,
+            7
+          ],
+          [
+            19,
+            7
+          ]
+        ],
+        "color": "steel_light",
+        "stroke_width": 1
+      }
+    ],
+    "advance": [
+      {
+        "op": "polygon",
+        "points": [
+          [
+            13,
+            10
+          ],
+          [
+            10,
+            9
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            12,
+            7
+          ],
+          [
+            15,
+            9
+          ]
+        ],
+        "color": "steel_dark",
+        "outline": "ink",
+        "stroke_width": 1
+      },
+      {
+        "op": "polygon",
+        "points": [
+          [
+            9,
+            8
+          ],
+          [
+            11,
+            8
+          ],
+          [
+            13,
+            9
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "color": "steel_mid"
+      },
+      {
+        "op": "path",
+        "points": [
+          [
+            9,
+            8
+          ],
+          [
+            11,
+            9
+          ]
+        ],
+        "color": "steel_light",
+        "stroke_width": 1
+      },
+      {
+        "op": "polygon",
+        "points": [
+          [
+            14,
+            11
+          ],
+          [
+            13,
+            11
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            16,
+            7
+          ],
+          [
+            18,
+            7
+          ],
+          [
+            20,
+            8
+          ],
+          [
+            21,
+            9
+          ],
+          [
+            20,
+            9
+          ],
+          [
+            18,
+            9
+          ],
+          [
+            17,
+            10
+          ],
+          [
+            16,
+            12
+          ],
+          [
+            15,
+            13
+          ],
+          [
+            14,
+            13
+          ]
+        ],
+        "color": "steel_dark",
+        "outline": "ink",
+        "stroke_width": 1
+      },
+      {
+        "op": "polygon",
+        "points": [
+          [
+            14,
+            11
+          ],
+          [
+            15,
+            9
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            18,
+            8
+          ],
+          [
+            19,
+            9
+          ],
+          [
+            17,
+            9
+          ],
+          [
+            16,
+            11
+          ],
+          [
+            15,
+            12
+          ]
+        ],
+        "color": "steel_mid"
+      },
+      {
+        "op": "path",
+        "points": [
+          [
+            15,
+            9
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            19,
+            8
+          ]
+        ],
+        "color": "steel_light",
+        "stroke_width": 1
+      }
+    ]
+  },
+  "after_branches": [
+    {
+      "op": "polygon",
+      "points": [
+        [
+          13,
+          10
+        ],
+        [
+          11,
+          9
+        ],
+        [
+          10,
+          7
+        ],
+        [
+          11,
+          7
+        ],
+        [
+          13,
+          8
+        ],
+        [
+          15,
+          10
+        ]
+      ],
+      "color": "steel_dark",
+      "outline": "ink",
+      "stroke_width": 1
+    },
+    {
+      "op": "polygon",
+      "points": [
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          13,
+          9
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "color": "steel_mid"
+    },
+    {
+      "op": "path",
+      "points": [
+        [
+          11,
+          8
+        ],
+        [
+          12,
+          9
+        ]
+      ],
+      "color": "steel_mid",
+      "stroke_width": 1
+    },
+    {
+      "op": "polygon",
+      "points": [
+        [
+          14,
+          11
+        ],
+        [
+          14,
+          9
+        ],
+        [
+          16,
+          6
+        ],
+        [
+          18,
+          4
+        ],
+        [
+          21,
+          4
+        ],
+        [
+          24,
+          5
+        ],
+        [
+          25,
+          7
+        ],
+        [
+          27,
+          8
+        ],
+        [
+          25,
+          9
+        ],
+        [
+          23,
+          8
+        ],
+        [
+          22,
+          7
+        ],
+        [
+          20,
+          6
+        ],
+        [
+          18,
+          7
+        ],
+        [
+          17,
+          9
+        ],
+        [
+          16,
+          12
+        ],
+        [
+          14,
+          13
+        ]
+      ],
+      "color": "steel_dark",
+      "outline": "ink",
+      "stroke_width": 1
+    },
+    {
+      "op": "polygon",
+      "points": [
+        [
+          15,
+          10
+        ],
+        [
+          16,
+          8
+        ],
+        [
+          18,
+          6
+        ],
+        [
+          20,
+          5
+        ],
+        [
+          22,
+          5
+        ],
+        [
+          24,
+          6
+        ],
+        [
+          25,
+          8
+        ],
+        [
+          23,
+          7
+        ],
+        [
+          21,
+          6
+        ],
+        [
+          19,
+          6
+        ],
+        [
+          18,
+          8
+        ],
+        [
+          17,
+          10
+        ],
+        [
+          16,
+          11
+        ]
+      ],
+      "color": "steel_mid"
+    },
+    {
+      "op": "path",
+      "points": [
+        [
+          17,
+          6
+        ],
+        [
+          19,
+          5
+        ],
+        [
+          21,
+          5
+        ],
+        [
+          23,
+          6
+        ]
+      ],
+      "color": "steel_light",
+      "stroke_width": 1
+    }
+  ],
+  "author_reading_S02": "Read real cycle001/010/013/015/025 at1x/4x: compact eye improves exposure, but branches remain narrow and near-symmetric, fork-like at gameplay size. Retain artistically; pixels outside hair are insufficient.",
+  "solid_design": "The principal branch has a continuous curved dark boundary and broad mid plane, tapering into one terminal. The counterpoint is shorter and carries no isolated bright pixel. The small dark/mid5x5 eye stays integrated. This changes the metal silhouette rather than adding a block or clipping alpha.",
+  "head_projection_same_for_S0_S1_reason": "Frozen S0/S1 use the same rigid angle and hand-vector; proposed head projection is the same solid while body origin advances. No extra drawn distortion is introduced to differentiate identical axes.",
+  "drawing_guides_not_real_edges": {
+    "S0": [
+      27,
+      8
+    ],
+    "S1": [
+      27,
+      8
+    ]
+  },
+  "edge_facts_pending_native_output": true,
+  "preserved": [
+    "S02 wood and short tail ops0..4 and cap14",
+    "S02 compact eye ops11..13",
+    "complete body clip.frames/P/S/rig/depth/segments",
+    "contact K2/K3 and recover K4 native operations",
+    "body/idle source pins",
+    "475ms gameplay and190ms contact"
+  ],
+  "pixel_dimensions_not_approval": "Primary arc is intentionally wider/longer than the counterpoint to survive47/56. Actual connected metal, non-isolated bevel, taper, hidden junction and identity versus K2 must be read from nativeRGBA and full composed cycle.",
+  "new_fixture_created": false,
+  "native_jobs_planned": 1,
+  "native_jobs_executed": 0,
+  "AI_generations": 0,
+  "USD_expected": 0,
+  "automatic_retry": false,
+  "artistic_approval": false,
+  "publication": false
+}

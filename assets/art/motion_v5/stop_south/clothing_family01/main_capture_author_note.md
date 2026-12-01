@@ -1,0 +1,13 @@
+# Leitura da captura Main — roupa S
+
+Este é o handoff técnico do autor das edições. **Não é um segundo parecer artístico independente sobre a própria autoria.** A coordenação fez a revisão independente das pranchas e do Main e comunicou aceite visual restrito à roupa; a decisão está registrada no ledger.
+
+Li `docs/evidence/e1_south_clothing_input_20261021/observe.gd`, `reconstruct_media.py`, os PNGs realmente capturados, a prancha das oito poses e as emendas de estado em 1×/3×. Os 60 quadros de corrida foram também ordenados sem descarte em `diagnostics/main_run_sequential1x.png`. Na leitura desses quadros, a faixa de couro clara permanece ligada ao peito e a bolsa acompanha a cintura durante as mudanças de inclinação; não reaparece somente ao chegar ao idle. Nas emendas, walk/idle normais já possuem o acessório, coerente com o run derivado. A inclinação/apoio do corpo original continua perceptível e não recebeu correção ou aceite ampliado por este patch.
+
+`main_capture_review.json` verifica 117 PNGs contra o manifest, os dois filmes contra seus SHA e 40 fontes capturadas contra os snapshots. O resultado reporta 182 checks sem falhas. Há 60 quadros de corrida, todas as oito fontes visíveis e cinco voltas da fase na sequência amostrada, suficientes para observar mais de dois ciclos. A mídia de detalhe tem 384×384, 117 frames, 30 fps, 3,9 s; é um crop 4× nearest dos pixels do Main, não um sprite recomposto fora do jogo. Não executei o harness nem recapturei fontes históricas.
+
+O harness usa ArtLibrary/ResourceLoader com importação nativa, atualizações de teclado de 60 Hz e viewport 960×540 capturada a 30 fps a cada dois updates. Exige clip de oito quadros e igualdade do dicionário resolvido depois de repor os caminhos originais; logo os metadados são literais. Instala apenas o run/down em memória e o restaura ao encerrar. `S` e `Shift` conduzem a rota; há um único spawn explícito em (800,300.25), depois nenhuma atribuição de posição/energia/facing para encaixar a roupa.
+
+A fazenda de calibração tem props/obstáculos/recursos/NPCs/saídas/água removidos. A observação prova apresentação e seleção por input nesse trecho declarado; não certifica colisões, mapa final, progressão, acesso a dungeons, migração de saves, dispositivos ou outras direções. A soltura volta ao idle existente: **nenhuma parada nova foi instalada**, e os raw2/3 derivados não aparecem nessa captura. Sua atuação/timeline/controlador permanece pendente. Não se encerra a família de 64 combinações de parada nem a E1.
+
+Os PNGs candidatos e `candidate_run_down.json` permaneceram congelados. A publicação normal é decisão subsequente da coordenação, fora deste dossiê de autoria.

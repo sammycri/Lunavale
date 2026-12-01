@@ -1,0 +1,186 @@
+extends RefCounted
+## Registered paper-cut animation in the native pixel space of the paintings.
+## Each scene is loaded on demand, with an exact rest pose for reduced motion.
+const Valley := preload("res://scripts/title_landscape.gd")
+const NATIVE := Vector2(768,432)
+var _white := PackedColorArray([Color.WHITE])
+const MATTE := Color("#101c22")
+const ROOT := "res://assets/art/opening/film_layers/"
+var _valley: RefCounted
+var _plate_name := ""
+var _base: Texture2D
+var _planes: Array[Dictionary] = []
+
+func draw(canvas: CanvasItem, key: String, screen: Rect2, crop: Rect2, clock: float, reduced_motion: bool) -> bool:
+	if not crop.has_area() or not screen.has_area():
+		return false
+	var picture := Rect2(screen.position-crop.position*screen.size/crop.size,screen.size/crop.size)
+	if key == "window":
+		if _valley == null:
+			_valley = Valley.new()
+		_valley.draw(canvas,picture,clock,reduced_motion)
+		_matte(canvas,screen)
+		return true
+	var plate := "journey" if key == "bridge" else key
+	if _plate_name != plate:
+		_select(plate)
+	if _base == null:
+		return false
+	var scale_factor := picture.size / NATIVE
+	canvas.draw_texture_rect_region(_base,screen,Rect2(crop.position*NATIVE,crop.size*NATIVE))
+	var train := Vector2.ZERO
+	if plate == "departure" and not reduced_motion:
+		# The landscape slips behind the frame of the bus. The passenger stays inside.
+		train = Vector2(-minf(clock*2.4,20.0),0)
+		canvas.draw_texture_rect(_base,Rect2(picture.position+train*scale_factor,picture.size),false)
+	for plane: Dictionary in _planes:
+		var texture: Texture2D = plane.texture
+		var area: Rect2 = plane.area
+		if reduced_motion:
+			canvas.draw_texture_rect(texture,Rect2(picture.position+area.position*scale_factor,area.size*scale_factor),false)
+			continue
+		if plane.motion == &"registration":
+			continue
+		if plane.motion == &"platformer":
+			_game(canvas,texture,area,picture,clock)
+			continue
+		var local_points: PackedVector2Array = plane.points
+		var fractions: PackedVector2Array = plane.uvs
+		var transformed := PackedVector2Array()
+		transformed.resize(local_points.size())
+		for i in local_points.size():
+			var offset := _movement(plane.motion,fractions[i],local_points[i],clock)
+			if plane.motion == &"wave":
+				offset += train
+			transformed[i] = picture.position+(local_points[i]+offset)*scale_factor
+		RenderingServer.canvas_item_add_triangle_array(canvas.get_canvas_item(),plane.indices,transformed,
+			_white,fractions,PackedInt32Array(),PackedFloat32Array(),texture.get_rid())
+	_matte(canvas,screen)
+	return true
+
+func _select(key: String) -> void:
+	_plate_name = key
+	_base = null
+	_planes.clear()
+	var path := ROOT + key + ".tres"
+	if not ResourceLoader.exists(path):
+		return
+	var data: Resource = load(path)
+	if data == null:
+		return
+	_base = data.get_meta("base")
+	for record: Dictionary in data.get_meta("layers"):
+		var texture: Texture2D = record.texture
+		var area := Rect2(record.at,texture.get_size())
+		var cols := clampi(ceili(area.size.x/29.0),3,30)
+		var rows := clampi(ceili(area.size.y/23.0),5,22)
+		var points := PackedVector2Array()
+		var uvs := PackedVector2Array()
+		var indices := PackedInt32Array()
+		for y in rows+1:
+			for x in cols+1:
+				var uv := Vector2(float(x)/cols,float(y)/rows)
+				points.append(area.position+uv*area.size)
+				uvs.append(uv)
+				if y < rows and x < cols:
+					var i := y*(cols+1)+x
+					indices.append_array(PackedInt32Array([i,i+1,i+cols+1,i+1,i+cols+2,i+cols+1]))
+		_planes.append({"motion":record.motion,"points":points,"uvs":uvs,"indices":indices,"texture":texture,"area":area})
+
+func _movement(motion: StringName, f: Vector2, pixel: Vector2, t: float) -> Vector2:
+	var up := 1.0-f.y
+	match motion:
+		&"breathe":
+			return Vector2(0.95*up*sin(t*0.97),-1.9*up*sin(t*1.64))
+		&"speaker":
+			var hand := (1.0-smoothstep(530,553,pixel.x))*smoothstep(176,194,pixel.y)*(1.0-smoothstep(209,222,pixel.y))
+			return Vector2(up*1.4*sin(t*0.75)-hand*2.1*sin(t*1.6),up*0.9*sin(t*1.7)-hand*3.0*sin(t*1.6))
+		&"audience":
+			var clap := up*sin(pixel.x*0.044+t*3.7)
+			return Vector2(1.1*up*sin(t*1.1+pixel.x*0.031),clap*2.0)
+		&"chair":
+			return Vector2(-1.9*up*sin(t*0.65),0)
+		&"ivy", &"branch":
+			var tip := f.y if motion == &"ivy" else f.x
+			var breeze := sin(t*1.05+pixel.x*0.016)+0.24*sin(t*2.25+pixel.y*0.025)
+			return Vector2(2.7*tip*breeze,1.6*tip*sin(t*1.11+pixel.x*0.019))
+		&"keyboard":
+			var reach := smoothstep(246,345,pixel.x)
+			var tap := pow(maxf(0,sin(t*4.45)),4.0)
+			return Vector2(0.6*reach*sin(t*1.15),reach*(2.8*tap-0.6*sin(t*1.4)))
+		&"lanyard":
+			var end := 1.0-f.x
+			return Vector2(-0.85*end*sin(t*0.79),0.45*end*sin(t*1.05))
+		&"box_breath":
+			var torso := 1.0-smoothstep(309,430,pixel.x)
+			return Vector2(torso*up*1.5*sin(t*0.66),-2.25*up*torso*sin(t*1.28))
+		&"stride", &"back_leg", &"front_leg":
+			# One step spans 0.71 s. During stance the shoe travels back at
+			# the same speed that the hips travel forward, anchoring it to the boards.
+			var step_seconds := 0.71
+			var speed := 24.0
+			var travelled := minf(t,8.0)*speed
+			var slope := maxf(0.0,376.0+travelled-410.0)*0.094
+			var root := Vector2(travelled,slope)
+			var gait := fposmod((t-0.55)/(step_seconds*2.0),1.0)
+			var bob := -1.75*pow(sin(gait*TAU),2.0)
+			if motion == &"stride":
+				return root+Vector2(0,bob)
+			if motion == &"back_leg":
+				gait = fposmod(gait+0.5,1.0)
+			var in_stance := gait < 0.5
+			var phase := fmod(gait*2.0,1.0)
+			var radius := speed*step_seconds/2.0
+			var ankle_x := lerpf(radius,-radius,phase) if in_stance else lerpf(-radius,radius,smoothstep(0,1,phase))
+			var ankle_y := 0.0 if in_stance else -5.2*sin(phase*PI)
+			var rest_x := -16.0 if motion == &"back_leg" else 17.0
+			var bone := smoothstep(215.0,240.0,pixel.y)
+			var knee := sin(bone*PI)*(0.0 if in_stance else 2.6*sin(phase*PI))
+			return root+Vector2((ankle_x-rest_x)*bone+knee,lerpf(bob,ankle_y,bone))
+		&"wave":
+			var wrist := (1.0-f.y)*smoothstep(203,225,pixel.x)
+			return Vector2(wrist*2.75*sin(t*4.2),wrist*0.7*(cos(t*4.2)-1.0))
+		&"carriage":
+			return Vector2(0,0.35*sin(t*5.6))
+		&"phone":
+			return Vector2(up*1.25*sin(t*0.81),up*1.15*sin(t*1.42))
+	return Vector2.ZERO
+
+func _game(canvas: CanvasItem, texture: Texture2D, area: Rect2, picture: Rect2, t: float) -> void:
+	# The first attempt misses the ledge. After the key press the jump clears
+	# the entire gap; the lit sprite stays inside the glass when it falls.
+	var delta := Vector2.ZERO
+	if t < 2.5:
+		delta.x = smoothstep(1.1,2.5,t)*7.0
+	elif t < 4.25:
+		var miss := clampf((t-2.5)/1.45,0.0,1.0)
+		delta = Vector2(7.0+15.0*miss,-sin(miss*PI)*9.0+miss*miss*47.0)
+	elif t < 5.1:
+		return
+	elif t < 9.2:
+		delta.x = lerpf(-10,8,smoothstep(6.6,9.2,t))
+	elif t < 11.3:
+		var leap := smoothstep(9.2,11.3,t)
+		delta = Vector2(lerpf(8,73,leap),-sin(leap*PI)*32.0)
+	else:
+		delta.x = 73+smoothstep(11.5,14.9,t)*14.0
+	var dest := Rect2(area.position+delta.round(),area.size)
+	var visible := dest.intersection(Rect2(317,90,163,117))
+	if not visible.has_area():
+		return
+	var scale_factor := picture.size/NATIVE
+	canvas.draw_texture_rect_region(texture,Rect2(picture.position+visible.position*scale_factor,visible.size*scale_factor),
+		Rect2(visible.position-dest.position,visible.size))
+
+func _matte(canvas: CanvasItem, screen: Rect2) -> void:
+	# Meshes use the original native coordinates; cover the overscan before
+	# the film draws atmosphere, type and transport controls on its own canvas.
+	var extent: Vector2 = canvas.size
+	if screen.position.y > 0:
+		canvas.draw_rect(Rect2(0,0,extent.x,screen.position.y),MATTE)
+	if screen.end.y < extent.y:
+		canvas.draw_rect(Rect2(0,screen.end.y,extent.x,extent.y-screen.end.y),MATTE)
+	if screen.position.x > 0:
+		canvas.draw_rect(Rect2(0,0,screen.position.x,extent.y),MATTE)
+	if screen.end.x < extent.x:
+		canvas.draw_rect(Rect2(screen.end.x,0,extent.x-screen.end.x,extent.y),MATTE)

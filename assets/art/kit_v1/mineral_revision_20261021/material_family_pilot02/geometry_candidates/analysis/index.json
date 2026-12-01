@@ -1,0 +1,124 @@
+{
+  "status": "analysis_complete_profile_art_blocker_iron_and_crystal_sensitivity_reported",
+  "scope": "Read-only analysis of frozen profiles. No generation, drawing, runtime, solver, catalog, profile installation or GPU capture.",
+  "date": "2026-10-21",
+  "canonical_rows": 32,
+  "fixed_offset_rows": 64,
+  "controls": 3,
+  "source_checks": [
+    {
+      "material": "stone01",
+      "sha256": "d3c3c13b4bbcec7f5747bbd6bca8b48d0174dc34293f7501c8f22f503d78830c",
+      "original_and_snapshot_match": true
+    },
+    {
+      "material": "copper03b",
+      "sha256": "ec0553f37c6cf6c5ef58ac5114f6a1d4f1a03281cb8170ff1130e462fb7c7a98",
+      "original_and_snapshot_match": true
+    },
+    {
+      "material": "iron02",
+      "sha256": "75495a21934f0cff0bc9833766093f1ad9359ec3a6ec7cfd10636ee872f9dcb5",
+      "original_and_snapshot_match": true
+    },
+    {
+      "material": "crystal02",
+      "sha256": "f4ec58c205e47c67b9b12bece95052c98dc1bbf6bad2954698efa4fab1341181",
+      "original_and_snapshot_match": true
+    }
+  ],
+  "canonical_no_transverse_alignment": [
+    [
+      "iron02",
+      "SW"
+    ],
+    [
+      "iron02",
+      "NE"
+    ]
+  ],
+  "fixed_offset_no_transverse_alignment": [
+    [
+      "iron02",
+      "S",
+      2.5
+    ],
+    [
+      "iron02",
+      "SW",
+      2.5
+    ],
+    [
+      "iron02",
+      "N",
+      -2.5
+    ],
+    [
+      "iron02",
+      "NE",
+      -2.5
+    ],
+    [
+      "crystal02",
+      "E",
+      -2.5
+    ],
+    [
+      "crystal02",
+      "W",
+      2.5
+    ]
+  ],
+  "files": [
+    {
+      "path": "approach_ranges.csv",
+      "bytes": 17642,
+      "sha256": "e399c8576b3edbb9eb354cb38a83b8428d6934033b4ce161fe479e3ceb555216"
+    },
+    {
+      "path": "approach_ranges.json",
+      "bytes": 121864,
+      "sha256": "ac343bf3b449678c9a6414a77b69b77472e5113910f94a9395d28bf0004a8714"
+    },
+    {
+      "path": "approach_ranges.py",
+      "bytes": 10555,
+      "sha256": "ca7d7c641f09af1039a5d74130cdc28ab43e41505c31f1e9a7fea9babda41888"
+    },
+    {
+      "path": "input_manifest.json",
+      "bytes": 1158,
+      "sha256": "3c4656c80f009870f4c0186de109a36fd1e3829ef598e7455000bf8a3f48a1a2"
+    },
+    {
+      "path": "inputs/copper03b.json",
+      "bytes": 2000,
+      "sha256": "ec0553f37c6cf6c5ef58ac5114f6a1d4f1a03281cb8170ff1130e462fb7c7a98"
+    },
+    {
+      "path": "inputs/crystal02.json",
+      "bytes": 2350,
+      "sha256": "f4ec58c205e47c67b9b12bece95052c98dc1bbf6bad2954698efa4fab1341181"
+    },
+    {
+      "path": "inputs/iron02.json",
+      "bytes": 3861,
+      "sha256": "75495a21934f0cff0bc9833766093f1ad9359ec3a6ec7cfd10636ee872f9dcb5"
+    },
+    {
+      "path": "inputs/stone01.json",
+      "bytes": 2724,
+      "sha256": "d3c3c13b4bbcec7f5747bbd6bca8b48d0174dc34293f7501c8f22f503d78830c"
+    },
+    {
+      "path": "iron03_art_revision_hypothesis.json",
+      "bytes": 3431,
+      "sha256": "f2d99794b7befc89614077c81c7630e86cd828bf5a5ba3cf2100a2622be9527a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 9988,
+      "sha256": "5575f776fff9397533378b268e98541ed8ff4cb2fdd4d29238ddc754196bd8f4"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "phase": 0.08,
+  "checks": [
+    {
+      "name": "five_source_canvases64",
+      "pass": true
+    },
+    {
+      "name": "body_is_actual_arms_then_solid_core",
+      "pass": true
+    },
+    {
+      "name": "arms_are_actual_two_parts",
+      "pass": true
+    },
+    {
+      "name": "visible_colors_are_original_N_family",
+      "pass": true
+    },
+    {
+      "name": "lower_visible_rgba_unchanged",
+      "pass": true
+    },
+    {
+      "name": "lower_alpha_unchanged",
+      "pass": true
+    },
+    {
+      "name": "original_source_bytes_exact",
+      "pass": true
+    },
+    {
+      "name": "body_binary_alpha",
+      "pass": true
+    },
+    {
+      "name": "npz_rear_left_exact",
+      "pass": true
+    },
+    {
+      "name": "npz_rear_right_exact",
+      "pass": true
+    },
+    {
+      "name": "npz_base_exact",
+      "pass": true
+    },
+    {
+      "name": "primary_actual_skin_at_socket_floor_and_round",
+      "pass": true
+    },
+    {
+      "name": "primary_palm_has_volume",
+      "pass": true
+    },
+    {
+      "name": "secondary_actual_skin_at_socket_floor_and_round",
+      "pass": true
+    },
+    {
+      "name": "secondary_palm_has_volume",
+      "pass": true
+    }
+  ],
+  "passed": 15,
+  "failed": 0,
+  "palms": {
+    "primary": {
+      "socket": [
+        41.0923652648926,
+        26.9765110015869
+      ],
+      "floor_rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "round_rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "core_at_floor": [
+        6,
+        3,
+        3,
+        255
+      ],
+      "source_skin_pixels": 10
+    },
+    "secondary": {
+      "socket": [
+        53.87388204436175,
+        33.798580614540406
+      ],
+      "floor_rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "round_rgba": [
+        253,
+        183,
+        125,
+        255
+      ],
+      "core_at_floor": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_skin_pixels": 12
+    }
+  },
+  "protected_lower": {
+    "visible_differences": [],
+    "alpha_differences": [],
+    "transparent_rgb_normalized": 1037
+  },
+  "body_sha256": "e7f810160d4a0e04d3f65aedc4db40f38b15354687642942e610f963e53392d6",
+  "core_sha256": "ec92f7b3f04fd47dfe2ca9b4282b577afa0513a9ff302fc16a48aebd03ebcdb0",
+  "cost": {
+    "included": 0,
+    "usd": 0
+  },
+  "scope": "Static source/layers only; alpha/palette/grip-source are not anatomy/acting/temporal certification."
+}

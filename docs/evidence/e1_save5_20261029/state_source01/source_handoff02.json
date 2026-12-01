@@ -1,0 +1,24 @@
+{
+  "schema": "lv_exploration_state_source_handoff_2",
+  "date": "2026-10-29",
+  "stage": "test_domain_successor_ready_not_executed_by_author",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "9a7bc8bc66ba56d288a059428513515f39beb3c741b6fab8e7b3a2ed1c4e2fd4",
+      "bytes": 18759
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "63c3c818428d7109879a5ceaa95553595cf0d2015d2ad0e2f333543ca73fef20",
+      "bytes": 19623
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_seed_domain02.gd.txt",
+      "sha256": "6488f6d17a05bd719fb1661e74f827e7fbe03e84e485d0f76be37fff8bd1b1f6",
+      "bytes": 17720
+    }
+  ],
+  "facade_changed": false,
+  "reason": "Independent QA found four generator-corpus world seeds outside Game int53 domain. Test now checks all18 pure oracles plus14 valid Game-domain upgrades and4 explicit migration refusals. No Game bounds, generator, facade or production source was relaxed."
+}

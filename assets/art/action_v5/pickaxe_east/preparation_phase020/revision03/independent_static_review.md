@@ -1,0 +1,13 @@
+# E/.20 revisão03 — silhueta, parecer independente
+
+QA, 21/10/2026. **Favorável como insumo estático para autoria do prefixo; não é aceite temporal.** A retenção da02 continua válida para aquela versão.
+
+Examinei `evidence/preparation_phase020/revision03/contact_clean_1x.png` e a comparação02→03 no tamanho nativo de47px e no detalhe4×nearest. Li também proposta, fixture e receita. Na03, a manga sai à esquerda e abaixo do cabelo, contorna o cotovelo recolhido e volta em diagonal ao peito. Essa pequena silhueta agora sugere um braço elevado que passa atrás da cabeça. A02 mostrava sobretudo a diagonal frontal, sem o apoio do cotovelo. A alteração é discreta a1×, mas suficiente para distinguir uma dobra de braço da borda da gola; não identifiquei defeito estático bloqueador para o próximo estudo.
+
+Não exigi palmas visíveis através do cabelo. A PNG traseira continua contendo as palmas reais e a cabeça deve ocultá-las nesta vista. A pequena porção de braço que permanece visível é que precisa explicar a postura; a03 melhora esse indício. Cabeça/rosto mantêm a identidade, tronco/pernas não aumentam e o cabo rígido conserva o alinhamento. Não recomendo reduzir cabelo, escalar corpo ou reposicionar ator/ferramenta para dar aparência de apoio.
+
+O ombro próximo `(32;30)` e cotovelo `(25,961;26,426)` são um novo extremo autorado, **não prova de um percurso anatômico**. O ramo oposto ao de0/.35 não pode trocar de lado instantaneamente. O prefixo precisa mostrar rotação em profundidade/encurtamento do braço e a abertura até o primeiro contato real, com as pegadas acompanhando a ferramenta. Este parecer não autoriza reutilizar a estática20 em todo o preparo, interpolar um bitmap, esticar o antebraço ou emprestar a pose35 a impactos anteriores. O metal ainda aparece muito junto à cabeça nesta imagem parada; é a ligação temporal que terá de tornar o levantamento e a descida convincentes.
+
+O resultado técnico mantém os erros de grip0,324/0,289px e ponta dinâmica0,153px. O desvio para M25 no preparo20 é intencional, sem efeito nessa fase. Os números verificam alinhamento, não qualidade anatômica. A revisão usa42fontes congeladas e seu relatório próprio; a comparação02→03 contém versões diferentes de Main, preservadas e declaradas, portanto não é uma regressão executada sobre baseline comum. A leitura independente dos hashes está em `independent_static_review/audit.json`.
+
+Nenhum Godot, GPU, job, autoria de pixel ou código foi executado/alterado por esta revisão. Não aprova sequência, impacto, retirada, input, dano/LOS, outra fase, outro tier/direção ou publicação normal. O custo de autoria informado é0incluídas/US$0; as tentativas01/02 permanecem preservadas.

@@ -1,0 +1,30 @@
+{
+  "schema": "lv_exploration_state_source_handoff_3",
+  "date": "2026-10-29",
+  "stage": "reserved_function_name_successor_ready_for_root_parse",
+  "pins": [
+    {
+      "path": "scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "04b9b7aa552a20d0c4e3485472b7756d6b3e5e092be627dced9ff17c685afa99",
+      "bytes": 18764
+    },
+    {
+      "path": "tests/test_dungeon_exploration_state.gd",
+      "sha256": "f92e03f95d4b0c2d82f52c72d216836f2d12486dbb52442bfe6fa196a4fdbb6c",
+      "bytes": 19638
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/state_before_reserved_name03.gd.txt",
+      "sha256": "9a7bc8bc66ba56d288a059428513515f39beb3c741b6fab8e7b3a2ed1c4e2fd4",
+      "bytes": 18759
+    },
+    {
+      "path": "docs/evidence/e1_save5_20261029/state_source01/test_before_reserved_name03.gd.txt",
+      "sha256": "63c3c818428d7109879a5ceaa95553595cf0d2015d2ad0e2f333543ca73fef20",
+      "bytes": 19623
+    }
+  ],
+  "change": "Rename public method namespace to floor_identity because Godot4.7.2 native parse rejected reserved function name; returned dictionary namespace field preserved. No validation/format/domain change.",
+  "root_native_failure_log": "docs/evidence/e1_save5_20261029/run_logs/state_parse01.txt",
+  "agent_ran_godot": false
+}

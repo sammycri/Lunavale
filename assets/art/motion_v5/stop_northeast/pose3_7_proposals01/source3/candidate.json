@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_northeast_source3_CPU_proposal01",
+  "direction": "up_right",
+  "source_frame": 3,
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up_right/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          39.0,
+          41.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.2222222222222222,
+      0.5833333333333334
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        3
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R3",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      65,
+      75
+    ],
+    "reason": "R3 recolhe o contrabraço e a perna livre. W0 baixa a perna sem reabrir os braços; o idle encerra o apoio e assenta a cabeça. R2 conserva a extensão e R4 abre o apoio oposto; não foram inseridos por adjacência.",
+    "open_visual_gate": "A passagem R3→W0 muda a dobra do joelho; a pequena elevação/abertura de cabeça W0→idle precisa leitura temporal. Não há prova de peso pelo alpha inferior.",
+    "scope": "CPU proposal only; no controller or artistic acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

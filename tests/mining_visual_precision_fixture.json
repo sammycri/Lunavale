@@ -1,0 +1,517 @@
+{
+  "scope": "Fixed endpoint metadata for synthetic unit textures. No authored preparation/cycle/PNG/Main/GPU or gameplay acceptance. Frames repeat endpoint only to exercise source capture and reverse-boundary contracts. Authorial origins are constant, never recomputed from feet.",
+  "provenance": {
+    "assets/art/action_v5/pickaxe_north/projection_keyposes04/canonical_entry_main_hold01/diagnostic_local_vector32_adapter03/fixture_normalized_N.json": "7d36542d4ab431a79f3c6ec15a12944ba6c353449b82001af061451608bc1b2b",
+    "assets/art/action_v5/pickaxe_east/body_keyposes02/main_holds01/fixture.json": "5159fcd2b8fcda435d12d50597fdba41c3102bec34b2d347d1e7160238c8fcc5"
+  },
+  "cases": [
+    {
+      "name": "north",
+      "direction": "up",
+      "expected_native_origin": [
+        32.03748321533203,
+        24.960193634033203
+      ],
+      "ulp_y": 1.9073486328125e-06,
+      "clip": {
+        "revision": 1,
+        "dataset_id": "synthetic_precision_north",
+        "review_status": "approved",
+        "authored_inert_preparation": true,
+        "rigid_trajectory": "north_candidate03_small_descending_turn_fullprefix042",
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          2
+        ],
+        "scale_height": 56,
+        "contact_phase": 0.2,
+        "contact_frame": 2,
+        "contact_native": [
+          32,
+          13.914893617021278
+        ],
+        "frames": [
+          {
+            "start_phase": 0,
+            "static_key": "D",
+            "layers": [
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -4
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -3
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                32,
+                25
+              ],
+              "secondary_hand": [
+                35,
+                21
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "north_short",
+              "visible": true,
+              "origin": [
+                32.03748321533203,
+                24.960193634033203
+              ],
+              "rotation": 0.08726646259971647,
+              "depth": -10
+            }
+          },
+          {
+            "start_phase": 0.1,
+            "static_key": "D",
+            "layers": [
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -4
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -3
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                32,
+                25
+              ],
+              "secondary_hand": [
+                35,
+                21
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "north_short",
+              "visible": true,
+              "origin": [
+                32.03748321533203,
+                24.960193634033203
+              ],
+              "rotation": 0.08726646259971647,
+              "depth": -10
+            }
+          },
+          {
+            "start_phase": 0.2,
+            "static_key": "D",
+            "layers": [
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -4
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -3
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                32,
+                25
+              ],
+              "secondary_hand": [
+                35,
+                21
+              ],
+              "secondary_active": true
+            },
+            "tool": {
+              "view_id": "north_short",
+              "visible": true,
+              "origin": [
+                32.03748321533203,
+                24.960193634033203
+              ],
+              "rotation": 0.08726646259971647,
+              "depth": -10
+            }
+          }
+        ],
+        "scope": "Endpoint D .2 only. D repeated at0/.1/.2 solely for capture/bridge contract; not preparation, animation, intervals or contact."
+      },
+      "views": {
+        "north_short": {
+          "id": "pickaxe_starter_north",
+          "dataset_id": "synthetic_precision_north",
+          "path": "res://synthetic/mining_precision/north.png",
+          "rect": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "grip_primary": [
+            14,
+            22
+          ],
+          "grip_secondary": [
+            17,
+            18
+          ],
+          "working_edge": [
+            13,
+            11
+          ],
+          "working_polygon": [],
+          "scale_height": 56
+        }
+      }
+    },
+    {
+      "name": "east",
+      "direction": "right",
+      "expected_native_origin": [
+        30,
+        37
+      ],
+      "ulp_y": 3.814697265625e-06,
+      "clip": {
+        "revision": 1,
+        "dataset_id": "synthetic_precision_east",
+        "review_status": "approved",
+        "rigid_trajectory": "pickaxe_e_keyposes02_c1_c2_d2_proposal02",
+        "contact_phase": 0.4,
+        "contact_frame": 2,
+        "canvas": [
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "scale_height": 56,
+        "contact_native": [
+          61.787234042553195,
+          45.70212765957447
+        ],
+        "canonical_contact_note": "Required reference metadata only. Each key keeps its own static working edge; canonical error is not a collision or reach claim.",
+        "frames": [
+          {
+            "start_phase": 0,
+            "static_key": "C1",
+            "layers": [
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -1
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                30,
+                37
+              ],
+              "secondary_hand": [
+                37.72740661031255,
+                34.929447639179834
+              ],
+              "secondary_active": true
+            },
+            "secondary_inactive_note": null,
+            "tool": {
+              "view_id": "low_split",
+              "visible": true,
+              "origin": [
+                30,
+                37
+              ],
+              "rotation": 1.3089969389957472,
+              "depth": 10
+            }
+          },
+          {
+            "start_phase": 0.3,
+            "static_key": "C1",
+            "layers": [
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -1
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                30,
+                37
+              ],
+              "secondary_hand": [
+                37.72740661031255,
+                34.929447639179834
+              ],
+              "secondary_active": true
+            },
+            "secondary_inactive_note": null,
+            "tool": {
+              "view_id": "low_split",
+              "visible": true,
+              "origin": [
+                30,
+                37
+              ],
+              "rotation": 1.3089969389957472,
+              "depth": 10
+            }
+          },
+          {
+            "start_phase": 0.4,
+            "static_key": "C1",
+            "layers": [
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": -1
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 0
+              },
+              {
+                "path": "res://synthetic/mining_precision/body.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "depth": 20
+              }
+            ],
+            "sockets": {
+              "primary_hand": [
+                30,
+                37
+              ],
+              "secondary_hand": [
+                37.72740661031255,
+                34.929447639179834
+              ],
+              "secondary_active": true
+            },
+            "secondary_inactive_note": null,
+            "tool": {
+              "view_id": "low_split",
+              "visible": true,
+              "origin": [
+                30,
+                37
+              ],
+              "rotation": 1.3089969389957472,
+              "depth": 10
+            }
+          }
+        ],
+        "authored_inert_preparation": true
+      },
+      "views": {
+        "low_split": {
+          "id": "pickaxe_starter",
+          "dataset_id": "synthetic_precision_east",
+          "path": "res://synthetic/mining_precision/east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

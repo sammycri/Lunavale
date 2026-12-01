@@ -1,0 +1,182 @@
+{
+  "scope": "Two own SE source hypotheses, no self-approval.",
+  "catalog_order": [
+    "assets/art/motion_v3/catalog.json",
+    "assets/art/motion_v3/actions.json",
+    "assets/art/motion_v4/catalog.json",
+    "assets/art/motion_v5/catalog.json"
+  ],
+  "source_inputs_before_after": {
+    "assets/art/motion_v5/stop_diagonals/source_inventory01/sources.json": "ccdcaf398455738bf44c4a20e1bb088edb8795ec1f80ce5d6288e8c099a7df58",
+    "assets/art/motion_v3/catalog.json": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+    "assets/art/motion_v3/actions.json": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+    "assets/art/motion_v4/catalog.json": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+    "assets/art/motion_v5/catalog.json": "928b4f46d539fd9f05d2f924a78a23938c4f9932d163478b325d74e618e6dcc1",
+    "assets/art/motion_v3/hero/dash/down_right/00.png": "adc1a0f629970cabde7139e5ff0a41d6081734b55ae71ca5e6da2a3db99b549d",
+    "assets/art/motion_v3/hero/dash/down_right/01.png": "26ff33e3c09295db6dab2139ca42a84a88227ce85663c7f3cae0c528ca58c5d1",
+    "assets/art/motion_v3/hero/dash/down_right/02.png": "70b28d1662c42ac1e5545001fef279d93a0c8165af33f164804a834fd18f4fca",
+    "assets/art/motion_v3/hero/dash/down_right/03.png": "f5bb55b70f0fa08c263c9969166091b7116249f34633ae34a9d70a089db23b08",
+    "assets/art/motion_v3/hero/dash/down_right/04.png": "32f060ea59d3d718ee86c540378a6d6ddf6558f1b48a872ca6df1e158744f056",
+    "assets/art/motion_v3/hero/dash/down_right/05.png": "d531a2a5364569e57073bee997b0263dc0e895ca1af800b71821f18482e181b9",
+    "assets/art/motion_v3/hero/dash/down_right/06.png": "248d32004cbdcda5a2e6027f53ab9ab7c51dd16c52a90e614279de5c06e2699b",
+    "assets/art/motion_v3/hero/dash/down_right/07.png": "85f598c039b05f083efd59a3a1904c255cf60a87b3d4d2979072a23f82eb91bb",
+    "assets/art/motion_v3/hero/walk/down_right/00.png": "43808619fb13ccce968c8195e7b654f4198f01992172d80795a6d3fd8490b6d7",
+    "assets/art/motion_v3/hero/walk/down_right/01.png": "9e61760f858b4d7d3a29c2b537daa2d7ac942dbac3a84995699b58e9c11b8fcc",
+    "assets/art/motion_v3/hero/walk/down_right/02.png": "92fe1333e53620faed5819d7404848f2696ccaa0431f46a10ef0941aa4d19b91",
+    "assets/art/motion_v3/hero/walk/down_right/03.png": "e0cd08d552caf8728fd81cbd4b7a35abeb6a7025e4de0d2ed8c95d37116ba3f5",
+    "assets/art/motion_v3/hero/walk/down_right/04.png": "934c3f20457c40eb5dd40bcda75a1285821f9a65b43946a76ee8a1210b2593e5",
+    "assets/art/motion_v3/hero/walk/down_right/05.png": "e3b6b8336b16ac919f836da3403cd055ecfe5af266ed9b5f12bf23f908d2d920",
+    "assets/art/motion_v3/hero/walk/down_right/06.png": "1a05a43126073e595dabe562d22258af2aeea62637ca3eaa9d27386b4c789f3b",
+    "assets/art/motion_v3/hero/walk/down_right/07.png": "ebb781e8c37a6fd59c4c08f6430d0d6164db92624dc8400aaa227ce252338e55",
+    "assets/art/motion_v3/hero/idle/down_right/00.png": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+  },
+  "sources_stable": true,
+  "SE_literal_inventory_current": true,
+  "proposals": [
+    {
+      "source_frame": 3,
+      "route": [
+        "R3",
+        "W3",
+        "Idle"
+      ],
+      "holds_ms": [
+        40,
+        65,
+        75
+      ],
+      "duration_ms": 180,
+      "candidate_sha256": "05117d305983bb1ba4069d0da418a4dfed0dc4c97330c0fcc145be01f0baaa1c",
+      "open_visual_gate": "Run3 possui alpha inferior−3px; W3/idle terminam0px. Cabeça sobe−52→−54→−55px no registro literal. A sequência precisa ler plantada seguida de extensão, sem crescer de tamanho, telescopar joelho ou relançar a perna. Olhos/franja mudam entre fontes e exigem leitura de identidade na escala do jogo. Bbox não prova chão ou anatomia."
+    },
+    {
+      "source_frame": 7,
+      "route": [
+        "R7",
+        "W7",
+        "Idle"
+      ],
+      "holds_ms": [
+        45,
+        65,
+        75
+      ],
+      "duration_ms": 185,
+      "candidate_sha256": "6acc9cd386bbc15a95a72892a3032c4609cda4cf329937784e586c4f5e40133c",
+      "open_visual_gate": "Run7/W7/idle têm alpha inferior0px e topo−52→−54→−55px. Ver se braços/torso estendem progressivamente sem salto, encolhimento de membro, tesoura ou arrasto. W7→idle precisa fechar apoio sem outra passada. A mudança de olhos/franja é risco explícito de identidade, sem promessa de corrigir por duração."
+    }
+  ],
+  "new_game_pixels": 0,
+  "new_jobs": 0,
+  "engine_calls": 0,
+  "AI_included": 0,
+  "USD": 0,
+  "approval_inherited": false,
+  "accepted_stop_coverage": "30/64 unchanged by source proposal; coordination owns live count.",
+  "outputs": [
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/candidate.json",
+      "sha256": "05117d305983bb1ba4069d0da418a4dfed0dc4c97330c0fcc145be01f0baaa1c"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/CPU_144hz_1x.png",
+      "sha256": "dc86fb8c15d4aa19dd8fa1022dcc18fad21d1574aee24c76a88747387b927625"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/CPU_144hz_3x.png",
+      "sha256": "cb216c47622c9e89e5922736bdb5de1935219529a6ebd406ed049f6a6f24eaac"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/CPU_30hz_1x.png",
+      "sha256": "a6c8c69f3f836a7eac74dae8b0776aeb4005d9f4d399df69515bd3211015879a"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/CPU_30hz_3x.png",
+      "sha256": "fede6ccef0030fabdf6183b0a711981c8dfe6efc343f5d9d7642f25cd0806ce4"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/CPU_60hz_1x.png",
+      "sha256": "926183ae0ec16e0de37b54f74aeaa814dd65b8c4179d47ce59318ea799ba3ac4"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/CPU_60hz_3x.png",
+      "sha256": "78b5e1b2fe24073e39ec7b705d8efa01a53b2dce00527df78541c3e66430b024"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/keys_1x.png",
+      "sha256": "12334111c799d9a48c4402efbe3c34abfeb43c3dd1c8d4b0da924e00fa8971bf"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/keys_3x.png",
+      "sha256": "c212076eb169978a32649eaa16c8766364f0181e7da9b09290c198ad863aa1fb"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/neighbors_1x.png",
+      "sha256": "ae175c9eb9c4f2b117227fc4ec1b8cc4a64c70a3fadb3a1a2794a0dcede4212f"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/neighbors_3x.png",
+      "sha256": "0186aff1eb10dd5d39e5decfaf8efc1b420c442d83dfbf222078e4afec387a73"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/provenance.json",
+      "sha256": "c1a630541c17e5b16f0ea02b95c183ac003b844101f37ef8de2763104d0a4796"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source3/timeline.json",
+      "sha256": "72177112a582e8de01c4d8219f3c22ac567cdee3db233aa2ea9248f2b77c321f"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/candidate.json",
+      "sha256": "6acc9cd386bbc15a95a72892a3032c4609cda4cf329937784e586c4f5e40133c"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/CPU_144hz_1x.png",
+      "sha256": "9addad2cbe8a77fc088d8771b0bccfd2bf46afef593065b9a805afb5dff1fa32"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/CPU_144hz_3x.png",
+      "sha256": "f88d0f61a46687c2ef59a23a183d484c1ec989cdbb391e49f2712ae2dc1c008a"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/CPU_30hz_1x.png",
+      "sha256": "8edb4f4a5d126dba38c24e744a97fd012722e19cd06b9b6d3ff07f998e0d01a1"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/CPU_30hz_3x.png",
+      "sha256": "c298c2f5edd252c31339aa7c97ffd9ccd94b057dbcd5ca1dac7a3954c0863828"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/CPU_60hz_1x.png",
+      "sha256": "67df31477bbe82100f1f59081861ea1167550a265ddeaab05af9fc31aaeda133"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/CPU_60hz_3x.png",
+      "sha256": "6816d900cc4bd6dc7963d3d2bbee125f498ab8079445e50263b4155a0a5b6b76"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/keys_1x.png",
+      "sha256": "62832f92aaeb9c44d19326581eeb668658f820a8ac4d1ea13b0f559f3e2a3e2d"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/keys_3x.png",
+      "sha256": "d946c11cd35dec9826d32fe8142f6e5f143c3049bc2622bcd339d0a953e098be"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/neighbors_1x.png",
+      "sha256": "cf26bc1fe4e92b5c4af87e2aa56c9da28ce2e6669f8c5d1c8ce7741db56c5a9a"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/neighbors_3x.png",
+      "sha256": "e992a6e429dd3131b33b84ca0287fad2e535a20610e1a69c366625efc22e03f2"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/provenance.json",
+      "sha256": "031d937ad2320e38007d29b5281cf439cfb7fcd179fbae088560d77279684ad2"
+    },
+    {
+      "path": "assets/art/motion_v5/stop_southeast/pose3_7_proposals01/source7/timeline.json",
+      "sha256": "d60b6358fb0e3c4602f616f0a1a772eca6a4a814d38c2e8575c2f816800b5b1f"
+    }
+  ]
+}

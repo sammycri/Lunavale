@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "scope": "Two original NE static preparation/contact poses and own foreshortened hoe projection only. No cycle, tiers, Main/input or publication.",
+  "authoring_clock": {
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "executed": false
+  },
+  "actors": {
+    "hero": {
+      "families": {
+        "hoe": {
+          "directions": {
+            "up_right": {
+              "revision": 3,
+              "dataset_id": "hero_hoe_northeast_two_stills03",
+              "review_status": "pending_NE_two_still_visual_and_raster_review",
+              "contact_phase": 0.5,
+              "contact_frame": 1,
+              "canvas": [
+                80,
+                64
+              ],
+              "pivot": [
+                40,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.062755184280135,
+                38.937244815719865
+              ],
+              "frames": [
+                {
+                  "start_phase": 0.0,
+                  "authored_key": "preparation",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/hoe_northeast_pose01/rig_stills03/body_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_northeast_pose01/rig_stills03/near_arm_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_northeast_pose01/rig_stills03/hands_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      53,
+                      35
+                    ],
+                    "secondary_hand": [
+                      54,
+                      24
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "northeast_own01",
+                    "visible": true,
+                    "origin": [
+                      53,
+                      35
+                    ],
+                    "rotation": -1.1344640137963142,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "authored_key": "contact",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/hoe_northeast_pose01/rig_stills03/body_atlas.png",
+                      "rect": [
+                        80,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_northeast_pose01/rig_stills03/near_arm_atlas.png",
+                      "rect": [
+                        80,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/hoe_northeast_pose01/rig_stills03/hands_atlas.png",
+                      "rect": [
+                        80,
+                        0,
+                        80,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      43,
+                      35
+                    ],
+                    "secondary_hand": [
+                      53,
+                      31
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "northeast_own01",
+                    "visible": true,
+                    "origin": [
+                      43.062755184280135,
+                      34.937244815719865
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "hoe": {
+      "starter": {
+        "northeast_own01": {
+          "id": "hoe_starter_northeast_own01",
+          "dataset_id": "hero_hoe_northeast_two_stills03",
+          "path": "res://assets/art/action_v6/hoe_northeast_pose01/tool01/full.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            12,
+            36
+          ],
+          "grip_secondary": [
+            22,
+            32
+          ],
+          "working_edge": [
+            30,
+            40
+          ],
+          "working_polygon": [
+            [
+              29,
+              39
+            ],
+            [
+              30,
+              40
+            ],
+            [
+              31,
+              40
+            ],
+            [
+              31,
+              39
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

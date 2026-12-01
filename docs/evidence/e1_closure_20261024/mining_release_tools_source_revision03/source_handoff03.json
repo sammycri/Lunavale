@@ -1,0 +1,81 @@
+{
+  "scope": "Versioned test orchestration correction only; no gameplay/art/tolerance/position/clock changes. Root actual70_01 preserved with restored fixed reports.",
+  "precision_successor": {
+    "path": "res://tests/test_mining_family_precision_v3.gd",
+    "sha256": "61a033bd8becceb9e3f6095fd6b635fc53945f8c21c3469d9164913db25d7098"
+  },
+  "original_precision_unchanged": {
+    "path": "res://tests/test_mining_family_precision.gd",
+    "sha256": "95e85faff11533dcf6f0c3c1918cafe0bcb585c147073c29042717655d46d5ac"
+  },
+  "preserved_original_copy": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/test_mining_family_precision_legacy.gd.txt",
+    "sha256": "95e85faff11533dcf6f0c3c1918cafe0bcb585c147073c29042717655d46d5ac"
+  },
+  "precision_delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/precision_validator_delta03.patch",
+    "sha256": "1ac4f72c5e9150ce31d7fc6c58c9121cf85108a8a097e140393c6fbd3d864b83"
+  },
+  "runner03": {
+    "path": "res://tools/run_mining_release_regressions.py",
+    "sha256": "b7519495cefd4a20573e07c93fad6bf25c2374a6288d0b9df63bd8ca1392ebaf"
+  },
+  "preserved_runner02": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/runner_revision02.py.txt",
+    "sha256": "e730d23227c3eba15827d30e7e3d6473f7ad653327994720dad9727b1f1c82a7"
+  },
+  "runner_delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/runner_delta03.patch",
+    "sha256": "28695f30234d6198deb1432689eff53c1b9118ae41bfdb4161fe6f96b8969e79"
+  },
+  "new_inventory03": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/suite_output_inventory03.json",
+    "sha256": "06e7083dad086209b861df7e7d81aeb9e7d47bfe82c164439d30776405733dc0"
+  },
+  "prior_inventory_immutable": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_review01/suite_output_inventory01.json",
+    "sha256": "f505652adc73d4f22414164496da33517235678b6d6315bbd70658af1545b806"
+  },
+  "root_failed_attempt_preserved": {
+    "report": {
+      "path": "res://test-results/mining_v3_release70_01/report01.json",
+      "sha256": "3a28a4a5eee8700ee9b78dadef40dc407ed896b6391b79b98a0e33a5d334d8f6"
+    },
+    "suites_executed": 28,
+    "failures": [
+      "test_mining_family_precision"
+    ],
+    "fixed_reports_restored": true,
+    "sources_stable": true
+  },
+  "schema_scan": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/schema_consumers_scan03.json",
+    "sha256": "fbc9f32acc52d3c2f9541cb9588623aaa5c3b1c067ac1427d63bbfdc81eddc41"
+  },
+  "source_equivalence_checks": {
+    "fractions_function_source_text_unchanged": true,
+    "complete_precision_sweep_from_before_hash_to_end_unchanged": true,
+    "height47_56_origins_fraction_thresholds_Renderer_prepare_assertions_unchanged": true,
+    "runner_all12_non_main_functions_AST_identical_to_revision02": true,
+    "runner_changes": "New inventory03 pin/schema, precision successor pin, exactly2substitution mapping and receipt scope/version. Same transaction/freeze/timeout/output modes."
+  },
+  "precision_validators": "Exact schema1 with no reader_id retains Family.validate_profile synthetic/legacy behavior. Exact schema3/schema mining_family_sources_v3/reader mining_family_v3 requires FamilyV3.configure_family approved=true; unsupported schemas refuse before identical sweep.",
+  "python_only_validation": {
+    "source": {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/python_transaction_selfcheck03.py",
+      "sha256": "99896e55f0fc62579c8ef11ea6a6623a337cd2f2ced63b65ee61c17932b786b9"
+    },
+    "result": {
+      "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/python_selfcheck01.json",
+      "sha256": "feb657cc254a53ea0f926381c3764e10768a02a6986ca2e4c97a462ab4aa916e"
+    },
+    "checks": 101,
+    "failed": 0,
+    "protected_files": 709,
+    "engine_runs": 0,
+    "historical_suites_runs": 0
+  },
+  "CLI_inventory": "--inventory res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision03/suite_output_inventory03.json --inventory-sha 06e7083dad086209b861df7e7d81aeb9e7d47bfe82c164439d30776405733dc0",
+  "author_approval": false,
+  "publication": false
+}

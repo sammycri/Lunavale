@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_west_source3_CPU_proposal01",
+  "direction": "left",
+  "source_frame": 3,
+  "duration_seconds": 0.18,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/03.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.2222222222222222,
+      0.5833333333333334
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        3
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R3",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      40,
+      65,
+      75
+    ],
+    "source_keys": [
+      {
+        "state": "run",
+        "index": 3
+      },
+      {
+        "state": "walk",
+        "index": 0
+      },
+      {
+        "state": "idle",
+        "index": 0
+      }
+    ],
+    "reason": "R3 já tem braços baixos e passada recolhida. W0 é o neutro de caminhada mais próximo para terminar o assentamento sem acrescentar outra fase de corrida.",
+    "rejected_adjacent": "R2 anterior reabre a passada; R4 seguinte reinicia a fase de braço/perna opostos. Nenhum é uma desaceleração útil desta entrada.",
+    "open_visual_gate": "Mesmo a entrada mais recolhida possui uma emenda de cabeça/ombro até o idle. Não é um novo idle nem prova de dupla plantada física.",
+    "scope": "CPU literal-source proposal only; no controller/cadence/art acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "flipped": false,
+    "approval_inherited": false
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema": "lv_rod_pre_release_bridge01",
+  "direction": "up_left",
+  "pose": {
+    "id": "K3a",
+    "layers": [
+      {
+        "path": "res://assets/art/action_v6/rod_directional01/nw01/k0_body.png",
+        "depth": 0
+      },
+      {
+        "path": "res://assets/art/action_v6/rod_directional01/nw01/k0_head.png",
+        "depth": 20
+      },
+      {
+        "path": "res://assets/art/action_v6/rod_directional01/release_bridge01/nw/fararm.png",
+        "depth": -20
+      },
+      {
+        "path": "res://assets/art/action_v6/rod_directional01/release_bridge01/nw/neararm.png",
+        "depth": 40
+      }
+    ],
+    "gear_path": "res://assets/art/action_v6/rod_directional01/release_bridge01/nw/equipment.png",
+    "primary": [
+      33,
+      59
+    ],
+    "grip_secondary": [
+      29,
+      58
+    ],
+    "secondary_hand": [
+      29,
+      58
+    ],
+    "secondary_active": true,
+    "line_tip": [
+      12,
+      54
+    ],
+    "butt": [
+      37,
+      60
+    ],
+    "reel": [
+      30,
+      62
+    ],
+    "tool_depth": 10,
+    "tool_visible": true
+  },
+  "base_profile": "res://assets/art/action_v6/rod_directional01/nw01/fixture01.json",
+  "base_profile_sha256": "70838d2a248337fbc954020f23681e6b6516d785d4d7cf3999bdb480df8f6037",
+  "pose_time_ms": 230,
+  "release_ms": 270,
+  "hold_ms": 480,
+  "withdrawal": {
+    "id": "abortK3Release",
+    "entry_key": 3,
+    "caught": false,
+    "times_ms": [
+      0,
+      65,
+      150,
+      240
+    ],
+    "pose_ids": [
+      "K3a",
+      "M",
+      "N",
+      "idle"
+    ],
+    "duration_ms": 240,
+    "visual_entry_key": 8
+  },
+  "source_hashes": {
+    "res://assets/art/action_v6/rod_directional01/nw01/k0_body.png": "8f8887b93951cae416b860b81729ee6a1c8d1c6936362817afd0d80aa245c370",
+    "res://assets/art/action_v6/rod_directional01/nw01/k0_head.png": "8e95501bf33ec131355a2a4d303e45c7e5d13d55885d8940dfbd930d055e3363",
+    "res://assets/art/action_v6/rod_directional01/release_bridge01/nw/fararm.png": "9b6ef976b7a413c76c2fce6bffd634869899d49ba99c0b0a14349953f586582d",
+    "res://assets/art/action_v6/rod_directional01/release_bridge01/nw/neararm.png": "16bc5635c0109b8c4fa4c95bbe42eadb523be0e153b5966caef182ec13203090",
+    "res://assets/art/action_v6/rod_directional01/release_bridge01/nw/equipment.png": "2f39ba4d001cea072830c167ea541d3e154efbbd78e232c65bbd606204b7aa79"
+  },
+  "normal_publication": false
+}

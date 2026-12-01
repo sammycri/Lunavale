@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "scope": "One free static E phase.35 body only. Global canonical M25 remains metadata for eventual family, but this pose working tip is16,-13. Compare working edge to dynamic profile tip, not canonical_contact_error. No phase.323 or full-cycle approval.",
+  "actors": {
+    "hero": {
+      "families": {
+        "pickaxe": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "hero_pickaxe_e_near_phase035_single_free_candidate",
+              "review_status": "one_near_pose_pending_independent_review",
+              "contact_phase": 0.5,
+              "contact_frame": 0,
+              "canvas": [
+                64,
+                64
+              ],
+              "pivot": [
+                32,
+                60
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                61.787234042553195,
+                45.70212765957447
+              ],
+              "frames": [
+                {
+                  "start_phase": 0,
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/near_contact_phase035/contact_body.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v5/pickaxe_east/near_contact_phase035/contact_foreground.png",
+                      "rect": [
+                        0,
+                        0,
+                        64,
+                        64
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      48.22408382507843,
+                      19.59205401083025
+                    ],
+                    "secondary_hand": [
+                      52.22408382507843,
+                      26.52025724110576
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east",
+                    "visible": true,
+                    "origin": [
+                      48.22408382507843,
+                      19.59205401083025
+                    ],
+                    "rotation": 2.6179938779914944,
+                    "depth": 10
+                  }
+                }
+              ],
+              "intended_static_phase": 0.35
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "pickaxe": {
+      "starter": {
+        "east": {
+          "id": "pickaxe_starter",
+          "dataset_id": "hero_pickaxe_e_near_phase035_single_free_candidate",
+          "path": "res://assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png",
+          "rect": [
+            0,
+            0,
+            40,
+            56
+          ],
+          "grip_primary": [
+            14,
+            32
+          ],
+          "grip_secondary": [
+            14,
+            24
+          ],
+          "working_edge": [
+            24,
+            9
+          ],
+          "working_polygon": [
+            [
+              24,
+              9
+            ],
+            [
+              24.8,
+              9
+            ],
+            [
+              24,
+              9.8
+            ]
+          ],
+          "scale_height": 56,
+          "segments": [
+            {
+              "rect": [
+                0,
+                0,
+                40,
+                33
+              ],
+              "depth_offset": 0
+            },
+            {
+              "rect": [
+                0,
+                33,
+                40,
+                23
+              ],
+              "depth_offset": -20
+            }
+          ]
+        }
+      }
+    }
+  }
+}

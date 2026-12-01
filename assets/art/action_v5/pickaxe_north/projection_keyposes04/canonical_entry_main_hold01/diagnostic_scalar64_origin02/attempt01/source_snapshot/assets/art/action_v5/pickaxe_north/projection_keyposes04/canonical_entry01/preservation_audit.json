@@ -1,0 +1,41 @@
+{
+  "scope": "Historical local art/hold packets and proposal, not mutable current runtime",
+  "checks": [
+    {
+      "index": "layered_keyposes01/freeze_index.json",
+      "expected_count": 185,
+      "actual_count": 185,
+      "mismatches": [],
+      "pass": true
+    },
+    {
+      "index": "main_holds01/handoff_freeze.json",
+      "expected_count": 161,
+      "actual_count": 161,
+      "mismatches": [],
+      "pass": true
+    },
+    {
+      "index": "canonical_entry_proposal01/index.json",
+      "expected_count": 6,
+      "actual_count": 6,
+      "mismatches": [],
+      "pass": true
+    },
+    {
+      "path": "assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png",
+      "expected_sha256": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4",
+      "actual_sha256": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4",
+      "pass": true
+    },
+    {
+      "path": "project.godot",
+      "expected_sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "actual_sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "pass": true
+    }
+  ],
+  "failed": [],
+  "normal_runtime_compared_to_historical_snapshots": false,
+  "game_rasters_mutated": false
+}

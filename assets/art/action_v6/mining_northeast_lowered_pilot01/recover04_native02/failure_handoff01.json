@@ -1,0 +1,47 @@
+{
+  "status": "STOPPED_AFTER_ONE_SEPARATELY_AUTHORIZED_CORRECTED_CALL",
+  "receipt": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native02/receipt_draw01.json",
+    "sha256": "a8b270d72b2a8a360a24c8efe2f306f8e9200b00fb991b85c86d2591f87fec2a"
+  },
+  "ledger": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native02/ledger_failed01.json",
+    "sha256": "1e3e1b6309b1decfa6e9a8fb01fbbb4020a2bb98a2d2c4a67afdb454dc6e1283"
+  },
+  "request": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native02/request_proposed02.json",
+    "sha256": "35f50143f4c3ab1fa99b5fc875f5118d51295d82f682b1f52b691928e4a47fa2"
+  },
+  "recipe": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native02/recipe_proposed02.json",
+    "sha256": "6fd43edddcd2105d9bc94cd4ce5784d645dda0d2114a278994f1a71d458fcbdd"
+  },
+  "source": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+    "sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b"
+  },
+  "describe_draw_contract": {
+    "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native_plan02/describe_draw01.json",
+    "sha256": "0a2b64ca1e8a9205bb3d577de3772d61db6d7ebdac589974b1aa8e5febf7f6df"
+  },
+  "observed_error": "Invalid timing; nothing rendered; no ID",
+  "native_job_durations_ms": [
+    75
+  ],
+  "documented_native_timing_steps_ms": 10,
+  "contract_mismatch": "75ms is not a10ms multiple. Single-frame native preview timing was incorrectly copied from gameplayK4 duration. NWsuccessfulnativepreview220ms is a valid10ms multiple.",
+  "why_preflight02_missed": "The correction focused on FIRST-match source ownership and exactRGBA/protection equality; it did not validate the independent nativejob timing quantization.",
+  "gameplay_timing_unchanged": {
+    "K4_ms": 75,
+    "total_ms": 475,
+    "effect_ms": 140
+  },
+  "proposal_only_no_new_request_or_call": "A separate authorized sibling could set the single-frame native preview to documented default100ms; it cannot change gameplay timing or any source/mask/geometry/expectedRGBA.",
+  "source45refs_unchanged": true,
+  "no_PNG_NPZ_or_body_candidate": true,
+  "no_retry_or_rig_atlas_profile_engine": true,
+  "original_failure01_untouched": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native01/failure_handoff01.json",
+    "sha256": "717cc7cda37f53c05cfc13df923ae400d3596ac3b77062477f194a14ad61ef99"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "scope": "Literal prior v01 code preserved before authorized bug fix; no PNG copied/modified",
+  "snapshots": [
+    {
+      "original": {
+        "path": "res://scripts/review/mining_family_v3.gd",
+        "sha256": "d0e0363c78c9efa49d1e80008b9d92285ae6f85e1b7f42838e8463c027102ee3"
+      },
+      "snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/mining_family_v3.gd",
+        "sha256": "d0e0363c78c9efa49d1e80008b9d92285ae6f85e1b7f42838e8463c027102ee3"
+      }
+    },
+    {
+      "original": {
+        "path": "res://tools/build_mining_family_v3.py",
+        "sha256": "64d070da6afb522fd6c0cb0c56adb9e48bbea4ea9c9cbf719a3213fff1e53e47"
+      },
+      "snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/build_mining_family_v3.py",
+        "sha256": "64d070da6afb522fd6c0cb0c56adb9e48bbea4ea9c9cbf719a3213fff1e53e47"
+      }
+    },
+    {
+      "original": {
+        "path": "res://tests/test_mining_family_v3.gd",
+        "sha256": "613d68de0bc4d8f3094a08fdb40083306a4605ea8169397cff5a0e7a8d7cb55d"
+      },
+      "snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/test_mining_family_v3.gd",
+        "sha256": "613d68de0bc4d8f3094a08fdb40083306a4605ea8169397cff5a0e7a8d7cb55d"
+      }
+    },
+    {
+      "original": {
+        "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+        "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+      },
+      "snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/mining_family_v3_review_main.gd",
+        "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+      }
+    },
+    {
+      "original": {
+        "path": "res://tests/playtest_mining_family_v3.gd",
+        "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+      },
+      "snapshot": {
+        "path": "res://docs/evidence/e1_closure_20261024/mining_family_v3_source02/baseline_v01/playtest_mining_family_v3.gd",
+        "sha256": "42312000bdd400a05ca81f3fb9c61f006daaee3163536daa5fcb3b209c50e12d"
+      }
+    }
+  ],
+  "root_reported_defects": [
+    "full PNG canvas was confused with local crop",
+    "CPU expected phase reused token phase conversion"
+  ],
+  "v01_has_no_runtime_acceptance": true
+}

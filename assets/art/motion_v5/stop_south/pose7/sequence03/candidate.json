@@ -1,0 +1,138 @@
+{
+  "dataset_id": "hero_stop_south_source7_clothing_sequence03",
+  "direction": "down",
+  "review_status": "proposed_cpu_sequence_only_pending_coordination_and_temporal_main",
+  "duration_seconds": 0.22,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/run7.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          4.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw2.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "equipment_behind": false,
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0.0,
+        "hand_authored": false,
+        "path": "res://assets/art/motion_v5/stop_south/clothing_family01/candidates/stop_raw3.png",
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "rect": [
+          0.0,
+          0.0,
+          64.0,
+          64.0
+        ],
+        "registration_offset": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          46.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.16,
+      0.48,
+      0.8
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    }
+  },
+  "selection": {
+    "source_frames": [
+      "published run/down7",
+      "retake02/raw2 clothing derivative",
+      "retake02/raw3 clothing derivative",
+      "normal idle/down0"
+    ],
+    "omitted": [
+      "retake02/raw0 generated input",
+      "retake02/raw1 suspended support",
+      "retake02/raw4 regenerated endpoint"
+    ],
+    "new_pixels": 0,
+    "new_jobs": 0,
+    "included_cost": 0,
+    "usd": 0,
+    "acceptance_inherited": false
+  },
+  "scope": "One proposed finite S7 close at a fixed world pivot. CPU native holds only, not Main/render/controller acceptance or any other S release. Entry/idle dictionaries literal; intermediates retain fixed0,0 origin from once-registered generation reference. No bbox/offset/scale repair or interpolation."
+}

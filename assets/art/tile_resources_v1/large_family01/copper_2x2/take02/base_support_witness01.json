@@ -1,0 +1,48 @@
+{
+  "schema": "lv_copper_2x2_authored_base_witness_1",
+  "source_sha256": "23d03a8ba3aa15884fa96380487502bec368d1243af687cadfee5c56d7a8b93f",
+  "variant_sha256": "4f26ffd9f47b958a83fcf859d4c3a31885448234ad598ef973eca73d310069c5",
+  "support_edges_sampled": 672,
+  "all_support_edge_samples_opaque": true,
+  "support_sampling_step_native_max": 0.25,
+  "support_centroid_native": [
+    40,
+    45
+  ],
+  "world_rows": [
+    {
+      "diagram_label": "Copper2x2 clean",
+      "support_world_bounds": [
+        375.375,
+        79.2625,
+        425.625,
+        116.11250000000001
+      ],
+      "reservation_world": [
+        368,
+        66,
+        64,
+        64
+      ],
+      "support_inside_reservation": true
+    },
+    {
+      "diagram_label": "Copper2x2 geometry",
+      "support_world_bounds": [
+        535.375,
+        79.2625,
+        585.625,
+        116.11250000000001
+      ],
+      "reservation_world": [
+        528,
+        66,
+        64,
+        64
+      ],
+      "support_inside_reservation": true
+    }
+  ],
+  "base_authorship": "Explicit support polygon authored from actual opaque lower/broad mass, distinct from full tall alpha bounding box. Not an alpha-derived collision rectangle. Logical runtime footprint remains2x2 per grade contract.",
+  "scope": "Read-only source witnesses and CPU diagram transforms. No Godot compiler/Geometry2D clipping, World collision, actual Main or tool/contact/publishing approval."
+}

@@ -1,0 +1,697 @@
+{
+  "schema": "lv_mining_west_contact_fixture01",
+  "scope": "Private 1x nearest-neighbor raster only; no native execution or publication.",
+  "samples": 794,
+  "native_archives": {
+    "east_control": {
+      "top/report01.json": "e4effd61b07f6ca1e1036174e7cb5a56029d55a7d58628933d0cff367ca63375",
+      "bottom/report01.json": "599a89a2c8bb6c2a70f2b2687ab0a3717444924bad5b88aff3b2ff00080a7470"
+    },
+    "east_holdout": {
+      "bottom_boundary/native/report01.json": "c713f9d57d5b1d32c4c8e7b7e83e47367ca22a21b133b83c9578138a83ec0011",
+      "bottom_critical/native/report01.json": "d58f53683d900717efcc6deda45334c26e468ad15b2c6545df384fc8e3837f3b",
+      "bottom_seam/native/report01.json": "0db01a1cdf56922a66645fac1dea26a47fc9fd612efd816706b9bf2f48405079",
+      "single_boundary/native/report01.json": "287abd4e9eb12176a83014e99112048b0fd2c6eeb890f973f989b086b35d124c",
+      "single_critical/native/report01.json": "3809aef7d1d57055b67b5794ec1ec94f6516a129a45bb8516c138a4251e57d6c",
+      "single_seam/native/report01.json": "c34f4528c641e6023983025161fc43cdfcb3c9389bc06bd21485ffe710a137ac",
+      "top_boundary/native/report01.json": "fde761bf52fa23aaab014749a72d1d86970b7f9e8943f86723e552837208f71d",
+      "top_critical/native/report01.json": "8051f8d87f6c57d31b5b54b2294e38d85d71278676df8a822545b43caa46c508",
+      "top_seam/native/report01.json": "6ce434ef708c5c30cf1326cf695820ad5b087de62bc1455ad9119f2ca79b4e33"
+    },
+    "west_bilateral": {
+      "single/native/report01.json": "0321183aa69beb82cc2a17abd7b8f3fc83d24d872686b076f044784a59acaae8",
+      "top/native/report01.json": "c877dda9eeaa01e73dd6ea418b9876d73fb62f7b25dde12fa6e41d9ca191ed2f",
+      "bottom/native/report01.json": "f1e709a70e35b06ac63695399abc3258520b4e585d9b6d14b786f1d10fdd1c6e"
+    },
+    "paired": {
+      "east_large/native/report01.json": "3f880702f1850057bb2faaf1dd962c33e61debb24564dfb3b1e2b44ae341cc57",
+      "east_small/native/report01.json": "a855fa2c8385d13c98efa0e6afff84a1a79d91fdcf1b2528a64fdeda63eb47e7",
+      "west_large/native/report01.json": "1e5d4e79d705a4097687b60302924c9b24f52abe5a2db43a4b6563c7933fbffb",
+      "west_small/native/report01.json": "0f9529b7b089a682aa3fe9b40634f896bcb8be1ffb745f49687e21c060e9dc79"
+    }
+  },
+  "paired_archive_sha256": "0d3f8caf4397ed57c6b88de9a4dab4d021a4aa4240a4c171d7b1c28d3a3faad8",
+  "old_signed_fixtures": {
+    "E": {
+      "path": "res://assets/art/action_v6/mining_east_lane_contact01/contact01/fixture01.json",
+      "sha256": "5aa7c3fed2673ae1e588178ac3cb91f99dc6b8751fc5cf82c5b70ade94859dad"
+    },
+    "W": {
+      "path": "res://assets/art/action_v6/mining_west_grounded01/contact01/fixture01.json",
+      "sha256": "c6aea1ef660a3eec5990eedc754db7bf63366325bb7640cd4977a5ce812487ca"
+    }
+  },
+  "west_heading_only_policy": {
+    "path": "res://docs/evidence/e1_mining_E_lane_20261111/seam_selector01/render_lattice_policy01.gd.txt",
+    "sha256": "889a75c085b123e3f6095f66bb7a0e8b6a3a4551b518a6e48334a429d4394e5e"
+  },
+  "preview": {
+    "path": "res://docs/evidence/e1_mining_E_lane_20261111/seam_selector01/west_contact_pilot01/preview01.png",
+    "sha256": "b85fe3d58059e0fad678f71b4bb5e37b64878bc8bdf4a54ce7980b70018f1b23"
+  },
+  "assets": {
+    "small": {
+      "source": {
+        "path": "res://assets/art/tile_resources_v1/private_west_contact_pilot01/small/source.png",
+        "sha256": "59bedc08a6445b759d933693289cf6a8619019c711cd00dd57f7ff47dcb3e681"
+      },
+      "variant": {
+        "path": "res://assets/art/tile_resources_v1/private_west_contact_pilot01/small/variant_pending01.json",
+        "sha256": "ff1194ba27966a6b293a3e287e87279e0da79cb45fe8383ec266e5302cd6f759"
+      },
+      "original_variant": "res://assets/art/tile_resources_v1/small_family02/copper/take01/variant_pending01.json",
+      "original_source": "res://assets/art/tile_resources_v1/small_family02/copper/take01/source.png",
+      "original_source_sha256": "08a10229373f9d9c94dd103dcbda6834c536ac7a162ffc0a7cc66f06e75f53c2",
+      "remove": [
+        [
+          34,
+          24
+        ],
+        [
+          34,
+          25
+        ],
+        [
+          34,
+          26
+        ],
+        [
+          34,
+          27
+        ],
+        [
+          35,
+          23
+        ],
+        [
+          35,
+          24
+        ],
+        [
+          35,
+          25
+        ],
+        [
+          35,
+          26
+        ]
+      ],
+      "add": [],
+      "reoutline": [
+        [
+          33,
+          24
+        ],
+        [
+          33,
+          25
+        ],
+        [
+          33,
+          26
+        ],
+        [
+          34,
+          23
+        ]
+      ],
+      "palette_rgba": [
+        41,
+        45,
+        44,
+        255
+      ],
+      "native_alpha_bounds_before": [
+        4,
+        10,
+        32,
+        25
+      ],
+      "native_alpha_bounds_after": [
+        4,
+        10,
+        31,
+        25
+      ],
+      "unchanged_registered_points": [
+        "ground_anchor_native",
+        "support_polygon_native",
+        "face_polygon_native",
+        "sort_anchor_native",
+        "impact_anchor_native",
+        "face_height_world"
+      ],
+      "raster": {
+        "counts": {
+          "E:east_holdout": {
+            "n": 126,
+            "admitted_gap": 6,
+            "early_touch": 5,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 0
+          },
+          "W:west_bilateral": {
+            "n": 65,
+            "admitted_gap": 0,
+            "early_touch": 0,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 1
+          },
+          "E:paired": {
+            "n": 3,
+            "admitted_gap": 0,
+            "early_touch": 0,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "admitted_gap": 0,
+            "early_touch": 0,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 3
+          }
+        },
+        "changes": [
+          {
+            "dataset": "west_bilateral",
+            "case": "west_single_1x1_60_y+5",
+            "step": 14,
+            "foot": [
+              469.8175048828125,
+              213.8365936279297
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "W",
+            "now_touches": false,
+            "display_shift": [
+              0,
+              0
+            ],
+            "work_anchor": [
+              449.82191050311343,
+              216.6508482698771
+            ],
+            "drawn_anchor": [
+              449.36154847744376,
+              216.76068321337596
+            ]
+          },
+          {
+            "dataset": "paired",
+            "case": "west_small",
+            "step": 1,
+            "foot": [
+              468.25,
+              213.83999633789062
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "W",
+            "now_touches": false,
+            "display_shift": [
+              0,
+              0
+            ],
+            "work_anchor": [
+              448.25440562030093,
+              216.65425097983803
+            ],
+            "drawn_anchor": [
+              448.36154847744376,
+              216.76068321337596
+            ]
+          },
+          {
+            "dataset": "paired",
+            "case": "west_small",
+            "step": 2,
+            "foot": [
+              469.0,
+              213.83999633789062
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "W",
+            "now_touches": false,
+            "display_shift": [
+              0,
+              0
+            ],
+            "work_anchor": [
+              449.00440562030093,
+              216.65425097983803
+            ],
+            "drawn_anchor": [
+              449.36154847744376,
+              216.76068321337596
+            ]
+          },
+          {
+            "dataset": "paired",
+            "case": "west_small",
+            "step": 3,
+            "foot": [
+              469.75,
+              213.83999633789062
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "W",
+            "now_touches": false,
+            "display_shift": [
+              0,
+              0
+            ],
+            "work_anchor": [
+              449.75440562030093,
+              216.65425097983803
+            ],
+            "drawn_anchor": [
+              449.36154847744376,
+              216.76068321337596
+            ]
+          }
+        ]
+      }
+    },
+    "large": {
+      "source": {
+        "path": "res://assets/art/tile_resources_v1/private_west_contact_pilot01/large/source.png",
+        "sha256": "e79c0579d86232b3528a5e44f75ca72d02ac18baa0813b13135d1cd9a660db06"
+      },
+      "variant": {
+        "path": "res://assets/art/tile_resources_v1/private_west_contact_pilot01/large/variant_pending01.json",
+        "sha256": "34e73d648eccf4a81f5b2fbbe0a0946651e7100691844b9e4ee20ba37f01769d"
+      },
+      "original_variant": "res://assets/art/tile_resources_v1/large_family01/copper_2x2/bilateral_lower_face_review03/variant_pending01.json",
+      "original_source": "res://assets/art/tile_resources_v1/large_family01/copper_2x2/bilateral_lower_face_review03/source.png",
+      "original_source_sha256": "b44f91b210f3cdb9caba4deedca4f959ccac4c73adcba40717014696feadb33c",
+      "remove": [
+        [
+          73,
+          47
+        ],
+        [
+          73,
+          48
+        ],
+        [
+          73,
+          49
+        ],
+        [
+          74,
+          45
+        ],
+        [
+          74,
+          46
+        ],
+        [
+          74,
+          47
+        ]
+      ],
+      "add": [
+        [
+          10,
+          57
+        ],
+        [
+          11,
+          57
+        ]
+      ],
+      "reoutline": [
+        [
+          72,
+          47
+        ],
+        [
+          72,
+          48
+        ],
+        [
+          72,
+          49
+        ],
+        [
+          73,
+          45
+        ],
+        [
+          73,
+          46
+        ]
+      ],
+      "palette_rgba": [
+        41,
+        45,
+        44,
+        255
+      ],
+      "native_alpha_bounds_before": [
+        6,
+        10,
+        69,
+        62
+      ],
+      "native_alpha_bounds_after": [
+        6,
+        10,
+        69,
+        62
+      ],
+      "unchanged_registered_points": [
+        "ground_anchor_native",
+        "support_polygon_native",
+        "face_polygon_native",
+        "sort_anchor_native",
+        "impact_anchor_native",
+        "face_height_world"
+      ],
+      "raster": {
+        "counts": {
+          "E:east_control": {
+            "n": 126,
+            "admitted_gap": 0,
+            "early_touch": 1,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 0
+          },
+          "E:east_holdout": {
+            "n": 339,
+            "admitted_gap": 2,
+            "early_touch": 9,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 1
+          },
+          "W:west_bilateral": {
+            "n": 126,
+            "admitted_gap": 0,
+            "early_touch": 0,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 1
+          },
+          "E:paired": {
+            "n": 3,
+            "admitted_gap": 0,
+            "early_touch": 1,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 0
+          },
+          "W:paired": {
+            "n": 3,
+            "admitted_gap": 0,
+            "early_touch": 0,
+            "lost_existing_admitted_contact": 0,
+            "lost_existing_admitted_collision": 0,
+            "added_early_touch": 0,
+            "resolved_mismatch": 0
+          }
+        },
+        "changes": [
+          {
+            "dataset": "east_holdout",
+            "case": "east_remaining_seam_bottom_2x2_60_y+15.75",
+            "step": 15,
+            "foot": [
+              525.6200561523438,
+              159.85205078125
+            ],
+            "admitted": true,
+            "gap": 1.0,
+            "direction": "E",
+            "now_touches": true,
+            "display_shift": [
+              0,
+              0
+            ],
+            "work_anchor": [
+              546.1321680286674,
+              141.6852309630852
+            ],
+            "drawn_anchor": [
+              546.1549690191807,
+              141.61889446754947
+            ]
+          },
+          {
+            "dataset": "west_bilateral",
+            "case": "west_bottom_2x2_60_y-5",
+            "step": 15,
+            "foot": [
+              1011.9999389648438,
+              393.3332214355469
+            ],
+            "admitted": false,
+            "gap": 0.0,
+            "direction": "W",
+            "now_touches": false,
+            "display_shift": [
+              0,
+              0
+            ],
+            "work_anchor": [
+              992.0043445851446,
+              396.1474760774943
+            ],
+            "drawn_anchor": [
+              992.3615484774438,
+              395.76068321337596
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "contact_changes": [
+    {
+      "dataset": "west_bilateral",
+      "case": "west_single_1x1_60_y+5",
+      "step": 14,
+      "foot": [
+        469.8175048828125,
+        213.8365936279297
+      ],
+      "admitted": false,
+      "gap": 0.0,
+      "direction": "W",
+      "now_touches": false,
+      "display_shift": [
+        0,
+        0
+      ],
+      "work_anchor": [
+        449.82191050311343,
+        216.6508482698771
+      ],
+      "drawn_anchor": [
+        449.36154847744376,
+        216.76068321337596
+      ]
+    },
+    {
+      "dataset": "paired",
+      "case": "west_small",
+      "step": 1,
+      "foot": [
+        468.25,
+        213.83999633789062
+      ],
+      "admitted": false,
+      "gap": 0.0,
+      "direction": "W",
+      "now_touches": false,
+      "display_shift": [
+        0,
+        0
+      ],
+      "work_anchor": [
+        448.25440562030093,
+        216.65425097983803
+      ],
+      "drawn_anchor": [
+        448.36154847744376,
+        216.76068321337596
+      ]
+    },
+    {
+      "dataset": "paired",
+      "case": "west_small",
+      "step": 2,
+      "foot": [
+        469.0,
+        213.83999633789062
+      ],
+      "admitted": false,
+      "gap": 0.0,
+      "direction": "W",
+      "now_touches": false,
+      "display_shift": [
+        0,
+        0
+      ],
+      "work_anchor": [
+        449.00440562030093,
+        216.65425097983803
+      ],
+      "drawn_anchor": [
+        449.36154847744376,
+        216.76068321337596
+      ]
+    },
+    {
+      "dataset": "paired",
+      "case": "west_small",
+      "step": 3,
+      "foot": [
+        469.75,
+        213.83999633789062
+      ],
+      "admitted": false,
+      "gap": 0.0,
+      "direction": "W",
+      "now_touches": false,
+      "display_shift": [
+        0,
+        0
+      ],
+      "work_anchor": [
+        449.75440562030093,
+        216.65425097983803
+      ],
+      "drawn_anchor": [
+        449.36154847744376,
+        216.76068321337596
+      ]
+    },
+    {
+      "dataset": "east_holdout",
+      "case": "east_remaining_seam_bottom_2x2_60_y+15.75",
+      "step": 15,
+      "foot": [
+        525.6200561523438,
+        159.85205078125
+      ],
+      "admitted": true,
+      "gap": 1.0,
+      "direction": "E",
+      "now_touches": true,
+      "display_shift": [
+        0,
+        0
+      ],
+      "work_anchor": [
+        546.1321680286674,
+        141.6852309630852
+      ],
+      "drawn_anchor": [
+        546.1549690191807,
+        141.61889446754947
+      ]
+    },
+    {
+      "dataset": "west_bilateral",
+      "case": "west_bottom_2x2_60_y-5",
+      "step": 15,
+      "foot": [
+        1011.9999389648438,
+        393.3332214355469
+      ],
+      "admitted": false,
+      "gap": 0.0,
+      "direction": "W",
+      "now_touches": false,
+      "display_shift": [
+        0,
+        0
+      ],
+      "work_anchor": [
+        992.0043445851446,
+        396.1474760774943
+      ],
+      "drawn_anchor": [
+        992.3615484774438,
+        395.76068321337596
+      ]
+    }
+  ],
+  "west_pose_shifts": [
+    {
+      "dataset": "west_bilateral",
+      "case": "west_single_1x1_60_y+5",
+      "step": 15,
+      "foot": [
+        467.9508361816406,
+        213.8365936279297
+      ],
+      "admitted": true,
+      "gap": 0.0,
+      "direction": "W",
+      "visual_x_shift": -1,
+      "work_anchor": [
+        447.95524180194155,
+        216.6508482698771
+      ],
+      "drawn_anchor": [
+        448.36154847744376,
+        216.76068321337596
+      ],
+      "registration": {
+        "applies_to_key_index": 2,
+        "body_origin_before": [
+          441,
+          163
+        ],
+        "body_origin_after": [
+          440,
+          163
+        ],
+        "tool_origin_before": [
+          464,
+          202
+        ],
+        "tool_origin_after": [
+          463,
+          202
+        ],
+        "palm_to_grip_error_before": [
+          0.2881107642904027,
+          0.21047281185199965
+        ],
+        "palm_to_grip_error_after": [
+          0.2881107642904027,
+          0.21047281185199965
+        ],
+        "drawn_working_edge_error_before": 0.4208905194596997,
+        "drawn_working_edge_error_after": 0.6037677354468689,
+        "key1_and_key3_draw_unchanged": true,
+        "whole_motion_runtime_not_run": true
+      }
+    }
+  ],
+  "contact_changes_by_scope": {
+    "W": 5,
+    "E": 1
+  },
+  "east_still_open": true
+}

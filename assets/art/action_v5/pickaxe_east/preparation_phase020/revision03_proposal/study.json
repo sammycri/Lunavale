@@ -1,0 +1,203 @@
+{
+  "scope": "Proposal only: no new bitmap pose, profile, runtime, GPU or generation.",
+  "primary_cases": {
+    "existing_phase0": {
+      "shoulder": [
+        34,
+        31
+      ],
+      "hand": [
+        26.13761830258114,
+        35.59943535087187
+      ],
+      "elbow": [
+        28.232711845969135,
+        27.001451844934806
+      ],
+      "upper": 7.0178344238090995,
+      "forearm": 8.84956141986211,
+      "distance": 9.108888598657739,
+      "branch": 1,
+      "elbow_internal_degrees": 68.96037910505613,
+      "distance_between_planar_branches": 12.726993028213812,
+      "length_check": [
+        7.0178344238091,
+        8.84956141986211
+      ]
+    },
+    "retained_phase20": {
+      "shoulder": [
+        34,
+        31
+      ],
+      "hand": [
+        28.06382978723404,
+        17.829787234042556
+      ],
+      "elbow": [
+        34.41308968174988,
+        23.9943339420986
+      ],
+      "upper": 7.0178344238090995,
+      "forearm": 8.84956141986211,
+      "distance": 14.446197461460864,
+      "branch": 1,
+      "elbow_internal_degrees": 130.77978960316878,
+      "distance_between_planar_branches": 6.510682869872913,
+      "length_check": [
+        7.017834423809098,
+        8.84956141986211
+      ]
+    },
+    "phase20_opposite_same_shoulder": {
+      "shoulder": [
+        34,
+        31
+      ],
+      "hand": [
+        28.06382978723404,
+        17.829787234042556
+      ],
+      "elbow": [
+        28.47747383012843,
+        26.66967614339486
+      ],
+      "upper": 7.0178344238090995,
+      "forearm": 8.84956141986211,
+      "distance": 14.446197461460864,
+      "branch": -1,
+      "elbow_internal_degrees": 130.77978960316878,
+      "distance_between_planar_branches": 6.510682869872913,
+      "length_check": [
+        7.017834423809097,
+        8.84956141986211
+      ]
+    },
+    "phase20_proposed_scapular_retraction": {
+      "shoulder": [
+        32,
+        30
+      ],
+      "hand": [
+        28.06382978723404,
+        17.829787234042556
+      ],
+      "elbow": [
+        25.96055457004679,
+        26.42577296487516
+      ],
+      "upper": 7.0178344238090995,
+      "forearm": 8.84956141986211,
+      "distance": 12.790915319575046,
+      "branch": -1,
+      "elbow_internal_degrees": 106.86856913914319,
+      "distance_between_planar_branches": 9.292934617531856,
+      "length_check": [
+        7.017834423809102,
+        8.849561419862109
+      ]
+    },
+    "existing_phase35": {
+      "shoulder": [
+        37.5,
+        30.5
+      ],
+      "hand": [
+        48.22408382507843,
+        19.59205401083025
+      ],
+      "elbow": [
+        43.68881495863994,
+        27.191137747243847
+      ],
+      "upper": 7.0178344238090995,
+      "forearm": 8.84956141986211,
+      "distance": 15.296707475465212,
+      "branch": 1,
+      "elbow_internal_degrees": 148.96078374986266,
+      "distance_between_planar_branches": 4.186880502615025,
+      "length_check": [
+        7.017834423809099,
+        8.849561419862113
+      ]
+    }
+  },
+  "head_rows_exact_source": [
+    {
+      "y": 23,
+      "left_opaque": 23,
+      "right_opaque": 41
+    },
+    {
+      "y": 24,
+      "left_opaque": 26,
+      "right_opaque": 41
+    },
+    {
+      "y": 25,
+      "left_opaque": 26,
+      "right_opaque": 40
+    },
+    {
+      "y": 26,
+      "left_opaque": 27,
+      "right_opaque": 39
+    },
+    {
+      "y": 27,
+      "left_opaque": 26,
+      "right_opaque": 38
+    }
+  ],
+  "same_shoulder_opposite_still_inside_head": true,
+  "proposed_shoulder_change_native": [
+    -2,
+    -1
+  ],
+  "far_chain_unchanged": [
+    [
+      35,
+      32
+    ],
+    [
+      38.45664761104966,
+      24.716347942616654
+    ],
+    [
+      36.06382978723404,
+      17.829787234042556
+    ]
+  ],
+  "palms_tool_feet_pivot_scale_unchanged": true,
+  "temporal_warning": "Opposite planar branch cannot be substituted in one frame. Existing phase0 and phase35 use + branch; future authored depth roll/foreshortening and shoulder retraction must be visually proven; no promise of contact continuity from three stills.",
+  "existing_crops": {
+    "source_rect": [
+      325,
+      282,
+      405,
+      362
+    ],
+    "all_have_feet": [
+      365.25,
+      350.25
+    ],
+    "scale": 0.8392857142857143,
+    "no_alignment_rescaling_or_interpolation_in_1x": true
+  },
+  "inputs": {
+    "assets/art/action_v5/pickaxe_east/grip_revision_02/geometry_analysis.json": "c047a6ab38895b3143bddb01e8e4d3626c61f08a187e43fe58156b83c22c6b43",
+    "assets/art/action_v5/pickaxe_east/preparation_phase0/recipe.json": "fd7c14035ce3c35eb5a22ee958a42c1ef442100ab81e160296fb18056af349fe",
+    "assets/art/action_v5/pickaxe_east/preparation_phase020/recipe.json": "6e59ed768ac920328f69d677c14326a7664318abcbc3d3696a8c8f3ff6072bac",
+    "assets/art/action_v5/pickaxe_east/near_contact_phase035/recipe.json": "3a55ba57ef10ae065b778521265ac6be6d10cfe626d41bdb38c9dba8eeac5702",
+    "assets/art/action_v5/pickaxe_east/preparation_phase020/body_base.png": "a51aff84231b2e59d443ace931fb9a107b29f93788723705ba6b613073653819",
+    "assets/art/action_v5/pickaxe_east/preparation_phase020/revision02/independent_static_review.md": "d4943209a14f0fb675e18d67b6b5f9a3bdc57056f75732203cd1d94bb32d2662",
+    "assets/art/action_v5/pickaxe_east/trajectory_feasibility/candidate_profile.gd": "b4df141580bc43eb7a3524869574a83ccb3a5b6a7767307a73f975e3f97ff663",
+    "assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+    "assets/art/action_v5/pickaxe_east/evidence/preparation_phase0/contact_clean_1x.png": "1aad2ed5ff6789e13a9e8998f03aaf8fed7f6afe4c1f84150a34d414b01d5ac1",
+    "assets/art/action_v5/pickaxe_east/evidence/preparation_phase020/revision02/contact_clean_1x.png": "7396579b0cfed4362adcbeaffe2054e2d034a867196ac13a478a1985b0f303fb",
+    "assets/art/action_v5/pickaxe_east/evidence/near_contact_phase035/contact_clean_1x.png": "0ff70d785c314868dba7b00ffabd25a00dbab0afe6367b1649a8b8f7e08b850c"
+  },
+  "included_cost": 0,
+  "usd": 0,
+  "art_authoring_authorized_by_this_report": false
+}

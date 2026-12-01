@@ -1,0 +1,387 @@
+{
+  "status": "PROPOSAL ONLY: fourth key not drawn",
+  "name": "D_canonical_entry",
+  "proposed_order_only": "A_load -> B_bridge_inert -> D_canonical_entry -> C_drive; no timing/curve adopted",
+  "source_node": {
+    "trajectory": {
+      "path": "assets/art/action_v5/pickaxe_north/rig_candidate03/trajectory.json",
+      "sha256": "084dd13fe1630506ffadfdef4c86e47f46e308f14e6f42277a93206db34504ea"
+    },
+    "revision": "north_candidate03_small_descending_turn_fullprefix042",
+    "phase_historical": 0.2,
+    "duration_historical": 0.42,
+    "tip_world": [
+      0.0,
+      -37.0
+    ],
+    "rotation_degrees": 5.0,
+    "timing_note": "Current transform only; cadence/windup under coordination, no schedule adopted."
+  },
+  "source_core": {
+    "path": "assets/art/action_v5/pickaxe_north/projection_keyposes04/layered_keyposes01/B_bridge_inert/revision01/core_frame.png",
+    "sha256": "34063e55a3fa1b111f11b486053750342ebf5b3e711b6e55cf75ecc7882c2b81"
+  },
+  "source_tool": {
+    "path": "assets/art/action_v5/pickaxe_north/static_01/pickaxe_starter_north.png",
+    "sha256": "2a50f9d80daa2f573dae891c0884040ef7b446e605ec4e3fc9e4f8bfd26381b4"
+  },
+  "registration": {
+    "pivot": [
+      32,
+      60
+    ],
+    "offset": [
+      0,
+      2
+    ],
+    "factor": 0.8392857142857143,
+    "native_registered_base": [
+      32,
+      58
+    ],
+    "formula": "P_native=pivot-registration+Q_world/factor-R5(edge-Ptool); S_native=P_native+R5(Stool-Ptool). Once."
+  },
+  "tool_anchors": {
+    "P": [
+      14,
+      22
+    ],
+    "S": [
+      17,
+      18
+    ],
+    "edge": [
+      13,
+      11
+    ],
+    "source_canvas": [
+      40,
+      40
+    ]
+  },
+  "derived": {
+    "primary_native": [
+      32.037481527867506,
+      24.960191038778134
+    ],
+    "secondary_native": [
+      35.37468859313338,
+      21.236879474654128
+    ],
+    "edge_native": [
+      32.0,
+      13.914893617021278
+    ],
+    "primary_world": [
+      0.03145771088879951,
+      -27.729839663882636
+    ],
+    "secondary_world": [
+      2.8323279263797994,
+      -30.854761869486712
+    ],
+    "ground_Q_world": [
+      0.0,
+      -25.0
+    ],
+    "world_Q_reconstruction_error": 9.020562075079397e-17
+  },
+  "arms": {
+    "R": {
+      "shoulder_inferred_from_B": [
+        41,
+        30
+      ],
+      "target_palm_native": [
+        32.037481527867506,
+        24.960191038778134
+      ],
+      "proposed_raster_centre_not_drawn": [
+        32,
+        25
+      ],
+      "rounded_centre_error_native": 0.0546774023235066,
+      "core_rgba_at_centre": [
+        6,
+        3,
+        3,
+        255
+      ],
+      "core_occludes_centre": true,
+      "upper_nominal": 8.06225774829855,
+      "fore_nominal": 7.290424921144606,
+      "distance_shoulder_to_palm": 10.28233493565194,
+      "extension_margin_native": 5.070347733791214,
+      "fold_margin_native": 9.510502108497997,
+      "elbow_branches_native": [
+        [
+          33.23035827127955,
+          32.152363214544856
+        ],
+        [
+          38.80261366000395,
+          22.24297136315723
+        ]
+      ],
+      "chosen_same_branch_as_B": [
+        38.80261366000395,
+        22.24297136315723
+      ],
+      "chosen_branch_sign": 1,
+      "elbow_delta_from_B": [
+        -4.839478812088849,
+        -0.1399854198910262
+      ],
+      "limits": "2D endpoint hypothesis from manually inferred shoulders, not measured bones, actual new pixels or temporal IK."
+    },
+    "L": {
+      "shoulder_inferred_from_B": [
+        27,
+        28
+      ],
+      "target_palm_native": [
+        35.37468859313338,
+        21.236879474654128
+      ],
+      "proposed_raster_centre_not_drawn": [
+        35,
+        21
+      ],
+      "rounded_centre_error_native": 0.4432870710236037,
+      "core_rgba_at_centre": [
+        70,
+        35,
+        27,
+        255
+      ],
+      "core_occludes_centre": true,
+      "upper_nominal": 7.0178344238090995,
+      "fore_nominal": 8.84956141986211,
+      "distance_shoulder_to_palm": 10.764534744814238,
+      "extension_margin_native": 5.102861098856973,
+      "fold_margin_native": 8.932807748761228,
+      "elbow_branches_native": [
+        [
+          26.528350960860774,
+          20.998032620478796
+        ],
+        [
+          33.745731922404445,
+          29.93522629970081
+        ]
+      ],
+      "chosen_same_branch_as_B": [
+        26.528350960860774,
+        20.998032620478796
+      ],
+      "chosen_branch_sign": -1,
+      "elbow_delta_from_B": [
+        -4.730586715676758,
+        -1.424203502538866
+      ],
+      "limits": "2D endpoint hypothesis from manually inferred shoulders, not measured bones, actual new pixels or temporal IK."
+    }
+  },
+  "proposed_masks": {
+    "core": {
+      "source": "assets/art/action_v5/pickaxe_north/projection_keyposes04/layered_keyposes01/B_bridge_inert/revision01/core_frame.png",
+      "mode": "exact_entire_RGBA64x64",
+      "no_edits": "Head/hair/neck/torso/pelvis/knees/boots/soles and alpha all literal. No hole, moved head, torso lean or actor displacement."
+    },
+    "new_left_arm": {
+      "allowed_polygon_corners_native": [
+        [
+          24,
+          30
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          30,
+          26
+        ],
+        [
+          32,
+          25
+        ],
+        [
+          35,
+          25
+        ],
+        [
+          38,
+          24
+        ],
+        [
+          39,
+          22
+        ],
+        [
+          38,
+          19
+        ],
+        [
+          35,
+          18
+        ],
+        [
+          32,
+          19
+        ],
+        [
+          29,
+          19
+        ],
+        [
+          28,
+          18
+        ],
+        [
+          25,
+          18
+        ],
+        [
+          23,
+          20
+        ],
+        [
+          24,
+          24
+        ]
+      ],
+      "parts_required": [
+        "shoulder sleeve",
+        "elbow",
+        "cuff",
+        "forearm",
+        "whole palm/thumb at S"
+      ],
+      "empty_outside": true
+    },
+    "new_right_arm": {
+      "allowed_polygon_corners_native": [
+        [
+          38,
+          33
+        ],
+        [
+          44,
+          32
+        ],
+        [
+          44,
+          28
+        ],
+        [
+          43,
+          25
+        ],
+        [
+          42,
+          21
+        ],
+        [
+          40,
+          19
+        ],
+        [
+          37,
+          19
+        ],
+        [
+          35,
+          21
+        ],
+        [
+          34,
+          22
+        ],
+        [
+          31,
+          22
+        ],
+        [
+          29,
+          24
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          32,
+          29
+        ],
+        [
+          35,
+          28
+        ],
+        [
+          37,
+          27
+        ],
+        [
+          38,
+          29
+        ]
+      ],
+      "parts_required": [
+        "shoulder sleeve",
+        "elbow",
+        "cuff",
+        "forearm",
+        "whole palm/thumb at P"
+      ],
+      "empty_outside": true
+    },
+    "composition": {
+      "order_back_to_front": [
+        "short literal whole tool",
+        "full left arm",
+        "full right arm",
+        "literal B core"
+      ],
+      "front_overlay": false,
+      "source_alpha_window": false,
+      "mask_status": "Proposed per-part permission polygons, not rendered/segmented final pixels. Report any fit failure before expanding scope."
+    }
+  },
+  "gap_from_B_middle": {
+    "medium_to_short_degrees": 15.0,
+    "P_native_delta": [
+      -5.962518472132494,
+      -2.0398089612218655
+    ],
+    "S_native_delta": [
+      -4.537845599901665,
+      0.6666705257281684
+    ],
+    "edge_native_delta": [
+      -1.889525048983046,
+      4.467784993574092
+    ],
+    "edge_world_delta": [
+      -1.585851380396485,
+      3.749748119606828
+    ],
+    "medium_primary_to_edge_native": 18.027756377319946,
+    "short_primary_to_edge_native": 11.045361017187261,
+    "medium_hand_spacing_native": 6.708203932499369,
+    "short_hand_spacing_native": 5,
+    "meaning": "New endpoint does NOT prove perspective/mass/regrip/velocity/continuity. No scaling, target input or hidden active geometry swap."
+  },
+  "scope": {
+    "PixelLab_calls": 0,
+    "generation_jobs": 0,
+    "included": 0,
+    "usd": 0,
+    "new_game_pixels": 0,
+    "GPU": false,
+    "engine": false,
+    "normal_runtime_or_API_edits": false,
+    "new_profile_or_reach": false
+  },
+  "next_gate": "Coordination review before any fourth-body drawing. Whole new arms under frozen B core; source1x/4x first, no temporal acceptance."
+}

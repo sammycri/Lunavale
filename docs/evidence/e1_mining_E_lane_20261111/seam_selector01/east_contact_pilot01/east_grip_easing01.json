@@ -1,0 +1,953 @@
+{
+  "scope": "Offline easing of palm/gear transforms. Signed frames and one source-pixel K0 cuff bridge. No native animation acceptance.",
+  "K0_palm_source": {
+    "path": "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png",
+    "rect": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "depth": 20
+  },
+  "original_K0_palm_sha256": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+  "bridge_texel": [
+    37,
+    12
+  ],
+  "palette_texel": [
+    37,
+    11
+  ],
+  "palette_rgba": [
+    12,
+    20,
+    24,
+    255
+  ],
+  "private_K0_layer": {
+    "path": "res://assets/art/action_v6/private_east_grip_ramp01/K0_palmas_descida.png",
+    "sha256": "dc1b7aadd75d7c5332fb8f378e6cbfab29009e4f95cda5952432dc8bf3b83a31"
+  },
+  "profile_sha256": "fca2d75ca6387a7f968bec3388907cdaf00d1b24a3a83be9cc3dcb16c85682ae",
+  "K2_receipt_sha256": "041d8f69ed4fa1e23736bdb2d98c37d864721963aaf5a52e5f60dcdeb8a6dc32",
+  "keys_ms": [
+    0.0,
+    100.0,
+    140.0,
+    180.0,
+    400.0
+  ],
+  "curve": {
+    "rise_ms": [
+      40,
+      140
+    ],
+    "hold_ms": [
+      140,
+      180
+    ],
+    "return_ms": [
+      180,
+      280
+    ],
+    "shape": "smoothstep"
+  },
+  "rates": {
+    "30": {
+      "offset_schedules": 121,
+      "ticks": 24150,
+      "maximum_step_per_axis_px": [
+        1,
+        1
+      ],
+      "first_contact_modes": [
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "60": {
+      "offset_schedules": 121,
+      "ticks": 48286,
+      "maximum_step_per_axis_px": [
+        1,
+        1
+      ],
+      "first_contact_modes": [
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    "144": {
+      "offset_schedules": 121,
+      "ticks": 115878,
+      "maximum_step_per_axis_px": [
+        1,
+        1
+      ],
+      "first_contact_modes": [
+        [
+          0,
+          -2
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          2,
+          -2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    }
+  },
+  "minimum_component_contacts": 1,
+  "body_commands_changed": 0,
+  "sampled_states": [
+    {
+      "key": 0,
+      "band": "shared",
+      "shift": [
+        0,
+        -1
+      ],
+      "uses_K0_bridge": true,
+      "hand_components": [
+        {
+          "opaque": 38,
+          "adjacent_or_overlap": 1,
+          "overlap": 0
+        },
+        {
+          "opaque": 56,
+          "adjacent_or_overlap": 21,
+          "overlap": 9
+        }
+      ]
+    },
+    {
+      "key": 0,
+      "band": "shared",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 37,
+          "adjacent_or_overlap": 6,
+          "overlap": 0
+        },
+        {
+          "opaque": 56,
+          "adjacent_or_overlap": 17,
+          "overlap": 0
+        }
+      ]
+    },
+    {
+      "key": 0,
+      "band": "shared",
+      "shift": [
+        0,
+        1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 37,
+          "adjacent_or_overlap": 11,
+          "overlap": 6
+        },
+        {
+          "opaque": 56,
+          "adjacent_or_overlap": 14,
+          "overlap": 5
+        }
+      ]
+    },
+    {
+      "key": 0,
+      "band": "shared",
+      "shift": [
+        1,
+        -1
+      ],
+      "uses_K0_bridge": true,
+      "hand_components": [
+        {
+          "opaque": 38,
+          "adjacent_or_overlap": 1,
+          "overlap": 0
+        },
+        {
+          "opaque": 56,
+          "adjacent_or_overlap": 16,
+          "overlap": 6
+        }
+      ]
+    },
+    {
+      "key": 0,
+      "band": "shared",
+      "shift": [
+        1,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 37,
+          "adjacent_or_overlap": 5,
+          "overlap": 0
+        },
+        {
+          "opaque": 56,
+          "adjacent_or_overlap": 10,
+          "overlap": 1
+        }
+      ]
+    },
+    {
+      "key": 0,
+      "band": "shared",
+      "shift": [
+        1,
+        1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 37,
+          "adjacent_or_overlap": 10,
+          "overlap": 5
+        },
+        {
+          "opaque": 56,
+          "adjacent_or_overlap": 10,
+          "overlap": 2
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        0,
+        -2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 22,
+          "overlap": 12
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        0,
+        -1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 18,
+          "overlap": 6
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 18,
+          "overlap": 0
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        0,
+        1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 17,
+          "overlap": 6
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        0,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 21,
+          "overlap": 11
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        1,
+        -1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 11,
+          "overlap": 5
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        1,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 6,
+          "overlap": 0
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        1,
+        1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 7,
+          "overlap": 1
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        2,
+        -2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 14,
+          "overlap": 8
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        2,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 4,
+          "overlap": 0
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "band": "shared",
+      "shift": [
+        2,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 96,
+          "adjacent_or_overlap": 5,
+          "overlap": 0
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "center",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 29,
+          "overlap": 21
+        },
+        {
+          "opaque": 28,
+          "adjacent_or_overlap": 24,
+          "overlap": 16
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "center",
+      "shift": [
+        0,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 29,
+          "overlap": 25
+        },
+        {
+          "opaque": 28,
+          "adjacent_or_overlap": 19,
+          "overlap": 10
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "center",
+      "shift": [
+        2,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 29,
+          "overlap": 20
+        },
+        {
+          "opaque": 28,
+          "adjacent_or_overlap": 20,
+          "overlap": 13
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "center",
+      "shift": [
+        2,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 29,
+          "overlap": 21
+        },
+        {
+          "opaque": 28,
+          "adjacent_or_overlap": 11,
+          "overlap": 5
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "high",
+      "shift": [
+        0,
+        -2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 29,
+          "adjacent_or_overlap": 29,
+          "overlap": 23
+        },
+        {
+          "opaque": 27,
+          "adjacent_or_overlap": 27,
+          "overlap": 27
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "high",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 29,
+          "adjacent_or_overlap": 28,
+          "overlap": 21
+        },
+        {
+          "opaque": 27,
+          "adjacent_or_overlap": 27,
+          "overlap": 25
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "high",
+      "shift": [
+        0,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 29,
+          "adjacent_or_overlap": 29,
+          "overlap": 26
+        },
+        {
+          "opaque": 27,
+          "adjacent_or_overlap": 24,
+          "overlap": 19
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "high",
+      "shift": [
+        2,
+        -2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 29,
+          "adjacent_or_overlap": 28,
+          "overlap": 21
+        },
+        {
+          "opaque": 27,
+          "adjacent_or_overlap": 26,
+          "overlap": 21
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "high",
+      "shift": [
+        2,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 29,
+          "adjacent_or_overlap": 28,
+          "overlap": 22
+        },
+        {
+          "opaque": 27,
+          "adjacent_or_overlap": 23,
+          "overlap": 16
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "high",
+      "shift": [
+        2,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 29,
+          "adjacent_or_overlap": 29,
+          "overlap": 25
+        },
+        {
+          "opaque": 27,
+          "adjacent_or_overlap": 16,
+          "overlap": 9
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "low",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 24,
+          "adjacent_or_overlap": 24,
+          "overlap": 18
+        },
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 28,
+          "overlap": 20
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "low",
+      "shift": [
+        0,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 24,
+          "adjacent_or_overlap": 16,
+          "overlap": 8
+        },
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 29,
+          "overlap": 25
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "low",
+      "shift": [
+        2,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 24,
+          "adjacent_or_overlap": 21,
+          "overlap": 14
+        },
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 28,
+          "overlap": 17
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "band": "low",
+      "shift": [
+        2,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 24,
+          "adjacent_or_overlap": 11,
+          "overlap": 6
+        },
+        {
+          "opaque": 30,
+          "adjacent_or_overlap": 29,
+          "overlap": 21
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        0,
+        -2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 49,
+          "overlap": 30
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        0,
+        -1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 39,
+          "overlap": 15
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 36,
+          "overlap": 0
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        0,
+        1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 34,
+          "overlap": 11
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        0,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 44,
+          "overlap": 22
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        1,
+        -1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 33,
+          "overlap": 12
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        1,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 27,
+          "overlap": 5
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        1,
+        1
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 28,
+          "overlap": 14
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        2,
+        -2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 39,
+          "overlap": 19
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        2,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 28,
+          "overlap": 9
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "band": "shared",
+      "shift": [
+        2,
+        2
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 95,
+          "adjacent_or_overlap": 36,
+          "overlap": 24
+        }
+      ]
+    },
+    {
+      "key": 4,
+      "band": "shared",
+      "shift": [
+        0,
+        0
+      ],
+      "uses_K0_bridge": false,
+      "hand_components": [
+        {
+          "opaque": 47,
+          "adjacent_or_overlap": 18,
+          "overlap": 0
+        }
+      ]
+    }
+  ],
+  "native_or_visual_execution": false
+}

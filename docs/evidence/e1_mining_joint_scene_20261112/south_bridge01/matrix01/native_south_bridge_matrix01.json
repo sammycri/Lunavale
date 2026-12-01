@@ -1,0 +1,3938 @@
+{
+  "schema": "lv_private_south_bridge_matrix01",
+  "normal_publication": false,
+  "passed": true,
+  "baseline_sha256": "7d682a6a8c48d72900c6d284a88c156fde906232fa23d7baecd5a7a767c4dfc3",
+  "main": "74167b3a6e1e1bda50e7adc909e8562e71796e9ba85a16da20e5f501f8f54d26",
+  "archive_sha256": "b5eecca5d8270c1ba286dbf268ba5ee710ceacd8fd2c9915d811ae044cac42ae",
+  "groups": 24,
+  "counts": {
+    "gestures": 216,
+    "hits": 144,
+    "free": 72,
+    "depletions": 108,
+    "intermediate_frames": 504,
+    "gestures_30hz": 72,
+    "gestures_60hz": 72,
+    "gestures_144hz": 72,
+    "checks": 45612
+  },
+  "max_grip_px": {
+    "primary": 0.6903350353240967,
+    "secondary": 0.7036723494529724
+  },
+  "reports": {
+    "starter_1x1_-4": {
+      "report_sha256": "8dd5b10e5edb4e236d2010dc316951b1d1e21be69f6efe29813fe9c356944d67",
+      "checks": 1890,
+      "reused": true,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "starter_1x1_+0": {
+      "report_sha256": "29e5cc758b893578e6a77424ae27c628cb15495e5d3abed1c462e114d622cf79",
+      "checks": 1881,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "starter_1x1_+4": {
+      "report_sha256": "bda2df2ff4bf06b2ca4bb4b7b7a795cc4806cc96b40cf6132ed26c1eb3a119ba",
+      "checks": 1890,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "starter_2x2_-4": {
+      "report_sha256": "0b7c30c9d3b7533edf78ade2a4f421240b5ee07209af07f8e2aa6877aa60b183",
+      "checks": 1890,
+      "reused": true,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "starter_2x2_+0": {
+      "report_sha256": "974e7a2f91231c6cbc9abce9bfae9be66efd4672ef458ed5bd20244afdd22ce6",
+      "checks": 1881,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "starter_2x2_+4": {
+      "report_sha256": "15cdeaba814133019e6eb55b12b32df8b0ac329e013c7bcaeb2472f842495cb2",
+      "checks": 1890,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 1,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "copper_1x1_-4": {
+      "report_sha256": "e79de9a1f8fb3e474831ec923ce7a07928bbce3226da7bd80b11de9ff66ef5c7",
+      "checks": 1899,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "copper_1x1_+0": {
+      "report_sha256": "1cf33e4a53bbe609661bb977a34b107bc334cee91c8052fdf55526aff3c21e3b",
+      "checks": 1890,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "copper_1x1_+4": {
+      "report_sha256": "576f4afef624089aae98c6251abb2dcd50fb4c1d8d57a708f0397abb963b461b",
+      "checks": 1899,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "copper_2x2_-4": {
+      "report_sha256": "dce70b8236d2c20f35376356e81c16628a851dc0ab355628217f88db80faffe9",
+      "checks": 1899,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "copper_2x2_+0": {
+      "report_sha256": "c597c853bbfb4ef3acbd48ad5b13b9ceb03ecb95b598591d281febc19457bd6d",
+      "checks": 1890,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "copper_2x2_+4": {
+      "report_sha256": "99d6f4ba24e0cf4761c7559fdf3af1e4a2e38d5342c84e0cfd2dc556edbee05b",
+      "checks": 1899,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "iron_1x1_-4": {
+      "report_sha256": "c9695a8ad6d2c00d4bebb44fe884fb4b4e767a69440445816bab987cf6cd379c",
+      "checks": 1908,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "iron_1x1_+0": {
+      "report_sha256": "455e6aa8bff5b3e2eb0fbd01c3872976ca5d30c3befce831c192e3a3d71ae8a2",
+      "checks": 1899,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "iron_1x1_+4": {
+      "report_sha256": "82960cb8e18f49bc2317fba9b1fdde141a358cd71583f22b1f3cad35fe9ed187",
+      "checks": 1908,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "iron_2x2_-4": {
+      "report_sha256": "729d23df2b31549109aab5a5b4d2a88ce0fa80a151f75743e111498c739cd4ef",
+      "checks": 1908,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "iron_2x2_+0": {
+      "report_sha256": "df317075c786764477c27675502f7d6e249157954b792b3ad778e6e47d8133b9",
+      "checks": 1899,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "iron_2x2_+4": {
+      "report_sha256": "aea05b6acf12941fb4f8948d02a3ce315a2560ee3135b9bedb8bdc7f1658b665",
+      "checks": 1908,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "lunar_1x1_-4": {
+      "report_sha256": "d595a5f9b49396bbc0005e7e8e04158ddafba36af45d81ad2c35a9c11ecc554d",
+      "checks": 1917,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(429.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(429.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(429.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "lunar_1x1_+0": {
+      "report_sha256": "14b6ec04af16b84d1909377ecc4ff50f97b71e3355a99cd75bc20a751cdf4b49",
+      "checks": 1908,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(433.8193, 177.972)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(433.8193, 181.7053)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(433.8193, 186.9991)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "lunar_1x1_+4": {
+      "report_sha256": "b30ef700ed05c7ead4141823b1784ff102943bafe8406456b0b63372b3d174ff",
+      "checks": 1917,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(437.8193, 177.9731)",
+          "cell": "(13, 5)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(437.8193, 181.7065)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.3186887204647064,
+            "secondary": 0.2985270023345947
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(437.8193, 186.9929)",
+          "cell": "(13, 6)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036723494529724
+          }
+        }
+      ]
+    },
+    "lunar_2x2_-4": {
+      "report_sha256": "bdd18e967bbed7a7d909c7b8127da5af090dc095b563e6b1ba6ed671d44a91e8",
+      "checks": 1917,
+      "reused": true,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(972.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(972.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(972.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "lunar_2x2_+0": {
+      "report_sha256": "91b06445b40517470d9b015add311ad5cac50a2c266ab1c9a734c7baf77d67b1",
+      "checks": 1908,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(976.6426, 338.1376)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(976.6426, 341.8709)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(976.6426, 346.9969)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    },
+    "lunar_2x2_+4": {
+      "report_sha256": "359cc084a098e8fdcdf192f437ad39f1bf3b88abb03f0c3fc51a0fad15ad05dc",
+      "checks": 1917,
+      "reused": false,
+      "cases": [
+        {
+          "rate": 30,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 30,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 60,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666663,
+            183.3333333333333
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "center",
+          "feet": "(980.6426, 338.1387)",
+          "cell": "(30, 10)",
+          "hit": false,
+          "hp": 2,
+          "debit": 0.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_R2_eligible",
+          "feet": "(980.6426, 341.872)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        },
+        {
+          "rate": 144,
+          "condition": "first_collision",
+          "feet": "(980.6426, 346.9981)",
+          "cell": "(30, 11)",
+          "hit": true,
+          "hp": 0,
+          "debit": 4.0,
+          "intermediate_ms": [
+            166.66666666666606,
+            173.6111111111105,
+            180.55555555555492,
+            187.49999999999935
+          ],
+          "grip_px": {
+            "primary": 0.6903350353240967,
+            "secondary": 0.7036570906639099
+          }
+        }
+      ]
+    }
+  }
+}

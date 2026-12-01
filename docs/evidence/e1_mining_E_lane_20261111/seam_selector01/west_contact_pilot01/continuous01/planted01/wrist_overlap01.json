@@ -1,0 +1,723 @@
+{
+  "schema": "lv_west_planted_wrist_overlap01",
+  "scope": "Offline native lattice replay. No engine or artistic accept.",
+  "native_anchor_count": 197,
+  "native_anchor_counts_by_case": {
+    "west_single_1x1_60_y+0": 22,
+    "west_single_1x1_60_y-5": 22,
+    "west_single_1x1_60_y+5": 21,
+    "west_top_2x2_60_y+0": 21,
+    "west_top_2x2_60_y-5": 21,
+    "west_top_2x2_60_y+5": 21,
+    "west_bottom_2x2_60_y+0": 21,
+    "west_bottom_2x2_60_y-5": 21,
+    "west_bottom_2x2_60_y+5": 21,
+    "down_right_60_center": 2,
+    "down_right_60_first_R2_eligible": 2,
+    "down_right_60_first_collision": 2
+  },
+  "source_archive_sha256": "93a79cc8f9e5fbfaf257dc542636624f96f8d951de3d8704cd385703b7e53133",
+  "shifted_native_anchors": [
+    {
+      "case": "west_single_1x1_60_y+5",
+      "step": 15,
+      "feet": [
+        467.9508361816406,
+        213.8365936279297
+      ],
+      "body_origin": [
+        441,
+        163
+      ],
+      "hand_origin": [
+        440,
+        163
+      ],
+      "x_shift": -1,
+      "fixed_sole_world": [
+        [
+          465,
+          213
+        ],
+        [
+          466,
+          213
+        ],
+        [
+          467,
+          213
+        ],
+        [
+          468,
+          213
+        ],
+        [
+          469,
+          213
+        ]
+      ]
+    }
+  ],
+  "center_and_neighbor_oracle": [
+    {
+      "offset": -1,
+      "feet": [
+        466.9508361816406,
+        213.8365936279297
+      ],
+      "cell": [
+        13,
+        6
+      ],
+      "expected_admission": true,
+      "unshifted_visual_edge_x": 447.36154847744376,
+      "continuous_edge_x": 446.95524180194155,
+      "expected_x_shift": 0
+    },
+    {
+      "offset": 0,
+      "feet": [
+        467.9508361816406,
+        213.8365936279297
+      ],
+      "cell": [
+        13,
+        6
+      ],
+      "expected_admission": true,
+      "unshifted_visual_edge_x": 448.36154847744376,
+      "continuous_edge_x": 447.95524180194155,
+      "expected_x_shift": -1
+    },
+    {
+      "offset": 1,
+      "feet": [
+        468.9508361816406,
+        213.8365936279297
+      ],
+      "cell": [
+        14,
+        6
+      ],
+      "expected_admission": false,
+      "unshifted_visual_edge_x": 449.36154847744376,
+      "continuous_edge_x": 448.95524180194155,
+      "expected_x_shift": 0
+    }
+  ],
+  "wrist_regions_by_shift": {
+    "0": {
+      "near": {
+        "anchor": [
+          24,
+          37
+        ],
+        "sleeve_and_hand_pixels": [
+          [
+            24,
+            35
+          ],
+          [
+            24,
+            36
+          ],
+          [
+            25,
+            36
+          ],
+          [
+            26,
+            35
+          ],
+          [
+            26,
+            36
+          ],
+          [
+            26,
+            37
+          ]
+        ],
+        "sleeve_and_skin_pixels": [
+          [
+            24,
+            35
+          ],
+          [
+            24,
+            36
+          ],
+          [
+            25,
+            36
+          ],
+          [
+            26,
+            35
+          ],
+          [
+            26,
+            36
+          ],
+          [
+            26,
+            37
+          ]
+        ],
+        "sleeve_skin_edges": [
+          [
+            [
+              22,
+              35
+            ],
+            [
+              23,
+              35
+            ]
+          ],
+          [
+            [
+              22,
+              36
+            ],
+            [
+              23,
+              36
+            ]
+          ],
+          [
+            [
+              24,
+              35
+            ],
+            [
+              23,
+              35
+            ]
+          ],
+          [
+            [
+              24,
+              35
+            ],
+            [
+              24,
+              36
+            ]
+          ],
+          [
+            [
+              24,
+              35
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              23,
+              36
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              24,
+              35
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              25,
+              36
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              24,
+              36
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              25,
+              37
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              26,
+              36
+            ]
+          ],
+          [
+            [
+              26,
+              35
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          [
+            [
+              26,
+              35
+            ],
+            [
+              26,
+              36
+            ]
+          ],
+          [
+            [
+              26,
+              36
+            ],
+            [
+              25,
+              36
+            ]
+          ],
+          [
+            [
+              26,
+              36
+            ],
+            [
+              26,
+              35
+            ]
+          ],
+          [
+            [
+              26,
+              36
+            ],
+            [
+              26,
+              37
+            ]
+          ],
+          [
+            [
+              26,
+              37
+            ],
+            [
+              25,
+              37
+            ]
+          ],
+          [
+            [
+              26,
+              37
+            ],
+            [
+              26,
+              36
+            ]
+          ],
+          [
+            [
+              26,
+              37
+            ],
+            [
+              26,
+              38
+            ]
+          ]
+        ]
+      },
+      "far": {
+        "anchor": [
+          19,
+          39
+        ],
+        "sleeve_and_hand_pixels": [
+          [
+            19,
+            39
+          ]
+        ],
+        "sleeve_and_skin_pixels": [
+          [
+            19,
+            39
+          ]
+        ],
+        "sleeve_skin_edges": [
+          [
+            [
+              19,
+              39
+            ],
+            [
+              18,
+              39
+            ]
+          ],
+          [
+            [
+              19,
+              39
+            ],
+            [
+              19,
+              38
+            ]
+          ],
+          [
+            [
+              19,
+              39
+            ],
+            [
+              19,
+              40
+            ]
+          ]
+        ]
+      }
+    },
+    "-1": {
+      "near": {
+        "anchor": [
+          24,
+          37
+        ],
+        "sleeve_and_hand_pixels": [
+          [
+            22,
+            35
+          ],
+          [
+            22,
+            36
+          ],
+          [
+            24,
+            35
+          ],
+          [
+            24,
+            36
+          ],
+          [
+            25,
+            36
+          ]
+        ],
+        "sleeve_and_skin_pixels": [
+          [
+            22,
+            35
+          ],
+          [
+            22,
+            36
+          ],
+          [
+            24,
+            35
+          ],
+          [
+            24,
+            36
+          ],
+          [
+            25,
+            36
+          ]
+        ],
+        "sleeve_skin_edges": [
+          [
+            [
+              22,
+              35
+            ],
+            [
+              22,
+              36
+            ]
+          ],
+          [
+            [
+              22,
+              35
+            ],
+            [
+              23,
+              35
+            ]
+          ],
+          [
+            [
+              22,
+              36
+            ],
+            [
+              22,
+              35
+            ]
+          ],
+          [
+            [
+              22,
+              36
+            ],
+            [
+              23,
+              36
+            ]
+          ],
+          [
+            [
+              24,
+              35
+            ],
+            [
+              23,
+              35
+            ]
+          ],
+          [
+            [
+              24,
+              35
+            ],
+            [
+              24,
+              36
+            ]
+          ],
+          [
+            [
+              24,
+              35
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              23,
+              36
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              24,
+              35
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              24,
+              37
+            ]
+          ],
+          [
+            [
+              24,
+              36
+            ],
+            [
+              25,
+              36
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              24,
+              36
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          [
+            [
+              25,
+              36
+            ],
+            [
+              25,
+              37
+            ]
+          ],
+          [
+            [
+              26,
+              35
+            ],
+            [
+              25,
+              35
+            ]
+          ],
+          [
+            [
+              26,
+              36
+            ],
+            [
+              25,
+              36
+            ]
+          ],
+          [
+            [
+              26,
+              37
+            ],
+            [
+              25,
+              37
+            ]
+          ]
+        ]
+      },
+      "far": {
+        "anchor": [
+          19,
+          39
+        ],
+        "sleeve_and_hand_pixels": [
+          [
+            19,
+            39
+          ]
+        ],
+        "sleeve_and_skin_pixels": [],
+        "sleeve_skin_edges": [
+          [
+            [
+              19,
+              39
+            ],
+            [
+              18,
+              39
+            ]
+          ],
+          [
+            [
+              19,
+              39
+            ],
+            [
+              19,
+              38
+            ]
+          ],
+          [
+            [
+              19,
+              39
+            ],
+            [
+              19,
+              40
+            ]
+          ]
+        ]
+      }
+    }
+  },
+  "planted_sole": [
+    [
+      24,
+      50
+    ],
+    [
+      25,
+      50
+    ],
+    [
+      26,
+      50
+    ],
+    [
+      27,
+      50
+    ],
+    [
+      28,
+      50
+    ]
+  ],
+  "foremost_metal_depth": 10,
+  "hands_depth": 20,
+  "body_depth": 0,
+  "source_pins": {
+    "res://assets/art/action_v6/mining_west_grounded01/contact01/body.png": "3a00807bae9e78c870ed6018bb18d66c7a9c811c34f8072a98188256ecea8964",
+    "res://assets/art/action_v6/mining_west_grounded01/contact01/hands.png": "5c942361164cc1c5ba8f72070debf77f6c32299f104286a096f35b524ac01899",
+    "res://assets/art/action_v6/mining_west_projection01/tool01/source01.png": "9eba619b8e14238a734fea7bdef5c003ecd8baaa44b89f4bc651e5834ddc6743",
+    "res://assets/art/action_v6/mining_family01/body/left/layers/body_base.png": "d020b81bee1ab11e98593fa917d2658c261cb37ba29573283702bd4f93472756"
+  },
+  "rig_sha256": "3f3d6957fbd1c36bcf37192f13d4911ed8dbd7a2b8186243047bc8ce64f1f488"
+}

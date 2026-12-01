@@ -1,0 +1,160 @@
+[
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "background_body",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        0,
+        0,
+        95,
+        111
+      ]
+    },
+    "reason": "Select full canvas to extract exact north hand and cuff pixels without altering the source body."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "background_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          44,
+          45
+        ],
+        [
+          49,
+          45
+        ],
+        [
+          51,
+          48
+        ],
+        [
+          53,
+          50
+        ],
+        [
+          53,
+          54
+        ],
+        [
+          51,
+          56
+        ],
+        [
+          48,
+          56
+        ],
+        [
+          47,
+          53
+        ],
+        [
+          46,
+          51
+        ],
+        [
+          44,
+          50
+        ]
+      ]
+    },
+    "reason": "Keep inspected upper closed hand and connected sleeve cuff outside the right torso flank."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "background_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          39,
+          55
+        ],
+        [
+          43,
+          56
+        ],
+        [
+          45,
+          58
+        ],
+        [
+          48,
+          59
+        ],
+        [
+          48,
+          62
+        ],
+        [
+          46,
+          64
+        ],
+        [
+          43,
+          64
+        ],
+        [
+          41,
+          62
+        ],
+        [
+          39,
+          60
+        ],
+        [
+          37,
+          59
+        ]
+      ]
+    },
+    "reason": "Keep inspected lower hand and connected cuff around primary grip44,62.213."
+  },
+  {
+    "operation": "brush",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "mask": "background_body",
+    "points": [
+      [
+        16,
+        16
+      ],
+      [
+        80,
+        16
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        16,
+        80
+      ]
+    ],
+    "size": 64,
+    "shape": "square",
+    "mode": "erase",
+    "reason": "Clear all unselected body pixels; remaining hand and cuff pixels keep exact source coordinates and RGBA."
+  }
+]

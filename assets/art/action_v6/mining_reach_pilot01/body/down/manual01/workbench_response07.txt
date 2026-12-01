@@ -1,0 +1,27 @@
+drawing_id: 6a037293-5874-4cf4-a384-a35d0fbad6e8
+canvas 64x96, 1 frames, 100 ms, views: composite, body-base, hands-front, equipped-review
+state: needs_visual_review
+layers (composite): Equipment - literal rear tail | Body - authored fold | Equipment - literal working portion | Body - literal palms
+nodes (composite): bag, far_arm, head, legs, near_arm, palms, torso
+layers (body-base): Equipment - literal rear tail | Body - authored fold | Equipment - literal working portion | Body - literal palms
+nodes (body-base): bag, far_arm, head, legs, near_arm, torso
+layers (hands-front): Equipment - literal rear tail | Body - authored fold | Equipment - literal working portion | Body - literal palms
+nodes (hands-front): palms
+layers (equipped-review): Equipment - literal rear tail | Body - authored fold | Equipment - literal working portion | Body - literal palms
+nodes (equipped-review): bag, far_arm, gear_head, gear_tail, head, legs, near_arm, palms, torso
+note: view composite: no tracks or poses — every frame is the rest pose
+note: view composite: no selections — the source is not cut into parts
+note: view body-base: no tracks or poses — every frame is the rest pose
+note: view body-base: no selections — the source is not cut into parts
+note: view hands-front: no tracks or poses — every frame is the rest pose
+note: view hands-front: no selections — the source is not cut into parts
+note: view equipped-review: no tracks or poses — every frame is the rest pose
+note: view equipped-review: no selections — the source is not cut into parts
+note: view composite: no source given — transparent canvas
+note: view body-base: no source given — transparent canvas
+note: view hands-front: no source given — transparent canvas
+note: view equipped-review: no source given — transparent canvas
+images: assets/composite/review/full-01.png, assets/body-base/review/full-01.png, assets/hands-front/review/full-01.png
+(+7 more evidence images — body-only, change masks, palette: repeat with mode="high", or zoom with --inspect […])
+download https://api.pixellab.ai/mcp/pixel-tools/6a037293-5874-4cf4-a384-a35d0fbad6e8/: assets/composite/animation.gif, assets/composite/full.png, assets/composite/layers.npz, recipe.json
+next: draw --drawing 6a037293-5874-4cf4-a384-a35d0fbad6e8 --changes […]

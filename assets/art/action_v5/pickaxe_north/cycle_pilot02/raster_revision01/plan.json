@@ -1,0 +1,122 @@
+{
+  "scope": "Revision of existing exact47pose candidate only, no addedposes. Preserve original service sources and half-even defect. No runtime/trajectory/palm changes.",
+  "entries": [
+    {
+      "batch": "batch01",
+      "source_id": "1a864bfd-8e58-4854-b43d-dbed8d0ca3ce",
+      "status": "prepared_not_sent",
+      "affected_existing_cells": [
+        {
+          "id": "N02",
+          "phase": 0.02,
+          "frame": 2
+        },
+        {
+          "id": "N03",
+          "phase": 0.025,
+          "frame": 3
+        },
+        {
+          "id": "N05",
+          "phase": 0.035,
+          "frame": 5
+        },
+        {
+          "id": "N06",
+          "phase": 0.04,
+          "frame": 6
+        }
+      ],
+      "included": 0,
+      "usd": 0,
+      "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+    },
+    {
+      "batch": "batch02",
+      "source_id": "b73c1409-31d2-4d60-90d7-920d5d9c0b81",
+      "status": "prepared_not_sent",
+      "affected_existing_cells": [
+        {
+          "id": "N08",
+          "phase": 0.06,
+          "frame": 1
+        },
+        {
+          "id": "N13",
+          "phase": 0.12,
+          "frame": 5
+        }
+      ],
+      "included": 0,
+      "usd": 0,
+      "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+    },
+    {
+      "batch": "batch03",
+      "source_id": "87868285-1f24-43ea-9b06-7043ba916649",
+      "status": "prepared_not_sent",
+      "affected_existing_cells": [
+        {
+          "id": "N21",
+          "phase": 0.18,
+          "frame": 6
+        }
+      ],
+      "included": 0,
+      "usd": 0,
+      "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+    },
+    {
+      "batch": "batch04",
+      "source_id": "1739cbf7-8406-46b8-a417-6e05bce7a387",
+      "status": "prepared_not_sent",
+      "affected_existing_cells": [
+        {
+          "id": "N30",
+          "phase": 0.244725,
+          "frame": 7
+        }
+      ],
+      "included": 0,
+      "usd": 0,
+      "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+    },
+    {
+      "batch": "batch05",
+      "source_id": "001894b2-e634-43cb-9f6a-15cb802921a2",
+      "status": "prepared_not_sent",
+      "affected_existing_cells": [
+        {
+          "id": "N35",
+          "phase": 0.319725,
+          "frame": 4
+        }
+      ],
+      "included": 0,
+      "usd": 0,
+      "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+    },
+    {
+      "batch": "batch06",
+      "source_id": "60ded32c-8f35-4549-b809-8becab0a855d",
+      "status": "prepared_not_sent",
+      "affected_existing_cells": [
+        {
+          "id": "N39",
+          "phase": 0.4,
+          "frame": 1
+        },
+        {
+          "id": "N45",
+          "phase": 0.475,
+          "frame": 7
+        }
+      ],
+      "included": 0,
+      "usd": 0,
+      "reason": "Python half-even round(y+0.5) maps alternating adjacent pixel rows to sameeven row. Use y+floor(nod+0.5) for coherent integer landmark translation; keep body/feet/palm rig unchanged."
+    }
+  ],
+  "included": 0,
+  "usd": 0
+}

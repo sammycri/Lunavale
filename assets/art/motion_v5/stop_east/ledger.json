@@ -1,0 +1,197 @@
+{
+  "scope": "BL011.03 exact E run-stop pilots:4included charged of5,0reserved,USD0. Own E7 raw results preserved; no further generation or approval inferred.",
+  "included_generation_limit": 5,
+  "usd_limit": 0,
+  "included_reserved": 0,
+  "included_charged": 4,
+  "jobs": [
+    {
+      "job_id": "0155e1cc-da5e-49b1-8197-36eda53e7649",
+      "group_id": "754fd0aa-d5f9-483d-9a5e-93c3a1eac0e3",
+      "status": "reselected_e_source6_independently_favorable_restricted_pilot",
+      "included_quoted": 1,
+      "included_reserved": 0,
+      "included_charged": 1,
+      "usd": 0,
+      "request": "request.json",
+      "receipt": "receipt.json",
+      "decision": "Initial independent review retained second stride and entry registration. Reselection preserves original run6 transform and exact original idle. Controller pilot461/305frames frozen; current logic157 passed. Independent2026-10-21 review favors E/run.source6 only; see docs/evidence/e1_motion_independent_20261021/REVIEW_initial.md. Other release phases remain unavailable; no production publication."
+    },
+    {
+      "name": "run_stop_east_phase2_pilot_01",
+      "job_id": "7649f934-3a69-4dd8-8402-57b19cebc37f",
+      "group_id": "c8c4e9a6-8461-42c1-9d30-a9d9f1611a91",
+      "status": "completed_e_source2_art_and_controller_independently_accepted_restricted_pilot",
+      "included_quoted": 1,
+      "included_limit": 1,
+      "included_reserved": 0,
+      "included_charged": 1,
+      "usd": 0,
+      "request": "pose2/request.json",
+      "receipt": "pose2/receipt.json",
+      "completion_receipt": "pose2/completion_receipt.json",
+      "source": "pose2/source_frames/downloads.json",
+      "candidate": "pose2/candidate.json",
+      "review": "../evidence/stop_east_pose2/review.mp4",
+      "decision": "Independent art review and root accepted native selection1/2/7; controller360checks/220frames+33seams over30/60/144 accepted2026-10-21. Exact run2 entry/register and original idle; physics fixed, pause and interruptions correct. Camera motion documented, no false full-screenshot equality. Coverage E/source2 only, no production publication or other releases authorized.",
+      "controller_review": "res://docs/evidence/e1_stop_east_pose2_controller_20261021/README.md"
+    },
+    {
+      "name": "run_stop_east_source4_pilot01",
+      "status": "accepted_source4_art_loops12_and_controller_restricted",
+      "included_limit": 1,
+      "included_reserved": 0,
+      "included_charged": 1,
+      "usd": 0,
+      "request": "pose4/request.json",
+      "source_manifest": "pose4/source_manifest.json",
+      "decision": "Coordination accepted independent E4 selection restricted to first2valid stationary loops and real controller339headless/610GPU,15occupied zero-difference seams and7poses at30/60/144. Third stationary loop retained as invalid clock cut, no runtime defect inferred. Coverage now4/64 E0/E2/E4/E6, no normal partial publication.",
+      "job_id": "b0b07041-2f05-4884-8bc7-f2d8232c0f96",
+      "asset_id": "a3c2463c-5966-54c5-9f31-89d0697e140f",
+      "receipt": "pose4/receipt.json",
+      "completion_receipt": "pose4/result_receipt.json",
+      "candidate": "pose4/candidate.json",
+      "review": "../evidence/stop_east_pose4/README.md",
+      "controller_accepted": true,
+      "controller_review": "pose4/independent_controller_review.md",
+      "controller_checks": 610,
+      "controller_frames": 271,
+      "controller_sources": 32
+    },
+    {
+      "name": "run_stop_east_source7_retake02",
+      "status": "independent_temporal_controller_and_coordination_accepted_restricted_E7",
+      "included_limit": 1,
+      "included_reserved": 0,
+      "included_charged": 1,
+      "usd": 0,
+      "request": "pose7/retake02/request.json",
+      "contract": "pose7/retake02/contract.json",
+      "job_id": "eb975116-2209-4d3d-99a4-c8f5af134695",
+      "asset_id": "b60326be-1309-506b-b094-20b6116699e1",
+      "source_manifest": "pose7/retake02/source_manifest.json",
+      "completion_receipt": "pose7/retake02/completion_receipt.json",
+      "candidate": "pose7/retake02/candidate.json",
+      "independent_art_review": "pose7/retake02/independent_temporal_review.md",
+      "independent_controller_review": "pose7/retake02/independent_controller_review.md",
+      "controller_checks": 659,
+      "controller_frames": 328,
+      "controller_sources": 29,
+      "normal_publication": false,
+      "decision": "Own recovery accepted with expression/light variation explicitly reviewed; prior forward0 bridge remains rejected. First E direction covers all8 native releases, total8/64. No other view inherits approval."
+    }
+  ],
+  "scope_note": "All8E releases accepted in authoring/controller, exposed only in AnimationReview.56other direction/release combinations remain, no partial normal publication.4included charged of5,USD0.",
+  "free_authoring": [
+    {
+      "name": "east_source0_one_0070_intermediate",
+      "workbench_id": "fb6544fe-afad-428b-947c-36ec3802a907",
+      "included_cost": 0,
+      "usd": 0,
+      "status": "sequence01_and_controller01_independently_and_coordination_accepted_restricted_E0",
+      "recipe": "pose0/intermediate_recipe.json",
+      "receipt": "pose0/intermediate_receipt.json",
+      "evidence": "../evidence/stop_east_pose0_single/README.md",
+      "scope": "Free local sequence for E/source0 only, using accepted revision02 input and explicit shared E2source7. Controller candidate in memory; no other entry or production publication.",
+      "first_review": "pose0/independent_single_review.md",
+      "revision02_id": "c037f269-6e41-438f-8647-b7fec0e6844a",
+      "revision02_recipe": "pose0/revision02/recipe.json",
+      "revision02_evidence": "../evidence/stop_east_pose0_single/revision02/README.md",
+      "revision02_review": "pose0/revision02/independent_single_review.md",
+      "sequence01": {
+        "status": "author_temporal_controller_independent_and_coordination_accepted_restricted_E0",
+        "candidate": "pose0/sequence_01/candidate.json",
+        "recipe": "pose0/sequence_01/recipe.json",
+        "audit": "pose0/sequence_01/derivation_audit.json",
+        "pre_id": "61f23ab9-3b8b-4db4-b9e6-55d9646251c8",
+        "post_id": "15102bd4-8189-4a82-8426-85a9bfe5939d",
+        "included_cost": 0,
+        "usd": 0,
+        "shared_rest_compatibility_approved": true,
+        "evidence": "../evidence/stop_east_pose0_sequence01/README.md",
+        "movie_sha256": "1eca62a190ab586654ed09efa587446a0bd4695db8d2822c7476a2751a4d719a",
+        "snapshots": 25,
+        "entry_exit_seams_zero": true,
+        "controller_tested": true,
+        "independent_review": "pose0/sequence_01/independent_temporal_review.md",
+        "controller01": {
+          "status": "independent_and_coordination_accepted_restricted_E0",
+          "evidence": "../evidence/stop_east_pose0_controller01/README.md",
+          "checks": 660,
+          "frames": 341,
+          "edge_pngs": 42,
+          "snapshots": 31,
+          "rates": [
+            30,
+            60,
+            144
+          ],
+          "included_cost": 0,
+          "usd": 0,
+          "controller_accepted": true,
+          "movie_sha256": "d3f48464b922d932917d2baf3e6af5fc8896424eeeeaaa3504f5251fe1c1180d",
+          "independent_review": "pose0/controller_01/independent_review.md",
+          "independent_audit": "pose0/controller_01/independent_audit.json",
+          "coordination_acceptance": "Root2026-10-21; coverage E0/E2/E6=3/64; no normal publication"
+        }
+      }
+    },
+    {
+      "name": "east_source1_adjacent_support03",
+      "status": "coordination_and_independent_art_controller_accepted_restricted",
+      "included_cost": 0,
+      "usd": 0,
+      "candidate": "pose1/retake03/candidate.json",
+      "art_review": "pose1/retake03/independent_temporal_review.md",
+      "controller_review": "pose1/retake03/independent_controller_review.md",
+      "controller_checks": 552,
+      "controller_frames": 211,
+      "controller_sources": 30,
+      "publication": "authoring_session_only",
+      "decision": "Original1→original2→reviewedE2 specifically reviewed; two invalid stationary clock takes preserved. Fixed world position, exact entry, pause/interruptions; endpoint sampling limits explicit. Coverage5/64, no automatic transfer to E3/5/7."
+    },
+    {
+      "name": "east_source3_adjacent_support01",
+      "status": "independent_temporal_controller_and_coordination_accepted_restricted",
+      "candidate": "pose3/candidate.json",
+      "included_cost": 0,
+      "usd": 0,
+      "controller_review": "pose3/independent_controller_review.md",
+      "controller_checks": 625,
+      "controller_frames": 262,
+      "controller_sources": 32,
+      "normal_publication": false
+    },
+    {
+      "name": "east_source5_adjacent_support01",
+      "status": "independent_temporal_controller_and_coordination_accepted_restricted",
+      "candidate": "pose5/candidate.json",
+      "included_cost": 0,
+      "usd": 0,
+      "controller_review": "pose5/independent_controller_review.md",
+      "controller_checks": 631,
+      "controller_frames": 290,
+      "controller_sources": 31,
+      "normal_publication": false
+    }
+  ],
+  "restricted_coverage": {
+    "approved_release_pairs": [
+      [
+        "right",
+        0
+      ],
+      [
+        "right",
+        2
+      ],
+      [
+        "right",
+        6
+      ]
+    ],
+    "approved_count": 3,
+    "total_release_pairs": 64,
+    "production_published": false
+  }
+}

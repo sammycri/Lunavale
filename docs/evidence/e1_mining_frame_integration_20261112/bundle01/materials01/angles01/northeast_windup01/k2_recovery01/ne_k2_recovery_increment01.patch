@@ -1,0 +1,286 @@
+diff --git a/scripts/mining_frame_family.gd b/scripts/mining_frame_family.gd
+--- a/scripts/mining_frame_family.gd
++++ b/scripts/mining_frame_family.gd
+@@ -12,6 +12,7 @@
+ const NorthwestWindup = preload("res://scripts/mining_frame_northwest_windup.gd")
+ const Northeast = preload("res://scripts/mining_frame_northeast.gd")
+ const NortheastWindup = preload("res://scripts/mining_frame_northeast_windup.gd")
++const NortheastSmallImpact = preload("res://scripts/mining_frame_northeast_small_impact.gd")
+ const NortheastReach = preload("res://scripts/mining_frame_northeast_reach.gd")
+ const NortheastSupplement = preload("res://scripts/mining_frame_northeast_supplement.gd")
+ const Southeast = preload("res://scripts/mining_frame_southeast.gd")
+@@ -64,6 +65,9 @@
+ var _northeast_windup: Dictionary = {}
+ var _northeast_windup_options: Array[Dictionary] = []
+ var _northeast_windup_selected := false
++var _northeast_small_impact: Dictionary = {}
++var _northeast_small_impact_options: Array[Dictionary] = []
++var _northeast_small_impact_bounds := Rect2()
+ var _northeast_reach_ready := false
+ var _northeast_supplement_ready := false
+ var _northeast_reach: Array = []
+@@ -503,6 +507,8 @@
+ 			next._active_head = variant.head
+ 			if footprint==Vector2i.ONE and not _northeast_windup.is_empty():
+ 				next._northeast_windup_options=_northeast_windup[TIERS[int(intent.tier)]]
++			if footprint==Vector2i.ONE and not _northeast_small_impact.is_empty():
++				next._northeast_small_impact_options=_northeast_small_impact[TIERS[int(intent.tier)]]
+ 	else:
+ 		next._active_frames = _frame_sets[pair]["admitted" if admitted else "free"]
+ 		next._north_follow_ready = _north_follow_ready and admitted and next._direction == "up"
+@@ -774,6 +780,60 @@
+ 	_northeast_reach_ready = true
+ 	_northeast_supplement_ready = supplements
+ 	return {"valid":true}
++
++func configure_northeast_small_impact(resolver: Callable) -> Dictionary:
++	if not _family_ready or _captured or _northeast.is_empty() or not _northeast_small_impact.is_empty():
++		return _invalid("northeast_impact_configuration_conflict")
++	var revised := {}
++	for tier: String in TIERS:
++		var options := NortheastSmallImpact.prepare_options(_northeast[tier].admitted)
++		if options.is_empty():
++			return _invalid("northeast_impact_base_mismatch:"+tier)
++		revised[tier]=options
++	var checked := _read_textures(NortheastSmallImpact.TEXTURES,NortheastSmallImpact.TEXTURE_SIZES,resolver)
++	if not checked.valid:
++		return checked
++	_textures.merge(checked.textures)
++	_northeast_small_impact=revised
++	return {"valid":true}
++
++func choose_northeast_small_impact(geometry: Dictionary, cell: Vector2i, observer: Contact, resolver: Callable) -> bool:
++	if _northeast_small_impact_options.is_empty() or _northeast_small_impact_bounds.has_area() \
++		or _northeast_plan.get("branch")!="admitted" or _northeast_plan.get("footprint")!=Vector2i.ONE \
++		or _northeast_plan.get("cell")!=cell or not NortheastWindup.supports(geometry):
++		return false
++	var impact := _northeast_preparation(contact_seconds())
++	var before := _northeast_preparation(.139)
++	if impact.is_empty() or before.is_empty():
++		return false
++	var baseline := observer.evaluate(impact,impact.get("contact_head",{}),geometry,_intent.origin.y,resolver)
++	if baseline.get("reason_code")!="PresentationRefused:no_closed_pixel_contact":
++		return false
++	var original_frames := _active_frames
++	var original_head := _active_head
++	var windup: Array[Dictionary]=original_frames.filter(func(frame: Dictionary) -> bool: return frame.start_ms<140)
++	_northeast_small_impact_bounds=Grid.rect(cell)
++	for option: Dictionary in _northeast_small_impact_options:
++		_active_frames=windup.duplicate()
++		_active_frames.append_array(option.tail)
++		_active_head=original_head.duplicate(true)
++		_active_head.definition.rotation+=option.turn
++		var poses: Array[Dictionary]=[]
++		for age: float in [.140,.180,.213,.246,.279]:
++			poses.append(_northeast_preparation(age))
++		if poses.any(func(pose: Dictionary) -> bool: return pose.is_empty()):
++			continue
++		if not NortheastSmallImpact.registered_release(poses,option.grips,before.working_edge,impact.working_edge):
++			continue
++		var candidate := observer.evaluate(poses[0],poses[0].get("contact_head",{}),geometry,_intent.origin.y,resolver)
++		if candidate.get("kind") in ["edge","overlap"] and Grid.cell_at(candidate.point)==cell:
++			return true
++	_active_frames=original_frames
++	_active_head=original_head
++	_northeast_small_impact_bounds=Rect2()
++	return false
++
++
+ 
+ func configure_northeast_windup(resolver: Callable) -> Dictionary:
+ 	if not _family_ready or _captured or _northeast.is_empty() or not _northeast_windup.is_empty():
+@@ -945,6 +1005,8 @@
+ 		prepared = Northeast.apply(prepared,_northeast_variants.get(frame.start_ms,{}),_northeast_plan,age,_active_head,live_target)
+ 		if not prepared.valid:
+ 			return _invalid(str(prepared.reason_code))
++		if frame.start_ms==Northeast.CONTACT_MS and _northeast_small_impact_bounds.has_area():
++			prepared["contact_bounds"]=_northeast_small_impact_bounds
+ 		if not _northeast_reach.is_empty():
+ 			if frame.start_ms == Northeast.CONTACT_MS:
+ 				prepared = NortheastReach.apply_impact(prepared,_northeast_reach,_northeast_contact_bounds)
+diff --git a/scripts/mining_frame_northeast_small_impact.gd b/scripts/mining_frame_northeast_small_impact.gd
+new file mode 100644
+--- /dev/null
++++ b/scripts/mining_frame_northeast_small_impact.gd
+@@ -0,0 +1,156 @@
++extends RefCounted
++## Signed small-deposit NE impact and timed recoil.
++const ATLAS := "res://assets/art/action_v6/mining_frame_family_candidate01/northeast_wrist01/impact_recovery.png"
++const ATLAS_COLUMNS := 8
++const TEXTURES := {
++	ATLAS:{"sha256":"4db6978b4dfb0e3d59c4599f24cf7dd52fc9734452f8b41f7334ad2001fe2450",
++		"pixel_sha256":"ed7885d0cb420947eec1be1a570b86e1a399c7d2b92df3df47baad74abac9606"}
++}
++const TEXTURE_SIZES := {ATLAS:Vector2(512,256)}
++const OPTIONS := [
++	[
++		{"slot":0,"degrees":8,"shift":Vector2(0,0),"grips":[Vector2i(36,39), Vector2i(36,40), Vector2i(37,39), Vector2i(37,40)]},
++		{"slot":1,"degrees":8,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++		{"slot":1,"degrees":5.333333,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++		{"slot":1,"degrees":2.666667,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++	],
++	[
++		{"slot":2,"degrees":0,"shift":Vector2(1,0),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++		{"slot":3,"degrees":0,"shift":Vector2(1,0),"grips":[Vector2i(37,40), Vector2i(37,41), Vector2i(38,40), Vector2i(38,41)]},
++		{"slot":3,"degrees":0.0,"shift":Vector2(1,0),"grips":[Vector2i(37,40), Vector2i(37,41), Vector2i(38,40), Vector2i(38,41)]},
++		{"slot":1,"degrees":0.0,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++	],
++	[
++		{"slot":0,"degrees":12,"shift":Vector2(0,0),"grips":[Vector2i(36,39), Vector2i(36,40), Vector2i(37,39), Vector2i(37,40)]},
++		{"slot":1,"degrees":12,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++		{"slot":1,"degrees":8.0,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++		{"slot":1,"degrees":4.0,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++	],
++	[
++		{"slot":4,"degrees":0,"shift":Vector2(1,-1),"grips":[Vector2i(37,38), Vector2i(37,39), Vector2i(38,38), Vector2i(38,39)]},
++		{"slot":5,"degrees":0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++		{"slot":1,"degrees":0.0,"shift":Vector2(0,0),"grips":[Vector2i(36,40), Vector2i(36,41), Vector2i(37,40), Vector2i(37,41)]},
++	],
++	[
++		{"slot":6,"degrees":0,"shift":Vector2(2,0),"grips":[Vector2i(38,39), Vector2i(38,40), Vector2i(39,39), Vector2i(39,40)]},
++		{"slot":7,"degrees":0,"shift":Vector2(2,0),"grips":[Vector2i(38,40), Vector2i(38,41), Vector2i(39,40), Vector2i(39,41)]},
++		{"slot":3,"degrees":0.0,"shift":Vector2(1,0),"grips":[Vector2i(37,40), Vector2i(37,41), Vector2i(38,40), Vector2i(38,41)]},
++		{"slot":3,"degrees":0.0,"shift":Vector2(1,0),"grips":[Vector2i(37,40), Vector2i(37,41), Vector2i(38,40), Vector2i(38,41)]},
++	],
++	[
++		{"slot":8,"degrees":0,"shift":Vector2(1,-2),"grips":[Vector2i(37,37), Vector2i(37,38), Vector2i(38,37), Vector2i(38,38)]},
++		{"slot":9,"degrees":0,"shift":Vector2(1,-2),"grips":[Vector2i(37,38), Vector2i(37,39), Vector2i(38,38), Vector2i(38,39)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++		{"slot":10,"degrees":0.0,"shift":Vector2(0,-1),"grips":[Vector2i(36,39), Vector2i(36,40), Vector2i(37,39), Vector2i(37,40)]},
++	],
++	[
++		{"slot":11,"degrees":0,"shift":Vector2(2,-2),"grips":[Vector2i(38,37), Vector2i(38,38), Vector2i(39,37), Vector2i(39,38)]},
++		{"slot":12,"degrees":0,"shift":Vector2(2,-2),"grips":[Vector2i(38,38), Vector2i(38,39), Vector2i(39,38), Vector2i(39,39)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++	],
++	[
++		{"slot":6,"degrees":12,"shift":Vector2(2,0),"grips":[Vector2i(38,39), Vector2i(38,40), Vector2i(39,39), Vector2i(39,40)]},
++		{"slot":7,"degrees":12,"shift":Vector2(2,0),"grips":[Vector2i(38,40), Vector2i(38,41), Vector2i(39,40), Vector2i(39,41)]},
++		{"slot":3,"degrees":8.0,"shift":Vector2(1,0),"grips":[Vector2i(37,40), Vector2i(37,41), Vector2i(38,40), Vector2i(38,41)]},
++		{"slot":3,"degrees":4.0,"shift":Vector2(1,0),"grips":[Vector2i(37,40), Vector2i(37,41), Vector2i(38,40), Vector2i(38,41)]},
++	],
++	[
++		{"slot":13,"degrees":0,"shift":Vector2(2,-3),"grips":[Vector2i(38,36), Vector2i(38,37), Vector2i(39,36), Vector2i(39,37)]},
++		{"slot":14,"degrees":0,"shift":Vector2(2,-3),"grips":[Vector2i(38,37), Vector2i(38,38), Vector2i(39,37), Vector2i(39,38)]},
++		{"slot":9,"degrees":0.0,"shift":Vector2(1,-2),"grips":[Vector2i(37,38), Vector2i(37,39), Vector2i(38,38), Vector2i(38,39)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++	],
++	[
++		{"slot":15,"degrees":0,"shift":Vector2(2,-4),"grips":[Vector2i(38,35), Vector2i(38,36), Vector2i(39,35), Vector2i(39,36)]},
++		{"slot":16,"degrees":0,"shift":Vector2(2,-4),"grips":[Vector2i(38,36), Vector2i(38,37), Vector2i(39,36), Vector2i(39,37)]},
++		{"slot":17,"degrees":0.0,"shift":Vector2(1,-3),"grips":[Vector2i(37,37), Vector2i(37,38), Vector2i(38,37), Vector2i(38,38)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++	],
++	[
++		{"slot":18,"degrees":0,"shift":Vector2(3,-4),"grips":[Vector2i(39,35), Vector2i(39,36), Vector2i(40,35), Vector2i(40,36)]},
++		{"slot":19,"degrees":0,"shift":Vector2(3,-4),"grips":[Vector2i(39,36), Vector2i(39,37), Vector2i(40,36), Vector2i(40,37)]},
++		{"slot":14,"degrees":0.0,"shift":Vector2(2,-3),"grips":[Vector2i(38,37), Vector2i(38,38), Vector2i(39,37), Vector2i(39,38)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++	],
++	[
++		{"slot":20,"degrees":0,"shift":Vector2(4,-4),"grips":[Vector2i(40,35), Vector2i(40,36), Vector2i(41,35), Vector2i(41,36)]},
++		{"slot":21,"degrees":0,"shift":Vector2(4,-4),"grips":[Vector2i(40,36), Vector2i(40,37), Vector2i(41,36), Vector2i(41,37)]},
++		{"slot":22,"degrees":0.0,"shift":Vector2(3,-3),"grips":[Vector2i(39,37), Vector2i(39,38), Vector2i(40,37), Vector2i(40,38)]},
++		{"slot":5,"degrees":0.0,"shift":Vector2(1,-1),"grips":[Vector2i(37,39), Vector2i(37,40), Vector2i(38,39), Vector2i(38,40)]},
++	],
++	[
++		{"slot":23,"degrees":0,"shift":Vector2(5,-6),"grips":[Vector2i(41,33), Vector2i(41,34), Vector2i(42,33), Vector2i(42,34)]},
++		{"slot":24,"degrees":0,"shift":Vector2(5,-6),"grips":[Vector2i(41,34), Vector2i(41,35), Vector2i(42,34), Vector2i(42,35)]},
++		{"slot":19,"degrees":0.0,"shift":Vector2(3,-4),"grips":[Vector2i(39,36), Vector2i(39,37), Vector2i(40,36), Vector2i(40,37)]},
++		{"slot":12,"degrees":0.0,"shift":Vector2(2,-2),"grips":[Vector2i(38,38), Vector2i(38,39), Vector2i(39,38), Vector2i(39,39)]},
++	],
++]
++const STAGES := [140,180,213,246]
++const RESTORE_MS := 279
++const BODY_PATH := "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas03/body_full.png"
++const MAX_RELEASE_STEP := 4.0
++const MAX_EXTRA_DOWNSWING_STEP := 2.0
++
++static func prepare_options(base: Array) -> Array[Dictionary]:
++	if base.size()<5 or base[2].start_ms!=140 or base[3].start_ms!=180 or base[4].start_ms!=400:
++		return []
++	for index: int in [2,3]:
++		var commands: Array=base[index].commands
++		if commands.size()!=3 or commands[0].kind!="equipment" or commands[0].depth!=-30 \
++			or commands[1].kind!="equipment" or commands[1].depth!=-10 or commands[2].kind!="body" \
++			or commands[2].path!=BODY_PATH or commands[2].source!=Rect2(index*64,0,64,64) \
++			or commands[2].destination.size!=Vector2(54,54):
++			return []
++	var prepared: Array[Dictionary]=[]
++	for option: Array in OPTIONS:
++		var tail: Array[Dictionary]=[]
++		var registrations: Array=[]
++		for index: int in range(STAGES.size()):
++			var spec: Dictionary=option[index]
++			tail.append(_frame(base[2 if index==0 else 3],spec,STAGES[index]))
++			registrations.append(spec.grips)
++		var restored: Dictionary=base[3].duplicate()
++		restored.start_ms=RESTORE_MS
++		tail.append(restored)
++		for index: int in range(4,base.size()):
++			tail.append(base[index])
++		prepared.append({"tail":tail,"turn":deg_to_rad(option[0].degrees),"grips":registrations})
++	return prepared
++
++static func registered_release(poses: Array[Dictionary], registrations: Array,
++		preparation_edge: Vector2, base_impact_edge: Vector2) -> bool:
++	for index: int in range(STAGES.size()):
++		var pose := poses[index]
++		if pose.get("start_ms",-1)!=STAGES[index] or pose.get("commands",[]).size()!=3:
++			return false
++		var gear: Dictionary=pose.commands[0]
++		var body: Dictionary=pose.commands[2]
++		if Vector2i(Vector2(gear.origin)-body.destination.position) not in registrations[index]:
++			return false
++	if preparation_edge.distance_to(poses[0].working_edge) \
++		>preparation_edge.distance_to(base_impact_edge)+MAX_EXTRA_DOWNSWING_STEP:
++		return false
++	for index: int in range(1,poses.size()):
++		var previous: Vector2=poses[index-1].working_edge
++		if previous.distance_to(poses[index].working_edge)>MAX_RELEASE_STEP:
++			return false
++	return true
++
++static func _frame(base: Dictionary, spec: Dictionary, start_ms: int) -> Dictionary:
++	var frame := base.duplicate(true)
++	var angle := deg_to_rad(float(spec.degrees))
++	var slot: int=spec.slot
++	var cell := Vector2(slot % ATLAS_COLUMNS,int(slot / float(ATLAS_COLUMNS)))*64.0
++	frame.start_ms=start_ms
++	frame.working_edge=Vector2(frame.working_edge).rotated(angle)
++	for command: Dictionary in frame.commands:
++		if command.kind=="equipment":
++			command.origin+=spec.shift
++			command.rotation+=angle
++		else:
++			command.path=ATLAS
++			command.source=Rect2(cell,Vector2(64,64))
++	return frame
++
+diff --git a/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py b/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py
+--- a/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py
++++ b/docs/evidence/e1_mining_frame_integration_20261112/bundle01/follow02/prepare_follows02.py
+@@ -56,6 +56,7 @@
+ 			"up_right":
+ 				if size==Vector2i.ONE:
+ 					family.choose_northeast_windup(geometry,_mining_frame_contact,resolver)
++					family.choose_northeast_small_impact(geometry,admission.cell,_mining_frame_contact,resolver)
+ 					return
+ 				family.choose_northeast_reach(geometry,admission.cell,_frame_observe_target(resource,geometry),_mining_frame_contact,resolver)
+ 		return
+@@ -113,8 +114,12 @@
+         fixture = CHANGE(fixture,'\tvar snapshot: Dictionary = main.mining_family_production_snapshot()','''	var wrist: Dictionary = load_fixture.family.configure_northeast_windup(main.art.motion_texture)
+ 	if not _check(wrist.get("valid",false),"Candidate northeast preparation atlas matches its signed bytes: "+str(wrist)):
+ 		return false
++	var impact: Dictionary = load_fixture.family.configure_northeast_small_impact(main.art.motion_texture)
++	if not _check(impact.get("valid",false),"Candidate northeast impact and recovery atlas matches its signed bytes: "+str(impact)):
++		return false
+ 	var snapshot: Dictionary = main.mining_family_production_snapshot()''')
+-        extra = (*extra, ROOT/"scripts/mining_frame_northeast_windup.gd", CUFF.parent.parent/"northeast_wrist01/windup_stone_corridors.png")
++        extra = (*extra, ROOT/"scripts/mining_frame_northeast_windup.gd", ROOT/"scripts/mining_frame_northeast_small_impact.gd",
++                 CUFF.parent.parent/"northeast_wrist01/windup_stone_corridors.png", CUFF.parent.parent/"northeast_wrist01/impact_recovery.png")
+         for method in ("configure_northwest_w03", "configure_northeast_reach"):
+             fixture = CHANGE(fixture,f"{method}(main.art.motion_texture)",f"{method}(main.art.motion_texture,true)")
+         extra = (*extra, ROOT/"scripts/mining_frame_northwest_windup.gd", ROOT/"scripts/mining_frame_northeast_supplement.gd",

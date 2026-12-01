@@ -1,0 +1,1058 @@
+{
+  "source_workbench_id": "3a995d02-b658-4869-90ad-dbb5fcb00585",
+  "source_sha256": "0656a82c4ffd3ceee4e99faa18f03d595e0c2f1f97c69672be77ae8b0df37190",
+  "phase": 0.16,
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "scale": 0.8392857142857143,
+  "near": {
+    "shoulder": [
+      32.208,
+      30.104
+    ],
+    "elbow_projected": [
+      25.42885599887239,
+      30.06145539997032
+    ],
+    "hand": [
+      25.5341262817383,
+      21.4004936218262
+    ],
+    "latent_elbow_depth": 1.8142206505780554,
+    "plane_roll_degrees": 161.28,
+    "actual_upper": 7.0178344238090995,
+    "actual_forearm": 8.84956141986211,
+    "projected_upper": 6.7792775006645165,
+    "projected_forearm": 8.66160151212973,
+    "projected_lengths_do_not_exceed_real": true,
+    "internal_elbow_degrees": 86.64310904544179
+  },
+  "far": {
+    "shoulder": [
+      35.0,
+      32.0
+    ],
+    "elbow_projected": [
+      40.886587634930905,
+      26.491090306033456
+    ],
+    "hand": [
+      35.3593063354492,
+      21.7372016906738
+    ],
+    "latent_elbow_depth": 0.0,
+    "plane_roll_degrees": 0.0,
+    "actual_upper": 8.06225774829855,
+    "actual_forearm": 7.290424921144606,
+    "projected_upper": 8.06225774829855,
+    "projected_forearm": 7.290424921144607,
+    "projected_lengths_do_not_exceed_real": true,
+    "internal_elbow_degrees": 83.79982959800944
+  },
+  "tip": [
+    15.1999998092651,
+    -28.2000007629395
+  ],
+  "rotation_degrees": 78.00000000000017,
+  "secondary_active": false,
+  "head_and_torso_unchanged": "../../preparation_phase020/revision02/head.png and torso_legs.png",
+  "operations": [
+    {
+      "name": "far_upper_outline",
+      "polygon": [
+        [
+          33,
+          32
+        ],
+        [
+          36,
+          34
+        ],
+        [
+          39,
+          31
+        ],
+        [
+          43,
+          28
+        ],
+        [
+          43,
+          25
+        ],
+        [
+          41,
+          23
+        ],
+        [
+          38,
+          25
+        ],
+        [
+          35,
+          28
+        ]
+      ],
+      "rgba": "#0c1418ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "far_upper_cloth",
+      "polygon": [
+        [
+          35,
+          31
+        ],
+        [
+          36,
+          32
+        ],
+        [
+          39,
+          29
+        ],
+        [
+          41,
+          27
+        ],
+        [
+          41,
+          25
+        ],
+        [
+          39,
+          26
+        ],
+        [
+          37,
+          29
+        ]
+      ],
+      "rgba": "#1c4949ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "far_upper_light",
+      "polygon": [
+        [
+          36,
+          30
+        ],
+        [
+          38,
+          29
+        ],
+        [
+          40,
+          27
+        ],
+        [
+          40,
+          26
+        ],
+        [
+          39,
+          27
+        ],
+        [
+          37,
+          29
+        ]
+      ],
+      "rgba": "#255650ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "far_forearm_outline",
+      "polygon": [
+        [
+          39,
+          29
+        ],
+        [
+          43,
+          27
+        ],
+        [
+          42,
+          24
+        ],
+        [
+          38,
+          20
+        ],
+        [
+          35,
+          18
+        ],
+        [
+          32,
+          20
+        ],
+        [
+          34,
+          24
+        ],
+        [
+          37,
+          27
+        ]
+      ],
+      "rgba": "#0c1418ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_forearm_cloth",
+      "polygon": [
+        [
+          40,
+          27
+        ],
+        [
+          41,
+          26
+        ],
+        [
+          40,
+          24
+        ],
+        [
+          37,
+          21
+        ],
+        [
+          35,
+          20
+        ],
+        [
+          34,
+          21
+        ],
+        [
+          36,
+          24
+        ],
+        [
+          38,
+          26
+        ]
+      ],
+      "rgba": "#1e5151ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_forearm_light",
+      "polygon": [
+        [
+          40,
+          25
+        ],
+        [
+          38,
+          23
+        ],
+        [
+          36,
+          21
+        ],
+        [
+          35,
+          21
+        ],
+        [
+          37,
+          24
+        ],
+        [
+          39,
+          26
+        ]
+      ],
+      "rgba": "#255650ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_cuff_outline",
+      "polygon": [
+        [
+          35,
+          22
+        ],
+        [
+          37,
+          20
+        ],
+        [
+          40,
+          23
+        ],
+        [
+          39,
+          25
+        ],
+        [
+          37,
+          26
+        ],
+        [
+          34,
+          24
+        ]
+      ],
+      "rgba": "#7e572eff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_cuff",
+      "polygon": [
+        [
+          36,
+          22
+        ],
+        [
+          37,
+          22
+        ],
+        [
+          39,
+          23
+        ],
+        [
+          38,
+          24
+        ],
+        [
+          37,
+          24
+        ],
+        [
+          35,
+          23
+        ]
+      ],
+      "rgba": "#b9994cff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_cuff_cream",
+      "polygon": [
+        [
+          36,
+          23
+        ],
+        [
+          39,
+          23
+        ],
+        [
+          39,
+          24
+        ],
+        [
+          36,
+          24
+        ]
+      ],
+      "rgba": "#edcfa4ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_palm_outline",
+      "polygon": [
+        [
+          33,
+          19
+        ],
+        [
+          36,
+          19
+        ],
+        [
+          39,
+          21
+        ],
+        [
+          38,
+          24
+        ],
+        [
+          36,
+          26
+        ],
+        [
+          33,
+          24
+        ],
+        [
+          31,
+          21
+        ]
+      ],
+      "rgba": "#190a07ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_palm_shadow",
+      "polygon": [
+        [
+          34,
+          20
+        ],
+        [
+          36,
+          20
+        ],
+        [
+          38,
+          22
+        ],
+        [
+          37,
+          24
+        ],
+        [
+          35,
+          25
+        ],
+        [
+          33,
+          23
+        ],
+        [
+          32,
+          21
+        ]
+      ],
+      "rgba": "#dc6c36ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_palm_skin",
+      "polygon": [
+        [
+          34,
+          20
+        ],
+        [
+          36,
+          21
+        ],
+        [
+          37,
+          22
+        ],
+        [
+          36,
+          24
+        ],
+        [
+          34,
+          23
+        ],
+        [
+          33,
+          21
+        ]
+      ],
+      "rgba": "#fdb77dff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_fingers",
+      "polygon": [
+        [
+          34,
+          20
+        ],
+        [
+          38,
+          20
+        ],
+        [
+          38,
+          21
+        ],
+        [
+          34,
+          21
+        ]
+      ],
+      "rgba": "#fac891ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_palm",
+      "polygon": [
+        [
+          34,
+          21
+        ],
+        [
+          38,
+          21
+        ],
+        [
+          38,
+          22
+        ],
+        [
+          34,
+          22
+        ]
+      ],
+      "rgba": "#fac891ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_lower_palm",
+      "polygon": [
+        [
+          34,
+          22
+        ],
+        [
+          38,
+          22
+        ],
+        [
+          38,
+          23
+        ],
+        [
+          34,
+          23
+        ]
+      ],
+      "rgba": "#fac891ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "far_free_thumb",
+      "polygon": [
+        [
+          35,
+          23
+        ],
+        [
+          37,
+          23
+        ],
+        [
+          37,
+          24
+        ],
+        [
+          35,
+          24
+        ]
+      ],
+      "rgba": "#ffa36cff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_upper_outline",
+      "polygon": [
+        [
+          32,
+          27
+        ],
+        [
+          35,
+          30
+        ],
+        [
+          32,
+          33
+        ],
+        [
+          25,
+          33
+        ],
+        [
+          22,
+          31
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          30,
+          28
+        ]
+      ],
+      "rgba": "#0c1418ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "near_upper_cloth",
+      "polygon": [
+        [
+          31,
+          29
+        ],
+        [
+          33,
+          30
+        ],
+        [
+          31,
+          32
+        ],
+        [
+          26,
+          32
+        ],
+        [
+          24,
+          30
+        ],
+        [
+          24,
+          29
+        ],
+        [
+          27,
+          29
+        ]
+      ],
+      "rgba": "#1c4949ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "near_upper_light",
+      "polygon": [
+        [
+          27,
+          28
+        ],
+        [
+          31,
+          29
+        ],
+        [
+          32,
+          30
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          26,
+          30
+        ],
+        [
+          24,
+          29
+        ]
+      ],
+      "rgba": "#255650ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "near_elbow_volume",
+      "polygon": [
+        [
+          23,
+          28
+        ],
+        [
+          26,
+          27
+        ],
+        [
+          29,
+          29
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          25,
+          33
+        ],
+        [
+          23,
+          31
+        ]
+      ],
+      "rgba": "#143337ff",
+      "grip_foreground": false
+    },
+    {
+      "name": "near_forearm_outline",
+      "polygon": [
+        [
+          23,
+          31
+        ],
+        [
+          28,
+          31
+        ],
+        [
+          29,
+          27
+        ],
+        [
+          28,
+          22
+        ],
+        [
+          26,
+          19
+        ],
+        [
+          23,
+          21
+        ],
+        [
+          22,
+          27
+        ]
+      ],
+      "rgba": "#0c1418ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_forearm_cloth",
+      "polygon": [
+        [
+          24,
+          29
+        ],
+        [
+          26,
+          29
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          23,
+          28
+        ]
+      ],
+      "rgba": "#1e5151ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_forearm_light",
+      "polygon": [
+        [
+          24,
+          28
+        ],
+        [
+          25,
+          27
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          25,
+          23
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          23,
+          28
+        ]
+      ],
+      "rgba": "#255650ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_cuff_outline",
+      "polygon": [
+        [
+          23,
+          24
+        ],
+        [
+          25,
+          22
+        ],
+        [
+          28,
+          23
+        ],
+        [
+          29,
+          25
+        ],
+        [
+          27,
+          27
+        ],
+        [
+          24,
+          27
+        ]
+      ],
+      "rgba": "#7e572eff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_cuff",
+      "polygon": [
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          27,
+          24
+        ],
+        [
+          27,
+          26
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "rgba": "#b9994cff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_cuff_cream",
+      "polygon": [
+        [
+          24,
+          24
+        ],
+        [
+          27,
+          24
+        ],
+        [
+          27,
+          25
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "rgba": "#edcfa4ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_palm_outline",
+      "polygon": [
+        [
+          24,
+          18
+        ],
+        [
+          27,
+          18
+        ],
+        [
+          29,
+          20
+        ],
+        [
+          29,
+          23
+        ],
+        [
+          27,
+          25
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          22,
+          21
+        ],
+        [
+          23,
+          19
+        ]
+      ],
+      "rgba": "#190a07ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_palm_shadow",
+      "polygon": [
+        [
+          25,
+          19
+        ],
+        [
+          27,
+          19
+        ],
+        [
+          28,
+          21
+        ],
+        [
+          28,
+          23
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          24,
+          23
+        ],
+        [
+          23,
+          21
+        ]
+      ],
+      "rgba": "#dc6c36ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_palm_skin",
+      "polygon": [
+        [
+          25,
+          19
+        ],
+        [
+          27,
+          20
+        ],
+        [
+          27,
+          22
+        ],
+        [
+          26,
+          23
+        ],
+        [
+          24,
+          22
+        ],
+        [
+          24,
+          20
+        ]
+      ],
+      "rgba": "#fdb77dff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_grip_upper",
+      "polygon": [
+        [
+          24,
+          20
+        ],
+        [
+          28,
+          20
+        ],
+        [
+          28,
+          21
+        ],
+        [
+          24,
+          21
+        ]
+      ],
+      "rgba": "#fac891ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_grip_palm",
+      "polygon": [
+        [
+          24,
+          21
+        ],
+        [
+          28,
+          21
+        ],
+        [
+          28,
+          22
+        ],
+        [
+          24,
+          22
+        ]
+      ],
+      "rgba": "#fac891ff",
+      "grip_foreground": true
+    },
+    {
+      "name": "near_thumb",
+      "polygon": [
+        [
+          25,
+          22
+        ],
+        [
+          27,
+          22
+        ],
+        [
+          27,
+          23
+        ],
+        [
+          25,
+          23
+        ]
+      ],
+      "rgba": "#ffa36cff",
+      "grip_foreground": true
+    }
+  ],
+  "included_cost": 0,
+  "usd": 0,
+  "scope": "One of exactly three authorized initial free prefix poses. Static/partial chronology only; unfilled 2px coverage gaps persist."
+}

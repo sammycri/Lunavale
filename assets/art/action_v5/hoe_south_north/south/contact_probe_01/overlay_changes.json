@@ -1,0 +1,148 @@
+[
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "background_body",
+    "selector": {
+      "kind": "rectangle",
+      "region": [
+        0,
+        0,
+        95,
+        111
+      ]
+    },
+    "reason": "Select full canvas for a separate exact hand overlay; body source remains intact."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "background_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          44,
+          49
+        ],
+        [
+          49,
+          49
+        ],
+        [
+          51,
+          52
+        ],
+        [
+          50,
+          54
+        ],
+        [
+          46,
+          56
+        ],
+        [
+          43,
+          56
+        ],
+        [
+          40,
+          54
+        ],
+        [
+          40,
+          52
+        ],
+        [
+          43,
+          52
+        ]
+      ]
+    },
+    "reason": "Keep inspected upper closed hand and connected cuff around primary grip48,53.787."
+  },
+  {
+    "operation": "select_mask",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "name": "background_body",
+    "combine": "subtract",
+    "selector": {
+      "kind": "polygon",
+      "points": [
+        [
+          46,
+          60
+        ],
+        [
+          51,
+          60
+        ],
+        [
+          53,
+          62
+        ],
+        [
+          51,
+          65
+        ],
+        [
+          49,
+          67
+        ],
+        [
+          45,
+          67
+        ],
+        [
+          43,
+          65
+        ],
+        [
+          43,
+          62
+        ]
+      ]
+    },
+    "reason": "Keep inspected lower closed hand and cuff around secondary grip48,65.787."
+  },
+  {
+    "operation": "brush",
+    "layer": "image",
+    "frames": [
+      1
+    ],
+    "mask": "background_body",
+    "points": [
+      [
+        16,
+        16
+      ],
+      [
+        80,
+        16
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        16,
+        80
+      ]
+    ],
+    "size": 64,
+    "shape": "square",
+    "mode": "erase",
+    "reason": "Erase all pixels outside the two authored hand and cuff selections; preserve every remaining source pixel at exactly its original coordinate."
+  }
+]

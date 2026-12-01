@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_southeast_source7_CPU_proposal01",
+  "direction": "down_right",
+  "source_frame": 7,
+  "duration_seconds": 0.185,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/down_right/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/down_right/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          44.0,
+          43.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.24324324324324326,
+      0.5945945945945946
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        7
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R7",
+      "W7",
+      "Idle"
+    ],
+    "holds_ms": [
+      45,
+      65,
+      75
+    ],
+    "reason": "R7 SE encerra a outra metade com pé já baixo e contrabraços ainda afastados. W7 SE abaixa os braços e mantém a sobreposição das botas da própria vista antes de idle. Run7 e W7 usam registro(0,2); idle mantém o seu0,0. A alternativa W4 é mais estendida e muda a abertura do pé; não foi imposta por analogia a NW/NE. R0 reabre o ciclo e foi excluído.",
+    "open_visual_gate": "Run7/W7/idle têm alpha inferior0px e topo−52→−54→−55px. Ver se braços/torso estendem progressivamente sem salto, encolhimento de membro, tesoura ou arrasto. W7→idle precisa fechar apoio sem outra passada. A mudança de olhos/franja é risco explícito de identidade, sem promessa de corrigir por duração.",
+    "scope": "Own SE source-specific hypothesis only; no artistic/controller acceptance or NE/NW approval transfer.",
+    "clock_authored_not_reference_measured": true,
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false
+  }
+}

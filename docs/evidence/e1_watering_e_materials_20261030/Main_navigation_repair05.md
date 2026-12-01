@@ -1,0 +1,11 @@
+# Main rega E×4 — correção de navegação05
+
+O headless04 executou os36casos mecânicos com sucesso. Sua falha começou no retorno ao jogo após o primeiro grupo de guardas: o save privado já existia, então o botão Nova história abriu a confirmação normal **Um novo começo**. O teste tentou abrir o prólogo sem antes confirmar **Iniciar nova jornada**. A confirmação permanecia aberta e306verificações posteriores falharam em cascata. Os resultados e fontes04 permanecem intactos; isso não foi defeito de arte, plantio ou custo.
+
+O sucessor `tests/test_watering_east_current05.gd` acrescenta a navegação real dessa confirmação. Primeiro valida o namespace criado exclusivamente para esta execução e a igualdade exata do `save_override` com seu `state.json`. Só então consulta `Game.has_save()`. Após Nova história, somente um save privado existente e a tela de confirmação esperada permitem ativar Iniciar nova jornada, pelos eventos reais do driver. Depois verifica o prólogo, usa Abrir a porta e exige jogo ativo antes do próximo tier. Cada transição preserva um registro de telas, títulos e botões, sem invocar callbacks do Main diretamente.
+
+Nenhum save é apagado; nenhum save pessoal é consultado; nenhum Game/Main/runtime/arte/gear foi modificado. As29funções anteriores fora de `_run` e `_hashes` permanecem literalmente iguais, incluindo todos os oráculos, ações, casos e guardas. A matriz continua36casos, e os nove grupos de guardas continuam nos quatro tiers. O relógio420/210, fluxo210–290 e todos os testes de consumo, efeito, energia, pausa e emendas permanecem literais.
+
+Se uma transição de menus falhar,05 registra a etapa e interrompe os grupos dependentes, conserva todas as falhas e encerra com gate incompleto/reprovado. A exigência de36guardas continua ativa. Isso evita repetir ações contra uma janela de confirmação, sem transformar testes não executados em sucesso.
+
+`Main05_source_proof.json` comprova a preservação dos blocos anteriores. O novo freeze05 exige os1186pins de04 exatos e acrescenta apenas os arquivos sucessores/proveniência da falha. O teste nativo ainda deve ser executado centralmente: primeiro36casos headless05, depois12casos válidos GPU05. Não executei Godot.

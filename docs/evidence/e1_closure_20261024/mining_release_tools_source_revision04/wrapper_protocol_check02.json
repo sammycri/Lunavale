@@ -1,0 +1,52 @@
+{
+  "Results": [
+    {
+      "LogSha256": "23e5626c1a859c432340084d9b696d7ab50af25f0dbbcf1f0636b2c6f5d710a4",
+      "HasDiagnostic": false,
+      "Log": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\docs\\evidence\\e1_closure_20261024\\mining_release_tools_source_revision04\\protocol02_python_pass.log",
+      "ExitCode": 0
+    },
+    {
+      "LogSha256": "88e596c68f549dbbf8050dfaae621ad8e5e02cdb318858f6a478ade03292d153",
+      "HasDiagnostic": true,
+      "Log": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\docs\\evidence\\e1_closure_20261024\\mining_release_tools_source_revision04\\protocol02_python_warning.log",
+      "ExitCode": 0
+    },
+    {
+      "LogSha256": "83b153296543805f3fb51a82c41dac72a26d44bf2ed44cb85870bc1f4add476e",
+      "HasDiagnostic": false,
+      "Log": "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\docs\\evidence\\e1_closure_20261024\\mining_release_tools_source_revision04\\protocol02_missing_native.log",
+      "ExitCode": -1
+    }
+  ],
+  "GodotInvoked": false,
+  "Schema": "wrapper04_native_protocol_check02",
+  "Installed": false,
+  "Scope": "Only corrected single recorded-process function loaded from AST; command selected explicitly first as corrected resolver. No wrapper top-level/editor/worker/suites ran.",
+  "Checks": [
+    {
+      "Passed": true,
+      "Name": "PowerShell AST"
+    },
+    {
+      "Passed": true,
+      "Name": "Direct native Python returns exit0"
+    },
+    {
+      "Passed": true,
+      "Name": "Quoted argv preserves spaces"
+    },
+    {
+      "Passed": true,
+      "Name": "stderr fully retained"
+    },
+    {
+      "Passed": true,
+      "Name": "Warning makes diagnostic flag"
+    },
+    {
+      "Passed": true,
+      "Name": "Launch failure is not successful exit"
+    }
+  ]
+}

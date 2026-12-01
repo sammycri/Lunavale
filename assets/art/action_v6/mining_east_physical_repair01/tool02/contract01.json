@@ -1,0 +1,257 @@
+{
+  "scope": "Native E2/E3 continuous steel plane02 preparation, no real raster or artistic approval",
+  "native_view_id": "east-physical02",
+  "baseline_fixture": "res://assets/art/action_v6/mining_east_physical_repair01/fixture_pending01.json",
+  "baseline_fixture_sha256": "2297d5aeaaf35f405daa487a9d5f475d3dff4fa06f3afd2a8dd28ce0dcbf7f02",
+  "baseline_request": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/request01.json",
+  "baseline_request_sha256": "3dde2a7b300a31970963dd2ab04cd7c742b029e1f66f756a1e8e55b42f2cde49",
+  "baseline_PNG": "res://assets/art/action_v6/mining_east_physical_repair01/tool01/native_sources01/east-physical01/full.png",
+  "baseline_PNG_sha256": "504388d7100786560c61352f4b7997d4d4c1bcb6dda67cbdcf2cc8f7af953178",
+  "slot": [
+    40,
+    56
+  ],
+  "frame_count": 5,
+  "native_transport_ms": [
+    100,
+    40,
+    40,
+    220,
+    80
+  ],
+  "gameplay_duration_contact_ms": [
+    475,
+    140
+  ],
+  "changed_ops": {
+    "contact2_3": {
+      "op7": "old highlight path steel_light to steel_mid; final connected4pixel accent applied after plane",
+      "op10": "opposite-point accent steel_light to steel_mid, same path/geometry",
+      "op13": "eye accent steel_light to steel_dark, same path/geometry",
+      "op15": "new explicit contiguous mid plane plus short connected highlight; every authored point inside existing real opaque alpha"
+    }
+  },
+  "visible_plane_rows": {
+    "6": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "7": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "8": [
+      12,
+      13,
+      14
+    ],
+    "9": [
+      11,
+      12
+    ],
+    "10": [
+      11,
+      12
+    ],
+    "11": [
+      12,
+      13
+    ],
+    "12": [
+      12,
+      13
+    ]
+  },
+  "plane_and_accent_points": [
+    [
+      13,
+      6,
+      "steel_mid"
+    ],
+    [
+      14,
+      6,
+      "steel_mid"
+    ],
+    [
+      15,
+      6,
+      "steel_mid"
+    ],
+    [
+      16,
+      6,
+      "steel_mid"
+    ],
+    [
+      17,
+      6,
+      "steel_mid"
+    ],
+    [
+      18,
+      6,
+      "steel_mid"
+    ],
+    [
+      19,
+      6,
+      "steel_mid"
+    ],
+    [
+      12,
+      7,
+      "steel_mid"
+    ],
+    [
+      13,
+      7,
+      "steel_mid"
+    ],
+    [
+      14,
+      7,
+      "steel_mid"
+    ],
+    [
+      15,
+      7,
+      "steel_mid"
+    ],
+    [
+      16,
+      7,
+      "steel_mid"
+    ],
+    [
+      17,
+      7,
+      "steel_mid"
+    ],
+    [
+      12,
+      8,
+      "steel_mid"
+    ],
+    [
+      13,
+      8,
+      "steel_mid"
+    ],
+    [
+      14,
+      8,
+      "steel_mid"
+    ],
+    [
+      11,
+      9,
+      "steel_mid"
+    ],
+    [
+      12,
+      9,
+      "steel_mid"
+    ],
+    [
+      11,
+      10,
+      "steel_mid"
+    ],
+    [
+      12,
+      10,
+      "steel_mid"
+    ],
+    [
+      12,
+      11,
+      "steel_mid"
+    ],
+    [
+      13,
+      11,
+      "steel_mid"
+    ],
+    [
+      12,
+      12,
+      "steel_mid"
+    ],
+    [
+      13,
+      12,
+      "steel_mid"
+    ],
+    [
+      12,
+      8,
+      "steel_light"
+    ],
+    [
+      13,
+      7,
+      "steel_light"
+    ],
+    [
+      14,
+      6,
+      "steel_light"
+    ],
+    [
+      15,
+      6,
+      "steel_light"
+    ]
+  ],
+  "mass": "Continuous2px steel face on rows9-12,3px on8,6px on7,7px on6; overlap across the bend, not a terminal recolor only. Last18/19 taper into one final ink point20,6.",
+  "expected_alpha_delta": 0,
+  "terminal_expected": {
+    "edge": [
+      20,
+      6
+    ],
+    "only_final_point_ink": true,
+    "penultimate18_19_mid": true,
+    "actual_raster_not_yet_verified": true
+  },
+  "literal_invariants": [
+    "raised/advance/recover all operations",
+    "default node and frame schedule",
+    "shaft operations0..4",
+    "main blade outer polygon and steel_mid base polygon5/6",
+    "opposite-point outline/base8/9",
+    "eye outline/base11/12 and woodcap14",
+    "P14,32 / S14,24 and short butt",
+    "40x56 crops and depth segments",
+    "current body/rig/gameplay clock/canonical contact_native"
+  ],
+  "post_raster_checks": [
+    "allRGBA K0/K1/K4 equal real01",
+    "alpha mask all5 exactly real01",
+    "NPZ recomposition allRGBA",
+    "P/S/wood/shaft literal except old two eye-front differences already present in01",
+    "only final tip20,6 ink;18/19,y6 continuous steel",
+    "no bright independent collar/counterpoint islands",
+    "1x/4x composed5poses+idle solid pickaxe volume rather than prongs"
+  ],
+  "budget": {
+    "native_operations_max": 1,
+    "AI_generations": 0,
+    "USD": 0,
+    "automatic_retry": false
+  },
+  "PNG_generated_locally": false,
+  "service_called": false,
+  "artistic_approval": false,
+  "publication": false
+}

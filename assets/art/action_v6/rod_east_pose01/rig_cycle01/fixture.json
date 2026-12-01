@@ -1,0 +1,458 @@
+{
+  "schema": "lv_rod_e_cast_hold_source02",
+  "scope": "E starter source casting480ms then static hold. Not FishingSession/Main/exit-reel/tier family.",
+  "canvas": [
+    64,
+    64
+  ],
+  "pivot": [
+    32,
+    60
+  ],
+  "registration_offset": [
+    0,
+    0
+  ],
+  "scale_height": 56,
+  "target_height": 47,
+  "direction": "right",
+  "tier": 0,
+  "cast_duration_ms": 480,
+  "hold_after_ms": 480,
+  "release_pose_cue_ms": 270,
+  "source_start_ms": [
+    0,
+    50,
+    110,
+    190,
+    270,
+    350,
+    420,
+    480
+  ],
+  "preview_GIF_durations_ms": [
+    50,
+    60,
+    80,
+    80,
+    80,
+    70,
+    60,
+    100
+  ],
+  "preview_GIF_tail_ms": 100,
+  "preview_GIF_repeats_are_not_runtime_recasts": true,
+  "layer_order": [
+    "body",
+    "rod",
+    "head",
+    "fararm",
+    "neararm"
+  ],
+  "frames": [
+    {
+      "id": "rod-e-cast-K0",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K002",
+      "start_ms": 0,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/body_K0.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K0.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K0.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K0.png"
+      },
+      "anchors": {
+        "primary": [
+          28,
+          46
+        ],
+        "support": [
+          31,
+          40
+        ],
+        "reel": [
+          25,
+          48
+        ],
+        "line_tip": [
+          46,
+          12
+        ],
+        "butt": [
+          26,
+          50
+        ],
+        "secondary_active": false
+      },
+      "primary_hand": [
+        28,
+        46
+      ],
+      "secondary_hand": [
+        36,
+        36
+      ],
+      "secondary_active": false,
+      "primary_hand_layer": "body"
+    },
+    {
+      "id": "rod-e-cast-K1",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K102",
+      "start_ms": 50,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K1.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K1.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K1.png"
+      },
+      "anchors": {
+        "primary": [
+          34,
+          40
+        ],
+        "support": [
+          35,
+          35
+        ],
+        "reel": [
+          31,
+          43
+        ],
+        "line_tip": [
+          42,
+          4
+        ],
+        "butt": [
+          33,
+          45
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        34,
+        40
+      ],
+      "secondary_hand": [
+        35,
+        35
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    },
+    {
+      "id": "rod-e-cast-K2",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K202",
+      "start_ms": 110,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/rod.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/fararm.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/neararm.png"
+      },
+      "anchors": {
+        "primary": [
+          37,
+          36
+        ],
+        "support": [
+          32,
+          33
+        ],
+        "reel": [
+          39,
+          40
+        ],
+        "line_tip": [
+          6,
+          18
+        ],
+        "butt": [
+          40,
+          38
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        37,
+        36
+      ],
+      "secondary_hand": [
+        32,
+        33
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    },
+    {
+      "id": "rod-e-cast-K3",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K302",
+      "start_ms": 190,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K3.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K3.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K3.png"
+      },
+      "anchors": {
+        "primary": [
+          38,
+          36
+        ],
+        "support": [
+          37,
+          31
+        ],
+        "reel": [
+          35,
+          40
+        ],
+        "line_tip": [
+          32,
+          2
+        ],
+        "butt": [
+          39,
+          41
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        38,
+        36
+      ],
+      "secondary_hand": [
+        37,
+        31
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    },
+    {
+      "id": "rod-e-cast-K4",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K402",
+      "start_ms": 270,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K4.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K4.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K4.png"
+      },
+      "anchors": {
+        "primary": [
+          40,
+          36
+        ],
+        "support": [
+          44,
+          32
+        ],
+        "reel": [
+          37,
+          40
+        ],
+        "line_tip": [
+          61,
+          12
+        ],
+        "butt": [
+          36,
+          41
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        40,
+        36
+      ],
+      "secondary_hand": [
+        44,
+        32
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    },
+    {
+      "id": "rod-e-cast-K5",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K502",
+      "start_ms": 350,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K5.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K5.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K5.png"
+      },
+      "anchors": {
+        "primary": [
+          39,
+          40
+        ],
+        "support": [
+          43,
+          35
+        ],
+        "reel": [
+          36,
+          44
+        ],
+        "line_tip": [
+          61,
+          12
+        ],
+        "butt": [
+          35,
+          45
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        39,
+        40
+      ],
+      "secondary_hand": [
+        43,
+        35
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    },
+    {
+      "id": "rod-e-cast-K6",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K602",
+      "start_ms": 420,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K6.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K6.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K6.png"
+      },
+      "anchors": {
+        "primary": [
+          38,
+          40
+        ],
+        "support": [
+          42,
+          35
+        ],
+        "reel": [
+          35,
+          44
+        ],
+        "line_tip": [
+          60,
+          10
+        ],
+        "butt": [
+          35,
+          45
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        38,
+        40
+      ],
+      "secondary_hand": [
+        42,
+        35
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    },
+    {
+      "id": "rod-e-cast-K7",
+      "dataset_id": "rod-e-cast-hold02",
+      "projection_id": "rod-e-starter-K702",
+      "start_ms": 480,
+      "layers": {
+        "body": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/body.png",
+        "rod": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/rod.png",
+        "head": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/head.png",
+        "fararm": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/fararm.png",
+        "neararm": "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/neararm.png"
+      },
+      "anchors": {
+        "primary": [
+          38,
+          39
+        ],
+        "support": [
+          42,
+          34
+        ],
+        "reel": [
+          35,
+          43
+        ],
+        "line_tip": [
+          60,
+          8
+        ],
+        "butt": [
+          36,
+          44
+        ],
+        "secondary_active": true
+      },
+      "primary_hand": [
+        38,
+        39
+      ],
+      "secondary_hand": [
+        42,
+        34
+      ],
+      "secondary_active": true,
+      "primary_hand_layer": "neararm"
+    }
+  ],
+  "source_hashes": {
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/body.png": "46b0842ca76eb7472a7fe5158b9442e0f68a9fe895d1be95009053bdd650917e",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/rod.png": "752a37c61761162a6ffd7bb76e4532469cac7f86caff4cff60ba3886a26d0c31",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/head.png": "556482cb70da01cab3b3d946e1e5d29fdc9f456e25805d7cff38968782233cee",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/fararm.png": "066e9521642ea28df25015ecd087bc1ad49f6025bce79567f93fe873c3d092cc",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-prepare01/neararm.png": "a60029a129ea16c1c38b1354127bbe8e510c0471fda82b503089fc6db06b7870",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/body.png": "46b0842ca76eb7472a7fe5158b9442e0f68a9fe895d1be95009053bdd650917e",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/rod.png": "c30abea5cba7845b55ef7c58d61b2b0d26fa944de593703d5d160059a1b6db36",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/head.png": "556482cb70da01cab3b3d946e1e5d29fdc9f456e25805d7cff38968782233cee",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/fararm.png": "c5c520e3ad7df1e34a6faa3f1e342a2ff06476200780f18a106098f2f329dc0b",
+    "res://assets/art/action_v6/rod_east_pose01/stills01/exports/rod-e-hold01/neararm.png": "5e1738d1d1481946b6423c789cefbac1b776124e3571ba3fd8ce9145ac7a7697",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/body_K0.png": "449e21cad70f63e06560255d4b62dff0c9ff20f5c6bb0d6438d6c608df60ebe8",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K0.png": "fb6cc40aa05250945be6dd301e4290a31049c681f46a3e19db1bb3d64ce78cb5",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K0.png": "052c48aa8b5e4f2c40bcd0d1bb7a4b93276276285dfa3e8a971b435dc88fdfee",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K1.png": "cc0df11e69d35fa6244e0101f0b9a6a2e3f2a4a25508c3c3c244b5a2a66fc11f",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K1.png": "3748e932ff43ceff2c29b6c4596380d229d1ce38005a4a64f393ae555f582ab5",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K1.png": "ba4bb51df849e9f5a5c45dc2ef89d94fa3e19a736025f66816747aa34ace4a7b",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K3.png": "a2ecce8bd91d75e40f150b0fb7abe73f4f8b8e31e3c53b084b0ab837213c25bd",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K3.png": "30e46133d23e504a6a91722b0217fee2f2539eb8d0e92358cdab84fb46d1508e",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K3.png": "8f47c6e085326bcb20b39cad7109f9c2a007fa6327366b822318864b22ade1c1",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K4.png": "1ca62f145fe030e77952c2eafa72351f7208d3a6ad9376c538b54adfd3962d45",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K4.png": "f0e9419a3c32e23d71fcc79b1251ff4363ef1cf36a97771c1e55296a6f45af7b",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K4.png": "f13d41bf95286bb02e9aaaddd5c42d2f5fc2f9e96bfff456914d5c07a173071f",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K5.png": "c8cb185fc676719f558d34a15d48a6cd9d04244d61d6dc8987fc4516d7686dae",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K5.png": "526b8071390ca26879f4f48d1f81cfa716d54d5f936e7d87d619a8cdc65fe21c",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K5.png": "66209f743afce4de40350b296b45d0d1cf9076915dbbae5dbc5e060409921245",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/rod_K6.png": "7e4f225791752810ad7dcfa816df894832ee0c59eeec56f6613dd56bdb1e64b2",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/fararm_K6.png": "79dbad0505e4fbc8956610193705f118c13f8833e6d4e31c2c43aae48aa87cd8",
+    "res://assets/art/action_v6/rod_east_pose01/rig_cycle01/neararm_K6.png": "7eeb7c5430ba34b0dcb90c72ba63aeaf70079232415518af2b35bdd0d1c5fef5"
+  },
+  "approved_static_sources": {
+    "prepare_frame": 2,
+    "hold_frame": 7,
+    "native_gate": "res://docs/evidence/e1_rod_e_stills_20261030/root_native_source_review01/review01.json"
+  },
+  "line_binding_limit": "Future line must start at actual prepared line_tip; release cue is presentation metadata only. Existing bobber currently moves from casting start; no bobber/session binding is integrated or certified here."
+}

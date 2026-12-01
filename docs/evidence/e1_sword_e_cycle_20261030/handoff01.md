@@ -1,0 +1,13 @@
+# Espada E/starter — ciclo próprio pronto para gate de fonte
+
+Nove chaves em0/16/40/80/120/160/215/280/330ms, duração340 e contato120. As cinco poses novas foram desenhadas no Workbench manual gratuito; K1/K2 mantêm literalmente todos os pixels, recortes, pegas, projeções e metadados aceitos. Primeiro/último quadro usam diretamente o idle E atual. O custo5 no início e raio75 são somente metadados: nenhum Game/Main/evento foi executado ou alterado.
+
+As poses novas têm torso/quadril/roupa e braços próprios, cabeça e botas preservadas. O tecido/bolsa/alça mantém a textura e volume da fonte própria, com deslocamento articulado mínimo do torso e dobras autoradas; não houve rotação do corpo inteiro. A mão direita realmente pega a espada; esquerda contrabalança, sem segunda pega. Freio e recolhimento usam duas projeções novas40×40, rígidas e com cabo curto. A projeção de recolher passa atrás do próprio corpo; não é usada transparência nem arma esticada para esconder uma emenda. O trecho280→330 ainda precisa do julgamento independente do ciclo; a inspeção do autor não o aprova automaticamente.
+
+O leitor puro mantém12 PNGs fortes e prepara pelas fases/tempos nativos. A galeria prova±1µs em cada chave, contato0,5, amostras30/60/144,27 preparações47px em origens fracionárias, pegas/marker fixos e bookends com RGBA inteiro igual ao normal. A captura prevista entrega dez originais96×100 (normal+9poses) e três páginas1280×800 com1×/2×/4×, sem painel fora da janela. O relógio da galeria não comanda dano. Sem Main, input, Save5, tiers ou publicação.
+
+Há três painéis de composição do autor, já abertos e revisados a1×/2×/4×. São evidência de autoria por um modelo de rasterização, não substituem a GPU da Godot. O GIF remoto de cinco poses é apenas preview do lote novo (230ms arredondados em centissegundos); não deve ser tomado como reprodução do ciclo completo340ms. A fixture e a galeria são a fonte do relógio completo.
+
+O primeiro teste de empacotamento recusou o marker ideal da projeção de freio porque caía dois pixels além do último metal. Antes do freeze escolhi o pixel de aço real22,32, sem mudar a imagem, pega, alcance ou alvo. Marker de lâmina é só apresentação, jamais autorização de dano.
+
+Próximo: Root faz import/check-only, headless/GPU e outro agente revisa atuação/rigidez/emendas/cabeça/roupa/apoio. Só depois disso será autorizado um Main E/starter opt-in e input real. Não há alegação de sintaxe, execução nativa, fluidez no controlador, família32 ou publicação aprovadas nesta entrega. Main, Core, Game, projeto, catálogos normais, backlog e todas as fontes anteriores ficaram intocados.

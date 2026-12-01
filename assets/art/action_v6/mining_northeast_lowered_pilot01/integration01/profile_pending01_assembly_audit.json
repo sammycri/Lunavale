@@ -1,0 +1,509 @@
+{
+  "scope": "Inert-until-invoked NE pending metadata assembly;68definitions reuse literal projections, no engine/raster/publication",
+  "profile_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration01/profile_pending01.json",
+  "profile_sha256": "d1143749253d4d2083448d912db10f96cf632d9f2bd37bb69d00427814bdd31c",
+  "builder_sha256": "d2182a578d46fc413d498e507f32741ad688870f42284cb7954a79e2bfdb24e6",
+  "base_sha256": "de2391c0ca3c9fe1ae1103ddc8b07bb4f1da03c9ef01bc07a84dfd1040622ae7",
+  "status": "pending",
+  "source_count": 45,
+  "generation_outputs_preserve_original_mapping": true,
+  "retained_render_sources": 44,
+  "removed_render_references_only": [
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/atlas01/body_full.png"
+  ],
+  "new_render_sources": {
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png": "0fa5613c1f42e8ff2e0df2a97b205b35b58d03085429bb6a8e0f72145b5da889"
+  },
+  "old_source_files_deleted": false,
+  "locked_frames_only_layer_path_changed": [
+    0,
+    1,
+    4
+  ],
+  "other_seven_views_literal": true,
+  "direction_clocks_native_geometry_literal": true,
+  "base_equipment_definition_count": 64,
+  "equipment_definition_count": 68,
+  "only_existing_equipment_changes": [
+    "equipment.starter.up_right_canonical_east.dataset_id",
+    "equipment.starter.up_right_north_short.dataset_id",
+    "equipment.copper.up_right_canonical_east.dataset_id",
+    "equipment.copper.up_right_north_short.dataset_id",
+    "equipment.iron.up_right_canonical_east.dataset_id",
+    "equipment.iron.up_right_north_short.dataset_id",
+    "equipment.lunar.up_right_canonical_east.dataset_id",
+    "equipment.lunar.up_right_north_short.dataset_id"
+  ],
+  "added_equipment_definitions": [
+    {
+      "tier": "starter",
+      "view_id": "up_right_north_middle",
+      "copied_from_view": "up_left_north_middle",
+      "new_id": "short_up_right_north_middle_starter",
+      "review_status": "pending",
+      "only_changed_fields_from_template": [
+        "id",
+        "dataset_id",
+        "review_status"
+      ]
+    },
+    {
+      "tier": "copper",
+      "view_id": "up_right_north_middle",
+      "copied_from_view": "up_left_north_middle",
+      "new_id": "short_up_right_north_middle_copper",
+      "review_status": "pending",
+      "only_changed_fields_from_template": [
+        "id",
+        "dataset_id",
+        "review_status"
+      ]
+    },
+    {
+      "tier": "iron",
+      "view_id": "up_right_north_middle",
+      "copied_from_view": "up_left_north_middle",
+      "new_id": "short_up_right_north_middle_iron",
+      "review_status": "pending",
+      "only_changed_fields_from_template": [
+        "id",
+        "dataset_id",
+        "review_status"
+      ]
+    },
+    {
+      "tier": "lunar",
+      "view_id": "up_right_north_middle",
+      "copied_from_view": "up_left_north_middle",
+      "new_id": "short_up_right_north_middle_lunar",
+      "review_status": "pending",
+      "only_changed_fields_from_template": [
+        "id",
+        "dataset_id",
+        "review_status"
+      ]
+    }
+  ],
+  "body_regions": [
+    {
+      "key": 0,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/00.png",
+      "whole_source_sha256": "032ac50879be0628345d388ca33649c67fce7be70966593da04b5ac226402c02",
+      "source_output_index": null,
+      "source_generation_job_id": null,
+      "render_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+      "rect": [
+        0,
+        0,
+        64,
+        64
+      ],
+      "canonical_RGBA_sha256": "f127cb3d5b19b984d4523f84b077950073b5a7912bf8c4ebf370aafa5e1b4879",
+      "raw_union_equal": true,
+      "locked_old_crop_literal": true,
+      "palm_audit": {
+        "primary": {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            41,
+            23
+          ],
+          "actual_rgba": null,
+          "visible": false,
+          "active": true,
+          "note": "NEW authored occluded LEFT-butt guide under the right side of the hair/neck, not observed skin and not the original AI wrist40,12. The visible RIGHT hand is the upper grip. A possible far chain26,25 ->33,26 ->41,23 fits arm reach behind the head; hidden joints remain uncertified. This load-only inference uses body/tool geometry, no target."
+        },
+        "secondary": {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            46,
+            17
+          ],
+          "actual_rgba": "#fac891ff",
+          "visible": true,
+          "active": true,
+          "note": "Observed RIGHT hand skin, upper grip toward the head."
+        },
+        "hidden_primary_is_not_certified_palm": true
+      }
+    },
+    {
+      "key": 1,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/01.png",
+      "whole_source_sha256": "fbb8a1c4bc6d88dfadabadafdfc341e159115596e68c4d072de984848d084028",
+      "source_output_index": null,
+      "source_generation_job_id": null,
+      "render_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+      "rect": [
+        64,
+        0,
+        64,
+        64
+      ],
+      "canonical_RGBA_sha256": "603d5851e026f85bdb0d39bf8c596e9d90a751d882fbfba6d73f9ef479c6921e",
+      "raw_union_equal": true,
+      "locked_old_crop_literal": true,
+      "palm_audit": {
+        "primary": {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            42,
+            24
+          ],
+          "actual_rgba": null,
+          "visible": false,
+          "active": true,
+          "note": "NEW authored occluded LEFT-butt guide behind hair/torso, not observed skin and not original AI wrist41,15. Visible RIGHT48,18 remains upper grip. Possible far chain27,25 ->34,27 ->42,24 is only a reach hypothesis; no body pixel moved."
+        },
+        "secondary": {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            48,
+            18
+          ],
+          "actual_rgba": "#fac891ff",
+          "visible": true,
+          "active": true,
+          "note": "Observed RIGHT hand skin, upper grip toward the head."
+        },
+        "hidden_primary_is_not_certified_palm": true
+      }
+    },
+    {
+      "key": 2,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/01.png",
+      "whole_source_sha256": "d8df743321a3625ded795fbb22dad52fc1fd2861877249d2ea80db6751c2dfc3",
+      "source_output_index": 1,
+      "source_generation_job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+      "render_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+      "rect": [
+        128,
+        0,
+        64,
+        64
+      ],
+      "canonical_RGBA_sha256": "c974e6489c6ad79882fe1aa106544ab18e8c5a6d532797a87016d63881b2ad83",
+      "raw_union_equal": true,
+      "locked_old_crop_literal": false,
+      "palm_audit": {
+        "primary": {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            44,
+            47
+          ],
+          "actual_rgba": "#fea15bff",
+          "visible": true,
+          "active": true
+        },
+        "secondary": {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            50,
+            44
+          ],
+          "actual_rgba": "#f8c17dff",
+          "visible": true,
+          "active": true
+        },
+        "hidden_primary_is_not_certified_palm": false
+      }
+    },
+    {
+      "key": 3,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+      "whole_source_sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b",
+      "source_output_index": 2,
+      "source_generation_job_id": "c6208de9-98e4-4879-8e96-6ac273ee5111",
+      "render_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+      "rect": [
+        192,
+        0,
+        64,
+        64
+      ],
+      "canonical_RGBA_sha256": "7396a8ad980d282559e794b93d4a8dafe626e9e2e84f63b856eb6fe73f0a4ae4",
+      "raw_union_equal": true,
+      "locked_old_crop_literal": false,
+      "palm_audit": {
+        "primary": {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            44,
+            48
+          ],
+          "actual_rgba": "#fea15bff",
+          "visible": true,
+          "active": true
+        },
+        "secondary": {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            50,
+            44
+          ],
+          "actual_rgba": "#f8c17dff",
+          "visible": true,
+          "active": true
+        },
+        "hidden_primary_is_not_certified_palm": false
+      }
+    },
+    {
+      "key": 4,
+      "whole_source": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/04.png",
+      "whole_source_sha256": "b4fccd0003c34515b43f0daa78cf433311bca7f0adc81bfc610db114817c9bf7",
+      "source_output_index": null,
+      "source_generation_job_id": null,
+      "render_path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png",
+      "rect": [
+        256,
+        0,
+        64,
+        64
+      ],
+      "canonical_RGBA_sha256": "a2dbe5c0f511033f901504453ce2d9df2c14c84ae83950d94f5f3a88a8ba4234",
+      "raw_union_equal": true,
+      "locked_old_crop_literal": true,
+      "palm_audit": {
+        "primary": {
+          "role": "primary",
+          "character_side": "LEFT",
+          "camera_relation": "far",
+          "native": [
+            22,
+            38
+          ],
+          "actual_rgba": null,
+          "visible": false,
+          "active": true,
+          "note": "LEFT hand is hidden beside the far hip/bag, authored guide22,38. RIGHT hand is visibly free. No skin or two-handed recovery is certified."
+        },
+        "secondary": {
+          "role": "secondary",
+          "character_side": "RIGHT",
+          "camera_relation": "near",
+          "native": [
+            42,
+            45
+          ],
+          "actual_rgba": "#fac891ff",
+          "visible": true,
+          "active": false,
+          "note": "Observed RIGHT hand is free/inactive in recovery; no second grip forced."
+        },
+        "hidden_primary_is_not_certified_palm": true
+      }
+    }
+  ],
+  "source_hashes_before": {
+    "res://assets/art/action_v6/mining_northwest_lowered_pilot01/integration01/profile_pending01.json": "de2391c0ca3c9fe1ae1103ddc8b07bb4f1da03c9ef01bc07a84dfd1040622ae7",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/observations01.json": "7af32797389ad8d9300a79657fbcb12239c82afd207aa88466ff0ca7c0fd0d21",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png": "744523ff5662e4f86061f6d92c19c74649e1ea528d3c28f460d4c19de66db215",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_long.png": "e3a134d09def913609a4e5ac0402f26a9a9ba3c075a18fd2a39dd82dbcc6fd44",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_middle.png": "98fefe2a7e97d070f173036a01a1523ea4f0374dabaebb742abdd46819f6dd02",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_short.png": "f82e8976909b18ef7ed64a235b2f18b78e8867d799d81229ee38578d85e29ead",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png": "a1ac2ec36ebb605e791bb7f9081da32e0ea50269284b497f4c74e5f88601b84a",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/body_base.png": "6176ff0542ec15f186723460117686a777e8a832c056537c23f9d15f96a06500",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/hands_front.png": "8cab989474d7d9954f90ac3b051ff7f0916a50761187a7ae4a7093dde27b16bf",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "res://assets/art/action_v6/mining_family01/body/down/layers01/body_base.png": "485b40b2dd4a14024f7080c58c09737b1a0ae1d4db8a9600f0d36654e3bccf84",
+    "res://assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png": "5903306853277a11f427723b8e837208be6f98c4f763cb327675e2c5e3308528",
+    "res://assets/art/action_v6/mining_family01/body/down_left/layers02/body_base.png": "a27392b5b2134657a7860dd3faef977a04cab75b3e60661279e22975e6c18f55",
+    "res://assets/art/action_v6/mining_family01/body/down_left/layers02/hands_front.png": "ae8c5e3db2485a3f66cdd3adfa3b1e6fad9acdf66f36902fb3433029816f6a53",
+    "res://assets/art/action_v6/mining_family01/body/down_right/layers02/body_base.png": "c5a7c7ecf1b6463bff17530095ecfde56deadf68fc3163271ce07d2c729096d2",
+    "res://assets/art/action_v6/mining_family01/body/down_right/layers02/hands_front.png": "7954ade4cb631f19dc7e167bd2bef8fe6d81b214b1931b535fa4de1b7708f20c",
+    "res://assets/art/action_v6/mining_family01/body/left/layers/body_base.png": "d020b81bee1ab11e98593fa917d2658c261cb37ba29573283702bd4f93472756",
+    "res://assets/art/action_v6/mining_family01/body/left/layers/hands_front.png": "20f7b1126755699be7c2d104e4d40ddcf865121a1f9a59f74b5cf5e3f9400fe6",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/east.png": "a7e11daebc0b96da637b0b5179e5099cf8b6493101043e2524df691e1490c120",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/north_long.png": "45b597dffec7a5c30abc41614bae3d027ace5f382fa906d5e4d6f1af8c3630b4",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/north_middle.png": "152fa575aaa741b2ad3d12458923ce2846ecf197723c92fa8f75f8374e0d79bc",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/north_short.png": "82fee8e635cbaa6ce1cfc14089643f00b18a2a8aaf83c0cbc3e5d3824613a35d",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/east.png": "d9de90cd792147a2d6eb491e672e22d5008009ea453e77a6de2f7af88bac5c3f",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/north_long.png": "17adba4319dca593ebe8c00c48453a79bc0ccbc1d7abe5e918cb31dbfe7cedb7",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/north_middle.png": "1c52609cb9ac9237f1e27dda0061b964a46da603dac3efd7b87f70671f607725",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/north_short.png": "d51deb5c62c9be8124454f1ca937013e294cbb527d9e1207afff84f90b722bec",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/east.png": "ce93fb2f8a35ace56f61d581a9302100f06f40068731e44f31119cb539889e13",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/north_long.png": "7d1e67cb298b34e2f0b2ac467cc200ef0d3e66fbd32f9a9d670a9056bf5ca078",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/north_middle.png": "10e22607f214351c31e1b774f454ca1a884c6b46db4c8d4533cfa290c6a08117",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/north_short.png": "7fe33cd483b7b8f466dff9dc2ceaa2aacddfb063a0a2f3dab25045936a4e6d77",
+    "res://assets/art/action_v6/mining_north_body_pilot01/atlas01/body_full.png": "cc403ac7a250e55f6edb64f343611d2380248517485bd7429e74b93153c94f48",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/atlas01/body_full.png": "42313d94e9da8c99c166be29dc2902162a897b3e39744d9b11091f1f1b3fa690",
+    "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png": "0ced263a807ca2f043888117481cd015408ab95ff9dc32156464b8c73306a7a8",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/body_base.png": "61e20faff1be4a60c4d4ae1f4b048170ed410020729e3a8e3e60032a2adb08a2",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/hands_front.png": "119137e403f1f741180f15977341a5010cb3995a606c131916041208c90e2daa",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/body_base.png": "08060aef45c1c02c09e534323bfd53b1927dc8db2a027adefe17ec3a8d5dec66",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/hands_front.png": "5c1b001231f0b97c826b6f5cc5ad7e6e57697a24b8d81499a877c15f4cfb9eb8",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/body_base.png": "263673dec5fc5efa27f81c53caf246aeb1b8dc86b23913cc4ec4d54b290fd806",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/hands_front.png": "1907d7893adb65f688ec9a672af2865f57241fca7d95a5ac78d65e9ea0d8f0a9",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/body_base.png": "5a35a4f41ba2d5206bc47a7e8de74d6739cb53d9e56bfe718bc2c275d40ac1bc",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/hands_front.png": "f20722da77fd7008515d6e0324b6bfde9f6051d8830bec46a8daff8bd0cbd806",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/contact02/body_base.png": "d85c8bc53afad815ea09dfc37d04819b7f7da8fc02463df8a427c590d4b46674",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/contact02/hands_front.png": "f559452b6b6e38526784724cfd8fa7817af9b3787b3273a0d756895989cdb382",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/settle03/body_base.png": "5fb5a11d881cf543f0fbbd2326dcaa17cdd8a1da391539d59e61206468118fe1",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/settle03/hands_front.png": "3bdb3962ec8d8b4f4b9e92467efe17cdb51e844e22b00ab1c9c7d895a8214999",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/00.png": "032ac50879be0628345d388ca33649c67fce7be70966593da04b5ac226402c02",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/01.png": "fbb8a1c4bc6d88dfadabadafdfc341e159115596e68c4d072de984848d084028",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/04.png": "b4fccd0003c34515b43f0daa78cf433311bca7f0adc81bfc610db114817c9bf7",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png": "0fa5613c1f42e8ff2e0df2a97b205b35b58d03085429bb6a8e0f72145b5da889",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/download_manifest01.json": "2c60c826ab29155eff86ee607ade40daf9ec7e3f80fd940ef2d7a0ecd0bdfa64",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/guards01.json": "cf66c5162c317ae2ebd0962c6068919fbe467dc59dd9d6f9f592bfff099bd4dd",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/ledger_authorized01.json": "78e0033e76137fe4fd98aa3a89e005bf0ba4160513e417ba3d40646a756289a5",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/ledger_completed01.json": "d7be9f48fdd0cb9b33c0baea26e7f66b799733bd259a3cfb9f1a2e136fe558d2",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/plan_proposed01.json": "655adb32cb77b6b43f14e977f7cc6357fc9e9908f78e4ac0ec6150780423d81a",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/receipt_join01.json": "a5d56abe72a51ca032c29f9e53ff44cef5f7c6a513a8fc16398c3164c54683ae",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_before01.json": "df681c5b297e0187581fae34af0ad369bdea9a197437708362b58755b8893037",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_completed01.json": "74868c52c4351265e8248f8f92216478dd0beb8ba5aa8b07af6c36b5dba52030",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/clip_patch_handoff01.json": "5d5b3e778645da27331c5a5f3726ffa2ac0153cdb64ba999b6654018f3da561b",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/freeze01.json": "eec582d5641657c0c5347575d69d9ee483c41e297b532475e9a38a3f3db200ed",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration01/build_pending_profile01.py": "d2182a578d46fc413d498e507f32741ad688870f42284cb7954a79e2bfdb24e6",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_authorized01.json": "8fba22b4ea3c0c258fb8249cc9cf7cd5f4b290e1951d0318d11a84be5e639e7a",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_completed01.json": "8bf48cb1cf89c7959bc65f26b582e7cfcc603aa1d935758dd252dd8250450f3d",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_submitted01.json": "56d3237d7444c7858f619ee768d4c7b74f008b7ac9869e7fa33913b71faa8d2d",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/observations01.json": "5d1a901525bd22c7fa8bd255c0640048509b8bd08b567c524099b168326c1853",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/00.png": "871b76b3e367de91453ee5fab958859645f4a0d94432064e593a2b7af0aad7ea",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/01.png": "d8df743321a3625ded795fbb22dad52fc1fd2861877249d2ea80db6751c2dfc3",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/manifest01.json": "6c41bb5af0462fb8c725866de74c61e388f0c6a3321ac29287b5df91bcdfe21c",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_poll05.json": "f518142e390dc84225424cd8ab3d7c41795586c46854a418afc828653dd2a804",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_submit01.json": "d7319cc410394ca0d0e6791554f8908ad39d5504af21363970781b8f34b282d0",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/request_proposed01.json": "2ca4269195ebda546e7524578cea55fabf18bc2b0c240f269cadc7612f024d4b",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/rig_proposed01.json": "ba46d61bbdbd342fb75465aaaa0483667275de10dfa0654ddecb079b54301f50",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_guard_after01.json": "d8f01d45eddc963e241d945dd59d9b2a682b532bf40728121bb7f5faeabb927d",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_guard_before01.json": "cb75dc6c8389663ec1a873f04d755fadef178940f407a197e341d109b1f94378",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_handoff01.json": "461cb1a84c325e357145968a17df593a1efbf1cef26fb39f2f06f1ed76f5fb47",
+    "res://assets/art/motion_v3/hero/idle/up_right/00.png": "506329335fc53c0d7464e34167c3c2d82c0ffdaaf55165a43392b1f87cf93240",
+    "res://docs/evidence/e1_tile_alignment_20261022/coordination_NE_lowered_job01.json": "d7387be033850e89c11c69f6f33e75422d9f056eb5078aa028847978319d35e6",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/K1_newK2_newK3_K4_6x.png": "fcc71a99ff1c50e6c499d886edbb01622654c219694b84260b7a4389d81b788c",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/K1_newK2_newK3_K4_idle_native.png": "fd1812520d953def0c1afa06bbcdb9b1eb3f95c4501d549d40f3cad37aff737b",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/comparison_receipt01.json": "49f8fb24235c82b395ad84684460227e50f07958796d750720e544aaae9f8766",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/output0_6x.png": "bdda6b53bd4f49cb290f0284a98150a2715ef0466ed3b443050840f03dd56a87",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/output1_6x.png": "e970fce2a80a23b6cc71d3b4ce4850b9087b514767e9edae8bffec5d07a2a3b2",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/output2_6x.png": "603ed1594a9af6a82e4a3cdd52d9d751dd80987b2e3fb9f1a0fe07f8909abd66",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_atlas_rig01_audit.json": "8a37753964bd8c4cd01d2527768fd45f58f928e86597f9fb83a0da1e31f73607",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_atlas_rig01_audit.py": "a82293d10292f4dad911a494431e235af6b0ed9794d5b6457a9e4e294b4e1d88",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_plan01_review.json": "dc9c78a8d94f3851a5357fa89e3f4be69271f01a0c7b58aee63ca0669b8945ee",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_raw01_audit.json": "522bbbf8f4c56afe4b5c94553bf9610b02cd6448517357df956b513ea3d6237b",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_raw01_audit.py": "ae974ee461ab8b094255ac457eec73fcdeaad9177fed576d781431b85e51c082",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_raw01_review.json": "185e5eabad73f14223168157528389716c3488e57520c3fb6cf09f8d1c7336e9",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_atlas_rig01_review.json": "148d622dbaf45b7cbb7b7e41809b2da62f789341f89a018cb1af73bc457fbbab"
+  },
+  "source_hashes_after": {
+    "res://assets/art/action_v6/mining_northwest_lowered_pilot01/integration01/profile_pending01.json": "de2391c0ca3c9fe1ae1103ddc8b07bb4f1da03c9ef01bc07a84dfd1040622ae7",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/observations01.json": "7af32797389ad8d9300a79657fbcb12239c82afd207aa88466ff0ca7c0fd0d21",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/east.png": "744523ff5662e4f86061f6d92c19c74649e1ea528d3c28f460d4c19de66db215",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_long.png": "e3a134d09def913609a4e5ac0402f26a9a9ba3c075a18fd2a39dd82dbcc6fd44",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_middle.png": "98fefe2a7e97d070f173036a01a1523ea4f0374dabaebb742abdd46819f6dd02",
+    "res://assets/art/action_v5/equipment/pickaxe_short_tail01/north_short.png": "f82e8976909b18ef7ed64a235b2f18b78e8867d799d81229ee38578d85e29ead",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/body_base.png": "a1ac2ec36ebb605e791bb7f9081da32e0ea50269284b497f4c74e5f88601b84a",
+    "res://assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/body_base.png": "6176ff0542ec15f186723460117686a777e8a832c056537c23f9d15f96a06500",
+    "res://assets/art/action_v6/mining_ew_contact01/body/left/settle03/partitions01/hands_front.png": "8cab989474d7d9954f90ac3b051ff7f0916a50761187a7ae4a7093dde27b16bf",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "res://assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "res://assets/art/action_v6/mining_family01/body/down/layers01/body_base.png": "485b40b2dd4a14024f7080c58c09737b1a0ae1d4db8a9600f0d36654e3bccf84",
+    "res://assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png": "5903306853277a11f427723b8e837208be6f98c4f763cb327675e2c5e3308528",
+    "res://assets/art/action_v6/mining_family01/body/down_left/layers02/body_base.png": "a27392b5b2134657a7860dd3faef977a04cab75b3e60661279e22975e6c18f55",
+    "res://assets/art/action_v6/mining_family01/body/down_left/layers02/hands_front.png": "ae8c5e3db2485a3f66cdd3adfa3b1e6fad9acdf66f36902fb3433029816f6a53",
+    "res://assets/art/action_v6/mining_family01/body/down_right/layers02/body_base.png": "c5a7c7ecf1b6463bff17530095ecfde56deadf68fc3163271ce07d2c729096d2",
+    "res://assets/art/action_v6/mining_family01/body/down_right/layers02/hands_front.png": "7954ade4cb631f19dc7e167bd2bef8fe6d81b214b1931b535fa4de1b7708f20c",
+    "res://assets/art/action_v6/mining_family01/body/left/layers/body_base.png": "d020b81bee1ab11e98593fa917d2658c261cb37ba29573283702bd4f93472756",
+    "res://assets/art/action_v6/mining_family01/body/left/layers/hands_front.png": "20f7b1126755699be7c2d104e4d40ddcf865121a1f9a59f74b5cf5e3f9400fe6",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/east.png": "a7e11daebc0b96da637b0b5179e5099cf8b6493101043e2524df691e1490c120",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/north_long.png": "45b597dffec7a5c30abc41614bae3d027ace5f382fa906d5e4d6f1af8c3630b4",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/north_middle.png": "152fa575aaa741b2ad3d12458923ce2846ecf197723c92fa8f75f8374e0d79bc",
+    "res://assets/art/action_v6/mining_family01/equipment/copper/north_short.png": "82fee8e635cbaa6ce1cfc14089643f00b18a2a8aaf83c0cbc3e5d3824613a35d",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/east.png": "d9de90cd792147a2d6eb491e672e22d5008009ea453e77a6de2f7af88bac5c3f",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/north_long.png": "17adba4319dca593ebe8c00c48453a79bc0ccbc1d7abe5e918cb31dbfe7cedb7",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/north_middle.png": "1c52609cb9ac9237f1e27dda0061b964a46da603dac3efd7b87f70671f607725",
+    "res://assets/art/action_v6/mining_family01/equipment/iron/north_short.png": "d51deb5c62c9be8124454f1ca937013e294cbb527d9e1207afff84f90b722bec",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/east.png": "ce93fb2f8a35ace56f61d581a9302100f06f40068731e44f31119cb539889e13",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/north_long.png": "7d1e67cb298b34e2f0b2ac467cc200ef0d3e66fbd32f9a9d670a9056bf5ca078",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/north_middle.png": "10e22607f214351c31e1b774f454ca1a884c6b46db4c8d4533cfa290c6a08117",
+    "res://assets/art/action_v6/mining_family01/equipment/lunar/north_short.png": "7fe33cd483b7b8f466dff9dc2ceaa2aacddfb063a0a2f3dab25045936a4e6d77",
+    "res://assets/art/action_v6/mining_north_body_pilot01/atlas01/body_full.png": "cc403ac7a250e55f6edb64f343611d2380248517485bd7429e74b93153c94f48",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/atlas01/body_full.png": "42313d94e9da8c99c166be29dc2902162a897b3e39744d9b11091f1f1b3fa690",
+    "res://assets/art/action_v6/mining_northwest_lowered_pilot01/atlas01/body_full.png": "0ced263a807ca2f043888117481cd015408ab95ff9dc32156464b8c73306a7a8",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/body_base.png": "61e20faff1be4a60c4d4ae1f4b048170ed410020729e3a8e3e60032a2adb08a2",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/contact02/hands_front.png": "119137e403f1f741180f15977341a5010cb3995a606c131916041208c90e2daa",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/body_base.png": "08060aef45c1c02c09e534323bfd53b1927dc8db2a027adefe17ec3a8d5dec66",
+    "res://assets/art/action_v6/mining_tile_contact01/body/down/settle03/hands_front.png": "5c1b001231f0b97c826b6f5cc5ad7e6e57697a24b8d81499a877c15f4cfb9eb8",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/body_base.png": "263673dec5fc5efa27f81c53caf246aeb1b8dc86b23913cc4ec4d54b290fd806",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/contact02/hands_front.png": "1907d7893adb65f688ec9a672af2865f57241fca7d95a5ac78d65e9ea0d8f0a9",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/body_base.png": "5a35a4f41ba2d5206bc47a7e8de74d6739cb53d9e56bfe718bc2c275d40ac1bc",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_left/repair01/settle03/hands_front.png": "f20722da77fd7008515d6e0324b6bfde9f6051d8830bec46a8daff8bd0cbd806",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/contact02/body_base.png": "d85c8bc53afad815ea09dfc37d04819b7f7da8fc02463df8a427c590d4b46674",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/contact02/hands_front.png": "f559452b6b6e38526784724cfd8fa7817af9b3787b3273a0d756895989cdb382",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/settle03/body_base.png": "5fb5a11d881cf543f0fbbd2326dcaa17cdd8a1da391539d59e61206468118fe1",
+    "res://assets/art/action_v6/mining_tile_contact01/diagonal_contact02/body/down_right/settle03/hands_front.png": "3bdb3962ec8d8b4f4b9e92467efe17cdb51e844e22b00ab1c9c7d895a8214999",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/00.png": "032ac50879be0628345d388ca33649c67fce7be70966593da04b5ac226402c02",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/01.png": "fbb8a1c4bc6d88dfadabadafdfc341e159115596e68c4d072de984848d084028",
+    "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/04.png": "b4fccd0003c34515b43f0daa78cf433311bca7f0adc81bfc610db114817c9bf7",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/body_full.png": "0fa5613c1f42e8ff2e0df2a97b205b35b58d03085429bb6a8e0f72145b5da889",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/download_manifest01.json": "2c60c826ab29155eff86ee607ade40daf9ec7e3f80fd940ef2d7a0ecd0bdfa64",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/guards01.json": "cf66c5162c317ae2ebd0962c6068919fbe467dc59dd9d6f9f592bfff099bd4dd",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/ledger_authorized01.json": "78e0033e76137fe4fd98aa3a89e005bf0ba4160513e417ba3d40646a756289a5",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/ledger_completed01.json": "d7be9f48fdd0cb9b33c0baea26e7f66b799733bd259a3cfb9f1a2e136fe558d2",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/plan_proposed01.json": "655adb32cb77b6b43f14e977f7cc6357fc9e9908f78e4ac0ec6150780423d81a",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas01/receipt_join01.json": "a5d56abe72a51ca032c29f9e53ff44cef5f7c6a513a8fc16398c3164c54683ae",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_before01.json": "df681c5b297e0187581fae34af0ad369bdea9a197437708362b58755b8893037",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/balance_completed01.json": "74868c52c4351265e8248f8f92216478dd0beb8ba5aa8b07af6c36b5dba52030",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/clip_patch_handoff01.json": "5d5b3e778645da27331c5a5f3726ffa2ac0153cdb64ba999b6654018f3da561b",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/freeze01.json": "eec582d5641657c0c5347575d69d9ee483c41e297b532475e9a38a3f3db200ed",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration01/build_pending_profile01.py": "d2182a578d46fc413d498e507f32741ad688870f42284cb7954a79e2bfdb24e6",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_authorized01.json": "8fba22b4ea3c0c258fb8249cc9cf7cd5f4b290e1951d0318d11a84be5e639e7a",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_completed01.json": "8bf48cb1cf89c7959bc65f26b582e7cfcc603aa1d935758dd252dd8250450f3d",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/ledger_submitted01.json": "56d3237d7444c7858f619ee768d4c7b74f008b7ac9869e7fa33913b71faa8d2d",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/observations01.json": "5d1a901525bd22c7fa8bd255c0640048509b8bd08b567c524099b168326c1853",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/00.png": "871b76b3e367de91453ee5fab958859645f4a0d94432064e593a2b7af0aad7ea",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/01.png": "d8df743321a3625ded795fbb22dad52fc1fd2861877249d2ea80db6751c2dfc3",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/manifest01.json": "6c41bb5af0462fb8c725866de74c61e388f0c6a3321ac29287b5df91bcdfe21c",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_poll05.json": "f518142e390dc84225424cd8ab3d7c41795586c46854a418afc828653dd2a804",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/receipt_submit01.json": "d7319cc410394ca0d0e6791554f8908ad39d5504af21363970781b8f34b282d0",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/request_proposed01.json": "2ca4269195ebda546e7524578cea55fabf18bc2b0c240f269cadc7612f024d4b",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/rig_proposed01.json": "ba46d61bbdbd342fb75465aaaa0483667275de10dfa0654ddecb079b54301f50",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_guard_after01.json": "d8f01d45eddc963e241d945dd59d9b2a682b532bf40728121bb7f5faeabb927d",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_guard_before01.json": "cb75dc6c8389663ec1a873f04d755fadef178940f407a197e341d109b1f94378",
+    "res://assets/art/action_v6/mining_northeast_lowered_pilot01/source_handoff01.json": "461cb1a84c325e357145968a17df593a1efbf1cef26fb39f2f06f1ed76f5fb47",
+    "res://assets/art/motion_v3/hero/idle/up_right/00.png": "506329335fc53c0d7464e34167c3c2d82c0ffdaaf55165a43392b1f87cf93240",
+    "res://docs/evidence/e1_tile_alignment_20261022/coordination_NE_lowered_job01.json": "d7387be033850e89c11c69f6f33e75422d9f056eb5078aa028847978319d35e6",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/K1_newK2_newK3_K4_6x.png": "fcc71a99ff1c50e6c499d886edbb01622654c219694b84260b7a4389d81b788c",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/K1_newK2_newK3_K4_idle_native.png": "fd1812520d953def0c1afa06bbcdb9b1eb3f95c4501d549d40f3cad37aff737b",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/comparison_receipt01.json": "49f8fb24235c82b395ad84684460227e50f07958796d750720e544aaae9f8766",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/output0_6x.png": "bdda6b53bd4f49cb290f0284a98150a2715ef0466ed3b443050840f03dd56a87",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/output1_6x.png": "e970fce2a80a23b6cc71d3b4ce4850b9087b514767e9edae8bffec5d07a2a3b2",
+    "res://docs/evidence/e1_tile_alignment_20261022/ne_lowered_body01_proof/output2_6x.png": "603ed1594a9af6a82e4a3cdd52d9d751dd80987b2e3fb9f1a0fe07f8909abd66",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_atlas_rig01_audit.json": "8a37753964bd8c4cd01d2527768fd45f58f928e86597f9fb83a0da1e31f73607",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_atlas_rig01_audit.py": "a82293d10292f4dad911a494431e235af6b0ed9794d5b6457a9e4e294b4e1d88",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_plan01_review.json": "dc9c78a8d94f3851a5357fa89e3f4be69271f01a0c7b58aee63ca0669b8945ee",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_raw01_audit.json": "522bbbf8f4c56afe4b5c94553bf9610b02cd6448517357df956b513ea3d6237b",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_raw01_audit.py": "ae974ee461ab8b094255ac457eec73fcdeaad9177fed576d781431b85e51c082",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_raw01_review.json": "185e5eabad73f14223168157528389716c3488e57520c3fb6cf09f8d1c7336e9",
+    "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_lowered_atlas_rig01_review.json": "148d622dbaf45b7cbb7b7e41809b2da62f789341f89a018cb1af73bc457fbbab"
+  },
+  "palms_RGBA_is_not_skin_classification": true,
+  "working_edge_is_not_damage_authority": true,
+  "renderer_precision_executed": false,
+  "rendered_composition_approved": false,
+  "contact_cycle_approved": false,
+  "normal_publication": false
+}

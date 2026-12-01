@@ -1,0 +1,139 @@
+{
+  "scope": "Prepared single PRO edit, two distinct own bodies; no operation or PNG output performed",
+  "tool": "mcp__pixellab__edit_image",
+  "request_path": "assets/art/action_v6/mining_east_physical_repair01/body_PRO01/AI_request01.json",
+  "request_sha256": "3ee972754d1c44111368c288f6720821198566965503a8c9935371c54093a29a",
+  "request_keys": [
+    "description",
+    "images_base64",
+    "width",
+    "height",
+    "no_background",
+    "seed"
+  ],
+  "description_chars": 2116,
+  "input_count": 2,
+  "inputs": [
+    {
+      "input_index": 0,
+      "target_key": 2,
+      "target_role": "active strike contact",
+      "path": "assets/art/action_v6/mining_east_pilot01/raw02/03.png",
+      "sha256": "0b2a9c1440522b2c13ebc4f103d4bf42129f0c1390bdfb39d2a35fb38a78fc5c",
+      "bytes": 2180,
+      "canvas": [
+        64,
+        64
+      ],
+      "RGBA_sha256": "42e64af6086291c67ef25f68f2840a257046804e81db1d2b78d8ef3baabdbcf6",
+      "current_body_composite4096RGBA_exact": true,
+      "opaque_pixels": 899,
+      "bbox_exclusive": [
+        23,
+        10,
+        48,
+        60
+      ],
+      "floor_y": 59,
+      "floor_x": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    },
+    {
+      "input_index": 1,
+      "target_key": 3,
+      "target_role": "post-impact weight settling",
+      "path": "assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+      "sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d",
+      "bytes": 2107,
+      "canvas": [
+        64,
+        64
+      ],
+      "RGBA_sha256": "902ae99f0545a2d15efd157b5debd36305e11d648e27cddeeb74f23c19a928ef",
+      "current_body_composite4096RGBA_exact": true,
+      "opaque_pixels": 885,
+      "bbox_exclusive": [
+        23,
+        11,
+        48,
+        60
+      ],
+      "floor_y": 59,
+      "floor_x": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ]
+    }
+  ],
+  "input_visible_differences": 545,
+  "request_reference_mode_absent": true,
+  "base64_roundtrip_matches_files": true,
+  "expected_output_count": 2,
+  "expected_output_canvas": [
+    64,
+    64
+  ],
+  "output_count_and_order_not_guaranteed_by_prompt": true,
+  "per_input_pose_control_not_guaranteed": true,
+  "guides_are_not_observed_palms": true,
+  "possible_native_restoration_requires_new_explicit_comparison_and_review": true,
+  "no_automatic_identity_region_copy": true,
+  "partition_masks_not_inherited_from_old_bodies": true,
+  "body_reused_all_tiers": true,
+  "budget": {
+    "planned_operations": 1,
+    "model_method": "PRO edit_image, no model/tier parameter",
+    "included_generations_expected_range": [
+      10,
+      25
+    ],
+    "included_generations_actual": null,
+    "USD_expected": 0,
+    "USD_actual": 0,
+    "automatic_retry": false
+  },
+  "operations_executed": 0,
+  "engine_calls": 0,
+  "PNG_written": 0,
+  "publication": false,
+  "refs": [
+    {
+      "path": "assets/art/action_v6/mining_east_physical_repair01/body_PRO01/PLAN.md",
+      "sha256": "5bc67f7106686719a26e9264708a203a88399288a241b663bde23b235838508e"
+    },
+    {
+      "path": "assets/art/action_v6/mining_east_pilot01/raw02/03.png",
+      "sha256": "0b2a9c1440522b2c13ebc4f103d4bf42129f0c1390bdfb39d2a35fb38a78fc5c"
+    },
+    {
+      "path": "assets/art/action_v6/mining_east_projection01/fixture_pending01.json",
+      "sha256": "21dd2049d8c1a1544783e72283d7df16042859de33c97a6cb3a1ba95a51c5cfd"
+    },
+    {
+      "path": "assets/art/action_v6/mining_ew_contact01/body/right/settle03/candidate01.png",
+      "sha256": "31862974e84001da3e3de4796ecf9f84a26242c371bf5ccd5a4f5db6413d6c1d"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/E_S_human_projection_reopen01/review01.json",
+      "sha256": "bef56d655d6d51bdc365ab1bf97854f342ecde271225e3f506e66a31621d10fc"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Pickaxe_projection_distortion_diagnosis01/repair_geometry02.json",
+      "sha256": "784e15e7d22a066116e8303cffd445ffd3a511ec1270ad854b9336f54f7487c3"
+    },
+    {
+      "path": "docs/evidence/e1_closure_20261023/Pickaxe_projection_distortion_diagnosis01/repair_plan02.md",
+      "sha256": "ba928246cc4dba12d2bc2c185d4543e5ecdfdf1336a48268b73a1d1fc54b3e76"
+    }
+  ]
+}

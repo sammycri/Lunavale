@@ -1,0 +1,3 @@
+Primeira configuração inválida, 21/10/2026. O genérico recusou a candidata antes de criar Main ou executar checks: `Review requires exactly one explicit original run frame0..7`. A proposta CPU tem `source_frame:3` no topo; o genérico exige `clip.transition_from.frames:[3]`. O guard está correto.
+
+Não houve N7, GPU ou tentativa automática de repetir. O wrapper também registrou ausência do headless_result.json, pois o script saiu no guard. Console/invocação e o baseline original permanecem intactos. A solução preparada usa adapters novos, com apenas a declaração transition_from explícita, sem alterar PNG/rect/pivô/registro/intervalos nem as propostas CPU históricas. A execução retake02 requer liberação da coordenação.

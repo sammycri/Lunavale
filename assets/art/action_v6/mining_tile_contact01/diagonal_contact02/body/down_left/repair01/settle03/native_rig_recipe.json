@@ -1,0 +1,159 @@
+{
+  "job": {
+    "canvas": [
+      224,
+      112
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": true,
+    "require_clear_border": true,
+    "overview_scale": 4,
+    "views": [
+      {
+        "id": "south",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "scene": {
+    "layers": [
+      {
+        "id": "tail",
+        "name": "Equipment tail behind"
+      },
+      {
+        "id": "body",
+        "name": "Body base"
+      },
+      {
+        "id": "tool",
+        "name": "Equipment working front"
+      },
+      {
+        "id": "hands",
+        "name": "Body hands front"
+      }
+    ],
+    "views": {
+      "south": {
+        "selections": {
+          "body": {
+            "regions": [
+              [
+                0,
+                0,
+                63,
+                63
+              ]
+            ]
+          },
+          "tail": {
+            "regions": [
+              [
+                76,
+                52,
+                115,
+                63
+              ]
+            ]
+          },
+          "tool": {
+            "regions": [
+              [
+                76,
+                16,
+                115,
+                51
+              ]
+            ]
+          },
+          "hands": {
+            "regions": [
+              [
+                128,
+                0,
+                191,
+                63
+              ]
+            ]
+          }
+        },
+        "nodes": {
+          "tail": {
+            "layer": "tail",
+            "at": [
+              -54,
+              17
+            ],
+            "pivot": [
+              94,
+              51
+            ],
+            "angle": -148.96902673401405,
+            "draw": [
+              {
+                "op": "copy",
+                "part": "tail",
+                "method": "nearest"
+              }
+            ]
+          },
+          "body": {
+            "layer": "body",
+            "at": [
+              16,
+              16
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "body",
+                "method": "nearest"
+              }
+            ]
+          },
+          "tool": {
+            "layer": "tool",
+            "at": [
+              -54,
+              17
+            ],
+            "pivot": [
+              94,
+              51
+            ],
+            "angle": -148.96902673401405,
+            "draw": [
+              {
+                "op": "copy",
+                "part": "tool",
+                "method": "nearest"
+              }
+            ]
+          },
+          "hands": {
+            "layer": "hands",
+            "at": [
+              -112,
+              16
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "hands",
+                "method": "nearest"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+Li o PNG nativo e a comparação literal contato | assentamento | recuperação em 1× e 6×. A cabeça, o pescoço e os ombros descem juntos um pixel enquanto as mãos, a cintura inferior e os apoios ficam fixos. A compressão é sutil, mas corresponde a assentamento da massa superior; não é translação integral nem troca cosmética.
+
+A ligação da manga ao cuff em (19,34)→(19,35) permanece contínua. A alça marrom em x32/33 atravessa a costura sem degrau solto, e a bolsa continua ligada ao quadril. Não vejo novo corte no ombro, braço pendurado ou gancho na cintura. Os grupos de pele são os mesmos do contato; a cadeia distante parcialmente oculta não é certificada junta por junta.
+
+Parecer autoral favorável somente à fonte para o próximo gate experimental. A ferramenta ainda não está montada nesta nova fonte, e a adequação da pequena compressão ao golpe precisa ser julgada no ciclo fixo de 475 ms. Não assisti reprodução; esta leitura usa imagens estáticas. O JSON associado registra referências e limites.

@@ -1,0 +1,997 @@
+{
+  "schema": "lv_watering_N4_Main03_source_freeze",
+  "status": "ready_N4_Main_source_after_gate",
+  "scope": "Accepted sharedN16body+three nativeNmaterial atlases. Frozen unmodified Main03template activated after N4source165 gate.36logic/GPU12valid/40guards/24fractions/3confirmations pending, no publication.",
+  "profile": "res://assets/art/action_v6/watering_north_pose01/family_n01/profile_pending01.json",
+  "profile_sha256": "f0a4b35401737a8f7bcdb92898a0e405e2b118b934f0e1b05e64ab597f632740",
+  "source_gate": "res://docs/evidence/e1_watering_n_materials_20261030/independent_source_review01/review01.json",
+  "source_gate_sha256": "55ebba5563e1d3fb8045c25fcbfd5c176678b20c69a190cc870c2d496b86110a",
+  "predecessor_N02_freeze": "res://docs/evidence/e1_watering_n_Main_20261030/source_freeze02.json",
+  "predecessor_N02_freeze_sha256": "aa97b3c9f6bac1c05f2211b6c3e8cdfdebbd9d071b05987f8071f28399f61b53",
+  "accepted_N4_source_freeze": "res://docs/evidence/e1_watering_n_materials_20261030/source_freeze01.json",
+  "accepted_N4_source_freeze_sha256": "008e9d68ae1e1682f65724749a589cb98eabbab122a7f71d5b34b5b78639c14d",
+  "hTrace": "res://docs/evidence/e1_watering_n_materials_20261030/Main03_activation_hTrace.json",
+  "hTrace_sha256": "6404fdfeb29e37fe68f850f3ab787f8dd9928d6ac08cc5f8be4e834daddb690d",
+  "protected_baselines": {
+    "scripts/main.gd": "966649bce2c94cbde57d2c0d30f556a5a74e0e6b25ec10661a9c2f8a0f6ca9da",
+    "scripts/game_state.gd": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+    "scripts/semantic_renderer.gd": "cdcefc7375a2fa7f14a8a36ba5f3570f50dba8c106c17c16ffe6297d423033a9",
+    "scripts/semantic_motion.gd": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4",
+    "assets/art/action_v5/manifest.json": "a85903bbda314b23206cf7fb4e06ab010f19857d839d9c38af71a456d96b5efd",
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06"
+  },
+  "source_template_unchanged": true,
+  "engine_executed_by_author": false,
+  "sources": [
+    {
+      "path": "res://assets/art/action_v5/manifest.json",
+      "sha256": "a85903bbda314b23206cf7fb4e06ab010f19857d839d9c38af71a456d96b5efd",
+      "bytes": 224527
+    },
+    {
+      "path": "res://assets/art/action_v6/hoe_family01/body/up/layers02/body_base.png",
+      "sha256": "8c4ffe22372cf1fbaa2e8969e8d94417a500aa1a4477482cc88f0d086973b5d1",
+      "bytes": 26414
+    },
+    {
+      "path": "res://assets/art/action_v6/hoe_family01/equipment/starter/north.png",
+      "sha256": "c4fdcd1682b436f3585950320a04772f46cbcdb731bd68ab95c12b3ba27d7bd0",
+      "bytes": 451
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family01/starter_sources01.json",
+      "sha256": "74bd47b08422bb42d710c789fe703b4be419827e98297cffc6fe63fdedda554a",
+      "bytes": 297775
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_lunavale_family02/starter_partial01/authority01.json",
+      "sha256": "9faab67dc37d089f354edc6d165c829ebc19c15cd861da95621b6174d31e029c",
+      "bytes": 282617
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_publication.json",
+      "sha256": "e46c98092b182a75236f8a2d9e4a115b513317e1b04c7dc45bd36726174ec30b",
+      "bytes": 289
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_east_pose01/family_e01/profile_pending01.json",
+      "sha256": "0a4439d7056d5e1e9c32bc4420e4dc7b9ef3f1aa755afa29e2525ff9d494aa4b",
+      "bytes": 30675
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/family_n01/profile_pending01.json",
+      "sha256": "f0a4b35401737a8f7bcdb92898a0e405e2b118b934f0e1b05e64ab597f632740",
+      "bytes": 62206
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/recipe.json",
+      "sha256": "a1dfc57001d4fb1765fab5c906dc3048b61e57a57d5b79517578a9e9ebdb3341",
+      "bytes": 75219
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-copper01/animation.gif",
+      "sha256": "25cd8b726d1019b77dd193ee5ce0a9e4808890d635a2447a55e4fa91e2442953",
+      "bytes": 3878
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-copper01/full.png",
+      "sha256": "140e34694bcc20994b0677d9802810b513950cd7d72764ea833bf7ab8e4863a3",
+      "bytes": 1018
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-copper01/layers.npz",
+      "sha256": "c9b4c663fee4be025df2a1f9ade44d7743668474c0dcd808fa3e7c7107f71245",
+      "bytes": 715
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-iron01/animation.gif",
+      "sha256": "4281bd8e614d25a7960c3b18e80050acf0b0fc55ef60af430f5b60745917f1af",
+      "bytes": 3878
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-iron01/full.png",
+      "sha256": "8e130e4e9d4cd3e8f3c1e6576d04324a624df3dee501c113773af54819d01d62",
+      "bytes": 989
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-iron01/layers.npz",
+      "sha256": "55e22b424a4f36bb2bf05d9cf642c13daf2322b91dbdb852d206982356c096b5",
+      "bytes": 716
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-lunar01/animation.gif",
+      "sha256": "d5381caf9581ebf7c761885688d21c765a9f89ff8df8172d0af13ddff4a6832b",
+      "bytes": 3878
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-lunar01/full.png",
+      "sha256": "d52b7b8ee0c8747fc7c544fc5fdb8d58a921be648c21b565169c467fb4196a39",
+      "bytes": 967
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/materials_n01/native_sources01/watering-can-n-lunar01/layers.npz",
+      "sha256": "299262793f075c27f5ccf32678e89b72652c5fd0424283548146371fa010f6f3",
+      "bytes": 715
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/body.png",
+      "sha256": "f27b83d50b6790e23d1bd3c7aa0e99bb3d124c2ca38685d62b05562844d49dc3",
+      "bytes": 2835
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/far_arm.png",
+      "sha256": "78edbd04b95541651b8180effe8c396122218f1842b6afc98a9ef31603aec5f4",
+      "bytes": 1693
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/far_palm.png",
+      "sha256": "d4819af8a894deb45c910cc59df4c4de40a4d313dc02192189ec6c1bea3eaaf6",
+      "bytes": 559
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/fixture.json",
+      "sha256": "07bc655006111c759bdcaf69057caa6f4dd7aa8198778a967024462fb030a5f0",
+      "bytes": 54773
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/head.png",
+      "sha256": "8324f85fd044d0c25a0c0f5e1d3ee5251eaee123f854d49e1a60b1cea071f6fe",
+      "bytes": 2114
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/near_arm.png",
+      "sha256": "a2dc0b10d141702fad280aed124bbc6ef87cb9ea46d7685d608bbd4233015f2a",
+      "bytes": 1317
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/near_palm.png",
+      "sha256": "480908620fc5335c79ed39512c0971eb481f39160de50e9cdf45336c2008a555",
+      "bytes": 656
+    },
+    {
+      "path": "res://assets/art/action_v6/watering_north_pose01/rig_cycle01/tool_atlas.png",
+      "sha256": "682bb27a06d2060429585ced523df95545edb2a13fb5ad5bb39ed5b3597fd699",
+      "bytes": 916
+    },
+    {
+      "path": "res://assets/art/equipment_v3/equipment.json",
+      "sha256": "f27c8d0f9b7e2111d0f6d6345441235820f6c9add57c3c2bfad0ee272bea5884",
+      "bytes": 3698
+    },
+    {
+      "path": "res://assets/art/farm_v5/crops_atlas.json",
+      "sha256": "c59554e83aca37ee91b333df567ff19eb525790b8a9d015e60f411904a86f503",
+      "bytes": 11161
+    },
+    {
+      "path": "res://assets/art/farm_v5/furniture_atlas.json",
+      "sha256": "bbc4e85134e73ad41c487016e8b778e083540ff2aa5c6e66ef5817d4c91f3991",
+      "bytes": 1953
+    },
+    {
+      "path": "res://assets/art/farm_v5/items_atlas.json",
+      "sha256": "c676ccff5007b1c8b6c14f207cfd1dd8cc4a0c0898547238c41e8828abd89f3b",
+      "bytes": 3878
+    },
+    {
+      "path": "res://assets/art/items_v4/atlas.json",
+      "sha256": "79440247ec50555a96525e245a1e1b807a58804865f1588fdf1dee21ed7b7d6a",
+      "bytes": 5994
+    },
+    {
+      "path": "res://assets/art/kit_v1/manifest.json",
+      "sha256": "b4d36df9a4d3ed09fe0872aaeda92516aefc4b6626255c0347f6df5f1dd03359",
+      "bytes": 4492
+    },
+    {
+      "path": "res://assets/art/manifest.json",
+      "sha256": "3a5ba975b5381d53aed9602650a5a26e4c65aebce79e57fa0beb807f9ab61153",
+      "bytes": 18054
+    },
+    {
+      "path": "res://assets/art/motion_v3/actions.json",
+      "sha256": "4fb43131de05bf4fdff41270b825c4485b8b521a37e67fbe0dd95bc320940c40",
+      "bytes": 93419
+    },
+    {
+      "path": "res://assets/art/motion_v3/catalog.json",
+      "sha256": "a17c16e7d5d81d1758e6d2824e34e33aaa4d525645db8813e913526e7bad064e",
+      "bytes": 186538
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+      "sha256": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+      "bytes": 3368
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/idle/up/00.png",
+      "sha256": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6",
+      "bytes": 2394
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/00.png",
+      "sha256": "b38bdfd8f5451500abefc6c6675c168ba2fc6cfda2048fb692791333d018622d",
+      "bytes": 2398
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/01.png",
+      "sha256": "3d1573a2c89b557cd2c92f285ebf2fa62c69306629a4e18a684a74563707402b",
+      "bytes": 2382
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/02.png",
+      "sha256": "6655798d7ffa2c0c3314febbe5fa46c8b76e96091ea5cd278bde3d85e00e0d97",
+      "bytes": 2162
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/03.png",
+      "sha256": "021e074f1862de02143ad3d3b8c11a91dc11f02b3c8393c9229c13669423c34e",
+      "bytes": 2233
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/04.png",
+      "sha256": "4753da18ce5429b2de0ed9213d9dcfbd89845c737575f3318d458eea27d6c2b6",
+      "bytes": 1956
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/05.png",
+      "sha256": "3e8194cac427d72a1dcb836b5c6613804a08705d2f8fabc0261a121dc63ae095",
+      "bytes": 2107
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/06.png",
+      "sha256": "792870fe8166d454de0a1436c6b878de56198481bb1b68024a30654bb5a2546e",
+      "bytes": 2104
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/07.png",
+      "sha256": "f8c15397b4fea24205f6315320050b1ee33bd12cb2ec729e8298028f6302724f",
+      "bytes": 2365
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/swing_v3/up/08.png",
+      "sha256": "dfedb36f6f8ccb185a0b484669493ba8eeaeae547e3216dd016d541f8d60c682",
+      "bytes": 2388
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/00.png",
+      "sha256": "70913cc380021069f58c7aa2534fc38ad15705f205d702348182caaeaae15d8c",
+      "bytes": 2762
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/01.png",
+      "sha256": "d53defc37734de04ac304feb2f23fb7b0af5238d69ced6e90544b26be95dd2e1",
+      "bytes": 2710
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/02.png",
+      "sha256": "641214ee42650702e87d2e54679cbd7583cbb93a9c04845e54b8ef383486cc11",
+      "bytes": 2698
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/03.png",
+      "sha256": "3859720841dcc24da21337081a578d56a4575a7de7d1b812eb5d779ddae7799f",
+      "bytes": 2638
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/04.png",
+      "sha256": "0ca18bf760f6e542f1d396b6aa73254323b84713abfdabd2a84521261cce56e9",
+      "bytes": 2769
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/05.png",
+      "sha256": "8ea7832c74c32c9480137354b257a6c93b0c17287cec0155f72e8d9bfc6e80c1",
+      "bytes": 2712
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/06.png",
+      "sha256": "82a6ee7bbd6528256cdaf236cb67691a8d991c785e5d6272b2d036971f489ef8",
+      "bytes": 2657
+    },
+    {
+      "path": "res://assets/art/motion_v3/hero/walk/up/07.png",
+      "sha256": "60f89b6e6da34324b52341cfc98fe95391297ba5cebcbcedf1139ce2749f14b1",
+      "bytes": 2737
+    },
+    {
+      "path": "res://assets/art/motion_v4/catalog.json",
+      "sha256": "c6d7d7b202459ba77371995e84e2d9382ea8b365fef843fe2def35d3becd6a56",
+      "bytes": 49839
+    },
+    {
+      "path": "res://assets/art/motion_v5/catalog.json",
+      "sha256": "c09948bf07bca6c0fc1cd66a8934976aa92c5aea4fac0c71359711d947086ba1",
+      "bytes": 280576
+    },
+    {
+      "path": "res://assets/art/space_v1/manifest.json",
+      "sha256": "0f77eaf417dd1ec2620facaf1b4429b7ed9904cc1c821e1528f43790ae0aae46",
+      "bytes": 5103
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261023/starter_family_review01/GPU_QA02/review01.json",
+      "sha256": "caa70897bcfac9c7dba6c3dfbf6e26fdd1f08a9de96a2da0ff0a5073fa644325",
+      "bytes": 32607
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261023/starter_family_review01/manifest_ready03.json",
+      "sha256": "4805e80d41befdcc82531623e14bce0d118dee4df3e34022755f736d3c89478a",
+      "bytes": 3784
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/review01.json",
+      "sha256": "17b7fe418395c182c7e3cc7a90ca833c14b6594b6fd759e822b467616554a66c",
+      "bytes": 7087
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json",
+      "sha256": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a",
+      "bytes": 3834
+    },
+    {
+      "path": "res://docs/evidence/e1_closure_20261023/Starter_family_tiers_inventory02.json",
+      "sha256": "220d0fc1089f61acce51647fb6194f382044ebcb70dc61d2605cecbbfb353649",
+      "bytes": 78989
+    },
+    {
+      "path": "res://docs/evidence/e1_contact_mark_planes_20261030/independent_default_review01/review01.json",
+      "sha256": "2afb5f6e93358855008b77a40fbd4523ef39c91d47d0c15caa612222ed00fdbb",
+      "bytes": 4642
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_e_Main_20261030/independent_Main_E4_review05/review01.json",
+      "sha256": "66282422102e34d55c56a434fcddb4a73125d40ff906a49a85d19a778ed4409a",
+      "bytes": 8144
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_e_materials_20261030/independent_source_review01/review01.json",
+      "sha256": "2e22263b7f8fc7b3767db67f586150d5155cc5996f5d92eb6a45445dd4cc9dd1",
+      "bytes": 19720
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_e_materials_20261030/plan01.json",
+      "sha256": "713ee1bfb45cdad12a1d07789fd88d399150425a9e1e7defb467fb2e24a8086f",
+      "bytes": 2282
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_cycle_20261030/independent_cycle_review01/review01.json",
+      "sha256": "e7ae6a5cc1d6fe74ba36927dfd6d0efdff20f0e48c8dbda2f750f2eab7386786",
+      "bytes": 90406
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_cycle_20261030/source_freeze01.json",
+      "sha256": "f72de7655441a051dc10d9521b9975a89ba6b9e00ecc7024ac746b45c8dd446b",
+      "bytes": 7989
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/build_Main01.py",
+      "sha256": "4b93fce8c0d7c8c0f4b442bf948cf9dfac32967510a4a2a6feed998e94a4e45f",
+      "bytes": 9934
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/dependency_paths01.json",
+      "sha256": "7b139b36879aadcdb92deeb27970fa97dbba86c744bf74633dd86bf89704d761",
+      "bytes": 3131
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/extend_Main01.py",
+      "sha256": "c4280099bd737c444f9baaf90701e6c4099fcb113d44016f51342bd7e94eda02",
+      "bytes": 7242
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/finalize_Main01.py",
+      "sha256": "5ef54cb73eaa71d7a4b42a222413bf7add677deba856a6939a3fa461563da9f4",
+      "bytes": 9672
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/independent_Main_review01/review01.json",
+      "sha256": "51960bccc7d3370f07f1b7bcbfa333e0c8dad16f67a8aded3ca1dd40b1ce852c",
+      "bytes": 8345
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/independent_Main_review02/review01.json",
+      "sha256": "e38e94060effc9a4e5a17bccf782de6fff8dce40e1026586460866062de894b0",
+      "bytes": 5232
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/prove_Main01.py",
+      "sha256": "62a6484a0549b5a0e4c429a67732ebd40715f04148ccf9fe2aed5024eb383202",
+      "bytes": 4547
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/README.md",
+      "sha256": "16ec09f205e436d9491fe4826b3337f37615bee0bf62c6d8acde91a06849a585",
+      "bytes": 3726
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/source_freeze01.json",
+      "sha256": "5e28e1f123b12cfee4b0bfb4d700cb2f3d5dabc0a22422fe580b80e5f194775f",
+      "bytes": 25793
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/source_freeze02.json",
+      "sha256": "aa97b3c9f6bac1c05f2211b6c3e8cdfdebbd9d071b05987f8071f28399f61b53",
+      "bytes": 31870
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/source_proof01.json",
+      "sha256": "22e8bd670e4f832667aa67ffc1dec7da65c7bbd2da8bd35df2fb61c4ee0184df",
+      "bytes": 4574
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/successor02/head_guard_old01_counterproof.json",
+      "sha256": "d915ee5c781e99f8b8c7d4b1e3a0d030895dba042a4b494e661dee6fbf6c62b8",
+      "bytes": 24162
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/successor02/hTrace02.json",
+      "sha256": "f66c3d38ffe9abe0cbf59564ccc817d9a53457079f3698312b35e5f8a8ca3c9e",
+      "bytes": 3991
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/successor02/README.md",
+      "sha256": "ea8238dac8ebe3f9a1ce86dd74a444172db3aebd6f0f99a1c569eec8ed61e93e",
+      "bytes": 2966
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/successor02/review_main_watering_north02_01_to02.diff.txt",
+      "sha256": "2af713284fb0baeab4771ada7ececb0c87f85596875ca21b7720aa08a36cd2b1",
+      "bytes": 899
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/successor02/test_watering_north_current02_01_to02.diff.txt",
+      "sha256": "60cca375ac47189c961dcc288df04c065159099f3e367ef47c25fbb44d5b4b10",
+      "bytes": 21002
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_Main_20261030/successor02_build.py",
+      "sha256": "89b9b9cdc0993758613f2a46088bc2c2ca00ba576fafc028d592d75730b86445",
+      "bytes": 7943
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/build_gallery01.py",
+      "sha256": "4bf55ddac8743aedb6097969dd9e5d8db2d04da45e7ddf7fb8f027e9c8a4c5bc",
+      "bytes": 8446
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/build_materials01.py",
+      "sha256": "da48fa80eb5539b4858e0a720f11f9ec972730211fe5e5195be661cf220e65fd",
+      "bytes": 2615
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/export_family01.py",
+      "sha256": "2f07c63c94077eb77040cc3e5239453ba3d10e3d34f5378887c7d70f3252827b",
+      "bytes": 3604
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/finalize_Main03_after_gate.py",
+      "sha256": "cc0f11e004028c4688d7e395b1f2bc2dc8e137c29f28669f76a2cbd096c304d7",
+      "bytes": 10134
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/finalize_source01.py",
+      "sha256": "e2241d7f050da98587aa24f97febfbf202e71f39e5f49f2d3de30cde43e8d2fc",
+      "bytes": 9870
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/hTrace01.json",
+      "sha256": "f7882d7c2926addcdea4169e348a88dda882ae578a776ff972f8fecaf81b2c90",
+      "bytes": 2025
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/independent_source_review01/review01.json",
+      "sha256": "55ebba5563e1d3fb8045c25fcbfd5c176678b20c69a190cc870c2d496b86110a",
+      "bytes": 4984
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/Main03_activation.md",
+      "sha256": "68f0f870c4095dca87f414ff8e73901ffc090151db41d3a1389dcc1345527572",
+      "bytes": 2387
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/Main03_activation_hTrace.json",
+      "sha256": "6404fdfeb29e37fe68f850f3ab787f8dd9928d6ac08cc5f8be4e834daddb690d",
+      "bytes": 5041
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/Main_template03.json",
+      "sha256": "231ba3329771309131d79b53c40eb7d1afef2747fa5f2b01ee5e83769cdacc7f",
+      "bytes": 1112
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/native_receipt01.json",
+      "sha256": "534ee2be2784e2b8f7bc3f7fc67cb93c15f3df2f12f6f8cc2b8519ca070f140f",
+      "bytes": 1660
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/plan01.json",
+      "sha256": "c3882e2f64385d5728d09634a979c8e608d3c4fb119c8d8be6534fd194e77877",
+      "bytes": 2384
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/prepare_Main_template03.py",
+      "sha256": "4b77e94351b8c2ad4a1b36da02f7a494331a03c483394bb0b573463d840fabd2",
+      "bytes": 6081
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/README.md",
+      "sha256": "cba51cab5a3a44b5f4884ea51af0eab675fa4eae37be7bdb3c19923ea85e2da0",
+      "bytes": 2629
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/recipe01.json",
+      "sha256": "0c9e6ffcaa7456f7ef2ab0b4501117a0b9e64768796b025580e2a920ad08dd9c",
+      "bytes": 65039
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/source_checks01.json",
+      "sha256": "6b6e5760507110f82bf4baa5e92fb9712ec46307c0ea86d75973473105e18dee",
+      "bytes": 6142
+    },
+    {
+      "path": "res://docs/evidence/e1_watering_n_materials_20261030/source_freeze01.json",
+      "sha256": "008e9d68ae1e1682f65724749a589cb98eabbab122a7f71d5b34b5b78639c14d",
+      "bytes": 8339
+    },
+    {
+      "path": "res://project.godot",
+      "sha256": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+      "bytes": 1193
+    },
+    {
+      "path": "res://scenes/main.tscn",
+      "sha256": "184e520204960312e73c7da8115ff8ea34278048ed100e7c219b0b12c9cc3950",
+      "bytes": 163
+    },
+    {
+      "path": "res://scripts/action_definitions.gd",
+      "sha256": "b9d4ba9ad895e01a7cca14185437fb10d904456d72d6fa387a669c8e8f21926b",
+      "bytes": 6729
+    },
+    {
+      "path": "res://scripts/actor_motion_catalog.gd",
+      "sha256": "b67d21e7f6fb4161ab9df71937b289caf4298b8d3c74832190548b175684bf0f",
+      "bytes": 5168
+    },
+    {
+      "path": "res://scripts/actor_transitions.gd",
+      "sha256": "f4bf7db51766bf1a2234d51d0dbf6e5ddbe15dc9a8e3dd9d9a71aa7fe8a4a285",
+      "bytes": 3081
+    },
+    {
+      "path": "res://scripts/art_library.gd",
+      "sha256": "a2af982a2560860100c16aa0e074eac981bb55163644cd5072df2c1ecbc17455",
+      "bytes": 5487
+    },
+    {
+      "path": "res://scripts/content.gd",
+      "sha256": "91de2230875e1d4a068a03e939c1c61da8f6d5ec86ea6af9b86650d949fc1573",
+      "bytes": 26031
+    },
+    {
+      "path": "res://scripts/crop_catalog.gd",
+      "sha256": "7f7331ffe034eede56980ce0f13820897bfb94e77735eee4888e05c50cdda360",
+      "bytes": 2391
+    },
+    {
+      "path": "res://scripts/dungeon_generator.gd",
+      "sha256": "505e0b88757d8fada44c646f3dcce376c6a6ce1073f9fdef2ce40416efc07b0e",
+      "bytes": 7772
+    },
+    {
+      "path": "res://scripts/dungeon_landmarks.gd",
+      "sha256": "8515ff1ef21bd6e9f3ecf6ed8dd952d260b392a927f3851611dcd1e6eba9119c",
+      "bytes": 3596
+    },
+    {
+      "path": "res://scripts/dungeon_persistence.gd",
+      "sha256": "e7daea2fc70ad6411593e765a4e84b8490db4c22a8936cdda0db722b6fe41bc5",
+      "bytes": 4961
+    },
+    {
+      "path": "res://scripts/enemy_visual_catalog.gd",
+      "sha256": "2ed1ed657c4b548adc63e42bedfd9e4326c5d8a2e7aa6a084b963a8179150d49",
+      "bytes": 2735
+    },
+    {
+      "path": "res://scripts/equipment_visuals.gd",
+      "sha256": "b76b1a1c6be95dfa9346d791feed40c4c8bc2d6d5bd16431962706d4c9ebb290",
+      "bytes": 2108
+    },
+    {
+      "path": "res://scripts/farm_visuals.gd",
+      "sha256": "46c10c1835410cb8012bb35e4e274c9d2952a12e6d94d263b9722ef500a04f8d",
+      "bytes": 1608
+    },
+    {
+      "path": "res://scripts/fishing_session.gd",
+      "sha256": "c0b8c281238d12c6b503269921f54c6407582403e1ff6960192482a8d4c16bce",
+      "bytes": 4243
+    },
+    {
+      "path": "res://scripts/game_state.gd",
+      "sha256": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+      "bytes": 66034
+    },
+    {
+      "path": "res://scripts/generation/dungeon_exploration_state.gd",
+      "sha256": "94a08104eb95a42d1ac212dff696742f56a3c1822a97f19f3fc0cfc91c73803c",
+      "bytes": 30412
+    },
+    {
+      "path": "res://scripts/generation/dungeon_floor_view.gd",
+      "sha256": "75e6a772cb4898f0bab3e8a355a0069a48a311079c1d2f6b61c88aee075e28e1",
+      "bytes": 3225
+    },
+    {
+      "path": "res://scripts/generation/dungeon_generator_dispatch.gd",
+      "sha256": "0eebb1fe33074d0b83ebe7bacf16bd4d7852d1e7dabbc6afdaabde70eeef771c",
+      "bytes": 2781
+    },
+    {
+      "path": "res://scripts/generation/dungeon_generator_v1.gd",
+      "sha256": "b72173c91403a7e8e37dd96eaaf4932c6853c5a03d9be00d4e88d6575a2abe9d",
+      "bytes": 7744
+    },
+    {
+      "path": "res://scripts/generation/dungeon_generator_v2.gd",
+      "sha256": "d16e7e6f1a40bb955a186921e43c971a9d8e6b748d51db907976c3253a90799d",
+      "bytes": 15920
+    },
+    {
+      "path": "res://scripts/generation/dungeon_layout_codec.gd",
+      "sha256": "5dde1a34214d327f2720a66546b9087dc3e1766c055662a2235431a47d0ea266",
+      "bytes": 10780
+    },
+    {
+      "path": "res://scripts/hero_action_catalog.gd",
+      "sha256": "324e26f62d95f386ebd06a4e7632b0499233bf0580db7c7d0456d1b1998af797",
+      "bytes": 2267
+    },
+    {
+      "path": "res://scripts/hero_tool_catalog.gd",
+      "sha256": "19f67cad63d87dd7cd54cbf8e1a3f5fd057a4a651fe1dc2843da27cb5b47730d",
+      "bytes": 4765
+    },
+    {
+      "path": "res://scripts/household_view.gd",
+      "sha256": "765301061b15eda4b493f0613694669ffc3de79909d95ebbdd5d6ecb8897a905",
+      "bytes": 7497
+    },
+    {
+      "path": "res://scripts/interface.gd",
+      "sha256": "90bac4bc654eb3cd8ec71fdc6fa0efbc8db53f7eec08ac594b0e579f27eaef91",
+      "bytes": 26731
+    },
+    {
+      "path": "res://scripts/interior_catalog.gd",
+      "sha256": "082f6d58fd77068d66b18b16aebde1fdde65bbbba8a04ccc2f6da4f799e6ee65",
+      "bytes": 8121
+    },
+    {
+      "path": "res://scripts/interior_renderer.gd",
+      "sha256": "a084c92a30b7752ce8ebf4e5ce8d460def88ecca32c939bf41380ceb542be6cc",
+      "bytes": 5994
+    },
+    {
+      "path": "res://scripts/inventory_view.gd",
+      "sha256": "119a7ed96a7184449019aba3a3f2f2c141b29937d09f232348c5033bcbb18851",
+      "bytes": 18303
+    },
+    {
+      "path": "res://scripts/item_catalog.gd",
+      "sha256": "fb2f1b54f3fb1d3bff25d656b9fa9f6d0dd4e2ec458a8c4cb3a0daaffeaae67a",
+      "bytes": 8617
+    },
+    {
+      "path": "res://scripts/main.gd",
+      "sha256": "966649bce2c94cbde57d2c0d30f556a5a74e0e6b25ec10661a9c2f8a0f6ca9da",
+      "bytes": 144817
+    },
+    {
+      "path": "res://scripts/mining_family_catalog.gd",
+      "sha256": "f1010994cbea9155a5677306ba112537084c413ed40ac9fea5f8b364f78fba97",
+      "bytes": 3114
+    },
+    {
+      "path": "res://scripts/mining_pose.gd",
+      "sha256": "7df1c41f0a5e8c450d822b287899b0306d1e6a3538b2ddee0fb9bb189c4b8bd3",
+      "bytes": 5176
+    },
+    {
+      "path": "res://scripts/mining_stroke.gd",
+      "sha256": "5e47a8132d7cb986fa997a3eaf66906bca3e956216240921d3b440588831da20",
+      "bytes": 7598
+    },
+    {
+      "path": "res://scripts/mining_visual.gd",
+      "sha256": "dcbd3acb8d8c8f1f1288686c3d1d7a7cac4b46f8410461fdc64815107d759d0f",
+      "bytes": 16032
+    },
+    {
+      "path": "res://scripts/npc_routine.gd",
+      "sha256": "9530f6528685cc1ea5cde32134327d87095b40b939a12e40e5fe4fdf79cecdf8",
+      "bytes": 14358
+    },
+    {
+      "path": "res://scripts/npc_visual_catalog.gd",
+      "sha256": "18ed5c6e55c0f50c51edeb105d763fde5e842656dc4f6960d17cd0c812b92ad0",
+      "bytes": 42917
+    },
+    {
+      "path": "res://scripts/outdoor_layouts.gd",
+      "sha256": "1caa4aab9c231d4782c8c0ea25ad70efb381e9918ce5d16735791e0055576c1c",
+      "bytes": 11838
+    },
+    {
+      "path": "res://scripts/outdoor_materials.gd",
+      "sha256": "d1025311bb5401b6cd6094e5c617df8513d0d225d89eeecd35ae43b6b5f2ea36",
+      "bytes": 1412
+    },
+    {
+      "path": "res://scripts/pixel_camera.gd",
+      "sha256": "4c7c35512618ec86761760c1959b5f03cc0a2a3cf549b0eed75c579494df9a45",
+      "bytes": 3087
+    },
+    {
+      "path": "res://scripts/player_preferences.gd",
+      "sha256": "f2aaf18a3601898866d213af01abdf4b030de0c767120b3c2780f85766c60eab",
+      "bytes": 1504
+    },
+    {
+      "path": "res://scripts/production_kit_catalog.gd",
+      "sha256": "00849ff61977a027d61cdb04a54d514938c5823cbc41e3f1237924e365dacd81",
+      "bytes": 6629
+    },
+    {
+      "path": "res://scripts/recipe_catalog.gd",
+      "sha256": "d1b60e5d928113378d28a05f4b86d777f94dac050d417deb0bdd700693b11953",
+      "bytes": 1888
+    },
+    {
+      "path": "res://scripts/resource_cell_feedback.gd",
+      "sha256": "e99fe197cf04836607a3c62696255c092fc3f1b16e4649649375bde6561fe2ee",
+      "bytes": 2672
+    },
+    {
+      "path": "res://scripts/resource_geometry.gd",
+      "sha256": "7927d5efe7a6244f6bc852d898396f7a01a58d77048003b11f5fcd1353bb7d2d",
+      "bytes": 24335
+    },
+    {
+      "path": "res://scripts/review/mining_east_pilot.gd",
+      "sha256": "796a7b67cb63835ae1be19b205e7230068416814452e9fd1778cc836aaa04ea9",
+      "bytes": 13935
+    },
+    {
+      "path": "res://scripts/review/mining_family.gd",
+      "sha256": "3f4135d5468b29dc4bd977f80ffe91afb715e8ab91a83f60e2e17549ee60997a",
+      "bytes": 21255
+    },
+    {
+      "path": "res://scripts/review/mining_family_v2.gd",
+      "sha256": "8333d53fe4b837c4876e8608850e5bdae6eff5ac939bf5dd33cbb84ab23c9b88",
+      "bytes": 15966
+    },
+    {
+      "path": "res://scripts/review/mining_family_v3.gd",
+      "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34",
+      "bytes": 19386
+    },
+    {
+      "path": "res://scripts/semantic_motion.gd",
+      "sha256": "7bc4a9fa1fae937e0b3b5f637e81a7aeda571fbd6449c7ebdf56cb801e356ac4",
+      "bytes": 8802
+    },
+    {
+      "path": "res://scripts/semantic_renderer.gd",
+      "sha256": "cdcefc7375a2fa7f14a8a36ba5f3570f50dba8c106c17c16ffe6297d423033a9",
+      "bytes": 11582
+    },
+    {
+      "path": "res://scripts/social_catalog.gd",
+      "sha256": "3b13c2fa12b8b7cca9cb2f1bf2255546f988e13dc55a17bad9fa2386c17755e2",
+      "bytes": 47092
+    },
+    {
+      "path": "res://scripts/social_view.gd",
+      "sha256": "91c844c03787cd2f8b7589cc1965f6c033283fcf9ef0ed5db4602e2a70a80299",
+      "bytes": 9213
+    },
+    {
+      "path": "res://scripts/soundscape.gd",
+      "sha256": "1ce224128d0822dd105a7fa3e72d24231d8ca13c2ba805afafa8c355c05ba2f5",
+      "bytes": 6249
+    },
+    {
+      "path": "res://scripts/tile_resource_geometry.gd",
+      "sha256": "33c7ef7c5460f0aba7f931ad23601813ae2d5c5a46c6d5f7c23854c90f3dc2cc",
+      "bytes": 17704
+    },
+    {
+      "path": "res://scripts/tool_action_rules.gd",
+      "sha256": "6040e37631c9b6d3105c5fc7c9ab497ed473b0910b6e287132a905fc6c351ff0",
+      "bytes": 6879
+    },
+    {
+      "path": "res://scripts/touch_controls.gd",
+      "sha256": "fd781b80fcc9530b2db8a76fffce70ce5570c28c7978b77d4c6ace844bc31124",
+      "bytes": 17728
+    },
+    {
+      "path": "res://scripts/ui_components.gd",
+      "sha256": "8da3fb3f95d8bfbc7714316515f21f82ebd2dc3b82def4fae84b1348c9174c0b",
+      "bytes": 3291
+    },
+    {
+      "path": "res://scripts/ui_scroll.gd",
+      "sha256": "5e7db9b79f24add1a81dc82af6a14be9a3f53f126f0dba4a0093073978e04635",
+      "bytes": 1241
+    },
+    {
+      "path": "res://scripts/visual_prop_catalog.gd",
+      "sha256": "b4c349cf311efeb55e90e19cd946cd123fe918a0943e925c3370107275bc7381",
+      "bytes": 678
+    },
+    {
+      "path": "res://scripts/visual_prop_geometry.gd",
+      "sha256": "0992bf50ae3db345333d0ff3eebfd19cb66731a36487035d54a255a6383d7895",
+      "bytes": 7811
+    },
+    {
+      "path": "res://scripts/visual_space.gd",
+      "sha256": "3a36eae0fda44c7cd63145a4b9ac64619f308661dbd712530448510d4cf5bed2",
+      "bytes": 452
+    },
+    {
+      "path": "res://scripts/work_intent.gd",
+      "sha256": "114fcb2661916b03e3110ea7f86eec6ab64c7815705b0961de6f07df59893cec",
+      "bytes": 5121
+    },
+    {
+      "path": "res://scripts/world.gd",
+      "sha256": "0afd5a481d0d4021fbdd786acb9180f187056af6e1e3c27d3560b823f4db7f27",
+      "bytes": 37176
+    },
+    {
+      "path": "res://scripts/world_grid.gd",
+      "sha256": "4fac436b8cd9c7d4cb4364069e90dc81a178968b7c6e93879fac37198b5dbffe",
+      "bytes": 5530
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_144_valid/00045.png",
+      "sha256": "0019c17c2dc946357c909325a1eeac026e96f15adde0a99352bcebd60da74ba0",
+      "bytes": 239770
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_144_valid/00046.png",
+      "sha256": "2a8e91b80703e9cb722993ddde91e0e05d3719b23368c5d150eef25b546e97ff",
+      "bytes": 236416
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_144_valid/00051.png",
+      "sha256": "df3de33d1cd7ee834e5723a0096d312f38281527684ab7a3135b635a77c06a06",
+      "bytes": 236419
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_144_valid/00057.png",
+      "sha256": "644454837a37ea45d771db07709904dba94ebbb8a3e01b148d77cfb59649c044",
+      "bytes": 236407
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_30_valid/00009.png",
+      "sha256": "0019c17c2dc946357c909325a1eeac026e96f15adde0a99352bcebd60da74ba0",
+      "bytes": 239770
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_30_valid/00010.png",
+      "sha256": "9dcd18526ce4aff2e36b22100c14e116bf0de5ee1eee3c28e5c8227958072e4b",
+      "bytes": 236406
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_30_valid/00011.png",
+      "sha256": "0aee7315730e75fff3fd0ce393da0790cf33282b58107a5dce301c81dd8d37f6",
+      "bytes": 236405
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_30_valid/00012.png",
+      "sha256": "3ef39973db8b2615e4fd49ed3aa733a421f6cdbf7bdb7d03b7ac46f2e86d600c",
+      "bytes": 236402
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_60_valid/00018.png",
+      "sha256": "0019c17c2dc946357c909325a1eeac026e96f15adde0a99352bcebd60da74ba0",
+      "bytes": 239770
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_60_valid/00019.png",
+      "sha256": "a73d820fb7d90712d46ae426c123f82c2f80b4a6f17583ad414f08827cc8b414",
+      "bytes": 236416
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_60_valid/00021.png",
+      "sha256": "28cb6de9172013349e843c2e6656610496bb5aecaf12bfaa54100c93cac50a2f",
+      "bytes": 236417
+    },
+    {
+      "path": "res://test-results/e1_watering_n_Main_20261030/gpu01_valid3/native/frames/up_starter_60_valid/00024.png",
+      "sha256": "3ef39973db8b2615e4fd49ed3aa733a421f6cdbf7bdb7d03b7ac46f2e86d600c",
+      "bytes": 236402
+    },
+    {
+      "path": "res://test-results/e1_watering_n_materials_20261030/gpu01/native/report01.json",
+      "sha256": "cba0d80b272cc32286c0ffda656f2d79a63b8a1fc5ff806fd7f8063b5c8e3827",
+      "bytes": 882265
+    },
+    {
+      "path": "res://test-results/e1_watering_n_materials_20261030/gpu01/record01.json",
+      "sha256": "adf9894e66205e1415ed163023bb958e192500869085087086f99f90ba7ffa8e",
+      "bytes": 837
+    },
+    {
+      "path": "res://test-results/e1_watering_n_materials_20261030/headless01/native/report01.json",
+      "sha256": "7d5f8c04422fc43c475164eb781b91bf1035bfc950b466548afb78a24e7a779d",
+      "bytes": 882169
+    },
+    {
+      "path": "res://test-results/e1_watering_n_materials_20261030/headless01/record01.json",
+      "sha256": "8a1259cc5c098d8fe3b20b5c299daff9115393efe0dbb816ec30223c84465173",
+      "bytes": 858
+    },
+    {
+      "path": "res://tests/real_input_driver.gd",
+      "sha256": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+      "bytes": 9896
+    },
+    {
+      "path": "res://tests/review_main_watering_east02.gd",
+      "sha256": "7f3610f4cc1ba40ca2807d466917d36c594cd4e9d26ea148b13ae60b5bc8ab8c",
+      "bytes": 3836
+    },
+    {
+      "path": "res://tests/review_main_watering_north01.gd",
+      "sha256": "e96bc0a15ca05a16f1300ecaabbbb5ee631f61494af63e67ae0ee37da76f4217",
+      "bytes": 4093
+    },
+    {
+      "path": "res://tests/review_main_watering_north02.gd",
+      "sha256": "3c9af6c2c1f943b8d10db26886083ca89f80b7944b252aaa35f5baa98e87667f",
+      "bytes": 4403
+    },
+    {
+      "path": "res://tests/review_main_watering_north03.gd",
+      "sha256": "1d43c27c4c0be3f2f71cde0d5e35f7db73c6170d38094a51b805a784adf9418e",
+      "bytes": 4425
+    },
+    {
+      "path": "res://tests/review_watering_north_materials01.gd",
+      "sha256": "9214969582564e8c7e52afb59b003ed523e0c8f6becd64ab418f7e5d712da755",
+      "bytes": 18898
+    },
+    {
+      "path": "res://tests/scene_shutdown.gd",
+      "sha256": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b",
+      "bytes": 2826
+    },
+    {
+      "path": "res://tests/test_watering_east_current05.gd",
+      "sha256": "abb9df3c58a60fa0228120a469ea5ca5eb15cc7963cb210e6904e35d4420f165",
+      "bytes": 61306
+    },
+    {
+      "path": "res://tests/test_watering_north_current01.gd",
+      "sha256": "299e1432b7cc530a8feb758fb439de53c3b6c0cb8472dc51dd229dfc37bb5675",
+      "bytes": 74561
+    },
+    {
+      "path": "res://tests/test_watering_north_current02.gd",
+      "sha256": "9114a22137c5b7c0f47e4a1a453fe74f9e88aa388034c1cb47342677775a5d71",
+      "bytes": 79960
+    },
+    {
+      "path": "res://tests/test_watering_north_current03.gd",
+      "sha256": "934e2857b464d97a76c6236f2b76ab217ea5496dc02297b9013db76b5d25a5f9",
+      "bytes": 80135
+    }
+  ]
+}

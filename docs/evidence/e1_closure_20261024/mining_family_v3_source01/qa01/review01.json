@@ -1,0 +1,49 @@
+{
+  "schema": "mining_family_v3_source_qa01",
+  "scope": "Independent source/data QA of original source_handoff01 only; no engine, GPU, Main, visual, platform, complete family or publication acceptance",
+  "source_handoff_sha256": "518c15ef7a28374b272974cf633f9df373fb68f10b19cfe39fb90d1bbcb4abe7",
+  "reader_sha256": "d0e0363c78c9efa49d1e80008b9d92285ae6f85e1b7f42838e8463c027102ee3",
+  "test_sha256": "613d68de0bc4d8f3094a08fdb40083306a4605ea8169397cff5a0e7a8d7cb55d",
+  "integrity": {"pins_checked": 85, "failures": [], "report": "integrity01.json"},
+  "findings": [
+    {
+      "id": "V3-SOURCE-01",
+      "priority": 1,
+      "file": "scripts/review/mining_family_v3.gd",
+      "line": 191,
+      "title": "Whole-atlas canvas is compared with one frame crop",
+      "trigger": "Any of the nine approved E/S/N native03 sources in material_bytes_gate01.json",
+      "observed_source_behavior": "source.canvas is compared with [first.rect[2],first.rect[3]], so every real material fails material_layout_mismatch before composition. E is [200,56] versus [40,56], S is [200,56] versus [40,56], N is [240,64] versus [48,64]. PNG IHDR dimensions independently match gate canvas for all nine sources.",
+      "required_change": "Validate atlas canvas against actual texture/PNG dimensions and explicit crop bounds. Keep each literal per-key crop and its geometry; do not replace canvas with one crop or assume a legacy frame width.",
+      "test_requirement": "Run positive real material pairs, including N48x64, after fixing this check. The current eight-starter positive run cannot exercise this branch."
+    },
+    {
+      "id": "V3-SOURCE-02",
+      "priority": 2,
+      "file": "tests/test_mining_family_v3.gd",
+      "line": 98,
+      "title": "Timing expectations reuse runtime phase and runtime boundaries",
+      "observed_source_behavior": "The sample loop obtains phase from token.phase_for_elapsed(elapsed), then uses that same phase for both token.resolve and expected Semantic.decode_sample. The boundary loop also obtains its boundaries from V3.timing. A bad elapsed-to-phase implementation can pass both comparisons. No assertion independently compares duration_seconds/contact_seconds with pinned fixture values.",
+      "required_change": "Derive expected phase and key from elapsed and the independently pinned fixture duration/start phases. Assert runtime duration/contact and use fixture-derived boundaries at -1us/exact/+1us. Keep the existing shared Renderer command comparison as a composition check.",
+      "limit": "This test gap does not itself prove an existing runtime clock defect. Existing clock implementation is inherited from the frozen v1."
+    }
+  ],
+  "source_findings": {
+    "literal_starter_body_clock_and_equipment": "Current eight starters equal manifest_ready04 pinned fixtures and unique40 equipment IDs; Ephysical02/Sphysical03 are the selected literal fixtures.",
+    "capture_value_ownership": "New capture duplicates clip, intent and decoded equipment values, preserves runtime subtype, and restricts selection to actual direction/tier pairs; snapshot duplicates outward values. Texture resource references retain the existing frozen v1 ownership semantics.",
+    "dataset_roles": "Upgrade expected equipment duplicates body fixture dataset unchanged, while material_source requires body/compositor datasets equal fixture and a separate nonempty material dataset.",
+    "partial_and_full_guards": "configure_collection accepts explicit partial pairs; configure_family requires32 distinct direction/tier pairs and a bound family review gate. Publication additionally requires complete-family/publication booleans. No absent tier fill or clamp is present.",
+    "Main_adapter": "New factory returns subtype of existing Main's MiningFamilyScript type. Normal begin_tool_action, elapsed/contact effects, resolve/Renderer and world partition remain inherited. Launcher refuses partial before constructing Main and installs an exclusive save override before Main._ready.",
+    "runtime_dependencies": "Reader loads compact JSON pins and required body/equipment textures. It does not recursively load NPZ, evidence boards or recipes referenced inside native contract metadata.",
+    "template_policy": "Runtime source_check derives template mode from actual OS.has_feature(template), rejects missing native sources in native runs, and partial material templates are explicitly refused. No CLI template simulation flag exists in the new runtime. Actual template execution is untested.",
+    "normal_pointer": "Frozen v1/v2, Main, SemanticMotion, Renderer, catalog, publication pointer and project.godot hashes match handoff pins. Existing normal pointer reader tests remain unchanged."
+  },
+  "gate": {
+    "allow_root_parse_CPU_existing_eight_starters_only": true,
+    "allow_material_acceptance": false,
+    "allow_complete32_or_Main_GPU": false,
+    "publication": false,
+    "explanation": "Original eight-starter sources have no observed source blocker to root parse/CPU. Nine-material path is blocked by V3-SOURCE-01; timing evidence requires V3-SOURCE-02 correction. This is a source-only stage gate and claims no Godot parse or test execution."
+  },
+  "reviewer_actions": "Read source/JSON and PNG IHDR, hash85 files, create QA-only auditor/report; no author source, art, project.godot, pointer or normal save edit; no Godot, desktop, service or GPU."
+}

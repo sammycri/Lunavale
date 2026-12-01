@@ -1,0 +1,26 @@
+func _choose_north_crystal(geometry: Dictionary, cell: Vector2i, observer: RefCounted, resolver: Callable) -> bool:
+	var original := _follow_pose("up",cell)
+	if original.is_empty():
+		return false
+	var bounds := Grid.rect(cell)
+	var base := original.duplicate(true)
+	base["contact_bounds"] = bounds
+	var before: Dictionary = observer.evaluate(base,_active_head,geometry,_intent.origin.y,resolver)
+	if before.get("reason_code") != "PresentationRefused:no_closed_pixel_contact":
+		return false
+	for elapsed: float in [0.0,.10]:
+		var resolved := resolve(phase_for_elapsed(elapsed),_intent.origin,BODY_HEIGHT,_direction,int(_intent.tier),str(_intent.region))
+		if observer.visible_preparation_overlap(resolved.get("prepared",{}),geometry,resolver) != 0:
+			return false
+	for shift: Vector2 in North.CRYSTAL_SHIFTS:
+		if not North.crystal_grip_covered(original,shift):
+			continue
+		var trial := original.duplicate(true)
+		North.apply_crystal(trial,shift,bounds)
+		var witness: Dictionary = observer.evaluate(trial,_active_head,geometry,_intent.origin.y,resolver)
+		if witness.get("kind") in ["edge","overlap"] and Grid.cell_at(witness.point) == cell:
+			_north_crystal_shift = shift
+			_north_contact_bounds = bounds
+			return true
+	return false
+

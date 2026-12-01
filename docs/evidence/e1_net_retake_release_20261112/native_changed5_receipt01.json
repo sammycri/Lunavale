@@ -1,0 +1,63 @@
+{
+  "schema": "lv_net_profile03_transaction01",
+  "phase": "restored",
+  "passed": true,
+  "restored": true,
+  "scope": "changed5",
+  "baseline_preflight": {
+    "preflight": true,
+    "inherited_suites": 84,
+    "selected_suites": 84,
+    "behavior_successors": {
+      "52": "test_motion_runstop64",
+      "58": "test_touch_input_flow",
+      "65": "test_integration",
+      "67": "test_tools_input_flow",
+      "68": "test_net_contact"
+    },
+    "freeze_only_successors": 4,
+    "fixed_report_targets": 31,
+    "Main_sha256": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+    "rod_pointer_present": true,
+    "net_pointer_present": true,
+    "candidate_net_pointer_active": false,
+    "engine_started": false
+  },
+  "protected_before": {
+    "scripts/main.gd": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+    "scripts/game_state.gd": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "assets/art/rod_actions_v1/publication.json": "c29b80a90ae559dc29dd72c61dd12022d85c98ba4f3a3dd304e36a8edcf8dad7",
+    "tools/test.ps1": "aed0c574d7d67e200a97ebb9791eb5871b80b3881e5a578a0fd6ee26d7789187",
+    "tools/test-rod-net-release-v11.ps1": "8b76df76738bcf82c3682efac9761b26c164b609665accb2b0644a1a113e9a6b"
+  },
+  "net_pointer_before": "99e762ea55b174e67b3fbd7cae52b6ab8f9c0aebadfec42e91e95a060aedbf18",
+  "candidate_pointer_sha256": "3723cd9f4c0697f8de064d37dbae8388a1c3bcc8665ca6007ef42b61f30c27de",
+  "worker_sha256": "c67cd3fa1d0b86033013f3d83329eba189d4831c5a5e15976c07af7b77ff94c0",
+  "build_exported": false,
+  "worker_command": [
+    "C:\\Users\\Sammy\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "-B",
+    "C:\\Users\\Sammy\\Documents\\ChatGPT\\Lunavale Game\\docs\\evidence\\e1_net_retake_release_20261112\\run_legacy84_net_candidate03.py",
+    "--godot",
+    "C:\\Users\\Sammy\\Downloads\\Godot_v4.7.2-stable_win64.exe\\Godot_v4.7.2-stable_win64_console.exe",
+    "--output",
+    "res://test-results/e1_net_retake_changed5_01/suites",
+    "--only-net"
+  ],
+  "worker_exit_code": 0,
+  "worker_log_sha256": "ef21f8ed0135e5afa406acf853217e802e79cfdc45808f58e4051d462d03a28c",
+  "interrupted": false,
+  "suites": 5,
+  "worker_report_sha256": "83c9456b3e72153c92e47e19005a66ff6f4c2a8ae9405c3f65ee4f9af7cb1657",
+  "fixed_report_targets": 31,
+  "protected_after": {
+    "scripts/main.gd": "514a4e2232c2d0bc92e024335f5ca946041a9351a65412033be43b7255e1befa",
+    "scripts/game_state.gd": "c7d448cbe94f4b2584a48855a56c6df679cf7ba248256e6d29ba1823cef99014",
+    "project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+    "assets/art/rod_actions_v1/publication.json": "c29b80a90ae559dc29dd72c61dd12022d85c98ba4f3a3dd304e36a8edcf8dad7",
+    "tools/test.ps1": "aed0c574d7d67e200a97ebb9791eb5871b80b3881e5a578a0fd6ee26d7789187",
+    "tools/test-rod-net-release-v11.ps1": "8b76df76738bcf82c3682efac9761b26c164b609665accb2b0644a1a113e9a6b"
+  },
+  "net_pointer_after": "99e762ea55b174e67b3fbd7cae52b6ab8f9c0aebadfec42e91e95a060aedbf18"
+}

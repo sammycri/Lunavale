@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_north_source2_remaining_CPU_proposal01",
+  "direction": "up",
+  "source_frame": 2,
+  "duration_seconds": 0.17,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/up/02.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          3.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/up/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          19.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": true
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.20588235294117646,
+      0.5882352941176471
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        2
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R2",
+      "W0",
+      "Idle"
+    ],
+    "holds_ms": [
+      35,
+      65,
+      70
+    ],
+    "source_keys": [
+      {
+        "state": "run",
+        "index": 2
+      },
+      {
+        "state": "walk",
+        "index": 0
+      },
+      {
+        "state": "idle",
+        "index": 0
+      }
+    ],
+    "reason": "R2 registered halves55/57 are between steps. W0 lands the right image boot at59 and lowers left to56, then idle lowers only the remaining left boot3px.",
+    "rejected_adjacent": "R3 would raise the right image boot to53 while changing support; it prolongs running rather than ending this entry.",
+    "scope": "CPU native literal-source proposal only; no controller, cadence or publication approval",
+    "new_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "approval_inherited": false,
+    "missing_pose_conditional": "If final3px free-boot landing or head/shoulder settling snaps at native playback, request one source-specific settle pose; do not offset existing sprites."
+  }
+}

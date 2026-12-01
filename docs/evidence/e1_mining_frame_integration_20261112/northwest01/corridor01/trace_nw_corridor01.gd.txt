@@ -1,0 +1,108 @@
+const NWProbe = preload("res://tests/mining_northwest_corridor01.gd")
+
+func _nw_corridor_trace(family: RefCounted, geometry: Dictionary, feet: Vector2, tier: int, cell: Vector2i, witness: Dictionary) -> Dictionary:
+	var correction: Vector3i = family._northwest_small
+	var bounds: Rect2 = family._northwest_small_bounds
+	if correction==Vector3i.ZERO:
+		return {"adjusted":false,"w03":family._northwest_w03_reach}
+	var preparation: Array[Dictionary] = []
+	var release: Array[Dictionary] = []
+	var impact: Array[Dictionary] = []
+	var times: Array[int] = [0,40,83,100,117,133,139,140,150,167,179,250,280,400]
+	for milliseconds: int in range(180,247):
+		times.append(milliseconds)
+	var impact_edge := Vector2.INF
+	for milliseconds: int in times:
+		var seconds := float(milliseconds)/1000.0
+		var phase: float = family.phase_for_elapsed(seconds)
+		var pose: Dictionary = main.semantic_action_pose("hero",feet,Vector2(-1,-1),"pickaxe",phase,47,tier).get("prepared",{})
+		family._northwest_small = Vector3i.ZERO
+		var base: Dictionary = main.semantic_action_pose("hero",feet,Vector2(-1,-1),"pickaxe",phase,47,tier).get("prepared",{})
+		family._northwest_small = correction
+		if not _mine_verify(not pose.is_empty() and not base.is_empty(),"The signed NW pose resolves throughout the arc"):
+			return {}
+		var key: int = pose.start_ms
+		var offset := NWProbe.correction_at(seconds,key,correction)
+		var grip: Dictionary = family._northwest_grips[key]
+		if offset==Vector3i.ZERO:
+			_mine_verify(base==pose,"NW keeps the literal command outside the adjusted impact and recovery")
+		else:
+			var expected := base.duplicate(true)
+			NWProbe.apply(expected,grip,seconds,correction,bounds)
+			_mine_verify(expected==pose and NWProbe.grips_fit(base,grip,family._northwest_plan,seconds,offset),
+				"The rigid shaft remains attached to both palms during the registered arc")
+		var row := {"ms":milliseconds,"key":key,"edge":_angle_vec(pose.working_edge),"offset":str(offset)}
+		if key<140:
+			preparation.append(row)
+		elif key==140:
+			var contact: Dictionary = main._mining_frame_contact.evaluate(pose,pose.contact_head,geometry,feet.y,main._frame_texture)
+			_mine_verify(contact.get("witness",false) and contact.point==witness.point and MineGrid.cell_at(contact.point)==cell,
+				"The same steel point remains on the frozen tile until the recoil")
+			row["point"] = _angle_vec(contact.point)
+			impact_edge = pose.working_edge
+			impact.append(row)
+		elif key==180:
+			if milliseconds==180:
+				_mine_verify(Vector2(pose.working_edge).distance_to(impact_edge)<.001,
+					"The K2 to K3 transition shares the same head position")
+			release.append(row)
+	return {"adjusted":true,"correction":[correction.x,correction.y,correction.z],
+		"preparation":preparation,"impact":impact,"release":release}
+
+
+func _nw_large_controls() -> void:
+	var generation: Dictionary = game.select_dungeon_generation(2,["copper/1x1","copper/2x2"],[Vector2i.ONE,Vector2i(2,2)],false)
+	if not _mine_verify(generation.get("valid",false),"The archived W03 V2 floor is available"):
+		return
+	var cases := [
+		{"feet":Vector2(971.6928101,421.6983032),"reach":0,"point":[948.5,395.5]},
+		{"feet":Vector2(945.2938843,421.6983032),"reach":1,"point":[935.0,394.0]},
+		{"feet":Vector2(943.9739380,421.6983032),"reach":3,"point":[935.0,394.0]},
+		{"feet":Vector2(942.6539917,421.6983032),"reach":4,"point":[935.0,394.0]},
+	]
+	var results: Array[Dictionary] = []
+	sword_diagnostics["nw_large"] = results
+	for spec: Dictionary in cases:
+		for tier: int in range(4):
+			var target: Vector2 = spec.feet
+			var start := target+Vector2(12,0)
+			main.set_region("mine",start,false,1,false)
+			game.equipment = tier
+			var ore: Dictionary = {}
+			for resource: Dictionary in main.world.resources:
+				if resource.id=="ore:1:1:false:1":
+					ore = resource
+					break
+			if not _mine_verify(not ore.is_empty() and MineGrid.footprint(ore).size==Vector2i(2,2),
+				"The same large copper owns the W03 path"):
+				return
+			if not await combat_input.walk_to(target,2.0):
+				_mine_verify(false,"Keyboard approaches the archived W03 stance")
+				return
+			for axis: Vector2 in [Vector2.RIGHT,Vector2.DOWN]:
+				var remaining := (target-Vector2(main.hero)).dot(axis)
+				if absf(remaining)<=.00005:
+					continue
+				combat_input.steer(axis*signf(remaining))
+				combat_input.dt = absf(remaining)/main.WALK_SPEED
+				combat_input.step()
+				combat_input.release_all()
+			combat_input.steer(Vector2(-1,-1).normalized())
+			combat_input.dt = 0.0
+			combat_input.step()
+			combat_input.release_all()
+			combat_input.dt = COMBAT_DT
+			await combat_input.tap_key(KEY_4)
+			var preview: Dictionary = main.mining_preview()
+			if not _mine_verify(main.hero.distance_to(target)<=.00015 and preview.get("resource_id")==ore.id
+				and preview.get("cell")==Vector2i(29,12),"Input reaches the archived W03 feet and whole cell"):
+				return
+			var row := _material_corridor_contact(ore,Vector2(-1,-1).normalized(),tier,0,preview)
+			row["tier"] = tier
+			results.append(row)
+			var trace: Dictionary = row.get("nw_trace",{})
+			if not _mine_verify(row.get("contact",false) and row.get("point",[])==spec.point
+				and trace.get("w03",-1)==spec.reach and not trace.get("adjusted",true),
+				"The small impact branch preserves the original W03 reach and mark"):
+				return
+

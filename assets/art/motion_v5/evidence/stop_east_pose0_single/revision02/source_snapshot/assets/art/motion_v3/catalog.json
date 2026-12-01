@@ -1,0 +1,6781 @@
+{
+  "version": 3,
+  "actors": {
+    "hero": {
+      "scale_height": 56,
+      "pivot": [
+        32.0,
+        60.0
+      ],
+      "states": {
+        "idle": {
+          "down": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_right": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "right": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "left": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          }
+        },
+        "walk": {
+          "right": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_right": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/up_right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  4.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/down_left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "left": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/walk/left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          }
+        },
+        "dash": {
+          "right": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  3.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down_right": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "left": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/down_left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  6.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 14,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/hero/dash/up_left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  5.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          }
+        }
+      },
+      "character_id": "51ec39a9-5a3a-4f37-b30e-6d8c43e55e34",
+      "source_canvas": [
+        64,
+        64
+      ]
+    },
+    "rony": {
+      "scale_height": 56,
+      "pivot": [
+        32,
+        60
+      ],
+      "states": {
+        "idle": {
+          "down": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "right": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "left": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_right": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 1,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/idle/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          }
+        },
+        "walk": {
+          "down_right": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "right": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/up_right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/down_left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "left": {
+            "fps": 8,
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/rony/walk/left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          }
+        }
+      },
+      "character_id": "a252a70b-74bd-4800-a268-7bb7dcaf5143"
+    },
+    "clovis": {
+      "scale_height": 56,
+      "pivot": [
+        32,
+        60
+      ],
+      "states": {
+        "idle": {
+          "down": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "right": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "left": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_right": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  41.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 1,
+            "source_animation": "idle",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/idle/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  43.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          }
+        },
+        "walk": {
+          "left": {
+            "fps": 8,
+            "source_animation": "walk",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/left/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  24.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up": {
+            "fps": 8,
+            "source_animation": "walk_volume",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  52.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  19.0,
+                  52.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  19.0,
+                  52.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  19.0,
+                  52.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  19.0,
+                  52.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  19.0,
+                  52.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "right": {
+            "fps": 8,
+            "source_animation": "walk",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -2.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/06.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk/right/07.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  64
+                ],
+                "pivot": [
+                  32.0,
+                  60.0
+                ],
+                "registration_offset": [
+                  0,
+                  -1.0
+                ],
+                "hand": [
+                  41.0,
+                  42.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_left": {
+            "fps": 8,
+            "source_animation": "walk_volume_nw",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume_nw/up_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume_nw/up_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume_nw/up_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume_nw/up_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume_nw/up_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume_nw/up_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          },
+          "down_left": {
+            "fps": 8,
+            "source_animation": "walk_volume",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_left/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  53.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_left/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  24.0,
+                  53.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_left/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  53.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_left/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  53.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_left/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  53.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_left/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  84
+                ],
+                "pivot": [
+                  32.0,
+                  70.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  24.0,
+                  53.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down": {
+            "fps": 8,
+            "source_animation": "walk_volume",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  46.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  46.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "down_right": {
+            "fps": 8,
+            "source_animation": "walk_volume",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  44.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  2.0
+                ],
+                "hand": [
+                  44.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/down_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  44.0,
+                  51.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": false
+              }
+            ]
+          },
+          "up_right": {
+            "fps": 8,
+            "source_animation": "walk_volume",
+            "frames": [
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up_right/00.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  49.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up_right/01.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  49.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up_right/02.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  49.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up_right/03.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  39.0,
+                  49.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up_right/04.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  1.0
+                ],
+                "hand": [
+                  39.0,
+                  49.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              },
+              {
+                "path": "res://assets/art/motion_v3/clovis/walk_volume/up_right/05.png",
+                "rect": [
+                  0,
+                  0,
+                  64,
+                  80
+                ],
+                "pivot": [
+                  32.0,
+                  68.0
+                ],
+                "registration_offset": [
+                  0,
+                  0.0
+                ],
+                "hand": [
+                  39.0,
+                  49.0
+                ],
+                "hand_angle": 0,
+                "hand_authored": false,
+                "equipment_behind": true
+              }
+            ]
+          }
+        }
+      },
+      "character_id": "e2000486-f26e-4acf-b3be-5a776e5b6fee"
+    }
+  }
+}

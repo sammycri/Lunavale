@@ -1,0 +1,20 @@
+{
+  "revision": "north_guide01_descending_hypothesis_not_production",
+  "duration_seconds": 0.6,
+  "active_from_phase": 0.4,
+  "active_to_phase": 0.7,
+  "interpolation": "piecewise linear position and angle; no target inputs",
+  "coordinates": "Logical world pixels relative to fixed feet. Tip is actual working_edge. North ground projection is tip+(0,12). Preparation/return are inert.",
+  "keys": [
+    {"phase": 0.0, "tip": [2.0, -26.0], "rotation_degrees": -15.0, "name": "carry_inert"},
+    {"phase": 0.2, "tip": [10.0, -35.0], "rotation_degrees": 20.0, "name": "lift_inert"},
+    {"phase": 0.3, "tip": [9.0, -40.5], "rotation_degrees": 40.0, "name": "overhead_inert"},
+    {"phase": 0.4, "tip": [0.0, -37.0], "rotation_degrees": 8.0, "name": "active_far_r25"},
+    {"phase": 0.55, "tip": [0.0, -28.5], "rotation_degrees": -10.0, "name": "active_middle_r16_5"},
+    {"phase": 0.7, "tip": [0.0, -20.0], "rotation_degrees": -25.0, "name": "active_near_r8_stress_only"},
+    {"phase": 0.82, "tip": [-3.0, -25.0], "rotation_degrees": -5.0, "name": "withdraw_inert"},
+    {"phase": 1.0, "tip": [2.0, -26.0], "rotation_degrees": -15.0, "name": "carry_end_inert"}
+  ],
+  "selection_provenance": "Angles, order and timing authored once for north gesture before reading or placing any target. No target/face/solver influences this path.",
+  "scope": "Rigid guide and 2D rig hypothesis only; r8, timing, anatomy, occlusion and production range are not approved. No MiningStroke/controller/contact invoked."
+}

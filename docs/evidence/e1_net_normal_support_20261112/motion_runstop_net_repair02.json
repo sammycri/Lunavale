@@ -1,0 +1,44 @@
+{
+  "schema": "lv_net_motion_native_failure_and_repair02",
+  "native_first_attempt": {
+    "log": {
+      "path": "docs/evidence/e1_net_normal_support_20261112/motion_runstop_net01_native_failure.txt",
+      "sha256": "4399d6854de0e6eb2f0fd11607512b1e66216c95ceec851e2517403e3f148fa2"
+    },
+    "run_record": {
+      "path": "test-results/e1_rod_net_active01/legacy/test_motion_runstop64_record.json",
+      "sha256": "9da501e1ba0dedf0810755cd7c57acb5f30932bffa6d6c6c321b17e073afe2a5"
+    },
+    "lote_report": {
+      "path": "test-results/e1_rod_net_active01/legacy/report01.json",
+      "sha256": "01186f94cd9454dfbc3fd9f34de0535a0c9a037efe01504e96aec257422af2a7"
+    },
+    "script_exit_code": 0,
+    "runner_passed": false
+  },
+  "cause": "The conditional expression returned an untyped Array, then assignment to Array[float] aborted the new legacy-opening subtest.",
+  "repair": {
+    "only_source_changes": [
+      "Initialize typed phase list to [0.0] directly.",
+      "Append PI/2.0 in rear diagonals."
+    ],
+    "unchanged": [
+      "Both legacy rear diagonal positive controls",
+      "Eight legacy negative cases",
+      "Original tests",
+      "Native Main",
+      "Signed net and rod profiles",
+      "Initial run artifacts"
+    ],
+    "source_manifest": {
+      "path": "docs/evidence/e1_net_normal_support_20261112/regression_sources02.json",
+      "sha256": "03d2008661cfead0197bb80c61fb7c4b0a73caa9bed752e9854a5c3273ad2aa9"
+    },
+    "runner": {
+      "path": "docs/evidence/e1_net_normal_support_20261112/run_legacy84_net_candidate02.py",
+      "sha256": "428026a0e3beb6534539060a3651becb4a0113086d818a0874b4ca0bdc76a41f"
+    }
+  },
+  "preflight_passed": true,
+  "native_retest_pending": true
+}

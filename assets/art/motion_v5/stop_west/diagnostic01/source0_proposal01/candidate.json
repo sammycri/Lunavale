@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "dataset_id": "hero_west_source0_CPU_proposal01",
+  "direction": "left",
+  "source_frame": 0,
+  "duration_seconds": 0.2,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/07.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/walk/left/04.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          2.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/left/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          24.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0.0,
+      0.15,
+      0.375,
+      0.65
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        0
+      ]
+    }
+  },
+  "selection": {
+    "route": [
+      "R0",
+      "W7",
+      "W4",
+      "Idle"
+    ],
+    "holds_ms": [
+      30,
+      45,
+      55,
+      70
+    ],
+    "source_keys": [
+      {
+        "state": "run",
+        "index": 0
+      },
+      {
+        "state": "walk",
+        "index": 7
+      },
+      {
+        "state": "walk",
+        "index": 4
+      },
+      {
+        "state": "idle",
+        "index": 0
+      }
+    ],
+    "reason": "R0 termina com a bota posterior à direita mais baixa e a outra recolhida. W7 mantém essa leitura de apoio posterior, recolhe o braço alto e não exige completar R1. W4 aproxima as botas antes do idle.",
+    "rejected_adjacent": "R7 anterior já troca o apoio; R1 seguinte alonga a perna dianteira e sustenta o braço em propulsão. Não foram acrescentados como novo passo.",
+    "open_visual_gate": "W7→W4 baixa a bota livre de forma concentrada; se parecer troca instantânea de apoio, falta um assentamento próprio desta entrada. A rotação/elevação final da cabeça também permanece.",
+    "scope": "CPU literal-source proposal only; no controller/cadence/art acceptance",
+    "new_game_pixels": 0,
+    "new_jobs": 0,
+    "registration_changes": 0,
+    "flipped": false,
+    "approval_inherited": false
+  }
+}

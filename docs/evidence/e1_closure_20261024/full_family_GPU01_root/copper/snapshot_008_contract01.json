@@ -1,0 +1,2881 @@
+{
+  "direction": "up",
+  "direction_name": "N",
+  "fixture": "assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json",
+  "fixture_sha256": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2",
+  "revision": 3,
+  "source_refs": {
+    "assets/art/action_v6/mining_lunavale_tiers03/source_bindings01.json": "de1333c974ffc9917f5de2fd88b93c43871cbbb74d55a860cfb01776cebd8768",
+    "assets/art/action_v6/mining_lunavale_tiers03/preflight01.json": "e05320a1f4c488aecb819877de48ed8d6ea2987712d481d6c13becbd4916799f",
+    "docs/evidence/e1_closure_20261023/starter_family_review02/GPU_QA01/review01.json": "17b7fe418395c182c7e3cc7a90ca833c14b6594b6fd759e822b467616554a66c",
+    "docs/evidence/e1_closure_20261023/starter_family_review02/manifest_ready04.json": "daabdfde1a589dffe203ef642609ad2ba5427140da2f87c9d151ef3fb0c0aa1a",
+    "assets/art/action_v6/mining_east_physical_repair01/fixture_pending02.json": "8716a46bb58d4cdd54b3769059d86764fd73064b22b6c3c52d83d217a3e77c5d",
+    "assets/art/action_v6/mining_east_physical_repair01/tool02/recipe_native01.json": "566e69fea69299c4f3dafc66ddc848bec470e5d30a94d9aea9e083b5368935f7",
+    "assets/art/action_v6/mining_east_physical_repair01/tool02/native_sources01/east-physical02/full.png": "4cbf58068a49bf8e221dde9145617fea0565c4b2154199cf4398962193786313",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/recipe_authored01.json": "8075287642896f3cc1bd08878f227074930ff747b90218a2a2de2646eebb9b97",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/service_call01.json": "ec80424e88a47091650c8ac0ac15a811f4184200620b4b3734263cac54826336",
+    "assets/art/action_v6/mining_lunavale_tiers03/E/download_receipt01.json": "d4c5e9fffe4665caa232b28065f2ea873d039df860278a232a52ba03242d35dd",
+    "assets/art/action_v6/mining_east_pilot01/layers01/body_base.png": "a1ac2ec36ebb605e791bb7f9081da32e0ea50269284b497f4c74e5f88601b84a",
+    "assets/art/action_v6/mining_east_pilot01/layers01/hands_front.png": "7fcd2c29d566b48551c3b688e89816ec256f7aab1301b5a43e9755bddc7e1edd",
+    "assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/body_base.png": "8d6b5e2ba3fff1b215062b4712f7b6bb03a66b388a2e724275b33d8d5b35c885",
+    "assets/art/action_v6/mining_ew_contact01/body/right/settle03/partitions01/hands_front.png": "9e8f8dd5a2944a45d2819e3070174c89cac1049da99c9279822afef782f56039",
+    "assets/art/motion_v3/hero/idle/right.png": "be16708b3e2651f8417653013f6437106308036ee3a0a73b6fb11bfe48c01528",
+    "assets/art/action_v6/mining_south_physical_repair01/fixture_pending03.json": "38e891ce44961c89846d28666fceec4b8da4988fe4faa10a45e51f7384e5707b",
+    "assets/art/action_v6/mining_south_physical_repair01/tool03/recipe_native01.json": "191bd6942aeb3a6773a30fff628f93271138bb92c3f46ee99c6aa9baa498557d",
+    "assets/art/action_v6/mining_south_physical_repair01/tool03/native_sources01/south-physical03/full.png": "261027ed389cdc18ee4136b2569f2fe5e560d118b54d14c19aa5aaef54bef6eb",
+    "assets/art/action_v6/mining_lunavale_tiers03/S/recipe_authored01.json": "308dcffc170533b14d80346ae51145a5fdafe492e7ede9e042e73480b4768331",
+    "assets/art/action_v6/mining_lunavale_tiers03/S/service_call01.json": "f56b4cd3756737c85511c85b2810bea9475dfc9e143a17902d7dda20ae14afb7",
+    "assets/art/action_v6/mining_lunavale_tiers03/S/download_receipt01.json": "71133c6d5570513e5c8bad84b7c8b51b7fb0f188cfb68c210de65b2368e9b78a",
+    "assets/art/action_v6/mining_family01/body/down/layers01/body_base.png": "485b40b2dd4a14024f7080c58c09737b1a0ae1d4db8a9600f0d36654e3bccf84",
+    "assets/art/action_v6/mining_family01/body/down/layers01/hands_front.png": "5903306853277a11f427723b8e837208be6f98c4f763cb327675e2c5e3308528",
+    "assets/art/action_v6/mining_tile_contact01/body/down/contact02/body_base.png": "61e20faff1be4a60c4d4ae1f4b048170ed410020729e3a8e3e60032a2adb08a2",
+    "assets/art/action_v6/mining_tile_contact01/body/down/contact02/hands_front.png": "119137e403f1f741180f15977341a5010cb3995a606c131916041208c90e2daa",
+    "assets/art/action_v6/mining_tile_contact01/body/down/settle03/body_base.png": "08060aef45c1c02c09e534323bfd53b1927dc8db2a027adefe17ec3a8d5dec66",
+    "assets/art/action_v6/mining_tile_contact01/body/down/settle03/hands_front.png": "5c1b001231f0b97c826b6f5cc5ad7e6e57697a24b8d81499a877c15f4cfb9eb8",
+    "assets/art/motion_v3/hero/idle/down.png": "7008ddc583476baa12e96737634eb70f6927ee7e217c5d9964f8ecfd2e52e675",
+    "assets/art/action_v6/mining_north_human_pilot02/fixture_pending01.json": "8cd00919eb4ecde850a3d6587af11ca6d65dc33735cfef9c1e7cbeadb2d67df2",
+    "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/recipe_native01.json": "7573ee4b476628ea937d9620f518bbb64c8c757a32d697cb2ce95118f0188b05",
+    "assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png": "891ecb147e5859f75648ff220ae5db65332c10b6387d25db185bdb49cf497b49",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/recipe_authored01.json": "c31ca3ab1546cab874d92476c9d442e124e9e954fecbece9c9d242d635638274",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/service_call01.json": "5948961d150a2eb373cc3e7661cfb7555ed122cc3b0097ed49837865117b0925",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/download_receipt01.json": "73af38fc41b952b5bc6d77bbe8a7f4027a0dd61f2afe8808b5c02990d56bb0c8",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/recipe_native01.json": "913d81c3a700749d98ceb4f4153c5b36452600a81711ba8d3bbb35ed7da047ad",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/layers.npz": "5c30baee280b17f6022b7b832183cb75e5ac6df9478fd2d9342296909239f9c1",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/animation.gif": "f693e054d20062a86edc1fbc40a2d20b66080864123df4ce0c26119d22c65154",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/layers.npz": "7db76ff91c581fffb306fda2dfc0869259fd85d10ec43b2fb83b2ea6ba84322e",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/animation.gif": "c88c6d677bcbda9df831efca3811f0eabecbc58a06eab82ec8987b7b5d14a757",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/layers.npz": "17bbff68bd99b01ab1a4ae017a26db842cbc72524017b345e098749c55ae3bd6",
+    "assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/animation.gif": "758c67205ba7279d3e789aa117bb636896bcbc7712713eca3022e59f531b43c1",
+    "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png": "33b3919a9f9fb1834ccf43e33b871b6b0e2978679711d7bd0dae04828cb31e29",
+    "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png": "c51b7b1136481581dcd0d7defb49f0f1d881983316142182d6410614e0b505bf",
+    "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png": "2b5d7156b310eaf79628718f3dfeceaf532d99c637d170d39f21535375a826ca",
+    "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png": "bb02d662d5a99907daa817af36b0879da4cd557fe50ba876104c579fd1ce1586",
+    "assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png": "15099fab73513e1cb9c2eb0c8b015e065c2130955098da5e6cf385b7e907771a",
+    "assets/art/motion_v3/hero/idle/up.png": "20923741079e80e1d69a9d812a8f7d96dc2fbf1491d954b529bdb0646d9352a6"
+  },
+  "slot": [
+    48,
+    64
+  ],
+  "atlas_each_view": [
+    240,
+    64
+  ],
+  "views": [
+    "n-copper03",
+    "n-iron03",
+    "n-lunar03"
+  ],
+  "tiers": [
+    "copper",
+    "iron",
+    "lunar"
+  ],
+  "keys": [
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_copper03",
+      "key": 0,
+      "native_view_id": "n-copper03",
+      "pose": "raised",
+      "starter_equipment_literal": {
+        "key": 0,
+        "view_id": "north_load",
+        "equipment_id": "north_load",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          0,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          19,
+          23
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          19,
+          22,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "load",
+        "start_phase": 0.0,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_load",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            19,
+            23
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "source_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "source_rect": [
+        0,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            21,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            25,
+            28
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_copper03",
+      "key": 1,
+      "native_view_id": "n-copper03",
+      "pose": "advance",
+      "starter_equipment_literal": {
+        "key": 1,
+        "view_id": "north_advance",
+        "equipment_id": "north_advance",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          48,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          29
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          28,
+          31,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "advance",
+        "start_phase": 0.2105263157894737,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_advance",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            48,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            29
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "source_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "source_rect": [
+        48,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            23,
+            30
+          ],
+          [
+            25,
+            32
+          ],
+          [
+            26,
+            34
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_copper03",
+      "key": 2,
+      "native_view_id": "n-copper03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 2,
+        "view_id": "north_contact",
+        "equipment_id": "north_contact",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          96,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          41
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          41,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "contact",
+        "start_phase": 0.2947368421052632,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_contact",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            96,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "source_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "source_rect": [
+        96,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            23,
+            43
+          ],
+          [
+            24,
+            44
+          ],
+          [
+            25,
+            46
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_copper03",
+      "key": 3,
+      "native_view_id": "n-copper03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 3,
+        "view_id": "north_settle",
+        "equipment_id": "north_settle",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          144,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          41
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          41,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "settle",
+        "start_phase": 0.37894736842105264,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_settle",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            144,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "source_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "source_rect": [
+        144,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            23,
+            43
+          ],
+          [
+            24,
+            44
+          ],
+          [
+            25,
+            46
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "copper",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_copper03",
+      "key": 4,
+      "native_view_id": "n-copper03",
+      "pose": "withdraw",
+      "starter_equipment_literal": {
+        "key": 4,
+        "view_id": "north_recover",
+        "equipment_id": "north_recover",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          192,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          20,
+          34
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          20,
+          34,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "recover",
+        "start_phase": 0.8421052631578948,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_recover",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            192,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            20,
+            34
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-copper03/full.png",
+      "source_sha256": "a0cb82db61d4ce2fc49d12a32cd7ef1e64a0df444fefc125f88309ead3119c36",
+      "source_rect": [
+        192,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            22,
+            36
+          ],
+          [
+            24,
+            38
+          ],
+          [
+            25,
+            40
+          ]
+        ],
+        "color": "copper_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_iron03",
+      "key": 0,
+      "native_view_id": "n-iron03",
+      "pose": "raised",
+      "starter_equipment_literal": {
+        "key": 0,
+        "view_id": "north_load",
+        "equipment_id": "north_load",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          0,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          19,
+          23
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          19,
+          22,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "load",
+        "start_phase": 0.0,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_load",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            19,
+            23
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "source_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "source_rect": [
+        0,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            23,
+            25
+          ],
+          [
+            24,
+            27
+          ],
+          [
+            25,
+            29
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_iron03",
+      "key": 1,
+      "native_view_id": "n-iron03",
+      "pose": "advance",
+      "starter_equipment_literal": {
+        "key": 1,
+        "view_id": "north_advance",
+        "equipment_id": "north_advance",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          48,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          29
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          28,
+          31,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "advance",
+        "start_phase": 0.2105263157894737,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_advance",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            48,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            29
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "source_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "source_rect": [
+        48,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            24,
+            31
+          ],
+          [
+            25,
+            33
+          ],
+          [
+            26,
+            35
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_iron03",
+      "key": 2,
+      "native_view_id": "n-iron03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 2,
+        "view_id": "north_contact",
+        "equipment_id": "north_contact",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          96,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          41
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          41,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "contact",
+        "start_phase": 0.2947368421052632,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_contact",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            96,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "source_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "source_rect": [
+        96,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            24,
+            44
+          ],
+          [
+            24,
+            45
+          ],
+          [
+            25,
+            46
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_iron03",
+      "key": 3,
+      "native_view_id": "n-iron03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 3,
+        "view_id": "north_settle",
+        "equipment_id": "north_settle",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          144,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          41
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          41,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "settle",
+        "start_phase": 0.37894736842105264,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_settle",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            144,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "source_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "source_rect": [
+        144,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            24,
+            44
+          ],
+          [
+            24,
+            45
+          ],
+          [
+            25,
+            46
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "iron",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_iron03",
+      "key": 4,
+      "native_view_id": "n-iron03",
+      "pose": "withdraw",
+      "starter_equipment_literal": {
+        "key": 4,
+        "view_id": "north_recover",
+        "equipment_id": "north_recover",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          192,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          20,
+          34
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          20,
+          34,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "recover",
+        "start_phase": 0.8421052631578948,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_recover",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            192,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            20,
+            34
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-iron03/full.png",
+      "source_sha256": "7630d3f6587351d1bcdf48fd6cc20222d145722d72710cb1338278ddc3bbba4d",
+      "source_rect": [
+        192,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            23,
+            38
+          ],
+          [
+            24,
+            39
+          ],
+          [
+            24,
+            40
+          ]
+        ],
+        "color": "iron_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+      "key": 0,
+      "native_view_id": "n-lunar03",
+      "pose": "raised",
+      "starter_equipment_literal": {
+        "key": 0,
+        "view_id": "north_load",
+        "equipment_id": "north_load",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          0,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          19,
+          23
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          19,
+          22,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "load",
+        "start_phase": 0.0,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/00.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_load",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            0,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            19,
+            23
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_load",
+          "visible": true,
+          "origin": [
+            34,
+            19
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            19
+          ],
+          "secondary_hand": [
+            37,
+            13
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "source_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "source_rect": [
+        0,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            24,
+            24
+          ],
+          [
+            22,
+            24
+          ],
+          [
+            23,
+            25
+          ],
+          [
+            23,
+            26
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+      "key": 1,
+      "native_view_id": "n-lunar03",
+      "pose": "advance",
+      "starter_equipment_literal": {
+        "key": 1,
+        "view_id": "north_advance",
+        "equipment_id": "north_advance",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          48,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          29
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          28,
+          31,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "advance",
+        "start_phase": 0.2105263157894737,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/01.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_advance",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            48,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            29
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_advance",
+          "visible": true,
+          "origin": [
+            35,
+            25
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            35,
+            25
+          ],
+          "secondary_hand": [
+            38,
+            19
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "source_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "source_rect": [
+        48,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            25,
+            30
+          ],
+          [
+            23,
+            30
+          ],
+          [
+            24,
+            31
+          ],
+          [
+            24,
+            32
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+      "key": 2,
+      "native_view_id": "n-lunar03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 2,
+        "view_id": "north_contact",
+        "equipment_id": "north_contact",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          96,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          41
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          41,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "contact",
+        "start_phase": 0.2947368421052632,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/02.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_contact",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            96,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_contact",
+          "visible": true,
+          "origin": [
+            34,
+            33
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            33
+          ],
+          "secondary_hand": [
+            36,
+            27
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "source_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "source_rect": [
+        96,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            24,
+            43
+          ],
+          [
+            23,
+            43
+          ],
+          [
+            23,
+            44
+          ],
+          [
+            24,
+            45
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+      "key": 3,
+      "native_view_id": "n-lunar03",
+      "pose": "contact",
+      "starter_equipment_literal": {
+        "key": 3,
+        "view_id": "north_settle",
+        "equipment_id": "north_settle",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          144,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          21,
+          41
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          21,
+          41,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "settle",
+        "start_phase": 0.37894736842105264,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/03.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_settle",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            144,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            21,
+            41
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_settle",
+          "visible": true,
+          "origin": [
+            34,
+            35
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            34,
+            35
+          ],
+          "secondary_hand": [
+            36,
+            29
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "source_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "source_rect": [
+        144,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            24,
+            43
+          ],
+          [
+            23,
+            43
+          ],
+          [
+            23,
+            44
+          ],
+          [
+            24,
+            45
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    },
+    {
+      "tier": "lunar",
+      "revision": 3,
+      "material_dataset_id": "BL01105_N_Lunavale_lunar03",
+      "key": 4,
+      "native_view_id": "n-lunar03",
+      "pose": "withdraw",
+      "starter_equipment_literal": {
+        "key": 4,
+        "view_id": "north_recover",
+        "equipment_id": "north_recover",
+        "equipment_dataset_id": "BL01105_N_Lunavale_starter01",
+        "source": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+        "rect": [
+          192,
+          0,
+          48,
+          64
+        ],
+        "grip_primary": [
+          23,
+          58
+        ],
+        "grip_secondary": [
+          25,
+          52
+        ],
+        "working_edge": [
+          20,
+          34
+        ],
+        "scale_height": 56,
+        "segments_present": false,
+        "segments_literal": null,
+        "tool_literal": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "sockets_literal": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "source_crop_bbox_local_exclusive": [
+          20,
+          34,
+          30,
+          61
+        ],
+        "alpha_last_row_after_primary": 2
+      },
+      "body_frame_literal": {
+        "authored_key": "recover",
+        "start_phase": 0.8421052631578948,
+        "layers": [
+          {
+            "path": "res://assets/art/action_v6/mining_north_human_pilot02/body_generation01/raw01/04.png",
+            "rect": [
+              0,
+              0,
+              64,
+              64
+            ],
+            "depth": 0
+          }
+        ],
+        "sockets": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "tool": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "palm_provenance": {
+          "primary_observed": false,
+          "secondary_observed": false,
+          "basis": "Occluded anatomical guides, not observed palms. Optical diagnostic only; two-grip rig pending."
+        }
+      },
+      "guard": {
+        "equipment_literal": {
+          "id": "north_recover",
+          "dataset_id": "BL01105_N_Lunavale_starter01",
+          "path": "res://assets/art/action_v6/mining_north_human_pilot02/tool_lunavale01/source01.png",
+          "rect": [
+            192,
+            0,
+            48,
+            64
+          ],
+          "grip_primary": [
+            23,
+            58
+          ],
+          "grip_secondary": [
+            25,
+            52
+          ],
+          "working_edge": [
+            20,
+            34
+          ],
+          "scale_height": 56
+        },
+        "body_tool_transform_literal": {
+          "view_id": "north_recover",
+          "visible": true,
+          "origin": [
+            31,
+            41
+          ],
+          "rotation": 0,
+          "depth": -10
+        },
+        "body_sockets_literal": {
+          "primary_hand": [
+            31,
+            41
+          ],
+          "secondary_hand": [
+            34,
+            35
+          ],
+          "secondary_active": false
+        },
+        "alpha_literal_required": true,
+        "working_edge_and_projected_reach_unchanged_required": true,
+        "body_clearance_approved": false
+      },
+      "source": "res://assets/art/action_v6/mining_lunavale_tiers03/N/native_sources01/n-lunar03/full.png",
+      "source_sha256": "401cdf7979c3879edaee8774f929b918b0466c7381dee45edada87603f2e1409",
+      "source_rect": [
+        192,
+        0,
+        48,
+        64
+      ],
+      "internal_plane_operation": {
+        "op": "path",
+        "points": [
+          [
+            23,
+            36
+          ],
+          [
+            22,
+            36
+          ],
+          [
+            23,
+            37
+          ],
+          [
+            23,
+            38
+          ]
+        ],
+        "color": "lunar_facet",
+        "stroke_width": 1
+      }
+    }
+  ],
+  "native_transport_ms": [
+    100,
+    40,
+    40,
+    220,
+    80
+  ],
+  "gameplay_duration_contact_ms": [
+    475,
+    140
+  ],
+  "palette": {
+    "ink": "#242a2a",
+    "wood_dark": "#593b29",
+    "wood_mid": "#8b5b34",
+    "wood_light": "#bd8a4e",
+    "copper_steel_dark": "#a4542e",
+    "copper_steel_mid": "#e9934e",
+    "copper_steel_light": "#ffd48a",
+    "copper_facet": "#c36a36",
+    "copper_eye": "#7f442c",
+    "iron_steel_dark": "#566873",
+    "iron_steel_mid": "#c2cfd4",
+    "iron_steel_light": "#f0eee0",
+    "iron_facet": "#8095a2",
+    "iron_eye": "#46575f",
+    "lunar_steel_dark": "#414968",
+    "lunar_steel_mid": "#8d96c6",
+    "lunar_steel_light": "#d6dcf1",
+    "lunar_facet": "#63dcd3",
+    "lunar_eye": "#53577d"
+  },
+  "allowed_changes": "Authored internal metal color planes only; exact alpha, wood, ink, anchors, edge, body and assembly contract.",
+  "mask_implementation": "Single native tool layer; no collar, overlay raster, added body or local renderer.",
+  "model_not_native_output": false,
+  "postraster_and_artistic_QA_pending": true,
+  "publication": false
+}

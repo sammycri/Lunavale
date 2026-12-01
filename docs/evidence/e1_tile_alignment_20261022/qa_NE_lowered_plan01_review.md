@@ -1,0 +1,7 @@
+Não identifiquei bloqueador para **um único job NE, três saídas, teto de duas gerações incluídas e US$0, sem retry ou fallback pago**. Payload `2ca4269195ebda546e7524578cea55fabf18bc2b0c240f269cadc7612f024d4b`, fonte idle NE própria e câmera correspondem;18 juntas por figura e normalização exata conferem. A contraprova estrutural passou655 verificações, zero erros. Não houve envio pelo QA.
+
+A cadeia próxima RIGHT passa fora do flanco direito e continua como mão superior; LEFT distante deve emergir separadamente como mão da extremidade. **O braço distante projeta19,23px contra15,02px do próximo**, com descida grande desdeK1. Pode gerar braço alongado, cotovelo tomado por palma, cuffs fundidos ou faixa dorsal. Só a imagem real poderá resolver isso. Ombros e torso devem participar mantendo cabeça, alça, bolsa e apoio; não aceito força aparente produzida por encolhimento da ferramenta.
+
+A hipótese usa o middle existente com pixels, escala e âncoras intactos. O envelope completo de metal/contorno foi recalculado, mas são centros ideais antes do raster e da nova figura, sem prova de contato. Os quatro futuros descritores NE middle ainda exigem autorização própria antes de builder.
+
+Output0 é controle, output1 candidatoK2, output2 candidatoK3. K0/K1/K4 e demais vistas ficam literais. O raw terá gate de duas mãos ligadas a mangas, direção/identidade/volume, descida já no contato e chão59. Não há palma observada futura, arte, atlas, rig, perfil, ciclo ou publicação aprovados por este plano. Hashes e limites estão no JSON correspondente.

@@ -1,0 +1,75 @@
+{
+  "schema": "independent_focal_Main_visual_review_portable01",
+  "fixture": "res://assets/art/action_v6/mining_south_physical_repair01/fixture_pending03.json",
+  "fixture_sha256": "38e891ce44961c89846d28666fceec4b8da4988fe4faa10a45e51f7384e5707b",
+  "prior_gate": "res://docs/evidence/e1_closure_20261023/S_physical_cycle03_qa/review01.json",
+  "prior_gate_sha256": "4c6a285e865ff42a01288eaa14f708f1091e80eac0fa003c0df792e049b51528",
+  "scope": {
+    "direction": "S/down",
+    "tier": "starter",
+    "rate_hz": 60,
+    "cases": [
+      "normal_catalog/empty",
+      "normal_catalog/ore",
+      "registered_review/empty",
+      "registered_review/ore"
+    ],
+    "cycles_each": 2,
+    "capture": "S_physical_Main01_root/capture",
+    "declared_duration_seconds": 0.475,
+    "declared_contact_seconds": 0.19,
+    "observed_contact_tick": 12,
+    "observed_contact_seconds": 0.2
+  },
+  "integrity": {
+    "passed": true,
+    "failures": [],
+    "png_readback_verified": 352,
+    "external_sources_verified": 32,
+    "transitive_sources_verified": 50,
+    "snapshots_verified": 14,
+    "focus_lost": false,
+    "isolated_slot": "user://playtests/mining_down_27736_1545287",
+    "teardown_released": true,
+    "teardown_retained": [],
+    "integrity_file": "integrity01.json",
+    "integrity_sha256": "b4b33ee0c0c1f2324771826e14e4f39d05258ab0eb38cb9be79ea550062d1a77"
+  },
+  "visual": {
+    "personally_inspected": "48 representative states (keys0/1/2/3/4 plus post-cycle idle, both cycles, all4cases), each literal1x and NEAREST3x; native all88 overview boards for both ore cases; full original frame24 for both ore cases. Not a claim to inspect all352 originals individually or a live human playtest.",
+    "fixed_crop_box": [
+      440,
+      250,
+      535,
+      365
+    ],
+    "preparation": "Keys0/1 show a brown shaft held under the raised hands and a distinct gray curved head to the right of the hair. The head has visible mass and a smaller counterpoint; the tool remains recognizable in the full scene/native crop.",
+    "descent_and_contact": "Keys2/3 show hands and shaft continuing toward the lower/front head; no detached or stretched head is visible in these samples. Both stone variants receive a readable downward tool gesture within the addressed cell. Normal stone partly occludes/blends gray metal; the registered stone overlaps the head near its upper contour.",
+    "recovery": "Key4 and subsequent idle return to the upright body; the tool is hidden in the authored recovery pose. No duplicate or floating tool persists in the inspected samples.",
+    "continuity_limit": "Sampled phase order and held poses are coherent in the two ore overviews. This is inspection of recorded frames, not a separate live60Hz temporal-perception trial.",
+    "contact_limit": "Exact optical contact point, hidden tip, and exact190ms GPU image are not certified. The first60Hz sampled logical effect is200ms. Approval uses whole-cell targeting and plausible visible overlap, not pixel fitting to each stone.",
+    "focal_adequate": true
+  },
+  "approved_focal_Main": true,
+  "approved_complete_family": false,
+  "approved_rig": false,
+  "approved_tiers": false,
+  "approved_master": false,
+  "publication": false,
+  "blockers": [],
+  "notes": "Independent new gate only for this pinned S03 focal Main capture. Does not transfer the previous cycle gate into acceptance or change any previous gate. No engine, desktop, AI generation, sprite, fixture, source, project, or publication edits.",
+  "direction": "down",
+  "tier": "starter",
+  "fixture_path": "assets/art/action_v6/mining_south_physical_repair01/fixture_pending03.json",
+  "authoritative_review_path": "docs/evidence/e1_closure_20261023/S_physical_Main01_independent_qa02/review01.json",
+  "authoritative_review_sha256": "60c21240fe3628427f09d1b9e463118b5c454659fca5b6935ec512a260d2e3c5",
+  "portable_purpose": "Authorial identity aliases for pinned starter bench consumption only. Reaffirms exactly the closed independent Main S03 review, same evidence and limitations; no new observation or scope expansion.",
+  "same_evidence_pins": {
+    "docs/evidence/e1_closure_20261023/S_physical_Main01_root/capture/timeline.json": "eb8508cda4cade3d064c86547f1aa9825f939f2220ed9863ee4b04e7500777b1",
+    "docs/evidence/e1_closure_20261023/S_physical_Main01_root/execution01.json": "2114a9b29ca751557005e44d9898da15f85d54d1aa38b535292b05e28e288264",
+    "docs/evidence/e1_closure_20261023/S_physical_Main01_root/isolated_review_session01.json": "037bbf7c5fdd33bed112dd5da2ee4ab857f63760fd55f59d8b5a6ee77143b772",
+    "docs/evidence/e1_closure_20261023/S_physical_Main01_root/session_archive01.json": "3c4c4b0975e688b3f52ffcac8d68090edb818e3d49477c9cec0b0a53e22cc0bb",
+    "docs/evidence/e1_closure_20261023/S_physical_Main01_root/console01.txt": "c66b33daa7734802fc1ca3415b4f4b96ebd6929823d1c5eaf51f63effd88d5e8",
+    "docs/evidence/e1_closure_20261023/S_physical_Main01_independent_qa02/integrity01.json": "b4b33ee0c0c1f2324771826e14e4f39d05258ab0eb38cb9be79ea550062d1a77"
+  }
+}

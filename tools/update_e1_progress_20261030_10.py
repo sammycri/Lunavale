@@ -1,0 +1,30 @@
+"""Reconcile accepted scoped gates into the single backlog; no game changes."""
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+def replace_once(text, old, new):
+    if text.count(old) != 1:
+        raise RuntimeError(f'Expected one exact paragraph: {old[:100]}')
+    return text.replace(old, new, 1)
+
+backlog = ROOT / 'docs/21_backlog_producao.md'
+text = backlog.read_text(encoding='utf8')
+text = replace_once(text, 'SemeaduraS e E passaram24 casos/8 guardas cada, com última semente, estoque vazio e revelação da muda revistos; as outras seis vistas continuam abertas.', 'SemeaduraS/E/N está aceita como candidata integrada (3/8); N passou24 casos/9 guardas, com última semente, estoque vazio e revelação natural da muda ao caminhar. Os ciclos NE/NW passaram na fonte; W/SE/SW têm duas poses em revisão, sem ciclo aprovado.')
+text = replace_once(text, 'Movimento parcial/R2 com novo contato SE passou nove sessões/27 imagens: nas duas posições elegíveis o contato não tem vão; ainda faltam integração do ciclo completo, efeitos e demais aproximações.', 'Movimento parcial/R2 e ciclo SE×4 receberam aceite restrito:36 casos funcionais e12 capturados, com HP2 real, upgrade, efeito e recompensa única. O diagnóstico das oito vistas ainda não tem resultado: a primeira execução foi interrompida por inicialização inválida, com zero casos executados; fontes e sucessor ficam rastreados antes de repetir.')
+text = replace_once(text, '| BL-011.02 | Enxada8×4 normal; regaE/N×4 e semearS/E candidatos integrados aceitos | Seis vistas de rega, MainN/mais cinco de semeadura; corte/pesca/rede abertos |', '| BL-011.02 | Enxada8×4 normal; regaE/N×4 e semearS/E/N candidatos integrados aceitos | Seis vistas de rega e cinco de semeadura antes do gate conjunto; corte/pesca/rede abertos |')
+text = replace_once(text, '| BL-007.08 | Movimento parcial e R2/SE K2 favoráveis em escopo restrito, sem mudar World normal | Ciclo SE completo, efeitos e aproximações das oito vistas antes de decidir alcance/publicação |', '| BL-007.08 | Movimento parcial e ciclo R2/SE×4 favoráveis em escopo restrito, sem mudar World normal | Diagnóstico das oito vistas, demais acessos e diagonais rápidas antes de decidir alcance/publicação |')
+text = replace_once(text, 'Com o aceite posterior do N03 há8/32 pares de rega e2/8 vistas de semeadura como candidatos integrados aceitos;', 'Com os aceites posteriores do N03 de rega e N02 de semeadura há8/32 pares de rega e3/8 vistas de semeadura como candidatos integrados aceitos;')
+text = replace_once(text, 'Seu Main02 está em teste; o guard de caminhada foi colocado antes do guard de título por diagnóstico independente, sem atribuir started artificialmente e sem gastar execução no01 sabidamente inválido. Seis vistas de rega, MainN e outras cinco vistas de semeadura continuam abertos;', 'Seu [Main02 foi aceito](evidence/e1_seed_n_integration_20261030/independent_Main_review01/review01.json) em661 verificações independentes:24 casos/9 guardas,11479 verificações funcionais e12950 na repetição gráfica com foco válido,249 PNGs e243 comparações da cabeça sem alteração. O guard de caminhada precede o de título e usa48 inputs reais, expondo a muda antes ocultada pelo corpo sem mudar Game.plots. A primeira captura perdeu foco e permanece retida; não foi convertida em aceite. Os [ciclos NE/NW](evidence/e1_seed_ne_nw_cycle_20261030/independent_cycle_review01/review01.json) passaram1503 verificações independentes e1159/1173 nativas por vista, liberando somente a futura composição da família. Seis vistas de rega e cinco integrações de semeadura continuam abertas;')
+text = replace_once(text, 'Próximo gate: quatro materiaisSE com HP2 real e depleção/recompensa únicas, antes das outras vistas; nada desse experimento foi publicado no World normal.', 'O [sucessor SE4 Main04](evidence/e1_mining_se_materials_20261030/independent_Main_review04/review04.json) recebeu aceite9996/0 após12492 verificações funcionais e5296 gráficas:36 casos/12 capturados,384 PNGs,48 slots Save5 privados,57/21 upgrades reais e12 lifecycle capturados. Starter retém HP parcial e os demais tiers removem a ocupação com uma recompensa; a falha de setup02 e o erro de parse03 permanecem preservados. Nenhuma validação Game.load é inferida da leitura dos arquivos. Próximo gate: diagnóstico das oito vistas com o mesmo minério/seed/posições, seguido dos demais acessos e12 diagonais rápidas; nada desse experimento foi publicado no World normal.')
+anchor = '\nIncremento30/10, enxada completa:'
+note = '\nIncremento30/10, ciclos de regaS/W: as duas poses de cada vista passaram revisão296/0. A captura dos ciclos passou1780/1789 controles numéricos, mas a [revisão óptica](evidence/e1_watering_sw_cycle_20261030/independent_cycle_review01/review02.json) reteve S por10 pixels diferentes entre K11 e o repouso, apesar de fontes RGBA idênticas. W tem aceite restrito de ciclo na fonte; S aguarda a [sonda de atlas/destino](evidence/e1_watering_sw_cycle_20261030/idle_atlas_probe01/handoff01.json), executada sem alterar arte ou Core. Não expandir S em materiais nem publicar pelo PASS numérico. Nenhum desses resultados altera as oito combinações E/N integradas aceitas ou libera o gate conjunto.\n'
+text = replace_once(text, anchor, note + anchor)
+backlog.write_bytes(text.replace('\n', '\r\n').encode('utf8'))
+
+readme = ROOT / 'README.md'
+text = readme.read_text(encoding='utf8')
+text = replace_once(text, 'RegaE com quatro materiais e semearS/E passaram na revisão integrada como candidatos; regaN e as demais vistas estão em produção.', 'RegaE/N com quatro materiais e semearS/E/N passaram na revisão integrada como candidatos; as demais vistas estão em produção.')
+text = replace_once(text, 'MineraçãoS+efeito×4 e contato SE/R2 têm aceite restrito; ciclo SE completo, efeitos e alcance geral continuam abertos.', 'MineraçãoS+efeito×4 e ciclo SE/R2×4 têm aceite restrito; aproximações das oito vistas e alcance geral continuam abertos.')
+readme.write_bytes(text.replace('\n', '\r\n').encode('utf8'))
+print('Backlog and README updated from scoped independent gates; E1 remains open.')

@@ -1,0 +1,230 @@
+{
+  "status": "FROZEN_NATIVE_K4_ATLAS_AND_OBSERVED_RIG_FOR_INDEPENDENT_QA",
+  "profile_source": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration01/profile_pending01.json",
+    "sha256": "d1143749253d4d2083448d912db10f96cf632d9f2bd37bb69d00427814bdd31c"
+  },
+  "dataset_id": "BL01105_northeast_lowered_pilot01",
+  "direction": "up_right",
+  "clip_patch": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/clip_patch_handoff02.json",
+    "sha256": "4eb6c6127adfcac61b9e0bf66a12361fc4f60e0e5a57161a53da10f67c23347b"
+  },
+  "observations": {
+    "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/observations02.json",
+    "sha256": "bdb6cc3e4a8c2dd6e6e6326e7c8879a44d914d3ec0c633043f2cc84f6089cc4b"
+  },
+  "source_layers": "One exact native fullbody atlas320x64, no partitions or repaint. K0..3 literal current d114 source/observations/rig except atlas reference. K4 is clean native04, byte-identical to body-accepted03.",
+  "lineage": {
+    "atlas_operation_id": "bff03054-d9c6-47f3-aa0a-7ca555e421f0",
+    "native_source": {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/source_handoff01.json",
+      "sha256": "a0b9ff95248df9d2f4d52769caa41c915bb6755d42f51cbdfa698ac490aaee3f"
+    },
+    "source03_body_QA": {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_recovery_native03_source_review.json",
+      "sha256": "1ea8fbfd08437edd0f52d4f15792c3569c17e41e2166941763b63ebbeeb104b3"
+    },
+    "source04_body_link_QA": {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_recovery_native04_source_link_review.json",
+      "sha256": "93af8229a89ace162814afd30bb00f13c08361bff5d8c74a11b563f658299d67"
+    },
+    "historical01_02_rejections_and03_technical_failure_preserved": true
+  },
+  "rig_observations": {
+    "primary_identity": "LEFT far handle butt",
+    "secondary_identity": "RIGHT near upper grip",
+    "K4": {
+      "primary": [
+        41,
+        47
+      ],
+      "secondary": [
+        47,
+        43
+      ],
+      "rotation": 0.5191461142465229,
+      "rotation_degrees": 29.74488129694222,
+      "projection": "up_right_north_middle",
+      "both_visible_actual_skin": true,
+      "both_active": true,
+      "source_pose_body_recoil_not_global_translation": true
+    },
+    "no_target_actor_camera_tool_fit": true
+  },
+  "protected_contract": {
+    "dataset_unchanged": true,
+    "all_68_equipment_definitions_literal": true,
+    "other_7_directions_literal": true,
+    "K0_to_K3_literal_except_atlas_path_and_hash": true,
+    "canvas": [
+      64,
+      64
+    ],
+    "pivot": [
+      32,
+      60
+    ],
+    "registration_offset": [
+      0,
+      0
+    ],
+    "scale_height": 56,
+    "runtime_duration_ms": 475,
+    "runtime_contact_ms": 140,
+    "runtime_K4_ms": 75,
+    "native_static_preview_only_ms": 100
+  },
+  "limits": [
+    "This is source and documentary rig evidence; no assembled body+tool PNG has been rendered for new K4.",
+    "K3 to K4 raises/retracts both visible grips by3px inward and1px up, keeps middle projection/angle; actual residual metal, raster grips and short tail must be read in Renderer47/56.",
+    "K4 to idle and repeated cycles require Main after desktop release. Source atlas alone does not remove or approve the old temporal defect.",
+    "Proximal far LEFT arm remains partially occluded; no hidden joint certified.",
+    "No source/profile/equipment/runtime consumer modified by this handoff; root owns build and engine."
+  ],
+  "evidence_refs": [
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/integration01/profile_pending01.json",
+      "sha256": "d1143749253d4d2083448d912db10f96cf632d9f2bd37bb69d00427814bdd31c"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/observations02.json",
+      "sha256": "bdb6cc3e4a8c2dd6e6e6326e7c8879a44d914d3ec0c633043f2cc84f6089cc4b"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/clip_patch_handoff02.json",
+      "sha256": "4eb6c6127adfcac61b9e0bf66a12361fc4f60e0e5a57161a53da10f67c23347b"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/body_full.png",
+      "sha256": "829c7521e805163ea913597e7a7d16270d95a9d9bddbaa402319e1e626fb7620"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/request_proposed01.json",
+      "sha256": "fa00c0edbc1eecc5602ca62ff3935e43aa34c2a05f3a40f39b3aee4d92fea75b"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/receipt_join01.json",
+      "sha256": "a6fd26455e81a2ae382fe98aa1c3077758df0ccfa9bd6638896b297008b73865"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/download_manifest01.json",
+      "sha256": "f9a67f2e841e796172f63d7624ce0538646ece93312130fda3eeb8b288244fc4"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/ledger_completed01.json",
+      "sha256": "5130cfa7a677593a6ef1091213c1ef069859c965bb74b3df30d9180a4d65dd75"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/plan_proposed01.json",
+      "sha256": "84b67b391aa1fbf32e4a1df2feae6b8be9719999ecc36a69efceff19fd62abe0"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/atlas02/freeze01.json",
+      "sha256": "f80314069dbfbd123d17cb31acdbec88725d4bbcebb14e70062bd1daa011bc6c"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/source_handoff01.json",
+      "sha256": "a0b9ff95248df9d2f4d52769caa41c915bb6755d42f51cbdfa698ac490aaee3f"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/candidate01.png",
+      "sha256": "9e8841fe7dc9a2ab5ed527a17b1db311a5ece245d5da1a443db79c70db9b1ea1"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/layers01.npz",
+      "sha256": "7804f4c3c3ad265fb26bd193496c532dd0f5e5da281b659ab55333d51ca00a77"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/recipe_server01.json",
+      "sha256": "6ae0fe6b99faf2f6e34ab979dc650636f504157352b6797dbc50fe42ecc57f1b"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/receipt_draw01.json",
+      "sha256": "2db81c92cbe42dfc9c99190a6d092846027bc03f6f7793891f491c9f16c0fffd"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/actual_guards01.json",
+      "sha256": "683e1111d115841ac154129a86e38953f6119929cb67e2754b750a36d8a8f92f"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/ledger_completed01.json",
+      "sha256": "e528f4c888f9de31699a5d98bc365b9068bfab4942bb9db40c7d27b88138ff7f"
+    },
+    {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_recovery_native04_source_link_review.json",
+      "sha256": "93af8229a89ace162814afd30bb00f13c08361bff5d8c74a11b563f658299d67"
+    },
+    {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/qa_NE_recovery_native03_source_review.json",
+      "sha256": "1ea8fbfd08437edd0f52d4f15792c3569c17e41e2166941763b63ebbeeb104b3"
+    },
+    {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native_plan04/recipe_proposed04.json",
+      "sha256": "27d1ff0ee02cf7d223b0913f55b9bda9194d57187b11ee5e03afbdb6958e313c"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/candidate01.png",
+      "sha256": "9e8841fe7dc9a2ab5ed527a17b1db311a5ece245d5da1a443db79c70db9b1ea1"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/layers01.npz",
+      "sha256": "7804f4c3c3ad265fb26bd193496c532dd0f5e5da281b659ab55333d51ca00a77"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/receipt_draw01.json",
+      "sha256": "fd280eb1ec5913dd4f8e33424e892735cbd9d68f4e27eb169fb5acc3b0fcc5a2"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native03/source_handoff01.json",
+      "sha256": "5f81e8b66cf00bab0898d3d544165478a621beaa231efa9388890366f3a442e5"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/balance_after01.json",
+      "sha256": "74868c52c4351265e8248f8f92216478dd0beb8ba5aa8b07af6c36b5dba52030"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/balance_before01.json",
+      "sha256": "74868c52c4351265e8248f8f92216478dd0beb8ba5aa8b07af6c36b5dba52030"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/download_manifest01.json",
+      "sha256": "383bb49a19183076e83e5a29c70b8f13ca27512b1d3afa6b12d3ebeeb7a8d6bf"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/recover04_native04/preview_literal01.png",
+      "sha256": "7102fc8cbe2a605c17057458ab8c7db0106e01e628e83457ac4b7119f74d0691"
+    },
+    {
+      "path": "res://docs/evidence/e1_tile_alignment_20261022/ne_recovery_native03_source01/comparison_receipt01.json",
+      "sha256": "00d37335653da51a0188d562077302eb650562735ee73dd30d4b32246b9905d9"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/00.png",
+      "sha256": "032ac50879be0628345d388ca33649c67fce7be70966593da04b5ac226402c02"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_body_pilot01/raw01/01.png",
+      "sha256": "fbb8a1c4bc6d88dfadabadafdfc341e159115596e68c4d072de984848d084028"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/01.png",
+      "sha256": "d8df743321a3625ded795fbb22dad52fc1fd2861877249d2ea80db6751c2dfc3"
+    },
+    {
+      "path": "res://assets/art/action_v6/mining_northeast_lowered_pilot01/raw01/02.png",
+      "sha256": "4d29f3ce9988bed9431bb1912931f520d740b31131a773acf2e273d8ad8eec8b"
+    }
+  ],
+  "source_layers_and_experimental_rig_approved": false,
+  "contact_cycle_approved": false,
+  "publication": false,
+  "extension_costs": {
+    "native_body_operation04": 1,
+    "native_exact_join02": 1,
+    "AI": 0,
+    "included_generations": 0,
+    "USD": 0,
+    "automatic_retry": false
+  }
+}

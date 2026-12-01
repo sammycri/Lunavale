@@ -1,0 +1,237 @@
+{
+  "status": "executed_free_exact_edit; candidate_root_art_review_pass; independent_review_pending",
+  "source_drawing": "a0925d9a-1369-4bea-a711-ed9ce316ce7e",
+  "source_flattened_inspection": "deb74c65-c8de-4cc2-821a-d29cf896f922",
+  "source_sha256": "9bdb16adcbd77c88659a26bcd2d5e5662e4fe3ad898a8e8e5f129546d4ad850c",
+  "kind": "crystal",
+  "operations": [
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "crystal_seam_1",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            21,
+            8
+          ],
+          [
+            24,
+            11
+          ],
+          [
+            24,
+            15
+          ],
+          [
+            22,
+            18
+          ],
+          [
+            19,
+            16
+          ],
+          [
+            19,
+            12
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal crystal seam; selection1 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "crystal_seam_1",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#35616b",
+        "#566861": "#35616b",
+        "#6e7b70": "#5c9fa5",
+        "#879184": "#5c9fa5",
+        "#a0a58e": "#b0d9cf",
+        "#b8b69a": "#b0d9cf"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for crystal; only internal selected opaque ramp pixels change, not alpha or outline."
+    },
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "crystal_seam_2",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            24,
+            13
+          ],
+          [
+            27,
+            11
+          ],
+          [
+            29,
+            13
+          ],
+          [
+            27,
+            17
+          ],
+          [
+            24,
+            19
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal crystal seam; selection2 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "crystal_seam_2",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#35616b",
+        "#566861": "#35616b",
+        "#6e7b70": "#5c9fa5",
+        "#879184": "#5c9fa5",
+        "#a0a58e": "#b0d9cf",
+        "#b8b69a": "#b0d9cf"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for crystal; only internal selected opaque ramp pixels change, not alpha or outline."
+    },
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "crystal_seam_3",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            22,
+            16
+          ],
+          [
+            24,
+            17
+          ],
+          [
+            23,
+            22
+          ],
+          [
+            21,
+            22
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal crystal seam; selection3 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "crystal_seam_3",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#35616b",
+        "#566861": "#35616b",
+        "#6e7b70": "#5c9fa5",
+        "#879184": "#5c9fa5",
+        "#a0a58e": "#b0d9cf",
+        "#b8b69a": "#b0d9cf"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for crystal; only internal selected opaque ramp pixels change, not alpha or outline."
+    },
+    {
+      "operation": "select_mask",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "name": "crystal_seam_4",
+      "selector": {
+        "kind": "polygon",
+        "points": [
+          [
+            21,
+            21
+          ],
+          [
+            24,
+            22
+          ],
+          [
+            24,
+            25
+          ],
+          [
+            22,
+            27
+          ],
+          [
+            20,
+            25
+          ]
+        ]
+      },
+      "reason": "Observed broad stone planes support an internal crystal seam; selection4 remains clear of the outer silhouette."
+    },
+    {
+      "operation": "map_colors",
+      "layer": "image",
+      "frames": [
+        1
+      ],
+      "mask": "crystal_seam_4",
+      "region": [
+        0,
+        0,
+        39,
+        39
+      ],
+      "colors": {
+        "#3c5550": "#35616b",
+        "#566861": "#35616b",
+        "#6e7b70": "#5c9fa5",
+        "#879184": "#5c9fa5",
+        "#a0a58e": "#b0d9cf",
+        "#b8b69a": "#b0d9cf"
+      },
+      "reason": "Use the existing upper-left light and stone-plane shading for crystal; only internal selected opaque ramp pixels change, not alpha or outline."
+    }
+  ]
+}

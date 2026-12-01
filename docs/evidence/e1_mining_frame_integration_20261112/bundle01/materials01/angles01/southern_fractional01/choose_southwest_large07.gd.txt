@@ -1,0 +1,25 @@
+static func choose_large(pose: Dictionary, head: Dictionary, geometry: Dictionary, cell: Vector2i,
+		observer: RefCounted, resolver: Callable) -> Vector2:
+	if (not geometry.get("valid",false) or geometry.get("tile_size")!=Vector2i(2,2)
+		or geometry.get("variant_id")!="copper_2x2_large01_take02"
+		or geometry.get("source")!="res://assets/art/tile_resources_v1/large_family01/copper_2x2/take02/source.png"
+		or geometry.get("source_pixel_sha256")!="df8019cfe29ab7148d9e41ce837b6815413b4f9c2ea45bc2f94c91c5457221c1"):
+		return Vector2.ZERO
+	var footprint: Rect2i = geometry.footprint
+	if cell!=footprint.position+Vector2i.RIGHT:
+		return Vector2.ZERO
+	var bounds := Grid.rect(cell)
+	var observed := pose.duplicate(true)
+	observed["contact_bounds"] = bounds
+	var before: Dictionary = observer.evaluate(observed,head,geometry,Vector2(pose.feet).y,resolver)
+	if before.get("reason_code")!="PresentationRefused:no_closed_pixel_contact":
+		return Vector2.ZERO
+	for delta: Vector2 in [Vector2(-4,4),Vector2(-5,4)]:
+		var trial := observed.duplicate(true)
+		Southwest.apply(trial,delta)
+		if Grid.cell_at(trial.working_edge)!=cell:
+			continue
+		var hit: Dictionary = observer.evaluate(trial,head,geometry,Vector2(pose.feet).y,resolver)
+		if hit.get("kind") in ["edge","overlap"] and Grid.cell_at(hit.point)==cell:
+			return delta
+	return Vector2.ZERO

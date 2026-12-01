@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "scope": "Two E watering stills, rigid can and actual two palms. Canonical contact_native is fluid LANDING point; equipment working_edge is SPOUT, its distance from ground is expected and is not a failure/hit gate. Source03 corrects actual opaque top-loop grip after source02 removes old-hand orphan and quantizes only own-can palette11; body identity literal source. No cycle/Main/tier/publication.",
+  "authoring_clock": {
+    "duration_seconds": 0.42,
+    "contact_seconds": 0.21,
+    "executed": false
+  },
+  "fluid": {
+    "spout": "equipment.working_edge",
+    "landing": "clip.contact_native",
+    "on_only_authored_pour_still": true,
+    "scope": "Separate procedural review stream only, not watering effect authority"
+  },
+  "actors": {
+    "hero": {
+      "families": {
+        "watering": {
+          "directions": {
+            "right": {
+              "revision": 1,
+              "dataset_id": "hero_watering_east_two_stills03",
+              "review_status": "pending_two_still_native_visual_review",
+              "contact_phase": 0.5,
+              "contact_frame": 1,
+              "canvas": [
+                96,
+                84
+              ],
+              "pivot": [
+                40,
+                60
+              ],
+              "registration_offset": [
+                0,
+                0
+              ],
+              "scale_height": 56,
+              "contact_native": [
+                69.7872340425532,
+                60
+              ],
+              "frames": [
+                {
+                  "start_phase": 0.0,
+                  "authored_key": "prepare",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_stills03/body_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        84
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_stills03/near_arm_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        84
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_stills03/hands_atlas.png",
+                      "rect": [
+                        0,
+                        0,
+                        96,
+                        84
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      48,
+                      35
+                    ],
+                    "secondary_hand": [
+                      41,
+                      46
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      48,
+                      35
+                    ],
+                    "rotation": 0.0,
+                    "depth": 10
+                  }
+                },
+                {
+                  "start_phase": 0.5,
+                  "authored_key": "pour",
+                  "layers": [
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_stills03/body_atlas.png",
+                      "rect": [
+                        96,
+                        0,
+                        96,
+                        84
+                      ],
+                      "depth": 0
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_stills03/near_arm_atlas.png",
+                      "rect": [
+                        96,
+                        0,
+                        96,
+                        84
+                      ],
+                      "depth": 15
+                    },
+                    {
+                      "path": "res://assets/art/action_v6/watering_east_pose01/rig_stills03/hands_atlas.png",
+                      "rect": [
+                        96,
+                        0,
+                        96,
+                        84
+                      ],
+                      "depth": 20
+                    }
+                  ],
+                  "sockets": {
+                    "primary_hand": [
+                      49,
+                      36
+                    ],
+                    "secondary_hand": [
+                      38,
+                      43
+                    ],
+                    "secondary_active": true
+                  },
+                  "tool": {
+                    "view_id": "east_can02",
+                    "visible": true,
+                    "origin": [
+                      49,
+                      36
+                    ],
+                    "rotation": 0.4363323129985824,
+                    "depth": 10
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "equipment": {
+    "watering": {
+      "starter": {
+        "east_can02": {
+          "id": "watering_starter_east_can02",
+          "dataset_id": "hero_watering_east_two_stills03",
+          "path": "res://assets/art/action_v6/watering_east_pose01/tool02/full.png",
+          "rect": [
+            0,
+            0,
+            44,
+            36
+          ],
+          "scale_height": 56,
+          "grip_primary": [
+            14,
+            6
+          ],
+          "grip_secondary": [
+            7,
+            17
+          ],
+          "working_edge": [
+            35,
+            12
+          ],
+          "working_polygon": [
+            [
+              35,
+              12
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

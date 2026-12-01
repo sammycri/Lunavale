@@ -1,0 +1,11 @@
+# E/source7 — combinação adjacente retida
+
+21/10/2026. **Retida no gate temporal:7→0 volta a armar uma passada antes do assentamento E0.** Não recomendo liberar o controlador desta seleção nem considerá-la a oitava entrada resolvida. Isso não rejeita a autoria E0 já aceita na sua própria origem0.
+
+O ponto está nos PNGs28→29: depois da bota baixa/estendida e braço já descendo de original7, original0 recolhe/avança o joelho, traz outra braçada à frente e reinclina o tronco. Os desenhos E0 posteriores voltam a baixar essa perna e fechar o corpo. Em1× a combinação lê outro passo armado, com uma recuperação a mais após soltar, em vez de apenas encerrar a passada de7. É leitura da sequência, não inferência por bbox, máscara ou contagem de alpha. A posição fixa da bancada não prova um pé fisicamente apoiado; não alego que o pixel mais baixo sobe, pois o mínimo global inclui a outra bota.
+
+A cronologia está correta e não explica o defeito:26run7→27/28original7→29original0→30E0/pre→31intermediário0,070→32post→33fonte7→34idle normal. Não há o erro de relógio das primeiras bancadas E1. O que precisa revisão é a compatibilidade dessa ligação com a origem7; repetir o mesmo caminho no controlador não cria um assentamento diferente. Uma alternativa deve manter a referência7 e demonstrar fechamento sem impor o novo impulso0, em nova bancada, sem mover pivô/escala para esconder a troca. Este parecer não autoriza geração ou uma receita específica de correção.
+
+Os17arquivos acompanhados conferem antes/depois/snapshot/disco. Os dicionários E0 são cópias exatas do pai, com intervalos restantes preservados, prefixo35ms e apoio adjacente40ms, total0,2298s. Há180PNGs/filme30fps6s; três emendas ocupadas por516pixels do corpo e zero diferenças. Esses fatos técnicos estão em `independent_temporal_review/audit.json` e não tornam a movimentação aprovada.
+
+As candidatas0..5 estão amostradas; o endpoint6 curto aparece depois como idle normal, não como pose candidata capturada. Nenhuma GPU, fonte normal, arte, metadata autoral, catálogo, runner ou configuração local foi alterada por esta revisão. Filme histórico SHA `b22a2f4cbca88f475e7069deeac73d65fb86d4477d301fe199587b89bb0982bd`; a tomada deve permanecer preservada como retida.

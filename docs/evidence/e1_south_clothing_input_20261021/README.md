@@ -1,0 +1,15 @@
+# Corrida frontal — continuidade da roupa no Main
+
+21/10/2026. **Coordenação aceita a correção visual de roupa dos oito quadros S/run**, após a autoria do QA e revisão independente das pranchas e da captura real. A alça/bolsa mantém sua presença e face clara durante a corrida e nas passagens por walk/idle. Nenhuma pose, registro, apoio, duração, física ou regra de entrada foi alterada. Esta decisão não aprova as paradas ainda incompletas.
+
+O [lote de autoria](../../../assets/art/motion_v5/stop_south/clothing_family01/README.md) preserva originais, máscaras individuais e495 alterações nos nove derivados; o run7 é a revisão já aceita. Somente os oito PNGs de corrida compõem esta publicação. Os raw2/3 de parada continuam como insumos fora do catálogo normal.
+
+`observe.gd` instala o clip completo apenas em memória para a revisão. Confere igualdade de todos os metadados resolvidos, trocando apenas os oito caminhos, e carrega Texture2D nativas64×64. Uma partida e um spawn remotos explícitos isolam a prova na fazenda atual; depois disso o ator só anda por input de teclado. A sequência é idle→walk S→Shift/corrida por2s→walk S→idle. Não há substituição de desenho, fase atribuída, ferramenta nova ou parada instalada. O cenário é contexto atual, sem aceite de composição final.
+
+Headless01 passou25 verificações/117 observações. GPU01 passou182 verificações/117 capturas contínuas em60updates/30fps, todos os oito quadros de run aparecem nos PNGs de viewport. Os40 arquivos acompanhados permaneceram idênticos antes/depois, com cópias na prova gráfica. Cena/áudio foram liberados e o slot isolado removido. O projeto e saves pessoais não foram alterados.
+
+`gpu01/run_main_1x.png` e detalhe3× mostram amostras do run realmente renderizado; `state_edges` mostra fronteiras dos estados. `reconstruct_media.py` apenas recorta/amplia pixels de viewport para revisão e codifica os filmes, sem editar sprites. Os117 hashes de PNG/crop estão no manifest de mídia. Filme completo SHA `88c5e6ecc75ba06b24c5cd90ca26816cbf2c957c6d5880540425b1b63050ba69`; detalhe4× SHA `ed49b97c30d604da8c561cec94ae456e7095981f484411b23dd73191aff7ade7`.
+
+O gate desta correção é a continuidade do acessório. Os cortes corporais históricos entre corrida/parada e as56 combinações restantes mantêm BL-011.03 aberto. Este ensaio não certifica descoberta humana, título, dungeons, aparelhos ou E1 completa. Não houve exportação.
+
+Publicação: o overlay normal recebeu o clip completo run/down, oito hashes e esta evidência. Todos os campos antigos do dash ficaram literais; o run preserva os metadados resolvidos e muda só caminhos. Retestes: publicação181, movimento958 e transições157 passaram. `production01` repetiu o percurso em headless **sem instalar candidato em memória**, exigindo igualdade do clip normal com o revisto:26 verificações/117 observações passaram. O observador ganhou essa opção depois da GPU01; a fonte exata da captura anterior está no seu snapshot, sem relabelar a rodada. A integral51 anterior é anterior à publicação; estes são os retestes relevantes desta alteração de roupa.

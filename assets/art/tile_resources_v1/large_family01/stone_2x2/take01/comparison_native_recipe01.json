@@ -1,0 +1,113 @@
+{
+  "job": {
+    "canvas": [
+      288,
+      128
+    ],
+    "frame_count": 1,
+    "durations_ms": [
+      100
+    ],
+    "views": [
+      {
+        "id": "south",
+        "offset": [
+          0,
+          0
+        ]
+      }
+    ],
+    "source_bookends_exact": false,
+    "body_palette_exact": true,
+    "overview_scale": 1
+  },
+  "scene": {
+    "palette": {},
+    "layers": [
+      {
+        "id": "reference",
+        "name": "Body - literal native technical references"
+      }
+    ],
+    "views": {
+      "south": {
+        "selections": {
+          "small": {
+            "regions": [
+              [
+                20,
+                40,
+                59,
+                79
+              ]
+            ]
+          },
+          "large": {
+            "regions": [
+              [
+                80,
+                0,
+                159,
+                79
+              ]
+            ]
+          },
+          "hero": {
+            "regions": [
+              [
+                168,
+                16,
+                231,
+                79
+              ]
+            ]
+          }
+        },
+        "nodes": {
+          "small": {
+            "layer": "reference",
+            "at": [
+              0,
+              22
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "small",
+                "method": "nearest"
+              }
+            ]
+          },
+          "large": {
+            "layer": "reference",
+            "at": [
+              20,
+              43
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "large",
+                "method": "nearest"
+              }
+            ]
+          },
+          "hero": {
+            "layer": "reference",
+            "at": [
+              28,
+              12
+            ],
+            "draw": [
+              {
+                "op": "copy",
+                "part": "hero",
+                "method": "nearest"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

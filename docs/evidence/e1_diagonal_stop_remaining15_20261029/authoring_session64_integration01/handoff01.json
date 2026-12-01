@@ -1,0 +1,1136 @@
+{
+  "schema": "lv_authoring_session64_integration01",
+  "status": "ready_for_root_native_smoke64",
+  "normal_publication": false,
+  "engine_or_window_run_by_integrator": false,
+  "source": {
+    "path": "tests/playtest_animation.gd",
+    "sha256": "f2c9c89211f6ae9478cd362ca469946c81a6c0970a6bc829fe91dbd903bd8f5e"
+  },
+  "snapshot49_sha256": "5874b459c51c6b931fd19e8862f9f81d1b931ed63bd5dbcc3abde175c2b6f473",
+  "all49_prior_definitions_byte_literal": true,
+  "unchanged_methods": [
+    "_initialize",
+    "_read",
+    "_matches_stop_source",
+    "_prepare",
+    "_install",
+    "_verify_options",
+    "_start",
+    "_can_switch"
+  ],
+  "changed_methods": {
+    "_tick": "Only SE/SW coverage label",
+    "_smoke": "Only count64 and SE/SW summary"
+  },
+  "parser_changed": false,
+  "coverage": "64 unique direction/source identities;8x8",
+  "identity_inventory": [
+    {
+      "direction": "down",
+      "source": 0
+    },
+    {
+      "direction": "down",
+      "source": 1
+    },
+    {
+      "direction": "down",
+      "source": 2
+    },
+    {
+      "direction": "down",
+      "source": 3
+    },
+    {
+      "direction": "down",
+      "source": 4
+    },
+    {
+      "direction": "down",
+      "source": 5
+    },
+    {
+      "direction": "down",
+      "source": 6
+    },
+    {
+      "direction": "down",
+      "source": 7
+    },
+    {
+      "direction": "down_right",
+      "source": 0
+    },
+    {
+      "direction": "down_right",
+      "source": 1
+    },
+    {
+      "direction": "down_right",
+      "source": 2
+    },
+    {
+      "direction": "down_right",
+      "source": 3
+    },
+    {
+      "direction": "down_right",
+      "source": 4
+    },
+    {
+      "direction": "down_right",
+      "source": 5
+    },
+    {
+      "direction": "down_right",
+      "source": 6
+    },
+    {
+      "direction": "down_right",
+      "source": 7
+    },
+    {
+      "direction": "right",
+      "source": 0
+    },
+    {
+      "direction": "right",
+      "source": 1
+    },
+    {
+      "direction": "right",
+      "source": 2
+    },
+    {
+      "direction": "right",
+      "source": 3
+    },
+    {
+      "direction": "right",
+      "source": 4
+    },
+    {
+      "direction": "right",
+      "source": 5
+    },
+    {
+      "direction": "right",
+      "source": 6
+    },
+    {
+      "direction": "right",
+      "source": 7
+    },
+    {
+      "direction": "up_right",
+      "source": 0
+    },
+    {
+      "direction": "up_right",
+      "source": 1
+    },
+    {
+      "direction": "up_right",
+      "source": 2
+    },
+    {
+      "direction": "up_right",
+      "source": 3
+    },
+    {
+      "direction": "up_right",
+      "source": 4
+    },
+    {
+      "direction": "up_right",
+      "source": 5
+    },
+    {
+      "direction": "up_right",
+      "source": 6
+    },
+    {
+      "direction": "up_right",
+      "source": 7
+    },
+    {
+      "direction": "up",
+      "source": 0
+    },
+    {
+      "direction": "up",
+      "source": 1
+    },
+    {
+      "direction": "up",
+      "source": 2
+    },
+    {
+      "direction": "up",
+      "source": 3
+    },
+    {
+      "direction": "up",
+      "source": 4
+    },
+    {
+      "direction": "up",
+      "source": 5
+    },
+    {
+      "direction": "up",
+      "source": 6
+    },
+    {
+      "direction": "up",
+      "source": 7
+    },
+    {
+      "direction": "up_left",
+      "source": 0
+    },
+    {
+      "direction": "up_left",
+      "source": 1
+    },
+    {
+      "direction": "up_left",
+      "source": 2
+    },
+    {
+      "direction": "up_left",
+      "source": 3
+    },
+    {
+      "direction": "up_left",
+      "source": 4
+    },
+    {
+      "direction": "up_left",
+      "source": 5
+    },
+    {
+      "direction": "up_left",
+      "source": 6
+    },
+    {
+      "direction": "up_left",
+      "source": 7
+    },
+    {
+      "direction": "left",
+      "source": 0
+    },
+    {
+      "direction": "left",
+      "source": 1
+    },
+    {
+      "direction": "left",
+      "source": 2
+    },
+    {
+      "direction": "left",
+      "source": 3
+    },
+    {
+      "direction": "left",
+      "source": 4
+    },
+    {
+      "direction": "left",
+      "source": 5
+    },
+    {
+      "direction": "left",
+      "source": 6
+    },
+    {
+      "direction": "left",
+      "source": 7
+    },
+    {
+      "direction": "down_left",
+      "source": 0
+    },
+    {
+      "direction": "down_left",
+      "source": 1
+    },
+    {
+      "direction": "down_left",
+      "source": 2
+    },
+    {
+      "direction": "down_left",
+      "source": 3
+    },
+    {
+      "direction": "down_left",
+      "source": 4
+    },
+    {
+      "direction": "down_left",
+      "source": 5
+    },
+    {
+      "direction": "down_left",
+      "source": 6
+    },
+    {
+      "direction": "down_left",
+      "source": 7
+    }
+  ],
+  "temporal_summary": {
+    "path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/temporal_summary01.json",
+    "sha256": "a8d488f989d7dad18259f9ecac977aa7b37b8eea9731ea8ea8fc8d2e2fca893f"
+  },
+  "origin_ledger": {
+    "path": "assets/art/motion_v5/stop_reception_bridges_20261029/ledger01.json",
+    "sha256": "3a3e79496cd7f44ec798ca6b55807ea0aed3169bf8a1f141bcad0f53e7150494",
+    "scope": "Origin only; independent executed temporal review supplies acceptance"
+  },
+  "checks_previously_executed_by_root": {
+    "headless": 5091,
+    "gpu": 9320
+  },
+  "previous_session49_smokes": [
+    {
+      "path": "test-results/e1_animation_session49_20261029/headless01/native/session.json",
+      "sha256": "fae7b7dfb6a13ddbce0a221ed0a1a6d357068a9abc1c8d64973a2caf4bb3a5d4",
+      "passed": true
+    },
+    {
+      "path": "test-results/e1_animation_session49_20261029/Windows01/native/session.json",
+      "sha256": "5cfa2084e485cab3e84659ded83a91841f3023afaf6e6b318c5284acbddaad77",
+      "passed": true
+    }
+  ],
+  "added_entries": [
+    {
+      "key": "run_stop_se0",
+      "path": "res://assets/art/motion_v5/stop_southeast/remaining6_prefixes01/source0/candidate.json",
+      "source": 0,
+      "direction": "down_right",
+      "sha256": "9388c740f2e3ab102e0a68d66ff3716a05909dadf32e954d15d2792ccfab3c41",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE0_temporal_review01.json",
+      "review_sha256": "9a5b3a6856181ee84b610207d25524d85408081e1cc8334c8fd8dafc8288de38",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE0_temporal_pins01.json",
+      "temporal_pins_sha256": "bde945aad915ac3050c1b23da4cfa143ecc4df7eb9d2a027e65605adeab14501",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE0_headless01/record01.json": "71dfc7cf3efec3bde962795039eb8bfd100232bdd600261fdfc184434a940d95",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE0_headless01/native/headless_result.json": "ac22cabec3f8e2c345ae77e9f1e292128fc22bd41f42bf7ef5efd55dfe4f066b",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE0_gpu01/record01.json": "74138bc056253c850d0e460b87c0d69c33fe006da469625c8c7e5ddc7e933cb1",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE0_gpu01/native/result.json": "cabb30aa3cc7ad581de6b29dc9eeb546ef63b23bd9ea526664f2ba4866598206"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE0_headless01/native/headless_result.json",
+          "report_sha256": "ac22cabec3f8e2c345ae77e9f1e292128fc22bd41f42bf7ef5efd55dfe4f066b",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE0_headless01/record01.json",
+          "record_sha256": "71dfc7cf3efec3bde962795039eb8bfd100232bdd600261fdfc184434a940d95",
+          "checks": 335
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE0_gpu01/native/result.json",
+          "report_sha256": "cabb30aa3cc7ad581de6b29dc9eeb546ef63b23bd9ea526664f2ba4866598206",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE0_gpu01/record01.json",
+          "record_sha256": "74138bc056253c850d0e460b87c0d69c33fe006da469625c8c7e5ddc7e933cb1",
+          "checks": 681
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/00.png",
+          "sha256": "adc1a0f629970cabde7139e5ff0a41d6081734b55ae71ca5e6da2a3db99b549d"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_01.png",
+          "sha256": "291ab9d6f97750ba65c975dbb64fda5946165c21ee838ff83627877033a43fe8"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_04.png",
+          "sha256": "1c94d844ac2d8c17161d33635fcec8477852effce6079014d5dae7872a173cd7"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_se1",
+      "path": "res://assets/art/motion_v5/stop_southeast/remaining6_prefixes01/source1/candidate.json",
+      "source": 1,
+      "direction": "down_right",
+      "sha256": "9e135899e58658385c01d360a5fc871caf5fa1d21292b94d985762e7166e2c4d",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE1_temporal_review01.json",
+      "review_sha256": "73f7543933f9a2be886ebb501a3cea5e1acf215ef098f98b1baf7df53c2ddda5",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE1_temporal_pins01.json",
+      "temporal_pins_sha256": "9a07dcf339e546e523b96821819ca0afb2f9532a09f287f90181a9b18f9d1771",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE1_headless01/record01.json": "6f0c617055b49c09434c9191ee1da2436bff30bbd28500d152cc421832358019",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE1_headless01/native/headless_result.json": "488781a31a2e29ab656ddad290ecdd33b614b8971084f037050343a80117edb8",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE1_gpu01/record01.json": "5c2b4259d2771a3a8fce8a754cfd0bc59b6b14f6461f1165332edd71c2e30d3a",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE1_gpu01/native/result.json": "160de3b26058fb2d613914e3abfff145815e080622be3d94fed6b9b5c36f51f3"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE1_headless01/native/headless_result.json",
+          "report_sha256": "488781a31a2e29ab656ddad290ecdd33b614b8971084f037050343a80117edb8",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE1_headless01/record01.json",
+          "record_sha256": "6f0c617055b49c09434c9191ee1da2436bff30bbd28500d152cc421832358019",
+          "checks": 347
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE1_gpu01/native/result.json",
+          "report_sha256": "160de3b26058fb2d613914e3abfff145815e080622be3d94fed6b9b5c36f51f3",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE1_gpu01/record01.json",
+          "record_sha256": "5c2b4259d2771a3a8fce8a754cfd0bc59b6b14f6461f1165332edd71c2e30d3a",
+          "checks": 560
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/01.png",
+          "sha256": "26ff33e3c09295db6dab2139ca42a84a88227ce85663c7f3cae0c528ca58c5d1"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/03.png",
+          "sha256": "f5bb55b70f0fa08c263c9969166091b7116249f34633ae34a9d70a089db23b08"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_01.png",
+          "sha256": "291ab9d6f97750ba65c975dbb64fda5946165c21ee838ff83627877033a43fe8"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_04.png",
+          "sha256": "1c94d844ac2d8c17161d33635fcec8477852effce6079014d5dae7872a173cd7"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_se2",
+      "path": "res://assets/art/motion_v5/stop_southeast/remaining6_prefixes01/source2/candidate.json",
+      "source": 2,
+      "direction": "down_right",
+      "sha256": "10e231e2a082592475c11654e103acf3b3294b00db7376632705537eda9cc35a",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE2_temporal_review01.json",
+      "review_sha256": "3630b2d0eb380c24db35d1f2f9a69eebf275e9dc17516abe6d7a2e8af919f928",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE2_temporal_pins01.json",
+      "temporal_pins_sha256": "9c7b7367eda801dbbd81797bbfbe1b4d258b95b5c3f939543c05ccde9d83ccd2",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE2_headless01/record01.json": "8e0b1db645b595c5af693619f7e75097c3a07b67f730f29a13ffc462969b1006",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE2_headless01/native/headless_result.json": "c8fb45b37ae166e6575adacb8bb54894ab11e05997c12bd4c5d43849209f91ae",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE2_gpu01/record01.json": "4b89905f07b84a645d813c42cfb2da01d5812a3bde48f411d8d79cf7e3995895",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE2_gpu01/native/result.json": "b30ad648727e6c7a24756b559265746b6d5a07762c57deac4343320abfd0e89b"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE2_headless01/native/headless_result.json",
+          "report_sha256": "c8fb45b37ae166e6575adacb8bb54894ab11e05997c12bd4c5d43849209f91ae",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE2_headless01/record01.json",
+          "record_sha256": "8e0b1db645b595c5af693619f7e75097c3a07b67f730f29a13ffc462969b1006",
+          "checks": 347
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE2_gpu01/native/result.json",
+          "report_sha256": "b30ad648727e6c7a24756b559265746b6d5a07762c57deac4343320abfd0e89b",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE2_gpu01/record01.json",
+          "record_sha256": "4b89905f07b84a645d813c42cfb2da01d5812a3bde48f411d8d79cf7e3995895",
+          "checks": 578
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/02.png",
+          "sha256": "70b28d1662c42ac1e5545001fef279d93a0c8165af33f164804a834fd18f4fca"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/03.png",
+          "sha256": "f5bb55b70f0fa08c263c9969166091b7116249f34633ae34a9d70a089db23b08"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_01.png",
+          "sha256": "291ab9d6f97750ba65c975dbb64fda5946165c21ee838ff83627877033a43fe8"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run3_controller_pack01/frame_04.png",
+          "sha256": "1c94d844ac2d8c17161d33635fcec8477852effce6079014d5dae7872a173cd7"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_se4",
+      "path": "res://assets/art/motion_v5/stop_southeast/remaining6_prefixes01/source4/candidate.json",
+      "source": 4,
+      "direction": "down_right",
+      "sha256": "8f29e1e74d9a5f918fb9cc08283ce0924481fefb4bf8e7b4707fd3b33e1f5c6c",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE4_temporal_review01.json",
+      "review_sha256": "7592b47dcfc5d1bad97c4669015b0d747994550870d781d0b53f71d32b36f72a",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE4_temporal_pins01.json",
+      "temporal_pins_sha256": "69120af8a2d062438833cf4451ccecee7e3b176bc78c7fdc55c61447855474b9",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE4_headless01/record01.json": "0ddd5f39bb51094cf0c50b7d17f5bbff90e080469acfb18f5b9ac58f1c1e2eb3",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE4_headless01/native/headless_result.json": "f1197d20290d55a1bb8e97ea3dcc1e8416ffc3d7029885ceb506be056b3b2a3f",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE4_gpu01/record01.json": "276952c03e55c8e32e1e1fc14a62154dcca40caead9c99156ecdafb942d783d0",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE4_gpu01/native/result.json": "ab44fa1162fc724b203f46523ab9dc8989576e433434f327a8afa2d53c769852"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE4_headless01/native/headless_result.json",
+          "report_sha256": "f1197d20290d55a1bb8e97ea3dcc1e8416ffc3d7029885ceb506be056b3b2a3f",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE4_headless01/record01.json",
+          "record_sha256": "0ddd5f39bb51094cf0c50b7d17f5bbff90e080469acfb18f5b9ac58f1c1e2eb3",
+          "checks": 335
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE4_gpu01/native/result.json",
+          "report_sha256": "ab44fa1162fc724b203f46523ab9dc8989576e433434f327a8afa2d53c769852",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE4_gpu01/record01.json",
+          "record_sha256": "276952c03e55c8e32e1e1fc14a62154dcca40caead9c99156ecdafb942d783d0",
+          "checks": 602
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/04.png",
+          "sha256": "32f060ea59d3d718ee86c540378a6d6ddf6558f1b48a872ca6df1e158744f056"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_01.png",
+          "sha256": "2f84a76ae4866bbe5f48c5f2be45fc8ed585eaa50d81fc6a7770e802fe1dc7f1"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_04.png",
+          "sha256": "67adf39f0b8622a87444cf11ad6e932e17b9e6057de6839ae5429472c8685103"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_se5",
+      "path": "res://assets/art/motion_v5/stop_southeast/remaining6_prefixes01/source5/candidate.json",
+      "source": 5,
+      "direction": "down_right",
+      "sha256": "7adc7bf5017c3677b8b706a814daee972d2351372a2744563f64e4cf520279f5",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE5_temporal_review01.json",
+      "review_sha256": "a9fe20d93a09ffd8639630f7c34f60898852826a215354d7ea3fc177d754861c",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE5_temporal_pins01.json",
+      "temporal_pins_sha256": "411ae6f868636e22e886f11ab59cd773e088c5fb01ccd346c3d7ca3c74d3bb8b",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE5_headless01/record01.json": "8c0755c429400eb2ff7ec67082c09a92bfa99b1e86623a53664aa1777d955fd0",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE5_headless01/native/headless_result.json": "423d12eb930d0afc4ce0addd5d26f7e52d16cc4f5667074f2ee0acad9bda380a",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE5_gpu01/record01.json": "9bd337395369791ef989c35fb6bcab7b1c58eb0d2d857c7594e543a637b06e65",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE5_gpu01/native/result.json": "d2a5c208b256ef6fb7f4afba5e6a1cd0a6129dd33c1a4c6db89def216469e2db"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE5_headless01/native/headless_result.json",
+          "report_sha256": "423d12eb930d0afc4ce0addd5d26f7e52d16cc4f5667074f2ee0acad9bda380a",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE5_headless01/record01.json",
+          "record_sha256": "8c0755c429400eb2ff7ec67082c09a92bfa99b1e86623a53664aa1777d955fd0",
+          "checks": 335
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE5_gpu01/native/result.json",
+          "report_sha256": "d2a5c208b256ef6fb7f4afba5e6a1cd0a6129dd33c1a4c6db89def216469e2db",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE5_gpu01/record01.json",
+          "record_sha256": "9bd337395369791ef989c35fb6bcab7b1c58eb0d2d857c7594e543a637b06e65",
+          "checks": 622
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/05.png",
+          "sha256": "d531a2a5364569e57073bee997b0263dc0e895ca1af800b71821f18482e181b9"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_01.png",
+          "sha256": "2f84a76ae4866bbe5f48c5f2be45fc8ed585eaa50d81fc6a7770e802fe1dc7f1"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_04.png",
+          "sha256": "67adf39f0b8622a87444cf11ad6e932e17b9e6057de6839ae5429472c8685103"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_se6",
+      "path": "res://assets/art/motion_v5/stop_southeast/remaining6_prefixes01/source6/candidate.json",
+      "source": 6,
+      "direction": "down_right",
+      "sha256": "05d1900bff4f8ee10ca3766d3e4ec82206a6da60e52de8d12f4c31678c4125e1",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE6_temporal_review01.json",
+      "review_sha256": "cbb042c93e6f5639790b9b0900c19bbe9b4d575e616051f6ee87d09d25b321e1",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE6_temporal_pins01.json",
+      "temporal_pins_sha256": "d858c877ff4288789d267d14f6a9b2797788484a723b6c3ad6b50f6fa464dfa9",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE6_headless01/record01.json": "1972ecb409c1be557ceba77176d4e1c1fed6cc3cb15c06ee923ad82f0a9c4f4d",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE6_headless01/native/headless_result.json": "89a61517c39c2061119db20f01dcf56c090e0f051f75b0d4d2fdef24527157b5",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE6_gpu01/record01.json": "90dbefa8e12c60f0cd2c4c7c27a4f99262db2a4330b9aeee46101257b2783ca6",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE6_gpu01/native/result.json": "fc361672ce3349b2174670e0133b2c52b3d24d062a86a5bfdbbe21bad5b14b38"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE6_headless01/native/headless_result.json",
+          "report_sha256": "89a61517c39c2061119db20f01dcf56c090e0f051f75b0d4d2fdef24527157b5",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE6_headless01/record01.json",
+          "record_sha256": "1972ecb409c1be557ceba77176d4e1c1fed6cc3cb15c06ee923ad82f0a9c4f4d",
+          "checks": 347
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE6_gpu01/native/result.json",
+          "report_sha256": "fc361672ce3349b2174670e0133b2c52b3d24d062a86a5bfdbbe21bad5b14b38",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE6_gpu01/record01.json",
+          "record_sha256": "90dbefa8e12c60f0cd2c4c7c27a4f99262db2a4330b9aeee46101257b2783ca6",
+          "checks": 664
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/06.png",
+          "sha256": "248d32004cbdcda5a2e6027f53ab9ab7c51dd16c52a90e614279de5c06e2699b"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/07.png",
+          "sha256": "85f598c039b05f083efd59a3a1904c255cf60a87b3d4d2979072a23f82eb91bb"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_01.png",
+          "sha256": "2f84a76ae4866bbe5f48c5f2be45fc8ed585eaa50d81fc6a7770e802fe1dc7f1"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_04.png",
+          "sha256": "67adf39f0b8622a87444cf11ad6e932e17b9e6057de6839ae5429472c8685103"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_se7",
+      "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/candidate.json",
+      "source": 7,
+      "direction": "down_right",
+      "sha256": "25903898ed4b7b3c69136ab0df9cc1e3b2a9e399ddac57d57c5f651d027a7c5a",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE7_temporal_review01.json",
+      "review_sha256": "a45b7d24335a58edeb3d4f48217454a068d190fd5fe89b5f2a4283e1a78b4163",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE7_SW3_SW7_temporal_input_pins01.json",
+      "temporal_pins_sha256": "5e8296d47948eb200d231afdfa0601d68b4a11d1e64cbfe9fc3be325d56be96e",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE7_gpu01/native/result.json": "a17ecba43852b3cfed3d279db8bd374263bdbfd9a4cef6505dee7bb6a46560a0",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW3_gpu01/native/result.json": "54d9cf686b61428557841b4da9bbd79dd40358064babc00e3a90909a28c2c8cd",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW7_gpu01/native/result.json": "c3dea2964aaa6a8bbf95bb98290fc7260355e66ec5a5c6cfabf5230a5b92a27c"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE7_headless01/native/headless_result.json",
+          "report_sha256": "38171e5208347251482250ca12d909b77de4812438b56232f4d2e4164da00cf2",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE7_headless01/record01.json",
+          "record_sha256": "e4bf8c099b1680185bf364cec2e5712d8de93005aa4552d44ad6be3271c3bb03",
+          "checks": 333
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SE7_gpu01/native/result.json",
+          "report_sha256": "a17ecba43852b3cfed3d279db8bd374263bdbfd9a4cef6505dee7bb6a46560a0",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SE7_gpu01/record01.json",
+          "record_sha256": "1f8ad069fbc121b758b2ba70a16789940d476d730d5709dbc37fb65b4a04315e",
+          "checks": 661
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_right/07.png",
+          "sha256": "85f598c039b05f083efd59a3a1904c255cf60a87b3d4d2979072a23f82eb91bb"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_01.png",
+          "sha256": "2f84a76ae4866bbe5f48c5f2be45fc8ed585eaa50d81fc6a7770e802fe1dc7f1"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southeast/run7_controller_pack01/frame_04.png",
+          "sha256": "67adf39f0b8622a87444cf11ad6e932e17b9e6057de6839ae5429472c8685103"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_right/00.png",
+          "sha256": "3c025d9ad48bd0a93f294e0f00f9142fb6df637a2ab9d3dec371a792c524749c"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw0",
+      "path": "res://assets/art/motion_v5/stop_southwest/remaining6_prefixes01/source0/candidate.json",
+      "source": 0,
+      "direction": "down_left",
+      "sha256": "7f9774907b6f85831e19fe7231766d4e72246be6675c351d1c34b881d382c6b0",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW0_temporal_review01.json",
+      "review_sha256": "ef31f15cc7f9335526914aee22db3ace14665b5a53e438ab6cce6dd89096ec23",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW0_temporal_pins01.json",
+      "temporal_pins_sha256": "2e9601bc94af82b068e54646c4ecdd5aa7125d81ea3818adf47d34dc9e37244b",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW0_headless01/record01.json": "7161fedb8b5c3894057703ee0214ee0a76f5c070e7a9ee2f7a9c87a3bdd08211",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW0_headless01/native/headless_result.json": "a0e1924adad49906c0eb98586007bf4649abf69cf83254e78a369bfbb789fd39",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW0_gpu01/record01.json": "5dc8b96f87042dc71bdba5703f5b9f0708918e50ad1466c25b6457aa0280ea5f",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW0_gpu01/native/result.json": "124fa44dddaede5e110a8f316faed2760004f1ba9651c91c7ce80d2aa6aaef9b"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW0_headless01/native/headless_result.json",
+          "report_sha256": "a0e1924adad49906c0eb98586007bf4649abf69cf83254e78a369bfbb789fd39",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW0_headless01/record01.json",
+          "record_sha256": "7161fedb8b5c3894057703ee0214ee0a76f5c070e7a9ee2f7a9c87a3bdd08211",
+          "checks": 335
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW0_gpu01/native/result.json",
+          "report_sha256": "124fa44dddaede5e110a8f316faed2760004f1ba9651c91c7ce80d2aa6aaef9b",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW0_gpu01/record01.json",
+          "record_sha256": "5dc8b96f87042dc71bdba5703f5b9f0708918e50ad1466c25b6457aa0280ea5f",
+          "checks": 681
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/00.png",
+          "sha256": "b329e9a713816858b8b4aecd6809c3a7bbbd171912b7cd708dc0c6bd06764546"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_01.png",
+          "sha256": "df2c9da5a7c69bb33a213cc979f8a76320905d11f1a8e545f4ecf48e5c1a65ba"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_04.png",
+          "sha256": "3d83017d7a9d312b48cd256dc27235a2cecc2d8ca20767379c65734f5dce3812"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw1",
+      "path": "res://assets/art/motion_v5/stop_southwest/remaining6_prefixes01/source1/candidate.json",
+      "source": 1,
+      "direction": "down_left",
+      "sha256": "e34031d689b939b0b83484470146334e2dd596d05600d6b117db12db73a71f5b",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW1_temporal_review01.json",
+      "review_sha256": "5dc8f3f3c3c0f746043c8756db6c016fb64d2501e6aacbcf2e09b232581b422b",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW1_temporal_pins01.json",
+      "temporal_pins_sha256": "35d0addfe871b14949e8a7ae04fa926c61160ffe66750eae8adec81b02919a36",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW1_headless01/record01.json": "a7ae0b93c1583b92cf9b46eba2fee64619e8aec2068e2dbb0883e2052edba9c1",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW1_headless01/native/headless_result.json": "b15918bcee614a5d406f1de41abdc472db0d4d3033b8e0f7203795feadde4250",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW1_gpu01/record01.json": "e4916a1b935187998f8061278036e2e9867a450f808951d712e66e048cf1a42c",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW1_gpu01/native/result.json": "c0dfb2df171ede421489a294682fb64cadee7a463dd43614d7aa755eedc49a7a"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW1_headless01/native/headless_result.json",
+          "report_sha256": "b15918bcee614a5d406f1de41abdc472db0d4d3033b8e0f7203795feadde4250",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW1_headless01/record01.json",
+          "record_sha256": "a7ae0b93c1583b92cf9b46eba2fee64619e8aec2068e2dbb0883e2052edba9c1",
+          "checks": 347
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW1_gpu01/native/result.json",
+          "report_sha256": "c0dfb2df171ede421489a294682fb64cadee7a463dd43614d7aa755eedc49a7a",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW1_gpu01/record01.json",
+          "record_sha256": "e4916a1b935187998f8061278036e2e9867a450f808951d712e66e048cf1a42c",
+          "checks": 560
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/01.png",
+          "sha256": "a44bba1e45d3e2863f9ddb4b8afda206d8c2ffdf4e4d8f8696485bd912d7fa6a"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/03.png",
+          "sha256": "52da61f6ea737a41b30d403c2ddbc9716f4132f70d2c35d10dddb60c133ac788"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_01.png",
+          "sha256": "df2c9da5a7c69bb33a213cc979f8a76320905d11f1a8e545f4ecf48e5c1a65ba"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_04.png",
+          "sha256": "3d83017d7a9d312b48cd256dc27235a2cecc2d8ca20767379c65734f5dce3812"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw2",
+      "path": "res://assets/art/motion_v5/stop_southwest/remaining6_prefixes01/source2/candidate.json",
+      "source": 2,
+      "direction": "down_left",
+      "sha256": "fc960a1bbfb508f2d9a8c7dd887561c81e5fb7bee24b35e147f6372701579652",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW2_temporal_review01.json",
+      "review_sha256": "5f3a655fd9b59dec2970fc8202f1e06ff9c7b75244c4fabb2a9414423284c81b",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW2_temporal_pins01.json",
+      "temporal_pins_sha256": "e49e4f363fe9cbce1b329f25d92dad6b0e1a408466b7cb8d3372fa5f00f92fac",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW2_headless01/record01.json": "9f8433b89d2bc6740b0f16eefaa56f77d29681428f280b2f3ea84266c81fa634",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW2_headless01/native/headless_result.json": "439b1c9d3eb8b48c27657bdf1a0bae4aea116ac42a64637670fb404873865e9f",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW2_gpu01/record01.json": "30a4f4ff67edbb2646d63f647f5d69de10b47b32af79d8645aeaf030d4d5decd",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW2_gpu01/native/result.json": "639997254e6cecece3a00f820a050968b9419e921ae725108975e82d1f485ffb"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW2_headless01/native/headless_result.json",
+          "report_sha256": "439b1c9d3eb8b48c27657bdf1a0bae4aea116ac42a64637670fb404873865e9f",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW2_headless01/record01.json",
+          "record_sha256": "9f8433b89d2bc6740b0f16eefaa56f77d29681428f280b2f3ea84266c81fa634",
+          "checks": 347
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW2_gpu01/native/result.json",
+          "report_sha256": "639997254e6cecece3a00f820a050968b9419e921ae725108975e82d1f485ffb",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW2_gpu01/record01.json",
+          "record_sha256": "30a4f4ff67edbb2646d63f647f5d69de10b47b32af79d8645aeaf030d4d5decd",
+          "checks": 578
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/02.png",
+          "sha256": "52da134eac0c372c953b3e22774e2b971653316cfee821327550ef92320d76b8"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/03.png",
+          "sha256": "52da61f6ea737a41b30d403c2ddbc9716f4132f70d2c35d10dddb60c133ac788"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_01.png",
+          "sha256": "df2c9da5a7c69bb33a213cc979f8a76320905d11f1a8e545f4ecf48e5c1a65ba"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_04.png",
+          "sha256": "3d83017d7a9d312b48cd256dc27235a2cecc2d8ca20767379c65734f5dce3812"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw3",
+      "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/candidate.json",
+      "source": 3,
+      "direction": "down_left",
+      "sha256": "a5c0b09e032d4cbffbc58f4234aff4624d9da33183e67105cb079bcb9eb2a2b7",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW3_temporal_review01.json",
+      "review_sha256": "dd5800cfe091834a8f91caf81205fd15f7a46dbc5597241d6bf2bc015a8707fe",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE7_SW3_SW7_temporal_input_pins01.json",
+      "temporal_pins_sha256": "5e8296d47948eb200d231afdfa0601d68b4a11d1e64cbfe9fc3be325d56be96e",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE7_gpu01/native/result.json": "a17ecba43852b3cfed3d279db8bd374263bdbfd9a4cef6505dee7bb6a46560a0",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW3_gpu01/native/result.json": "54d9cf686b61428557841b4da9bbd79dd40358064babc00e3a90909a28c2c8cd",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW7_gpu01/native/result.json": "c3dea2964aaa6a8bbf95bb98290fc7260355e66ec5a5c6cfabf5230a5b92a27c"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW3_headless01/native/headless_result.json",
+          "report_sha256": "03255f3c2e396a833e7adfe8fea28d80860d846f966e4dd7f35d8ffc713f6d12",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW3_headless01/record01.json",
+          "record_sha256": "b8d29b94cced1ec2f9c8802d8e753b1f39cd09619f4791d76e253838483adb0d",
+          "checks": 333
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW3_gpu01/native/result.json",
+          "report_sha256": "54d9cf686b61428557841b4da9bbd79dd40358064babc00e3a90909a28c2c8cd",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW3_gpu01/record01.json",
+          "record_sha256": "5a147fa8a34f665b389e6df714823a1621a3cfbadd3912bb35ab3eecf1a07337",
+          "checks": 584
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/03.png",
+          "sha256": "52da61f6ea737a41b30d403c2ddbc9716f4132f70d2c35d10dddb60c133ac788"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_01.png",
+          "sha256": "df2c9da5a7c69bb33a213cc979f8a76320905d11f1a8e545f4ecf48e5c1a65ba"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run3_controller_pack01/frame_04.png",
+          "sha256": "3d83017d7a9d312b48cd256dc27235a2cecc2d8ca20767379c65734f5dce3812"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw4",
+      "path": "res://assets/art/motion_v5/stop_southwest/remaining6_prefixes01/source4/candidate.json",
+      "source": 4,
+      "direction": "down_left",
+      "sha256": "25f75846cca7cd9467fde5538d46a196808915004c111fda158707f0926a4b78",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW4_temporal_review01.json",
+      "review_sha256": "36655a86b57923647708a842e83041b0b52e76906d08461b4f960538f67f85cb",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW4_temporal_pins01.json",
+      "temporal_pins_sha256": "1849659be16726c414356721ca3d4fd6b2c0d17525cc20af08b4912e9bd185ac",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW4_headless01/record01.json": "d0d7133111d0635f96df552e2e02c710f00bad9eb8f0536edfc6238b496a4602",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW4_headless01/native/headless_result.json": "733a16bd5b972de209d3864804c1c25aabc134390f69928aba230a652ae3a89a",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW4_gpu01/record01.json": "76afcae1393095f134eb3b0418878a7269d9aeadb7b9a80427eabd5c4c275489",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW4_gpu01/native/result.json": "007c6ece3142df603bcbd28cb32b666e002c426b62344e1fa5aa174e7963efb2"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW4_headless01/native/headless_result.json",
+          "report_sha256": "733a16bd5b972de209d3864804c1c25aabc134390f69928aba230a652ae3a89a",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW4_headless01/record01.json",
+          "record_sha256": "d0d7133111d0635f96df552e2e02c710f00bad9eb8f0536edfc6238b496a4602",
+          "checks": 335
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW4_gpu01/native/result.json",
+          "report_sha256": "007c6ece3142df603bcbd28cb32b666e002c426b62344e1fa5aa174e7963efb2",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW4_gpu01/record01.json",
+          "record_sha256": "76afcae1393095f134eb3b0418878a7269d9aeadb7b9a80427eabd5c4c275489",
+          "checks": 602
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/04.png",
+          "sha256": "6b607665f2d536aa94d9b5c189c1c1a15d9a94779df49751b8a5760781aef11a"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_01.png",
+          "sha256": "97c6e90bda83915b9b474f63c6e62e14f32947e988dc9385b921465c9c6565d9"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_04.png",
+          "sha256": "56ae4f83764cc6c0cdd1e2679f825bb3eadee3461af289449e15c7ea854956b4"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw5",
+      "path": "res://assets/art/motion_v5/stop_southwest/remaining6_prefixes01/source5/candidate.json",
+      "source": 5,
+      "direction": "down_left",
+      "sha256": "c2026239da66b6eddf9126e7dd1cd45399aab3c6468ff9ce13a1feace2c2c2c1",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW5_temporal_review01.json",
+      "review_sha256": "e74c111e751db6727794b11e5941f2a5effaa191874ae1e9b23d6639787ff67e",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW5_temporal_pins01.json",
+      "temporal_pins_sha256": "650fdbf813d2c3ebc5bb55e801e85bb4e1ba1ac393ba2733adf0c995b9d6abb0",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW5_headless01/record01.json": "b45aaa7930f35d25629cf4c8eb2bb86b3a627b56f5ca8952294c4b548384cef3",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW5_headless01/native/headless_result.json": "a84e2ece21aad32908ce86c2dd87c3a014a8f1897b4e3483188fb907bd9411c6",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW5_gpu01/record01.json": "6a0bab3f044e2b451a9a91e6836b3c8787bfd7e5d6e15dfe6c7528d5d09e0c60",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW5_gpu01/native/result.json": "e26008f7aa6fd25050eee658ec6a3a2e71c00d5055e16acff3f3df50a37402d7"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW5_headless01/native/headless_result.json",
+          "report_sha256": "a84e2ece21aad32908ce86c2dd87c3a014a8f1897b4e3483188fb907bd9411c6",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW5_headless01/record01.json",
+          "record_sha256": "b45aaa7930f35d25629cf4c8eb2bb86b3a627b56f5ca8952294c4b548384cef3",
+          "checks": 335
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW5_gpu01/native/result.json",
+          "report_sha256": "e26008f7aa6fd25050eee658ec6a3a2e71c00d5055e16acff3f3df50a37402d7",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW5_gpu01/record01.json",
+          "record_sha256": "6a0bab3f044e2b451a9a91e6836b3c8787bfd7e5d6e15dfe6c7528d5d09e0c60",
+          "checks": 622
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/05.png",
+          "sha256": "f8e96b79c2b507643b1f6c3b3eaba5c5dc4d61250c20eb5bfbd2079583fdd644"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_01.png",
+          "sha256": "97c6e90bda83915b9b474f63c6e62e14f32947e988dc9385b921465c9c6565d9"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_04.png",
+          "sha256": "56ae4f83764cc6c0cdd1e2679f825bb3eadee3461af289449e15c7ea854956b4"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw6",
+      "path": "res://assets/art/motion_v5/stop_southwest/remaining6_prefixes01/source6/candidate.json",
+      "source": 6,
+      "direction": "down_left",
+      "sha256": "a36a81dea16da8f77d25d0cdec5e61e79c9eb44b9d324b04fbdb8723f3f197d2",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW6_temporal_review01.json",
+      "review_sha256": "f141a3f97ca3830aa721a0cb0d7e5718d119af5b730634f453a0a26fe093f5e3",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW6_temporal_pins01.json",
+      "temporal_pins_sha256": "9add30b7994d5d40841568ec0e0a1db4e377891782983fc90d87c2af5049f855",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW6_headless01/record01.json": "e67d3078fcfaf32ce20c29939c93314ffca72003d2fe2b6035a52ca4e502255a",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW6_headless01/native/headless_result.json": "a9d919f0a09b39425d0e494bd4bb42bf1afca42dc2c6a6820e7f4883b892f3f1",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW6_gpu01/record01.json": "a1eb4871c0a0818208ec9337367837ee96010c42ad1b7dd29f7e5f70cbc7ce97",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW6_gpu01/native/result.json": "81f25e9f988643db2a9f9582735747b379da30c56cb3becd80f7062da8f5667b"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW6_headless01/native/headless_result.json",
+          "report_sha256": "a9d919f0a09b39425d0e494bd4bb42bf1afca42dc2c6a6820e7f4883b892f3f1",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW6_headless01/record01.json",
+          "record_sha256": "e67d3078fcfaf32ce20c29939c93314ffca72003d2fe2b6035a52ca4e502255a",
+          "checks": 347
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW6_gpu01/native/result.json",
+          "report_sha256": "81f25e9f988643db2a9f9582735747b379da30c56cb3becd80f7062da8f5667b",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW6_gpu01/record01.json",
+          "record_sha256": "a1eb4871c0a0818208ec9337367837ee96010c42ad1b7dd29f7e5f70cbc7ce97",
+          "checks": 664
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/06.png",
+          "sha256": "c09c269db702c371d4229471e03ab7c412517239f1ee0135b86d4898a95e9035"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/07.png",
+          "sha256": "9c3f30bbd48e429810fe09d19c1b9fcbf82039083277be5406d5a00f569f36c6"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_01.png",
+          "sha256": "97c6e90bda83915b9b474f63c6e62e14f32947e988dc9385b921465c9c6565d9"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_04.png",
+          "sha256": "56ae4f83764cc6c0cdd1e2679f825bb3eadee3461af289449e15c7ea854956b4"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    },
+    {
+      "key": "run_stop_sw7",
+      "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/candidate.json",
+      "source": 7,
+      "direction": "down_left",
+      "sha256": "9383c885b64a3e4c52e7de176f748516394b23c1f38daab314dd243d97be7766",
+      "review": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SW7_temporal_review01.json",
+      "review_sha256": "43cb9e1dddeb9b763f44dc2e840b448f5986270b492436f2fdc2fe5d0dbccce0",
+      "temporal_pins_path": "docs/evidence/e1_diagonal_stop_remaining15_20261029/independent_review01/SE7_SW3_SW7_temporal_input_pins01.json",
+      "temporal_pins_sha256": "5e8296d47948eb200d231afdfa0601d68b4a11d1e64cbfe9fc3be325d56be96e",
+      "independently_pinned_native_files": {
+        "test-results/e1_diagonal_stop_remaining15_20261029/SE7_gpu01/native/result.json": "a17ecba43852b3cfed3d279db8bd374263bdbfd9a4cef6505dee7bb6a46560a0",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW3_gpu01/native/result.json": "54d9cf686b61428557841b4da9bbd79dd40358064babc00e3a90909a28c2c8cd",
+        "test-results/e1_diagonal_stop_remaining15_20261029/SW7_gpu01/native/result.json": "c3dea2964aaa6a8bbf95bb98290fc7260355e66ec5a5c6cfabf5230a5b92a27c"
+      },
+      "current_native_runs": [
+        {
+          "mode": "headless",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW7_headless01/native/headless_result.json",
+          "report_sha256": "bbcc5f9830d31d711130447c10aee4505218afe832633223726948ad3aa1a5dd",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW7_headless01/record01.json",
+          "record_sha256": "d00ae1119d159b02303f9d43591dcdef460823330265562d890a263ee5bf736d",
+          "checks": 333
+        },
+        {
+          "mode": "gpu",
+          "report": "test-results/e1_diagonal_stop_remaining15_20261029/SW7_gpu01/native/result.json",
+          "report_sha256": "c3dea2964aaa6a8bbf95bb98290fc7260355e66ec5a5c6cfabf5230a5b92a27c",
+          "record": "test-results/e1_diagonal_stop_remaining15_20261029/SW7_gpu01/record01.json",
+          "record_sha256": "b08edcab664cb6d8a6715672d249a852b1a38fe7ec95495cc558f57300590025",
+          "checks": 661
+        }
+      ],
+      "frames": [
+        {
+          "path": "res://assets/art/motion_v3/hero/dash/down_left/07.png",
+          "sha256": "9c3f30bbd48e429810fe09d19c1b9fcbf82039083277be5406d5a00f569f36c6"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_01.png",
+          "sha256": "97c6e90bda83915b9b474f63c6e62e14f32947e988dc9385b921465c9c6565d9"
+        },
+        {
+          "path": "res://assets/art/motion_v5/stop_southwest/run7_controller_pack01/frame_04.png",
+          "sha256": "56ae4f83764cc6c0cdd1e2679f825bb3eadee3461af289449e15c7ea854956b4"
+        },
+        {
+          "path": "res://assets/art/motion_v3/hero/idle/down_left/00.png",
+          "sha256": "bd21f2a20424bec801e5f25b4083360543a35d4d4e2aebc81cf6283dfd028c11"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Native/Windows64 smokes pending root",
+    "Authoring session only, not normal promotion",
+    "No source/timing acceptance inheritance across prefixes",
+    "No parser/catalog/Main/backlog edits",
+    "Whole-family standard-controller interruption gate still pending"
+  ]
+}

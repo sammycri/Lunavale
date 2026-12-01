@@ -1,0 +1,322 @@
+{
+  "schema": "lv_copper_existing_front_left_surface_candidate01",
+  "is_gate": false,
+  "art_accepted": false,
+  "status": "proposal_only_no_runtime_binding",
+  "material": "copper",
+  "tile_size": [
+    2,
+    2
+  ],
+  "surface_id": "authored_front_left_dark_plane",
+  "native_canvas": [
+    80,
+    80
+  ],
+  "source_path": "assets/art/tile_resources_v1/large_family01/copper_2x2/take02/source.png",
+  "source_sha256": "23d03a8ba3aa15884fa96380487502bec368d1243af687cadfee5c56d7a8b93f",
+  "source_NPZ_sha256": "1adae5ead2aedc6a22f1e06ebcc2b347b6d14969be264e722758d98c8300c2e7",
+  "source_recipe_sha256": "1e34b4e6b20db30303af51602a61b0db0f22f9a64d49033f40fe8ca06e3077ae",
+  "source_report_sha256": "fa82d7b47212623a5c1216b0eea9452a6e382c3b11302c9af2544ee3641e78d9",
+  "native_polygon_from_existing_author_recipe": [
+    [
+      9,
+      44
+    ],
+    [
+      19,
+      47
+    ],
+    [
+      27,
+      46
+    ],
+    [
+      31,
+      53
+    ],
+    [
+      28,
+      61
+    ],
+    [
+      29,
+      69
+    ],
+    [
+      19,
+      64
+    ],
+    [
+      16,
+      57
+    ],
+    [
+      10,
+      53
+    ],
+    [
+      8,
+      47
+    ]
+  ],
+  "mask_rule": "Existing front layer RGBA#515647ff AND crown(top) alpha0. Mineral/detail overpaint remains material on this same front plane. Mask is derived before seeing/choosing an anchor; no new surface pixels are painted.",
+  "native_mask_pixel_count": 310,
+  "native_mask_bbox_inclusive": [
+    8,
+    44,
+    30,
+    68
+  ],
+  "native_mask_row_spans_inclusive": {
+    "44": [
+      [
+        9,
+        9
+      ]
+    ],
+    "45": [
+      [
+        9,
+        12
+      ]
+    ],
+    "46": [
+      [
+        9,
+        15
+      ]
+    ],
+    "47": [
+      [
+        8,
+        27
+      ]
+    ],
+    "48": [
+      [
+        9,
+        28
+      ]
+    ],
+    "49": [
+      [
+        9,
+        28
+      ]
+    ],
+    "50": [
+      [
+        9,
+        29
+      ]
+    ],
+    "51": [
+      [
+        10,
+        29
+      ]
+    ],
+    "52": [
+      [
+        10,
+        30
+      ]
+    ],
+    "53": [
+      [
+        11,
+        30
+      ]
+    ],
+    "54": [
+      [
+        12,
+        30
+      ]
+    ],
+    "55": [
+      [
+        14,
+        30
+      ]
+    ],
+    "56": [
+      [
+        15,
+        29
+      ]
+    ],
+    "57": [
+      [
+        16,
+        29
+      ]
+    ],
+    "58": [
+      [
+        17,
+        29
+      ]
+    ],
+    "59": [
+      [
+        17,
+        28
+      ]
+    ],
+    "60": [
+      [
+        18,
+        28
+      ]
+    ],
+    "61": [
+      [
+        18,
+        27
+      ]
+    ],
+    "62": [
+      [
+        19,
+        28
+      ]
+    ],
+    "63": [
+      [
+        19,
+        28
+      ]
+    ],
+    "64": [
+      [
+        20,
+        28
+      ]
+    ],
+    "65": [
+      [
+        22,
+        28
+      ]
+    ],
+    "66": [
+      [
+        24,
+        28
+      ]
+    ],
+    "67": [
+      [
+        26,
+        28
+      ]
+    ],
+    "68": [
+      [
+        28,
+        28
+      ]
+    ]
+  },
+  "observed_anchors": [
+    {
+      "case": "east_bottom_center",
+      "sequence_index": 134,
+      "original_GPU_PNG": "res://test-results/e1_copper2x2_20261029/approach_gpu01/native/frame_00134_case04_cycle0_gesture_tick.png",
+      "original_GPU_PNG_sha256": "4646cba0f66c97a3dfb028c54c14d41812e74cac2ce0043d939f836cc15e90b0",
+      "actual_working_edge_world": [
+        938.8214111328125,
+        389.03570556640625
+      ],
+      "inverse_raster_native": [
+        14.115117770522387,
+        51.38591709421642
+      ],
+      "native_pixel": [
+        14,
+        51
+      ],
+      "front_rgba": [
+        81,
+        86,
+        71,
+        255
+      ],
+      "crown_alpha": 0,
+      "source_draw_rect": [
+        927.0,
+        346.0,
+        67.0,
+        67.0
+      ],
+      "existing_top_face_FX": [
+        {
+          "kind": "mineral",
+          "life": 0.16333333333333333,
+          "position": "(945.425, 379.5)"
+        }
+      ],
+      "scope": "A candidate presentation anchor on an existing visible front facet. Inverse point/material evidence supports the observed GPU contact; not a new fine-point damage predicate."
+    },
+    {
+      "case": "east_bottom_first_collision",
+      "sequence_index": 165,
+      "original_GPU_PNG": "res://test-results/e1_copper2x2_20261029/approach_gpu01/native/frame_00165_case05_cycle0_gesture_tick.png",
+      "original_GPU_PNG_sha256": "c25d1fb45bb8bcbaf39b0b1d330979e2ab9af8f250ffee515c48066d5f686178",
+      "actual_working_edge_world": [
+        942.8214111328125,
+        389.03570556640625
+      ],
+      "inverse_raster_native": [
+        18.891237173507463,
+        51.38591709421642
+      ],
+      "native_pixel": [
+        18,
+        51
+      ],
+      "front_rgba": [
+        81,
+        86,
+        71,
+        255
+      ],
+      "crown_alpha": 0,
+      "source_draw_rect": [
+        927.0,
+        346.0,
+        67.0,
+        67.0
+      ],
+      "existing_top_face_FX": [
+        {
+          "kind": "mineral",
+          "life": 0.16333333333333333,
+          "position": "(945.425, 379.5)"
+        }
+      ],
+      "scope": "A candidate presentation anchor on an existing visible front facet. Inverse point/material evidence supports the observed GPU contact; not a new fine-point damage predicate."
+    }
+  ],
+  "proposed_experiment": "E_bottom only: resolve a presentation contact on this selected entity front plane from the actual rigid tool working edge, keeping one shared raster transform. Only emit anchored FX where opaque front material is visible at the observed contact. Do not project a non-contact onto a convenient mask point.",
+  "unchanged": [
+    "source PNG",
+    "top face",
+    "support/ground anchor",
+    "sort anchor",
+    "tool/body/grips/clock",
+    "actor/resource positions",
+    "tile selection/LOS/one ID HP/cost/reward",
+    "normal variants/catalog"
+  ],
+  "not_solved": [
+    "S/SE gaps",
+    "other directions/surfaces/materials/tiers/rates",
+    "continuous valid domain",
+    "normal publication"
+  ],
+  "approved_implementation": false,
+  "approved_normal_publication": false
+}

@@ -1,0 +1,35 @@
+{
+  "scope": "M5-only three E/S/N guard cases with original full viewport evidence; no parent/Main/Renderer edits",
+  "source": {
+    "path": "res://tests/test_mining_family_v3_guards.gd",
+    "sha256": "f1175a5f3c7f705f046c9fc9a5d74f926040c65f6e94e1ce610a09357e3142e5"
+  },
+  "frozen_parent": {
+    "path": "res://tests/test_mining_family_v3_flow.gd",
+    "sha256": "3cdc683810ff8634a2aa6dacd857abaf0b14a401d18c886a2ca326c8937eda94"
+  },
+  "Main": {
+    "path": "res://scripts/main.gd",
+    "sha256": "90904303cc846edb97db6d4657ba182fe669e2007570d0e0f315982096683807"
+  },
+  "adapter": {
+    "path": "res://tests/fixtures/mining_family_v3_review_main.gd",
+    "sha256": "0255bcae50547e6703c3621098cb0357d0f5c5cbacc942d27b584f95c33400f9"
+  },
+  "reader": {
+    "path": "res://scripts/review/mining_family_v3.gd",
+    "sha256": "169909bb643d38ea057c4f23fead039d5bf60d95f993eb1e9b6dc68ca207ee34"
+  },
+  "initialization": "Same opt-in full32 profile/imported resolver, fresh exclusive user slot, title/prologue InputEvents, source before/after hashes and Main/audio teardown as parent. Parent _run setup/teardown copied with only scope/3-case loop changed.",
+  "oracles": [
+    "Captured snapshot exact equality through opposite input, repeated Space, changed slot and next equipment; rendered equipment path/id equals independent pinned profile tier/key.",
+    "Independent profile duration/start_phase key calculation at observed phases; no token phase/key helper as expected.",
+    "Esc freezes remaining time, resource HP, health, energy; resumed contact yields exact captured strength/cost once, next lunar gesture uses actual new strength.",
+    "Normal set_region cancellation before and after contact leaves no token/clock/late replay.",
+    "Empty gesture yields no cost/reward and returns idle; physical directional input subsequently moves the actor and returns idle."
+  ],
+  "capture": "Unmodified full viewport Image from root texture, preencoder SHA256/format and saved original PNG SHA; sticky window.focus_exited plus readback focus checks. No screenshot editing or compositor duplication.",
+  "CLI": "--family-profile=res://assets/art/action_v6/mining_lunavale_family02/full_review01/profile_pending01.json --family-profile-sha=a634958f236c29af19edfa7b1456ba6e685544bdf5c1a4d6a87419599ca2934e --evidence-root=res://test-results/<fresh> [--capture]",
+  "verification_limit": "Code only. Not parsed/executed with Godot or graphical/input-tested by author. Independent source QA then root parse/headless/GPU required. Headless capture is refused; noncapture runs logical guards only.",
+  "publication": false
+}

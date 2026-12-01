@@ -1,0 +1,18 @@
+{
+  "historical_packets": [
+    {
+      "packet": "layered_keyposes01/freeze_index.json",
+      "files": 185,
+      "mismatches": [],
+      "unchanged": true
+    },
+    {
+      "packet": "main_holds01/handoff_freeze.json",
+      "files": 161,
+      "mismatches": [],
+      "unchanged": true
+    }
+  ],
+  "normal_runtime_tested": false,
+  "reason": "Root owns ongoing runtime work; this task only reads frozen art/profile and writes proposal files. No engine or PixelLab called."
+}

@@ -1,0 +1,28 @@
+func choose_west_small(geometry: Dictionary, cell: Vector2i, observer: RefCounted, resolver: Callable) -> bool:
+	var surface: Dictionary = SouthwestSmall.SW_1X1_SURFACES.get(geometry.get("variant_id",""),{})
+	if (not _west_active or not _captured or cell!=_west_cell or _west_registration.is_empty()
+		or not geometry.get("valid",false) or geometry.get("footprint")!=Rect2i(cell,Vector2i.ONE)
+		or surface.is_empty() or geometry.source!=surface.source or geometry.source_pixel_sha256!=surface.pixels):
+		return false
+	var pose := _follow_pose("left",cell)
+	if pose.is_empty() or pose.commands.size()!=4:
+		return false
+	var feet: Vector2 = pose.feet
+	var before: Dictionary = observer.evaluate(pose,_active_head,geometry,feet.y,resolver)
+	if before.get("reason_code") != West.NO_CONTACT:
+		return false
+	var bounds := Grid.rect(cell)
+	var handle: Dictionary = pose.commands[0]
+	var pivot: Vector2 = handle.origin - Vector2(pose.commands[1].destination.position) + WestReach.PADDING
+	for recipe: Dictionary in _west_registration.options:
+		if recipe.crown or recipe.pivot!=pivot:
+			continue
+		var trial: Dictionary = WestReach.apply_impact(pose,_active_head,recipe,bounds)
+		if Grid.cell_at(trial.working_edge)!=cell:
+			continue
+		var hit: Dictionary = observer.evaluate(trial,trial.contact_head,geometry,feet.y,resolver)
+		if hit.get("kind") in ["edge","overlap"] and Grid.cell_at(hit.point)==cell:
+			_west_reach = recipe
+			_west_recovery = {"origin":Vector2(handle.origin)+Vector2(recipe.shift),"rotation":float(handle.rotation)+float(recipe.turn)}
+			return true
+	return false

@@ -1,0 +1,716 @@
+{
+	"checks": 170,
+	"events": 118,
+	"failures": [],
+	"frames": [],
+	"observations": [
+		{
+			"event": "fixture",
+			"label": "natural base approach",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_1",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(740.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"contact": {
+				"allowed": true,
+				"body_half": "(9.0, 5.0)",
+				"contact_elapsed": 0.13782592946291,
+				"face_height": 12.0,
+				"face_id": "copper_broken_upper_plane",
+				"geometry_only": true,
+				"ground_work_point": "(793.3334, 692.9613)",
+				"head_center": "(793.3334, 680.9613)",
+				"head_volume": "[(791.3334, 677.9613), (795.3334, 677.9613), (795.3334, 683.9613), (791.3334, 683.9613)]",
+				"heading": "(1.0, 0.0)",
+				"impact_point": "(795.3334, 683.9613)",
+				"intersection": "[(795.3334, 683.9613)]",
+				"los_from": "(777.3334, 696.0)",
+				"los_ignore_resource_id": "stroke_1",
+				"los_to": "(795.3334, 695.9613)",
+				"origin": "(777.3334, 696.0)",
+				"reason_code": "",
+				"requires_line_of_sight": true,
+				"resource_id": "stroke_1",
+				"resource_kind": "copper",
+				"resource_position": "(800.0, 700.0)",
+				"revision": "copper_product_autoral_03b_20261021",
+				"surface": "[(794.9643, 684.0536), (798.3214, 683.2143), (802.5179, 684.0536), (804.1964, 685.7321), (802.5179, 686.5714), (798.3214, 686.5714), (794.9643, 685.7321)]",
+				"sweep_fraction": 0.854379832744598
+			},
+			"event": "natural_contact",
+			"hp": 2,
+			"position": "(777.3334, 696.0)",
+			"rate": 30
+		},
+		{
+			"event": "fixture",
+			"label": "middle",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_2",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "far",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_3",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(772.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "outside",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_4",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(755.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "wall",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_5",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "partial wall, later exposed face",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_6",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"contact_time": 0.14025,
+			"event": "partial_los_contact",
+			"rate": 30,
+			"sampling_step_world": 0.25
+		},
+		{
+			"event": "fixture",
+			"label": "late introduction after active window",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_7",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "removed during windup",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_8",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "moved target hits later than preview",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_9",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"confirmed": 0.181750062704086,
+			"event": "moved_target_contact",
+			"predicted": 0.138200980603695,
+			"rate": 30
+		},
+		{
+			"event": "fixture",
+			"label": "immutable profile and strength",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_10",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "inventory refusal consumes first touch",
+			"ore": {
+				"hp": 1,
+				"id": "stroke_11",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "overlapping entities still obey LOS",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_12",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "pause freezes then resumes",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_13",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "map cancellation",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_14",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 30.0
+		},
+		{
+			"event": "fixture",
+			"label": "natural base approach",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_15",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(740.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"contact": {
+				"allowed": true,
+				"body_half": "(9.0, 5.0)",
+				"contact_elapsed": 0.135726607382298,
+				"face_height": 12.0,
+				"face_id": "copper_broken_upper_plane",
+				"geometry_only": true,
+				"ground_work_point": "(795.1994, 692.4948)",
+				"head_center": "(795.1994, 680.4948)",
+				"head_volume": "[(793.1994, 677.4948), (797.1994, 677.4948), (797.1994, 683.4948), (793.1994, 683.4948)]",
+				"heading": "(1.0, 0.0)",
+				"impact_point": "(797.1994, 683.4948)",
+				"intersection": "[(797.1994, 683.4948)]",
+				"los_from": "(779.1994, 696.0)",
+				"los_ignore_resource_id": "stroke_15",
+				"los_to": "(797.1994, 695.4948)",
+				"origin": "(779.1994, 696.0)",
+				"reason_code": "",
+				"requires_line_of_sight": true,
+				"resource_id": "stroke_15",
+				"resource_kind": "copper",
+				"resource_position": "(800.0, 700.0)",
+				"revision": "copper_product_autoral_03b_20261021",
+				"surface": "[(794.9643, 684.0536), (798.3214, 683.2143), (802.5179, 684.0536), (804.1964, 685.7321), (802.5179, 686.5714), (798.3214, 686.5714), (794.9643, 685.7321)]",
+				"sweep_fraction": 0.821057260036469
+			},
+			"event": "natural_contact",
+			"hp": 2,
+			"position": "(779.1994, 696.0)",
+			"rate": 60
+		},
+		{
+			"event": "fixture",
+			"label": "middle",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_16",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "far",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_17",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(772.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "outside",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_18",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(755.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "wall",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_19",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "partial wall, later exposed face",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_20",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"contact_time": 0.14025,
+			"event": "partial_los_contact",
+			"rate": 60,
+			"sampling_step_world": 0.25
+		},
+		{
+			"event": "fixture",
+			"label": "late introduction after active window",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_21",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "removed during windup",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_22",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "moved target hits later than preview",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_23",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"confirmed": 0.181750062704086,
+			"event": "moved_target_contact",
+			"predicted": 0.138200980603695,
+			"rate": 60
+		},
+		{
+			"event": "fixture",
+			"label": "immutable profile and strength",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_24",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "inventory refusal consumes first touch",
+			"ore": {
+				"hp": 1,
+				"id": "stroke_25",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "overlapping entities still obey LOS",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_26",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "pause freezes then resumes",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_27",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "map cancellation",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_28",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 60.0
+		},
+		{
+			"event": "fixture",
+			"label": "natural base approach",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_29",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(740.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"contact": {
+				"allowed": true,
+				"body_half": "(9.0, 5.0)",
+				"contact_elapsed": 0.134464325487614,
+				"face_height": 12.0,
+				"face_id": "copper_broken_upper_plane",
+				"geometry_only": true,
+				"ground_work_point": "(796.4441, 692.2143)",
+				"head_center": "(796.4441, 680.2143)",
+				"head_volume": "[(794.4441, 677.2143), (798.4441, 677.2143), (798.4441, 683.2143), (794.4441, 683.2143)]",
+				"heading": "(1.0, 0.0)",
+				"impact_point": "(798.3214, 683.2143)",
+				"intersection": "[(798.3214, 683.2143)]",
+				"los_from": "(780.4441, 696.0)",
+				"los_ignore_resource_id": "stroke_29",
+				"los_to": "(798.3214, 695.2143)",
+				"origin": "(780.4441, 696.0)",
+				"reason_code": "",
+				"requires_line_of_sight": true,
+				"resource_id": "stroke_29",
+				"resource_kind": "copper",
+				"resource_position": "(800.0, 700.0)",
+				"revision": "copper_product_autoral_03b_20261021",
+				"surface": "[(794.9643, 684.0536), (798.3214, 683.2143), (802.5179, 684.0536), (804.1964, 685.7321), (802.5179, 686.5714), (798.3214, 686.5714), (794.9643, 685.7321)]",
+				"sweep_fraction": 0.801021039485931
+			},
+			"event": "natural_contact",
+			"hp": 2,
+			"position": "(780.4441, 696.0)",
+			"rate": 144
+		},
+		{
+			"event": "fixture",
+			"label": "middle",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_30",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "far",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_31",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(772.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "outside",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_32",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(755.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "wall",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_33",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "partial wall, later exposed face",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_34",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"contact_time": 0.14025,
+			"event": "partial_los_contact",
+			"rate": 144,
+			"sampling_step_world": 0.25
+		},
+		{
+			"event": "fixture",
+			"label": "late introduction after active window",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_35",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "removed during windup",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_36",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "moved target hits later than preview",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_37",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"confirmed": 0.181750062704086,
+			"event": "moved_target_contact",
+			"predicted": 0.138200980603695,
+			"rate": 144
+		},
+		{
+			"event": "fixture",
+			"label": "immutable profile and strength",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_38",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "inventory refusal consumes first touch",
+			"ore": {
+				"hp": 1,
+				"id": "stroke_39",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "overlapping entities still obey LOS",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_40",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "pause freezes then resumes",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_41",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "map cancellation",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_42",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "single update crosses entire active window",
+			"ore": {
+				"hp": 1,
+				"id": "stroke_43",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		},
+		{
+			"event": "fixture",
+			"label": "single update with partially exposed face",
+			"ore": {
+				"hp": 3,
+				"id": "stroke_44",
+				"kind": "copper",
+				"pos": "(800.0, 700.0)"
+			},
+			"position": "(777.0, 696.0)",
+			"rate": 144.0
+		}
+	],
+	"personal_save_accessed": false,
+	"scope": "E-only opt-in descending stroke hypothesis; actual keyboard input after declared fixture spawns. Overlay guide uses neutral ghost body as scale reference, not finished arms/depth. No normal production profile/art/anatomy/family/platform/usability approval.",
+	"sources_after": {
+		"assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+		"assets/art/action_v5/pickaxe_east/trajectory_feasibility/candidate_profile.gd": "845a9e07a9e14a4f26eaa35de47c0d760c2c32a3a1c64ce5983679209a776262",
+		"assets/art/kit_v1/mineral_revision_20261021/copper_pilot03b/candidate_geometry.json": "ec0553f37c6cf6c5ef58ac5114f6a1d4f1a03281cb8170ff1130e462fb7c7a98",
+		"assets/art/kit_v1/mineral_revision_20261021/copper_pilot03b/source_original.png": "5bda28939ac24df4e23cefab0d03e39a2527521a5c18211a7de4f4f1ce74505c",
+		"project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+		"scripts/action_definitions.gd": "8e5bc5359a930a43a8d94297019fc49d3c6c7adfa4ff00877077bbe98775d9fd",
+		"scripts/game_state.gd": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+		"scripts/main.gd": "b273b40bdb85d0b9983783f343f3b6d8698df7b4b7cb4feb8f392e2a345aff33",
+		"scripts/mining_stroke.gd": "df94ddf94d864e49025bcbc3c941eee516024bb01b6020ebb30ed28b980201db",
+		"scripts/resource_geometry.gd": "7927d5efe7a6244f6bc852d898396f7a01a58d77048003b11f5fcd1353bb7d2d",
+		"scripts/semantic_renderer.gd": "9a38de418801dff3f163ed97bf1c37e7aba7aeae6984d21875ae51c43c2a00e6",
+		"scripts/work_intent.gd": "fd3cc3e171fca192023a5647e559ac0bd07113b57a8f5d71d89fc075a0fe8f4d",
+		"scripts/world.gd": "c24c137931abd3d9e8ef3f39b3ab9c2f32ad97b26d80fe83792c17050e6e8cf0",
+		"tests/mining_stroke_review_main.gd": "ad1f3328fe718ce13d5998591f4eb440554947050d14ee95185b745731af375d",
+		"tests/real_input_driver.gd": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+		"tests/scene_shutdown.gd": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b",
+		"tests/test_mining_stroke_flow.gd": "ed0edd1cc49e76fd301d37b54121ebb715bfd559706c67ab9e1a94817f4d2054"
+	},
+	"sources_before": {
+		"assets/art/action_v5/pickaxe_east/static_01/pickaxe_starter_east.png": "25969ee7cd68f26c16ab0708c7d5bc8d8740d14cad2b8039449f96a3403da338",
+		"assets/art/action_v5/pickaxe_east/trajectory_feasibility/candidate_profile.gd": "845a9e07a9e14a4f26eaa35de47c0d760c2c32a3a1c64ce5983679209a776262",
+		"assets/art/kit_v1/mineral_revision_20261021/copper_pilot03b/candidate_geometry.json": "ec0553f37c6cf6c5ef58ac5114f6a1d4f1a03281cb8170ff1130e462fb7c7a98",
+		"assets/art/kit_v1/mineral_revision_20261021/copper_pilot03b/source_original.png": "5bda28939ac24df4e23cefab0d03e39a2527521a5c18211a7de4f4f1ce74505c",
+		"project.godot": "5bb294f9ea5f7325727395097ab5a1d9a6dfc539f4ac07493386413b24121d06",
+		"scripts/action_definitions.gd": "8e5bc5359a930a43a8d94297019fc49d3c6c7adfa4ff00877077bbe98775d9fd",
+		"scripts/game_state.gd": "f3ae4117b12502cb34421ffa9ef5c382bde867a1522af61a801b9f7a79890d88",
+		"scripts/main.gd": "b273b40bdb85d0b9983783f343f3b6d8698df7b4b7cb4feb8f392e2a345aff33",
+		"scripts/mining_stroke.gd": "df94ddf94d864e49025bcbc3c941eee516024bb01b6020ebb30ed28b980201db",
+		"scripts/resource_geometry.gd": "7927d5efe7a6244f6bc852d898396f7a01a58d77048003b11f5fcd1353bb7d2d",
+		"scripts/semantic_renderer.gd": "9a38de418801dff3f163ed97bf1c37e7aba7aeae6984d21875ae51c43c2a00e6",
+		"scripts/work_intent.gd": "fd3cc3e171fca192023a5647e559ac0bd07113b57a8f5d71d89fc075a0fe8f4d",
+		"scripts/world.gd": "c24c137931abd3d9e8ef3f39b3ab9c2f32ad97b26d80fe83792c17050e6e8cf0",
+		"tests/mining_stroke_review_main.gd": "ad1f3328fe718ce13d5998591f4eb440554947050d14ee95185b745731af375d",
+		"tests/real_input_driver.gd": "f9879db019ff979d7174f0ea05fa2173783d965114c0b460505c7c7588cae30d",
+		"tests/scene_shutdown.gd": "72d24e6a0171dbad15c29fec79be22b87f392b111d1d6f56508d42f3c641691b",
+		"tests/test_mining_stroke_flow.gd": "ed0edd1cc49e76fd301d37b54121ebb715bfd559706c67ab9e1a94817f4d2054"
+	},
+	"sources_stable": true,
+	"teardown": {
+		"released": true,
+		"retained": [],
+		"retained_before_free": [],
+		"tracked_resources": 2,
+		"wait_after_free_ms": 352
+	}
+}

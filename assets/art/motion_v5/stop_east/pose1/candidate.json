@@ -1,0 +1,179 @@
+{
+  "dataset_id": "hero_stop_east_source1_adjacent_support01",
+  "review_status": "pending_adjacent_support_compatibility",
+  "duration_seconds": 0.215,
+  "clip": {
+    "fps": 30,
+    "frames": [
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/right/01.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/dash/right/02.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          1.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/01.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/02.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v5/stop_east/pose2/source_frames/07.png",
+        "rect": [
+          0,
+          8,
+          64,
+          64
+        ],
+        "pivot": [
+          32,
+          60
+        ],
+        "registration_offset": [
+          0,
+          0
+        ],
+        "hand": [
+          32,
+          42
+        ],
+        "hand_authored": false
+      },
+      {
+        "path": "res://assets/art/motion_v3/hero/idle/right/00.png",
+        "rect": [
+          0,
+          0,
+          64,
+          64
+        ],
+        "pivot": [
+          32.0,
+          60.0
+        ],
+        "registration_offset": [
+          0,
+          0.0
+        ],
+        "hand": [
+          41.0,
+          42.0
+        ],
+        "hand_angle": 0,
+        "hand_authored": false,
+        "equipment_behind": false
+      }
+    ],
+    "phase_starts": [
+      0,
+      0.16279069767441862,
+      0.2967441860465116,
+      0.4641860465116279,
+      0.6986046511627907,
+      0.8995348837209302
+    ],
+    "transition_from": {
+      "state": "run",
+      "frames": [
+        1
+      ]
+    }
+  },
+  "scope": "Specific source1 authoring selection. Exact original1 to adjacent original2 then the accepted E2 settlement. Sharing requires NEW temporal and controller review; not automatic alias or increased coverage. World feet must stay fixed.",
+  "selection": {
+    "parent": "assets/art/motion_v5/stop_east/pose2/candidate.json",
+    "parent_sha256": "1cf9a389bc7a96ca048632e9ae90cb7b9594ab6a7861931a17f326749a8a9c5d",
+    "adjacent_native_prefix_seconds": 0.035,
+    "new_bitmaps": 0,
+    "included_cost": 0,
+    "usd": 0,
+    "labels": [
+      "run1 original",
+      "run2 original",
+      "E2 fonte1",
+      "E2 fonte2",
+      "E2 fonte7",
+      "idle original"
+    ]
+  }
+}

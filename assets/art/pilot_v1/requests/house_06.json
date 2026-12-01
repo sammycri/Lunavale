@@ -1,0 +1,40 @@
+{
+  "task": "BL010 local proportion edit of closest acceptable style/camera source",
+  "quoted_cost": 6,
+  "budget_ceiling": 60,
+  "request": {
+    "source_image_id": "e5c66161-957f-5401-8bbc-e63b1b4fb3bb",
+    "method": "text",
+    "description": "LOCAL ARCHITECTURAL EDIT: preserve this cottage's exact roof, chimney, upper gable, palette, finepixel density, frontal horizontal camera, materials and general design. Fix ONLY the undersized DOOR and lower facade. WIDEN the actual usable wooden doorway by roughly40percent (from23pixels to34pixels). Extend the lower facade DOWN about16pixels, lowering threshold/foundation and lower ends of vertical beams, so the door leaf becomes visibly TALLER by roughly30percent (from54pixels to70pixels). Door arch should begin at its same top position but opening stretches down to new threshold. Let foundation end near y187. Keep whole building entirely within the original192canvas, preserve existing left andright facade width, roof outline and roof pixels as much as possible. The door must visibly become34wide70high with frame outside it, large enough for56pixeladult. Do not change viewpoint, do not rotate, no bigger pixel size, no overall upscale, no new objects or scene. Interior of door remains wood, background remains transparent.",
+    "no_background": true,
+    "use_color_palette_correction": true,
+    "seed": 202610206
+  },
+  "response": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"background_job_id\": \"b218d469-b1a8-4a6b-95aa-417a363d59e9\",\n  \"image_id\": \"7f6ba62e-cd34-5c5b-9dd4-5fa8ed1b46d4\",\n  \"status\": \"processing\",\n  \"source_image_id\": \"7f6ba62e-cd34-5c5b-9dd4-5fa8ed1b46d4\",\n  \"job_id\": \"b218d469-b1a8-4a6b-95aa-417a363d59e9\",\n  \"description\": \"LOCAL ARCHITECTURAL EDIT: preserve this cottage's exact roof, chimney, upper gable, palette, finepixel density, frontal horizontal camera, materials and general design. Fix ONLY the undersized DOOR and lower facade. WIDEN the actual usable wooden doorway by roughly40percent (from23pixels to34pixels). Extend the lower facade DOWN about16pixels, lowering threshold/foundation and lower ends of vertical beams, so the door leaf becomes visibly TALLER by roughly30percent (from54pixels to70pixels). Door arch should begin at its same top position but opening stretches down to new threshold. Let foundation end near y187. Keep whole building entirely within the original192canvas, preserve existing left andright facade width, roof outline and roof pixels as much as possible. The door must visibly become34wide70high with frame outside it, large enough for56pixeladult. Do not change viewpoint, do not rotate, no bigger pixel size, no overall upscale, no new objects or scene. Interior of door remains wood, background remains transparent.\",\n  \"seed\": 202610206,\n  \"image_size\": {\n    \"width\": 192,\n    \"height\": 192\n  },\n  \"output_count\": 1,\n  \"estimated_generations\": 6,\n  \"pricing_provisional\": true,\n  \"poll_tool\": \"get_image\",\n  \"download_path\": \"/mcp/images/b218d469-b1a8-4a6b-95aa-417a363d59e9/download\"\n}\nPoll get_image(job_id=\"b218d469-b1a8-4a6b-95aa-417a363d59e9\"). The source_image_id is usable after completion; it is an image ID, not a character/object ID. Actual usage is reported on completion. cancel_job(job_id=...) cancels unfinished work."
+      }
+    ],
+    "structuredContent": {
+      "background_job_id": "b218d469-b1a8-4a6b-95aa-417a363d59e9",
+      "image_id": "7f6ba62e-cd34-5c5b-9dd4-5fa8ed1b46d4",
+      "status": "processing",
+      "source_image_id": "7f6ba62e-cd34-5c5b-9dd4-5fa8ed1b46d4",
+      "job_id": "b218d469-b1a8-4a6b-95aa-417a363d59e9",
+      "description": "LOCAL ARCHITECTURAL EDIT: preserve this cottage's exact roof, chimney, upper gable, palette, finepixel density, frontal horizontal camera, materials and general design. Fix ONLY the undersized DOOR and lower facade. WIDEN the actual usable wooden doorway by roughly40percent (from23pixels to34pixels). Extend the lower facade DOWN about16pixels, lowering threshold/foundation and lower ends of vertical beams, so the door leaf becomes visibly TALLER by roughly30percent (from54pixels to70pixels). Door arch should begin at its same top position but opening stretches down to new threshold. Let foundation end near y187. Keep whole building entirely within the original192canvas, preserve existing left andright facade width, roof outline and roof pixels as much as possible. The door must visibly become34wide70high with frame outside it, large enough for56pixeladult. Do not change viewpoint, do not rotate, no bigger pixel size, no overall upscale, no new objects or scene. Interior of door remains wood, background remains transparent.",
+      "seed": 202610206,
+      "image_size": {
+        "width": 192,
+        "height": 192
+      },
+      "output_count": 1,
+      "estimated_generations": 6,
+      "pricing_provisional": true,
+      "poll_tool": "get_image",
+      "download_path": "/mcp/images/b218d469-b1a8-4a6b-95aa-417a363d59e9/download"
+    },
+    "isError": false
+  }
+}

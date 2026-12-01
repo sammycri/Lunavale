@@ -1,0 +1,57 @@
+{
+  "scope": "Runner source revision02; output inventory fixes, scoped exact report transactions, full logs/timeout and expanded runtime freeze. Independent QA still required before real70suite execution.",
+  "runner": {
+    "path": "res://tools/run_mining_release_regressions.py",
+    "sha256": "e730d23227c3eba15827d30e7e3d6473f7ad653327994720dad9727b1f1c82a7"
+  },
+  "retained_baseline": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision02/runner_retained01.py.txt",
+    "sha256": "e005e4fafb6f2747d3248b71c5e4c92f92eef4ff40d0b954b31032ad3cec28a5"
+  },
+  "delta": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision02/runner_delta02.patch",
+    "sha256": "fbeb57ae1672548977eefc45226f97f30760e6bcb81151d2ec74e315f955bf39"
+  },
+  "inventory": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_review01/suite_output_inventory01.json",
+    "sha256": "f505652adc73d4f22414164496da33517235678b6d6315bbd70658af1545b806"
+  },
+  "original_strategy": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_review01/scoped_runner_strategy01.md",
+    "sha256": "ca06842e6088cf4bf9b2b07a8bf645a7460dead21f53f6cfdde095334e8da588"
+  },
+  "pure_Python_check_source": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision02/python_transaction_selfcheck01.py",
+    "sha256": "97d0c40ecbe118326ee568ff507a74a089d3903bf46a18196f4cb6fb7ce7ae36"
+  },
+  "pure_Python_actual_result": {
+    "path": "res://docs/evidence/e1_closure_20261024/mining_release_tools_source_revision02/python_selfcheck01.json",
+    "sha256": "398348ea288fcd1ae7dcb3dd9dfbc2edf753ad92a166f8ee34192929dfd6fcb3"
+  },
+  "checks": {
+    "passed": 100,
+    "failed": 0,
+    "historical_suite_source_pins": 70,
+    "protected_files_snapshot": 727,
+    "Godot_or_historical_suites_invoked": 0,
+    "real_process_and_filesystem_cases": [
+      "Success: new reports archived; original binary bytes and original absence restored",
+      "Nonzero exit/log ERROR: failed with complete log and restored reports",
+      "Python subprocess timeout: partial stdout and stderr retained; reports restored",
+      "No fixed reports emitted: no stale previous report attributed to this run",
+      "Reject non-test-results, root directory and traversal target paths",
+      "Frozen code/profile/native/material/gate/catalog read-only snapshot exact before/after"
+    ]
+  },
+  "runtime_contract": [
+    "Historical manifest SHA96e394 and inventory SHAf505 pin required; all70historical sources and publication successor SHA checked before launch. Only publication entry substituted.",
+    "CLI mode is14evidence-root,1report-path,22fixed reports transaction,32no persistent output,1publication without args. No capture/render/trace/controller-only or extra publication args.",
+    "Only24named files under test-results are touched transiently. Journal+verified before copy precede detaching exact original; finally archives new bytes and restores original via exclusive temp+os.replace or restores absence. No recursive backup/deletion.",
+    "Process stdout/stderr stream directly into log; timeout/nonzero/ERROR/FAIL/WARNING refuse and still restore. Each suite record+journal and aggregate failure report preserved.",
+    "Freeze actual published sources/authority/family gate/starter pins/fixture and Main gates/native and bytes gates/handoffs plus referenced assetJSON catalogs; documentation gates remain exact leaves, not recursive scans of active docs. Invalid literals from negative tests are not treated as runtime inputs."
+  ],
+  "CLI_example": "python tools/run_mining_release_regressions.py --godot <Godot executable> --output res://test-results/<fresh_release70> --inventory res://docs/evidence/e1_closure_20261024/mining_release_tools_source_review01/suite_output_inventory01.json --inventory-sha f505652adc73d4f22414164496da33517235678b6d6315bbd70658af1545b806",
+  "interruption_limit": "finally covers ordinary process timeout/failure/exceptions. A computer poweroff cannot run finally; persisted per-suite fixed_reports_journal.json and before backups identify exact original bytes for explicit recovery before any rerun. Never rerun into the same output root.",
+  "author_approval": false,
+  "publication": false
+}
