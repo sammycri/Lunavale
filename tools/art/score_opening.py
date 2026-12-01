@@ -4,6 +4,7 @@ import numpy as np
 from scipy import signal
 import subprocess
 import re
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "assets/audio/opening"
@@ -128,6 +129,26 @@ phrase("gate", [(.80,67,.101,4),(2.55,71,.099,3.2),(4.19,74,.116,4.2),(5.92,69,.
 phrase("threshold", [(.29,50,.12,5.5),(.87,57,.087,4.7),(2.03,62,.115,4.5),(3.57,69,.102,4.5),(4.68,71,.105,3.7),(6.24,66,.084,2.65)],"strings")
 harmony("threshold", [(.0,38,8.1,.066,.35),(1.5,57,6.2,.037,.66)])
 
+# The home motif migrates from hand-plucked strings to keys as he starts writing.
+phrase("cables",[(.66,57,.093,3.4),(2.35,62,.086,3.0),(4.05,64,.072,3.1)],"strings")
+phrase("outside",[(.55,67,.102,3.5),(2.14,71,.103,3.2),(3.41,74,.09,3.6),(6.10,69,.084,3.0)],"strings")
+harmony("outside",[(.48,43,6.9,.047,.36)])
+phrase("wonder",[(.51,64,.093,3.2),(1.98,66,.092,3.7),(4.56,69,.105,3.3)])
+phrase("stranger",[(.96,60,.098,3.0),(2.23,64,.095,3.5),(4.27,67,.11,3.2),(6.15,69,.09,3.1)],"strings")
+harmony("stranger",[(.31,41,7.2,.045,.56)])
+phrase("world",[(.39,71,.102,3.3),(2.04,74,.11,3.6),(4.65,76,.092,2.2)])
+# Let the modem perform the cue itself: the score returns only once the line connects.
+phrase("dial",[(8.15,62,.083,3.0),(9.25,69,.073,3.4)],"strings")
+phrase("learning",[(.54,66,.118,2.9),(1.69,69,.10,3.0),(3.10,71,.116,3.4),(4.66,74,.117,3.5),(6.00,69,.10,3.5)])
+harmony("learning",[(.13,43,7.6,.052,.35),(.77,59,6.5,.03,.66)])
+phrase("notebooks",[(.58,62,.106,3.1),(2.12,66,.102,3.0),(3.64,69,.091,2.8)],"strings")
+# Leave the empty space before the first note, then quote the father's opening
+# phrase in the lower register without its closing answer.
+phrase("portrait",[(2.35,50,.085,4.5),(4.24,57,.076,4.2),(5.73,59,.055,3.1)],"strings")
+phrase("redundant",[(1.3,54,.059,4.1),(4.42,49,.043,2.4)])
+phrase("neighbor",[(1.28,55,.082,3.9),(3.58,62,.087,3.5),(5.43,66,.074,3.1)],"strings")
+
+
 def tap(cue, after, freq, gain=.035, pan=.5):
     click(CUES[cue]+after, freq, gain, pan)
 
@@ -154,7 +175,61 @@ def steps(cue, offsets, floor):
             chirp(cue,after+.045,330,260,.125,.023,pan)
 
 
-breeze(.15,24.3,.007,.48,90,660)
+# An acoustic memory of a dial-up modem. Mechanical plug, steady line tone,
+# dual-tone number, ringback, answer carrier and a band-limited data handshake.
+def line_tone(after, duration, hz, gain, pan=.53):
+    t = t_for(duration)
+    attack = np.minimum(t/.013,1) * np.minimum((duration-t)/.017,1)
+    wave = sum(np.sin(2*np.pi*p*t) for p in hz)/len(hz)
+    add(room,CUES["dial"]+after, gain*attack*wave,pan)
+
+rustle("cables",1.1,.72,190,1850,.035,.44)
+tap("cables",2.14,340,.052,.41)
+rustle("cables",3.8,.55,165,1500,.031,.59)
+tap("cables",5.06,228,.051,.59)
+breeze(CUES["outside"],14.8,.013,.66,140,1650)
+for after,pan in [(1.16,.72),(4.60,.27),(8.45,.64),(12.43,.32)]:
+    birds(CUES["outside"]+after,pan)
+# Chalked hopscotch outside the open door. The light heels land at the
+# same four times as the two runs of the painted child in the courtyard.
+for after, level in [(2.15,.050),(3.05,.056),(9.25,.045),(10.15,.048)]:
+    tap("outside",after,119,level,.27)
+    rustle("outside",after+.014,.115,190,1250,level*.46,.27)
+breeze(CUES["stranger"],14.6,.011,.35,130,1550)
+steps("stranger",[.54,1.17,1.83],"gravel")
+# Pencil touches the back of the envelope, joins the two icons and lifts.
+tap("world",1.20,760,.022,.57)
+rustle("world",1.25,.61,970,3150,.014,.57)
+rustle("world",1.94,.77,820,3200,.016,.58)
+rustle("world",3.35,.18,340,1270,.012,.54)
+tap("dial",.43,260,.045,.31)
+rustle("dial",.69,.46,270,2200,.032,.51)
+tap("dial",1.20,595,.075,.55)
+line_tone(1.40,.67,[421],.055)
+digits=[(770,1336),(697,1477),(852,1209),(770,1477),(697,1336),(941,1336),(852,1336)]
+for index,pair in enumerate(digits):
+    line_tone(2.15+index*.23,.14,pair,.075)
+line_tone(3.99,.47,[405,458],.055)
+line_tone(5.00,.62,[1950],.056)
+for i in range(12):
+    line_tone(5.64+i*.065,.062,[1220,1810] if i%3 else [1650,2090],.048)
+t=t_for(1.33)
+data=(np.sign(np.sin(t*2*np.pi*19))*np.sin(2*np.pi*1450*t)+.47*np.sin(2*np.pi*1940*t))
+grain=hiss(1.33,680,2650)
+envelope=np.minimum(t/.085,1)*np.minimum((1.33-t)/.18,1)
+add(room,CUES["dial"]+6.45,(data*.023+grain*.023)*envelope,.53)
+tap("dial",7.89,370,.030,.56)
+breeze(CUES["learning"],7.85,.005,.66,130,1250)
+rustle("learning",.69,.70,370,1840,.026,.45)
+chirp("learning",5.79,506,509,.13,.028,.55)
+chirp("learning",5.98,648,651,.20,.024,.56)
+rustle("notebooks",.76,.61,490,2460,.038,.43)
+rustle("notebooks",3.65,.87,470,2450,.025,.56)
+breeze(CUES["portrait"]+.25,8.2,.005,.60,120,720)
+rustle("portrait",1.06,.57,350,1450,.030,.43)
+tap("portrait",1.78,155,.027,.45)
+
+breeze(.15,29.6,.007,.48,90,660)
 birds(.73,.18)
 tap("table",2.28,135,.052,.40)
 chirp("table",3.03,420,575,.29,.043,.64)
@@ -190,7 +265,7 @@ tap("badge",3.05,370,.069,.64)
 tap("badge",3.10,236,.029,.61)
 rustle("badge",4.09,.57,190,1560,.059,.50)
 rustle("badge",4.97,.63,170,900,.042,.37)
-chirp("key",.46,482,559,.11,.037,.48)
+chirp("neighbor",.46,482,559,.11,.037,.48)
 breeze(CUES["key"]+.8,6.9,.004,.58,75,410)
 breeze(CUES["glass"]-.28,9.4,.025,.37,50,410)
 for i,after in enumerate(np.arange(.27,8.8,.52)):
@@ -213,6 +288,19 @@ for stem, name, limit in [(music,"tema_do_regresso",0.71), (room,"sons_do_regres
     stem[-end:] *= np.linspace(1,0,end)[:, None]
     peak = np.max(np.abs(stem))
     stem *= min(1.0, limit / max(peak, 0.0001))
-    subprocess.run(["ffmpeg","-loglevel","error","-y","-f","f32le","-ar",str(SR),"-ac","2","-i","pipe:0","-c:a","libvorbis","-q:a","4",str(OUT / f"{name}.ogg")],input=stem.astype("<f4").tobytes(),check=True)
+    target = OUT / f"{name}.ogg"
+    data = subprocess.run([
+        "ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2",
+        "-i", "pipe:0", "-fflags", "+bitexact", "-flags:a", "+bitexact",
+        "-c:a", "libvorbis", "-q:a", "4", "-f", "ogg", "pipe:1",
+    ], input=stem.astype("<f4").tobytes(), stdout=subprocess.PIPE, check=True).stdout
+    if not target.exists() or target.read_bytes() != data:
+        with tempfile.NamedTemporaryFile(dir=OUT, suffix=".tmp", delete=False) as pending:
+            pending.write(data)
+        candidate = Path(pending.name)
+        try:
+            candidate.replace(target)
+        finally:
+            candidate.unlink(missing_ok=True)
     print(name,len(stem)/SR,round(float(np.max(np.abs(stem))),3))
 

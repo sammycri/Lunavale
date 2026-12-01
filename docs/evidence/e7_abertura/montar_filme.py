@@ -27,10 +27,15 @@ def write_animation(paths, destination, duration):
 
 if __name__ == "__main__":
     source,target = map(Path,sys.argv[1:3])
-    for i in range(3):
+    groups = sorted({int(path.stem.split("-")[1]) for path in source.glob("group-*-*.webp")})
+    assert groups and groups == list(range(len(groups)))
+    for i in groups:
         paths=list(source.glob(f"group-{i}-*.webp"))
         assert len(paths)==10
         write_animation(paths,target/f"movimento-{i+1}.webp",315)
+    paths=list(source.glob("fixed-*.webp"))
+    assert len(paths)==20
+    write_animation(paths,target/"seis-cenas-camera-fixa.webp",330)
     paths=list(source.glob("walk-*.webp"))
     assert len(paths)==36
     write_animation(paths,target/"passada-ponte.webp",110)

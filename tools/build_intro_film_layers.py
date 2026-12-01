@@ -77,10 +77,54 @@ SCENES["message"] = [
 ]
 
 
+SCENES["traveler"] = [
+    Layer("fonte","fountain","4,270 114,266 118,295 129,308 111,318 79,321 49,322 15,318 0,317 0,282", (0,-3), 1, "glints"),
+    Layer("convite","open_palm","244,239 267,233 282,231 302,214 313,204 318,194 322,188 329,184 334,188 335,197 332,203 340,200 355,196 361,198 361,203 345,211 358,210 367,213 369,217 364,220 346,220 360,225 365,228 362,232 355,232 342,227 353,235 352,241 345,239 331,231 324,234 314,231 299,245 285,254 271,257 250,248", (-2,-19), 2),
+    Layer("traco","graphite","463,327 478,327 478,331 463,331", (0,4),1,"graphite"),
+    Layer("lapis","pencil","407,258 409,250 415,242 424,236 435,234 449,240 458,248 465,258 468,268 465,276 461,281 462,284 466,290 466,296 465,301 463,304 463,308 467,313 469,317 469,320 466,318 462,314 459,309 456,308 451,308 446,306 443,307 438,307 431,304 426,303 422,300 418,298 417,293 418,283 412,283 408,280 405,273 405,265", (12,12),2),
+]
+SCENES["learning"] = [
+    Layer("primeira_tela","prototype","502,100 517,96 596,88 596,103 593,196 584,204 490,194 491,173 494,140", (-13,1), 1, "exact"),
+    Layer("jovem","reflect","122,225 127,204 143,184 153,168 175,156 198,151 216,138 231,137 230,128 219,123 224,114 217,101 219,87 216,76 226,65 237,60 236,50 246,42 256,39 266,32 280,28 301,28 312,19 327,21 343,30 356,32 366,39 379,42 383,51 391,61 400,67 406,83 401,92 407,99 402,109 393,116 393,126 383,130 378,124 370,133 365,145 371,150 365,155 358,158 352,167 340,179 333,181 326,176 326,191 341,219 341,235 354,242 363,237 372,214 378,197 368,197 359,189 358,181 364,172 363,167 369,162 375,162 382,156 388,156 392,161 401,163 407,167 414,174 411,185 403,198 394,224 391,259 390,290 387,308 376,330 365,337 348,337 338,334 324,340 307,338 295,330 280,324 251,331 211,354 207,318 202,285 198,265 193,253 178,248 163,246", (-45,-3), 2),
+]
+
+SCENES["yard"] = [
+    Layer("colega","call_friend","90,246 91,236 94,221 96,208 93,201 93,188 96,177 94,170 97,156 102,146 111,144 112,138 111,129 117,122 126,118 137,119 145,123 155,127 164,137 168,143 165,148 159,149 151,145 147,141 143,146 137,152 133,157 136,169 136,181 135,195 138,208 135,217 127,228 125,239 130,243 128,247 118,249 110,246 112,237 113,226 114,217 110,223 106,234 106,242 101,248", (18,0), 2),
+    Layer("amarelinha","hopscotch","171,184 175,183 180,185 191,178 194,174 201,173 208,170 214,168 217,165 213,163 209,159 205,159 199,164 192,166 189,165 187,161 184,160 182,157 183,152 188,149 190,145 186,145 182,145 180,141 181,138 184,139 188,142 194,139 197,136 202,134 207,134 211,136 214,139 216,144 220,143 225,140 231,140 234,139 237,140 238,142 242,144 244,147 246,151 246,155 244,154 244,160 242,165 239,168 236,170 236,175 241,177 245,180 247,184 250,187 255,188 257,186 260,185 261,187 259,189 263,188 264,190 261,193 257,195 253,194 247,191 242,188 238,186 233,186 231,193 230,197 235,200 241,203 244,207 245,210 243,214 243,218 244,221 244,223 239,226 233,228 229,229 228,233 226,237 222,246 220,251 220,254 217,255 217,261 216,264 217,268 221,269 225,272 226,275 220,275 216,275 210,272 207,270 207,266 209,259 208,257 209,252 209,248 211,244 213,237 216,231 218,226 217,225 214,228 212,231 208,234 204,233 199,231 195,228 192,226 191,230 189,231 188,235 185,237 182,236 181,234 182,231 182,225 184,219 185,216 188,215 191,217 192,218 195,217 199,220 201,221 197,215 194,211 193,206 193,201 195,197 198,193 200,190 204,184 205,182 200,185 197,187 194,186 193,184 188,186 182,188 179,189 177,192 174,193 173,192 174,190 171,189 170,188", (27,1), 2),
+    Layer("teclado","yard_keys","521,246 520,236 524,222 530,211 536,207 548,207 556,215 562,222 573,220 584,217 591,218 601,215 612,215 620,218 625,223 622,226 609,227 592,229 579,235 564,239 553,246 539,251 524,251", (2,9), 2),
+]
+SCENES["modem"] = [
+    Layer("fio","phone_wire","199,407 305,386 363,377 394,374 407,369 420,356 432,339 440,329 449,324 454,324 457,328 446,335 439,347 426,365 413,375 397,381 366,385 310,393 216,410 199,412", (0,10), 2),
+    Layer("fio_do_plugue","jack_wire","487,334 495,328 505,317 516,299 530,281 539,274 553,268 556,271 544,277 534,286 520,305 510,323 498,337 490,343 486,341", (-7,1), 1),
+    Layer("mao_e_conector","plug_in","169,258 179,241 192,226 212,217 227,215 251,219 267,226 282,239 292,252 303,260 329,265 364,272 394,278 412,278 427,259 444,239 461,222 476,215 487,220 499,223 514,229 528,239 542,248 551,255 554,260 578,256 584,259 585,271 557,276 552,277 543,277 535,284 526,289 509,309 499,316 489,319 478,324 465,327 449,328 431,335 396,341 350,346 295,350 267,346 241,339 225,331 212,326 200,330 188,322 178,320 169,307", (-5,19), 2),
+    Layer("boca_da_tomada","socket_lip","594,252 605,252 606,255 606,271 603,274 595,274 595,271 601,270 601,255 594,255", (4,0), 1, "exact"),
+]
+SCENES["study"] = [
+    Layer("adormecido","asleep","139,210 143,195 151,182 166,171 180,161 195,157 217,158 239,163 252,174 253,161 261,144 269,137 269,128 278,126 282,118 294,113 300,110 312,109 320,115 330,111 346,112 355,118 365,122 370,129 382,133 382,141 388,148 389,158 393,166 391,174 397,182 393,191 391,198 382,204 376,209 390,210 401,216 407,226 408,238 399,248 380,254 348,255 322,255 311,265 287,277 266,284 242,280 225,270 210,277 194,278 172,270 147,268 130,271", (-15,-19), 2),
+    Layer("pontas","circuit_probes","448,258 455,244 469,239 486,241 505,247 521,246 531,233 538,221 543,214 551,213 559,216 568,225 574,239 577,254 582,266 579,268 573,260 568,245 564,254 554,257 544,260 533,263 518,271 505,276 478,280 463,279 451,275", (2,-12), 2),
+    Layer("vapor","steam","149,223 159,219 167,220 172,233 178,239 190,246 195,253 193,262 183,271 182,278 192,284 194,293 188,302 176,302 179,295 175,290 164,284 161,277 163,268 173,260 174,253 167,249 158,243 151,235", (25,0), 2, "steam"),
+]
+SCENES["loss"] = [
+    Layer("ombros","grieving","0,0 257,0 280,15 289,33 284,53 272,64 280,75 271,92 260,105 251,110 251,119 240,129 226,124 216,128 205,145 199,161 184,170 171,187 158,206 143,215 129,222 120,236 125,253 109,269 104,280 130,307 148,345 167,389 180,431 0,431", (-24,-1), 3),
+    Layer("retrato_em_maos","family_print","219,431 247,404 272,380 281,357 291,319 299,280 308,252 324,236 352,219 372,204 390,199 400,200 420,94 425,86 435,87 728,114 736,119 720,199 708,255 719,256 740,261 753,270 756,293 754,318 759,341 758,361 764,382 756,399 740,418 727,431 589,431 590,412 598,389 606,374 603,369 413,334 404,343 408,358 405,382 392,404 374,431", (0,22), 2),
+]
+
+
 def trace_mask(rgb, layer):
     image = Image.new("1", (rgb.shape[1], rgb.shape[0]))
     ImageDraw.Draw(image).polygon(points(layer.contour), fill=1)
     rough = np.asarray(image, dtype=bool)
+    if layer.mode == "graphite":
+        return rough & (rgb[:,:,0]<222)
+    if layer.mode == "glints":
+        colors = rgb.astype(int)
+        luminance = colors[:,:,0]*0.28+colors[:,:,1]*0.55+colors[:,:,2]*0.17
+        return rough & (luminance>136) & (colors[:,:,0]-colors[:,:,2]<92)
+    if layer.mode == "steam":
+        colors = rgb.astype(float)
+        luminance = colors.mean(axis=2)
+        highlight = luminance-ndimage.gaussian_filter(luminance,3.2)
+        return rough & (luminance>68) & (colors[:,:,0]-colors[:,:,2]<45) & (highlight>3)
     if layer.mode == "phosphor":
         intensity = rgb.astype(int)
         bright = rough & (intensity[:,:,1] > 82)
@@ -141,6 +185,18 @@ def trace_mask(rgb, layer):
     outside = ndimage.distance_transform_edt(~rough)
     edge(np.full(count,source),ids,np.rint(3+6*inside[ys,xs]).astype(int))
     edge(ids,np.full(count,sink),np.rint(3+6*outside[ys,xs]).astype(int))
+    if layer.motion == "hopscotch":
+        # An independently repainted and registered clean plate provides
+        # background colour evidence even under the arm and between the shoes.
+        clean = np.asarray(Image.open(ROOT/"tools/art/yard_revelado.png").convert("RGB"),dtype=float)
+        difference = np.full(count,1000.0)
+        observed = rgb[ys,xs].astype(float)
+        for dy in range(-3,4):
+            for dx in range(-3,4):
+                sample = clean[np.clip(ys-120+dy,0,clean.shape[0]-1),np.clip(xs-155+dx,0,clean.shape[1]-1)]
+                difference = np.minimum(difference,np.linalg.norm(observed-sample,axis=1))
+        edge(np.full(count,source),ids,np.rint(np.clip(difference-34,0,95)*1.9).astype(int))
+        edge(ids,np.full(count,sink),np.rint(np.clip(31-difference,0,31)*3.9).astype(int))
     for dy,dx in ((0,1),(1,0),(0,-1),(-1,0)):
         ny,nx = np.clip(ys+dy,0,height-1),np.clip(xs+dx,0,width-1)
         neighbor = lookup[ny,nx]
@@ -204,6 +260,24 @@ def build(name,layers):
     registrations = []
     for layer in reversed(layers):
         mask = trace_mask(source,layer)
+        if layer.motion == "hopscotch":
+            colors = source.astype(int)
+            red,green,blue = colors[:,:,0],colors[:,:,1],colors[:,:,2]
+            yy,xx = np.indices(mask.shape)
+            rim = mask & ~ndimage.binary_erosion(mask,iterations=3)
+            meadow = (yy>=225)&(yy<=248)&(green>red-41)&(green-blue>46)
+            skyline = (yy<159)&((blue>red+2)|((green>red-8)&(green>blue+9)))
+            mask &= ~(rim&(meadow|skyline))
+        if layer.motion == "call_friend":
+            colors = source.astype(int)
+            red,green,blue = colors[:,:,0],colors[:,:,1],colors[:,:,2]
+            meadow = (green>red*0.98)&(green>blue+13)
+            straw = (green>120)&(red-green<20)&(green-blue>46)
+            lilac = (blue>red+6)&(blue>green+8)
+            mask &= ~(meadow|straw|lilac)
+        if layer.motion == "open_palm":
+            x = np.indices(mask.shape)[1]
+            mask &= x>=270
         pieces = [(layer,mask)]
         if layer.motion == "stride":
             # The legs can pass each other without folding the trousers into
@@ -246,6 +320,66 @@ def build(name,layers):
             lookup_y = np.where(rows < 229, np.where(rows < 224, 220,227), np.where(rows < 237, 233,240))
             cleaned = repair(painted,mask,layer.donor)
             cleaned[rows,cols] = painted[lookup_y,cols]
+            painted = cleaned
+        elif layer.motion == "prototype":
+            # The unlit phosphor takes its colours from the dark glass in
+            # this very screen. Clearing the complete quadrilateral prevents
+            # the farmhouse and tree from leaking through before their scan.
+            yy,xx = np.nonzero(mask)
+            inside = painted[yy,xx]
+            dark = inside[(inside[:,1]<90)&(inside[:,1]>37)]
+            dark = dark[np.argsort(dark[:,1])]
+            levels = np.array([dark[int((len(dark)-1)*v)] for v in (0.18,0.34,0.58,0.73)])
+            band = ((yy//3+xx//27)%13==0).astype(int)
+            selection = np.clip(1+(xx-492)//59-band,0,3)
+            painted = painted.copy()
+            painted[yy,xx] = levels[selection]
+        elif name in ("yard","traveler","modem","learning","study","loss"):
+            # Keep a clean moat of initially hidden paint around moving
+            # silhouettes; the camera can expose all of its first few pixels.
+            reach = 4 if layer.motion in ("hopscotch","plug_in","pencil") else 2
+            guard = ndimage.binary_dilation(mask,iterations=reach)
+            filled = repair(painted,guard,layer.donor)
+            cleaned = painted.copy()
+            cleaned[mask] = filled[mask]
+            if layer.motion == "hopscotch":
+                # The skirt, hands and shoes uncover different surfaces on a
+                # hop. Sample the garden at the same native height: trees,
+                # pickets/stone wall, grass, then dirt and chalk.
+                rough = Image.new("1",(source.shape[1],source.shape[0]))
+                ImageDraw.Draw(rough).polygon(points(layer.contour),fill=1)
+                broad = ndimage.binary_dilation(np.asarray(rough,dtype=bool),iterations=5)
+                distance = ndimage.distance_transform_edt(~broad)
+                weight = np.clip(1.0-distance/4.0,0,1)
+                yy,xx = np.nonzero(weight)
+                patch = np.asarray(Image.open(ROOT/"tools/art/yard_revelado.png").convert("RGB"))
+                # Original 768×432 registration; the supplied clean reference
+                # covers only the yard. All six neighbouring landmarks agreed
+                # within half a native pixel when the repair was prepared.
+                assert xx.min()>=155 and yy.min()>=120 and xx.max()<278 and yy.max()<289
+                background = patch[yy-120,xx-155]
+                w = weight[yy,xx,None]
+                cleaned[yy,xx] = np.rint(background*w+painted[yy,xx]*(1.0-w)).astype(np.uint8)
+            elif layer.motion == "pencil":
+                # The raised hand leaves the original crease of his knee and
+                # the top edge of the envelope visible. The separate clean
+                # plate is registered to the stationary holding hand.
+                patch = np.asarray(Image.open(ROOT/"tools/art/traveler_envelope_limpo.png").convert("RGB"))
+                broad = ndimage.binary_dilation(mask,iterations=3)
+                yy,xx = np.indices(mask.shape)
+                clear = broad & (yy>=287)
+                y,x = np.nonzero(clear)
+                fade = np.clip((y-287)/8.0,0,1)[:,None]
+                cleaned[y,x] = np.rint(patch[y-234,x-396]*fade + cleaned[y,x]*(1-fade)).astype(np.uint8)
+            elif layer.motion == "graphite":
+                y,x = np.nonzero(mask)
+                cleaned[y,x] = source[y+4,x]
+            elif layer.motion == "plug_in":
+                yy,xx = np.indices(mask.shape)
+                jack = (xx>=555)&(xx<=589)&(yy>=254)&(yy<=278)
+                y,x = np.nonzero(jack)
+                fade = ((y-249)/33.0)[:,None]
+                cleaned[y,x] = np.rint(source[249,x]*(1-fade)+source[282,x]*fade).astype(np.uint8)
             painted = cleaned
         elif layer.motion == "stride":
             # This actor traverses almost two hundred pixels. Replace the
@@ -303,6 +437,21 @@ def build(name,layers):
         save_layer(rest_image,OUT/(name+"_registro.png"))
         registrations.append((rest,x0,y0,rest_image))
         painted = rebuilt
+    if name in ("modem","yard","traveler"):
+        # The exact still restores any nearby envelope, cabinet and chalk
+        # detail replaced by a clean working background during movement.
+        rest = Image.fromarray(painted)
+        for _,x,y,cutout in registrations:
+            rest.paste(cutout,(int(x),int(y)),cutout)
+        diff = np.any(np.asarray(rest)!=source,axis=2)
+        if diff.any():
+            y,x = np.nonzero(diff)
+            x0,y0,x1,y1 = x.min(),y.min(),x.max()+1,y.max()+1
+            restore = np.dstack((source,diff.astype(np.uint8)*255))[y0:y1,x0:x1].copy()
+            restore[restore[:,:,3]==0,:3] = 0
+            cutout = Image.fromarray(restore)
+            save_layer(cutout,OUT/(name+"_registro.png"))
+            registrations.append((Layer("registro","registration","",(0,0)),x0,y0,cutout))
     base = Image.fromarray(painted)
     save_layer(base,OUT/(name+"_fundo.png"))
     if name == "journey":

@@ -2,6 +2,17 @@ extends SceneTree
 
 const Shutdown := preload("res://tests/scene_shutdown.gd")
 const DEST := "res://docs/evidence/e7_abertura/capturas"
+const NEW_PLATES := {
+	"yard":"17-quintal", "traveler":"18-viajante", "modem":"19-modem",
+	"learning":"20-aprendizado", "study":"21-estudo", "loss":"22-luto"
+}
+class FixedCamera extends Control:
+	var layers := preload("res://scripts/intro_film_layers.gd").new()
+	var plate := ""
+	var at_seconds := 0.0
+	func _draw() -> void:
+		layers.draw(self,plate,Rect2(Vector2.ZERO,size),Rect2(0,0,1,1),at_seconds,false)
+
 var main: Node
 var failures := PackedStringArray()
 
@@ -90,6 +101,7 @@ func _film() -> void:
 	if DirAccess.make_dir_recursive_absolute(frames_path) != OK:
 		failures.append("Falha ao preparar os quadros temporários.")
 		return
+	var photographed := {}
 	for index in film.SHOTS.size():
 		if index > 0:
 			film.advance()
@@ -97,10 +109,15 @@ func _film() -> void:
 			failures.append("Falha ao acessar o plano " + str(index))
 			return
 		var shot: Dictionary = film.SHOTS[index]
-		if photos.has(shot.cue):
-			film.shot_time = 2.4
+		var label := str(photos.get(shot.cue,""))
+		if NEW_PLATES.has(shot.plate) and not photographed.has(shot.plate) and (shot.plate != "traveler" or shot.cue == "world"):
+			label = NEW_PLATES[shot.plate]
+			photographed[shot.plate] = true
+		if not label.is_empty():
+			var beat := {"learning":6.1,"yard":1.88,"modem":1.23,"loss":3.4}
+			film.shot_time = float(beat.get(shot.plate,2.4))
 			film.queue_redraw()
-			await _photo(photos[shot.cue])
+			await _photo(label)
 		for sample in 10:
 			film.shot_time = lerpf(1.05,float(shot.seconds)-1.05,sample/9.0)
 			film.queue_redraw()
@@ -120,7 +137,11 @@ func _film() -> void:
 			await _bridge(film,shot,frames_path)
 		if shot.plate != "window" and film._layers._base == null:
 			failures.append("A pintura precisa das camadas registradas: "+str(shot.plate))
+	for plate: String in NEW_PLATES:
+		if not photographed.has(plate):
+			failures.append("Pintura ausente do corte: "+plate)
 	_make_montage(frames_path,film.SHOTS.size())
+	await _fixed_motion(film,frames_path)
 	film.shot_time = 2.4
 	film.queue_redraw()
 	await _window(Vector2i(640, 360))
@@ -129,7 +150,8 @@ func _film() -> void:
 	await _photo("12-filme-amplo")
 
 func _make_montage(folder: String, count: int) -> void:
-	var overview := Image.create_empty(960,324,false,Image.FORMAT_RGB8)
+	var overview := Image.create_empty(960,108*ceili(count/5.0),false,Image.FORMAT_RGB8)
+	overview.fill(Color("#101c22"))
 	for group in ceili(count/5.0):
 		for sample in 10:
 			var montage := Image.create_empty(960,360,false,Image.FORMAT_RGB8)
@@ -149,7 +171,7 @@ func _make_montage(folder: String, count: int) -> void:
 					overview.blit_rect(frame,Rect2i(0,0,192,108),Vector2i(tile*192,group*108))
 			if montage.save_webp(folder.path_join("group-%d-%02d.webp" % [group,sample]),false) != OK:
 				failures.append("Falha ao compor o grupo "+str(group))
-	if overview.save_webp(ProjectSettings.globalize_path(DEST.path_join("montagem-15-planos.webp")),true,0.90) != OK:
+	if overview.save_webp(ProjectSettings.globalize_path(DEST.path_join("montagem-%d-planos.webp" % count)),true,0.90) != OK:
 		failures.append("Falha ao salvar a montagem completa.")
 
 func _bridge(film: Control, shot: Dictionary, folder: String) -> void:
@@ -190,3 +212,52 @@ func _bridge(film: Control, shot: Dictionary, folder: String) -> void:
 			contacts.blit_rect(crop,Rect2i(0,0,384,240),Vector2i(i%4*384,i/4*240))
 	if contacts.save_webp(ProjectSettings.globalize_path(DEST.path_join("ponte-contatos.webp")),true,0.92) != OK:
 		failures.append("Falha ao salvar os contatos da ponte.")
+
+func _fixed_motion(film: Control, folder: String) -> void:
+	var probe := FixedCamera.new()
+	probe.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	probe.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	film.add_child(probe)
+	probe.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	var times := [0.0,0.48,0.92,1.20,1.55,1.88,2.3,2.79,3.4,4.4,5.2,5.78,6.5,7.7,9.0,9.87,10.28,10.75,11.55,13.9]
+	var details := Image.create_empty(960,360,false,Image.FORMAT_RGB8)
+	var feature := {"yard":Vector2(210,215),"traveler":Vector2(465,310),"modem":Vector2(576,265),
+		"learning":Vector2(543,146),"study":Vector2(330,199),"loss":Vector2(550,224)}
+	var beat := {"yard":5,"traveler":16,"modem":3,"learning":11,"study":6,"loss":8}
+	var groups: Array[Image] = []
+	for i in times.size():
+		groups.append(Image.create_empty(960,360,false,Image.FORMAT_RGB8))
+	var tile := 0
+	for plate: String in NEW_PLATES:
+		probe.plate = plate
+		var distinct := {}
+		for sample in times.size():
+			probe.at_seconds = times[sample]
+			probe.queue_redraw()
+			await process_frame
+			await RenderingServer.frame_post_draw
+			var physical := DisplayServer.screen_get_image(DisplayServer.window_get_current_screen())
+			if physical == null or physical.is_empty():
+				failures.append("Falha no ensaio de câmera fixa de "+plate)
+				continue
+			var frame := physical.get_region(Rect2i(root.position,root.size))
+			distinct[hash(frame.get_data())] = true
+			if sample == int(beat[plate]):
+				var focus := Vector2(feature[plate])*Vector2(root.size)/Vector2(768,432)
+				var detail := frame.get_region(Rect2i(Vector2i(focus)-Vector2i(112,63),Vector2i(224,126)))
+				detail.resize(320,180,Image.INTERPOLATE_NEAREST)
+				detail.convert(Image.FORMAT_RGB8)
+				details.blit_rect(detail,Rect2i(0,0,320,180),Vector2i(tile%3*320,tile/3*180))
+			frame.resize(320,180,Image.INTERPOLATE_LANCZOS)
+			frame.convert(Image.FORMAT_RGB8)
+			groups[sample].blit_rect(frame,Rect2i(0,0,320,180),Vector2i(tile%3*320,tile/3*180))
+		if distinct.size()<5:
+			failures.append("Movimento local insuficiente em câmera fixa: "+plate)
+		tile += 1
+	if details.save_webp(ProjectSettings.globalize_path(DEST.path_join("seis-gestos-em-detalhe.webp")),true,0.95) != OK:
+		failures.append("Falha ao registrar os seis gestos ampliados.")
+	for i in groups.size():
+		if groups[i].save_webp(folder.path_join("fixed-%02d.webp" % i),false) != OK:
+			failures.append("Falha ao registrar as seis ações em câmera fixa.")
+	probe.queue_free()
+	await process_frame

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/study_fundo.png" id="Base"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/study_adormecido.png" id="L0"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/study_pontas.png" id="L1"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/study_vapor.png" id="L2"]
+
+[resource]
+metadata/base = ExtResource("Base")
+metadata/layers = [{"motion": &"asleep", "at": Vector2(129, 109), "texture": ExtResource("L0")}, {"motion": &"circuit_probes", "at": Vector2(450, 214), "texture": ExtResource("L1")}, {"motion": &"steam", "at": Vector2(150, 220), "texture": ExtResource("L2")}]

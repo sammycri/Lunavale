@@ -1,0 +1,11 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/yard_fundo.png" id="Base"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/yard_colega.png" id="L0"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/yard_amarelinha.png" id="L1"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/yard_teclado.png" id="L2"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/yard_registro.png" id="L3"]
+
+[resource]
+metadata/base = ExtResource("Base")
+metadata/layers = [{"motion": &"call_friend", "at": Vector2(91, 118), "texture": ExtResource("L0")}, {"motion": &"hopscotch", "at": Vector2(172, 134), "texture": ExtResource("L1")}, {"motion": &"yard_keys", "at": Vector2(520, 205), "texture": ExtResource("L2")}, {"motion": &"registration", "at": Vector2(162, 126), "texture": ExtResource("L3")}]

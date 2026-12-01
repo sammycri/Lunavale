@@ -41,3 +41,14 @@ Create a new single wide 16:9 story cutscene for a pixel art game. Same father a
 New wide 16:9 cinematic shot for an original detailed pixel art game. Same young adult curly brown hair and navy rolled sleeve from the reference. An almost empty small city RENTED APARTMENT AT NIGHT (his home, plainly different from the glass corporate offices). View from just above his shoulder: side of his head silhouetted at far left, sitting on the bare wooden floor back against wall, a few sealed cardboard moving boxes, denim jacket, a worn duffel bag, no furniture except lamp unplugged from wall. His hand holds an illuminated phone in the near half of the frame; emissive warm screen with a small simple message notification shape, no legible text. A tall window onto dark blue city rooftops in light rain. Pale blue reflected light from the window, a small pool of amber on his fingers and departing floorboards. Convey a private moment, loneliness interrupted by a message from home. Cohesive painterly PIXEL ART faithfully matching reference, crisp low-res pixel clusters, restrained composition, rich cool vs warm colors, deliberately no photorealism. No headlines, no legible text, no logos and no burned in caption. Frame for slow parallax.
 
 </details>
+
+## Pinturas da montagem de 1º de dezembro
+
+Na montagem atual o pai e o menino descobrem um jogo já instalado. A primeira criação do menino acontece depois, quando a casinha do caderno aparece no monitor. As orientações de geração acima registram a encomenda histórica da pintura.
+
+- **O chamado do quintal.** O menino joga perto da janela da cozinha. Do lado de fora, os amigos o chamam para a amarelinha. O fundo que reaparece entre o sapato da menina e o chão recompõe a pintura do jardim. [Pintura original](../../../assets/art/opening/yard.png) · [Recorte do jardim revelado no salto](../../../tools/art/yard_revelado.png)
+- **O viajante da praça.** Sentado junto à fonte com as mãos livres, o menino conta sobre o computador de casa. O viajante desenha a ligação entre o telefone e o computador no verso de um envelope. A mão que segura o lápis e o pequeno esquema ficam à vista. [Pintura original](../../../assets/art/opening/traveler.png)
+- **O telefone e o modem.** Pai e filho dividem a mesa. O fio do telefone chega ao computador. O encaixe e a discagem conduzem a cena. [Pintura original](../../../assets/art/opening/modem.png)
+- **A primeira criação.** A casinha que existia a lápis no caderno aparece como desenho de fósforo verde no monitor. [Pintura original](../../../assets/art/opening/learning.png)
+- **O quarto de estudante.** Cadernos, pontas de prova e o vapor de uma bebida acompanham uma noite longa de estudos. [Pintura original](../../../assets/art/opening/study.png)
+- **A fotografia.** O filho adulto segura o retrato dos pais. O telefone está por perto, em silêncio. [Pintura original](../../../assets/art/opening/loss.png)

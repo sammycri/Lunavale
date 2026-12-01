@@ -49,13 +49,13 @@ As falas abaixo são versões completas de referência. A primeira campanha pode
 
 ### Prólogo — A cadeira vazia
 
-Local: apartamento anônimo; caixas e uma tela com contrato encerrado. Texto breve, sem interfaces corporativas copiadas de produtos reais.
+O pai herda de um tio um computador e passa uma tarde tentando ligá-lo com o filho. O primeiro jogo já estava instalado. Mais tarde, na praça, o menino conta a um viajante sobre o computador. No verso de um envelope, o viajante desenha a ligação pela linha telefônica. Em casa, o pai segue o desenho. O menino começa a criar seus próprios programas e parte de ônibus para estudar tecnologia na cidade.
 
-**Protagonista:** “Eu fiz uma coisa que ninguém sabia fazer. Depois ela aprendeu a fazer sem mim.”  
-**Mensagem de Célia:** “A chave continua no mesmo lugar. Não precisa explicar nada antes de chegar.”  
+Ao partir, o filho promete ligar aos domingos. Anos depois, já sem os pais, ainda sente vontade de lhes telefonar quando tem uma notícia boa. Ele cria uma inteligência artificial capaz de aperfeiçoar o próprio trabalho. O primeiro cliente que o dispensa agradece pelo programa. A cadeira e a tela continuam no mesmo lugar quando os contratos acabam.
+**Mensagem de dona Célia**, a vizinha que foi como uma segunda mãe para ele. “A chave continua no mesmo lugar. Não precisa explicar nada, só volta pra casa”.  
 **Protagonista:** “Só até eu encontrar outro caminho.”
 
-Corte para estrada e casa. O controle começa cedo; não exigir assistir a um monólogo longo.
+No ônibus de volta, ele escreve uma resposta e guarda o telefone sem enviá-la. Reconhece a ponte, atravessa a porteira e encontra a chave. O jogador pode pausar, avançar ou pular o filme. A primeira caminhada na fazenda leva ao computador da família. [Montagem e legendas do prólogo](../scripts/intro_film.gd)
 
 ### q01 — A porta ainda conhece você
 

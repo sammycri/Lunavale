@@ -1,0 +1,12 @@
+[gd_resource type="Resource" format=3]
+
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/modem_fundo.png" id="Base"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/modem_fio.png" id="L0"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/modem_fio_do_plugue.png" id="L1"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/modem_mao_e_conector.png" id="L2"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/modem_boca_da_tomada.png" id="L3"]
+[ext_resource type="Texture2D" path="res://assets/art/opening/film_layers/modem_registro.png" id="L4"]
+
+[resource]
+metadata/base = ExtResource("Base")
+metadata/layers = [{"motion": &"phone_wire", "at": Vector2(201, 324), "texture": ExtResource("L0")}, {"motion": &"jack_wire", "at": Vector2(486, 269), "texture": ExtResource("L1")}, {"motion": &"plug_in", "at": Vector2(167, 215), "texture": ExtResource("L2")}, {"motion": &"socket_lip", "at": Vector2(594, 252), "texture": ExtResource("L3")}, {"motion": &"registration", "at": Vector2(555, 254), "texture": ExtResource("L4")}]

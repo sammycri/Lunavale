@@ -41,6 +41,26 @@ func draw(canvas: CanvasItem, key: String, screen: Rect2, crop: Rect2, clock: fl
 			continue
 		if plane.motion == &"registration":
 			continue
+		if plane.motion == &"graphite":
+			var extent := area.size*Vector2(smoothstep(9.20,10.75,clock),1)
+			if extent.x > 0:
+				canvas.draw_texture_rect_region(texture,Rect2(picture.position+area.position*scale_factor,extent*scale_factor),
+					Rect2(Vector2.ZERO,extent))
+			continue
+		if plane.motion == &"prototype":
+			# The youngster's farmhouse resolves on the phosphor in raster bands.
+			# A steady lower status strip remains visible while the drawing loads.
+			var unit := picture.size/NATIVE
+			var readout := minf(area.size.y,20)
+			canvas.draw_texture_rect_region(texture,Rect2(picture.position+(area.position+Vector2(0,area.size.y-readout))*unit,
+				Vector2(area.size.x,readout)*unit),Rect2(0,area.size.y-readout,area.size.x,readout))
+			var reveal := smoothstep(0.95,5.78,clock)
+			var lines := minf(area.size.y-readout,ceilf((area.size.y-readout)*reveal/2.0)*2.0)
+			if lines > 0:
+				canvas.draw_texture_rect_region(texture,Rect2(picture.position+area.position*unit,Vector2(area.size.x,lines)*unit),
+					Rect2(0,0,area.size.x,lines))
+			continue
+
 		if plane.motion == &"platformer":
 			_game(canvas,texture,area,picture,clock)
 			continue
@@ -90,6 +110,82 @@ func _select(key: String) -> void:
 func _movement(motion: StringName, f: Vector2, pixel: Vector2, t: float) -> Vector2:
 	var up := 1.0-f.y
 	match motion:
+		&"call_friend":
+			# A friend leans forward, searching for him inside the doorway.
+			var look := smoothstep(0.5,2.5,t)-smoothstep(4.7,6.5,t)
+			return Vector2(up*(2.3*look+0.75*sin(t*1.5)),up*(-1.25*look+0.63*sin(t*1.8)))
+		&"hopscotch":
+			var air := 0.0
+			var bend := 0.0
+			for landing: float in [2.15,3.05,9.25,10.15]:
+				var phase := clampf((t-landing+0.54)/0.54,0,1)
+				air = maxf(air,sin(phase*PI))
+				var crouch := smoothstep(landing-0.84,landing-0.66,t)-smoothstep(landing-0.66,landing-0.53,t)
+				crouch += smoothstep(landing,landing+0.1,t)-smoothstep(landing+0.1,landing+0.31,t)
+				bend = maxf(bend,crouch)
+			var foot := smoothstep(217,270,pixel.y)
+			return Vector2(air*(2.5+1.2*foot),-air*(10.8+1.4*foot)+up*(3.0*bend+0.6*sin(t*1.45)))
+		&"yard_keys":
+			var reach := smoothstep(548,603,pixel.x)
+			var pause := 1.0-smoothstep(6.4,7.0,t)+smoothstep(8.7,9.4,t)
+			return Vector2(0.45*reach*sin(t*1.54),reach*pause*2.25*pow(maxf(0,sin(t*5.6)),3))
+		&"open_palm":
+			var reach := smoothstep(273,333,pixel.x)
+			var inviting := smoothstep(0.4,1.7,t)-smoothstep(4.8,6.3,t)
+			return Vector2(reach*(-2.6*inviting+0.75*sin(t*1.2)),reach*(-3.1*inviting-1.15*sin(t*1.5)))
+		&"pencil":
+			# The wrist approaches the envelope on the second beat. During the
+			# graphite stroke the nib and the leading edge of the ink coincide.
+			var touch := smoothstep(8.22,9.20,t)
+			var line := smoothstep(9.20,10.75,t)
+			var lift := smoothstep(10.75,11.45,t)
+			var settle := smoothstep(12.95,14.65,t)
+			var grip := smoothstep(411,434,pixel.x)*(1.0-smoothstep(449,467,pixel.x))
+			var free := maxf(smoothstep(272,292,pixel.y),grip*smoothstep(247,257,pixel.y))
+			var dx := (-3.0*touch+13.0*line)*(1.0-settle)
+			var dy := 11.0*(touch-lift)+(1.0-touch)*0.8*sin(t*1.14)
+			return free*Vector2(dx,dy)
+		&"fountain":
+			return Vector2(1.7*sin(t*2.15+pixel.y*0.32),0.65*sin(t*1.78+pixel.x*0.16))
+		&"phone_wire",&"jack_wire",&"plug_in":
+			var reach := smoothstep(235,552,pixel.x)
+			if motion == &"phone_wire":
+				reach = smoothstep(343,459,pixel.x)*0.54
+			elif motion == &"jack_wire":
+				reach = smoothstep(486,552,pixel.x)
+			var insert := smoothstep(0.32,1.2,t)
+			var recoil := sin(clampf((t-1.2)/0.35,0,1)*PI)
+			var finger := 1.0-smoothstep(537,554,pixel.x)
+			var tension := (1.0-smoothstep(1.1,1.4,t))*0.5*sin(t*3.8)
+			return Vector2(reach*(18.2*insert-1.2*recoil),
+				reach*(-1.5*insert+tension)+finger*reach*0.62*sin(t*1.25))
+		&"reflect":
+			var neck := smoothstep(137,219,pixel.x)*(1.0-smoothstep(188,290,pixel.y))
+			var nod := smoothstep(4.4,5.9,t)-smoothstep(6.1,7.65,t)
+			return Vector2(neck*(1.3*nod+0.65*sin(t*0.9)),up*(-1.55*sin(t*1.52))+neck*2.5*nod)
+		&"asleep":
+			# His face and crossed wrists rest on the notebooks; the shoulder rises.
+			var chest := (1.0-smoothstep(210,305,pixel.x))*smoothstep(153,193,pixel.y)*(1.0-smoothstep(249,286,pixel.y))
+			return Vector2(chest*0.7*sin(t*1.05),-2.75*chest*sin(t*1.10))
+		&"circuit_probes":
+			var fingers := smoothstep(485,562,pixel.x)
+			var touch := smoothstep(0.8,2.1,t)-smoothstep(4.2,6.0,t)
+			return Vector2(fingers*(-2.7*touch+0.55*sin(t*1.5)),fingers*(3.2*touch+0.6*sin(t*1.8)))
+		&"steam":
+			return Vector2(up*(3.8*sin(2.0*t+pixel.y*0.094)+1.4*sin(1.1*t+pixel.y*0.11)),
+				up*(-2.1+1.55*sin(t*1.32+pixel.y*0.08)))
+		&"grieving":
+			var shoulder := smoothstep(0,100,pixel.x)*up
+			return Vector2(shoulder*0.8*sin(t*0.71),shoulder*1.4*sin(t*0.94))
+		&"family_print":
+			# Both thumbs stay on the paper. Only the wrists absorb the lift.
+			var wrist := 1.0-smoothstep(369,427,pixel.y)
+			var lift := smoothstep(0.55,3.2,t)-0.62*smoothstep(5.75,8.6,t)
+			var angle := lift*-0.012+sin(t*0.78)*0.0018
+			var pivot := Vector2(557,320)
+			var turn := (pixel-pivot).rotated(angle)-(pixel-pivot)
+			return wrist*(turn+Vector2(0.55*lift,-4.2*lift+0.45*sin(t*0.96)))
+
 		&"breathe":
 			return Vector2(0.95*up*sin(t*0.97),-1.9*up*sin(t*1.64))
 		&"speaker":
