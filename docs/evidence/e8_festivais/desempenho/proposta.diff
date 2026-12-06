@@ -1,0 +1,305 @@
+diff --git a/scripts/main.gd b/scripts/main.gd
+--- a/scripts/main.gd
++++ b/scripts/main.gd
+@@ -1237,9 +1237,8 @@
+ 	nearest={}
+ 	var best := INTERACTION_REACH
+ 	for npc in available_npcs():
+-		if not can_reach_npc(npc): continue
+ 		var distance := hero.distance_to(npc_position(npc))
+-		if distance<best:
++		if distance<best and can_reach_npc(npc):
+ 			best=distance
+ 			nearest={"kind":"npc","id":npc.id,"label":npc.name,"data":npc}
+ 	for marker in world.interactions:
+diff --git a/scripts/world.gd b/scripts/world.gd
+--- a/scripts/world.gd
++++ b/scripts/world.gd
+@@ -539,14 +539,18 @@
+ 	return Vector2.ZERO
+ 
+ func move_actor(p: Vector2, movement: Vector2) -> Vector2:
++	return trace_actor(p, movement, self)
++
++## Movement and route validation share identical substeps and axis ordering.
++func trace_actor(p: Vector2, movement: Vector2, floor_query: Object) -> Vector2:
+ 	var result := p
+ 	# Substeps prevent a lag spike, dash or knockback from crossing a thin trunk,
+ 	# pier, mine wall or shoreline. Each axis slides independently along contact.
+ 	var steps := maxi(1, ceili(movement.length() / MOVEMENT_STEP))
+ 	var step := movement / float(steps)
+ 	for i in range(steps):
+-		if walkable(result+Vector2(step.x,0)): result.x += step.x
+-		if walkable(result+Vector2(0,step.y)): result.y += step.y
++		if floor_query.walkable(result+Vector2(step.x,0)): result.x += step.x
++		if floor_query.walkable(result+Vector2(0,step.y)): result.y += step.y
+ 	return result
+ 
+ func nearest_walkable(preferred: Vector2) -> Vector2:
+diff --git a/scripts/vertical_slice_world.gd b/scripts/vertical_slice_world.gd
+--- a/scripts/vertical_slice_world.gd
++++ b/scripts/vertical_slice_world.gd
+@@ -17,6 +17,7 @@
+ 
+ var _facade_doors: Dictionary = {}
+ var forage_icons: Dictionary = {}
++const RouteClearance := preload("res://scripts/route_clearance.gd")
+ var navigation_only := false
+ 
+ func _init() -> void:
+@@ -168,3 +169,13 @@
+ 		var interior := TownInteriors.plan(id, facade.arrival)
+ 		portals.append({"id": "enter_" + id, "target": id, "trigger": facade.threshold,
+ 			"arrival": interior.spawn, "label": "Entrar em " + NAMES[id]})
++
++## Only the independent worlds used by resident routines opt into the scan.
++## Custom floors or movement implementations must opt out here.
++func route_clearance(from: Vector2, target: Vector2) -> RouteClearance:
++	if not navigation_only or not from.is_finite() or not target.is_finite():
++		return null
++	if from.distance_squared_to(target) < 48.0 * 48.0:
++		return null
++	var scan := RouteClearance.new()
++	return scan if scan.capture(self, Game, from, target) else null
+diff --git a/scripts/npc_routine.gd b/scripts/npc_routine.gd
+--- a/scripts/npc_routine.gd
++++ b/scripts/npc_routine.gd
+@@ -2,6 +2,7 @@
+ extends RefCounted
+ ## Deterministic outdoor routines. Destinations describe where a resident wants
+ ## to go; this helper never moves actors, advances time or changes regions.
++const Clearance := preload("res://scripts/route_clearance.gd")
+ const STEP := 16
+ const MARGIN := 40.0
+ const EPSILON := 0.05
+@@ -63,6 +64,7 @@
+ 	"ines": ["Coletando na clareira", "Pausa junto à trilha", "Observando as plantas", "Descansando na clareira", "Sob a casa da árvore"],
+ }
+ 
++var _scan: Clearance
+ var _world: Node2D
+ var _allow_road_approaches := false
+ var _graph := AStar2D.new()
+@@ -186,6 +188,13 @@
+ 	return result
+ 
+ func route(from: Vector2, target: Vector2) -> PackedVector2Array:
++	if _world and _world.has_method("route_clearance"):
++		_scan = _world.route_clearance(from, target)
++	var result := _route(from, target)
++	_scan = null
++	return result
++
++func _route(from: Vector2, target: Vector2) -> PackedVector2Array:
+ 	# A bad origin is an integration error, not permission to teleport to a node.
+ 	if _world == null or not _safe(from) or not _safe(target): return PackedVector2Array()
+ 	if _segment_safe(from,target):
+@@ -205,8 +214,8 @@
+ 	while cursor < path.size()-1:
+ 		var next := path.size()-1
+ 		while next > cursor+1 and not _segment_safe(path[cursor],path[next]): next -= 1
+-		# Even consecutive graph points/endpoint joins are checked explicitly.
+-		if not _segment_safe(path[cursor],path[next]): return PackedVector2Array()
++		# The loop already checked longer legs. Also validate consecutive points.
++		if next == cursor + 1 and not _segment_safe(path[cursor],path[next]): return PackedVector2Array()
+ 		smooth.append(path[next])
+ 		cursor = next
+ 	return smooth
+@@ -237,18 +246,32 @@
+ 			return path
+ 	return PackedVector2Array()
+ 
++func _move(at: Vector2, movement: Vector2) -> Vector2:
++	return _world.trace_actor(at, movement, _scan) if _scan else _world.move_actor(at, movement)
++
+ func _safe(point: Vector2) -> bool:
+ 	if not _allow_road_approaches and (point.x < MARGIN or point.y < MARGIN
+ 			or point.x > _world.bounds.x - MARGIN or point.y > _world.bounds.y - MARGIN):
+ 		return false
++	if _scan:
++		match _scan.classify(point):
++			Clearance.FREE: return true
++			Clearance.SOLID: return false
+ 	return _world.walkable(point) and _world.boundary_transition(point).is_empty()
+ 
+ func _segment_safe(from: Vector2, to: Vector2) -> bool:
+ 	var count := maxi(1,ceili(from.distance_to(to)/4.0))
++	if _scan and count >= 10:
++		# Check a sparse set of actual samples before visiting every point.
++		# This rejects long legs crossing a trunk or wall during smoothing.
++		for index in range(3, count, 4):
++			var point := from.lerp(to, float(index) / count)
++			if _scan.classify(point) == Clearance.SOLID:
++				return false
+ 	for step: int in range(count+1):
+ 		if not _safe(from.lerp(to,float(step)/count)): return false
+ 	# The same axis-separated movement that production uses must reach both ends.
+-	return _world.move_actor(from,to-from).distance_to(to) <= EPSILON and _world.move_actor(to,from-to).distance_to(from) <= EPSILON
++	return _move(from,to-from).distance_to(to) <= EPSILON and _move(to,from-to).distance_to(from) <= EPSILON
+ 
+ func _grid_edge_safe(from: Vector2, to: Vector2) -> bool:
+ 	# Edges are exactly 16px and axis aligned. move_actor already samples them
+@@ -256,7 +279,7 @@
+ 	# reach the endpoint. Only door membership needs its own intermediate check.
+ 	for step: int in range(1,4):
+ 		if not _world.boundary_transition(from.lerp(to,float(step)/4.0)).is_empty(): return false
+-	return _world.move_actor(from,to-from).distance_to(to) <= EPSILON
++	return _move(from,to-from).distance_to(to) <= EPSILON
+ 
+ func _nearby(point: Vector2, component: int = -1) -> int:
+ 	var candidates := _candidates(point,component)
+diff --git a/scripts/route_clearance.gd b/scripts/route_clearance.gd
+new file mode 100644
+--- /dev/null
++++ b/scripts/route_clearance.gd
+@@ -0,0 +1,150 @@
++extends RefCounted
++## Broad phase for a *single synchronous route request* in resident geometry.
++## Classify only provably free/solid cells. Everything else, including water
++## and fractional silhouette edges, goes through the ordinary world query.
++## No renderer resource or retained cache. Gates, removals and new scenery
++## are read again for each route. The world keeps its standard movement rule.
++
++const Grid := preload("res://scripts/world_grid.gd")
++const ResourceGeometry := preload("res://scripts/resource_geometry.gd")
++const CELL_SHIFT := 1
++const CELL_SIZE := 1 << CELL_SHIFT
++const DETOUR_PAD := 144.0
++const WORLD_LIMIT := 4096.0
++const MAX_CELLS := 600000
++const EDGE_BAND := 40.0
++# More than the float32 rounding uncertainty at WORLD_LIMIT. Border tests
++# and resource rectangles touching feet must stay in the exact path.
++const ROUNDING_PAD := Vector2(0.002, 0.002)
++const FREE := 0
++const SOLID := 255
++const UNKNOWN := 127
++const UNCERTAIN_COLOR := Color(0.5, 0.5, 0.5)
++
++var _world: Node2D
++var _cells: PackedByteArray
++var _offset: Vector2i
++var _size: Vector2i
++
++
++func classify(point: Vector2) -> int:
++	var x := (int(point.x) >> CELL_SHIFT) - _offset.x
++	var y := (int(point.y) >> CELL_SHIFT) - _offset.y
++	if x < 0 or y < 0 or x >= _size.x or y >= _size.y:
++		return UNKNOWN
++	return _cells[y * _size.x + x]
++
++
++func walkable(point: Vector2) -> bool:
++	match classify(point):
++		FREE: return true
++		SOLID: return false
++	return _world.walkable(point)
++
++
++func capture(world: Node2D, game: Node, start: Vector2, end: Vector2) -> bool:
++	if world.region == "mine" or world.visual_terrain_water.is_valid():
++		return false
++	var bounds: Vector2 = world.bounds
++	if maxf(bounds.x, bounds.y) > WORLD_LIMIT or not _standard_exits(world, bounds):
++		return false
++	var area := Rect2(Vector2.ZERO, bounds)
++	if not area.has_point(start) or not area.has_point(end):
++		return false
++	# Limit allocation to the potential route plus a little detour space.
++	# Searches leaving this rectangle retain exact movement and sight tests.
++	var work := Rect2(start, Vector2.ZERO).expand(end).grow(DETOUR_PAD).intersection(area)
++	_offset = Vector2i((work.position / CELL_SIZE).floor())
++	_size = Vector2i((work.end / CELL_SIZE).ceil()) - _offset
++	if _size.x < 1 or _size.y < 1 or _size.x * _size.y > MAX_CELLS:
++		return false
++	_world = world
++	var field := Image.create_empty(_size.x, _size.y, false, Image.FORMAT_L8)
++	if not world.interior_data.is_empty():
++		_room_floor(field)
++	_terrain_edges(field, bounds)
++	var blocks := _obstructions(game)
++	for box: Rect2 in blocks:
++		field.fill_rect(_touched_cells(box), UNCERTAIN_COLOR)
++	for box: Rect2 in blocks:
++		field.fill_rect(_inside_cells(box), Color.WHITE)
++	_cells = field.get_data()
++	return true
++
++
++func _touched_cells(box: Rect2) -> Rect2i:
++	var first := Vector2i(((box.position - ROUNDING_PAD) / CELL_SIZE).floor())
++	var last := Vector2i(((box.end + ROUNDING_PAD) / CELL_SIZE).ceil())
++	return Rect2i(first - _offset, last - first)
++
++
++func _inside_cells(box: Rect2) -> Rect2i:
++	var first := Vector2i(((box.position + ROUNDING_PAD) / CELL_SIZE).ceil())
++	var last := Vector2i(((box.end - ROUNDING_PAD) / CELL_SIZE).floor())
++	return Rect2i(first - _offset, (last - first).max(Vector2i.ZERO))
++
++
++func _room_floor(field: Image) -> void:
++	# Support requires each foot corner to fall inside some room. An
++	# inset room is sufficient. Joints and corners use the full predicate.
++	field.fill(Color.WHITE)
++	for room: Rect2 in _world.interior_data.rooms:
++		field.fill_rect(_touched_cells(_world.expanded_body_obstacle(room)), UNCERTAIN_COLOR)
++	var half: Vector2 = _world.BODY_HALF
++	for room: Rect2 in _world.interior_data.rooms:
++		var inner := room.grow_individual(-half.x, -half.y, -half.x, -half.y)
++		if inner.has_area():
++			field.fill_rect(_inside_cells(inner), Color.BLACK)
++
++
++func _standard_exits(world: Node2D, bounds: Vector2) -> bool:
++	for exit: Dictionary in world.exits:
++		var p: Vector2 = exit.contact
++		match Vector2(exit.outward):
++			Vector2.LEFT:
++				if p.x > EDGE_BAND: return false
++			Vector2.RIGHT:
++				if p.x < bounds.x - EDGE_BAND: return false
++			Vector2.UP:
++				if p.y > EDGE_BAND: return false
++			Vector2.DOWN:
++				if p.y < bounds.y - EDGE_BAND: return false
++			_: return false
++	return true
++
++
++func _terrain_edges(field: Image, bounds: Vector2) -> void:
++	field.fill_rect(_touched_cells(Rect2(0, 0, bounds.x, EDGE_BAND)), UNCERTAIN_COLOR)
++	field.fill_rect(_touched_cells(Rect2(0, 0, EDGE_BAND, bounds.y)), UNCERTAIN_COLOR)
++	field.fill_rect(_touched_cells(Rect2(0, bounds.y - EDGE_BAND, bounds.x, EDGE_BAND)), UNCERTAIN_COLOR)
++	field.fill_rect(_touched_cells(Rect2(bounds.x - EDGE_BAND, 0, EDGE_BAND, bounds.y)), UNCERTAIN_COLOR)
++	for door: Dictionary in _world.portals:
++		field.fill_rect(_touched_cells(door.trigger), UNCERTAIN_COLOR)
++	# The whole expanded bounding box is uncertain. This preserves both
++	# irregular shorelines and exact support on narrow piers.
++	var water: PackedVector2Array = _world.water_polygon
++	if not water.is_empty():
++		var box := Rect2(water[0], Vector2.ZERO)
++		for p: Vector2 in water:
++			box = box.expand(p)
++		field.fill_rect(_touched_cells(_world.expanded_body_obstacle(box)), UNCERTAIN_COLOR)
++
++
++func _obstructions(game: Node) -> Array[Rect2]:
++	var boxes: Array[Rect2] = []
++	for base: Rect2 in _world.obstacles:
++		boxes.append(_world.expanded_body_obstacle(base))
++	for door: Dictionary in _world.portals:
++		if door.has("barrier") and not game.flag(str(door.get("requires", ""))):
++			boxes.append(_world.expanded_body_obstacle(door.barrier))
++	for resource: Dictionary in _world.resources:
++		if str(resource.id).is_empty() or game.removed.has(resource.id):
++			continue
++		if not ResourceGeometry.supports(str(resource.kind)):
++			continue
++		var tiles := Grid.footprint(resource)
++		if tiles.size == Vector2i.ZERO:
++			continue
++		var box := Rect2(Vector2(tiles.position) * Grid.SIZE, Vector2(tiles.size) * Grid.SIZE)
++		boxes.append(_world.expanded_body_obstacle(box))
++	return boxes

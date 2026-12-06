@@ -110,11 +110,22 @@ func prop(asset: String, at: Vector2, size: Vector2, solid: bool = false, tint: 
 	props.append({"asset":asset,"pos":at,"size":size,"tint":tint,"sort_y":ground_y,"ground":ground,"footprints":footprint if solid else []})
 	if solid: obstacles.append_array(footprint)
 
+# File existence checks hit the filesystem hundreds of times while configuring
+# the same immutable imported art in the visible map and NPC navigation maps.
+static var _verified_prop_files:Dictionary
+
+func visual_path_available(path: String) -> bool:
+	if _verified_prop_files.has(path):return true
+	if not path.begins_with("res://assets/art/") or not path.ends_with(".png") or not ResourceLoader.exists(path):
+		return false
+	if _verified_prop_files.size()<1024:_verified_prop_files[path]=true
+	return true
+
 func add_visual_prop(id: String, entry: Dictionary, at: Vector2, solid: bool = true) -> Dictionary:
 	var validation := VisualGeometry.validate(entry)
 	if not validation.valid or not at.is_finite(): return {"success":false,"reason_code":"invalid_geometry","errors":validation.errors}
 	var path := str(entry.get("path",""))
-	if not path.begins_with("res://assets/art/") or not path.ends_with(".png") or not ResourceLoader.exists(path):
+	if not visual_path_available(path):
 		return {"success":false,"reason_code":"missing_texture","errors":[path]}
 	var depth: Variant=VisualGeometry.sort_y(entry,at,VisualSpace.WORLD_SCALE)
 	var bases := VisualGeometry.footprints(entry,at,VisualSpace.WORLD_SCALE)
@@ -279,6 +290,9 @@ func build_outdoors() -> void:
 	_build_ground_details()
 	_spawn_wildlife()
 
+func within_resource_path(at: Vector2) -> bool:
+	return distance_to_path(at) < 10
+
 func distance_to_path(at: Vector2) -> float:
 	var closest := INF
 	for path: Dictionary in layout.get("paths",[]):
@@ -287,7 +301,11 @@ func distance_to_path(at: Vector2) -> float:
 			closest = minf(closest,at.distance_to(Geometry2D.get_closest_point_to_segment(at,points[index-1],points[index])) - float(path.width)*0.5)
 	return closest
 
+func use_legacy_ground() -> bool:
+	return true
+
 func _prepare_surfaces() -> void:
+	if not use_legacy_ground():return
 	# Boolean union removes the visible end caps and outline seams at junctions.
 	# Prepare once per map; per-frame drawing never rebuilds polygon geometry.
 	var groups: Dictionary = {}
@@ -321,6 +339,13 @@ func _prepare_surfaces() -> void:
 		for points: PackedVector2Array in pending: surface_meshes.append({"points":points,"material":material})
 
 func _build_ground_details() -> void:
+	if not use_legacy_ground():
+		# Consume the historical x/y samples exactly. Forage IDs and their
+		# distribution share this sequence with the old grass decoration.
+		for index in 290:
+			rng.randf_range(48,1552)
+			rng.randf_range(80,1040)
+		return
 	# Sparse tufts share the terrain palette, arranged in small clusters with
 	# untouched negative space. No high-frequency full-screen grass stamping.
 	for index in range(290):
@@ -344,7 +369,7 @@ func _spawn_wildlife() -> void:
 		var valid := false
 		for attempt in range(32):
 			at = Vector2(rng.randf_range(area.position.x,area.end.x),rng.randf_range(area.position.y,area.end.y)).snapped(Vector2(8,8))
-			if not _ground_walkable(at) or distance_to_path(at) < 10: continue
+			if not _ground_walkable(at) or within_resource_path(at): continue
 			valid = true
 			for sampled: Vector2 in sampled_positions:
 				if at.distance_to(sampled)<34: valid = false
@@ -406,7 +431,7 @@ func _resource_tile_available(cell: Vector2i) -> bool:
 	for y: float in [area.position.y+1,area.get_center().y,area.end.y-1]:
 		for x: float in [area.position.x+1,area.get_center().x,area.end.x-1]:
 			var point:=Vector2(x,y)
-			if not _ground_walkable(point) or distance_to_path(point)<10: return false
+			if not _ground_walkable(point) or within_resource_path(point): return false
 	return true
 
 func build_mine() -> void:
@@ -474,8 +499,36 @@ func walkable(p: Vector2, ignore_resource_id: String = "") -> bool:
 	if not _ground_walkable(p): return false
 	return _clear_of_resources(p, ignore_resource_id)
 
+## Snapshot for an origin-aligned grid of foot positions, for one synchronous
+## navigation build. Static bases use half-open Rect2.has_point; collectables
+## count even edge contact (Rect2.intersects with include_borders).
+func navigation_bases(spacing: int) -> Dictionary:
+	assert(spacing > 0)
+	var blocked := {}
+	if region != "mine":
+		for obstacle: Rect2 in obstacles:
+			_mark_grid(blocked, obstacle, spacing, false)
+	for resource: Dictionary in resources:
+		if str(resource.id).is_empty() or Game.removed.has(resource.id): continue
+		if not ResourceGeometry.supports(str(resource.kind)): continue
+		var occupied := Grid.footprint(resource)
+		if occupied.size==Vector2i.ZERO: continue
+		_mark_grid(blocked, Rect2(Vector2(occupied.position)*TILE, Vector2(occupied.size)*TILE), spacing, true)
+	return blocked
+
+func _mark_grid(blocked: Dictionary, obstacle: Rect2, spacing: int, closed: bool) -> void:
+	var base := expanded_body_obstacle(obstacle)
+	var first := Vector2i((base.position/spacing).ceil())
+	var last := Vector2i((base.end/spacing).floor())+Vector2i.ONE if closed else Vector2i((base.end/spacing).ceil())
+	for y: int in range(first.y, last.y):
+		for x: int in range(first.x, last.x):
+			blocked[Vector2i(x,y)] = true
+
+func navigation_floor(p: Vector2) -> bool:
+	return _ground_walkable(p, false)
+
 func npc_grid_walkable(p: Vector2) -> bool:
-	# NPC graph construction has already rasterized the same expanded static bases.
+	# Exact query when only static bases are indexed by the caller.
 	return _ground_walkable(p, false) and _clear_of_resources(p, "")
 
 func _clear_of_resources(p: Vector2, ignore_resource_id: String) -> bool:
@@ -539,14 +592,18 @@ func surface_current(_at: Vector2) -> Vector2:
 	return Vector2.ZERO
 
 func move_actor(p: Vector2, movement: Vector2) -> Vector2:
+	return trace_actor(p, movement, self)
+
+## Movement and route validation share identical substeps and axis ordering.
+func trace_actor(p: Vector2, movement: Vector2, floor_query: Object) -> Vector2:
 	var result := p
 	# Substeps prevent a lag spike, dash or knockback from crossing a thin trunk,
 	# pier, mine wall or shoreline. Each axis slides independently along contact.
 	var steps := maxi(1, ceili(movement.length() / MOVEMENT_STEP))
 	var step := movement / float(steps)
 	for i in range(steps):
-		if walkable(result+Vector2(step.x,0)): result.x += step.x
-		if walkable(result+Vector2(0,step.y)): result.y += step.y
+		if floor_query.walkable(result+Vector2(step.x,0)): result.x += step.x
+		if floor_query.walkable(result+Vector2(0,step.y)): result.y += step.y
 	return result
 
 func nearest_walkable(preferred: Vector2) -> Vector2:
@@ -573,14 +630,17 @@ func has_line_of_sight(from: Vector2, to: Vector2, ignore_resource_id: String = 
 		if not walkable(point,ignore_resource_id): return false
 	return true
 
-func _draw() -> void:
-	if art == null: return
+func _draw_playfield_margin() -> void:
 	# Rooms and caves keep a frame. Outdoor terrain continues under the HUD
 	# when a passage has to be framed from beyond the playable map.
 	var border := Color("111e29") if region == "mine" else Color(str(layout.get("ground", "70874a")))
 	border = interior_data.get("frame_color", interior_data.get("void_color", border))
 	var margin := get_viewport_rect().size.ceil()
 	draw_rect(Rect2(-margin,bounds+margin*2.0),border)
+
+func _draw() -> void:
+	if art == null: return
+	_draw_playfield_margin()
 	if visual_terrain_renderer.is_valid():
 		visual_terrain_renderer.call(self)
 		return

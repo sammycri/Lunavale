@@ -116,6 +116,9 @@ func supports_window_preferences() -> bool:
 func uses_slice_interface() -> bool:
 	return true
 
+func map_festival() -> Dictionary:
+	return {}
+
 func show_map(on_back: Callable = Callable()) -> void:
 	if world.region == "mine" and world.data.has("tiles"):
 		var stairs := {}
@@ -124,12 +127,16 @@ func show_map(on_back: Callable = Callable()) -> void:
 				continue
 			stairs[portal.id] = {
 				"cell": WorldGridScript.cell_at(portal.trigger.get_center()),
+				"contact":portal.trigger.get_center() / WorldGridScript.SIZE,
 				"reason": dungeon_gate_reason(portal),
 			}
 		ui.show_dungeon_chart({
 			"title":"Abismo das Memórias" if world.endless else "Mina da Aurora",
 			"level":world.floor_index, "biome":AbyssVisuals.biome_name(world.data.biome) if world.is_abyss_expedition() else "",
 			"tiles":world.data.tiles, "stairs":stairs, "player":WorldGridScript.cell_at(hero),
+			"obstacles":world.navigation_bases.bind(WorldGridScript.SIZE / 2) if ui.crafted_ui else Callable(),
+			"feet":hero / WorldGridScript.SIZE,
+			"bank":world.aurora_pool.bank / WorldGridScript.SIZE if world.fishing_habitat()=="aurora_pool" else Vector2.ZERO,
 			"pool_bank":WorldGridScript.cell_at(world.aurora_pool.bank) if world.fishing_habitat() == "aurora_pool" else Vector2i(-1,-1),
 		}, on_back)
 		return
@@ -144,6 +151,8 @@ func show_map(on_back: Callable = Callable()) -> void:
 				queue_redraw()
 				ui.close()
 	ui.show_vale_map({"region":world.region,"floor":world.floor_index,"visited":visited,
+		"local":preload("res://scripts/interface/cartografia/survey.gd").gather(self,_abyss_unlocked(),Game.clovis) if ui.crafted_ui else {},
+		"festival":map_festival(),
 		"mine_open":Game.flag("talk_rony"),"expanded_exteriors":expanded_exteriors,
 		"forest_survey":Game.flag(SolShelter.CHART_READY),"endless":world.endless},on_back,travel)
 
@@ -433,6 +442,9 @@ func show_storage(selected_id: String = "", deposit: bool = true) -> void:
 	if world.region != "farm_house" or has_tool_slot(0):
 		super.show_storage(selected_id,deposit)
 		return
+	if ui.crafted_ui:
+		CraftedPackages.starter(ui,_take_tools.bind("farm_chest",1,"Enxada pegada no baú da família."))
+		return
 	ui.open("Baú da família","A enxada ainda está enrolada no pano que seu pai usava para guardar as ferramentas.")
 	ui.button("Pegar a enxada",_take_tools.bind("farm_chest",1,"Enxada pegada no baú da família."))
 	ui.button("Fechar o baú",ui.close)
@@ -494,6 +506,12 @@ func is_aurora_entrance_floor() -> bool:
 func _shows_aurora_wayfinding() -> bool:
 	return world.region == "mine" and not world.endless \
 		and (expanded_exteriors or world.floor_index == 1 or Game.quest_index == 4)
+
+func _draw_mine_hazard() -> void:
+	AuroraHazard.draw(self, world.aurora_hazard, elapsed)
+
+func _draw_abyss_last(marker: Dictionary) -> void:
+	AbyssVisuals.draw_final_landmark(self, marker.pos, world.data.biome, _abyss_final_secured())
 
 func draw_dungeon_stair(marker: Dictionary) -> void:
 	if world.is_abyss_expedition():
@@ -573,6 +591,9 @@ func set_region(region: String, arrival: Vector2, save: bool = true, floor_index
 	if expanded_exteriors and region == "mine" and floor_index == BlueChamber.FLOOR and not endless:
 		Game.begin_clovis_recovery()
 	super.set_region(region,arrival,save,floor_index,endless)
+
+func _prepare_region_actors() -> void:
+	# Choose the species before the art library prepares the local sheets.
 	if world.is_abyss_expedition():
 		var species := AuroraFoe.abyss_species(world.dungeon_view.roster, world.floor_index, world.data.biome)
 		for enemy: Dictionary in enemies:
@@ -583,6 +604,16 @@ func set_region(region: String, arrival: Vector2, save: bool = true, floor_index
 		for enemy: Dictionary in enemies:
 			if species.has(enemy.id):
 				enemy.aurora_species = species[enemy.id]
+	super()
+
+func _prepare_enemy_sheet(enemy: Dictionary, sheets: Dictionary) -> bool:
+	if not enemy_has_custom_attack(enemy):
+		return super(enemy, sheets)
+	# The base slime is drawn directly from Slime.TEXTURE.
+	if enemy.kind != "slime" or enemy.has("aurora_species"):
+		var kind: String = AuroraFoe.variant(enemy, world.floor_index)
+		sheets[AuroraFoeArt.path(kind)] = true
+	return true
 
 func before_map_transition(route: Dictionary) -> void:
 	if expanded_exteriors and route.get("id") == "enter_mine" and RonyEscort.active(Game):
@@ -653,7 +684,7 @@ func _enter_abyss_from_surface() -> void:
 func _show_abyss_logbook() -> void:
 	if world.region != "stone":
 		return
-	ui.open("Abismo das Memórias", "Caderno de expedições · Pedra Clara")
+	ui.open_page("expedition","Abismo das Memórias", "Caderno de expedições · Pedra Clara")
 	if not _abyss_unlocked():
 		ui.add_text(StoryReveals.abyss_hint(Game))
 	else:
@@ -669,7 +700,7 @@ func _show_abyss_logbook() -> void:
 	ui.button("Voltar a Pedra Clara", ui.close)
 
 func _show_abyss_restart() -> void:
-	ui.open("Começar outra expedição?", "A próxima descida começa no piso 1.", _show_abyss_logbook)
+	ui.open_page("expedition","Começar outra expedição?", "A próxima descida começa no piso 1.", _show_abyss_logbook)
 	ui.add_text("Você encontrará um percurso novo. O saque que ficou no Abismo vai para Recompensas guardadas e o conteúdo da mochila fica com você.")
 	ui.button("Manter esta expedição", _show_abyss_logbook)
 	ui.button("Confirmar nova expedição", _restart_abyss_from_surface)
@@ -686,7 +717,7 @@ func _abyss_final_secured() -> bool:
 	return not enemies.any(func(enemy: Dictionary) -> bool: return enemy.kind == "guardian")
 
 func _show_abyss_end() -> void:
-	ui.open("Marco do fundo", "Abismo das Memórias · piso %d" % AbyssLayout.MAX_FLOOR)
+	ui.open_page("expedition","Marco do fundo", "Abismo das Memórias · piso %d" % AbyssLayout.MAX_FLOOR)
 	if _abyss_final_secured():
 		ui.add_text("Os veios, a água e as raízes chegaram ao mesmo ponto. Leve o que encontrou e suba pela escadaria norte. O caderno de Pedra Clara pode abrir outra descida.")
 	else:
@@ -696,7 +727,7 @@ func _show_abyss_end() -> void:
 func _show_aurora_lift() -> void:
 	var open := Game.flag("talk_rony")
 	var deepest := int(Game.flags.get("deepest", 0))
-	ui.open("Elevador da Aurora", "Guincho da pedreira · Pedra Clara")
+	ui.open_page("lift","Elevador da Aurora", "Guincho da pedreira · Pedra Clara")
 	if not open:
 		ui.add_text("Rony conhece a abertura da mina. Procure por ele no Brejo Manso.")
 	elif deepest < AuroraQuarry.LIFT_STOPS[0]:
@@ -801,7 +832,7 @@ func draw_combat_residue() -> void:
 			Waters.draw_currents(self, Waters.mask(Game.flags), elapsed)
 		if world.region == Lume.TRAIL_REGION:
 			Lume.draw_trail(self, Game.reward_receipts.has(Lume.TRAIL_RECEIPT), _lume.sniffing, elapsed)
-		AuroraHazard.draw(self, world.aurora_hazard, elapsed)
+		_draw_mine_hazard()
 		if _clovis_core_available() and _clovis_core_guide.socket_ready(_clovis_core_target()):
 			var index := _clovis_core_target() - 1
 			_clovis_core_guide.draw_reading(self, world.core_layout.stations[index], bool(Game.core_channels() & (1 << index)), elapsed)
@@ -841,6 +872,10 @@ func draw_interior_prop(object: Dictionary) -> void:
 
 func draw_visual_prop(object: Dictionary) -> void:
 	var id: String = object.visual_id
+	if id in [Landmarks.ENTRY_ID,Landmarks.ABYSS_ID] and object.has("settlement"):
+		super.draw_visual_prop(object)
+		world.draw_painted_gate(self,object,Game.flag("talk_rony") if id==Landmarks.ENTRY_ID else _abyss_unlocked())
+		return
 	if id == Landmarks.ENTRY_ID:
 		Landmarks.draw_mouth(self, object.pos)
 	super.draw_visual_prop(object)
@@ -1191,7 +1226,7 @@ func _at_aurora_station(floor_number: int, position: Vector2) -> bool:
 func _show_core_preparation(at: Vector2) -> void:
 	if not _at_aurora_station(AuroraCore.FLOOR, at):
 		return
-	ui.open("Bancada da descida", "Um recado de Rony junto à escadaria")
+	ui.open_page("descent","Bancada da descida", "Um recado de Rony junto à escadaria")
 	ui.add_text("Estou com medo, naturalmente. Tenho muito que proteger. Confira a espada e deixe um pouco de energia para a volta. A escadaria norte continua livre.")
 	ui.add_text("Clóvis marcou três condutos nas linhas de cobre. Se o guardião repousar, siga as linhas até a Raiz-Mãe. Nenhum de nós precisa mandar que ela obedeça.")
 	ui.button("Conferir a mochila", show_inventory.bind(false, "", false))
@@ -1203,7 +1238,7 @@ func show_core() -> void:
 		return
 	if not _at_aurora_station(AuroraCore.FLOOR, world.core_layout.approach):
 		return
-	ui.open("O Núcleo Azul", "Raiz-Mãe · Piso 12 da Aurora")
+	ui.open_page("crystal","O Núcleo Azul", "Raiz-Mãe · Piso 12 da Aurora")
 	if Game.flag("restored"):
 		ui.add_text("Os três caminhos conduzem a mesma luz. A Raiz-Mãe voltou a escutar.")
 	elif _core_guarded():
@@ -1255,20 +1290,20 @@ func _stabilize_aurora_root() -> void:
 	world.queue_redraw()
 	sfx("quest")
 	_save_story_update("A Raiz-Mãe voltou a escutar. A escadaria norte leva à superfície.")
-	ui.open("A terra respira", "As raízes voltaram a escutar")
+	ui.open_page("crystal","A terra respira", "As raízes voltaram a escutar")
 	ui.add_text("Um pulso calmo percorre o cobre e se espalha pelas raízes. A luz ao redor da conexão muda devagar.")
 	ui.add_text("Volte a Lunavale e conte a Célia que os caminhos voltaram a responder.")
 	ui.button("Voltar ao piso", ui.close)
 
 func show_shrine(kind: String) -> void:
 	if expanded_exteriors and kind == "echoes":
-		ui.open(Echoes.NAME, "O arco a sudoeste de Pedra Clara")
+		ui.open_page("echo",Echoes.NAME, "O arco a sudoeste de Pedra Clara")
 		ui.add_text(StoryReveals.shrine_hint(Game, "echoes") if not Game.clovis
 			else "Passe sob o arco para chegar às galerias de escuta.")
 		ui.button("Voltar", ui.close)
 		return
 	if expanded_exteriors and kind == "water":
-		ui.open(Waters.NAME, "O arco ao norte do píer")
+		ui.open_page("water",Waters.NAME, "O arco ao norte do píer")
 		var line := StoryReveals.shrine_hint(Game, "water")
 		if Game.clovis:
 			line = "Atravesse o arco. O cais oeste leva ao volante que controla o nível da água."
@@ -1278,7 +1313,7 @@ func show_shrine(kind: String) -> void:
 	if not expanded_exteriors or kind != "leaves":
 		super.show_shrine(kind)
 		return
-	ui.open(Leaves.NAME, "O arco no fim da trilha do viveiro")
+	ui.open_page("leaf",Leaves.NAME, "O arco no fim da trilha do viveiro")
 	if not Game.clovis:
 		ui.add_text(StoryReveals.shrine_hint(Game, "leaves"))
 	else:
@@ -1291,7 +1326,7 @@ func _at_shrine_point(area: String, point: Vector2) -> bool:
 func _show_leaf_notes() -> void:
 	if not _at_shrine_point(Leaves.AREA, Leaves.NOTES_POS):
 		return
-	ui.open("Placa da cisterna", "Uma gravação abaixo das marcas de água")
+	ui.open_page("leaf","Placa da cisterna", "Uma gravação abaixo das marcas de água")
 	ui.add_text("A cisterna reparte a água. Em cada margem, um registro escolhe entre o canteiro e o dreno. As raízes procuram a luz que entra pela veneziana leste.")
 	ui.button("Voltar ao santuário", ui.close)
 
@@ -1321,7 +1356,7 @@ func _sync_leaf_shrine() -> void:
 func _show_leaf_altar() -> void:
 	if not _at_shrine_point(Leaves.AREA, Leaves.ALTAR_POS):
 		return
-	ui.open("Altar das Folhas", "As raízes de Verdelume")
+	ui.open_page("leaf","Altar das Folhas", "As raízes de Verdelume")
 	if Game.flag(Leaves.SIGNAL):
 		ui.add_text("Os brotos se abrem junto à bacia. Na pedra úmida está gravado: «Antes de ordenar, observávamos.»")
 	else:
@@ -1358,7 +1393,7 @@ func _add_restored_shrine_topic(_npc: Dictionary, _choices: Array[Dictionary], _
 func _show_echo_inscription() -> void:
 	if not _at_shrine_point(Echoes.AREA, Echoes.INSCRIPTION):
 		return
-	ui.open("Inscrição de escuta", "Salão de Pedra Clara")
+	ui.open_page("echo","Inscrição de escuta", "Salão de Pedra Clara")
 	ui.add_text("Cada galeria devolve um número de ecos. Examine as três pedras. No salão, toque primeiro o ressonador de um eco, depois o de dois e por fim o de três.")
 	var known := Echoes.recorded(Game.flags)
 	for index in Echoes.GLYPHS.size():
@@ -1408,7 +1443,7 @@ func _play_echo(point: Vector2, count: int) -> void:
 func _show_echo_archive() -> void:
 	if not _at_shrine_point(Echoes.AREA, Echoes.ALTAR):
 		return
-	ui.open("Arquivo dos Ecos", "A pedra que escuta")
+	ui.open_page("echo","Arquivo dos Ecos", "A pedra que escuta")
 	if Game.flag(Echoes.SIGNAL):
 		ui.add_text("Os intervalos voltaram ao registro. Na gravação de Pedra Clara: «Chamamos controle de cuidado. Foi aí que deixamos de escutar.»")
 	else:
@@ -1439,7 +1474,7 @@ func _show_echo_guide(npc: Dictionary) -> void:
 func _show_water_gauge() -> void:
 	if not _at_shrine_point(Waters.AREA, Waters.METER):
 		return
-	ui.open("Régua da água", "Recado de Nara, junto às duas marcas de nível")
+	ui.open_page("water","Régua da água", "Recado de Nara, junto às duas marcas de nível")
 	ui.add_text("Baixe a água para revelar o leito oeste. Na ilha, abra o retorno com o nível baixo. Volte ao volante e erga o flutuante. Com o retorno livre, o primeiro leito fica a salvo mesmo no nível alto.")
 	ui.button("Voltar ao santuário", ui.close)
 
@@ -1464,7 +1499,7 @@ func _set_water_control(control: int, point: Vector2) -> void:
 func _show_water_nursery() -> void:
 	if not _at_shrine_point(Waters.AREA, Waters.ALTAR):
 		return
-	ui.open("Viveiro das Águas", "A água que retorna")
+	ui.open_page("water","Viveiro das Águas", "A água que retorna")
 	if Game.flag(Waters.SIGNAL):
 		ui.add_text("Os peixes seguem a água para o lago. A inscrição reaparece sob a borda: «A corrente não pertencia à margem.»")
 	else:
@@ -1491,7 +1526,7 @@ func _show_water_guide(npc: Dictionary) -> void:
 		village_portrait_frames(npc.id, "listen"), npc.id)
 
 func _show_lume_bed() -> void:
-	ui.open("O canto de Lume", "Casa das Marés")
+	ui.open_page("companion","O canto de Lume", "Casa das Marés")
 	if Game.flag(Lume.HOME_FLAG):
 		ui.add_text("Lume fica perto da cesta. Pode sair com você quando quiser.")
 		ui.button("Chamar Lume para acompanhar", _set_lume_home.bind(false))
@@ -1611,7 +1646,7 @@ func _show_clovis_awakening(npc: Dictionary) -> void:
 		ui.toast(Game.last_save_result.message)
 
 func _show_clovis_repair() -> void:
-	ui.open("Bancada de reparo", "Oficina de Reparos · Pedra Clara")
+	ui.open_page("repair","Bancada de reparo", "Oficina de Reparos · Pedra Clara")
 	if Game.clovis:
 		ui.add_text("O mostrador registra um pulso estável. Converse com Clóvis para saber como ele está.")
 	else:
@@ -1640,18 +1675,39 @@ func _repair_clovis_at_bench() -> void:
 	_save_story_update("Reparo concluído · Clóvis despertou.")
 
 func _show_post_ledger() -> void:
-	ui.open("Livro do correio", "Baltazar organiza a correspondência da praça.")
-	if Game.flag(PostOffice.ACKNOWLEDGED):
-		ui.add_text("Baixa registrada · Envelope de Gaspar, entregue na caixa postal de Lago Sereno.", 16, ui.GOLD)
-	elif Game.flag(PostOffice.POSTED):
-		ui.add_text("A caixa do lago já recebeu o envelope de Gaspar. Registre o carimbo no livro para fechar a rota.")
-		ui.button("Registrar o carimbo do lago", _finish_post_route)
-	elif Game.flag(PostOffice.ACCEPTED):
-		ui.add_text("Em trânsito · Você leva um envelope lacrado para Gaspar. A caixa postal fica ao sul da oficina de barcos e redes.")
+	_show_post_route(false)
+
+func _show_post_route(lake:bool)->void:
+	var stage := 3 if Game.flag(PostOffice.ACKNOWLEDGED) else 2 if Game.flag(PostOffice.POSTED) else 1 if Game.flag(PostOffice.ACCEPTED) else 0
+	var title := "Caixa postal do lago" if lake else "Livro do correio"
+	var line := ""
+	var action := Callable()
+	var verb := ""
+	if lake:
+		if stage>=2:
+			line="Envelope de Gaspar recebido. O carimbo de Lago Sereno pode ser registrado no livro do correio."
+			if stage==3:line="Envelope de Gaspar recebido. O carimbo do lago já está no livro do correio."
+		elif stage==1:
+			line="O destino do envelope confere. A boca da caixa é larga o bastante para entregá-lo lacrado."
+			action=_post_gaspar_letter;verb="Depositar o envelope lacrado"
+		else:line="O correio na praça de Lunavale guarda as cartas que precisam chegar aqui."
 	else:
-		ui.add_text("Gaspar tem um envelope esperando no escaninho do lago. Você pode levar a carta lacrada à caixa junto à oficina de barcos e redes.")
-		ui.button("Levar a carta de Gaspar", _take_post_letter)
-	ui.button("Fechar o livro", ui.close)
+		match stage:
+			3:line="Baixa registrada · Envelope de Gaspar, entregue na caixa postal de Lago Sereno."
+			2:
+				line="A caixa do lago já recebeu o envelope de Gaspar. Registre o carimbo no livro para fechar a rota."
+				action=_finish_post_route;verb="Registrar o carimbo do lago"
+			1:line="Em trânsito · Você leva um envelope lacrado para Gaspar. A caixa postal fica ao sul da oficina de barcos e redes."
+			_:
+				line="Gaspar tem um envelope esperando no escaninho do lago. Você pode levar a carta lacrada à caixa junto à oficina de barcos e redes."
+				action=_take_post_letter;verb="Levar a carta de Gaspar"
+	if ui.crafted_ui:
+		preload("res://scripts/interface/escrita/letter.gd").present(ui,title,lake,stage,line,verb,action)
+	else:
+		ui.open_page("mail",title,"Uma aba de metal mantém os envelopes secos." if lake else "Baltazar organiza a correspondência da praça.")
+		ui.add_text(line,16,ui.GOLD if stage==3 else ui.INK)
+		if action.is_valid():ui.button(verb,action)
+		ui.button("Fechar a caixa" if lake else "Fechar o livro",ui.close)
 
 func _take_post_letter() -> void:
 	if world.region != PostOffice.AREA or Game.flag(PostOffice.ACCEPTED):
@@ -1661,15 +1717,7 @@ func _take_post_letter() -> void:
 	_save_story_update("Carta em mãos · Lago Sereno, caixa postal perto da oficina de barcos.")
 
 func _show_lake_postbox() -> void:
-	ui.open("Caixa postal do lago", "Uma aba de metal mantém os envelopes secos.")
-	if Game.flag(PostOffice.POSTED):
-		ui.add_text("Envelope de Gaspar recebido. O carimbo de Lago Sereno pode ser registrado no livro do correio.")
-	elif Game.flag(PostOffice.ACCEPTED):
-		ui.add_text("Pela etiqueta externa, o destino do envelope confere. A boca da caixa é larga o bastante para entregá-lo lacrado.")
-		ui.button("Depositar o envelope lacrado", _post_gaspar_letter)
-	else:
-		ui.add_text("O correio na praça de Lunavale guarda as cartas que precisam chegar aqui.")
-	ui.button("Fechar a caixa", ui.close)
+	_show_post_route(true)
 
 func _post_gaspar_letter() -> void:
 	if world.region != "lake" or not Game.flag(PostOffice.ACCEPTED) or Game.flag(PostOffice.POSTED):
@@ -1686,7 +1734,7 @@ func _finish_post_route() -> void:
 	_save_story_update("Rota concluída · O livro do correio confirma a entrega a Gaspar.")
 
 func _show_sol_chart() -> void:
-	ui.open("Carta de Sol", "Um retângulo do Bosque ficou em branco na carta.")
+	ui.open_page("survey","Carta de Sol", "Um retângulo do Bosque ficou em branco na carta.")
 	if Game.flag(SolShelter.CHART_READY):
 		ui.add_text("Os dois marcos agora aparecem na legenda do mapa. Sol deixou em branco o que ainda não foi visitado.")
 	elif not Game.flag(SolShelter.SURVEY_STARTED):
@@ -1713,7 +1761,7 @@ func _start_sol_survey() -> void:
 
 func _show_sol_stake(id: String) -> void:
 	var mark: Dictionary = SolShelter.SURVEY_MARKS[id]
-	ui.open(mark.label, "Uma pedra baixa marcada com um traço verde.")
+	ui.open_page("survey",mark.label, "Uma pedra baixa marcada com um traço verde.")
 	ui.add_text(mark.line)
 	if not Game.flag(SolShelter.SURVEY_STARTED):
 		ui.add_text("O abrigo de Sol tem uma folha para conferir os marcos.")
@@ -1736,7 +1784,7 @@ func _finish_sol_survey() -> void:
 	_save_story_update("Mapa atualizado · A carta do Bosque ganhou a legenda de Sol.")
 
 func _show_school_journal() -> void:
-	ui.open("Caderno da praça", "Uma tarefa de observação deixada por Téo.")
+	ui.open_page("lesson","Caderno da praça", "Uma tarefa de observação deixada por Téo.")
 	if not Game.flag(School.STARTED):
 		ui.add_text("Desenhei duas marcas perto daqui. Uma fica no chão ao lado do poço e a outra contorna a mesa comunitária. Quer conferir comigo?")
 		ui.button("Aceitar a observação da praça", _start_school_observation)
@@ -1762,7 +1810,7 @@ func _start_school_observation() -> void:
 
 func _show_teo_mark(id: String) -> void:
 	var mark: Dictionary = School.MARKS[id]
-	ui.open(mark.label, "Uma das marcas que Téo desenhou.")
+	ui.open_page("lesson",mark.label, "Uma das marcas que Téo desenhou.")
 	ui.add_text(mark.line)
 	if not Game.flag(School.STARTED):
 		ui.add_text("O caderno da Escola Comunitária explica a atividade.")
@@ -1792,7 +1840,7 @@ func _finish_school_observation() -> void:
 	_save_story_update("Observação concluída · As duas marcas ficaram no caderno de Téo.")
 
 func _show_caio_lesson() -> void:
-	ui.open("Caderno de Caio", "Um caderno de capa lisa ao lado dos quadros de mel.")
+	ui.open_page("lesson","Caderno de Caio", "Um caderno de capa lisa ao lado dos quadros de mel.")
 	if Game.completed_sides.get(Apiary.REQUEST_ID, false):
 		ui.add_text("Anotei os intervalos de brilho dos três vaga-lumes. Na próxima aula vamos observar como eles piscam em ritmos diferentes, mesmo quando pousam perto.")
 	else:
@@ -1801,7 +1849,7 @@ func _show_caio_lesson() -> void:
 	ui.button("Fechar o caderno", ui.close)
 
 func _show_ines_sorting() -> void:
-	ui.open("Triagem de Inês", "Duas bandejas vieram da mesma clareira.")
+	ui.open_page("sowing","Triagem de Inês", "Duas bandejas vieram da mesma clareira.")
 	if Game.flag(Apiary.SEED_FLAG):
 		ui.add_text("As sementes secas ficaram no pano para a próxima semeadura. As vagens verdes ficam na planta até amadurecer.")
 	else:
@@ -1811,7 +1859,7 @@ func _show_ines_sorting() -> void:
 	ui.button("Fechar a triagem", ui.close)
 
 func _compare_ines_seeds(dry: bool) -> void:
-	ui.open("Triagem de Inês", "Inês deixou uma anotação na borda da bandeja.")
+	ui.open_page("sowing","Triagem de Inês", "Inês deixou uma anotação na borda da bandeja.")
 	if dry:
 		ui.add_text("As vagens se abrem com facilidade. Os grãos amadureceram e se soltam inteiros.")
 		ui.button("Separar as sementes maduras", _save_ines_sorting)
@@ -1826,7 +1874,7 @@ func _save_ines_sorting() -> void:
 	_save_story_update("Lote de sementes maduras separado na triagem de Inês.")
 
 func _show_rui_dispatch_book() -> void:
-	ui.open("Livro de fretes", "Rui anota a origem, o destino e quem leva cada encomenda.")
+	ui.open_page("freight","Livro de fretes", "Rui anota a origem, o destino e quem leva cada encomenda.")
 	if Game.reward_receipts.has(RuiDepot.DELIVERY_RECEIPT):
 		ui.add_text("Sementes de Pedra Clara · Caixa recebida na loja de Nilo.")
 	elif Game.flag(RuiDepot.PICKED_UP):
@@ -1837,7 +1885,7 @@ func _show_rui_dispatch_book() -> void:
 	ui.button("Fechar o livro", ui.close)
 
 func _show_rui_crate() -> void:
-	ui.open("Encomenda de Nilo", "Uma faixa azul identifica o frete para Lunavale.")
+	ui.open_page("freight","Encomenda de Nilo", "Uma faixa azul identifica o frete para Lunavale.")
 	if Game.reward_receipts.has(RuiDepot.DELIVERY_RECEIPT):
 		ui.add_text("Nilo já recebeu a caixa. As outras cargas têm destinos diferentes.")
 	elif Game.flag(RuiDepot.PICKED_UP):
@@ -1855,7 +1903,7 @@ func _pick_up_rui_crate() -> void:
 	_save_story_update("Frete aceito · Leve a caixa à loja de sementes de Nilo em Lunavale.")
 
 func _show_nilo_receiving() -> void:
-	ui.open("Recebimento da loja", "Nilo deixa um espaço livre no balcão para as entregas.")
+	ui.open_page("freight","Recebimento da loja", "Nilo deixa um espaço livre no balcão para as entregas.")
 	if Game.reward_receipts.has(RuiDepot.DELIVERY_RECEIPT):
 		ui.add_text("A caixa de sementes de Rui está registrada. Nilo agradece a entrega.")
 	elif Game.flag(RuiDepot.PICKED_UP):
@@ -1879,7 +1927,7 @@ func _deliver_rui_crate() -> void:
 	_save_story_update("Frete concluído · " + Story.payment(Game, RuiDepot.DELIVERY_RECEIPT, Game.money - before))
 
 func _show_joana_stock() -> void:
-	ui.open("Caderno do posto", "Joana deixa as anotações perto das ervas.")
+	ui.open_page("freight","Caderno do posto", "Joana deixa as anotações perto das ervas.")
 	if Game.completed_sides.get(JoanaPost.REQUEST_ID, false):
 		ui.add_text("As cinco ervas que você trouxe estão no varal para secar. Separei as folhas mais cheirosas para o caldo de Dora.")
 	else:
@@ -1894,7 +1942,7 @@ func _at_community_table() -> bool:
 func _show_community_meal() -> void:
 	if not _at_community_table():
 		return
-	ui.open("Uma mesa para todos", "Mesa comunitária ao lado do poço")
+	ui.open_page("meal","Uma mesa para todos", "Mesa comunitária ao lado do poço")
 	var served := Game.community_portions_served()
 	if Game.flag("community"):
 		ui.add_text("3 de 3 ensopados servidos. Dora cuida da panela enquanto a vila mantém a passagem aberta.")
@@ -1904,7 +1952,7 @@ func _show_community_meal() -> void:
 		ui.add_text("%d de 3 ensopados servidos · %d na mochila" % [served, Game.count("stew")], 16, ui.GOLD)
 		ui.button("Servir um ensopado", _serve_community_meal, Game.count("stew") < 1)
 	else:
-		ui.add_text("A mesa será posta quando o pacto dos zeladores estiver registrado no Diário. Cada ensopado leva 1 nabo e 1 erva.")
+		ui.add_text("As travessas deixaram círculos claros na madeira. Há lugar para mais uma cadeira perto do poço.")
 	ui.button("Voltar à praça", ui.close)
 
 func _serve_community_meal() -> void:
@@ -1916,7 +1964,7 @@ func _serve_community_meal() -> void:
 	_show_community_meal()
 
 func _show_community_garden() -> void:
-	ui.open("Horta comunitária", "Dois canteiros a leste do poço.")
+	ui.open_page("garden","Horta comunitária", "Dois canteiros a leste do poço.")
 	var completed: bool = Game.completed_sides.has(CommunityGarden.GARDEN_REQUEST)
 	var stage := CommunityGarden.garden_stage(Game.day, int(Game.flags.get(CommunityGarden.GARDEN_PLANTED_DAY, 0)), completed)
 	match stage:
@@ -1957,7 +2005,7 @@ func _take_well_repair_kit(npc: Dictionary) -> void:
 	_save_story_update("Reparo aceito · Encaixe a abraçadeira na alça do balde da praça.")
 
 func _show_well_bucket() -> void:
-	ui.open("Balde da praça", "No lado sul do poço de Lunavale.")
+	ui.open_page("well","Balde da praça", "No lado sul do poço de Lunavale.")
 	if Game.reward_receipts.has(CommunityGarden.WELL_REPAIR_RECEIPT):
 		ui.add_text("A abraçadeira de cobre une as duas metades da alça. O balde volta a servir.")
 	elif Game.flag(CommunityGarden.WELL_KIT_ACCEPTED):
@@ -1986,7 +2034,7 @@ func _repair_well_bucket() -> void:
 	_save_story_update("Balde consertado · %s · %d XP de Mineração" % [payment, CommunityGarden.WELL_REPAIR_XP])
 
 func _show_davi_model() -> void:
-	ui.open("Maquete da passarela", "Davi deixou uma concha com água e duas peças de teste.")
+	ui.open_page("channels","Maquete da passarela", "Davi deixou uma concha com água e duas peças de teste.")
 	if Game.flag(DaviWorkshop.DRAWING_FLAG):
 		ui.add_text("Seu esboço está preso à planta. O vão sob as tábuas deixa a corrente levar folhas e girinos.")
 	else:
@@ -1996,7 +2044,7 @@ func _show_davi_model() -> void:
 	ui.button("Sair da maquete", ui.close)
 
 func _test_davi_channel(open_channel: bool) -> void:
-	ui.open("Maquete da passarela", "Você despeja a água pela cabeceira.")
+	ui.open_page("channels","Maquete da passarela", "Você despeja a água pela cabeceira.")
 	if open_channel:
 		ui.add_text("A água segue até a outra margem. A folha passa por baixo das tábuas sem encostar no apoio.")
 		ui.button("Prender o esboço à planta", _record_davi_sketch)
@@ -2051,7 +2099,7 @@ func _accept_davi_survey(npc: Dictionary) -> void:
 func _show_davi_survey_point(id: String) -> void:
 	var point: Dictionary = DaviWorkshop.SURVEY_POINTS[id]
 	var status := DaviWorkshop.survey_status(Game)
-	ui.open(point.label, "Ponto de vistoria · Brejo Manso")
+	ui.open_page("channels",point.label, "Ponto de vistoria · Brejo Manso")
 	ui.add_text(point.line)
 	if status == "offered":
 		ui.add_text("A faixa azul marca um ponto que Davi acompanha. A oficina fica na clareira ao norte.")
@@ -2095,7 +2143,7 @@ func _finish_davi_survey(npc: Dictionary) -> void:
 func _show_sora_observations() -> void:
 	var condition := SoraObservatory.condition(Game.minutes, Game.is_raining())
 	var entry: Dictionary = SoraObservatory.NOTES[condition]
-	ui.open("Caderno de Sora", "Observe o lago da margem ou pela janela do observatório.")
+	ui.open_page("stars","Caderno de Sora", "Observe o lago da margem ou pela janela do observatório.")
 	ui.add_text(entry.line)
 	var recorded := 0
 	for key: String in SoraObservatory.NOTES:
@@ -2115,7 +2163,7 @@ func _note_sora_observation(key: String) -> void:
 	_save_story_update("Observação anotada · " + str(SoraObservatory.NOTES[key].title))
 
 func _show_boat_routes() -> void:
-	ui.open("Quadro de travessias", "Nara registra o estado do píer. Gaspar anota o que trouxe para o reparo.")
+	ui.open_page("survey","Quadro de travessias", "Nara registra o estado do píer. Gaspar anota o que trouxe para o reparo.")
 	ui.add_text("Da oficina, siga pela margem para leste até o píer. As tábuas sustentam seus passos sobre a água. Para pescar, use a vara de Iara e lance a boia além da borda.")
 	if Game.completed_sides.get(BoatWorkshop.REQUEST_ID, false):
 		ui.add_text("Amarras reforçadas. Nara deixou a corda nova enrolada no lado leste do píer.")
@@ -2124,7 +2172,7 @@ func _show_boat_routes() -> void:
 	ui.button("Fechar o quadro", ui.close)
 
 func _show_lia_field_notes() -> void:
-	ui.open("Caderno de campo", "Rascunhos de Lia sobre os insetos do Bosque.")
+	ui.open_page("field","Caderno de campo", "Rascunhos de Lia sobre os insetos do Bosque.")
 	ui.add_text("Ao ver uma borboleta, aproxime-se e passe a rede por cima dela. Cada espécie registrada aparece aqui com uma anotação de Lia.")
 	for specimen: Dictionary in Content.SPECIES:
 		if specimen.category not in ["butterfly", "firefly"]:
@@ -2138,7 +2186,7 @@ func _show_lia_field_notes() -> void:
 	ui.button("Fechar o caderno", ui.close)
 
 func _show_field_exhibits() -> void:
-	ui.open("Vitrine do vale", "Arquivo de Amélia")
+	ui.open_page("archive","Vitrine do vale", "Arquivo de Amélia")
 	ui.add_text("O caderno documenta as espécies e a vitrine guarda uma relíquia dos mediadores.")
 	for series: String in FieldExhibits.SERIES:
 		var entry: Dictionary = FieldExhibits.SERIES[series]
@@ -2159,7 +2207,7 @@ func _submit_archive_exhibit(series: String) -> void:
 	ui.toast(result.message)
 
 func _show_amelia_records() -> void:
-	ui.open("Livro de registros", "Amélia separou as páginas que qualquer pessoa da vila pode consultar.")
+	ui.open_page("archive","Livro de registros", "Amélia separou as páginas que qualquer pessoa da vila pode consultar.")
 	ui.add_text("A ata mais antiga que restou marca o poço como ponto de encontro. Ao lado da lista de presentes, Amélia anotou os nomes de quem ficou sem voz.")
 	if Game.flag("lineage"):
 		ui.add_text("No pacto dos zeladores, seu sobrenome aparece junto de «manter os caminhos abertos, se aceitarem».")
@@ -2173,7 +2221,7 @@ func _show_amelia_records() -> void:
 	ui.button("Fechar o livro", ui.close)
 
 func _show_mara_specimens() -> void:
-	ui.open("Mostruário de Mara", "Duas peças repousam sobre feltro azul. Uma conserva uma fissura.")
+	ui.open_page("fabric","Mostruário de Mara", "Duas peças repousam sobre feltro azul. Uma conserva uma fissura.")
 	if Game.completed_sides.get(MaraWorkshop.REQUEST_ID, false):
 		ui.add_text("Mara comparou os quatro cristais entregues. A peça com a fissura mais longa sustentou a nota por mais tempo.")
 		ui.add_text("A etiqueta nova diz: «O corte segue a fissura. Ouça antes de escolher o lado.»")
@@ -2182,7 +2230,7 @@ func _show_mara_specimens() -> void:
 	ui.button("Fechar o mostruário", ui.close)
 
 func _show_quarry_ledger() -> void:
-	ui.open("Livro da Aurora", "Anotações de viagem de Otávio")
+	ui.open_page("ledger","Livro da Aurora", "Anotações de viagem de Otávio")
 	ui.add_text("Do posto, siga para leste até o guincho. Os trilhos sobem até a boca da mina, a nordeste.")
 	if Game.flag("talk_rony"):
 		ui.add_text("A entrada está aberta. Para voltar à superfície, procure a escadaria junto à parede norte.")
@@ -2217,7 +2265,7 @@ func _village_reply(npc: Dictionary) -> void:
 	var reply := "Um dia de cada vez. Se precisar de mim, estou por aqui." if npc.id == "celia" else "A gente começa pelo que tem conserto."
 	if npc.id == "celia" and (Game.quest_index == 1 or (Game.quest_index == 0 and Game.flag("e2_computer_memory"))):
 		if not Game.flag(Story.HARVEST_ACCEPTED):
-			reply = "Guardei sementes de nabo e um regador pra você. Escolha um pedaço livre da fazenda, plante três nabos e cuide da rega. Quando colher, venha me contar como saiu a primeira safra."
+			reply = "Quer plantar três nabos na fazenda? Separei as sementes e um regador pra você. Regue todo dia. Quando colher, venha me contar."
 			choices.append({"label":"Aceitar o pedido dos três nabos","callback":_accept_first_harvest})
 		elif Game.quest_index == 1 and Game.quest_ready():
 			reply = "E então, saíram os três nabos? Quero saber se a terra ali ainda dá conta."
@@ -2286,25 +2334,35 @@ func _report_first_harvest() -> void:
 	Game.set_flag(Story.HARVEST_REPORTED)
 	ui.close()
 
+func _journal_extras(_callbacks: Dictionary, _back: Callable) -> void:
+	pass
+
+func _journal_return(on_back:Callable,tab:String)->void:
+	show_journal(on_back)
+	if ui.crafted_ui:
+		var last:=ui.panel.find_child("Action_"+tab,true,false) as Control
+		if last:last.call_deferred("grab_focus")
+
 func show_journal(on_back: Callable = Callable()) -> void:
 	var quest := Game.current_quest()
-	var return_to_journal := func(): show_journal(on_back)
 	var birthdays := PackedStringArray()
 	for npc: Dictionary in Content.NPCS:
 		if (npc.id != "clovis" or Game.clovis) and Game.birthday(npc.id):
 			birthdays.append(npc.name)
 	var objective := story_objective()
 	var callbacks := {
-		"requests":func(): _show_requests("",return_to_journal,false),
-		"history":func(): _show_story_history(return_to_journal),
-		"people":func(): show_people("celia",return_to_journal),
-		"map":func(): show_map(return_to_journal),
+		"requests":func(): _show_requests("",_journal_return.bind(on_back,"requests"),false),
+		"history":func(): _show_story_history(_journal_return.bind(on_back,"history")),
+		"people":func(): show_people("celia",_journal_return.bind(on_back,"people")),
+		"map":func(): show_map(_journal_return.bind(on_back,"map")),
 	}
 	if objective.is_empty():
 		objective = str(quest.get("objective",""))
 		if Game.quest_ready():
 			callbacks.complete = _record_story_page
+	_journal_extras(callbacks, _journal_return.bind(on_back,"mail"))
 	ui.show_story_journal({
+		"chapter_index":Game.quest_index,
 		"chapter":"Capítulo %d de %d" % [mini(Game.quest_index+1,18),18],
 		"title":str(quest.title),"description":str(quest.get("description","")),
 		"objective":objective,"hint":quest_hint(),
@@ -2320,7 +2378,7 @@ func _record_story_page() -> void:
 	Game.complete_quest()
 
 func _show_lunavale_epilogue() -> void:
-	ui.open("O lugar de ficar", "Lunavale continua · campanha concluída")
+	ui.open_page("finale","O lugar de ficar", "Lunavale continua · campanha concluída")
 	ui.add_text("Célia volta aos canteiros com as janelas abertas. Dora encontra outra panela para quem chegar tarde. Rony muda a patrulha para passar pelo poço.")
 	ui.add_text("Carta de Célia", 18, ui.GOLD)
 	ui.add_text("Não há urgência. Ainda há caminhos.")
@@ -2328,7 +2386,16 @@ func _show_lunavale_epilogue() -> void:
 	ui.button("Voltar a Lunavale", ui.close)
 
 func _show_story_history(on_back: Callable) -> void:
-	ui.open("Missões concluídas","Capítulos que você já viveu em Lunavale.",on_back)
+	if ui.crafted_ui:
+		var entries:Array[Dictionary]
+		for index:int in mini(Game.quest_index,Content.QUESTS.size()):
+			var key:="quest:%d"%index
+			var payment:=Story.payment(Game,key,Game.QUEST_REWARD_MONEY) if Game.reward_receipts.has(key) else ""
+			entries.append({"index":index,"title":Content.QUESTS[index].title,"paid":payment})
+		var epilogue:Callable=_show_lunavale_epilogue if expanded_exteriors and Game.quest_index>=Content.QUESTS.size() and Game.flag("home") else Callable()
+		preload("res://scripts/interface/escrita/archive.gd").history(ui,entries,epilogue,on_back)
+		return
+	ui.open_page("journal","Missões concluídas","Capítulos que você já viveu em Lunavale.",on_back)
 	if expanded_exteriors and Game.quest_index >= Content.QUESTS.size() and Game.flag("home"):
 		ui.add_text("Carta de Célia · Não há urgência. Ainda há caminhos.", 16, ui.GOLD)
 		ui.button("Rever o epílogo", _show_lunavale_epilogue)
@@ -2345,140 +2412,30 @@ func _show_story_history(on_back: Callable) -> void:
 func show_sides(npc_id: String = "", on_back: Callable = Callable()) -> void:
 	_show_requests(npc_id,on_back,true)
 
-func _show_requests(npc_id: String, on_back: Callable, show_offers: bool) -> void:
+func _show_requests(npc_id: String, on_back: Callable, show_offers: bool, focus: String = "") -> void:
 	var title := "Meus pedidos" if not show_offers else ("Mural da praça" if npc_id.is_empty() else "Pedidos de " + str(_person(npc_id).name))
-	ui.open(title,"Confira os objetivos e quem recebe cada entrega.",on_back)
-	var shown := 0
-	for request: Dictionary in Content.SIDE_QUESTS:
-		if not npc_id.is_empty() and request.npc != npc_id:
-			continue
-		var status := Story.request_status(Game,request)
-		if status == "offered" and not show_offers:
-			continue
-		shown += 1
-		var requester: String = _person(request.npc).name
-		var caption: String = {"offered":"Disponível","accepted":"Em andamento","ready":"Pronto para entregar","completed":"Concluído"}[status]
-		ui.add_text("%s · %s" % [caption,request.title],18,ui.GOLD)
-		ui.add_text("%s · %s" % [requester,request.description],14)
-		var experience := "%d XP de %s" % [Game.SIDE_REQUEST_XP, Game.skill_name(str(request.xp_skill))]
-		if status == "completed":
-			if Game.reward_receipts.has("side:" + str(request.id)):
-				var payment := Story.payment(Game, "side:" + str(request.id), int(request.reward))
-				ui.add_text("%s · %s" % [payment, experience], 14)
-			if expanded_exteriors and request.id == CommunityGarden.GARDEN_REQUEST:
-				ui.add_text("A horta foi reaberta a leste do poço, na praça de Lunavale.", 14)
-			continue
-		ui.add_text("%d/%d · %s · Recompensa de %d ouros e %s" % [mini(Game.count(request.item),int(request.amount)),
-			int(request.amount),Game.item_name(request.item),int(request.reward),experience],14,ui.MUTED)
-		if status == "offered":
-			ui.button("Aceitar · " + str(request.title),_accept_request.bind(request,npc_id,on_back))
-		elif status == "ready" and npc_id == request.npc:
-			ui.button("Entregar a " + requester,_deliver_request.bind(request,npc_id,on_back))
-		elif status == "ready":
-			ui.add_text("Leve os materiais a " + requester + ".",14)
-		if expanded_exteriors and npc_id.is_empty() and status in ["accepted", "ready"]:
-			var presence := npc_presence(_person(request.npc))
-			ui.add_text("%s · %s" % [presence.location, presence.activity], 14)
-	if expanded_exteriors and npc_id.is_empty() and not show_offers:
-		if Game.reward_receipts.has(RuiDepot.DELIVERY_RECEIPT):
-			shown += 1
-			ui.add_text("Concluído · Frete de Rui", 18, ui.GOLD)
-			ui.add_text("Caixa de sementes recebida na loja de Nilo em Lunavale.", 14)
-		elif Game.flag(RuiDepot.PICKED_UP):
-			shown += 1
-			ui.add_text("Em andamento · Frete de Rui", 18, ui.GOLD)
-			ui.add_text("Leve a caixa de Pedra Clara ao balcão de recebimento da loja de Nilo, na praça de Lunavale. Recompensa de %d ouros." % RuiDepot.FARE, 14)
-	if expanded_exteriors and npc_id.is_empty() and not show_offers and Game.flag(PostOffice.ACCEPTED):
-		shown += 1
-		if Game.flag(PostOffice.ACKNOWLEDGED):
-			ui.add_text("Concluído · Carta para Gaspar", 18, ui.GOLD)
-			ui.add_text("O livro do correio recebeu a confirmação do Lago Sereno.", 14)
-		elif Game.flag(PostOffice.POSTED):
-			ui.add_text("Carimbo disponível · Carta para Gaspar", 18, ui.GOLD)
-			ui.add_text("Registre o carimbo no livro do correio em Lunavale.", 14)
-		else:
-			ui.add_text("Em trânsito · Carta para Gaspar", 18, ui.GOLD)
-			ui.add_text("Deposite a carta lacrada na caixa ao sul da oficina de barcos e redes, no Lago Sereno.", 14)
-	if expanded_exteriors and npc_id.is_empty() and not show_offers:
-		shown += _add_fieldwork_to_journal()
-		if Game.flag(CommunityGarden.WELL_KIT_ACCEPTED):
-			shown += 1
-			_add_well_repair_to_journal()
-		if Game.flag(DaviWorkshop.SURVEY_ACCEPTED):
-			shown += 1
-			_add_davi_survey_to_journal()
-	if shown == 0:
-		ui.add_text("Nenhum pedido anotado aqui.")
+	var records:=preload("res://scripts/story_orders.gd").records(self,Game,npc_id,show_offers)
+	for slip:Dictionary in records:
+		if ui.crafted_ui:slip.portrait=_album_portrait(slip.owner)
+		if slip.verb=="accept":slip.action=_accept_request.bind(slip.request,npc_id,on_back)
+		elif slip.verb=="deliver":slip.action=_deliver_request.bind(slip.request,npc_id,on_back)
+	if ui.crafted_ui:
+		preload("res://scripts/interface/escrita/requests.gd").present(ui,title,records,show_offers,focus,on_back)
+		return
+	ui.open_page("journal",title,"Confira os objetivos e quem recebe cada entrega.",on_back)
+	if records.is_empty():ui.add_text("Nenhum pedido anotado aqui.")
+	for slip:Dictionary in records:
+		ui.add_text("%s · %s"%[slip.mark,slip.title],18,ui.GOLD)
+		for line:Array in slip.details:
+			ui.add_text(line[0],14,ui.MUTED if line[1]=="faded" else ui.INK)
+		if not str(slip.caption).is_empty():ui.button(slip.caption,slip.action)
 	ui.button("Voltar" if on_back.is_valid() else "Voltar ao mundo",ui.cancel_modal)
-
-func _add_fieldwork_to_journal() -> int:
-	var shown := 0
-	if Game.flag(School.STARTED):
-		shown += 1
-		var count := School.recorded_count(Game)
-		var done := Game.flag(School.FINISHED)
-		var status := "Concluído" if done else ("Pronto para entregar" if count == School.MARKS.size() else "Em andamento")
-		ui.add_text("%s · Observação da praça" % status, 18, ui.GOLD)
-		ui.add_text("Pedido de Téo · Escola Comunitária", 14)
-		if done:
-			ui.add_text("O desenho corrigido ficou na parede da escola.", 14)
-		elif count == School.MARKS.size():
-			ui.add_text("Deixe as anotações no caderno de Téo, na Escola Comunitária.", 14)
-		else:
-			ui.add_text("%d/%d marcas anotadas. Procure junto ao poço e à mesa comunitária." % [count, School.MARKS.size()], 14)
-	if Game.flag(SolShelter.SURVEY_STARTED):
-		shown += 1
-		var count := SolShelter.recorded_count(Game)
-		var done := Game.flag(SolShelter.CHART_READY)
-		var status := "Concluído" if done else ("Pronto para entregar" if count == SolShelter.SURVEY_MARKS.size() else "Em andamento")
-		ui.add_text("%s · Carta do Bosque" % status, 18, ui.GOLD)
-		ui.add_text("Pedido de Sol · Abrigo cartográfico no Bosque dos Sussurros", 14)
-		if done:
-			ui.add_text("A legenda revisada está em Mapa e caminhos.", 14)
-		elif count == SolShelter.SURVEY_MARKS.size():
-			ui.add_text("Volte à carta na mesa do abrigo de Sol para registrar as direções.", 14)
-		else:
-			ui.add_text("%d/%d marcos conferidos. Procure junto à figueira e no ramal oeste." % [count, SolShelter.SURVEY_MARKS.size()], 14)
-	return shown
-
-func _add_well_repair_to_journal() -> void:
-	var done: bool = Game.reward_receipts.has(CommunityGarden.WELL_REPAIR_RECEIPT)
-	ui.add_text("%s · %s" % ["Concluído" if done else "Em andamento", CommunityGarden.WELL_REPAIR_TITLE], 18, ui.GOLD)
-	ui.add_text("Pedido de Bento · Poço da praça de Lunavale", 14)
-	if done:
-		ui.add_text("A abraçadeira ficou na alça. O balde volta a servir.", 14)
-		var payment := Story.payment(Game, CommunityGarden.WELL_REPAIR_RECEIPT, CommunityGarden.WELL_REPAIR_FARE)
-		ui.add_text("%s · %d XP de Mineração" % [payment, CommunityGarden.WELL_REPAIR_XP], 14, ui.GOLD)
-	else:
-		ui.add_text("Vá ao lado sul do poço e prenda a abraçadeira de Bento na alça do balde.", 14)
-		ui.add_text("Recompensa de %d ouros e %d XP de Mineração." % [CommunityGarden.WELL_REPAIR_FARE, CommunityGarden.WELL_REPAIR_XP], 14, ui.MUTED)
-
-func _add_davi_survey_to_journal() -> void:
-	var status := DaviWorkshop.survey_status(Game)
-	var caption: String = {"accepted": "Em andamento", "ready": "Pronto para entregar", "completed": "Concluído"}[status]
-	ui.add_text("%s · %s" % [caption, DaviWorkshop.SURVEY_TITLE], 18, ui.GOLD)
-	ui.add_text("Pedido de Davi · Brejo Manso", 14)
-	if status == "completed":
-		ui.add_text("Relatório entregue a Davi. As réguas de cheia estão instaladas nos dois pontos.", 14)
-		var payment := Story.payment(Game, DaviWorkshop.SURVEY_RECEIPT, DaviWorkshop.SURVEY_FARE)
-		ui.add_text("%s · %d XP de Natureza" % [payment, DaviWorkshop.SURVEY_XP], 14, ui.GOLD)
-	elif status == "ready":
-		var presence := npc_presence(_person(DaviWorkshop.OWNER))
-		ui.add_text("Entregue o relatório a Davi. %s · %s." % [presence.location, presence.activity], 14)
-	else:
-		ui.add_text("%d/%d pontos anotados. Use as estacas com faixa azul." % [
-			DaviWorkshop.surveyed_count(Game), DaviWorkshop.SURVEY_POINTS.size()], 14)
-		for id: String in DaviWorkshop.SURVEY_POINTS:
-			if not Game.flag(DaviWorkshop.survey_mark(id)):
-				ui.add_text(str(DaviWorkshop.SURVEY_POINTS[id].hint), 14)
-	if status != "completed":
-		ui.add_text("Recompensa de %d ouros e %d XP de Natureza." % [DaviWorkshop.SURVEY_FARE, DaviWorkshop.SURVEY_XP], 14, ui.MUTED)
 
 func _accept_request(request: Dictionary, npc_id: String, on_back: Callable) -> void:
 	if Story.request_status(Game,request) != "offered":
 		return
 	Game.set_flag(Story.request_flag(request.id))
-	_show_requests(npc_id,on_back,true)
+	_show_requests(npc_id,on_back,true,request.id)
 	_save_story_update("Pedido aceito · " + str(request.title))
 
 func _deliver_request(request: Dictionary, npc_id: String, on_back: Callable) -> void:
@@ -2496,7 +2453,7 @@ func _deliver_request(request: Dictionary, npc_id: String, on_back: Callable) ->
 			_refresh_quarry_handrail()
 		elif expanded_exteriors and request.id == BoatWorkshop.REQUEST_ID:
 			world.queue_redraw()
-		_show_requests(npc_id,on_back,true)
+		_show_requests(npc_id,on_back,true,request.id)
 		sfx("quest")
 		_save_story_update("Concluído · %s · %s" % [request.title,Story.payment(Game,"side:" + str(request.id),Game.money-before)])
 
@@ -2523,7 +2480,7 @@ func _draw() -> void:
 	if world != null and world.is_abyss_expedition():
 		for marker: Dictionary in world.interactions:
 			if marker.id == "abyss_end":
-				AbyssVisuals.draw_final_landmark(self, marker.pos, world.data.biome, _abyss_final_secured())
+				_draw_abyss_last(marker)
 	if started and expanded_exteriors and world != null and world.region == "stone":
 		for marker: Dictionary in world.interactions:
 			if marker.id == "abyss_logbook":

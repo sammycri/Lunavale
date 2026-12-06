@@ -14,7 +14,7 @@ const EVENTS := [
 	{
 		"id": "marsh_vigil", "name": "Vigília do Brejo", "day": 11,
 		"region": "marsh", "location": "Passarela do Brejo Manso", "opens": 960, "closes": 1260,
-		"activity": "Observação de insetos com Rony ao longo da passarela.",
+		"activity": "Observação de insetos e registros no caderno da passarela.",
 	},
 	{
 		"id": "root_celebration", "name": "Celebração das Raízes", "day": 13,

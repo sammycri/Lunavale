@@ -1,0 +1,540 @@
+{
+  "id": "broth",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 124,
+  "events": 108,
+  "poses": 36,
+  "dialogue_pages": [
+    {
+      "id": "broth",
+      "only_dialogue": false,
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a cozinha",
+        "Por que guardar a última?",
+        "Até mais"
+      ],
+      "name": "fala_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Joana, senta. Já vi você passar com essa tigela vazia três vezes.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a cozinha",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "A Joana vai dando a vez dela pra cada um que chega com frio. A gente teve que inventar uma vez que não dá pra passar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da casa da margem",
+        "Esse lugar está guardado?",
+        "Até mais"
+      ],
+      "name": "fala_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Senta aqui. O vento passa por baixo da tábua e o calor da panela vem por cima.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da casa da margem",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Apontei esse lugar pra Joana e ela foi buscar uma manta pra quem ia sentar. Pus a manta aqui, também.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelo posto",
+        "Quem vai levar a sua?",
+        "Até mais"
+      ],
+      "name": "fala_joana",
+      "screen": "village_conversation",
+      "words": [
+        "Joana",
+        "Depois eu como. Primeiro vou ver quem tá com as duas mãos ocupadas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelo posto",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_joana",
+      "screen": "village_conversation",
+      "words": [
+        "Joana",
+        "Olha, eu tô com as duas mãos livres. Isso aqui vai durar pouco. Se vier uma porção agora, é minha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da passarela",
+        "O banco tem conserto?",
+        "Até mais"
+      ],
+      "name": "fala_davi",
+      "screen": "village_conversation",
+      "words": [
+        "Davi",
+        "Toda vez que a Joana chega perto, alguém levanta e o banco manca. Vou dar um jeito.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da passarela",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_davi",
+      "screen": "village_conversation",
+      "words": [
+        "Davi",
+        "Já tem. Tive que sentar pra ver se deu certo. Se eu ficar um pouco, é por causa da vistoria.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Ouvir o relato de Rony",
+        "E o discurso?",
+        "Até mais"
+      ],
+      "name": "fala_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Preparei umas palavras. Tinha uma parte sobre coragem. Aí levantaram a tampa da panela.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Ouvir o relato de Rony",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "A Ema quer que eu faça um brinde. Só preciso ensaiar mais um gole.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "observed_minutes": 1005,
+      "people": {
+        "davi": 960,
+        "dora": 960,
+        "ema": 960,
+        "joana": 960,
+        "rony": 1005
+      },
+      "year": 1
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a cozinha",
+        "Por que guardar a última?",
+        "Até mais"
+      ],
+      "name": "obra_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Todo mundo recebeu o que pediu. Inclusive uma que jurava que tava sem fome.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a cozinha",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "A Joana vai dando a vez dela pra cada um que chega com frio. A gente teve que inventar uma vez que não dá pra passar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da casa da margem",
+        "Esse lugar está guardado?",
+        "Até mais"
+      ],
+      "name": "obra_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Pus a sua porção bem no meio do trançado. Ficou uma roda escura na fibra. Gosto quando fica.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da casa da margem",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Apontei esse lugar pra Joana e ela foi buscar uma manta pra quem ia sentar. Pus a manta aqui, também.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelo posto",
+        "Ficou do seu gosto?",
+        "Até mais"
+      ],
+      "name": "obra_joana",
+      "screen": "village_conversation",
+      "words": [
+        "Joana",
+        "Três conchas. Fiquei contando quantas pessoas dava pra servir. Aí provei, e perdi a conta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelo posto",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_joana",
+      "screen": "village_conversation",
+      "words": [
+        "Joana",
+        "Minha mãe cortava a cebolinha assim, bem miúda. Sempre ficava um pedacinho na ponta do meu nariz.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da passarela",
+        "O banco tem conserto?",
+        "Até mais"
+      ],
+      "name": "obra_davi",
+      "screen": "village_conversation",
+      "words": [
+        "Davi",
+        "Seu caldo chegou inteiro. Banco firme. Vou deixar do jeito que tá.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da passarela",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_davi",
+      "screen": "village_conversation",
+      "words": [
+        "Davi",
+        "Já tem. Tive que sentar pra ver se deu certo. Se eu ficar um pouco, é por causa da vistoria.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Ouvir o relato de Rony",
+        "E o discurso?",
+        "Até mais"
+      ],
+      "name": "obra_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Eu tinha um discurso pronto. Ouvi a Joana puxar o banco e guardei o papel.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Ouvir o relato de Rony",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "A Ema quer que eu faça um brinde. Só preciso ensaiar mais um gole.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a vila",
+        "Ficar com Joana",
+        "Outra hora"
+      ],
+      "name": "oferta",
+      "screen": "village_conversation",
+      "words": [
+        "Joana",
+        "Ainda tô pensando no seu caldo. Posso contar uma coisa?",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Guardar lembrança",
+        "Voltar"
+      ],
+      "name": "resposta",
+      "screen": "village_conversation",
+      "words": [
+        "Joana",
+        "Quando fui lavar a tigela, reparei que ela tinha meu nome no fundo. Sei quem escreveu, só pela letra.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a cozinha",
+        "Por que guardar a última?",
+        "Até mais"
+      ],
+      "name": "segundo_ano",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "A Joana devolveu sua tigela com o nome dela no fundo. Reservei a mesma pra hoje.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_dora.png",
+      "kind": "scene",
+      "minute": 960,
+      "present": [
+        "dora",
+        "ema",
+        "joana",
+        "davi"
+      ]
+    },
+    {
+      "file": "grupo_ema.png",
+      "kind": "scene",
+      "minute": 960,
+      "present": [
+        "dora",
+        "ema",
+        "joana",
+        "davi"
+      ]
+    },
+    {
+      "file": "grupo_joana.png",
+      "kind": "scene",
+      "minute": 960,
+      "present": [
+        "dora",
+        "ema",
+        "joana",
+        "davi"
+      ]
+    },
+    {
+      "file": "grupo_davi.png",
+      "kind": "scene",
+      "minute": 960,
+      "present": [
+        "dora",
+        "ema",
+        "joana",
+        "davi"
+      ]
+    },
+    {
+      "file": "grupo_rony.png",
+      "kind": "scene",
+      "minute": 1005,
+      "present": [
+        "dora",
+        "ema",
+        "joana",
+        "davi",
+        "rony"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 1005,
+      "present": [
+        "dora",
+        "ema",
+        "joana",
+        "davi",
+        "rony"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        716.0,
+        619.0
+      ],
+      "id": "dora",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.1,
+        0.19,
+        0.21,
+        0.86,
+        0.27,
+        0.35
+      ]
+    },
+    {
+      "foot": [
+        583.0,
+        670.0
+      ],
+      "id": "ema",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.45,
+        0.17,
+        0.29,
+        0.43,
+        0.31,
+        0.23
+      ]
+    },
+    {
+      "foot": [
+        779.0,
+        684.0
+      ],
+      "id": "joana",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.69,
+        0.26,
+        0.32,
+        1.08,
+        0.41,
+        0.22
+      ]
+    },
+    {
+      "foot": [
+        688.0,
+        681.0
+      ],
+      "id": "davi",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.31,
+        0.17,
+        0.26,
+        0.47,
+        0.19,
+        0.33
+      ]
+    },
+    {
+      "foot": [
+        914.0,
+        630.0
+      ],
+      "id": "rony",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        1.86,
+        0.19,
+        0.23,
+        0.51,
+        0.18,
+        0.44
+      ]
+    },
+    {
+      "foot": [
+        779.0,
+        684.0
+      ],
+      "id": "joana_sentada",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        3.06,
+        0.26,
+        0.29,
+        1.12,
+        0.46,
+        0.36
+      ]
+    }
+  ],
+  "trip_checks": 498,
+  "slots": 99,
+  "disk_reload": 21,
+  "closest": 41.3400535583496,
+  "atlas_sha256": "0edcb675c1a4f9ef1a5620f46d8d965d93bc7021fc31fecfcaeaf5c8bb3fd9e2"
+}

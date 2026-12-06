@@ -1,0 +1,187 @@
+diff --git a/scripts/e3_resident_stride.gd b/scripts/e3_resident_stride.gd
+--- a/scripts/e3_resident_stride.gd
++++ b/scripts/e3_resident_stride.gd
+@@ -2,6 +2,8 @@
+ ## Keeps an authored gait's phase and planted foot through a route change.
+ 
+ const Routines := preload("res://scripts/vertical_slice_routines.gd")
++const GaitPages := preload("res://scripts/gait_pages.gd")
++const GaitBank := preload("res://scripts/gait_bank.gd")
+ const Footing := preload("res://scripts/resident_footing.gd")
+ const ART := "res://assets/art/e3_resident_stride/"
+ const OPTIONAL_ART := {
+@@ -37,12 +39,18 @@
+ var actors: Dictionary = {}
+ var active: Dictionary = {}
+ var footing: Dictionary = {}
++var _pages: Dictionary = {}
+ var _display_heights: Dictionary = {}
+ 
+ func load_art() -> void:
+ 	_load_pack(ART)
+ 
+ func _load_pack(folder: String) -> bool:
++	var id_from_path: String = folder.trim_suffix("/").get_file().trim_prefix("e3_")
++	var runtime := "res://runtime_stride_bands/" + id_from_path + ".res"
++	if OPTIONAL_ART.has(id_from_path) and ResourceLoader.exists(runtime):
++		if _prepare_pages(id_from_path,runtime):
++			return true
+ 	var data: Variant = JSON.parse_string(FileAccess.get_file_as_string(folder + "stride.json"))
+ 	var atlas_texture := load(folder + "poses.png") as Texture2D
+ 	var atlas := atlas_texture.get_image() if atlas_texture != null else null
+@@ -69,6 +77,38 @@
+ 	start_phase = int(data.start_phase)
+ 	return true
+ 
++func _prepare_pages(id: String, path: String) -> bool:
++	var pack := load(path) as GaitPages
++	if not pack or pack.info.get("actor") != id or pack.format_version != GaitPages.FORMAT:
++		return false
++	var data: Dictionary = pack.info
++	if stride > 0 and (stride != int(data.stride_pixels) or start_phase != int(data.start_phase) or native_height != float(data.native_height)):
++		return false
++	var bank := GaitBank.new()
++	bank.archive = pack
++	_pages[id] = bank
++	actors[id] = {}
++	footing[id] = Footing.new()
++	native_height = float(data.native_height)
++	stride = int(data.stride_pixels)
++	start_phase = int(data.start_phase)
++	_display_heights.merge(data.get("display_heights", {}), true)
++	return true
++
++func _use_page(id: String, heading: String) -> void:
++	var bank: GaitBank = _pages.get(id)
++	if not bank or bank.current == heading:
++		return
++	var page := bank.acquire(heading)
++	if page.is_empty():
++		return
++	var atlas: Image = page.image
++	var plan := {"atlas_size": [atlas.get_width(),atlas.get_height()], "outline": [0,0,0,255],
++		"use_source_sole_palette": true, "protect_ground_contact": true}
++	footing[id].configure(plan,atlas)
++	actors[id] = {heading:page.clip}
++	_textures[id] = page.texture
++
+ func clear() -> void:
+ 	active.clear()
+ 	_update_optional_art({}, "")
+@@ -95,12 +135,15 @@
+ 			active.erase(id)
+ 			actors.erase(id)
+ 			footing.erase(id)
++			_pages.erase(id)
+ 			_textures.erase(id)
+ 			_display_heights.erase(id)
+ 
+ func update_resident(id: String, state: Dictionary, heading: String, delta: float) -> void:
+-	var clip: Dictionary = actors[id].get(heading, {})
+ 	var track: Dictionary = active.get(id, {})
++	var direction: String = track.get("heading",heading) if not state.moving else heading
++	_use_page(id, direction)
++	var clip: Dictionary = actors[id].get(direction, {})
+ 	if clip.is_empty():
+ 		active.erase(id)
+ 		return
+@@ -166,7 +209,7 @@
+ 	var cell: Dictionary = track.pose
+ 	var visual := {}
+ 	if shift != Vector2i.ZERO:
+-		if track.get("visual_layer", {}) == cell.layer and track.get("shift") == shift:
++		if track.get("visual_heading","") == track.heading and track.get("visual_layer", {}) == cell.layer and track.get("shift") == shift:
+ 			visual = track.visual
+ 		else:
+ 			visual = footing[id].compose_layer(track.heading, cell.layer, shift)
+@@ -176,6 +219,7 @@
+ 			shift = Vector2i.ZERO
+ 			visual = {}
+ 	track.shift = shift
++	track.visual_heading = track.heading
+ 	track.visual_layer = cell.layer
+ 	track.visual = visual
+ 	track.contact = project_contact(id, track.position, cell, shift)
+@@ -190,8 +234,12 @@
+ 	return float(_display_heights.get(id, DISPLAY_HEIGHT)) / native_height
+ 
+ func idle_pose(id: String, heading: String) -> Dictionary:
++	_use_page(id, heading)
+ 	var views: Dictionary = actors.get(id, {})
+ 	return views.get(heading, {}).get("idle", {})
+ 
+ func pose(id: String) -> Dictionary:
+-	return active.get(id, {}).get("pose", {})
++	var track: Dictionary = active.get(id, {})
++	if not track.is_empty():
++		_use_page(id,track.heading)
++	return track.get("pose", {})
+diff --git a/scripts/gait_pages.gd b/scripts/gait_pages.gd
+new file mode 100644
+--- /dev/null
++++ b/scripts/gait_pages.gd
+@@ -0,0 +1,33 @@
++extends Resource
++## An archival copy of authored gait records and exact imported RGBA pixels,
++## grouped by direction. The generator keeps the originals as source.
++const FORMAT := 1
++const MAX_PIXEL_BYTES := 8388608
++const MAX_METADATA_BYTES := 4194304
++@export var format_version := FORMAT
++@export var info: Dictionary = {}
++@export var pages: Dictionary = {}
++
++func open(heading: String) -> Dictionary:
++	if format_version != FORMAT or not pages.has(heading):
++		return {}
++	var stored: Dictionary = pages[heading]
++	var dims: Vector2i = stored.size
++	var size: int = dims.x * dims.y * 4
++	var length: int = stored.length
++	if dims.x <= 0 or dims.y <= 0 or size > MAX_PIXEL_BYTES or length <= 0 or length > MAX_METADATA_BYTES:
++		return {}
++	var pixels: PackedByteArray = stored.image
++	var rgba := pixels.decompress(size, FileAccess.COMPRESSION_ZSTD)
++	if rgba.size() != size:
++		return {}
++	var packed: PackedByteArray = stored.clip
++	var data := packed.decompress(length, FileAccess.COMPRESSION_ZSTD)
++	if data.size() != length:
++		return {}
++	var clip: Variant = bytes_to_var(data)
++	if not clip is Dictionary:
++		return {}
++	var atlas := Image.create_from_data(dims.x, dims.y, false, Image.FORMAT_RGBA8, rgba)
++	return {"image":atlas, "clip":clip}
++
+diff --git a/scripts/gait_bank.gd b/scripts/gait_bank.gd
+new file mode 100644
+--- /dev/null
++++ b/scripts/gait_bank.gd
+@@ -0,0 +1,26 @@
++extends RefCounted
++## Keep at most two atlas strips for a resident in the current region.
++## The foot solver belongs to the resident and persists through page changes.
++const Archive := preload("res://scripts/gait_pages.gd")
++const MAX_PAGES := 2
++
++var archive: Archive
++var current: String
++var _entries: Dictionary = {}
++var _recent: Array[String] = []
++
++
++func acquire(heading: String) -> Dictionary:
++	if not _entries.has(heading):
++		var page := archive.open(heading)
++		if page.is_empty():
++			return {}
++		page["texture"] = ImageTexture.create_from_image(page.image)
++		_entries[heading] = page
++	_recent.erase(heading)
++	_recent.append(heading)
++	while _recent.size() > MAX_PAGES:
++		_entries.erase(_recent.pop_front())
++	current = heading
++	return _entries[heading]
++

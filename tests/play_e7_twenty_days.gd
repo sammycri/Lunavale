@@ -437,7 +437,7 @@ func _fair(driver: Driver) -> bool:
 	if not ReturnFair.completed(game) or not await driver.walk_to(Vector2(857,749)) or not await _capture("feira_montada"):
 		return false
 	for resident: String in ["celia", "bento"]:
-		var subject := "canela" if resident == "celia" else "dobradiça"
+		var subject:String=preload("res://scripts/festivals/roles/traditions.gd").PEOPLE[ReturnFair.ID][resident].done
 		if not await _speak_to_resident(driver, resident) or not _check(_panel_contains(driver.main, subject), "Conversa de feira com " + resident):
 			return false
 		if not await _capture("conversa_na_feira_" + resident):

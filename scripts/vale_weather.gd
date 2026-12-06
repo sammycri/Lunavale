@@ -60,6 +60,10 @@ static func frosted(texture: Texture2D, source_path: String) -> Texture2D:
 	return result
 
 static func draw_ground(canvas: CanvasItem, world: Node, view: Rect2, time: float, kind: String, reduced: bool) -> void:
+	# New outdoor paintings accumulate snow and animate wet patches in
+	# their own material. The separate precipitation layer still draws.
+	if world.has_method("has_painted_terrain") and world.has_painted_terrain():
+		return
 	if kind not in ["rain", "snow"]:
 		return
 	var profile := 90 if kind == "snow" else 74

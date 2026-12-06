@@ -1,0 +1,392 @@
+{
+  "id": "light_night",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 91,
+  "events": 88,
+  "poses": 12,
+  "dialogue_pages": [
+    {
+      "id": "light_night",
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A ponta branca ajuda?",
+        "Até mais"
+      ],
+      "name": "montagem_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Pintei a boia metade de branco. Quero saber se vou enxergar a ponta quando a luz cair na água.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Quanto tempo ela dura?",
+        "Até mais"
+      ],
+      "name": "montagem_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "A vela ainda tá no abrigo da minha mão. Quando a margem escurecer eu levo pra ponta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "arrival": {
+        "iara": true,
+        "nara": true
+      },
+      "mesh": {
+        "iara": {
+          "at": [
+            1234.0,
+            660.0
+          ],
+          "conflicts": {},
+          "open": 96,
+          "person": 96,
+          "south": true,
+          "wanted": [
+            1234.0,
+            660.0
+          ]
+        },
+        "nara": {
+          "at": [
+            1147.0,
+            661.0
+          ],
+          "conflicts": {},
+          "open": 96,
+          "person": 96,
+          "south": true,
+          "wanted": [
+            1147.0,
+            661.0
+          ]
+        }
+      },
+      "minute": 1021
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A ponta branca ajuda?",
+        "Até mais"
+      ],
+      "name": "fala_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Depois da primeira luz tem água escura. É lá que eu olho pra ver a boia sumir.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Ajuda até passar por uma luz. Aí aparecem duas boias. Uma eu sinto aqui, na ponta do dedo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Quanto tempo ela dura?",
+        "Até mais"
+      ],
+      "name": "fala_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Vou baixar um pouco a lanterna. O reflexo comprido atrapalha quem tá de olho na linha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Até a última pessoa voltar por essa tábua. Pus uma vela inteira de reserva no bolso.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A ponta branca ajuda?",
+        "Até mais"
+      ],
+      "name": "obra_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Seu peixe passou debaixo da luz. Parecia que tinha levado o pavio aceso nas costas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Ajuda até passar por uma luz. Aí aparecem duas boias. Uma eu sinto aqui, na ponta do dedo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Quanto tempo ela dura?",
+        "Até mais"
+      ],
+      "name": "obra_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Você puxou a linha e eu guardei a chama na mão. Veio água até no meu cotovelo. Pavio seco.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Até a última pessoa voltar por essa tábua. Pus uma vela inteira de reserva no bolso.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "E ele acreditou?",
+        "Até mais"
+      ],
+      "name": "lembrança_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Um menino me perguntou onde foi parar a luz que o seu peixe levou. Mostrei a ele o sol na água.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Foi esperar o sol sumir. Queria ver se o peixe sabia o caminho de volta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Vai limpar?",
+        "Até mais"
+      ],
+      "name": "lembrança_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Fui trocar o pavio depois da sua pescaria. Tinha uma escama grudada no vidro. Ainda brilha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Deixei de molho. Se a escama ficar, fica. Gosto de saber qual lanterna viu o peixe.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A ponta branca ajuda?",
+        "Até mais"
+      ],
+      "name": "edição_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Na sua pescaria, a boia sumiu e ficou só o reflexo. Pintei a minha de branco pra ver se engana a vista de novo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Quanto tempo ela dura?",
+        "Até mais"
+      ],
+      "name": "edição_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "A chama quase apagou quando você puxou o peixe. Hoje eu trouxe mais pavio.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A ponta branca ajuda?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Tem lugar na ponta do píer. Se a boia sumir ali, a água avisa antes da linha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar dos barcos",
+        "Quanto tempo ela dura?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Na primeira vez fiquei olhando a vela. Agora vejo o vento pela chama na água.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "A ponta branca ajuda?",
+        "Perguntar pela vara",
+        "Até mais"
+      ],
+      "name": "emprestimo",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Venha ver a boia sumir entre as luzes. Tenho uma vara pra emprestar, se quiser pescar do píer.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_postos.png",
+      "kind": "scene",
+      "minute": 1021,
+      "present": [
+        "iara",
+        "nara"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 1021,
+      "present": [
+        "iara",
+        "nara"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        1234.0,
+        660.0
+      ],
+      "id": "iara_lights",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.2,
+        0.23,
+        0.19,
+        1.11,
+        0.23,
+        0.29
+      ]
+    },
+    {
+      "foot": [
+        1147.0,
+        661.0
+      ],
+      "id": "nara_lights",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.36,
+        0.31,
+        0.21,
+        0.89,
+        0.42,
+        0.31
+      ]
+    }
+  ],
+  "trip_checks": 194,
+  "slots": 18,
+  "disk_reload": 10,
+  "closest": 85.1356964111328,
+  "atlas_sha256": "eba04201c203c31bee8239cfd4d51de4ba13d01c89fe1fddf059caa7ef1387a2"
+}

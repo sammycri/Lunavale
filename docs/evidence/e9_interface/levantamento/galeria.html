@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lunavale · Caderno de interface</title>
+<style>
+*{box-sizing:border-box}
+body{background:#15292a;color:#f9ebd4;font:16px/1.5 system-ui,sans-serif;margin:0}
+main{max-width:1000px;margin:auto;padding:20px}
+header{border-bottom:1px solid #8e7563}
+h1{font:500 clamp(28px,5vw,40px)/1.1 Georgia,serif;margin:5px 0}
+small{color:#e5c397;letter-spacing:.12em}
+select,button{font:inherit;background:#224144;color:inherit;border:1px solid #b99b74;border-radius:4px;padding:8px 10px;min-height:44px;max-width:100%}
+select{display:block}
+button{cursor:pointer}
+:focus-visible{outline:3px solid white;outline-offset:4px}
+[aria-pressed=true]{color:#251b1b;background:#edca92}
+section{display:flex;flex-wrap:wrap;gap:14px;align-items:end;margin:12px 0}
+a{color:#f7d3a7}
+figure{padding:0;margin:0}
+img{display:block;max-width:100%;height:auto;margin:12px auto}
+#note{color:#fed386}
+</style>
+<main>
+<header><small>LUNAVALE · ARQUIVO DO VALE</small><h1>Caderno de interface</h1><p>Escolha um lugar e alterne entre as duas etapas. Cada par mostra a mesma situação na campanha.</p></header>
+<section aria-label="Capturas">
+<label>O que visitar<select id="page"></select></label>
+<label>Tamanho no jogo<select id="size"><option value="960x540">960 × 540</option><option value="640x360">640 × 360</option><option value="leitura/640x360">640 × 360 · letra ampliada</option></select></label>
+<div role="group" aria-label="Etapa"><button id="old" aria-pressed="false">Antes</button> <button id="current" aria-pressed="true">Agora</button></div></section>
+<figure><figcaption id="title" aria-live="polite"></figcaption><img id="picture" alt=""><p id="note" role="alert"></p></figure>
+<p><a id="full">Abrir a imagem em tamanho original</a> · <a href="README.md">Como as telas foram registradas</a></p>
+<noscript><p>Consulte as pastas de imagens <a href="antes/960x540/">anteriores</a> e <a href="depois/960x540/">atuais</a>.</p></noscript>
+</main>
+<script>
+const sections={
+"Na vila":{mundo:"Na praça",pausa:"Pausa",mochila:"Mochila",mapa:"Carta do vale",mina:"Entrada da mina"},
+"Com os moradores":{conversa:"Conversa com Célia",carta:"Conversa no correio",diario:"Diário",pedidos:"Pedidos",historico:"Missões concluídas",agenda:"Calendário",vizinhos:"Moradores"},
+"Nos balcões":{loja:"Catálogo de Nilo",balcao:"Balcão de Bento",confirmar:"Compra",colecao:"Coleções",bau:"Baú"},
+"Em casa":{casa:"Planos da casa",decoracao:"Mobília",sementes:"Sementes",cozinha:"Cozinha",bancada:"Bancada",galinheiro:"Galinheiro",computador:"Computador",cama:"Fim do dia"},
+"Preparar a partida":{inicio:"Comandos na chegada",retorno:"Saída da mina",opcoes:"Opções",controles:"Controles",teclas:"Personalizar teclas",acessibilidade:"Acessibilidade"}
+};
+const q=id=>document.getElementById(id),p=q('page'),s=q('size'),ph=q('picture'),state=new URLSearchParams(location.hash.slice(1));
+for(const [name,choices] of Object.entries(sections)){
+ const group=document.createElement('optgroup');group.label=name;
+ for(const [key,label] of Object.entries(choices))group.append(new Option(label,key));
+ p.append(group);
+}
+for (const [control,field] of [[p,'cena'],[s,'janela']]){
+ const k=state.get(field);if([...control.options].some(v=>v.value===k))control.value=k;
+}
+let before=state.get('etapa')==='antes';
+function draw(){
+ const step=before?'antes':'depois', path=step+'/'+s.value+'/'+p.value+'.webp';
+ q('old').setAttribute('aria-pressed',before);q('current').setAttribute('aria-pressed',!before);
+ const label=p.selectedOptions[0].text+' · '+(before?'antes da revisão':'interface atual')+' · '+s.selectedOptions[0].text;
+ q('title').textContent=label;ph.alt=label;
+ ph.width=s.value==='960x540'?960:640;
+ ph.height=s.value==='960x540'?540:360;
+ ph.src=path;q('full').href=path;q('note').textContent='';
+ const hash=new URLSearchParams({cena:p.value,janela:s.value,etapa:step});
+ try{history.replaceState(null,'','#'+hash);}catch{}
+}
+ph.onerror=()=>{q('note').textContent='Captura indisponível. Abra esta página na pasta do projeto com os diretórios de imagens ao lado.'};
+p.onchange=s.onchange=draw;
+q('old').onclick=()=>{before=true;draw()};
+q('current').onclick=()=>{before=false;draw()};
+draw();
+</script>
+</html>

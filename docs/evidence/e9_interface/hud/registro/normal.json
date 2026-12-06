@@ -1,0 +1,1702 @@
+{
+  "versao": "normal",
+  "percursos": {
+    "test_e7_lake_pier": {
+      "status": 0,
+      "prova": "PASS: 58 verificações do cais de Lago Sereno, 0 falhas.",
+      "cena": "release.tscn"
+    },
+    "test_e7_loot_origin": {
+      "status": 0,
+      "prova": "PASS: veios e inimigos no mesmo piso, duas origens observáveis e coleta conservada.",
+      "cena": "release.tscn"
+    },
+    "test_e7_aurora_duel": {
+      "status": 0,
+      "prova": "PASS: duelo nativo, cadência, alcance e parede. 2 contatos nativos e 9 amostras.",
+      "cena": "release.tscn"
+    },
+    "test_e7_tool_pointer_mining": {
+      "status": 0,
+      "prova": "PASS: 35 verificações da mira da picareta, 0 falhas.",
+      "cena": "release.tscn"
+    },
+    "test_e7_aurora_pool": {
+      "status": 0,
+      "prova": "PASS: 192 verificações; 0 falhas.",
+      "cena": "release.tscn"
+    },
+    "test_e7_plaza_signs": {
+      "status": 0,
+      "prova": "PASS: 72 verificações no circuito das quatro saídas, 0 falhas.",
+      "cena": "release.tscn"
+    },
+    "test_e7_regional_signs": {
+      "status": 0,
+      "prova": "PASS: 44 verificações da sinalização regional, 0 falhas.",
+      "cena": "release.tscn"
+    },
+    "test_e5_controls": {
+      "status": 0,
+      "prova": "PASS: BL-050 remapeamento, conflitos, foco, rollback, mochila, leitura, efeitos e pesca nas três entradas.",
+      "cena": "e3_resident_campaign.gd"
+    },
+    "test_e7_vale_atlas": {
+      "status": 0,
+      "prova": "PASS: BL-076, 16 verificações de layout, teclado, controle e toque.",
+      "cena": "release.tscn"
+    },
+    "test_e7_dungeon_navigation": {
+      "status": 0,
+      "prova": "PASS: 33 verificações de HUD, planta, travessia e retorno.",
+      "cena": "release.tscn"
+    },
+    "test_e2_vale_interface": {
+      "status": 0,
+      "prova": "PASS: E2 interface, controls before play and in Options, atlas geography and position, real input and safe area.",
+      "cena": "vertical_slice_main.gd"
+    }
+  },
+  "imagem": {
+    "pares": 72,
+    "medianas": {
+      "toque": {
+        "antes": {
+          "imagem_pct": 28.283,
+          "alto_centro_pct": 29.699
+        },
+        "depois": {
+          "imagem_pct": 22.032,
+          "alto_centro_pct": 2.682
+        }
+      },
+      "mesa": {
+        "antes": {
+          "imagem_pct": 17.752,
+          "alto_centro_pct": 15.058
+        },
+        "depois": {
+          "imagem_pct": 12.051,
+          "alto_centro_pct": 0.0
+        }
+      }
+    }
+  },
+  "gestos": {
+    "cases": [
+      {
+        "gesto": "estojo guardado antes de escolher um atalho",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 0 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 1 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 2 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 3 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 4 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 5 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 6 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arrastar desde story_journal cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "abrir story_journal pelo instrumento",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "retornar de story_journal",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arrastar desde social_calendar cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "abrir social_calendar pelo instrumento",
+        "observado": "social_calendar",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "retornar de social_calendar",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arrastar desde inventory cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "abrir inventory pelo instrumento",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "retornar de inventory",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "pausa pelo botão entalhado",
+        "observado": "pause",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "estojo se abre com o primeiro item",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 0",
+        "observado": "0",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 0",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 3",
+        "observado": "3",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 3",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 1",
+        "observado": "1",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 1",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 4",
+        "observado": "4",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 4",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 6",
+        "observado": "6",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 6",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 2",
+        "observado": "2",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 2",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "seleção de 5",
+        "observado": "5",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 5",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "trocar enxada com picareta na mochila",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "primeiro atalho após troca contém picareta",
+        "observado": "Picareta",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "pessoa passa na frente do bilhete",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "bilhete recupera visibilidade",
+        "observado": "",
+        "passou": true,
+        "tela": "960px-mesa"
+      },
+      {
+        "gesto": "estojo guardado antes de escolher um atalho",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 0 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 1 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 2 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 3 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 4 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 5 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "atalho vazio 6 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arrastar desde story_journal cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "abrir story_journal pelo instrumento",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "retornar de story_journal",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arrastar desde social_calendar cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "abrir social_calendar pelo instrumento",
+        "observado": "social_calendar",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "retornar de social_calendar",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arrastar desde inventory cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "abrir inventory pelo instrumento",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "retornar de inventory",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "abrir inventory pelo comando de toque",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "abrir story_journal pelo comando de toque",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "abrir pause pelo comando de toque",
+        "observado": "pause",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "estojo se abre com o primeiro item",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 0",
+        "observado": "0",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 0",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 3",
+        "observado": "3",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 3",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 1",
+        "observado": "1",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 1",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 4",
+        "observado": "4",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 4",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 6",
+        "observado": "6",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 6",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 2",
+        "observado": "2",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 2",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "seleção de 5",
+        "observado": "5",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "arte no espaço 5",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "trocar enxada com picareta na mochila",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "primeiro atalho após troca contém picareta",
+        "observado": "Picareta",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "pessoa passa na frente do bilhete",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "bilhete recupera visibilidade",
+        "observado": "",
+        "passou": true,
+        "tela": "640px-toque"
+      },
+      {
+        "gesto": "estojo guardado antes de escolher um atalho",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 0 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 1 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 2 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 3 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 4 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 5 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "atalho vazio 6 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arrastar desde story_journal cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "abrir story_journal pelo instrumento",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "retornar de story_journal",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arrastar desde social_calendar cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "abrir social_calendar pelo instrumento",
+        "observado": "social_calendar",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "retornar de social_calendar",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arrastar desde inventory cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "abrir inventory pelo instrumento",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "retornar de inventory",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "abrir inventory pelo comando de toque",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "abrir story_journal pelo comando de toque",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "abrir pause pelo comando de toque",
+        "observado": "pause",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "estojo se abre com o primeiro item",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 0",
+        "observado": "0",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 0",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 3",
+        "observado": "3",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 3",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 1",
+        "observado": "1",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 1",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 4",
+        "observado": "4",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 4",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 6",
+        "observado": "6",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 6",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 2",
+        "observado": "2",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 2",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "seleção de 5",
+        "observado": "5",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "arte no espaço 5",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "trocar enxada com picareta na mochila",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "primeiro atalho após troca contém picareta",
+        "observado": "Picareta",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "pessoa passa na frente do bilhete",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "bilhete recupera visibilidade",
+        "observado": "",
+        "passou": true,
+        "tela": "540px-toque"
+      },
+      {
+        "gesto": "estojo guardado antes de escolher um atalho",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 0 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 1 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 2 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 3 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 4 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 5 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "atalho vazio 6 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arrastar desde story_journal cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "abrir story_journal pelo instrumento",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "retornar de story_journal",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arrastar desde social_calendar cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "abrir social_calendar pelo instrumento",
+        "observado": "social_calendar",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "retornar de social_calendar",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arrastar desde inventory cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "abrir inventory pelo instrumento",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "retornar de inventory",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "pausa pelo botão entalhado",
+        "observado": "pause",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "estojo se abre com o primeiro item",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 0",
+        "observado": "0",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 0",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 3",
+        "observado": "3",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 3",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 1",
+        "observado": "1",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 1",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 4",
+        "observado": "4",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 4",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 6",
+        "observado": "6",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 6",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 2",
+        "observado": "2",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 2",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "seleção de 5",
+        "observado": "5",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "arte no espaço 5",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "trocar enxada com picareta na mochila",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "primeiro atalho após troca contém picareta",
+        "observado": "Picareta",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "pessoa passa na frente do bilhete",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "bilhete recupera visibilidade",
+        "observado": "",
+        "passou": true,
+        "tela": "480px-mesa"
+      },
+      {
+        "gesto": "estojo guardado antes de escolher um atalho",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 0 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 1 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 2 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 3 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 4 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 5 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "atalho vazio 6 silencioso",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arrastar desde story_journal cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "abrir story_journal pelo instrumento",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "retornar de story_journal",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arrastar desde social_calendar cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "abrir social_calendar pelo instrumento",
+        "observado": "social_calendar",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "retornar de social_calendar",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arrastar desde inventory cancela a pressão",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "abrir inventory pelo instrumento",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "retornar de inventory",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "abrir inventory pelo comando de toque",
+        "observado": "inventory",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "abrir story_journal pelo comando de toque",
+        "observado": "story_journal",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "abrir pause pelo comando de toque",
+        "observado": "pause",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "estojo se abre com o primeiro item",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 0",
+        "observado": "0",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 0",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 3",
+        "observado": "3",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 3",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 1",
+        "observado": "1",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 1",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 4",
+        "observado": "4",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 4",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 6",
+        "observado": "6",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 6",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 2",
+        "observado": "2",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 2",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "seleção de 5",
+        "observado": "5",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "arte no espaço 5",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "trocar enxada com picareta na mochila",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "primeiro atalho após troca contém picareta",
+        "observado": "Picareta",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "pessoa passa na frente do bilhete",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      },
+      {
+        "gesto": "bilhete recupera visibilidade",
+        "observado": "",
+        "passou": true,
+        "tela": "1040px-toque"
+      }
+    ],
+    "checks": 191,
+    "failures": [],
+    "method": "root.push_input",
+    "sets": 5,
+    "version": "4.7.2-stable (official)"
+  },
+  "oficina": {
+    "avisos": {},
+    "casos": 2640,
+    "engine": "4.7.2-stable (official)",
+    "formatos": 11,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "itens_avaliados": 14520,
+    "legendas_avaliadas": 21640,
+    "maior_altura_papel": 125.0,
+    "mapas": 41,
+    "menor_atalho": 33.0,
+    "objetivos": 19,
+    "total_falhas": {}
+  },
+  "pulso": {
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13400F",
+    "engine": "4.7.2-stable (official)",
+    "failures": [],
+    "frames": 210,
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "sets": [
+      {
+        "child_delta": 0,
+        "cpu_ms_viewport": {
+          "max": 4.11800003051758,
+          "p50": 2.37800002098084,
+          "p95": 2.79900002479553
+        },
+        "drawcalls": {
+          "max": 357.0,
+          "p50": 357.0,
+          "p95": 357.0
+        },
+        "envio_us": {
+          "max": 405.0,
+          "p50": 201.0,
+          "p95": 264.0
+        },
+        "gpu_ms_viewport": {
+          "max": 1.6599999666214,
+          "p50": 0.644999980926514,
+          "p95": 0.999000012874603
+        },
+        "id": "regular",
+        "layouts": 1,
+        "nodes": 7,
+        "nodes_total": {
+          "max": 93.0,
+          "p50": 93.0,
+          "p95": 93.0
+        },
+        "res": [
+          960,
+          540,
+          false
+        ],
+        "texture_mib": {
+          "max": 210.548095703125,
+          "p50": 210.548095703125,
+          "p95": 210.548095703125
+        }
+      },
+      {
+        "child_delta": 0,
+        "cpu_ms_viewport": {
+          "max": 3.65000009536743,
+          "p50": 2.30900001525879,
+          "p95": 2.74699997901917
+        },
+        "drawcalls": {
+          "max": 360.0,
+          "p50": 360.0,
+          "p95": 360.0
+        },
+        "envio_us": {
+          "max": 1296.0,
+          "p50": 242.0,
+          "p95": 625.0
+        },
+        "gpu_ms_viewport": {
+          "max": 5.16699981689453,
+          "p50": 0.88400000333786,
+          "p95": 2.41899991035461
+        },
+        "id": "intenso",
+        "layouts": 34,
+        "nodes": 7,
+        "nodes_total": {
+          "max": 93.0,
+          "p50": 93.0,
+          "p95": 93.0
+        },
+        "res": [
+          960,
+          540,
+          false
+        ],
+        "texture_mib": {
+          "max": 210.631429672241,
+          "p50": 210.631429672241,
+          "p95": 210.631429672241
+        }
+      },
+      {
+        "child_delta": 0,
+        "cpu_ms_viewport": {
+          "max": 3.61800003051758,
+          "p50": 2.10199999809265,
+          "p95": 2.40499997138977
+        },
+        "drawcalls": {
+          "max": 309.0,
+          "p50": 309.0,
+          "p95": 309.0
+        },
+        "envio_us": {
+          "max": 1.0,
+          "p50": 0.0,
+          "p95": 1.0
+        },
+        "gpu_ms_viewport": {
+          "max": 3.56599998474121,
+          "p50": 0.721000015735626,
+          "p95": 1.9889999628067
+        },
+        "id": "sem_hud",
+        "layouts": 1,
+        "nodes": 7,
+        "nodes_total": {
+          "max": 93.0,
+          "p50": 93.0,
+          "p95": 93.0
+        },
+        "res": [
+          960,
+          540,
+          false
+        ],
+        "texture_mib": {
+          "max": 210.631429672241,
+          "p50": 210.631429672241,
+          "p95": 210.631429672241
+        }
+      },
+      {
+        "child_delta": 0,
+        "cpu_ms_viewport": {
+          "max": 7.41800022125244,
+          "p50": 2.26399993896484,
+          "p95": 4.16200017929077
+        },
+        "drawcalls": {
+          "max": 315.0,
+          "p50": 315.0,
+          "p95": 315.0
+        },
+        "envio_us": {
+          "max": 2535.0,
+          "p50": 250.0,
+          "p95": 399.0
+        },
+        "gpu_ms_viewport": {
+          "max": 4.09100008010864,
+          "p50": 1.00399994850159,
+          "p95": 2.53099989891052
+        },
+        "id": "regular",
+        "layouts": 1,
+        "nodes": 7,
+        "nodes_total": {
+          "max": 93.0,
+          "p50": 93.0,
+          "p95": 93.0
+        },
+        "res": [
+          640,
+          360,
+          true
+        ],
+        "texture_mib": {
+          "max": 207.137742996216,
+          "p50": 207.137742996216,
+          "p95": 207.137742996216
+        }
+      },
+      {
+        "child_delta": 0,
+        "cpu_ms_viewport": {
+          "max": 5.86199998855591,
+          "p50": 2.29399991035461,
+          "p95": 3.71499991416931
+        },
+        "drawcalls": {
+          "max": 318.0,
+          "p50": 318.0,
+          "p95": 318.0
+        },
+        "envio_us": {
+          "max": 1361.0,
+          "p50": 300.0,
+          "p95": 865.0
+        },
+        "gpu_ms_viewport": {
+          "max": 3.27099990844727,
+          "p50": 0.658999979496002,
+          "p95": 2.16400003433228
+        },
+        "id": "intenso",
+        "layouts": 34,
+        "nodes": 7,
+        "nodes_total": {
+          "max": 93.0,
+          "p50": 93.0,
+          "p95": 93.0
+        },
+        "res": [
+          640,
+          360,
+          true
+        ],
+        "texture_mib": {
+          "max": 207.137742996216,
+          "p50": 207.137742996216,
+          "p95": 207.137742996216
+        }
+      },
+      {
+        "child_delta": 0,
+        "cpu_ms_viewport": {
+          "max": 4.21999979019165,
+          "p50": 1.82599997520447,
+          "p95": 3.2409999370575
+        },
+        "drawcalls": {
+          "max": 258.0,
+          "p50": 258.0,
+          "p95": 258.0
+        },
+        "envio_us": {
+          "max": 1.0,
+          "p50": 0.0,
+          "p95": 1.0
+        },
+        "gpu_ms_viewport": {
+          "max": 3.03699994087219,
+          "p50": 0.354999989271164,
+          "p95": 0.998000025749207
+        },
+        "id": "sem_hud",
+        "layouts": 1,
+        "nodes": 7,
+        "nodes_total": {
+          "max": 93.0,
+          "p50": 93.0,
+          "p95": 93.0
+        },
+        "res": [
+          640,
+          360,
+          true
+        ],
+        "texture_mib": {
+          "max": 207.137742996216,
+          "p50": 207.137742996216,
+          "p95": 207.137742996216
+        }
+      }
+    ],
+    "temp": true,
+    "warmup": 40
+  },
+  "cais": {
+    "começo": 5,
+    "encobertos": 0,
+    "entrada": "teclado",
+    "falhas": [],
+    "fases": [
+      {
+        "frame": 5,
+        "nome": "margem",
+        "peixes": 0,
+        "quadro": 0
+      },
+      {
+        "frame": 27,
+        "nome": "caminho",
+        "peixes": 0,
+        "quadro": 22
+      },
+      {
+        "frame": 121,
+        "nome": "lançar",
+        "peixes": 0,
+        "quadro": 116
+      },
+      {
+        "frame": 121,
+        "nome": "casting",
+        "peixes": 0,
+        "quadro": 116
+      },
+      {
+        "frame": 135,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 130
+      },
+      {
+        "frame": 187,
+        "nome": "nibbling",
+        "peixes": 0,
+        "quadro": 182
+      },
+      {
+        "frame": 200,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 195
+      },
+      {
+        "frame": 225,
+        "nome": "nibbling",
+        "peixes": 0,
+        "quadro": 220
+      },
+      {
+        "frame": 236,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 231
+      },
+      {
+        "frame": 268,
+        "nome": "nibbling",
+        "peixes": 0,
+        "quadro": 263
+      },
+      {
+        "frame": 281,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 276
+      },
+      {
+        "frame": 316,
+        "nome": "bite",
+        "peixes": 0,
+        "quadro": 311
+      },
+      {
+        "frame": 333,
+        "nome": "recolher",
+        "peixes": 0,
+        "quadro": 328
+      }
+    ],
+    "fps": 30,
+    "quadros": 394,
+    "versão": "4.7.2-stable (official)"
+  },
+  "toque": {
+    "começo": 5,
+    "encobertos": 0,
+    "entrada": "tátil",
+    "falhas": [],
+    "fases": [
+      {
+        "frame": 5,
+        "nome": "margem",
+        "peixes": 0,
+        "quadro": 0
+      },
+      {
+        "frame": 27,
+        "nome": "caminho",
+        "peixes": 0,
+        "quadro": 22
+      },
+      {
+        "frame": 145,
+        "nome": "lançar",
+        "peixes": 0,
+        "quadro": 140
+      },
+      {
+        "frame": 145,
+        "nome": "casting",
+        "peixes": 0,
+        "quadro": 140
+      },
+      {
+        "frame": 159,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 154
+      },
+      {
+        "frame": 211,
+        "nome": "nibbling",
+        "peixes": 0,
+        "quadro": 206
+      },
+      {
+        "frame": 224,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 219
+      },
+      {
+        "frame": 249,
+        "nome": "nibbling",
+        "peixes": 0,
+        "quadro": 244
+      },
+      {
+        "frame": 260,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 255
+      },
+      {
+        "frame": 292,
+        "nome": "nibbling",
+        "peixes": 0,
+        "quadro": 287
+      },
+      {
+        "frame": 305,
+        "nome": "waiting",
+        "peixes": 0,
+        "quadro": 300
+      },
+      {
+        "frame": 340,
+        "nome": "bite",
+        "peixes": 0,
+        "quadro": 335
+      },
+      {
+        "frame": 357,
+        "nome": "recolher",
+        "peixes": 0,
+        "quadro": 352
+      }
+    ],
+    "fps": 30,
+    "quadros": 418,
+    "versão": "4.7.2-stable (official)"
+  },
+  "componentes": {
+    "scripts/interface/hud/band.gd": "6512fc0f8b0d36f54867172b920ba0096e2c795747f30641935db2c7d4bfd77c",
+    "scripts/interface/hud/belt.gd": "77414d2a6d787da45327a7fdc372c01015a4049e6d77bbf474070481c350f1b6",
+    "scripts/interface/hud/board.gd": "eeb71921177fd69322abf488f4b0b7fcdb9297c32927a87348222b05323f6bdc",
+    "scripts/interface/hud/dial.gd": "9c0107eb93df16585775a0a62f6da499e5e1b60928967af8a34ee1fa94178c57",
+    "scripts/interface/hud/messages.gd": "51762a99dcb9deee076de6a5edae49ed7a24a9c6196f156297898721478e0917",
+    "scripts/interface/hud/note.gd": "e8ad17ac8a2fe5ae9c0710aad2a4bfba1b5922ed2c73b6783f9f9e331173f96b",
+    "scripts/interface/hud/parts.gd": "e97c554d9caf87db8b5b41a098f950d08c890eb8fd40c9591b4eb75bdd904086",
+    "scripts/interface/hud/place.gd": "3fa82c4ec7f7a0cda5e86f8c280e4aa0788022829bc8a36dafc1e6f46a462fd5",
+    "scripts/interface/hud/touch_face.gd": "f1189a3fccb776d9004abbc4401d655719c479836655d6a6a9f73c16509b8033",
+    "scripts/interface/hud/vitals.gd": "acda84d3430902f1b954c5a9f42f48aab9e0e710537cd9c3c0f6aa462e6bcbc1",
+    "assets/art/interface/hud/instrumentos.res": "e157058910495bed62d8c03f153a4f8cd22427a7d6fc54393312b1b77f20a5c5"
+  }
+}

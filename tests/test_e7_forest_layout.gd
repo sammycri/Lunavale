@@ -15,8 +15,9 @@ func _start() -> void:
 		push_error("Use um perfil de teste separado para a floresta.")
 		quit(2)
 		return
-	_open_preview()
-	var scene := root.get_node("Lunavale")
+	var scene: Node = (load("res://scenes/release.tscn") as PackedScene).instantiate()
+	scene.save_directory = "user://forest_layout"
+	root.add_child(scene)
 	scene.set_process(false)
 	var game := root.get_node("Game")
 	var driver := Driver.new(scene)

@@ -119,6 +119,12 @@ func _wind_canopy() -> void:
 	var phase := (PI * 0.5 - EAST_OAK.x * 0.013) / 4.1 + TAU / 4.1
 	var lean := Weather.sway(EAST_OAK, phase, "wind")
 	var point := Vector2(360, 904)
+	if east.has("plant_kind"):
+		const Motion:=preload("res://scripts/landscape/vegetation/wind.gd")
+		phase=(PI*.5+float(east.wind_phase))/1.24
+		lean=Motion.phase(east.wind_phase,east.leaf_rect.size,phase,"wind",false)*Motion.UNIT*float(east.leaf_rect.size.x)
+		point=_leaf_seam(east,lean)
+		if not _check(point.is_finite(),"Encontrar borda na silhueta da tília ao vento."):return
 	var tilted := _covered_pixels(east, point, lean)
 	if not _check(scene.world.walkable(point) and _covered_pixels(east, point) == 0 and tilted > 0,
 			"Encontrar uma margem que os pixels da copa cruzam ao inclinar."):
@@ -213,6 +219,19 @@ func _tree_at(feet: Vector2) -> Dictionary:
 	return {}
 
 
+## Find a real empty shoulder on the new image independently of the
+## bitmask used by the scene. Sampling on both sides of the wind keeps
+## this assertion about the moving image as its silhouette changes.
+func _leaf_seam(tree:Dictionary,shift:float)->Vector2:
+	var rect:Rect2=tree.leaf_rect
+	for y:int in range(int(rect.position.y)+8,int(rect.end.y)-22,7):
+		for x:int in range(int(rect.end.x)+18,int(rect.end.x)-26,-1):
+			var point:=Vector2(x,y)
+			if scene.world.walkable(point) and _covered_pixels(tree,point)==0 and _covered_pixels(tree,point,shift)>3:
+				return point
+	return Vector2.INF
+
+
 ## Read the PNG independently of production occlusion. Count visible image
 ## samples at world-pixel centers over the presentation body used by the game.
 func _covered_pixels(tree: Dictionary, actor: Vector2, lean := 0.0) -> int:
@@ -228,12 +247,19 @@ func _covered_pixels(tree: Dictionary, actor: Vector2, lean := 0.0) -> int:
 	var size := (Vector2(entry.native_canvas[0], entry.native_canvas[1]) * scale).round()
 	var body := Geometry.actor_rect(actor, Space.HERO_HEIGHT, BODY_WIDTH)
 	var origin := (foot - pivot).round()
-	var moving := not is_zero_approx(lean)
+	var botanical:=tree.has("plant_kind")
+	var moving := not botanical and not is_zero_approx(lean)
+	const row_shift:=[1.0,.93,.58,.04,0.0,0.0,0.0]
 	var texels := Rect2i(Vector2i.ZERO, image.get_size())
 	var samples := 0
 	for y: int in range(ceili(body.position.y - 0.5), ceili(body.end.y - 0.5)):
+		var dx:=0.0
+		if botanical and lean!=0.0:
+			var a:=clampf((y+.5-origin.y)*6.0/size.y,0,6)
+			var r:=mini(floori(a),5)
+			dx=lerpf(row_shift[r],row_shift[r+1],a-r)*lean
 		for x: int in range(ceili(body.position.x - 0.5), ceili(body.end.x - 0.5)):
-			var sample := Vector2(x + 0.5, y + 0.5)
+			var sample := Vector2(x + 0.5 - dx, y + 0.5)
 			var local := (sample - foot.round()).rotated(-lean) + pivot.round() if moving else sample - origin
 			if not Rect2(Vector2.ZERO, size).has_point(local): continue
 			var pixel := Vector2i(local * Vector2(image.get_size()) / size)

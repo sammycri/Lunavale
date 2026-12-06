@@ -1,0 +1,1060 @@
+{
+ "control": false,
+ "display": "Windows",
+ "engine": "4.7.2-stable (official)",
+ "entries": [
+  {
+   "configure_ms": 69.818,
+   "early_45_frames_ms": {
+    "max": 43.342,
+    "p50": 3.493,
+    "p95": 4.349,
+    "p99": 43.342
+   },
+   "id": "post",
+   "phase": "normal"
+  },
+  {
+   "configure_ms": 22.629,
+   "early_45_frames_ms": {
+    "max": 25.574,
+    "p50": 4.041,
+    "p95": 5.533,
+    "p99": 25.574
+   },
+   "id": "post",
+   "phase": "festa"
+  },
+  {
+   "configure_ms": 113.052,
+   "early_45_frames_ms": {
+    "max": 31.572,
+    "p50": 4.285,
+    "p95": 5.001,
+    "p99": 31.572
+   },
+   "id": "post",
+   "phase": "saída"
+  }
+ ],
+ "frames_per_view": 600,
+ "renderer": "NVIDIA GeForce RTX 3060 Ti",
+ "resolution": [
+  960,
+  540
+ ],
+ "views": [
+  {
+   "draw_calls": {
+    "max": 422.0,
+    "p50": 420.0,
+    "p95": 422.0,
+    "p99": 422.0
+   },
+   "frame_ms": {
+    "max": 4.199,
+    "p50": 3.078,
+    "p95": 3.591,
+    "p99": 3.852
+   },
+   "hero": [
+    800.0,
+    468.0
+   ],
+   "largest_updates": [],
+   "map": [
+    1600.0,
+    1088.0
+   ],
+   "render_cpu_ms": {
+    "max": 1.24199998378754,
+    "p50": 1.00699996948242,
+    "p95": 1.15299999713898,
+    "p99": 1.19500005245209
+   },
+   "render_gpu_ms": {
+    "max": 0.545000016689301,
+    "p50": 0.123999997973442,
+    "p95": 0.467000007629395,
+    "p99": 0.488000005483627
+   },
+   "size": [
+    960,
+    540
+   ],
+   "slow_updates": 0,
+   "texture_bytes": 366747234,
+   "update_ms": {
+    "max": 1.477,
+    "p50": 0.729,
+    "p95": 1.125,
+    "p99": 1.245
+   },
+   "view": "fazenda",
+   "woodland_sites": 9
+  },
+  {
+   "draw_calls": {
+    "max": 334.0,
+    "p50": 333.0,
+    "p95": 333.0,
+    "p99": 334.0
+   },
+   "frame_ms": {
+    "max": 4.286,
+    "p50": 3.456,
+    "p95": 3.885,
+    "p99": 4.069
+   },
+   "hero": [
+    128.0,
+    517.0
+   ],
+   "largest_updates": [],
+   "map": [
+    1600.0,
+    1088.0
+   ],
+   "people": 1,
+   "render_cpu_ms": {
+    "max": 1.11099994182587,
+    "p50": 0.855000019073486,
+    "p95": 0.955999970436096,
+    "p99": 1.0349999666214
+   },
+   "render_gpu_ms": {
+    "max": 0.732999980449677,
+    "p50": 0.237000003457069,
+    "p95": 0.449999988079071,
+    "p99": 0.460999995470047
+   },
+   "size": [
+    960,
+    540
+   ],
+   "slow_updates": 0,
+   "texture_bytes": 396665658,
+   "update_ms": {
+    "max": 1.464,
+    "p50": 0.926,
+    "p95": 1.295,
+    "p99": 1.41
+   },
+   "view": "post-normal",
+   "weather": "clear",
+   "woodland_sites": 0
+  },
+  {
+   "draw_calls": {
+    "max": 344.0,
+    "p50": 342.0,
+    "p95": 343.0,
+    "p99": 344.0
+   },
+   "frame_ms": {
+    "max": 114.73,
+    "p50": 4.875,
+    "p95": 6.555,
+    "p99": 8.171
+   },
+   "hero": [
+    128.0,
+    517.0
+   ],
+   "largest_updates": [
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.212,
+     "loads_ms": {
+      "res://assets/art/e3_baltazar/": 54.2,
+      "res://assets/art/e3_teo/": 53.277
+     },
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.232,
+     "sample": 94,
+     "stride_ms": 107.899,
+     "update_ms": 110.366,
+     "work_ms": 0.059
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.194,
+     "loads_ms": {
+      "res://assets/art/e3_amelia/": 51.007
+     },
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.034,
+     "sample": 78,
+     "stride_ms": 51.06,
+     "update_ms": 53.181,
+     "work_ms": 0.04
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.222,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 9.64,
+     "sample": 95,
+     "stride_ms": 0.233,
+     "update_ms": 11.166,
+     "work_ms": 0.047
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.174,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.54,
+     "sample": 79,
+     "stride_ms": 0.057,
+     "update_ms": 2.573,
+     "work_ms": 0.035
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.188,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.179,
+     "sample": 86,
+     "stride_ms": 0.061,
+     "update_ms": 2.341,
+     "work_ms": 0.037
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.176,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.068,
+     "sample": 62,
+     "stride_ms": 0.028,
+     "update_ms": 2.29,
+     "work_ms": 0.053
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.2,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.138,
+     "sample": 46,
+     "stride_ms": 0.022,
+     "update_ms": 2.267,
+     "work_ms": 0.038
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.174,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.036,
+     "sample": 70,
+     "stride_ms": 0.024,
+     "update_ms": 2.168,
+     "work_ms": 0.044
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.175,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 1.07,
+     "sample": 54,
+     "stride_ms": 0.027,
+     "update_ms": 2.148,
+     "work_ms": 0.046
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.208,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.459,
+     "sample": 98,
+     "stride_ms": 0.259,
+     "update_ms": 1.922,
+     "work_ms": 0.047
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.231,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.373,
+     "sample": 82,
+     "stride_ms": 0.168,
+     "update_ms": 1.847,
+     "work_ms": 0.045
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.183,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.375,
+     "sample": 97,
+     "stride_ms": 0.322,
+     "update_ms": 1.809,
+     "work_ms": 0.05
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.196,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.392,
+     "sample": 96,
+     "stride_ms": 0.228,
+     "update_ms": 1.766,
+     "work_ms": 0.044
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.214,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.388,
+     "sample": 99,
+     "stride_ms": 0.202,
+     "update_ms": 1.737,
+     "work_ms": 0.043
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.186,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.378,
+     "sample": 100,
+     "stride_ms": 0.205,
+     "update_ms": 1.733,
+     "work_ms": 0.044
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.212,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.244,
+     "sample": 93,
+     "stride_ms": 0.171,
+     "update_ms": 1.587,
+     "work_ms": 0.043
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.196,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.236,
+     "sample": 91,
+     "stride_ms": 0.159,
+     "update_ms": 1.564,
+     "work_ms": 0.041
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.179,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.261,
+     "sample": 83,
+     "stride_ms": 0.166,
+     "update_ms": 1.521,
+     "work_ms": 0.043
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.24,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.256,
+     "sample": 51,
+     "stride_ms": 0.026,
+     "update_ms": 1.514,
+     "work_ms": 0.049
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.184,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.393,
+     "sample": 74,
+     "stride_ms": 0.024,
+     "update_ms": 1.511,
+     "work_ms": 0.041
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.205,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.233,
+     "sample": 92,
+     "stride_ms": 0.076,
+     "update_ms": 1.5,
+     "work_ms": 0.042
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.226,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.258,
+     "sample": 50,
+     "stride_ms": 0.028,
+     "update_ms": 1.482,
+     "work_ms": 0.05
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.178,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.238,
+     "sample": 61,
+     "stride_ms": 0.036,
+     "update_ms": 1.469,
+     "work_ms": 0.054
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.233,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.25,
+     "sample": 49,
+     "stride_ms": 0.021,
+     "update_ms": 1.431,
+     "work_ms": 0.043
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.165,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.196,
+     "sample": 84,
+     "stride_ms": 0.155,
+     "update_ms": 1.427,
+     "work_ms": 0.041
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.179,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.303,
+     "sample": 90,
+     "stride_ms": 0.059,
+     "update_ms": 1.426,
+     "work_ms": 0.039
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.173,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.235,
+     "sample": 60,
+     "stride_ms": 0.028,
+     "update_ms": 1.386,
+     "work_ms": 0.041
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.194,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.242,
+     "sample": 59,
+     "stride_ms": 0.023,
+     "update_ms": 1.379,
+     "work_ms": 0.042
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.217,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.24,
+     "sample": 53,
+     "stride_ms": 0.023,
+     "update_ms": 1.373,
+     "work_ms": 0.039
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.184,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.219,
+     "sample": 89,
+     "stride_ms": 0.063,
+     "update_ms": 1.368,
+     "work_ms": 0.042
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.174,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.255,
+     "sample": 55,
+     "stride_ms": 0.023,
+     "update_ms": 1.355,
+     "work_ms": 0.04
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.166,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.223,
+     "sample": 63,
+     "stride_ms": 0.021,
+     "update_ms": 1.336,
+     "work_ms": 0.036
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.168,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.237,
+     "sample": 64,
+     "stride_ms": 0.02,
+     "update_ms": 1.333,
+     "work_ms": 0.035
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.174,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.22,
+     "sample": 87,
+     "stride_ms": 0.06,
+     "update_ms": 1.328,
+     "work_ms": 0.038
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.165,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.225,
+     "sample": 65,
+     "stride_ms": 0.022,
+     "update_ms": 1.324,
+     "work_ms": 0.036
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.176,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.242,
+     "sample": 52,
+     "stride_ms": 0.023,
+     "update_ms": 1.313,
+     "work_ms": 0.039
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.183,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.234,
+     "sample": 44,
+     "stride_ms": 0.025,
+     "update_ms": 1.31,
+     "work_ms": 0.044
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.169,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.248,
+     "sample": 57,
+     "stride_ms": 0.022,
+     "update_ms": 1.299,
+     "work_ms": 0.039
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.184,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.247,
+     "sample": 58,
+     "stride_ms": 0.021,
+     "update_ms": 1.296,
+     "work_ms": 0.044
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.182,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.232,
+     "sample": 47,
+     "stride_ms": 0.022,
+     "update_ms": 1.275,
+     "work_ms": 0.036
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.182,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.231,
+     "sample": 45,
+     "stride_ms": 0.022,
+     "update_ms": 1.269,
+     "work_ms": 0.036
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.182,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.117,
+     "sample": 72,
+     "stride_ms": 0.027,
+     "update_ms": 1.268,
+     "work_ms": 0.043
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.176,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.22,
+     "sample": 43,
+     "stride_ms": 0.02,
+     "update_ms": 1.262,
+     "work_ms": 0.037
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.182,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.112,
+     "sample": 71,
+     "stride_ms": 0.03,
+     "update_ms": 1.251,
+     "work_ms": 0.043
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.164,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.193,
+     "sample": 81,
+     "stride_ms": 0.14,
+     "update_ms": 1.244,
+     "work_ms": 0.033
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.169,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.23,
+     "sample": 56,
+     "stride_ms": 0.021,
+     "update_ms": 1.242,
+     "work_ms": 0.038
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.171,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.207,
+     "sample": 88,
+     "stride_ms": 0.055,
+     "update_ms": 1.241,
+     "work_ms": 0.035
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.186,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.11,
+     "sample": 75,
+     "stride_ms": 0.025,
+     "update_ms": 1.206,
+     "work_ms": 0.041
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.175,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.111,
+     "sample": 76,
+     "stride_ms": 0.028,
+     "update_ms": 1.202,
+     "work_ms": 0.047
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.166,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.221,
+     "sample": 40,
+     "stride_ms": 0.02,
+     "update_ms": 1.192,
+     "work_ms": 0.041
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.179,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.114,
+     "sample": 77,
+     "stride_ms": 0.027,
+     "update_ms": 1.191,
+     "work_ms": 0.044
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.17,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.214,
+     "sample": 41,
+     "stride_ms": 0.02,
+     "update_ms": 1.174,
+     "work_ms": 0.04
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.162,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.212,
+     "sample": 48,
+     "stride_ms": 0.019,
+     "update_ms": 1.153,
+     "work_ms": 0.033
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.167,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.209,
+     "sample": 42,
+     "stride_ms": 0.018,
+     "update_ms": 1.151,
+     "work_ms": 0.033
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.175,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.109,
+     "sample": 73,
+     "stride_ms": 0.025,
+     "update_ms": 1.149,
+     "work_ms": 0.039
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.161,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.191,
+     "sample": 80,
+     "stride_ms": 0.049,
+     "update_ms": 1.136,
+     "work_ms": 0.032
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.16,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.217,
+     "sample": 66,
+     "stride_ms": 0.017,
+     "update_ms": 1.133,
+     "work_ms": 0.031
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.163,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.19,
+     "sample": 85,
+     "stride_ms": 0.048,
+     "update_ms": 1.131,
+     "work_ms": 0.031
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.172,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.104,
+     "sample": 69,
+     "stride_ms": 0.022,
+     "update_ms": 1.118,
+     "work_ms": 0.045
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.175,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.085,
+     "sample": 68,
+     "stride_ms": 0.028,
+     "update_ms": 1.103,
+     "work_ms": 0.057
+    },
+    {
+     "audio_driver": "Dummy",
+     "interactions_ms": 0.158,
+     "loads_ms": {},
+     "music_db": -11.700532913208,
+     "music_path": "res://assets/audio/festivals/dois_enderecos.ogg",
+     "music_playing": true,
+     "routines_ms": 0.083,
+     "sample": 67,
+     "stride_ms": 0.016,
+     "update_ms": 0.958,
+     "work_ms": 0.03
+    }
+   ],
+   "map": [
+    1600.0,
+    1088.0
+   ],
+   "people": 3,
+   "render_cpu_ms": {
+    "max": 1.92299997806549,
+    "p50": 1.00800001621246,
+    "p95": 1.17400002479553,
+    "p99": 1.44900000095367
+   },
+   "render_gpu_ms": {
+    "max": 1.65400004386902,
+    "p50": 0.416999995708466,
+    "p95": 0.73199999332428,
+    "p99": 1.05400002002716
+   },
+   "size": [
+    960,
+    540
+   ],
+   "slow_updates": 61,
+   "texture_bytes": 426191506,
+   "update_ms": {
+    "max": 110.366,
+    "p50": 1.516,
+    "p95": 2.561,
+    "p99": 3.152
+   },
+   "view": "post-festa",
+   "weather": "rain",
+   "woodland_sites": 0
+  },
+  {
+   "draw_calls": {
+    "max": 339.0,
+    "p50": 337.0,
+    "p95": 338.0,
+    "p99": 339.0
+   },
+   "frame_ms": {
+    "max": 12.487,
+    "p50": 4.307,
+    "p95": 5.038,
+    "p99": 5.416
+   },
+   "hero": [
+    128.0,
+    517.0
+   ],
+   "largest_updates": [
+    {
+     "interactions_ms": 0.181,
+     "loads_ms": {},
+     "routines_ms": 0.371,
+     "sample": 397,
+     "stride_ms": 7.542,
+     "update_ms": 9.017,
+     "work_ms": 0.048
+    }
+   ],
+   "map": [
+    1600.0,
+    1088.0
+   ],
+   "people": 0,
+   "render_cpu_ms": {
+    "max": 1.25300002098084,
+    "p50": 0.919000029563904,
+    "p95": 1.06200003623962,
+    "p99": 1.09399998188019
+   },
+   "render_gpu_ms": {
+    "max": 0.611000001430511,
+    "p50": 0.146999999880791,
+    "p95": 0.495000004768372,
+    "p99": 0.507000029087067
+   },
+   "size": [
+    960,
+    540
+   ],
+   "slow_updates": 1,
+   "texture_bytes": 413468466,
+   "update_ms": {
+    "max": 9.017,
+    "p50": 1.337,
+    "p95": 1.672,
+    "p99": 1.946
+   },
+   "view": "post-saída",
+   "weather": "rain",
+   "woodland_sites": 0
+  }
+ ],
+ "warmup": 80
+}

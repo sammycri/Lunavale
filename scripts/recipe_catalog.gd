@@ -17,7 +17,7 @@ const RECIPES := {
 	"grilled_fish":{"name":"Peixe com milho","category":"cooking","ingredients":{"fish":1,"corn":1},"output_item":"grilled_fish","output_amount":1,"xp_skill":"farming","xp":5},
 	"omelet":{"name":"Omelete de ervas","category":"cooking","ingredients":{"egg":1,"milk":1,"herb":1},"output_item":"omelet","output_amount":1,"xp_skill":"farming","xp":5}
 }
-const FOOD_STRENGTH := {"stew":50,"turnip":15,"fish":15,"herb":15,"egg":15,"milk":15,"carrot":15,"tomato":15,"corn":15,"pumpkin":15,"moonberry":15,"apple":20,"apple_compote":40,"carrot_soup":35,"grilled_fish":60,"omelet":45}
+const FOOD_STRENGTH := {"post_food":18,"stew":50,"turnip":15,"fish":15,"herb":15,"egg":15,"milk":15,"carrot":15,"tomato":15,"corn":15,"pumpkin":15,"moonberry":15,"apple":20,"apple_compote":40,"carrot_soup":35,"grilled_fish":60,"omelet":45}
 
 static func ids() -> Array[String]:
 	var result: Array[String]=[]
@@ -30,7 +30,18 @@ static func definition(recipe_id: String) -> Dictionary:
 	data.id=recipe_id
 	return data
 
+## Seasonal snacks restore the same total at the same price. The split is
+## deliberately distinct. Players can see all three values before they buy.
+const SEASONAL_FOOD: Dictionary = {
+	"linen_food":{"health":12,"energy":24,"hunger":18,"buff_seconds":0},
+	"boats_food":{"health":20,"energy":16,"hunger":18,"buff_seconds":0},
+	"stones_food":{"health":8,"energy":20,"hunger":26,"buff_seconds":0},
+	"broth_food":{"health":26,"energy":8,"hunger":20,"buff_seconds":0},
+}
+
 static func food(item: String) -> Dictionary:
+	if SEASONAL_FOOD.has(item):
+		return SEASONAL_FOOD[item]
 	if not FOOD_STRENGTH.has(item): return {}
 	var strength: int=FOOD_STRENGTH[item]
 	return {"health":strength,"energy":strength,"hunger":strength,"buff_seconds":180 if item=="stew" else 0}

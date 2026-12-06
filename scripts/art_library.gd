@@ -24,32 +24,32 @@ func motion_texture(path: String) -> Texture2D:
 	if not textures.has(path): textures[path] = load(path)
 	return textures[path]
 
+const CHARACTER_RECTS := {"hero_idle":[94,61,129,229],"walk_a":[411,68,131,237],"walk_b":[713,67,130,239],"back":[1033,61,126,230],"left":[81,365,142,240],"right":[406,366,138,239],"rony":[679,366,204,240],"clovis":[955,327,277,288],"elder":[74,670,169,274],"botanist":[384,639,164,309],"smith":[669,637,230,312],"fisher":[1005,645,198,306],"slime":[95,1039,128,150],"bat":[361,1026,226,141],"crystal_crab":[678,999,214,208],"guardian":[1016,991,167,219]}
+const HOME_RECTS := {"home_0":[97,68,467,487],"home_1":[699,68,469,484],"home_2":[97,641,520,519],"lume":[861,897,125,206]}
+const CHARACTERS := "res://assets/art/characters_atlas_v1.png"
+const HOMES := "res://assets/art/homes_lume_atlas_v1.png"
+
 func _init() -> void:
 	manifest = JSON.parse_string(FileAccess.get_file_as_string("res://assets/art/manifest.json"))
-	for key in manifest:
-		var path: String = manifest[key].get("path", "")
-		if path.ends_with(".png"): textures[key] = load(path)
-	var atlas: Texture2D = load("res://assets/art/characters_atlas_v1.png")
-	var rects := {"hero_idle":[94,61,129,229],"walk_a":[411,68,131,237],"walk_b":[713,67,130,239],"back":[1033,61,126,230],"left":[81,365,142,240],"right":[406,366,138,239],"rony":[679,366,204,240],"clovis":[955,327,277,288],"elder":[74,670,169,274],"botanist":[384,639,164,309],"smith":[669,637,230,312],"fisher":[1005,645,198,306],"slime":[95,1039,128,150],"bat":[361,1026,226,141],"crystal_crab":[678,999,214,208],"guardian":[1016,991,167,219]}
-	for key in rects:
-		var a: Array = rects[key]
-		var texture := AtlasTexture.new()
-		texture.atlas = atlas
-		texture.region = Rect2(a[0],a[1],a[2],a[3])
-		texture.filter_clip = true
-		frames[key] = texture
-	var homes: Texture2D = load("res://assets/art/homes_lume_atlas_v1.png")
-	var homes_rects := {"home_0":[97,68,467,487],"home_1":[699,68,469,484],"home_2":[97,641,520,519],"lume":[861,897,125,206]}
-	for key in homes_rects:
-		var a: Array = homes_rects[key]
-		var texture := AtlasTexture.new()
-		texture.atlas = homes
-		texture.region = Rect2(a[0],a[1],a[2],a[3])
-		texture.filter_clip = true
-		frames[key] = texture
 
 func get_texture(key: String) -> Texture2D:
-	return frames.get(key, textures.get(key))
+	# The manifest also describes scenery exclusive to earlier layouts.
+	# Resolve a sprite when a caller needs it, sharing the atlas if cached.
+	if frames.has(key): return frames[key]
+	if CHARACTER_RECTS.has(key): return _frame(key, CHARACTERS, CHARACTER_RECTS[key])
+	if HOME_RECTS.has(key): return _frame(key, HOMES, HOME_RECTS[key])
+	if not textures.has(key) and manifest.has(key):
+		var path: String = manifest[key].get("path","")
+		if path.ends_with(".png"): textures[key] = load(path)
+	return textures.get(key)
+
+func _frame(key: String, source: String, coords: Array) -> Texture2D:
+	var texture := AtlasTexture.new()
+	texture.atlas = load(source)
+	texture.region = Rect2(coords[0],coords[1],coords[2],coords[3])
+	texture.filter_clip = true
+	frames[key] = texture
+	return texture
 
 func actor_catalog(id: String) -> Script:
 	if id == "hero_attack": return HeroActions
@@ -75,14 +75,14 @@ func actor_texture(id: String, index: int) -> Texture2D:
 	actor_frames[key] = texture
 	return texture
 
-func prepare_actors(ids: Array) -> void:
+func prepare_actors(ids: Array, active_sheets: Dictionary = {}) -> void:
 	# Keep current residents and the protagonist. Modern actors preload their
 	# native motion sheets; the unused, baked-in weapon sheets are never retained.
 	var keep := ids.duplicate()
 	if "hero" not in keep: keep.append("hero")
 	if motion_catalog == null:
 		motion_catalog = load("res://scripts/actor_motion_catalog.gd")
-	var keep_paths: Dictionary = {}
+	var keep_paths: Dictionary = active_sheets.duplicate()
 	var legacy_ids: Array = []
 	# Mineral sources are part of the active physical/draw profile. Preload their
 	# small native PNGs on region changes instead of loading them on first impact.

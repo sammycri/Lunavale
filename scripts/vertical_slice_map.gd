@@ -59,9 +59,12 @@ var _details_state: Label
 var _description: Label
 var _connections: Label
 var _travel_button: Button
+var _festival: Dictionary
+var _festival_note: PanelContainer
 
 func configure(snapshot: Dictionary, travel: Callable, close_button: Button, large_text: bool = false) -> void:
 	_snapshot = snapshot
+	_festival = snapshot.get("festival",{})
 	_travel = travel
 	_close_button = close_button
 	_current = str(PARENTS.get(snapshot.region,snapshot.region))
@@ -92,6 +95,8 @@ func configure(snapshot: Dictionary, travel: Callable, close_button: Button, lar
 		marker.name = "Place_" + id
 		marker.toggle_mode = true
 		marker.tooltip_text = ValeWorld.NAMES[id]
+		if id==_festival.get("region"):
+			_stamp(marker)
 		_chart.add_child(marker)
 		marker.add_theme_font_size_override("font_size",marker_font)
 		for state: String in ["normal", "hover", "pressed", "focus"]:
@@ -100,6 +105,9 @@ func configure(snapshot: Dictionary, travel: Callable, close_button: Button, lar
 			style.content_margin_right = 5
 			style.content_margin_top = 4
 			style.content_margin_bottom = 4
+			if id==_festival.get("region") and state=="normal" and style is StyleBoxFlat:
+				style.bg_color=Color("#57402c")
+				style.border_color=Color("#f6c47b")
 			marker.add_theme_stylebox_override(state,style)
 		_markers[id] = marker
 	_link_focus(FOCUS_ROWS,"focus_neighbor_left","focus_neighbor_right")
@@ -121,7 +129,10 @@ func configure(snapshot: Dictionary, travel: Callable, close_button: Button, lar
 	_description.name = "MapPlaceDescription"
 	_connections = UI.label("",16 if large_text else 13,MUTED,true)
 	_connections.name = "MapConnections"
-	for label in [_details_title,_details_state,_description,_connections]:
+	for label in [_details_title,_details_state]:
+		details.add_child(label)
+	if not _festival.is_empty():_attach_note(details,large_text)
+	for label in [_description,_connections]:
 		details.add_child(label)
 	var current_name: String = "Abismo das Memórias" if _snapshot.get("endless", false) else ValeWorld.NAMES[_current]
 	details.add_child(UI.label("◉  " + current_name,14 if large_text else 12,GOLD,true))
@@ -132,15 +143,52 @@ func configure(snapshot: Dictionary, travel: Callable, close_button: Button, lar
 	for row: Array in FOCUS_ROWS:
 		var end: Button = _markers[row.back()]
 		end.focus_neighbor_right = end.get_path_to(_details_scroll)
-	for id: String in FOCUS_ROWS[0]:
-		var marker: Button = _markers[id]
-		marker.focus_neighbor_top = marker.get_path_to(_close_button)
-	_details_scroll.focus_neighbor_top = _details_scroll.get_path_to(_close_button)
+	link_header(close_button)
 	_travel_button.focus_neighbor_top = _travel_button.get_path_to(_details_scroll)
 	_select(_shown)
 	resized.connect(_arrange)
 	_arrange.call_deferred()
 	_markers[_shown].call_deferred("grab_focus")
+
+func link_header(close_button: Button) -> void:
+	# A sheet can build its styled controls before entering the tree.
+	# Connect external focus targets once both belong to the same shell.
+	if close_button == null: return
+	_close_button = close_button
+	for id: String in FOCUS_ROWS[0]:
+		var marker: Button = _markers[id]
+		marker.focus_neighbor_top = marker.get_path_to(_close_button)
+	_details_scroll.focus_neighbor_top = _details_scroll.get_path_to(_close_button)
+	_travel_button.focus_neighbor_bottom = _travel_button.get_path_to(_close_button)
+	_link_next_action()
+
+func _link_next_action() -> void:
+	if _close_button == null: return
+	_details_scroll.focus_neighbor_bottom = _details_scroll.get_path_to(_travel_button if _travel_button.visible else _close_button)
+
+func _stamp(marker: Button) -> void:
+	var icon: Texture2D = _festival.get("icon")
+	if icon:
+		marker.icon = icon
+		var width:=maxi(1,roundi(minf(22.0,22.0*icon.get_width()/float(icon.get_height()))))
+		marker.add_theme_constant_override("icon_max_width",width)
+		marker.add_theme_constant_override("h_separation",5)
+		marker.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST
+	marker.accessibility_name=marker.tooltip_text+" · "+str(_festival.name)
+	marker.accessibility_description="%s · %s. %s."%[_festival.state,_festival.hours,_festival.location]
+	marker.tooltip_text=marker.accessibility_name+"\n"+marker.accessibility_description
+
+
+func _attach_note(parent: Control,large: bool) -> void:
+	_festival_note=PanelContainer.new()
+	_festival_note.name="MapFestival"
+	_festival_note.add_theme_stylebox_override("panel",UI.box(Color("433724"),Color("a58857"),7))
+	parent.add_child(_festival_note)
+	var lines:=UI.vertical(_festival_note,2)
+	lines.add_child(UI.label(str(_festival.state)+" · "+str(_festival.hours),16 if large else 13,GOLD,true))
+	lines.add_child(UI.label(_festival.name,19 if large else 16,INK,true))
+	lines.add_child(UI.label(_festival.location,16 if large else 13,INK,true))
+
 
 func _arrange() -> void:
 	var chart_width := 0.0
@@ -173,6 +221,8 @@ func _link_focus(lines: Array, previous: String, next: String) -> void:
 
 func _select(id: String) -> void:
 	_shown = id
+	if _festival_note:
+		_festival_note.visible = id==_festival.region
 	for key: String in _markers:
 		_markers[key].set_pressed_no_signal(key == id)
 	_details_title.text = ValeWorld.NAMES[id]
@@ -215,9 +265,8 @@ func _select(id: String) -> void:
 	_travel_button.visible = seen and id != _current and id != "mine" and _travel.is_valid()
 	var marker: Button = _markers[id]
 	_details_scroll.focus_neighbor_left = _details_scroll.get_path_to(marker)
-	_details_scroll.focus_neighbor_bottom = _details_scroll.get_path_to(_travel_button if _travel_button.visible else _close_button)
+	_link_next_action()
 	_travel_button.focus_neighbor_left = _travel_button.get_path_to(marker)
-	_travel_button.focus_neighbor_bottom = _travel_button.get_path_to(_close_button)
 	_chart.queue_redraw()
 
 func _pos(id: String) -> Vector2:

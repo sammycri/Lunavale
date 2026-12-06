@@ -1,6 +1,8 @@
 [CmdletBinding()]
 param(
     [string]$GodotPath = $env:GODOT_BIN,
+    [ValidateSet('todos', 'post', 'return_fair', 'linen', 'boats', 'light_night', 'stones', 'marsh_vigil', 'broth', 'root_celebration')]
+    [string]$FestivalTour,
     [switch]$Editor,
     [switch]$LegacyE1,
     [switch]$DiscoveryPlaytest,
@@ -60,6 +62,28 @@ function Resolve-GodotExecutable([string]$ExplicitPath) {
 }
 
 $godot = Resolve-GodotExecutable $GodotPath
+if ($FestivalTour) {
+    $otherModes = @($PSBoundParameters.Keys | Where-Object {
+        $_ -notin @('FestivalTour', 'GodotPath') -and
+        $_ -notin [System.Management.Automation.PSCmdlet]::CommonParameters -and $PSBoundParameters[$_]
+    })
+    if ($otherModes.Count -gt 0) { throw 'Use -FestivalTour separadamente dos outros modos.' }
+    $homeDir = Join-Path $env:LOCALAPPDATA 'Lunavale\Passeios'
+    $null = [IO.Directory]::CreateDirectory($homeDir)
+    $processInfo = [Diagnostics.ProcessStartInfo]::new()
+    $processInfo.FileName = $godot
+    $processInfo.WorkingDirectory = $projectRoot
+    $processInfo.Arguments = "--path . res://tools/festival_tour/visit.tscn -- --festival-tour=$($FestivalTour.ToLowerInvariant())"
+    $processInfo.UseShellExecute = $false
+    $processInfo.EnvironmentVariables['APPDATA'] = $homeDir
+    $processInfo.EnvironmentVariables['LUNAVALE_FESTIVAL_HOME'] = $homeDir
+    $child = [Diagnostics.Process]::Start($processInfo)
+    try {
+        $child.WaitForExit()
+        $result = $child.ExitCode
+    } finally { $child.Dispose() }
+    exit $result
+}
 $godotArgs = @('--path', $projectRoot)
 if ($E7Playtest) {
     $otherModes = @($PSBoundParameters.Keys | Where-Object {

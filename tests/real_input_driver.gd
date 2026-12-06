@@ -159,9 +159,10 @@ func _prepare_nav() -> void:
 	nav.offset = Vector2.ZERO
 	nav.diagonal_mode = AStarGrid2D.DIAGONAL_MODE_ONLY_IF_NO_OBSTACLES
 	nav.update()
+	var blocked: Dictionary = main.world.navigation_bases(GRID)
 	for y: int in range(nav.region.size.y):
 		for x: int in range(nav.region.size.x):
-			nav.set_point_solid(Vector2i(x,y),not main.world.walkable(Vector2(x,y)*GRID))
+			nav.set_point_solid(Vector2i(x,y),blocked.has(Vector2i(x,y)) or not main.world.navigation_floor(Vector2(x,y)*GRID))
 
 func _grid_near(point: Vector2) -> Vector2i:
 	var origin := Vector2i((point/GRID).round())
@@ -191,11 +192,15 @@ func walk_to(point: Vector2, tolerance: float = 3.0, stop_for_screen: String = "
 			iterations += 1
 			if iterations>120: return fail("Cannot converge on waypoint "+str(waypoint))
 			var previous: Vector2 = main.hero
-			steer(waypoint-main.hero)
+			# Input dead zone can leave the feet less than one pixel from a clear
+			# edge. After a blocked step correct both coordinates with the usual
+			# movement keys. Persistent contact still fails below.
+			var delta:Vector2=waypoint-main.hero
+			steer(delta*100.0 if stalled>0 else delta)
 			step()
 			if main.hero.distance_to(previous)<0.01: stalled += 1
 			else: stalled = 0
-			if stalled>=20: return fail("Movement blocked at "+str(main.hero)+" toward "+str(waypoint))
+			if stalled>=20: return fail("Movement blocked in %s at %s toward %s on route to %s" % [source_region, main.hero, waypoint, point])
 			if (main.ui.modal and main.ui.screen_id == stop_for_screen) or str(main.world.region)!=source_region or int(main.world.floor_index)!=source_floor:
 				release_all()
 				await settle(2)
@@ -204,6 +209,29 @@ func walk_to(point: Vector2, tolerance: float = 3.0, stop_for_screen: String = "
 	release_all()
 	await settle(2)
 	return true
+
+## Reusable marker approach, including within furnished homes. Inspect marker
+## layout for an approach; interaction itself still goes through real input.
+func walk_to_marker(id: String, preferred_offset:=Vector2.ZERO) -> bool:
+	for marker: Dictionary in main.world.interactions:
+		if marker.get("id") != id: continue
+		var point: Vector2 = marker.pos
+		_prepare_nav()
+		var source := _grid_near(main.hero)
+		if source.x < 0: return fail("No reachable start before " + id)
+		var offsets := [preferred_offset, Vector2.ZERO]
+		for radius: int in [12,24,32]:
+			for unit: Vector2 in [Vector2.DOWN, Vector2.RIGHT, Vector2.LEFT, Vector2.UP]:
+				offsets.append(unit * radius)
+		for offset: Vector2 in offsets:
+			var candidate := point + offset
+			if not main.world.walkable(candidate): continue
+			var cell := _grid_near(candidate)
+			if cell.x < 0 or nav.get_id_path(source,cell).is_empty():continue
+			if not await walk_to(candidate):return false
+			if str(main.nearest.get("id",""))==id:return true
+		return fail("No reachable approach to marker " + id)
+	return fail("No marker %s in %s" % [id, str(main.world.region)])
 
 func cross_portal(portal: Dictionary) -> bool:
 	if portal.is_empty():

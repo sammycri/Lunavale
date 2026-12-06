@@ -13,6 +13,7 @@ const FarmSupplies := preload("res://scripts/farm_supplies.gd")
 const FarmsteadProps := preload("res://scripts/e3_farmstead.gd")
 const FarmHen := preload("res://scripts/farm_hen.gd")
 const HomeDecor := preload("res://scripts/e4_home_decor.gd")
+const CraftedCounter:=preload("res://scripts/interface/mochila/balcao.gd")
 const MarketOffers := preload("res://scripts/market_offers.gd")
 const GroundLoot := preload("res://scripts/ground_loot.gd")
 const WorldWaymark := preload("res://scripts/world_waymark.gd")
@@ -20,6 +21,9 @@ const Woodland := preload("res://scripts/woodland.gd")
 const WildAnimals := preload("res://scripts/woodland_wildlife.gd")
 var ground_loot := GroundLoot.new()
 const HouseholdView = preload("res://scripts/household_view.gd")
+const CraftedNotebook = preload("res://scripts/interface/mochila/caderno.gd")
+const CraftedPackages = preload("res://scripts/interface/mochila/guardados.gd")
+const CraftedHousehold = preload("res://scripts/interface/mochila/casa.gd")
 const Social = preload("res://scripts/social_catalog.gd")
 const SocialView = preload("res://scripts/social_view.gd")
 const NPCRoutine = preload("res://scripts/npc_routine.gd")
@@ -247,6 +251,7 @@ func _ready() -> void:
 			_net_motion = net_selection.family
 		else:
 			push_error("Net presentation unavailable: " + str(net_selection.reason))
+	_archive_diagonal_tool_sheets(rod.family if rod.success else null)
 	world = create_world()
 	world.art = art
 	world.z_index = -5
@@ -258,7 +263,9 @@ func _ready() -> void:
 	add_child(camera)
 	ui = UIScript.new()
 	ui.slice_theme = uses_slice_interface()
+	ui.crafted_ui = uses_crafted_interface()
 	ui.large_story_text = preferences.values.large_story_text
+	ui.quiet_portraits = preferences.values.reduced_effects
 	add_child(ui)
 	ui.on_pause=func():
 		if started and not ui.modal: show_pause()
@@ -266,6 +273,8 @@ func _ready() -> void:
 	touch_layer.layer=6
 	add_child(touch_layer)
 	touch_controls=TouchControlsScript.new()
+	if ui.crafted_ui:
+		touch_controls.enable_field_instruments()
 	touch_controls.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	touch_layer.add_child(touch_controls)
 	touch_controls.configure({"mode":str(preferences.values.touch_controls)})
@@ -305,8 +314,14 @@ func _ready() -> void:
 	overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	overlay.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	overlay.color = Color(0.025,0.05,0.13,0)
-	ui.hud.add_child(overlay)
-	ui.hud.move_child(overlay,0)
+	if ui.crafted_ui:
+		# Weather belongs to the scene. The instrument layer can be folded
+		# away while a page is being read, without turning night into day.
+		ui.add_child(overlay)
+		ui.move_child(overlay,0)
+	else:
+		ui.hud.add_child(overlay)
+		ui.hud.move_child(overlay,0)
 	show_title()
 	if "--smoke" in OS.get_cmdline_user_args(): run_smoke.call_deferred()
 
@@ -349,7 +364,7 @@ func show_title() -> void:
 
 func request_new_game() -> void:
 	if Game.has_save():
-		ui.open("Um novo começo", "Seu progresso anterior será substituído ao salvar a nova jornada.",show_title)
+		ui.open_page("restart","Um novo começo", "Seu progresso anterior será substituído ao salvar a nova jornada.",show_title)
 		ui.button("Voltar",show_title)
 		ui.button("Iniciar nova jornada",new_game)
 	else: new_game()
@@ -365,6 +380,9 @@ func new_game() -> void:
 	start_audio()
 	show_opening_prologue()
 	Game.save_game()
+
+func uses_crafted_interface() -> bool:
+	return false
 
 func uses_slice_interface() -> bool:
 	return false
@@ -658,7 +676,10 @@ func _process(delta: float) -> void:
 		if fishing != null:
 			var reel := use_key + " / clique" if controls_device == ControlBindings.KEYBOARD else use_key
 			var cue: String = "↓  Recolha agora!" if fishing.state == "bite" else fishing.snapshot().hint
-			hint = "%s\n%s recolher   •   %s cancelar" % [cue, reel, gameplay_prompt("pause")]
+			if ui.field_instruments != null:
+				hint = cue if touch_active else "%s\nRecolher · %s    |    Cancelar · %s" % [cue,reel,gameplay_prompt("pause")]
+			else:
+				hint = "%s\n%s recolher   •   %s cancelar" % [cue, reel, gameplay_prompt("pause")]
 		elif tool == 5 and world.fishing_habitat() == "aurora_pool" and world.underground_cast_target(hero, facing).is_finite():
 			hint = "%s  •  Lançar a linha no poço" % use_key
 		var shortcuts := hotbar_snapshot() if uses_independent_equipment() else []
@@ -976,7 +997,7 @@ func set_region(region: String, arrival: Vector2, save: bool = true, floor_index
 		return
 	configure_standard_npc_router()
 	hero = arrival
-	if not world.interior_data.is_empty() and not world.walkable(hero): hero=world.interior_data.spawn
+	if not world.interior_data.is_empty() and not world.walkable(hero): hero=_interior_arrival(hero)
 	enemies.clear()
 	if region=="mine":
 		hero=arrival if arrival.is_finite() and arrival!=Vector2.ZERO else (Vector2(world.data.spawn)+Vector2(0.5,0.5))*32
@@ -1009,13 +1030,29 @@ func set_region(region: String, arrival: Vector2, save: bool = true, floor_index
 	if save and Game.save_game():
 		autosave = 0.0
 
+func _interior_arrival(_preferred: Vector2) -> Vector2:
+	return world.interior_data.spawn
+
+func _fitting_obscures(_object: Dictionary, _body: Rect2) -> bool:
+	return false
+
+func prepare_base_resident_art(_id: String) -> bool:
+	return true
+
+func _prepare_enemy_sheet(_enemy: Dictionary, _sheets: Dictionary) -> bool:
+	return false
+
 func _prepare_region_actors() -> void:
 	var actor_ids: Array = []
-	for npc in available_npcs(): actor_ids.append(str(npc.id))
+	var sheets := {}
+	for npc in available_npcs():
+		if prepare_base_resident_art(str(npc.id)):
+			actor_ids.append(str(npc.id))
 	for enemy in enemies:
+		if _prepare_enemy_sheet(enemy, sheets): continue
 		var id: String = "crystal_crab" if enemy.kind=="machine" else str(enemy.kind)
 		if id not in actor_ids: actor_ids.append(id)
-	art.prepare_actors(actor_ids)
+	art.prepare_actors(actor_ids, sheets)
 
 func npc_position(npc: Dictionary) -> Vector2:
 	var base := Vector2(float(npc.pos[0]),float(npc.pos[1]))*32
@@ -1129,12 +1166,19 @@ func descend_block_reason() -> String:
 		return "A porta pede Clóvis restaurado, os três santuários e uma comunidade reunida."
 	return ""
 
+const WinterRoof := preload("res://scripts/landscape/settlement/winter/season.gd")
+const HouseReveal := preload("res://scripts/landscape/settlement/reveal.gd")
+
 func update_occlusion(delta: float) -> void:
 	var body := VisualGeometry.actor_rect(hero, VisualSpace.HERO_HEIGHT, 26.0)
 	var weather: String = Game.weather_kind() if ValleyWeather.is_exterior(world) else "clear"
 	for object in world.props:
 		var obscures := false
-		if object.has("native_visual") and object.get("visual_id", "") in ["forest_tree", "ornamental_tree", "apple_tree", "whispering_fig"]:
+		if object.has("settlement"):
+			obscures = HouseReveal.covers(object,body)
+		elif object.has("furniture"):
+			obscures = hero.y < float(object.sort_y) and _fitting_obscures(object,body)
+		elif object.has("native_visual") and object.get("visual_id", "") in ["forest_tree", "ornamental_tree", "apple_tree", "whispering_fig"]:
 			obscures = _canopy_covers_body(object, body, weather)
 		elif object.has("native_visual"):
 			obscures=VisualGeometry.should_occlude(object.native_visual,object.pos,VisualSpace.WORLD_SCALE,hero,VisualSpace.HERO_HEIGHT,26.0)
@@ -1233,13 +1277,18 @@ func draw_npc_work(_npc: Dictionary, _state: Dictionary) -> void:
 func npc_name_lift(_id: String) -> float:
 	return 59.0
 
+func npc_name_visible(_id:String, at:Vector2)->bool:
+	return at.distance_squared_to(hero)<150.0*150.0
+
+func npc_name_outline()->bool:
+	return false
+
 func find_nearest() -> void:
 	nearest={}
 	var best := INTERACTION_REACH
 	for npc in available_npcs():
-		if not can_reach_npc(npc): continue
 		var distance := hero.distance_to(npc_position(npc))
-		if distance<best:
+		if distance<best and can_reach_npc(npc):
 			best=distance
 			nearest={"kind":"npc","id":npc.id,"label":npc.name,"data":npc}
 	for marker in world.interactions:
@@ -1313,7 +1362,7 @@ func interact() -> void:
 				"kitchen": show_kitchen()
 				"storage": show_storage()
 				"pet_bed":
-					ui.open("O canto de Lume","Um companheiro também precisa de um lugar para descansar.")
+					ui.open_page("companion","O canto de Lume","Um companheiro também precisa de um lugar para descansar.")
 					ui.add_text("Depois do descanso, Lume encontra duas ervas e, a cada três dias, uma relíquia pelos caminhos do brejo.")
 					ui.button("Ficar por perto",ui.close)
 				"house_upgrade": show_house()
@@ -1324,7 +1373,7 @@ func interact() -> void:
 				"recover_sprinkler": finish_field_supply(Game.recover_sprinkler(nearest.cell))
 				"board": show_sides()
 				"community":
-					ui.open("Uma mesa para todos", "Três ensopados para quem mantém os caminhos vivos.")
+					ui.open_page("meal","Uma mesa para todos", "Três ensopados para quem mantém os caminhos vivos.")
 					ui.add_text("Depois de ouvir Clóvis sobre os zeladores, prepare 3 ensopados na cozinha de casa. Esta é uma responsabilidade compartilhada.")
 					ui.button("Compartilhar 3 ensopados",func(): feedback(Game.donate_meals(),"A comunidade está pronta para ajudar."); ui.close(),Game.flag("community"))
 				"chicken": show_chicken()
@@ -2448,7 +2497,7 @@ func hurt(amount: float) -> void:
 		Game.hp=Game.max_hp()*0.65
 		Game.energy=Game.max_energy()
 		set_region("farm",Vector2(800,700))
-		ui.open("De volta à fazenda", "Rony encontrou você na mina e trouxe você em segurança.")
+		ui.open_page("rescue","De volta à fazenda", "Rony encontrou você na mina e trouxe você em segurança.")
 		ui.add_text("Seus itens estão seguros.")
 		if care_cost > 0:
 			ui.add_text("Cuidados do resgate · %d ouros" % care_cost)
@@ -2461,7 +2510,13 @@ func float_text(at: Vector2, value: String, color: Color) -> void:
 
 func show_milestone(title: String, lines: Array) -> void:
 	sfx("quest")
-	ui.open("Uma nova página · "+title,"Missão concluída • +40 ouros")
+	if ui.crafted_ui:
+		var index:=Game.quest_index-1
+		var receipt:="quest:%d"%index
+		var payment:=preload("res://scripts/vertical_slice_story.gd").payment(Game,receipt,Game.QUEST_REWARD_MONEY) if Game.reward_receipts.has(receipt) else ""
+		preload("res://scripts/interface/escrita/archive.gd").finished(ui,title,index,payment,lines)
+		return
+	ui.open_page("journal","Uma nova página · "+title,"Missão concluída • +40 ouros")
 	for line in lines: ui.add_text(str(line))
 	if lines.is_empty(): ui.add_text("A cada pequeno gesto, Lunavale volta a fazer parte de você.")
 	ui.button("Continuar a jornada",ui.close)
@@ -2471,7 +2526,7 @@ func story_objective() -> String:
 
 func show_journal(on_back: Callable = Callable()) -> void:
 	var q: Dictionary=Game.current_quest()
-	ui.open("Diário de um recomeço", "Capítulo %d de %d" % [mini(Game.quest_index+1,18),18],on_back)
+	ui.open_page("journal","Diário de um recomeço", "Capítulo %d de %d" % [mini(Game.quest_index+1,18),18],on_back)
 	ui.add_text(str(q.title),22,ui.GOLD)
 	ui.add_text(str(q.get("description","")))
 	var live_objective := story_objective()
@@ -2501,10 +2556,14 @@ func quest_hint() -> String:
 func inventory_snapshot(selling: bool = false, selected_id: String = "") -> Dictionary:
 	var items: Array[Dictionary] = []
 	for item: String in Game.inventory:
-		if Game.count(item)>0: items.append({"id":item,"quantity":Game.count(item)})
+		if Game.count(item)>0:
+			var stack:={"id":item,"quantity":Game.count(item)}
+			if selling:stack["max_sale"]=Game.sellable_units(item)
+			items.append(stack)
 	var skills: Array[Dictionary] = []
 	for skill: String in Game.skills:
 		var progress: Dictionary = Game.skill_progress(skill)
+		progress["id"] = skill
 		progress["description"] = skill_bonus_text(skill, progress.level)
 		skills.append(progress)
 	var tools: Array[Dictionary] = []
@@ -2519,7 +2578,7 @@ func inventory_snapshot(selling: bool = false, selected_id: String = "") -> Dict
 		{"name":"Proteção","value":"%.0f de vida máxima" % Game.max_hp(),"description":"Reduz %d pontos de dano por golpe." % (Game.gear_tier("protection") * 2)}]
 	if not (mask & (1 << 3)): equipment.remove_at(1)
 	if not (mask & (1 << 4)): equipment.remove_at(0)
-	return {"money":Game.money,"selling":selling,"selected_id":selected_id,"selected_tool":tool,"equipment_tier":Game.equipment,"items":items,"tools":tools,"equipment":equipment,"skills":skills,"pending_reward_count":Game.reserved_rewards().size()}
+	return {"money":Game.money,"selling":selling,"reduced_motion":preferences.values.reduced_effects,"next_prompt":gameplay_prompt("next_tool" if controls_device==ControlBindings.CONTROLLER else "interact"),"selected_id":selected_id,"selected_tool":tool,"equipment_tier":Game.equipment,"items":items,"tools":tools,"equipment":equipment,"skills":skills,"pending_reward_count":Game.reserved_rewards().size()}
 
 func skill_bonus_text(skill: String, level: int) -> String:
 	match skill:
@@ -2547,26 +2606,31 @@ func show_inventory(selling: bool = false, selected_id: String = "", from_pause:
 		"sell":func(item: String, amount: int): inventory_sell(item,amount,selling,from_pause),
 		"move_stack":move_inventory_stack,
 		"active_tool":func(): return tool,
+		"active_item":_active_pocket_item,"use_shortcut":_use_pocket_shortcut,
 		"select_tool":select_inventory_tool,"select_seed":select_inventory_seed,"collection":func(): show_collection(selling,ui.inventory_view.selected_id,from_pause),"pending_rewards":func(): show_pending_rewards(selling,ui.inventory_view.selected_id,from_pause),"close":show_pause if from_pause else ui.close})
 
 func show_pending_rewards(selling: bool = false, selected_id: String = "", from_pause: bool = false) -> void:
 	var back := func(): show_inventory(selling,selected_id,from_pause)
-	ui.open("Recompensas guardadas","Seu saque e os agradecimentos dos moradores continuam aqui.",back)
 	var items := {}
 	var coins := 0
 	var reserved: Dictionary=Game.reserved_rewards()
 	for saved: Dictionary in reserved.values():
 		coins+=int(saved.get("money",0))
 		for id: String in saved.get("items",{}): items[id]=int(items.get(id,0))+int(saved.items[id])
+	var claim := func():
+		var result: Dictionary=Game.claim_pending_rewards()
+		if bool(result.get("success",false)) and not Game.save_game(): result.message=Game.last_save_result.message
+		show_pending_rewards(selling,selected_id,from_pause)
+		ui.toast(str(result.get("message","Recompensas conferidas.")))
+	if ui.crafted_ui:
+		CraftedPackages.reserve(ui,items,coins,reserved.size(),claim,back)
+		return
+	ui.open("Recompensas guardadas","Seu saque e os agradecimentos dos moradores continuam aqui.",back)
 	for id: String in items: ui.add_text("%d × %s"%[items[id],Game.item_name(id)],16,ui.GOLD)
 	if coins>0: ui.add_text("%d ouros"%coins,16,ui.GOLD)
 	if reserved.is_empty(): ui.add_text("Todas as recompensas já foram recebidas.")
 	else: ui.add_text("Venda ou guarde os itens necessários para liberar espaço. O que ainda não couber continuará guardado.",14,ui.MUTED)
-	ui.button("Recolher recompensas",func():
-		var result: Dictionary=Game.claim_pending_rewards()
-		if bool(result.get("success",false)) and not Game.save_game(): result.message=Game.last_save_result.message
-		show_pending_rewards(selling,selected_id,from_pause)
-		ui.toast(str(result.get("message","Recompensas conferidas."))),reserved.is_empty())
+	ui.button("Recolher recompensas",claim,reserved.is_empty())
 	ui.button("Voltar à mochila",back)
 
 func inventory_eat(item: String, selling: bool = false, from_pause: bool = false) -> void:
@@ -2589,6 +2653,20 @@ func _sell_inventory_stack(item: String, amount: int) -> String:
 	if not Game.save_game():
 		return str(Game.last_save_result.message)
 	return "Venda concluída · %d × %s." % [amount, Game.item_name(item)]
+
+func _active_pocket_item()->String:
+	if tool>=0 and tool<TOOL_IDS.size() and has_tool_slot(tool):
+		return Game.selected_seed if tool==1 else TOOL_IDS[tool]
+	var item:=selected_farm_supply()
+	return selected_woodland_item() if item.is_empty() else item
+
+func _use_pocket_shortcut(id:String)->void:
+	if fishing or not uses_independent_equipment():return
+	var slots:Array=Game.shortcut_ids()
+	var index:=slots.find(id)
+	if index<0 or hotbar_item(index)!=id:return
+	select_hotbar_position(index)
+	ui.close()
 
 func select_inventory_tool(index: int) -> void:
 	if fishing==null and select_tool_slot(index):
@@ -2647,6 +2725,8 @@ func select_hotbar_position(index: int) -> void:
 	if index < 0 or index >= TOOL_IDS.size():
 		return
 	hotbar_position = index
+	if ui != null and ui.field_instruments != null:
+		ui.field_instruments.open_case_at(index)
 	var stack := inventory_stack(Game.shortcut_ids()[index])
 	tool = int(stack.get("tool", -1))
 	if tool == 1:
@@ -2698,6 +2778,12 @@ func select_inventory_seed(item: String) -> void:
 	ui.toast("Selecionado: "+Game.item_name(item)+". Use no solo preparado.")
 
 func show_collection(selling: bool = false, selected_id: String = "", from_pause: bool = false) -> void:
+	if ui.crafted_ui:
+		CraftedNotebook.new().show_book(ui,{
+			"species":Content.SPECIES,"names":ValeWorld.NAMES,"seasons":Game.SEASONS,"found":Game.collection.duplicate(),
+			"still":preferences.values.reduced_effects,"has_rod":has_tool_slot(5),"knows_pool":Game.flag("talk_rony")
+			},func(): show_inventory(selling,selected_id,from_pause))
+		return
 	ui.open_field_notes(func(): show_inventory(selling,selected_id,from_pause))
 	var known:=0
 	for species in Content.SPECIES:
@@ -2744,7 +2830,7 @@ func show_collection(selling: bool = false, selected_id: String = "", from_pause
 	ui.button("Voltar à mochila",func(): show_inventory(selling,selected_id,from_pause))
 
 func show_sides(npc_id: String = "", on_back: Callable = Callable()) -> void:
-	ui.open("Pedidos da comunidade", "Entregas opcionais aproximam moradores e melhoram suas habilidades.",on_back)
+	ui.open_page("journal","Pedidos da comunidade", "Entregas opcionais aproximam moradores e melhoram suas habilidades.",on_back)
 	for q in Content.SIDE_QUESTS:
 		if not npc_id.is_empty() and q.npc!=npc_id: continue
 		var complete:=Game.completed_sides.has(q.id)
@@ -2755,7 +2841,7 @@ func show_sides(npc_id: String = "", on_back: Callable = Callable()) -> void:
 
 func show_npc(npc: Dictionary) -> void:
 	Game.talk(npc.id)
-	ui.open(npc.name,str(npc.role)+" • amizade %d/100" % int(Game.relations.get(npc.id,0)))
+	ui.open_page("people",npc.name,str(npc.role)+" • amizade %d/100" % int(Game.relations.get(npc.id,0)))
 	ui.add_portrait(npc_portrait(str(npc.id)))
 	var lines: Array=npc.get("lines",[])
 	if not Game.clovis and npc.has("lines_early"): lines=npc.lines_early
@@ -2798,6 +2884,10 @@ func npc_presence(npc: Dictionary) -> Dictionary:
 	return {"location":WorldScript.NAMES.get(npc.region,npc.region),
 		"activity":str(NPCRoutine.schedule(npc,Game.minutes,Game.is_raining()).label)}
 
+func _album_portrait(id:String)->Texture2D:
+	if ui.crafted_ui:return preload("res://scripts/interface/escrita/photograph.gd").bust(id)
+	return npc_portrait(id)
+
 func show_people(selected_id: String = "celia", on_back: Callable = Callable()) -> void:
 	var people: Array=[]
 	for npc: Dictionary in Content.NPCS:
@@ -2811,9 +2901,9 @@ func show_people(selected_id: String = "celia", on_back: Callable = Callable()) 
 		var today: String="Conversou hoje" if Game.talked_today.has(npc.id) else "Ainda não conversaram hoje"
 		today+=" · presente entregue" if Game.gifted_today.has(npc.id) else " · pode receber um presente"
 		var presence := npc_presence(npc)
-		people.append({"id":npc.id,"name":npc.name,"role":npc.role,"portrait":npc_portrait(npc.id),"friendship":int(Game.relations.get(npc.id,0)),"location":presence.location,"activity":presence.activity,"birthday":"%d de %s%s"%[int(profile.birthday_day),Game.SEASONS[int(profile.birthday_season)]," · hoje!" if Game.birthday(npc.id) else ""],"today":today,"loved":profile.loved,"liked":profile.liked,"disliked":profile.disliked,"memories":memories})
+		people.append({"id":npc.id,"name":npc.name,"role":npc.role,"portrait":_album_portrait(npc.id),"friendship":int(Game.relations.get(npc.id,0)),"location":presence.location,"activity":presence.activity,"birthday":"%d de %s%s"%[int(profile.birthday_day),Game.SEASONS[int(profile.birthday_season)]," · hoje!" if Game.birthday(npc.id) else ""],"today":today,"loved":profile.loved,"liked":profile.liked,"disliked":profile.disliked,"memories":memories})
 	var back: Callable=on_back if on_back.is_valid() else ui.close
-	social_view=SocialView.new()
+	social_view=preload("res://scripts/interface/escrita/directory.gd").new() if ui.crafted_ui else SocialView.new()
 	var calendar_title := "Calendário de aniversários" if social_calendar_festivals(Game.season_index()).is_empty() else "Calendário do vale"
 	social_view.show_directory(ui,{"people":people,"selected_id":selected_id,"calendar_title":calendar_title},{"close":back,"calendar":func():
 		var origin: String=social_view.selected
@@ -2826,29 +2916,34 @@ func show_people(selected_id: String = "celia", on_back: Callable = Callable()) 
 func social_calendar_festivals(_season: int) -> Array[Dictionary]:
 	return []
 
-func show_social_calendar(season: int = -1, on_back: Callable = Callable()) -> void:
+func show_social_calendar(season: int = -1, on_back: Callable = Callable(), day: int = 0) -> void:
 	if season<0: season=Game.season_index()
 	var people: Array=[]
 	for npc: Dictionary in Content.NPCS:
 		if npc.id=="clovis" and not Game.clovis: continue
 		var profile: Dictionary=Social.profile(npc.id)
 		if int(profile.get("birthday_season",-1))==season:
-			people.append({"id":npc.id,"name":npc.name,"day":profile.birthday_day,"location":WorldScript.NAMES.get(npc.region,npc.region)})
+			var location:String=WorldScript.NAMES.get(npc.region,npc.region)
+			if ui.crafted_ui and Game.birthday(npc.id):location=npc_presence(npc).location
+			people.append({"id":npc.id,"name":npc.name,"day":profile.birthday_day,"location":location,
+				"loved":Game.item_name(profile.loved[0]) if not profile.loved.is_empty() else ""})
 	var back: Callable=on_back if on_back.is_valid() else ui.close
-	social_view=SocialView.new()
+	social_view=preload("res://scripts/interface/escrita/directory.gd").new() if ui.crafted_ui else SocialView.new()
 	var calendar := {
 		"season": season, "season_name": Game.SEASONS[season],
 		"today": posmod(Game.day-1,14)+1 if season==Game.season_index() else 0,
-		"people": people, "festivals": social_calendar_festivals(season),
+		"people": people, "festivals": social_calendar_festivals(season), "selected_day":day,
 	}
-	social_view.show_calendar(ui,calendar,{"close":back,"season":func(next: int): show_social_calendar(next,back),"person":func(id: String): show_people(id,func(): show_social_calendar(season,back))})
+	social_view.show_calendar(ui,calendar,{"close":back,"season":func(next: int): show_social_calendar(next,back),"person":func(id: String):
+		var chosen:int=int(social_view.selected) if ui.crafted_ui else 0
+		show_people(id,func(): show_social_calendar(season,back,chosen))})
 
 func show_gifts(npc: Dictionary, on_back: Callable = Callable()) -> void:
 	var items: Array=[]
 	for item: String in Content.ITEMS:
 		if Game.count(item)<1 or item in ["old_chip","pet_token"]: continue
 		items.append({"id":item,"count":Game.count(item),"status":Game.gift_status(npc.id,item)})
-	social_view=SocialView.new()
+	social_view=preload("res://scripts/interface/escrita/directory.gd").new() if ui.crafted_ui else SocialView.new()
 	var back: Callable = on_back if on_back.is_valid() else show_npc.bind(npc)
 	social_view.show_gifts(ui,{"name":npc.name,"items":items},{"close":back,"give":func(item: String): give_present(npc,item,back)})
 
@@ -2864,41 +2959,47 @@ func give_present(npc: Dictionary, item: String, on_back: Callable = Callable())
 	Game.save_game()
 	sfx("quest")
 	var back: Callable = on_back if on_back.is_valid() else show_npc.bind(npc)
-	ui.open(npc.name,"Presente entregue · amizade +%d"%int(status.points),back)
-	ui.screen_id="social_reaction"
-	ui.add_portrait(npc_portrait(npc.id))
-	ui.add_text(str(status.reaction),20)
-	ui.button("Continuar a conversa",back)
+	var subtitle := "Presente entregue · amizade +%d"%int(status.points)
+	_social_leaf("social_reaction",npc.name,subtitle,npc,[str(status.reaction)],[{"label":"Continuar a conversa","callback":back}],back)
 
 func show_social_scene(npc: Dictionary, event: Dictionary, replay: bool = false, page: int = 0, on_back: Callable = Callable()) -> void:
 	if replay and not Game.social_events.has(event.id): return
 	if not replay and Game.available_social_event(npc.id).get("id","")!=event.id: return
 	var back: Callable=on_back if on_back.is_valid() else func(): show_npc(npc)
-	ui.open(str(event.title),("Lembrança · " if replay else "Uma conversa com ")+str(npc.name),back)
-	ui.screen_id="social_scene"
-	ui.add_portrait(npc_portrait(npc.id))
+	var subtitle:=("Lembrança · " if replay else "Uma conversa com ")+str(npc.name)
+	var options:Array[Dictionary]
+	var lines:Array[String]
 	if page<event.lines.size():
-		ui.add_text(str(event.lines[page]),20)
-		ui.add_text("%d / %d"%[page+1,event.lines.size()],12,ui.MUTED)
-		ui.button("Continuar",func(): show_social_scene(npc,event,replay,page+1,back))
+		lines.append(str(event.lines[page]))
+		subtitle+=" · %d / %d"%[page+1,event.lines.size()]
+		options.append({"label":"Continuar","callback":show_social_scene.bind(npc,event,replay,page+1,back)})
 	elif replay:
-		var choice: Dictionary=event.choices[int(Game.social_events[event.id])]
-		ui.add_text("Você: "+str(choice.label),18,ui.GOLD)
-		ui.add_text(str(choice.response),20)
-		ui.button("Voltar às lembranças",back)
+		var choice:Dictionary=event.choices[int(Game.social_events[event.id])]
+		lines.append("Você · "+str(choice.label))
+		lines.append(str(choice.response))
+		options.append({"label":"Voltar às lembranças","callback":back})
 	else:
-		ui.add_text("O que você quer dizer?",20,ui.GOLD)
-		for index: int in range(event.choices.size()):
-			var choice: Dictionary=event.choices[index]
-			ui.button(str(choice.label),func():
-				if not Game.complete_social_event(npc.id,event.id,index): back.call(); return
-				Game.save_game()
-				ui.open(str(event.title),"Uma lembrança compartilhada",back)
-				ui.screen_id="social_scene_response"
-				ui.add_portrait(npc_portrait(npc.id))
-				ui.add_text(str(choice.response),20)
-				ui.button("Guardar esta lembrança",back)
-			)
+		lines.append("O que você quer dizer?")
+		for index:int in range(event.choices.size()):
+			options.append({"label":str(event.choices[index].label),"callback":_respond_social.bind(npc,event,index,back)})
+	_social_leaf("social_scene",event.title,subtitle,npc,lines,options,back)
+
+func _respond_social(npc:Dictionary,event:Dictionary,index:int,back:Callable)->void:
+	if not Game.complete_social_event(npc.id,event.id,index):back.call();return
+	Game.save_game()
+	var response:String=event.choices[index].response
+	_social_leaf("social_scene_response",event.title,"Uma lembrança compartilhada com "+str(npc.name),npc,[response],[{"label":"Guardar esta lembrança","callback":back}],back)
+
+func _social_leaf(id:String,title:String,subtitle:String,npc:Dictionary,lines:Array[String],options:Array[Dictionary],back:Callable)->void:
+	var portrait:=_album_portrait(npc.id)
+	if ui.crafted_ui:
+		preload("res://scripts/interface/escrita/memory.gd").present(ui,{"id":id,"title":title,"subtitle":subtitle,"owner":npc.id,"portrait":portrait,"lines":lines},options,back)
+		return
+	ui.open_page("keepsake",title,subtitle,back)
+	ui.screen_id=id
+	ui.add_portrait(portrait)
+	for line:String in lines:ui.add_text(line,20)
+	for option:Dictionary in options:ui.button(option.label,option.callback)
 
 func _shop_service_note(_npc: Dictionary) -> String:
 	return ""
@@ -2907,16 +3008,21 @@ func show_shop(npc: Dictionary, on_back: Callable = Callable(), focus_offer: Str
 	var service_note := _shop_service_note(npc)
 	var catalog_only := not service_note.is_empty()
 	var title := "Catálogo" if catalog_only else "Comércio"
-	ui.open_trade(title + " · " + str(npc.name), "Saldo: %d ouros" % Game.money, on_back)
-	if not receipt.is_empty():
-		ui.add_text(receipt, 14, ui.GOLD)
+	var counter:CraftedCounter
 	var focus_target: Button
-	if catalog_only:
-		ui.add_text(service_note, 17, ui.GOLD)
+	if ui.crafted_ui:
+		counter=CraftedCounter.new()
+		counter.prepare(ui,npc,npc_portrait(npc.id),Game.money,service_note,receipt,on_back,_show_counter_sale.bind(npc,on_back))
 	else:
-		var sell := ui.button("Vender produtos", _show_counter_sale.bind(npc, on_back))
-		if not focus_offer.is_empty():
-			focus_target = sell
+		ui.open_trade(title + " · " + str(npc.name), "Saldo: %d ouros" % Game.money, on_back)
+		if not receipt.is_empty():
+			ui.add_text(receipt, 14, ui.GOLD)
+		if catalog_only:
+			ui.add_text(service_note, 17, ui.GOLD)
+		else:
+			var sell := ui.button("Vender produtos", _show_counter_sale.bind(npc, on_back))
+			if not focus_offer.is_empty():
+				focus_target = sell
 	for offer: Array in MarketOffers.for_resident(npc.id):
 		var item: String = offer[0]
 		if item in [Woodland.Axe, Woodland.Seed] and not uses_independent_equipment():
@@ -2924,11 +3030,14 @@ func show_shop(npc: Dictionary, on_back: Callable = Callable(), focus_offer: Str
 		if item == Woodland.Axe and Game.count(Woodland.Axe) > 0:
 			continue
 		var caption := "%d × %s — %d ouros" % [offer[1], Game.item_name(item), offer[2]]
+		var reason: String = Game.purchase_block_reason(item, offer[1], offer[2])
+		var choose := _confirm_shop_purchase.bind(npc, on_back, offer) if counter or npc.id == "nilo" else _buy_shop_offer.bind(npc, on_back, offer)
+		if counter:
+			counter.add_offer(item,offer[1],offer[2],Game.count(item),caption,reason,choose)
+			continue
 		if catalog_only:
 			ui.add_text(caption, 15)
 			continue
-		var reason: String = Game.purchase_block_reason(item, offer[1], offer[2])
-		var choose := _confirm_shop_purchase.bind(npc, on_back, offer) if npc.id == "nilo" else _buy_shop_offer.bind(npc, on_back, offer)
 		var purchase := ui.button(caption, choose, not reason.is_empty())
 		purchase.icon = ui.item_metadata(item).get("icon", null)
 		purchase.icon_alignment = HORIZONTAL_ALIGNMENT_LEFT
@@ -2936,25 +3045,38 @@ func show_shop(npc: Dictionary, on_back: Callable = Callable(), focus_offer: Str
 			ui.add_text(reason, 14, ui.GOLD)
 		elif focus_offer == item:
 			focus_target = purchase
+	if counter and not catalog_only and npc.id in ["bento","iara"]:counter.begin_services()
 	if not catalog_only and npc.id=="bento":
 		if uses_independent_equipment():
-			add_gear_offer("pickaxe", "Picareta", has_tool_slot(3), npc, on_back)
-			add_gear_offer("sword", "Espada", has_tool_slot(4), npc, on_back)
-			add_gear_offer("protection", "Proteção", has_tool_slot(4), npc, on_back)
+			add_gear_offer("pickaxe", "Picareta", has_tool_slot(3), npc, on_back,counter)
+			add_gear_offer("sword", "Espada", has_tool_slot(4), npc, on_back,counter)
+			add_gear_offer("protection", "Proteção", has_tool_slot(4), npc, on_back,counter)
 		else:
 			var cost_text: Array=["5 cobres + 4 madeiras + 100 ouros","6 ferros + 6 madeiras + 200 ouros","8 cristais + 2 engrenagens + 300 ouros","Melhoria máxima alcançada"]
 			ui.add_text("Bento melhora espada, picareta e proteção em conjunto. "+cost_text[Game.equipment],15,ui.MUTED)
 			ui.button("Melhorar equipamentos",func(): feedback(Game.upgrade(),"Equipamentos aprimorados."); show_shop(npc,on_back),Game.equipment>=3)
-		ui.button("Criar engrenagem • 3 ferros + 2 madeiras",func(): feedback(Game.craft("gear"),"Engrenagem pronta."); show_shop(npc,on_back))
+		var gear_button:=ui.button("Criar engrenagem • 3 ferros + 2 madeiras",func(): feedback(Game.craft("gear"),"Engrenagem pronta."); show_shop(npc,on_back,"gear"))
+		if counter: _counter_recipe(counter,gear_button,"gear")
 		if uses_independent_equipment():
-			add_workshop_recipe("copper_fitting", "Fundir", show_shop.bind(npc, on_back))
+			var fitting:=add_workshop_recipe("copper_fitting", "Fundir", show_shop.bind(npc, on_back,"copper_fitting"))
+			if counter:_counter_recipe(counter,fitting,"copper_fitting")
 	if not catalog_only and npc.id == "iara":
 		var use_bait: bool = Game.flag(HERBAL_BAIT_FLAG)
-		ui.add_text("Uma erva aromática por lançamento encurta a espera. Se as ervas acabarem, você pode continuar pescando.", 15, ui.MUTED)
-		ui.button("Pescar sem isca" if use_bait else "Usar ervas como isca", func():
+		var bait_note:="Uma erva aromática por lançamento encurta a espera. Se as ervas acabarem, você pode continuar pescando."
+		if not counter:ui.add_text(bait_note, 15, ui.MUTED)
+		var bait:=ui.button("Pescar sem isca" if use_bait else "Usar ervas como isca", func():
 			Game.set_flag(HERBAL_BAIT_FLAG, not use_bait)
-			Game.save_game()
-			show_shop(npc, on_back))
+			var message:="Isca de ervas desativada." if use_bait else "Isca de ervas ativada."
+			if not Game.save_game():message=Game.last_save_result.message
+			show_shop(npc, on_back,"bait",message))
+		if counter:
+			var meta:=ui.item_metadata("herb")
+			meta.merge({"category_name":"Pescaria","name":"Isca de ervas","description":bait_note,
+				"context":"Você tem %d ervas."%Game.count("herb"),"restore_amount":0,"restore_energy":0,"restore_hunger":0},true)
+			counter.as_service(bait,"bait",meta,0)
+	if counter:
+		counter.ready_to_trade(focus_offer)
+		return
 	if on_back.is_valid():
 		ui.button("Voltar à conversa", on_back)
 	ui.button("Até logo", ui.close)
@@ -2971,6 +3093,9 @@ func _confirm_shop_purchase(npc: Dictionary, on_back: Callable, offer: Array) ->
 	if not _require_shop_service(npc, on_back):
 		return
 	var back := show_shop.bind(npc, on_back, str(offer[0]))
+	if ui.crafted_ui:
+		CraftedCounter.confirm(ui,false,npc.name,offer[0],offer[1],Game.count(offer[0]),offer[2],Game.money,back,_buy_shop_offer.bind(npc,on_back,offer))
+		return
 	ui.open_trade("Comprar com " + str(npc.name), "Saldo: %d ouros" % Game.money, back)
 	ui.add_text("%d × %s · Total: %d ouros" % [offer[1], Game.item_name(offer[0]), offer[2]], 18, ui.GOLD)
 	ui.button("Cancelar", back)
@@ -3005,17 +3130,35 @@ func _confirm_counter_sale(item: String, amount: int, npc: Dictionary, on_back: 
 		return
 	var back := _show_counter_sale.bind(npc, on_back, item)
 	var total := amount * int(Content.ITEMS.get(item, {}).get("price", 0))
+	var accept:=func():
+		if _require_shop_service(npc, on_back):
+			_show_counter_sale(npc, on_back, item, _sell_inventory_stack(item, amount))
+	if ui.crafted_ui:
+		CraftedCounter.confirm(ui,true,npc.name,item,amount,Game.count(item),total,Game.money,back,accept)
+		return
 	ui.open_trade("Vender para " + str(npc.name), "Saldo: %d ouros" % Game.money, back)
 	ui.add_text("%d × %s · Total: %d ouros" % [amount, Game.item_name(item), total], 18, ui.GOLD)
 	ui.button("Cancelar", back)
-	ui.button("Confirmar venda", func():
-		if _require_shop_service(npc, on_back):
-			_show_counter_sale(npc, on_back, item, _sell_inventory_stack(item, amount)))
+	ui.button("Confirmar venda", accept)
 
 func uses_independent_equipment() -> bool:
 	return false
 
-func add_gear_offer(piece: String, label: String, acquired: bool, npc: Dictionary, on_back: Callable) -> void:
+func _counter_recipe(counter:CraftedCounter,button:Button,id:String)->void:
+	button.disabled=Game.craftable_batches(id)<1
+	var reason:=_shortfall(Recipes.definition(id).ingredients,0)
+	if button.disabled and reason.is_empty():reason="Sem espaço para receber o item."
+	counter.as_service(button,id,ui.item_metadata(id),0,reason)
+
+func _shortfall(requirements:Dictionary,cost:int)->String:
+	var needed:=PackedStringArray()
+	for item:String in requirements:
+		var shortage:=int(requirements[item])-Game.count(item)
+		if shortage>0:needed.append("%d × %s"%[shortage,Game.item_name(item)])
+	if Game.money<cost:needed.append("%d ouros"%(cost-Game.money))
+	return "" if needed.is_empty() else "Falta reunir "+", ".join(needed)+"."
+
+func add_gear_offer(piece: String, label: String, acquired: bool, npc: Dictionary, on_back: Callable,counter:CraftedCounter=null) -> void:
 	if not acquired:
 		return
 	var offer: Dictionary = Game.gear_offer(piece)
@@ -3030,12 +3173,17 @@ func add_gear_offer(piece: String, label: String, acquired: bool, npc: Dictionar
 		func():
 			if Game.upgrade_gear(piece):
 				sfx("coin")
-				ui.toast("%s aprimorada." % label)
-				Game.save_game()
-			show_shop(npc, on_back),
+				ui.toast("%s aprimorada." % label if Game.save_game() else str(Game.last_save_result.message))
+			show_shop(npc, on_back,piece),
 		not offer.available)
 	purchase.tooltip_text = {"pickaxe":"+1 de força da picareta", "sword":"+8 de dano base",
 		"protection":"+20 de vida máxima e +2 de redução de dano"}[piece]
+	if counter:
+		var info:=ui.item_metadata(piece,offer.tier)
+		info.merge({"name":label+" · "+str(tiers[offer.tier]),"description":purchase.tooltip_text,
+			"context":"Material da melhoria · "+" + ".join(costs),"category_name":"Trabalho de Bento","upgradable":false},true)
+		if piece=="protection":info.icon=CraftedCounter.M.insignia_oficio("protection",32)
+		counter.as_service(purchase,piece,info,offer.money,_shortfall(offer.items,int(offer.money)))
 
 func feedback(success: bool, message: String) -> void:
 	ui.toast(message if success else "Ainda faltam recursos ou um passo da história. Consulte o diário.")
@@ -3048,39 +3196,83 @@ func save_manually() -> void:
 		sfx("coin")
 		ui.toast("Jornada salva.")
 
+func _separate_seeds()->void:
+	feedback(Game.craft("seed"),"Três sementes de nabo na mochila.")
+	show_house()
+
+func _rebuild_house()->void:
+	var success:=Game.upgrade_house()
+	feedback(success,"Sua casa está mais acolhedora. Energia máxima aumentou.")
+	if success:set_region(world.region,hero,false)
+	show_house()
+
 func show_house() -> void:
-	ui.open("Planos para a casa", "Sua casa • nível %d • espaço para um novo começo" % Game.house_level)
+	if ui.crafted_ui:
+		preload("res://scripts/interface/house_plans.gd").show_book(ui,Game,{
+			"divide":_separate_seeds,"rebuild":_rebuild_house,"seeds":_seeds_from_house,
+			"furnish":_furnish_from_house if uses_independent_equipment() else Callable(),
+			"save":save_manually,"done":ui.close
+		})
+		return
+	ui.open_page("house","Planos para a casa", "Sua casa • nível %d • espaço para um novo começo" % Game.house_level)
 	ui.add_text("A primeira reforma amplia a sala. A segunda abre um escritório ao norte. Cada melhoria acrescenta 15 de energia máxima.",15)
-	ui.button("Separar sementes • 1 nabo → 3 sementes",func(): feedback(Game.craft("seed"),"Três novas possibilidades de crescer."); show_house())
-	ui.button("Reformar casa • 150 ouros + 10 madeiras + 6 pedras",func():
-		feedback(Game.upgrade_house(),"Sua casa está mais acolhedora. Energia máxima aumentou.")
-		set_region(world.region,hero,false)
-		show_house(),Game.house_level>=2)
-	ui.button("Calendário dos cultivos",show_seeds)
+	ui.button("Separar sementes • 1 nabo → 3 sementes",_separate_seeds)
+	ui.button("Reformar casa • 150 ouros + 10 madeiras + 6 pedras",_rebuild_house,Game.house_level>=2)
+	ui.button("Calendário dos cultivos",_seeds_from_house if ui.crafted_ui else show_seeds)
 	if uses_independent_equipment():
-		ui.button("Organizar móveis", show_home_decor)
+		ui.button("Organizar móveis",_furnish_from_house if ui.crafted_ui else show_home_decor)
 	ui.button("Salvar jornada",save_manually)
 	ui.button("Voltar ao cômodo",ui.close)
 
+const RoomPlan:=preload("res://scripts/interface/room_plan.gd")
+var _decor_back:Callable
+
 func show_home_decor() -> void:
+	_decor_back=ui.close
+	_open_home_decor()
+
+func _furnish_from_house()->void:
+	_decor_back=show_house
+	_open_home_decor()
+
+func _floor_sketch()->RoomPlan:
+	var layout:=world.build_interior_plan(world.region,Game.house_level)
+	if layout.is_empty():return null
+	var sketch:=RoomPlan.new()
+	sketch.pair(ui,layout,HomeDecor.slots_for(world.region,Game.house_level),Game.home_decor.get(world.region,{}))
+	return sketch
+
+func _open_home_decor() -> void:
 	var slots := HomeDecor.slots_for(world.region, Game.house_level)
 	if slots.is_empty():
 		return
-	ui.open("Organizar móveis", ValeWorld.NAMES.get(world.region, "Sua casa"))
+	ui.open_page("decor","Organizar móveis", ValeWorld.NAMES.get(world.region, "Sua casa"),_decor_back)
 	ui.add_text("Escolha um lugar para colocar ou guardar uma peça.")
+	var base:=ui.body
+	var sketch:=_floor_sketch() if ui.crafted_ui else null
+	if sketch:sketch.browse(show_home_decor_slot)
 	var placements: Dictionary = Game.home_decor.get(world.region, {})
 	for id: String in slots:
 		var title: String = slots[id].name
 		var item: String = placements.get(id, "")
-		ui.button(title + (" • " + Game.item_name(item) if not item.is_empty() else " • Livre"),
+		var b:=ui.button(title + (" • " + Game.item_name(item) if not item.is_empty() else " • Livre"),
 			show_home_decor_slot.bind(id))
-	ui.button("Voltar ao cômodo", ui.close)
+		if sketch:sketch.track(b,id)
+		if ui.crafted_ui and not item.is_empty():b.icon=ui.item_metadata(item).get("icon")
+	if sketch and slots.size()<=2:
+		ui.add_text("Os círculos marcam os lugares dos móveis. Escolha um na planta ou na lista.",14)
+	ui.body=base
+	var back:=_decor_back if _decor_back.is_valid() else Callable(ui,"close")
+	ui.button("Voltar aos planos" if back==show_house else "Voltar ao cômodo",back)
 
 func show_home_decor_slot(slot_id: String) -> void:
 	var slot: Dictionary = HomeDecor.slots_for(world.region, Game.house_level).get(slot_id, {})
 	if slot.is_empty():
 		return
-	ui.open(slot.name, ValeWorld.NAMES.get(world.region, "Sua casa"), show_home_decor)
+	ui.open_page("decor",slot.name, ValeWorld.NAMES.get(world.region, "Sua casa"), _open_home_decor)
+	var base:=ui.body
+	var sketch:=_floor_sketch() if ui.crafted_ui else null
+	if sketch:sketch.focus(slot_id)
 	var placed: String = Game.home_decor.get(world.region, {}).get(slot_id, "")
 	if not placed.is_empty():
 		ui.button("Guardar %s" % Game.item_name(placed), change_home_decor.bind(slot_id, ""))
@@ -3089,7 +3281,9 @@ func show_home_decor_slot(slot_id: String) -> void:
 			var option := ui.button("Colocar %s • ×%d" % [Game.item_name(item), Game.count(item)],
 				change_home_decor.bind(slot_id, item), Game.count(item) < 1 or not HomeDecor.can_install(world.interior_data, slot, item))
 			option.icon = ui.item_metadata(item).get("icon", null)
-	ui.button("Voltar aos móveis", show_home_decor)
+			if sketch:sketch.track(option,slot_id,item)
+	ui.body=base
+	ui.button("Voltar aos móveis",_open_home_decor)
 
 func change_home_decor(slot_id: String, item: String) -> void:
 	var slot: Dictionary = HomeDecor.slots_for(world.region, Game.house_level).get(slot_id, {})
@@ -3106,7 +3300,7 @@ func change_home_decor(slot_id: String, item: String) -> void:
 		result = Game.place_house_item(slot_id, item)
 	if result.success:
 		set_region(world.region, hero, false)
-	show_home_decor()
+	_open_home_decor()
 	finish_field_supply(result)
 
 func enter_house(id: String) -> void:
@@ -3119,7 +3313,7 @@ func enter_house(id: String) -> void:
 	sfx("action")
 
 func show_bed() -> void:
-	ui.open("Uma noite de descanso","Durma para recuperar as forças e cuidar de um novo dia.")
+	ui.open_page("sleep","Uma noite de descanso","Durma para recuperar as forças e cuidar de um novo dia.")
 	ui.add_text("Os cultivos regados avançam durante a noite, enquanto estiverem na estação adequada. Plantas fora de estação aguardam sem morrer.",15)
 	ui.button("Descansar até amanhã",func():
 		ui.close()
@@ -3128,8 +3322,14 @@ func show_bed() -> void:
 		sfx("quest"))
 	ui.button("Ainda não",ui.close)
 
+func _seeds_from_house()->void:
+	preload("res://scripts/interface/seed_calendar.gd").open(ui,Game,select_inventory_seed,show_house)
+
 func show_seeds() -> void:
-	ui.open("Sementes e estações",Game.season_name()+" · selecione uma semente da sua mochila.")
+	if ui.crafted_ui:
+		preload("res://scripts/interface/seed_calendar.gd").open(ui,Game,select_inventory_seed)
+		return
+	ui.open_page("seeds","Sementes e estações",Game.season_name()+" · selecione uma semente da sua mochila.")
 	ui.add_text("Crescimento exige dias regados. A chuva também conta. Fora da estação, a planta fica em dormência; uma colheita madura pode ser recolhida a qualquer momento.",14,ui.MUTED)
 	for crop_id: String in Crops.ids():
 		var crop: Dictionary=Crops.definition(crop_id)
@@ -3154,10 +3354,11 @@ func show_kitchen(selected_id: String = "stew") -> void:
 			ingredients.append({"id":item,"name":Game.item_name(item),"amount":amount,"owned":Game.count(item)})
 		recipe.ingredients=ingredients
 		recipe.available=available
+		recipe.buff_seconds=int(food.get("buff_seconds",0))
 		recipe.description=Content.ITEMS[recipe.output_item].description
 		recipe.effect="Vida +%d · Energia +%d · Saciedade +%d%s"%[food.health,food.energy,food.hunger,"\nVigor por %d s"%int(food.buff_seconds) if int(food.get("buff_seconds",0))>0 else ""]
 		recipes.append(recipe)
-	household_view=HouseholdView.new()
+	household_view=CraftedHousehold.new() if ui.crafted_ui else HouseholdView.new()
 	var kitchen := {"recipes":recipes,"selected_id":selected_id}
 	if world.region == "dora_kitchen":
 		kitchen["title"] = ValeWorld.NAMES[world.region]
@@ -3175,13 +3376,13 @@ func show_storage(selected_id: String = "", deposit: bool = true) -> void:
 		if Game.count(id)>0: bag.append({"id":id,"quantity":Game.count(id)})
 	for id: String in Game.storage[house]:
 		if int(Game.storage[house][id])>0: stored.append({"id":id,"quantity":Game.storage[house][id]})
-	household_view=HouseholdView.new()
-	household_view.show_storage(ui,{"house_name":ValeWorld.NAMES[house],"inventory":bag,"stored":stored,"selected_id":selected_id,"deposit":deposit},{"transfer":func(id: String,amount: int,from_bag: bool):
+	household_view=CraftedHousehold.new() if ui.crafted_ui else HouseholdView.new()
+	household_view.show_storage(ui,{"limit":Game.MAX_COUNT,"house_name":ValeWorld.NAMES[house],"inventory":bag,"stored":stored,"selected_id":selected_id,"deposit":deposit},{"transfer":func(id: String,amount: int,from_bag: bool):
 		feedback(Game.transfer_storage(house,id,amount,from_bag),"Itens guardados." if from_bag else "Itens retirados.")
 		show_storage(id,from_bag),"close":ui.close})
 
 func show_computer() -> void:
-	ui.open("O computador antigo", "Antes de mudar o mundo, você queria entender uma pequena máquina.")
+	ui.open_page("memory","O computador antigo", "Antes de mudar o mundo, você queria entender uma pequena máquina.")
 	ui.add_text("O gabinete está riscado. Uma etiqueta com sua letra de criança diz: NÃO DESLIGAR, ESTOU CRIANDO. A lembrança faz você sorrir pela primeira vez em muito tempo.")
 	if Game.clovis_workshop_ready() and not Game.clovis and Game.count("old_chip")==0:
 		ui.button("Reaproveitar o circuito para Clóvis",func():
@@ -3194,13 +3395,13 @@ func show_computer() -> void:
 	ui.button("Guardar a lembrança",ui.close)
 
 func show_field_workbench() -> void:
-	ui.open("Bancada do poço", "Irrigação e composto")
+	ui.open_page("farm_work","Bancada do poço", "Materiais na mochila / necessários" if ui.crafted_ui else "Irrigação e composto")
 	ui.add_text("Coloque um aspersor na terra livre para regar os canteiros vizinhos. O composto rende duas aplicações por receita.")
 	for item: String in FarmSupplies.ITEMS:
 		add_workshop_recipe(item, "Fabricar", show_field_workbench)
 	ui.button("Voltar à fazenda", ui.close)
 
-func add_workshop_recipe(item: String, verb: String, reopen: Callable) -> void:
+func add_workshop_recipe(item: String, verb: String, reopen: Callable) -> Button:
 	var recipe := Recipes.definition(item)
 	var costs := PackedStringArray()
 	for ingredient: String in recipe.ingredients:
@@ -3212,9 +3413,12 @@ func add_workshop_recipe(item: String, verb: String, reopen: Callable) -> void:
 			reopen.call(), Game.craftable_batches(item) < 1)
 	option.icon = ui.item_metadata(item).get("icon", null)
 	option.add_theme_constant_override("icon_max_width", 32)
+	if ui.crafted_ui and verb=="Fabricar":
+		preload("res://scripts/interface/recipe_shelf.gd").place(ui,option,verb+" "+recipe.name.to_lower(),recipe.ingredients,Game)
+	return option
 
 func show_carpentry() -> void:
-	ui.open("Oficina de Davi", "Escolha uma peça para montar")
+	ui.open_page("carpentry","Oficina de Davi", "Materiais na mochila / necessários" if ui.crafted_ui else "Escolha uma peça para montar")
 	for item: String in ["wood_bench", "woven_rug", "copper_lamp"]:
 		add_workshop_recipe(item, "Fabricar", show_carpentry)
 	ui.button("Voltar à oficina", ui.close)
@@ -3222,7 +3426,7 @@ func show_carpentry() -> void:
 func show_chicken() -> void:
 	var expanded := uses_independent_equipment()
 	var morning := "Pela manhã, recolha os ovos no ninho ao lado do galinheiro." if expanded else "Pela manhã ela deixa dois ovos."
-	ui.open("O pequeno galinheiro", "Alimente sua galinha com uma semente. " + morning)
+	ui.open_page("coop","O pequeno galinheiro", "Alimente sua galinha com uma semente. " + morning)
 	if not Game.animal:
 		ui.button("Acolher uma galinha • 90 ouros",func():
 			var result: Dictionary=Game.buy_chicken_result()
@@ -3256,7 +3460,7 @@ func show_pet(just_adopted := false) -> void:
 	var greeting := "Lume espera no batente, debaixo de uma tábua solta."
 	if Game.pet:
 		greeting = "Lume vem receber você na porta."
-	ui.open("Casa das Marés", greeting, Callable(), Vector2(528, 320))
+	ui.open_page("companion","Casa das Marés", greeting, Callable(), Vector2(528, 320))
 	if Game.pet:
 		if just_adopted:
 			ui.add_text("Ao ajeitar a tábua, você encontra o que Lume farejava. É o selo da casa do brejo. Você o guarda na mochila.")
@@ -3284,7 +3488,7 @@ func _repair_pet_shelter() -> void:
 
 func show_shrine(kind: String) -> void:
 	var names := {"leaves": "Santuário das Folhas", "water": "Santuário das Águas", "echoes": "Santuário dos Ecos"}
-	ui.open(names[kind], "Raízes, água e memória se reconhecem.")
+	ui.open_page("sanctuary",names[kind], "Raízes, água e memória se reconhecem.")
 	if not Game.clovis:
 		ui.add_text(StoryReveals.shrine_hint(Game, kind))
 		ui.button("Voltar", ui.close)
@@ -3296,7 +3500,7 @@ func show_shrine(kind: String) -> void:
 func shrine_puzzle(kind: String, step: int) -> void:
 	var sequences: Dictionary={"leaves":["Semente","Raiz","Folha"],"water":["Nascente","Corrente","Retorno"],"echoes":["Escutar","Aguardar","Responder"]}
 	var clues: Dictionary={"leaves":"Primeiro a promessa sob a terra. Depois o caminho para a água. Por fim, a luz.","water":"De onde vem. Por onde passa. Para onde deve poder voltar.","echoes":"Uma conversa começa antes da sua voz. Há espaço entre ouvir e falar."}
-	ui.open("Clóvis · A ordem do cuidado", "Conexão %d de 3" % (step+1))
+	ui.open_page("sanctuary","Clóvis · A ordem do cuidado", "Conexão %d de 3" % (step+1))
 	ui.add_text(str(clues[kind]),21)
 	ui.add_text("Toque os três símbolos na ordem que a memória sugere. Errar não consome seus materiais.",14,ui.MUTED)
 	var sequence: Array=sequences[kind]
@@ -3309,7 +3513,7 @@ func shrine_puzzle(kind: String, step: int) -> void:
 	ui.button("Deixar para depois",ui.close)
 
 func show_mine_entry(endless: bool) -> void:
-	ui.open("Abismo das Memórias" if endless else "Mina da Aurora", "Leve comida. A energia regenera; a coragem também precisa de descanso.")
+	ui.open_page("descent","Abismo das Memórias" if endless else "Mina da Aurora", "Leve comida. A energia regenera; a coragem também precisa de descanso.")
 	if endless:
 		ui.add_text("Uma descida procedural sem último piso. Novos mapas, minérios e guardiões a cada dia. Retorne pelo elevador de qualquer andar.")
 		ui.button("Começar expedição",func(): set_region("mine",Vector2.ZERO,true,1,true); ui.close(),not Game.flag("home"))
@@ -3329,14 +3533,14 @@ func descend() -> void:
 	set_region("mine",Vector2.ZERO,true,world.floor_index+1,world.endless)
 
 func show_core() -> void:
-	ui.open("O Núcleo Azul", "A Raiz-Mãe não é sua inimiga. Ela precisa de quem escute.")
+	ui.open_page("crystal","O Núcleo Azul", "A Raiz-Mãe não é sua inimiga. Ela precisa de quem escute.")
 	var guarded:=false
 	for e in enemies:
 		if e.kind=="guardian": guarded=true
 	ui.add_text("Rony abaixa a lança. Clóvis estende a mão. Você poderia tentar controlar tudo de novo. Em vez disso, escolhe manter os caminhos abertos.")
 	ui.button("Estabilizar · escolher cuidar",func():
 		Game.set_flag("restored"); Game.save_game(); sfx("quest")
-		ui.open("A terra respira", "O equilíbrio não é uma ordem. É uma relação.")
+		ui.open_page("crystal","A terra respira", "O equilíbrio não é uma ordem. É uma relação.")
 		ui.add_text("A luz azul deixa de pulsar como um alarme. Pela primeira vez, parece uma manhã. A voz de Clóvis é quase um sussurro: ‘Não precisamos ser indispensáveis. Podemos estar presentes.’")
 		ui.add_text("Volte a Lunavale, converse com Célia e conclua as últimas páginas do diário.")
 		ui.button("Voltar para casa",func(): set_region("farm",Vector2(800,700)); ui.close()),guarded or not Game.flag("community") or Game.flag("restored"))
@@ -3580,7 +3784,7 @@ func bug_species(bug: Dictionary) -> Dictionary:
 	return pool[posmod(str(bug.id).hash(),pool.size())]
 
 func show_map(on_back: Callable = Callable()) -> void:
-	ui.open("Caminhos de Lunavale", "Caminhe até a borda das estradas para mudar de mapa. Viagem rápida abaixo.",on_back)
+	ui.open_page("atlas","Caminhos de Lunavale", "Caminhe até a borda das estradas para mudar de mapa. Viagem rápida abaixo.",on_back)
 	ui.add_text("Mina da Aurora · nordeste de Pedra Clara, ao norte de Lunavale. Procure a caverna com trilhos e lanternas; entre caminhando. Se estiver fechada, Rony explica o caminho no Brejo Manso, a leste do Bosque.",15,ui.GOLD)
 	ui.add_text("                       PEDRA CLARA\n                                 ↑\nFAZENDA  ↔  LUNAVALE  ↔  LAGO SERENO\n                                 ↓\nVERDELUME  ↔  BOSQUE  ↔  BREJO MANSO",16,ui.GOLD)
 	for region in ["farm","town","stone","lake","forest","grove","marsh"]:
@@ -3592,7 +3796,11 @@ func show_pause() -> void:
 	var quest: Dictionary = Game.current_quest()
 	var objective := story_objective()
 	if objective.is_empty(): objective = str(quest.get("objective",""))
-	ui.show_pause_screen({"location":ValeWorld.NAMES.get(world.region,"Mina da Aurora"),"day_label":"%s · dia %d · %s" % [Game.season_name(),Game.day,Game.time_text()],"money":Game.money,"quest_title":quest.title,"quest_objective":objective},{
+	var place:String=ValeWorld.NAMES.get(world.region,"Lunavale")
+	if world.region=="mine":
+		place=world.abyss_caption() if world.endless else "Mina da Aurora · %d"%world.floor_index
+	ui.show_pause_screen({"location":place,"region":world.region,"season":Game.season_index(),
+		"exterior":str(world.interior_data.get("exterior",{}).get("region","")),"depth":world.floor_index,"endless":world.endless,"day_label":"%s · dia %d · %s" % [Game.season_name(),Game.day,Game.time_text()],"money":Game.money,"quest_title":quest.title,"quest_objective":objective},{
 		"resume":ui.close,"inventory":func(): show_inventory(false,"",true),
 		"journal":func(): show_journal(show_pause),
 		"map":func(): show_map(show_pause),
@@ -3648,6 +3856,7 @@ func change_preference(key: String, value: Variant) -> void:
 		touch_controls.configure({"mode":str(value)})
 		touch_controls.set_gameplay_active(started and not ui.modal)
 		ui.set_touch_hints(uses_touch_ui())
+	if key == "reduced_effects":ui.quiet_portraits = bool(value)
 	if key == "large_story_text":
 		ui.large_story_text = bool(value)
 	if key == "reduced_effects" and value:
@@ -3758,6 +3967,14 @@ func draw_interior_prop(object: Dictionary) -> void:
 		return
 	world.interior_renderer.draw_prop(self,object,art)
 
+func draw_field_resource(resource: Dictionary) -> void:
+	var p: Vector2=resource.pos
+	if resource.kind=="wood":
+		draw_line(p-Vector2(12,6),p+Vector2(10,0),Color("54392b"),8)
+		draw_line(p-Vector2(12,8),p+Vector2(10,-2),Color("ae8351"),3)
+	elif resource.kind!="chest":
+		draw_sprite("shrub",p,Vector2(31,32),Color("ecc79f") if resource.kind=="flower" else Color.WHITE)
+
 func draw_visual_prop(object: Dictionary) -> void:
 	var entry: Dictionary=object.native_visual
 	var texture := art.motion_texture(str(entry.path))
@@ -3769,6 +3986,9 @@ func draw_visual_prop(object: Dictionary) -> void:
 	var id := str(object.get("visual_id", ""))
 	var tree := id in ["forest_tree", "ornamental_tree", "apple_tree"]
 	var weather: String = Game.weather_kind() if ValleyWeather.is_exterior(world) else "clear"
+	if object.has("settlement"):
+		draw_settlement(texture,object,tint)
+		return
 	if weather == "snow" and (tree or object.has("door_sill") or (size.x > 115.0 and size.y > 90.0)):
 		texture = ValleyWeather.frosted(texture, str(entry.path))
 	var lean := _tree_sway(object, weather) if tree else 0.0
@@ -3778,6 +3998,10 @@ func draw_visual_prop(object: Dictionary) -> void:
 		draw_set_transform(Vector2.ZERO)
 	else:
 		draw_texture_rect(texture, Rect2((at - pivot).round(), size.round()), false, tint)
+
+func draw_settlement(texture:Texture2D,object:Dictionary,tint:Color)->void:
+	HouseReveal.draw(self,texture,object.settlement.rect,hero,tint)
+	WinterRoof.draw(self,object,hero,tint,WinterRoof.amount(Game.day,Game.minutes))
 
 func draw_unavailable_mineral(resource: Dictionary) -> void:
 	var footprint := WorldGridScript.footprint(resource)
@@ -3825,6 +4049,13 @@ func draw_mineral(resource: Dictionary) -> void:
 func actor_direction(direction: Vector2) -> String:
 	if direction.length_squared()<0.001: return "down"
 	return ["right","down_right","down","down_left","left","up_left","up","up_right"][posmod(roundi(direction.angle()/(PI/4.0)),8)]
+
+func _archive_diagonal_tool_sheets(rod: RefCounted) -> void:
+	var families := {"rod": rod, "net": _net_motion, "seed": _body_seed_motion, "watering": _watering_motion}
+	for kind: String in families:
+		var family: RefCounted = families[kind]
+		if family and uses_cardinal_tool_visuals(kind):
+			family.archive_diagonal_sheets(art.textures)
 
 func uses_cardinal_tool_visuals(family: String) -> bool:
 	if family == "axe":
@@ -4217,7 +4448,9 @@ func draw_fishing_line(tip: Vector2, float_pos: Vector2) -> void:
 			draw_set_transform(float_pos,0,Vector2(1,0.4))
 			draw_arc(Vector2.ZERO,4+phase*18,0,TAU,24,Color(0.7,0.93,1,(1-phase)*(0.25+fishing.ripple_strength*0.5)),1)
 			draw_set_transform(Vector2.ZERO)
-	if fishing.bobber_depth<0.9:
+	if ui.field_instruments != null:
+		ui.field_instruments.draw_float(self,float_pos,fishing.bobber_depth,fishing.phase_elapsed)
+	elif fishing.bobber_depth<0.9:
 		var p := float_pos+Vector2(0,fishing.bobber_depth*9)
 		draw_line(p-Vector2(0,10),p,Color("fff2ca"),3)
 		draw_circle(p-Vector2(0,3),3,Color("ee7567"))
@@ -4520,6 +4753,21 @@ func world_label_visible(world_bounds: Rect2) -> bool:
 					return false
 	return true
 
+func _draw_resident_contact(_id: String, _p: Vector2, _motion: Dictionary = {}) -> void:
+	pass
+
+func draw_farm_collectible(marker: Dictionary) -> void:
+	if marker.get("kind") == "orchard" and Game.orchard_status(marker.tree).success:
+		draw_texture(FarmSupplies.texture(FarmsteadProps.APPLE_ITEM), marker.pos - Vector2(8, 9))
+	elif marker.get("kind") == "woodland" and Game.woodland_branches_ready(marker.tree):
+		var position: Vector2 = marker.pos
+		draw_line(position - Vector2(7, 2), position + Vector2(5, 3), Color("60442c"), 3)
+		draw_line(position - Vector2(4, 3), position + Vector2(6, 1), Color("b28757"), 1)
+
+
+func _prepare_seasonal_scenery(_ordered: Array) -> void:
+	pass
+
 func _draw() -> void:
 	if art==null or world==null: return
 	if is_instance_valid(ui) and ui.screen_id in ["title", "intro_film"]: return
@@ -4548,12 +4796,7 @@ func _draw() -> void:
 			draw_rect(Rect2(center - Vector2(7, 2), Vector2(14, 5)), Color(0.10, 0.10, 0.09, 0.45))
 			draw_texture(FarmSupplies.texture(Game.farm_sprinklers[id]), center - Vector2(8, 11))
 		for marker: Dictionary in world.interactions:
-			if marker.get("kind") == "orchard" and Game.orchard_status(marker.tree).success:
-				draw_texture(FarmSupplies.texture(FarmsteadProps.APPLE_ITEM), marker.pos - Vector2(8, 9))
-			elif marker.get("kind") == "woodland" and Game.woodland_branches_ready(marker.tree):
-				var position: Vector2 = marker.pos
-				draw_line(position - Vector2(7, 2), position + Vector2(5, 3), Color("60442c"), 3)
-				draw_line(position - Vector2(4, 3), position + Vector2(6, 1), Color("b28757"), 1)
+			draw_farm_collectible(marker)
 		if Game.animal and uses_independent_equipment():
 			draw_rect(Rect2(FarmHen.NEST - Vector2(9, 4), Vector2(18, 8)), Color("94734b"))
 			if Game.eggs_in_nest() > 0:
@@ -4587,6 +4830,8 @@ func _draw() -> void:
 			draw_dungeon_stair(marker)
 		elif p.distance_to(hero)<86:
 			draw_circle(p+Vector2(0,-10),5,Color("ebcb84"))
+	var ordered: Array=world.props.duplicate()
+	if world.has_method("begin_sign_depth"):world.begin_sign_depth(ordered)
 	if world.has_method("draw_regional_signs"):
 		world.draw_regional_signs(self)
 	var uses_regional_waymarks := world.has_method("has_local_exit_waymarks")
@@ -4603,6 +4848,7 @@ func _draw() -> void:
 		else:
 			p.y -= 34.0
 		p.x = clampf(p.x, half_width + 8.0, world.bounds.x - half_width - 8.0)
+		if world.has_method("roadside_position"):p=world.roadside_position(route,p)
 		var arrow: String = {"west": "←", "north": "↑", "east": "→", "south": "↓"}.get(route.edge, "")
 		if uses_regional_waymarks:
 			WorldWaymark.draw_route_post(self, p, [(label + " " + arrow).strip_edges()], width, Color("746858"))
@@ -4613,20 +4859,21 @@ func _draw() -> void:
 		WorldWaymark.draw_inscription(self, board, p + Vector2(8 - half_width, -27), label,
 			width - 16, 12, Color("f3dfb4"), arrow)
 		if route.target=="stone": DungeonLandmarks.draw_sign(self,p+Vector2(0,30),"Mina da Aurora ↑")
-	if world.region=="stone":
+	if world.region=="stone" and world.has_method("use_painted_signs"):
+		if not (world.has_method("has_painted_terrain") and world.has_painted_terrain()):
+			DungeonLandmarks.draw_mine_approach(self)
+		WorldWaymark.draw_route_post(self, Vector2(846,640),["Mina da Aurora ↗"],119,Color.WHITE)
+		WorldWaymark.draw_route_post(self, Vector2(1282,391),["Mina da Aurora ↖"],119,Color.WHITE)
+	elif world.region=="stone":
 		DungeonLandmarks.draw_mine_approach(self)
 		DungeonLandmarks.draw_sign(self,Vector2(846,640),"Mina da Aurora ↗")
 		DungeonLandmarks.draw_sign(self,Vector2(1282,391),"Mina da Aurora ↖")
+	if world.has_method("end_sign_depth"):world.end_sign_depth()
 	for resource in world.resources:
 		if Game.removed.has(resource.id): continue
 		if ResourceGeometry.supports(str(resource.kind)): continue
-		var p: Vector2=resource.pos
-		if resource.kind=="wood":
-			draw_line(p-Vector2(12,6),p+Vector2(10,0),Color("54392b"),8)
-			draw_line(p-Vector2(12,8),p+Vector2(10,-2),Color("ae8351"),3)
-		elif resource.kind!="chest":
-			draw_sprite("shrub",p,Vector2(31,32),Color("ecc79f") if resource.kind=="flower" else Color.WHITE)
-	var ordered: Array=world.props.duplicate()
+		draw_field_resource(resource)
+	_prepare_seasonal_scenery(ordered)
 	for pile: Dictionary in ground_loot.visible:
 		ordered.append({"ground_reward":pile,"pos":pile.position})
 	for resource: Dictionary in world.resources:
@@ -4642,12 +4889,16 @@ func _draw() -> void:
 			var xy := key.split(",")
 			var cell:=Vector2i(int(xy[0]),int(xy[1]))
 			ordered.append({"crop":plot,"cell":cell,"pos":FarmVisuals.root(cell)})
-	for npc in available_npcs(): ordered.append({"npc":npc,"pos":npc_position(npc)})
+	for npc in available_npcs():
+		var resident_at:Vector2=npc_position(npc)
+		_draw_resident_contact(npc.id,resident_at)
+		ordered.append({"npc":npc,"pos":resident_at})
 	for enemy in enemies: ordered.append({"enemy":enemy,"pos":enemy.pos})
 	if world.has_method("woodland_tree_at"):
 		for animal: Dictionary in world.wild_animals.animals:
 			ordered.append({"wild_animal":animal, "pos":animal.feet, "sort_y":WildAnimals.sort_y(animal)})
 	var hero_motion:=motion_snapshot()
+	_draw_resident_contact("hero",hero,hero_motion)
 	var sword_visual := prepare_sword_visual(hero,47.0,int(hero_motion.equipment_tier)) if hero_motion.equipment_kind=="sword" else {}
 	var feedback_visible := combat_feedback_visible()
 	var feedback_enemies := prepare_combat_feedback(hero_motion,sword_visual) if feedback_visible else {}
@@ -4672,7 +4923,9 @@ func _draw() -> void:
 		return ap<bp if ap!=bp else int(a.stable_index)<int(b.stable_index))
 	for object in ordered:
 		var p: Vector2=object.pos
-		if object.has("semantic_foreground"):
+		if object.has("route_sign"):
+			WorldWaymark.draw_waymark(self,p,object.route_sign,object.alpha,hero)
+		elif object.has("semantic_foreground"):
 			SemanticRendererScript.draw_commands(self,object.semantic_foreground,hero_tint)
 		elif object.has("woodland_id"):
 			draw_woodland_tree(object)
@@ -4731,8 +4984,11 @@ func _draw() -> void:
 			var npc_phase := fposmod(float(state.time),1.0) if state.moving else fposmod(float(state.get("idle_time",0.0))/2.5,1.0)
 			draw_character(str(npc.id),p,state.facing,"walk" if state.moving else "idle",npc_phase,52 if npc.id in ["rony","clovis"] else 48)
 			draw_npc_work(npc,state)
-			if p.distance_to(hero)<150:
-				draw_string(font,p+Vector2(-60,-npc_name_lift(str(npc.id))),npc.name,HORIZONTAL_ALIGNMENT_CENTER,120,13,Color("fff1c9"))
+			if npc_name_visible(str(npc.id),p):
+				var label_at:Vector2=p+Vector2(-60,-npc_name_lift(str(npc.id)))
+				if npc_name_outline():
+					draw_string_outline(font,label_at,npc.name,HORIZONTAL_ALIGNMENT_CENTER,120,13,3,Color("342324"))
+				draw_string(font,label_at,npc.name,HORIZONTAL_ALIGNMENT_CENTER,120,13,Color("fff1c9"))
 		elif object.has("enemy"):
 			var enemy: Dictionary=object.enemy
 			var boss: bool=enemy.kind=="guardian"
@@ -4796,6 +5052,9 @@ func _draw() -> void:
 		draw_set_transform(Vector2.ZERO)
 		for bar: Dictionary in foreground_bars:
 			var rect: Rect2 = bar.rect
+			if ui.field_instruments != null:
+				ui.field_instruments.draw_enemy_meter(self,rect,float(bar.fraction))
+				continue
 			draw_rect(rect,Color("223d3e"))
 			draw_rect(Rect2(rect.position,Vector2(rect.size.x*float(bar.fraction),rect.size.y)),Color("e39c81"))
 	_mining_feedback.draw_notices(self,_layout_mining_notices(hero_motion,feedback_visible))

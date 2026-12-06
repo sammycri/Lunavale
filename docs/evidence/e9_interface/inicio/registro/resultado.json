@@ -1,0 +1,186 @@
+{
+  "godot": "4.7.2.stable.official.ed1daf0bf",
+  "chaves": {
+    "run/main_scene": "res://scenes/release.tscn",
+    "run/main_scene.lunavale_release": "res://scenes/release.tscn"
+  },
+  "arquivos_com_referencia_explicita_a_e1": {
+    "scripts": 0,
+    "tests": 380,
+    "tools": 1,
+    "addons": 1
+  },
+  "leitura_da_chave": [
+    "tests/test_e6_release_boot.gd"
+  ],
+  "arquivos": {
+    "project.godot": "91ef6e9cc9a2095576fca271ef6e0240ae95936ac9e337fa67758ce7809a33fc",
+    "tools/play.ps1": "6f40bae6905b7d140d9e075d3cea45cfe11e3079f240352985afbe148de70815",
+    "scenes/release.tscn": "6e5e55b14b05d9155f352533e7b8c90a8203b9ec3cd0c89102a1870fed992f8e",
+    "scenes/main.tscn": "184e520204960312e73c7da8115ff8ea34278048ed100e7c219b0b12c9cc3950"
+  },
+  "tomadas": 5,
+  "verificacoes": 54,
+  "ensaios": {
+    "nova": {
+      "inicio": "godot --path .",
+      "argumentos_de_selecao": [
+        "--path",
+        "."
+      ],
+      "cena_carregada": "res://scenes/release.tscn",
+      "quadros": 20,
+      "imagem": "58bb868341c6df8adda3150aa29710bca79575dced10dd9e434b977ee3e627c5",
+      "saves": {},
+      "carregamento": "Loading resource: res://scenes/release.tscn remapped: res://scenes/release.tscn"
+    },
+    "atalho": {
+      "inicio": "tools/play.ps1",
+      "argumentos_de_selecao": [
+        "--path",
+        ".",
+        "res://scenes/release.tscn"
+      ],
+      "cena_carregada": "res://scenes/release.tscn",
+      "quadros": 20,
+      "imagem": "58bb868341c6df8adda3150aa29710bca79575dced10dd9e434b977ee3e627c5",
+      "saves": {},
+      "carregamento": "Loading resource: res://scenes/release.tscn remapped: res://scenes/release.tscn"
+    },
+    "historico": {
+      "inicio": "tools/play.ps1 -LegacyE1",
+      "argumentos_de_selecao": [
+        "--path",
+        ".",
+        "res://scenes/main.tscn"
+      ],
+      "cena_carregada": "res://scenes/main.tscn",
+      "quadros": 20,
+      "imagem": "58bb868341c6df8adda3150aa29710bca79575dced10dd9e434b977ee3e627c5",
+      "saves": {},
+      "carregamento": "Loading resource: res://scenes/main.tscn remapped: res://scenes/main.tscn"
+    },
+    "criar_historico": {
+      "cena": "res://scenes/main.tscn",
+      "falhas": [],
+      "interface_e9": false,
+      "preferencias": "user://preferences.cfg",
+      "progresso": "user://lunavale_v1.json",
+      "verificacoes": [
+        "Execução local sem a marca de pacote",
+        "Mesma cena padrão e de distribuição",
+        "Cena esperada",
+        "Escolha da interface",
+        "Destino de progresso",
+        "Destino de preferências",
+        "Capa antes da partida",
+        "Nova história pelo menu",
+        "Filme de abertura",
+        "Pular filme, ler controles e iniciar",
+        "Chegada à fazenda no dia 1",
+        "Gravação de progresso e preferências",
+        "Continuar disponível",
+        "Marcador de sessão recuperado",
+        "Volume individual recuperado",
+        "Encerramento sem instância retida"
+      ]
+    },
+    "somente_historico": {
+      "inicio": "godot --path .",
+      "argumentos_de_selecao": [
+        "--path",
+        "."
+      ],
+      "cena_carregada": "res://scenes/release.tscn",
+      "quadros": 20,
+      "imagem": "58bb868341c6df8adda3150aa29710bca79575dced10dd9e434b977ee3e627c5",
+      "saves": {
+        "lunavale_v1.json": "655d7a1734041263e42ccd97e5b6111ecf4cf2e083f4cc340c56fbb95d683357",
+        "preferences.cfg": "80de05d0c98de8c3103ecd412ed8ece4abad9e5374d3d083048552d9aa9e7ac4"
+      },
+      "carregamento": "Loading resource: res://scenes/release.tscn remapped: res://scenes/release.tscn"
+    },
+    "criar_campanha": {
+      "cena": "res://scenes/release.tscn",
+      "falhas": [],
+      "interface_e9": true,
+      "preferencias": "user://campaign/preferences.cfg",
+      "progresso": "user://campaign/state.json",
+      "verificacoes": [
+        "Execução local sem a marca de pacote",
+        "Mesma cena padrão e de distribuição",
+        "Cena esperada",
+        "Escolha da interface",
+        "Destino de progresso",
+        "Destino de preferências",
+        "Capa antes da partida",
+        "Nova história pelo menu",
+        "Filme de abertura",
+        "Pular filme, ler controles e iniciar",
+        "Chegada à fazenda no dia 1",
+        "Gravação de progresso e preferências",
+        "Continuar disponível",
+        "Marcador de sessão recuperado",
+        "Volume individual recuperado",
+        "Encerramento sem instância retida"
+      ]
+    },
+    "continuar": {
+      "inicio": "godot --path .",
+      "argumentos_de_selecao": [
+        "--path",
+        "."
+      ],
+      "cena_carregada": "res://scenes/release.tscn",
+      "quadros": 20,
+      "imagem": "6ed3dc4d8eecf4be1a2e419ef68f1c50a5dc4f8dc2223c820323cec6befab794",
+      "saves": {
+        "lunavale_v1.json": "655d7a1734041263e42ccd97e5b6111ecf4cf2e083f4cc340c56fbb95d683357",
+        "campaign/state.json": "c5510ae0ac65f641bd7798a6ee84d6abc8b5078125dd2b0d820e9a80caaf956d",
+        "preferences.cfg": "80de05d0c98de8c3103ecd412ed8ece4abad9e5374d3d083048552d9aa9e7ac4",
+        "campaign/preferences.cfg": "5e537ac3c4a66f2a05726a0f62cd3d8dd7a7eeda5390db82e12b3888e75d399a"
+      },
+      "carregamento": "Loading resource: res://scenes/release.tscn remapped: res://scenes/release.tscn"
+    },
+    "retomar_historico": {
+      "cena": "res://scenes/main.tscn",
+      "falhas": [],
+      "interface_e9": false,
+      "preferencias": "user://preferences.cfg",
+      "progresso": "user://lunavale_v1.json",
+      "verificacoes": [
+        "Execução local sem a marca de pacote",
+        "Mesma cena padrão e de distribuição",
+        "Cena esperada",
+        "Escolha da interface",
+        "Destino de progresso",
+        "Destino de preferências",
+        "Capa antes da partida",
+        "Continuar disponível",
+        "Marcador de sessão recuperado",
+        "Volume individual recuperado",
+        "Encerramento sem instância retida"
+      ]
+    },
+    "retomar_campanha": {
+      "cena": "res://scenes/release.tscn",
+      "falhas": [],
+      "interface_e9": true,
+      "preferencias": "user://campaign/preferences.cfg",
+      "progresso": "user://campaign/state.json",
+      "verificacoes": [
+        "Execução local sem a marca de pacote",
+        "Mesma cena padrão e de distribuição",
+        "Cena esperada",
+        "Escolha da interface",
+        "Destino de progresso",
+        "Destino de preferências",
+        "Capa antes da partida",
+        "Continuar disponível",
+        "Marcador de sessão recuperado",
+        "Volume individual recuperado",
+        "Encerramento sem instância retida"
+      ]
+    }
+  }
+}

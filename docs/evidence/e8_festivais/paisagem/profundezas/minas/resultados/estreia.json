@@ -1,0 +1,99 @@
+{
+  "fria": {
+    "again": {
+      "load_ms": 119.107,
+      "first_frame": {
+        "end": 10.266,
+        "process": 8.925,
+        "update": 3.432
+      }
+    },
+    "first": {
+      "load_ms": 121.697,
+      "first_frame": {
+        "end": 2233.593,
+        "process": 2226.12,
+        "update": 2217.46
+      }
+    },
+    "return": {
+      "load_ms": 21.156,
+      "first_frame": {
+        "end": 24.876,
+        "process": 21.84,
+        "update": 8.392
+      }
+    },
+    "second": {
+      "load_ms": 59.707,
+      "first_frame": {
+        "end": 17.183,
+        "process": 15.868,
+        "update": 2.901
+      }
+    },
+    "surface": {
+      "load_ms": 53.471,
+      "first_frame": {
+        "end": 125.278,
+        "process": 122.43,
+        "update": 0.001
+      }
+    }
+  },
+  "aquecida": {
+    "again": {
+      "load_ms": 92.0,
+      "first_frame": {
+        "end": 8.882,
+        "process": 7.642,
+        "update": 2.927
+      }
+    },
+    "first": {
+      "load_ms": 86.477,
+      "first_frame": {
+        "end": 70.127,
+        "process": 12.553,
+        "update": 3.757
+      }
+    },
+    "return": {
+      "load_ms": 17.1,
+      "first_frame": {
+        "end": 26.503,
+        "process": 23.299,
+        "update": 8.282
+      }
+    },
+    "second": {
+      "load_ms": 43.201,
+      "first_frame": {
+        "end": 12.513,
+        "process": 11.256,
+        "update": 1.433
+      }
+    },
+    "surface": {
+      "load_ms": 61.343,
+      "first_frame": {
+        "end": 2128.772,
+        "process": 2126.855,
+        "update": 1684.61
+      }
+    }
+  },
+  "instrumented_surface_inclusive_us": {
+    "main:_process": 3805760,
+    "npc_routine:configure": 3471798,
+    "vertical_slice_main:update_npcs": 3802757,
+    "vertical_slice_routines:configure": 3783820
+  },
+  "instrumented_first_floor_inclusive_us": {
+    "game_state:prepare_dungeon_floor": 39148,
+    "landscape/depths/mines/strata:install": 8297,
+    "main:_prepare_region_actors": 56233,
+    "main:set_region": 121741,
+    "world:build_mine": 39957
+  }
+}

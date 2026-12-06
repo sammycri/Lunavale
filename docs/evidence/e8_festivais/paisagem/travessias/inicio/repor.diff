@@ -1,0 +1,34 @@
+--- a/rotas_base.gd
++++ b/rotas_base.gd
+@@ -113,12 +113,12 @@
+ 	# Candidate edges are cardinal. Validate/prune only the edges a requested
+ 	# route needs, before returning any route; testing every unused edge stalls
+ 	# entry unnecessarily. Validated edges stay cached for the same geometry.
+-	var solid_cells: Dictionary = _world.navigation_bases(STEP)
++	var solid_cells := {} if _world.region == "mine" else _solid_grid_cells(_world.obstacles)
+ 	for y: int in range(ceil(MARGIN/STEP), floori((_world.bounds.y-MARGIN)/STEP)+1):
+ 		for x: int in range(ceil(MARGIN/STEP), floori((_world.bounds.x-MARGIN)/STEP)+1):
+ 			var cell := Vector2i(x,y)
+ 			var point := Vector2(cell)*STEP
+-			if solid_cells.has(cell) or not _world.navigation_floor(point) or not _world.boundary_transition(point).is_empty():
++			if solid_cells.has(cell) or not _world.npc_grid_walkable(point) or not _world.boundary_transition(point).is_empty():
+ 				continue
+ 			var id := _graph.get_point_count()
+ 			_cells[cell] = id
+@@ -129,6 +129,16 @@
+ 				_graph.connect_points(id,neighbor,true)
+ 	_label_components()
+ 	_navigation_cache[signature] = {"graph":_graph,"cells":_cells,"components":_components,"checked_edges":_checked_edges}
++
++func _solid_grid_cells(obstacles: Array[Rect2]) -> Dictionary:
++	var blocked := {}
++	for obstacle: Rect2 in obstacles:
++		var base: Rect2 = _world.expanded_body_obstacle(obstacle)
++		# Rect2.has_point includes the left/top edges and excludes the right/bottom.
++		for y: int in range(ceili(base.position.y / STEP), ceili(base.end.y / STEP)):
++			for x: int in range(ceili(base.position.x / STEP), ceili(base.end.x / STEP)):
++				blocked[Vector2i(x, y)] = true
++	return blocked
+ 
+ func _label_components() -> void:
+ 	# Components prevent a fallback destination from landing across a water bank

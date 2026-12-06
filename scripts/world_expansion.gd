@@ -169,30 +169,18 @@ func configure(next_region: String, next_floor: int = 1, is_endless: bool = fals
 			_pool_ripples = ripples
 			add_child(ripples)
 	if is_abyss_expedition() and configuration_error.is_empty():
-		if not AbyssVisuals.install(self, data.biome):
+		if not _install_abyss_terrain():
 			push_error("Abismo das Memórias: terreno indisponível para %s." % data.biome)
 	if region == "stone":
 		interactions.append({"id": "abyss_logbook", "label": "Expedições do Abismo", "pos": RouteLandmarks.ABYSS_LOGBOOK,
 			"kind": "interact", "scene_landmark": true})
-	if region == "mine" and not guardian_arena.is_empty() and visual_terrain_renderer.is_valid():
+	if region == "mine" and visual_terrain_renderer.is_valid() and (
+		not guardian_arena.is_empty() or not blue_chamber.is_empty() or not core_layout.is_empty()
+	):
 		var mine_surface := visual_terrain_renderer
 		set_visual_terrain(func(canvas: Node2D) -> void:
 			mine_surface.call(canvas)
-			AuroraArena.draw_room(canvas, guardian_arena)
-			if not blue_chamber.is_empty():
-				BlueChamber.draw_trail(canvas, blue_chamber.trail)
-			elif not core_layout.is_empty():
-				AuroraCore.draw_approach(canvas, core_layout, Game.core_channels()), visual_terrain_water)
-	elif not blue_chamber.is_empty() and visual_terrain_renderer.is_valid():
-		var mine_surface := visual_terrain_renderer
-		set_visual_terrain(func(canvas: Node2D) -> void:
-			mine_surface.call(canvas)
-			BlueChamber.draw_trail(canvas, blue_chamber.trail), visual_terrain_water)
-	elif not core_layout.is_empty() and visual_terrain_renderer.is_valid():
-		var mine_surface := visual_terrain_renderer
-		set_visual_terrain(func(canvas: Node2D) -> void:
-			mine_surface.call(canvas)
-			AuroraCore.draw_approach(canvas, core_layout, Game.core_channels()), visual_terrain_water)
+			_draw_mine_platform(canvas), visual_terrain_water)
 
 	if region == "lake":
 		_shore_layers = Lakeshore.water_layers(water_polygon, bounds)
@@ -200,8 +188,11 @@ func configure(next_region: String, next_floor: int = 1, is_endless: bool = fals
 		_shore_layers = Lakeshore.water_layers(water_polygon, bounds, Marsh.WATER_COLORS)
 	if region in ["farm", "forest", "grove", "town", "lake", "marsh", "stone"] and visual_terrain_renderer.is_valid():
 		var terrain := visual_terrain_renderer
-		var nature_layout := OutdoorNature.layout(self)
-		_canopy_shade = ForestHabitat.floor_shade(self)
+		var nature_layout: Array[Dictionary]
+		_canopy_shade = null
+		if use_original_understory():
+			nature_layout = OutdoorNature.layout(self)
+			_canopy_shade = ForestHabitat.floor_shade(self)
 		set_visual_terrain(
 			func(canvas: Node2D) -> void:
 				terrain.call(canvas)
@@ -211,6 +202,17 @@ func configure(next_region: String, next_floor: int = 1, is_endless: bool = fals
 				_draw_regional_details(canvas),
 			visual_terrain_water
 		)
+
+func _draw_mine_platform(canvas: Node2D) -> void:
+	if not guardian_arena.is_empty():
+		AuroraArena.draw_room(canvas, guardian_arena)
+	if not blue_chamber.is_empty():
+		BlueChamber.draw_trail(canvas, blue_chamber.trail)
+	elif not core_layout.is_empty():
+		AuroraCore.draw_approach(canvas, core_layout, Game.core_channels())
+
+func _install_abyss_terrain() -> bool:
+	return AbyssVisuals.install(self, data.biome)
 
 func _install_leaf_shrine() -> void:
 	for name: String in Leaves.ASSETS:
@@ -511,6 +513,10 @@ func can_cultivate(cell: Vector2i) -> bool:
 			return false
 	return true
 
+func use_original_understory() -> bool:
+	return true
+
+
 func _install_woodlands() -> void:
 	if region not in Woodland.REGIONS:
 		return
@@ -601,7 +607,7 @@ func animate_woodland_hit(tree: Dictionary, receipt: String, toward: Vector2, no
 	if not receipt.is_empty():
 		_release_woodland_base(tree)
 		refresh_resource_navigation()
-		if region in ["forest", "grove"]:
+		if region in ["forest", "grove"] and use_original_understory():
 			_canopy_shade = ForestHabitat.floor_shade(self)
 			queue_redraw()
 
@@ -926,7 +932,7 @@ func draw_regional_signs(canvas: Node2D) -> void:
 			Waymark.draw_route_post(canvas, Vector2(800, 603), ["← Santuário das Folhas"], 131.0, Color("647357"))
 			Waymark.draw_route_post(canvas, Vector2(590, 590), ["Viveiro de Verdelume"], 132.0, Color("70604b"))
 		"stone":
-			Waymark.draw_route_post(canvas, Vector2(307, 805), ["Santuário dos Ecos ↗"], 138.0, Color("686656"))
+			Waymark.draw_route_post(canvas, Vector2(325, 805), ["Santuário dos Ecos ↗"], 138.0, Color("686656"))
 			Waymark.draw_route_post(canvas, Vector2(556, 496), ["↖ Posto dos mineiros"], 134.0, Color("686656"))
 
 func furnishing(kind: String, at: Vector2, size: Vector2) -> void:

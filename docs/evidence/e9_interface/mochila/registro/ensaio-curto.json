@@ -1,0 +1,567 @@
+{
+	"candidate": true,
+	"completed": true,
+	"elapsed_s": 26.14,
+	"engine": "4.7.2-stable (official)",
+	"final_sha256": {
+		"res://assets/art/interface/mochila/ambientes.png": "b6eadf5f17c8900b1a22e2cdd367c9b1f19504644e66270cd97973454a1d3787",
+		"res://assets/art/interface/mochila/estojo.png": "b3b52d95bf8114edcffaec0c0ea18a87572ba28134dc2e355946a92dce0f550f",
+		"res://assets/art/interface/mochila/folios.png": "bb97f42b4cdf5e1674b84cfeb15d61035c90849652cb8e5f342110c0ad9428cf",
+		"res://assets/art/interface/mochila/itens.png": "db558d87e3aa3c3b14ee0c64a3166e9be4373cb2c52941c6c81cb0586f1fc4bf",
+		"res://scripts/game_state.gd": "c181e82c7082fac51404c889b838d7005a745c6634ccdf1cffc8fd6d4ae870a7",
+		"res://scripts/interface.gd": "dc8e1e8190cad5b91aafa88548860cc23a7006eee55aee5cad5f5baf91efc53c",
+		"res://scripts/interface/atelier.gd": "8206288cc2cfdbbf7b24d8c8c0ca9f794eb9646816c698f46557d4c73c3992be",
+		"res://scripts/interface/binding.gd": "beca9113ca2ebba18324651c6393d32d0c82530e569170eb4219af8e50e588c1",
+		"res://scripts/interface/mochila/apoio.gd": "875190f145fd5453484c4f5978013212b12abb29d4ec0f502cb80f426575c89f",
+		"res://scripts/interface/mochila/balcao.gd": "823edf8048205fa36e528d527648d99ef7eaf25a35c2bbebdddf116950e1d25a",
+		"res://scripts/interface/mochila/bolso.gd": "29921d3cf1fb18795ab2d2a255318a6fb7fa477210276c6a2094909e24c5cb35",
+		"res://scripts/interface/mochila/caderno.gd": "536e5bf20bf64d8989e45abf1693d78ce4281f92b7b0af6ef2321fb6184980ec",
+		"res://scripts/interface/mochila/casa.gd": "8db10d6ed0514286ec1ab62a92da8ecef069baca22c050dc30fd15eb017edbb8",
+		"res://scripts/interface/mochila/distintivo.gd": "349cf959790789b4fcce762ce779d4ff823cc26f56112160bfc96822ed7cb465",
+		"res://scripts/interface/mochila/efeitos.gd": "34fc20d5499f51f5adcd01ed5c666c78497a67089b5147edf72a35a7ee0c8273",
+		"res://scripts/interface/mochila/especime.gd": "4a84380ad3275ef98bb1c33d70d2d2fb16e0a313639a7aaab0057b2fb8332195",
+		"res://scripts/interface/mochila/ficha.gd": "47565bec1412bd93d37b0052121200b7d9b470fd6f181774c3f47619ebd45e3a",
+		"res://scripts/interface/mochila/guardados.gd": "718be40a3fe62c254e56f9e2bd181ba85f698528de600ace76a640161074487a",
+		"res://scripts/interface/mochila/inscricoes.gd": "c9aef89e65af77b00a3d235a264c8b9625a290c89d7c22db1ece05ff7090f07f",
+		"res://scripts/interface/mochila/inventario.gd": "c250fde84bdd28cd8f8ec9a2a05440d2631f71406bc460926c2d9331e1b4fdd5",
+		"res://scripts/interface/mochila/leitura.gd": "b6838a14163d514204fc1fffbf15ed453149de534eee23d0837ab6555ccc4b38",
+		"res://scripts/interface/mochila/materiais.gd": "bdd8ce3655671ded5cb07b7f9e457b19a27ebbed5c57b9306e6718b949fa568a",
+		"res://scripts/interface/mochila/oferta.gd": "6a5a5e52a24f9266d80cc93ef218e0a4eff901791a28b5bbb907a5b32348d92a",
+		"res://scripts/interface/mochila/oficios.gd": "885f4002ff4950de469a2a7219c6d0be67174caf76081bb207f48b2d5cd5056e",
+		"res://scripts/interface/mochila/pranchas.gd": "3df4ec8aec820b20aa321e090cb0e42600c58d33a9117553da727916d12ca7f6",
+		"res://scripts/interface/mochila/quantidade.gd": "3ebb2c43c6c814d38c9eec3ef08c34977fdfba1c2b5321fa2f25432dfab865e9",
+		"res://scripts/item_catalog.gd": "33972c3ee0acbec595fb836b33013c661b015920946907c4dcd7301e107ffd58",
+		"res://scripts/main.gd": "4f064b8075f36b7e9afb93152d1381ef9ba800f9491df630f4bf3a426fb19735",
+		"res://scripts/release_campaign.gd": "d8a37f5a5ba59a407ff2b4b3fed3255f55417b44e7dd59b93d00fb4bba24fd9c",
+		"res://tests/test_e9_mochila.gd": "ad1eeafc9667bc86c9c5c6d27f570acc22468cf03f2216841d6f2608568023db",
+		"res://tests/test_e9_mochila_prolongado.gd": "a0f36ed936fe45df1b38b9487ce78c5fc22f654f7b166d12c3209008e4bf6d66"
+	},
+	"fps_limit": 30,
+	"issues": [],
+	"latest_checks": [
+		{
+			"detail": "Baú da família apresenta a ferramenta embrulhada",
+			"ok": true,
+			"phase": "padrão-família"
+		},
+		{
+			"detail": "Voltar conserva a enxada no baú",
+			"ok": true,
+			"phase": "padrão-família"
+		},
+		{
+			"detail": "Retirar libera a enxada e fecha o baú",
+			"ok": true,
+			"phase": "padrão-família"
+		},
+		{
+			"detail": "Aquisição permanece depois de reabrir o progresso",
+			"ok": true,
+			"phase": "padrão-família"
+		},
+		{
+			"detail": "Depois do achado, o baú funciona como depósito",
+			"ok": true,
+			"phase": "padrão-família"
+		},
+		{
+			"detail": "Mochila aberta pelo atalho, madeira nos bolsos",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Organizar e equipamento compartilham uma página",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Voltar cancela o movimento sem fechar a mochila",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Direcional atravessa os bolsos e a tira de atalhos",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Controle move a pilha para o primeiro atalho e mantém o foco",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Dois toques movem a mesma pilha entre atalhos",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Arrasto devolve a pilha inteira sem duplicar",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Células continuam as mesmas depois do arrasto",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "A ordem é restaurada ao carregar",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Origem de movimento limpa após soltar",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Ofício apresenta o nível e vantagem no mesmo painel",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Botão de ombro leva da habilidade para a leitura",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Aviso aparece dentro da mochila e fora das células",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Voltar fecha a mochila sem item em mãos",
+			"ok": true,
+			"phase": "padrão-organização"
+		},
+		{
+			"detail": "Atalho de interação chega ao consumo mantendo o item escolhido",
+			"ok": true,
+			"phase": "padrão-usar"
+		},
+		{
+			"detail": "Consumir repõe vida e retira uma unidade",
+			"ok": true,
+			"phase": "padrão-usar"
+		},
+		{
+			"detail": "Consumo gravado no progresso",
+			"ok": true,
+			"phase": "padrão-usar"
+		},
+		{
+			"detail": "Semente usada pela ficha fica disponível para plantar",
+			"ok": true,
+			"phase": "padrão-usar"
+		},
+		{
+			"detail": "Regador equipado pelo controle",
+			"ok": true,
+			"phase": "padrão-usar"
+		},
+		{
+			"detail": "Pode selecionar atalho para axe",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Seleção sugere a tira sem mover o item até confirmar",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Troca confirmada coloca axe no lugar escolhido",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insumo ativo ao voltar ao mundo",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insígnia da mochila reflete o objeto em uso",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Pode selecionar atalho para woodland_seed",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Seleção sugere a tira sem mover o item até confirmar",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Troca confirmada coloca woodland_seed no lugar escolhido",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insumo ativo ao voltar ao mundo",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insígnia da mochila reflete o objeto em uso",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Pode selecionar atalho para compost",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Seleção sugere a tira sem mover o item até confirmar",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Troca confirmada coloca compost no lugar escolhido",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insumo ativo ao voltar ao mundo",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insígnia da mochila reflete o objeto em uso",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Pode selecionar atalho para sprinkler_cross",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Seleção sugere a tira sem mover o item até confirmar",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Troca confirmada coloca sprinkler_cross no lugar escolhido",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insumo ativo ao voltar ao mundo",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insígnia da mochila reflete o objeto em uso",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Pode selecionar atalho para sprinkler_ring",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Seleção sugere a tira sem mover o item até confirmar",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Troca confirmada coloca sprinkler_ring no lugar escolhido",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insumo ativo ao voltar ao mundo",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Insígnia da mochila reflete o objeto em uso",
+			"ok": true,
+			"phase": "padrão-insumos"
+		},
+		{
+			"detail": "Venda inicia na mercadoria solicitada",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Preço de duas unidades calculado antes da venda",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Venda desconta exatamente duas unidades e credita o saldo",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Venda confirmada gravada",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Peça de história protegida da venda",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Selecionar peça protegida conserva o item",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Voltar do caderno restaura a seleção e a ordem da venda",
+			"ok": true,
+			"phase": "padrão-venda"
+		},
+		{
+			"detail": "Valor máximo de venda é compatível com o saldo",
+			"ok": true,
+			"phase": "padrão-venda-limite"
+		},
+		{
+			"detail": "Domínio rejeita lote acima do limite sem mutação",
+			"ok": true,
+			"phase": "padrão-venda-limite"
+		},
+		{
+			"detail": "Venda máxima credita o saldo inteiro",
+			"ok": true,
+			"phase": "padrão-venda-limite"
+		},
+		{
+			"detail": "Ação não oferecida para uma venda impossível",
+			"ok": true,
+			"phase": "padrão-venda-limite"
+		},
+		{
+			"detail": "Ficha explica o limite do saldo",
+			"ok": true,
+			"phase": "padrão-venda-limite"
+		},
+		{
+			"detail": "Guardar transfere as duas unidades solicitadas",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Baú mantém o foco no item após um depósito parcial",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Arrastar da madeira do baú à mochila retira uma unidade",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Retirar o restante esvazia a pilha",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Pilha esvaziada troca o foco para o destino",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Movimento entre mochila e baú persiste ao carregar",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Baú bloqueia item protegido",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Quantidade limitada ao espaço real no destino",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Destino cheio impede novo depósito",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Baús de casas diferentes conservam estoques independentes",
+			"ok": true,
+			"phase": "padrão-depósito"
+		},
+		{
+			"detail": "Cozinha abre na receita solicitada",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Quantidade incrementada na cozinha",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Duas compotas usam exatamente quatro maçãs e duas ervas",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Receita e ingredientes gravados no progresso",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Ação bloqueada quando os ingredientes acabam",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Direcional troca de receita e atualiza a ficha",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Receita explica a falta de espaço quando os ingredientes estão presentes",
+			"ok": true,
+			"phase": "padrão-cozinha"
+		},
+		{
+			"detail": "Caderno vazio não revela a espécie desconhecida",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Voltar conserva o item que abriu o caderno",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Caderno tem 24 ilustrações distintas e mantém os 16 peixes de jogo",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Vaga-lume azul tem placa noturna do Brejo",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Direcional passa do índice para a leitura",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Leitura devolve foco ao índice",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Voltar do caderno pelo teclado reabre mochila",
+			"ok": true,
+			"phase": "padrão-caderno"
+		},
+		{
+			"detail": "Entrega excedente fica reservada",
+			"ok": true,
+			"phase": "padrão-reserva"
+		},
+		{
+			"detail": "Lote cheio permanece em reserva integral",
+			"ok": true,
+			"phase": "padrão-reserva"
+		},
+		{
+			"detail": "Lote recolhido com saldo e quantidades exatos",
+			"ok": true,
+			"phase": "padrão-reserva"
+		},
+		{
+			"detail": "Recibo persiste sem duplicação",
+			"ok": true,
+			"phase": "padrão-reserva"
+		},
+		{
+			"detail": "Atalho some quando a reserva está vazia",
+			"ok": true,
+			"phase": "padrão-reserva"
+		},
+		{
+			"detail": "Roteiro completo em cada rodada",
+			"ok": true,
+			"phase": "padrão-reserva"
+		}
+	],
+	"profile_path_sha256": "5f39031db1a8c0295f9f6b7b48fdcaed69e5692f735387a26029310c475d111b",
+	"renderer": "NVIDIA GeForce RTX 3060 Ti",
+	"rounds": [
+		{
+			"drawn": 753,
+			"drawn_total": 753,
+			"elapsed_s": 25.63,
+			"gestures": 126,
+			"keyboard_events": 156,
+			"nodes": 102.0,
+			"orphans": 0.0,
+			"other_events": 114,
+			"resources": 1506.0,
+			"slots_checked": 91,
+			"static_bytes": 233884071,
+			"sync_input_cost": {
+				"max_us": 281485,
+				"p50_us": 323,
+				"p95_us": 28475,
+				"samples": 114
+			},
+			"texture_bytes": 220520356.0,
+			"to_next_draw": {
+				"max_us": 64438,
+				"p50_us": 4007,
+				"p95_us": 64438,
+				"samples": 6
+			},
+			"window": "(960, 540)"
+		}
+	],
+	"same_source_at_finish": true,
+	"sha256": {
+		"res://assets/art/interface/mochila/ambientes.png": "b6eadf5f17c8900b1a22e2cdd367c9b1f19504644e66270cd97973454a1d3787",
+		"res://assets/art/interface/mochila/estojo.png": "b3b52d95bf8114edcffaec0c0ea18a87572ba28134dc2e355946a92dce0f550f",
+		"res://assets/art/interface/mochila/folios.png": "bb97f42b4cdf5e1674b84cfeb15d61035c90849652cb8e5f342110c0ad9428cf",
+		"res://assets/art/interface/mochila/itens.png": "db558d87e3aa3c3b14ee0c64a3166e9be4373cb2c52941c6c81cb0586f1fc4bf",
+		"res://scripts/game_state.gd": "c181e82c7082fac51404c889b838d7005a745c6634ccdf1cffc8fd6d4ae870a7",
+		"res://scripts/interface.gd": "dc8e1e8190cad5b91aafa88548860cc23a7006eee55aee5cad5f5baf91efc53c",
+		"res://scripts/interface/atelier.gd": "8206288cc2cfdbbf7b24d8c8c0ca9f794eb9646816c698f46557d4c73c3992be",
+		"res://scripts/interface/binding.gd": "beca9113ca2ebba18324651c6393d32d0c82530e569170eb4219af8e50e588c1",
+		"res://scripts/interface/mochila/apoio.gd": "875190f145fd5453484c4f5978013212b12abb29d4ec0f502cb80f426575c89f",
+		"res://scripts/interface/mochila/balcao.gd": "823edf8048205fa36e528d527648d99ef7eaf25a35c2bbebdddf116950e1d25a",
+		"res://scripts/interface/mochila/bolso.gd": "29921d3cf1fb18795ab2d2a255318a6fb7fa477210276c6a2094909e24c5cb35",
+		"res://scripts/interface/mochila/caderno.gd": "536e5bf20bf64d8989e45abf1693d78ce4281f92b7b0af6ef2321fb6184980ec",
+		"res://scripts/interface/mochila/casa.gd": "8db10d6ed0514286ec1ab62a92da8ecef069baca22c050dc30fd15eb017edbb8",
+		"res://scripts/interface/mochila/distintivo.gd": "349cf959790789b4fcce762ce779d4ff823cc26f56112160bfc96822ed7cb465",
+		"res://scripts/interface/mochila/efeitos.gd": "34fc20d5499f51f5adcd01ed5c666c78497a67089b5147edf72a35a7ee0c8273",
+		"res://scripts/interface/mochila/especime.gd": "4a84380ad3275ef98bb1c33d70d2d2fb16e0a313639a7aaab0057b2fb8332195",
+		"res://scripts/interface/mochila/ficha.gd": "47565bec1412bd93d37b0052121200b7d9b470fd6f181774c3f47619ebd45e3a",
+		"res://scripts/interface/mochila/guardados.gd": "718be40a3fe62c254e56f9e2bd181ba85f698528de600ace76a640161074487a",
+		"res://scripts/interface/mochila/inscricoes.gd": "c9aef89e65af77b00a3d235a264c8b9625a290c89d7c22db1ece05ff7090f07f",
+		"res://scripts/interface/mochila/inventario.gd": "c250fde84bdd28cd8f8ec9a2a05440d2631f71406bc460926c2d9331e1b4fdd5",
+		"res://scripts/interface/mochila/leitura.gd": "b6838a14163d514204fc1fffbf15ed453149de534eee23d0837ab6555ccc4b38",
+		"res://scripts/interface/mochila/materiais.gd": "bdd8ce3655671ded5cb07b7f9e457b19a27ebbed5c57b9306e6718b949fa568a",
+		"res://scripts/interface/mochila/oferta.gd": "6a5a5e52a24f9266d80cc93ef218e0a4eff901791a28b5bbb907a5b32348d92a",
+		"res://scripts/interface/mochila/oficios.gd": "885f4002ff4950de469a2a7219c6d0be67174caf76081bb207f48b2d5cd5056e",
+		"res://scripts/interface/mochila/pranchas.gd": "3df4ec8aec820b20aa321e090cb0e42600c58d33a9117553da727916d12ca7f6",
+		"res://scripts/interface/mochila/quantidade.gd": "3ebb2c43c6c814d38c9eec3ef08c34977fdfba1c2b5321fa2f25432dfab865e9",
+		"res://scripts/item_catalog.gd": "33972c3ee0acbec595fb836b33013c661b015920946907c4dcd7301e107ffd58",
+		"res://scripts/main.gd": "4f064b8075f36b7e9afb93152d1381ef9ba800f9491df630f4bf3a426fb19735",
+		"res://scripts/release_campaign.gd": "d8a37f5a5ba59a407ff2b4b3fed3255f55417b44e7dd59b93d00fb4bba24fd9c",
+		"res://tests/test_e9_mochila.gd": "ad1eeafc9667bc86c9c5c6d27f570acc22468cf03f2216841d6f2608568023db",
+		"res://tests/test_e9_mochila_prolongado.gd": "a0f36ed936fe45df1b38b9487ce78c5fc22f654f7b166d12c3209008e4bf6d66"
+	},
+	"started_utc": "2026-12-06T02:25:44",
+	"target_s": 1,
+	"updated_utc": "2026-12-06T02:26:10",
+	"verified_profile": true
+}

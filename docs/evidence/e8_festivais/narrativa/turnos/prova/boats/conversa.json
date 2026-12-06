@@ -1,0 +1,431 @@
+{
+  "id": "boats",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 107,
+  "events": 104,
+  "poses": 24,
+  "dialogue_pages": [
+    {
+      "id": "boats",
+      "only_dialogue": false,
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da oficina",
+        "E se encalhar?",
+        "Até mais"
+      ],
+      "name": "fala_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Olha a fita primeiro. Quando a vela mexe, o vento já chegou.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da oficina",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Pega o casco pelo meio, põe na água e solta de novo. Se pegar pela vela, ele senta na areia outra vez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A Nara nunca viu a marca?",
+        "Até mais"
+      ],
+      "name": "fala_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Meu barquinho tem marca de dente. Eu abria os nós assim. Eu achava que escondia bem.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Viu. Disse que também era um jeito de assinar o casco.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelos barcos",
+        "Você torcia pra quem?",
+        "Até mais"
+      ],
+      "name": "fala_gaspar",
+      "screen": "village_conversation",
+      "words": [
+        "Gaspar",
+        "Naquele tempo a travessia dava meio lago. Tá, duas boias. A gente era menor.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelos barcos",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_gaspar",
+      "screen": "village_conversation",
+      "words": [
+        "Gaspar",
+        "Olha as duas. Quando um casco chega perto da areia, elas arregaçam a manga juntas. Desde pequenas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do observatório",
+        "Anota até a torcida?",
+        "Até mais"
+      ],
+      "name": "fala_sora",
+      "screen": "village_conversation",
+      "words": [
+        "Sora",
+        "Anotei a hora da primeira rajada. Tiveram três gritos de torcida antes dela.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do observatório",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_sora",
+      "screen": "village_conversation",
+      "words": [
+        "Sora",
+        "Precisava separar os gritos de ‘vai’ dos de ‘foi’. Um mede a esperança. O outro mede o vento.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "observed_minutes": 903,
+      "people": {
+        "gaspar": 780,
+        "iara": 780,
+        "nara": 780,
+        "sora": 903
+      },
+      "year": 1
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da oficina",
+        "E se encalhar?",
+        "Até mais"
+      ],
+      "name": "obra_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Passou na última boia com a vela certa. Vou copiar o nó quando a Iara não estiver olhando.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da oficina",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_nara",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Pega o casco pelo meio, põe na água e solta de novo. Se pegar pela vela, ele senta na areia outra vez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "A Nara nunca viu a marca?",
+        "Até mais"
+      ],
+      "name": "obra_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Se eu botar uma flâmula no teu barco, consigo reconhecer ele da outra margem.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o lago",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_iara",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Viu. Disse que também era um jeito de assinar o casco.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelos barcos",
+        "Você torcia pra quem?",
+        "Até mais"
+      ],
+      "name": "obra_gaspar",
+      "screen": "village_conversation",
+      "words": [
+        "Gaspar",
+        "Já tô contando a viagem. Prometo que desse tamanho aqui minha onda não passa.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelos barcos",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_gaspar",
+      "screen": "village_conversation",
+      "words": [
+        "Gaspar",
+        "Olha as duas. Quando um casco chega perto da areia, elas arregaçam a manga juntas. Desde pequenas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do observatório",
+        "Anota até a torcida?",
+        "Até mais"
+      ],
+      "name": "obra_sora",
+      "screen": "village_conversation",
+      "words": [
+        "Sora",
+        "Fiz sua esteira no papel. Saiu um zigue-zague. Dá pra ver onde a vela esperou a fita.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do observatório",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_sora",
+      "screen": "village_conversation",
+      "words": [
+        "Sora",
+        "Precisava separar os gritos de ‘vai’ dos de ‘foi’. Um mede a esperança. O outro mede o vento.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a vila",
+        "Ouvir Iara",
+        "Outra hora"
+      ],
+      "name": "oferta",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "Passou no píer depois da viagem do nosso barco? Tenho uma história pra te contar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Guardar lembrança",
+        "Voltar"
+      ],
+      "name": "resposta",
+      "screen": "village_conversation",
+      "words": [
+        "Iara",
+        "A Nara pôs seu casco entre os nossos. Agora tem que tirar um pra mostrar as quatro passagens, apertou a prateleira.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da oficina",
+        "E se encalhar?",
+        "Até mais"
+      ],
+      "name": "segundo_ano",
+      "screen": "village_conversation",
+      "words": [
+        "Nara",
+        "Ainda lembro as quatro passagens. Troquei as boias pra ver o que a sua mão faz hoje.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_nara.png",
+      "kind": "scene",
+      "minute": 780,
+      "present": [
+        "nara",
+        "iara",
+        "gaspar"
+      ]
+    },
+    {
+      "file": "grupo_iara.png",
+      "kind": "scene",
+      "minute": 780,
+      "present": [
+        "nara",
+        "iara",
+        "gaspar"
+      ]
+    },
+    {
+      "file": "grupo_gaspar.png",
+      "kind": "scene",
+      "minute": 780,
+      "present": [
+        "nara",
+        "iara",
+        "gaspar"
+      ]
+    },
+    {
+      "file": "grupo_sora.png",
+      "kind": "scene",
+      "minute": 903,
+      "present": [
+        "nara",
+        "iara",
+        "gaspar",
+        "sora"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 903,
+      "present": [
+        "nara",
+        "iara",
+        "gaspar",
+        "sora"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        1234.0,
+        552.0
+      ],
+      "id": "nara",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.68,
+        0.25,
+        0.18,
+        0.93,
+        0.38,
+        0.24
+      ]
+    },
+    {
+      "foot": [
+        920.0,
+        624.0
+      ],
+      "id": "iara",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.04,
+        0.32,
+        0.21,
+        0.71,
+        0.2,
+        0.32
+      ]
+    },
+    {
+      "foot": [
+        1084.0,
+        550.0
+      ],
+      "id": "gaspar",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        3.31,
+        0.21,
+        0.25,
+        1.02,
+        0.31,
+        0.36
+      ]
+    },
+    {
+      "foot": [
+        1077.0,
+        510.0
+      ],
+      "id": "sora",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        1.7,
+        0.19,
+        0.16,
+        0.5,
+        0.23,
+        0.38
+      ]
+    }
+  ],
+  "trip_checks": 457,
+  "slots": 90,
+  "disk_reload": 19,
+  "closest": 61.2045745849609,
+  "atlas_sha256": "fe71ca912a097531be0c267146135f83bec19ed0e35dd9a5f8d2805c8e6fdb84"
+}

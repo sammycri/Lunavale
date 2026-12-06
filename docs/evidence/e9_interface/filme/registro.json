@@ -1,0 +1,2563 @@
+{
+  "editing": {
+    "Pillow": "12.3.0",
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "soundfile": "0.12.1",
+    "python": "3.12.1",
+    "ffmpeg": "ffmpeg version N-117568-g31b5b3badc-20241016",
+    "files": {
+      "roteiro.py": "e91f762a0e6d97c8ad710d987b7d939f78ac2c17442f05bb680d0b4968ade8bc",
+      "imagem.py": "8a988ada5e6a08cff246bd46c5282e577fc826ddeb0854cabf755f91aa169753",
+      "montar.py": "c7d5751e413112b80010e5916eb7263f6d6b939d3be88c5e92b98c46cf232bfc"
+    }
+  },
+  "file": "cinco_para_a_praca.mp4",
+  "sha256": "2a20dc071e5f912781083575a15a4323d2c31847e0b5cf701653173992fb7e81",
+  "fps": 30,
+  "size": [
+    1024,
+    640
+  ],
+  "frames": 2919,
+  "duration_seconds": 97.3,
+  "captions": 23,
+  "loudness": {
+    "input_i": -18.12,
+    "input_tp": -3.38,
+    "input_lra": 9.1
+  },
+  "score": {
+    "score": "assets/audio/opening/tema_do_regresso.ogg",
+    "sha256": "6260a0b170eb3f8497b0af6ddfd8daea8ff2531c6695b0f68557bf3a38daabd0",
+    "from_beginning_until": 56.75,
+    "coda_at": 55.3,
+    "coda_source": 164.0,
+    "music": 0.36,
+    "original_effects": 1.12
+  },
+  "chapters": [
+    {
+      "start": 0,
+      "end": 360,
+      "title": "I · Voltar"
+    },
+    {
+      "start": 360,
+      "end": 1186,
+      "title": "II · Reconhecer"
+    },
+    {
+      "start": 1186,
+      "end": 1808,
+      "title": "III · Aceitar"
+    },
+    {
+      "start": 1808,
+      "end": 2330,
+      "title": "IV · Cultivar"
+    },
+    {
+      "start": 2330,
+      "end": 2919,
+      "title": "V · Partilhar"
+    }
+  ],
+  "captures": {
+    "antes": {
+      "complete_garden": true,
+      "day": 5,
+      "engine": "4.7.2-stable (official)",
+      "errors": [],
+      "fps": 30,
+      "inputs": 9038,
+      "ok": true,
+      "period": "antes",
+      "plant_day": 3,
+      "receipts": [
+        "story:e2:farm_chest",
+        "story:e2:celia_field_kit",
+        "quest:0",
+        "quest:1",
+        "side:s01"
+      ],
+      "shots": {
+        "acordar": {
+          "day": 1,
+          "duration": 108,
+          "end": [
+            247.0,
+            364.0
+          ],
+          "events": [
+            {
+              "choose": "Descansar até amanhã",
+              "frame": 5
+            },
+            {
+              "frame": 5,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "generic",
+          "start": [
+            247.0,
+            364.0
+          ],
+          "world": "farm_house"
+        },
+        "arar": {
+          "day": 1,
+          "duration": 45,
+          "end": [
+            788.0,
+            592.0
+          ],
+          "events": [
+            {
+              "frame": 1,
+              "key": "1"
+            },
+            {
+              "frame": 12,
+              "key": "Space"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            788.0,
+            592.0
+          ],
+          "world": "farm"
+        },
+        "bau": {
+          "day": 1,
+          "duration": 108,
+          "end": [
+            392.0,
+            322.0
+          ],
+          "events": [],
+          "final_screen": "generic",
+          "first": 70,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            392.0,
+            322.0
+          ],
+          "world": "farm_house"
+        },
+        "brotos": {
+          "day": 3,
+          "duration": 69,
+          "end": [
+            984.0,
+            719.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            727.0,
+            719.0
+          ],
+          "world": "town"
+        },
+        "brotos_inicio": {
+          "day": 3,
+          "duration": 44,
+          "end": [
+            727.0,
+            719.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            727.0,
+            719.0
+          ],
+          "world": "town"
+        },
+        "brotos_parada": {
+          "day": 3,
+          "duration": 96,
+          "end": [
+            978.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            978.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "colheita": {
+          "day": 3,
+          "duration": 164,
+          "end": [
+            773.0,
+            726.0
+          ],
+          "events": [
+            {
+              "frame": 12,
+              "key": "E"
+            },
+            {
+              "frame": 26,
+              "press": "S"
+            },
+            {
+              "frame": 35,
+              "release": "S"
+            },
+            {
+              "frame": 35,
+              "press": "A"
+            },
+            {
+              "frame": 36,
+              "release": "A"
+            },
+            {
+              "frame": 43,
+              "key": "E"
+            },
+            {
+              "frame": 57,
+              "press": "S"
+            },
+            {
+              "frame": 66,
+              "release": "S"
+            },
+            {
+              "frame": 66,
+              "press": "A"
+            },
+            {
+              "frame": 67,
+              "release": "A"
+            },
+            {
+              "frame": 74,
+              "key": "E"
+            },
+            {
+              "frame": 88,
+              "press": "S"
+            },
+            {
+              "frame": 97,
+              "release": "S"
+            },
+            {
+              "frame": 97,
+              "press": "A"
+            },
+            {
+              "frame": 98,
+              "release": "A"
+            },
+            {
+              "frame": 105,
+              "key": "E"
+            },
+            {
+              "frame": 119,
+              "press": "S"
+            },
+            {
+              "frame": 128,
+              "release": "S"
+            },
+            {
+              "frame": 128,
+              "press": "A"
+            },
+            {
+              "frame": 129,
+              "release": "A"
+            },
+            {
+              "frame": 136,
+              "key": "E"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            787.0,
+            591.0
+          ],
+          "world": "farm"
+        },
+        "conversa": {
+          "day": 1,
+          "duration": 138,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "choose": "Continuar",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": -1,
+          "record": false,
+          "screen": "village_conversation",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        },
+        "convite": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "choose": "Responder",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": -1,
+          "record": false,
+          "screen": "village_conversation",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        },
+        "desfecho": {
+          "day": 5,
+          "duration": 165,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 8,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "diario": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            788.0,
+            720.0
+          ],
+          "events": [
+            {
+              "frame": 6,
+              "key": "J"
+            }
+          ],
+          "final_screen": "story_journal",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            788.0,
+            720.0
+          ],
+          "world": "farm"
+        },
+        "encomenda": {
+          "day": 1,
+          "duration": 129,
+          "end": [
+            642.0,
+            569.0
+          ],
+          "events": [
+            {
+              "choose": "Aceitar · Canteiro de lembranças",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "generic",
+          "first": -1,
+          "record": false,
+          "screen": "generic",
+          "start": [
+            642.0,
+            569.0
+          ],
+          "world": "town"
+        },
+        "entrega": {
+          "day": 3,
+          "duration": 132,
+          "end": [
+            731.0,
+            496.0
+          ],
+          "events": [],
+          "final_screen": "generic",
+          "first": -1,
+          "record": false,
+          "screen": "generic",
+          "start": [
+            731.0,
+            496.0
+          ],
+          "world": "town"
+        },
+        "lembranca": {
+          "day": 1,
+          "duration": 120,
+          "end": [
+            263.0,
+            535.0
+          ],
+          "events": [],
+          "final_screen": "village_conversation",
+          "first": -1,
+          "record": false,
+          "screen": "village_conversation",
+          "start": [
+            263.0,
+            535.0
+          ],
+          "world": "farm_house"
+        },
+        "madura": {
+          "day": 5,
+          "duration": 69,
+          "end": [
+            983.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "madura_inicio": {
+          "day": 5,
+          "duration": 44,
+          "end": [
+            725.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "madura_parada": {
+          "day": 5,
+          "duration": 96,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "mapa": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 3,
+              "key": "Tab"
+            },
+            {
+              "frame": 8,
+              "key": "Tab"
+            },
+            {
+              "frame": 13,
+              "key": "Tab"
+            },
+            {
+              "choose": "Mapa",
+              "frame": 18
+            },
+            {
+              "frame": 18,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "vale_map",
+          "first": 476,
+          "record": true,
+          "screen": "pause",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "mochila": {
+          "day": 1,
+          "duration": 204,
+          "end": [
+            642.0,
+            569.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "I"
+            },
+            {
+              "frame": 62,
+              "key": "Right"
+            }
+          ],
+          "final_screen": "inventory",
+          "first": 866,
+          "record": true,
+          "screen": "",
+          "start": [
+            642.0,
+            569.0
+          ],
+          "world": "town"
+        },
+        "mural": {
+          "day": 1,
+          "duration": 138,
+          "end": [
+            642.0,
+            569.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            642.0,
+            569.0
+          ],
+          "world": "town"
+        },
+        "noite": {
+          "day": 1,
+          "duration": 138,
+          "end": [
+            247.0,
+            364.0
+          ],
+          "events": [
+            {
+              "frame": 8,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            247.0,
+            364.0
+          ],
+          "world": "farm_house"
+        },
+        "obrigada": {
+          "day": 3,
+          "duration": 132,
+          "end": [
+            731.0,
+            496.0
+          ],
+          "events": [
+            {
+              "choose": "Voltar",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": -1,
+          "record": false,
+          "screen": "generic",
+          "start": [
+            731.0,
+            496.0
+          ],
+          "world": "town"
+        },
+        "pausa": {
+          "day": 1,
+          "duration": 135,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "Escape"
+            }
+          ],
+          "final_screen": "pause",
+          "first": 341,
+          "record": true,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "pegar": {
+          "day": 1,
+          "duration": 72,
+          "end": [
+            392.0,
+            322.0
+          ],
+          "events": [
+            {
+              "choose": "Pegar a enxada",
+              "frame": 5
+            },
+            {
+              "frame": 5,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "generic",
+          "start": [
+            392.0,
+            322.0
+          ],
+          "world": "farm_house"
+        },
+        "placa": {
+          "day": 1,
+          "duration": 135,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "recibo": {
+          "day": 3,
+          "duration": 162,
+          "end": [
+            731.0,
+            496.0
+          ],
+          "events": [
+            {
+              "choose": "Entregar a Célia",
+              "frame": 5
+            },
+            {
+              "frame": 5,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 1580,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            731.0,
+            496.0
+          ],
+          "world": "town"
+        },
+        "regar": {
+          "day": 1,
+          "duration": 45,
+          "end": [
+            788.0,
+            593.0
+          ],
+          "events": [
+            {
+              "frame": 1,
+              "key": "3"
+            },
+            {
+              "frame": 12,
+              "key": "Space"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            788.0,
+            593.0
+          ],
+          "world": "farm"
+        },
+        "semear": {
+          "day": 1,
+          "duration": 45,
+          "end": [
+            788.0,
+            592.0
+          ],
+          "events": [
+            {
+              "frame": 1,
+              "key": "2"
+            },
+            {
+              "frame": 12,
+              "key": "Space"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            788.0,
+            592.0
+          ],
+          "world": "farm"
+        },
+        "sementes": {
+          "day": 1,
+          "duration": 99,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "choose": "Aceitar o pedido dos três nabos",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "village_conversation",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        },
+        "vazia": {
+          "day": 1,
+          "duration": 69,
+          "end": [
+            983.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 254,
+          "record": true,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "vazia_inicio": {
+          "day": 1,
+          "duration": 44,
+          "end": [
+            725.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "vazia_parada": {
+          "day": 1,
+          "duration": 96,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": -1,
+          "record": false,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "vizinha": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "E"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": 634,
+          "record": true,
+          "screen": "",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        }
+      },
+      "size": [
+        960,
+        540
+      ],
+      "stills": false,
+      "files": {
+        "sha256": {
+          "project.godot": "7070404df1d167c0f44be28eb4ec12faba18ea3a99ff287a7121c4e29487bbe8",
+          "scenes/release.tscn": "6e5e55b14b05d9155f352533e7b8c90a8203b9ec3cd0c89102a1870fed992f8e",
+          "scripts/release_campaign.gd": "d8a37f5a5ba59a407ff2b4b3fed3255f55417b44e7dd59b93d00fb4bba24fd9c",
+          "scripts/main.gd": "edabcf7be2217bbfc70ab304e1a78314868204389cd1929083f21cb91eec17ea",
+          "scripts/vertical_slice_main.gd": "55cbecba405cce0570366d05791bbd8f1b6b97e5e000ab3693b2e250a26baaae",
+          "scripts/interface.gd": "3362060f59f6c561beb4ba808a24be16a715d0676ea55ce8b6d36e2f275d93d0",
+          "scripts/inventory_view.gd": "fe217112227bdf8c886b3214118852bcfa3e8b97ae42358be095ec8ce7a0a013",
+          "scripts/e3_town_square.gd": "eed9b14ae288578a2f8596e71577192324c02cda9f64dbd0e9ca4132c471ae78",
+          "tests/real_input_driver.gd": "e21a9643908a62d625234565978acbc123ae9656a450d8954c6336cae05390dc",
+          "tests/test_e2_opening_story.gd": "1f4a21340d192312e1fbde8569df57763cef836266d1138d8b18ade9044ebde5",
+          "tests/test_e3_community_garden.gd": "5212a51f5a951bda21e7da283f1259c1ed7587e2853506377adc3b5e98ebcbb1"
+        },
+        "camera": "84192ea133789cf70cb6ea99243d474c27c72f89f547ab6c5bb63f3ce56eadb6",
+        "desktop": "c242554b0551fdccd54637a7fe5ab99c9c580471bd4dc6352925bce11e7d0f2e"
+      },
+      "sync": {
+        "pausa": {
+          "delta": 0,
+          "mae": 2.594
+        },
+        "mochila": {
+          "delta": 0,
+          "mae": 1.648
+        },
+        "recibo": {
+          "delta": 0,
+          "mae": 1.051
+        }
+      }
+    },
+    "depois": {
+      "complete_garden": true,
+      "day": 5,
+      "engine": "4.7.2-stable (official)",
+      "errors": [],
+      "fps": 30,
+      "inputs": 9048,
+      "ok": true,
+      "period": "depois",
+      "plant_day": 3,
+      "receipts": [
+        "story:e2:farm_chest",
+        "story:e2:celia_field_kit",
+        "quest:0",
+        "quest:1",
+        "side:s01"
+      ],
+      "shots": {
+        "acordar": {
+          "day": 1,
+          "duration": 108,
+          "end": [
+            247.0,
+            364.0
+          ],
+          "events": [
+            {
+              "choose": "Descansar até amanhã",
+              "frame": 5
+            },
+            {
+              "frame": 5,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "",
+          "first": 2993,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            247.0,
+            364.0
+          ],
+          "world": "farm_house"
+        },
+        "arar": {
+          "day": 1,
+          "duration": 45,
+          "end": [
+            788.0,
+            592.0
+          ],
+          "events": [
+            {
+              "frame": 1,
+              "key": "1"
+            },
+            {
+              "frame": 12,
+              "key": "Space"
+            }
+          ],
+          "final_screen": "",
+          "first": 2374,
+          "record": true,
+          "screen": "",
+          "start": [
+            788.0,
+            592.0
+          ],
+          "world": "farm"
+        },
+        "arredores": {
+          "day": 1,
+          "duration": 93,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "click": [
+                813.5,
+                64.0
+              ],
+              "frame": 9
+            }
+          ],
+          "final_screen": "vale_map",
+          "first": 1070,
+          "record": true,
+          "screen": "vale_map",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "bau": {
+          "day": 1,
+          "duration": 108,
+          "end": [
+            392.0,
+            322.0
+          ],
+          "events": [],
+          "final_screen": "starter_chest",
+          "first": 70,
+          "record": true,
+          "screen": "starter_chest",
+          "start": [
+            392.0,
+            322.0
+          ],
+          "world": "farm_house"
+        },
+        "brotos": {
+          "day": 3,
+          "duration": 69,
+          "end": [
+            984.0,
+            719.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 3994,
+          "record": true,
+          "screen": "",
+          "start": [
+            727.0,
+            719.0
+          ],
+          "world": "town"
+        },
+        "brotos_inicio": {
+          "day": 3,
+          "duration": 44,
+          "end": [
+            727.0,
+            719.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 3950,
+          "record": true,
+          "screen": "",
+          "start": [
+            727.0,
+            719.0
+          ],
+          "world": "town"
+        },
+        "brotos_parada": {
+          "day": 3,
+          "duration": 96,
+          "end": [
+            978.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 4065,
+          "record": true,
+          "screen": "",
+          "start": [
+            978.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "colheita": {
+          "day": 3,
+          "duration": 164,
+          "end": [
+            773.0,
+            726.0
+          ],
+          "events": [
+            {
+              "frame": 12,
+              "key": "E"
+            },
+            {
+              "frame": 26,
+              "press": "S"
+            },
+            {
+              "frame": 35,
+              "release": "S"
+            },
+            {
+              "frame": 35,
+              "press": "A"
+            },
+            {
+              "frame": 36,
+              "release": "A"
+            },
+            {
+              "frame": 43,
+              "key": "E"
+            },
+            {
+              "frame": 57,
+              "press": "S"
+            },
+            {
+              "frame": 66,
+              "release": "S"
+            },
+            {
+              "frame": 66,
+              "press": "A"
+            },
+            {
+              "frame": 67,
+              "release": "A"
+            },
+            {
+              "frame": 74,
+              "key": "E"
+            },
+            {
+              "frame": 88,
+              "press": "S"
+            },
+            {
+              "frame": 97,
+              "release": "S"
+            },
+            {
+              "frame": 97,
+              "press": "A"
+            },
+            {
+              "frame": 98,
+              "release": "A"
+            },
+            {
+              "frame": 105,
+              "key": "E"
+            },
+            {
+              "frame": 119,
+              "press": "S"
+            },
+            {
+              "frame": 128,
+              "release": "S"
+            },
+            {
+              "frame": 128,
+              "press": "A"
+            },
+            {
+              "frame": 129,
+              "release": "A"
+            },
+            {
+              "frame": 136,
+              "key": "E"
+            }
+          ],
+          "final_screen": "",
+          "first": 3222,
+          "record": true,
+          "screen": "",
+          "start": [
+            787.0,
+            591.0
+          ],
+          "world": "farm"
+        },
+        "conversa": {
+          "day": 1,
+          "duration": 138,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "choose": "Continuar",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": 1430,
+          "record": true,
+          "screen": "village_conversation",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        },
+        "convite": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "choose": "Responder",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": 1568,
+          "record": true,
+          "screen": "village_conversation",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        },
+        "desfecho": {
+          "day": 5,
+          "duration": 165,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 8,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 4469,
+          "record": true,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "diario": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            788.0,
+            720.0
+          ],
+          "events": [
+            {
+              "frame": 6,
+              "key": "J"
+            }
+          ],
+          "final_screen": "story_journal",
+          "first": 2697,
+          "record": true,
+          "screen": "",
+          "start": [
+            788.0,
+            720.0
+          ],
+          "world": "farm"
+        },
+        "encomenda": {
+          "day": 1,
+          "duration": 129,
+          "end": [
+            642.0,
+            569.0
+          ],
+          "events": [
+            {
+              "choose": "Aceitar · Canteiro de lembranças",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 1952,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            642.0,
+            569.0
+          ],
+          "world": "town"
+        },
+        "entrega": {
+          "day": 3,
+          "duration": 132,
+          "end": [
+            731.0,
+            496.0
+          ],
+          "events": [],
+          "final_screen": "generic",
+          "first": 3507,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            731.0,
+            496.0
+          ],
+          "world": "town"
+        },
+        "lembranca": {
+          "day": 1,
+          "duration": 120,
+          "end": [
+            263.0,
+            535.0
+          ],
+          "events": [],
+          "final_screen": "village_conversation",
+          "first": 267,
+          "record": true,
+          "screen": "village_conversation",
+          "start": [
+            263.0,
+            535.0
+          ],
+          "world": "farm_house"
+        },
+        "madura": {
+          "day": 5,
+          "duration": 69,
+          "end": [
+            983.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 4302,
+          "record": true,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "madura_inicio": {
+          "day": 5,
+          "duration": 44,
+          "end": [
+            725.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 4258,
+          "record": true,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "madura_parada": {
+          "day": 5,
+          "duration": 96,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 4373,
+          "record": true,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "mapa": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 3,
+              "key": "Tab"
+            },
+            {
+              "frame": 8,
+              "key": "Tab"
+            },
+            {
+              "frame": 13,
+              "key": "Tab"
+            },
+            {
+              "choose": "Mapa",
+              "frame": 18
+            },
+            {
+              "frame": 18,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "vale_map",
+          "first": 926,
+          "record": true,
+          "screen": "pause",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "mochila": {
+          "day": 1,
+          "duration": 204,
+          "end": [
+            642.0,
+            569.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "I"
+            },
+            {
+              "frame": 62,
+              "key": "Right"
+            }
+          ],
+          "final_screen": "inventory",
+          "first": 2150,
+          "record": true,
+          "screen": "",
+          "start": [
+            642.0,
+            569.0
+          ],
+          "world": "town"
+        },
+        "mural": {
+          "day": 1,
+          "duration": 138,
+          "end": [
+            642.0,
+            569.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 1814,
+          "record": true,
+          "screen": "",
+          "start": [
+            642.0,
+            569.0
+          ],
+          "world": "town"
+        },
+        "noite": {
+          "day": 1,
+          "duration": 138,
+          "end": [
+            247.0,
+            364.0
+          ],
+          "events": [
+            {
+              "frame": 8,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 2855,
+          "record": true,
+          "screen": "",
+          "start": [
+            247.0,
+            364.0
+          ],
+          "world": "farm_house"
+        },
+        "obrigada": {
+          "day": 3,
+          "duration": 132,
+          "end": [
+            731.0,
+            496.0
+          ],
+          "events": [
+            {
+              "frame": 3,
+              "key": "Tab"
+            },
+            {
+              "choose": "Voltar",
+              "frame": 8
+            },
+            {
+              "frame": 8,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": 3801,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            731.0,
+            496.0
+          ],
+          "world": "town"
+        },
+        "pausa": {
+          "day": 1,
+          "duration": 135,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "Escape"
+            }
+          ],
+          "final_screen": "pause",
+          "first": 791,
+          "record": true,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "pegar": {
+          "day": 1,
+          "duration": 72,
+          "end": [
+            392.0,
+            322.0
+          ],
+          "events": [
+            {
+              "choose": "Pegar a enxada",
+              "frame": 5
+            },
+            {
+              "frame": 5,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "",
+          "first": 178,
+          "record": true,
+          "screen": "starter_chest",
+          "start": [
+            392.0,
+            322.0
+          ],
+          "world": "farm_house"
+        },
+        "placa": {
+          "day": 1,
+          "duration": 135,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "E"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 647,
+          "record": true,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "recibo": {
+          "day": 3,
+          "duration": 162,
+          "end": [
+            731.0,
+            496.0
+          ],
+          "events": [
+            {
+              "choose": "Entregar a Célia",
+              "frame": 5
+            },
+            {
+              "frame": 5,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "generic",
+          "first": 3639,
+          "record": true,
+          "screen": "generic",
+          "start": [
+            731.0,
+            496.0
+          ],
+          "world": "town"
+        },
+        "regar": {
+          "day": 1,
+          "duration": 45,
+          "end": [
+            788.0,
+            593.0
+          ],
+          "events": [
+            {
+              "frame": 1,
+              "key": "3"
+            },
+            {
+              "frame": 12,
+              "key": "Space"
+            }
+          ],
+          "final_screen": "",
+          "first": 2585,
+          "record": true,
+          "screen": "",
+          "start": [
+            788.0,
+            593.0
+          ],
+          "world": "farm"
+        },
+        "semear": {
+          "day": 1,
+          "duration": 45,
+          "end": [
+            788.0,
+            592.0
+          ],
+          "events": [
+            {
+              "frame": 1,
+              "key": "2"
+            },
+            {
+              "frame": 12,
+              "key": "Space"
+            }
+          ],
+          "final_screen": "",
+          "first": 2419,
+          "record": true,
+          "screen": "",
+          "start": [
+            788.0,
+            592.0
+          ],
+          "world": "farm"
+        },
+        "sementes": {
+          "day": 1,
+          "duration": 99,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "choose": "Aceitar o pedido dos três nabos",
+              "frame": 3
+            },
+            {
+              "frame": 3,
+              "key": "Enter"
+            }
+          ],
+          "final_screen": "",
+          "first": 1712,
+          "record": true,
+          "screen": "village_conversation",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        },
+        "trajeto": {
+          "day": 1,
+          "duration": 105,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [
+            {
+              "click": [
+                315.0,
+                292.0
+              ],
+              "frame": 6
+            }
+          ],
+          "final_screen": "vale_map",
+          "first": 1163,
+          "record": true,
+          "screen": "vale_map",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "vazia": {
+          "day": 1,
+          "duration": 69,
+          "end": [
+            983.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 480,
+          "record": true,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "vazia_inicio": {
+          "day": 1,
+          "duration": 44,
+          "end": [
+            725.0,
+            720.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 436,
+          "record": true,
+          "screen": "",
+          "start": [
+            725.0,
+            720.0
+          ],
+          "world": "town"
+        },
+        "vazia_parada": {
+          "day": 1,
+          "duration": 96,
+          "end": [
+            979.0,
+            721.0
+          ],
+          "events": [],
+          "final_screen": "",
+          "first": 551,
+          "record": true,
+          "screen": "",
+          "start": [
+            979.0,
+            721.0
+          ],
+          "world": "town"
+        },
+        "vizinha": {
+          "day": 1,
+          "duration": 144,
+          "end": [
+            848.0,
+            582.0
+          ],
+          "events": [
+            {
+              "frame": 4,
+              "key": "E"
+            }
+          ],
+          "final_screen": "village_conversation",
+          "first": 1286,
+          "record": true,
+          "screen": "",
+          "start": [
+            848.0,
+            582.0
+          ],
+          "world": "town"
+        }
+      },
+      "size": [
+        960,
+        540
+      ],
+      "stills": false,
+      "files": {
+        "sha256": {
+          "project.godot": "7070404df1d167c0f44be28eb4ec12faba18ea3a99ff287a7121c4e29487bbe8",
+          "scenes/release.tscn": "6e5e55b14b05d9155f352533e7b8c90a8203b9ec3cd0c89102a1870fed992f8e",
+          "scripts/release_campaign.gd": "9423d62078bc77ce088518035a9d983ee661373a936c0b2f38be09fb06e4152a",
+          "scripts/main.gd": "37e548a2ade9e74733005622ba349c19396d62763bdd2c90d3c9160d5b4e8310",
+          "scripts/vertical_slice_main.gd": "ecb9371d69222bad2156041c4bd490a1afb29b41f4efe430537c979d64ca8604",
+          "scripts/interface.gd": "abb119a34d8d0feb6c63ee592429d4619ed2953220f96954b194669cb2350de7",
+          "scripts/inventory_view.gd": "fe217112227bdf8c886b3214118852bcfa3e8b97ae42358be095ec8ce7a0a013",
+          "scripts/e3_town_square.gd": "eed9b14ae288578a2f8596e71577192324c02cda9f64dbd0e9ca4132c471ae78",
+          "tests/real_input_driver.gd": "c7e63ad94a523865c347d9b48e718f01238bdca6e4c5f3f6fb4a0c1ffb5cc40d",
+          "tests/test_e2_opening_story.gd": "1f4a21340d192312e1fbde8569df57763cef836266d1138d8b18ade9044ebde5",
+          "tests/test_e3_community_garden.gd": "5212a51f5a951bda21e7da283f1259c1ed7587e2853506377adc3b5e98ebcbb1",
+          "scripts/interface/cartografia/annotations.gd": "b83f4b57a6ccf56a0b90bcee8c3dda0213ee6332daccf40c311b9283d51e137a",
+          "scripts/interface/cartografia/floor.gd": "07def191cd1d0eaabdd7d06c5d7730ffdf2ac88180fb16ea345c837c1567ab45",
+          "scripts/interface/cartografia/folio.gd": "b8b4dc902e782ff952bd299cb0e20548b755bab229af7425559dcaba60859bbd",
+          "scripts/interface/cartografia/kit.gd": "79f47afc60bb526b6a33f594f471b7e1e0ba00b41cd053e8700ba7db3a930d35",
+          "scripts/interface/cartografia/local.gd": "e1ee6876e0e1ccbf6053008d85075aa593054de6af0c3e1db68f2e13940d6c2d",
+          "scripts/interface/cartografia/regional.gd": "f8b0bfb02f775c31d412d0e9df03eda58fd8044d1d29beb28e4537cf7bbb6e70",
+          "scripts/interface/cartografia/roads.gd": "9defc765af16347e010abe4771cfb65812a54a56c649a261e620263a6122f61c",
+          "scripts/interface/cartografia/survey.gd": "2de541a93d418a5cbc02a458bfc9fc6e294250585c377235a8936dffdf980f66",
+          "scripts/interface/cartografia/trail.gd": "5b4f9a6a838eea666fc7a0058407f65843981d79cd26af3c98861b2521340891"
+        },
+        "camera": "84192ea133789cf70cb6ea99243d474c27c72f89f547ab6c5bb63f3ce56eadb6",
+        "desktop": "c242554b0551fdccd54637a7fe5ab99c9c580471bd4dc6352925bce11e7d0f2e"
+      },
+      "sync": {
+        "pausa": {
+          "delta": 0,
+          "mae": 3.275
+        },
+        "mochila": {
+          "delta": 0,
+          "mae": 2.59
+        },
+        "recibo": {
+          "delta": 0,
+          "mae": 2.337
+        }
+      }
+    }
+  },
+  "plan": [
+    {
+      "period": "depois",
+      "shot": "vazia",
+      "start": 0,
+      "length": 69,
+      "plate": "",
+      "format": "titulo",
+      "join": "",
+      "begin": 0,
+      "end": 69,
+      "crop": [
+        126,
+        128,
+        638,
+        416
+      ],
+      "rms": 0.00808
+    },
+    {
+      "period": "depois",
+      "shot": "vazia_parada",
+      "start": 0,
+      "length": 72,
+      "plate": "",
+      "format": "titulo",
+      "join": "",
+      "begin": 69,
+      "end": 141,
+      "crop": [
+        126,
+        128,
+        638,
+        416
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "antes",
+      "shot": "bau",
+      "start": 10,
+      "length": 72,
+      "plate": "casa",
+      "format": "inteira",
+      "join": "",
+      "begin": 141,
+      "end": 213,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "bau",
+      "start": 3,
+      "length": 96,
+      "plate": "casa",
+      "format": "inteira",
+      "join": "revelar",
+      "begin": 213,
+      "end": 309,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "pegar",
+      "start": 0,
+      "length": 51,
+      "plate": "casa",
+      "format": "inteira",
+      "join": "",
+      "begin": 309,
+      "end": 360,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "antes",
+      "shot": "vazia",
+      "start": 0,
+      "length": 45,
+      "plate": "praca",
+      "format": "inteira",
+      "join": "",
+      "begin": 360,
+      "end": 405,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.00767
+    },
+    {
+      "period": "depois",
+      "shot": "vazia",
+      "start": 45,
+      "length": 24,
+      "plate": "praca",
+      "format": "inteira",
+      "join": "revelar",
+      "begin": 405,
+      "end": 429,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.00879
+    },
+    {
+      "period": "depois",
+      "shot": "vazia_parada",
+      "start": 0,
+      "length": 48,
+      "plate": "praca",
+      "format": "inteira",
+      "join": "",
+      "begin": 429,
+      "end": 477,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "pausa",
+      "start": 0,
+      "length": 85,
+      "plate": "praca",
+      "format": "inteira",
+      "join": "",
+      "begin": 477,
+      "end": 562,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "antes",
+      "shot": "mapa",
+      "start": 45,
+      "length": 66,
+      "plate": "mapa",
+      "format": "inteira",
+      "join": "",
+      "begin": 562,
+      "end": 628,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "mapa",
+      "start": 45,
+      "length": 89,
+      "plate": "mapa",
+      "format": "inteira",
+      "join": "revelar",
+      "begin": 628,
+      "end": 717,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "arredores",
+      "start": 0,
+      "length": 85,
+      "plate": "mapa",
+      "format": "inteira",
+      "join": "",
+      "begin": 717,
+      "end": 802,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "trajeto",
+      "start": 0,
+      "length": 83,
+      "plate": "mapa",
+      "format": "inteira",
+      "join": "",
+      "begin": 802,
+      "end": 885,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "antes",
+      "shot": "vizinha",
+      "start": 0,
+      "length": 71,
+      "plate": "vizinha",
+      "format": "inteira",
+      "join": "",
+      "begin": 885,
+      "end": 956,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.0031
+    },
+    {
+      "period": "depois",
+      "shot": "vizinha",
+      "start": 8,
+      "length": 105,
+      "plate": "vizinha",
+      "format": "inteira",
+      "join": "revelar",
+      "begin": 956,
+      "end": 1061,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "conversa",
+      "start": 0,
+      "length": 125,
+      "plate": "vizinha",
+      "format": "inteira",
+      "join": "",
+      "begin": 1061,
+      "end": 1186,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.00233
+    },
+    {
+      "period": "depois",
+      "shot": "convite",
+      "start": 0,
+      "length": 135,
+      "plate": "convite",
+      "format": "inteira",
+      "join": "",
+      "begin": 1186,
+      "end": 1321,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "sementes",
+      "start": 0,
+      "length": 78,
+      "plate": "convite",
+      "format": "inteira",
+      "join": "",
+      "begin": 1321,
+      "end": 1399,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.02787
+    },
+    {
+      "period": "depois",
+      "shot": "mural",
+      "start": 0,
+      "length": 115,
+      "plate": "pedido",
+      "format": "inteira",
+      "join": "",
+      "begin": 1399,
+      "end": 1514,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "encomenda",
+      "start": 0,
+      "length": 78,
+      "plate": "pedido",
+      "format": "inteira",
+      "join": "",
+      "begin": 1514,
+      "end": 1592,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "antes",
+      "shot": "mochila",
+      "start": 0,
+      "length": 56,
+      "plate": "mochila",
+      "format": "inteira",
+      "join": "",
+      "begin": 1592,
+      "end": 1648,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "mochila",
+      "start": 14,
+      "length": 160,
+      "plate": "mochila",
+      "format": "inteira",
+      "join": "revelar",
+      "begin": 1648,
+      "end": 1808,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "arar",
+      "start": 4,
+      "length": 39,
+      "plate": "gesto",
+      "format": "gesto",
+      "join": "",
+      "begin": 1808,
+      "end": 1847,
+      "crop": [
+        320,
+        190,
+        640,
+        370
+      ],
+      "rms": 0.00672
+    },
+    {
+      "period": "depois",
+      "shot": "semear",
+      "start": 4,
+      "length": 39,
+      "plate": "gesto",
+      "format": "gesto",
+      "join": "",
+      "begin": 1847,
+      "end": 1886,
+      "crop": [
+        320,
+        190,
+        640,
+        370
+      ],
+      "rms": 0.00565
+    },
+    {
+      "period": "depois",
+      "shot": "regar",
+      "start": 4,
+      "length": 40,
+      "plate": "gesto",
+      "format": "gesto",
+      "join": "",
+      "begin": 1886,
+      "end": 1926,
+      "crop": [
+        320,
+        190,
+        640,
+        370
+      ],
+      "rms": 0.00427
+    },
+    {
+      "period": "depois",
+      "shot": "diario",
+      "start": 0,
+      "length": 107,
+      "plate": "descanso",
+      "format": "inteira",
+      "join": "",
+      "begin": 1926,
+      "end": 2033,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.0005
+    },
+    {
+      "period": "depois",
+      "shot": "noite",
+      "start": 0,
+      "length": 96,
+      "plate": "descanso",
+      "format": "inteira",
+      "join": "",
+      "begin": 2033,
+      "end": 2129,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 4e-05
+    },
+    {
+      "period": "depois",
+      "shot": "acordar",
+      "start": 0,
+      "length": 44,
+      "plate": "descanso",
+      "format": "inteira",
+      "join": "",
+      "begin": 2129,
+      "end": 2173,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.0371
+    },
+    {
+      "period": "depois",
+      "shot": "colheita",
+      "start": 0,
+      "length": 157,
+      "plate": "nabo",
+      "format": "canteiro",
+      "join": "",
+      "begin": 2173,
+      "end": 2330,
+      "crop": [
+        238,
+        148,
+        718,
+        418
+      ],
+      "rms": 0.02984
+    },
+    {
+      "period": "depois",
+      "shot": "entrega",
+      "start": 0,
+      "length": 102,
+      "plate": "entrega",
+      "format": "inteira",
+      "join": "",
+      "begin": 2330,
+      "end": 2432,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "recibo",
+      "start": 0,
+      "length": 135,
+      "plate": "entrega",
+      "format": "inteira",
+      "join": "",
+      "begin": 2432,
+      "end": 2567,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 0.02118
+    },
+    {
+      "period": "depois",
+      "shot": "obrigada",
+      "start": 0,
+      "length": 127,
+      "plate": "obrigada",
+      "format": "inteira",
+      "join": "",
+      "begin": 2567,
+      "end": 2694,
+      "crop": [
+        0,
+        0,
+        960,
+        540
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "vazia_parada",
+      "start": 8,
+      "length": 63,
+      "plate": "um",
+      "format": "canteiro",
+      "join": "",
+      "begin": 2694,
+      "end": 2757,
+      "crop": [
+        238,
+        148,
+        718,
+        418
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "brotos_parada",
+      "start": 8,
+      "length": 69,
+      "plate": "tres",
+      "format": "canteiro",
+      "join": "",
+      "begin": 2757,
+      "end": 2826,
+      "crop": [
+        238,
+        148,
+        718,
+        418
+      ],
+      "rms": 1e-05
+    },
+    {
+      "period": "depois",
+      "shot": "madura_parada",
+      "start": 2,
+      "length": 93,
+      "plate": "cinco",
+      "format": "canteiro",
+      "join": "",
+      "begin": 2826,
+      "end": 2919,
+      "crop": [
+        238,
+        148,
+        718,
+        418
+      ],
+      "rms": 1e-05
+    }
+  ]
+}

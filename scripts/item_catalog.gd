@@ -6,7 +6,10 @@ const CONTENT := preload("res://scripts/content.gd")
 const EQUIPMENT := preload("res://scripts/equipment_visuals.gd")
 const CROPS := preload("res://scripts/crop_catalog.gd")
 const RECIPES := preload("res://scripts/recipe_catalog.gd")
+const FestivalArt := preload("res://scripts/festivals/illustrations.gd")
 const FARM_SUPPLIES := preload("res://scripts/farm_supplies.gd")
+const Inscription:=preload("res://scripts/interface/mochila/inscricoes.gd")
+const CampaignArt:=preload("res://scripts/interface/mochila/pranchas.gd")
 const Woodland := preload("res://scripts/woodland.gd")
 const ATLAS_DEFINITIONS := "res://assets/art/items_v4/atlas.json"
 const FARM_ATLAS_DEFINITIONS := "res://assets/art/farm_v5/items_atlas.json"
@@ -36,6 +39,12 @@ const ITEM_DETAILS := {
 	"butterfly":{"category":"insect","short_name":"Borboleta","usage":"Capture com a rede para registrar espécies. Lia estuda borboletas em sua encomenda."},
 	"firefly":{"category":"insect","short_name":"Vaga-lume","usage":"Capture com a rede para registrar espécies e atender à encomenda de Caio."},
 	"stew":{"category":"food","short_name":"Ensopado","usage":"Uma refeição para preparar a próxima exploração."},
+	"post_food":{"category":"food","short_name":"Biscoito","usage":"Lanche da banca de Amélia no Correio de Volta, na praça. Coma pela mochila ou por um atalho."},
+	"linen_food":{"category":"food","short_name":"Broinha","usage":"Lanche de Inês no Varal das Estampas de Verdelume. Coma pela mochila ou por um atalho para recuperar energia."},
+	"boats_food":{"category":"food","short_name":"Bolinho","usage":"Lanche de Iara nos Barquinhos do Remanso, em Lago Sereno. Coma pela mochila ou por um atalho."},
+	"stones_food":{"category":"food","short_name":"Pão da laje","usage":"Pão de Rui na Cantoria da Pedreira, em Pedra Clara. Coma pela mochila ou por um atalho."},
+	"broth_food":{"category":"food","short_name":"Caldo","usage":"Pote de Ema na Noite dos Caldos, no Brejo Manso. Tome pela mochila ou por um atalho."},
+	"copper_fitting":{"category":"material","short_name":"Chapa","usage":"Faça com dois cobres e uma madeira. A chapa forma a base da luminária de cobre."},
 	"gear":{"category":"material","short_name":"Engrenagem","usage":"Fabricada com 3 ferros e 2 madeiras. Serve para Clóvis, equipamento e Santuário dos Ecos."},
 	"pet_token":{"category":"quest","short_name":"Selo do brejo","usage":"Lume encontra este selo após o reparo do abrigo. Guarde-o para despertar Clóvis; não pode ser vendido."},
 	"old_chip":{"category":"quest","short_name":"Circuito antigo","usage":"Retirado do computador da infância, participa do reparo de Clóvis. Não pode ser vendido."},
@@ -65,7 +74,19 @@ static func ids() -> Array[String]:
 static func tool_ids() -> Array[String]:
 	return TOOL_IDS.duplicate()
 
-static func metadata(id: String, tier: int=0) -> Dictionary:
+static var _inscriptions:Dictionary={}
+
+static func metadata(id: String, tier: int=0, crafted:bool=false) -> Dictionary:
+	if not crafted:return _describe(id,tier,false)
+	if not CONTENT.ITEMS.has(id) and not TOOL_DETAILS.has(id):return {}
+	var rank:=clampi(tier,0,3)
+	var index:=id+str(rank)
+	if not _inscriptions.has(index):_inscriptions[index]=_describe(id,rank,true)
+	# Stocks, ownership and selection are added by the caller. Never let
+	# one page change another page's shared catalogue entry or its food.
+	return _inscriptions[index].duplicate(true)
+
+static func _describe(id:String,tier:int,crafted:bool)->Dictionary:
 	var result: Dictionary
 	if CONTENT.ITEMS.has(id):
 		result=CONTENT.ITEMS[id].duplicate(true)
@@ -104,19 +125,28 @@ static func metadata(id: String, tier: int=0) -> Dictionary:
 	result.consumable=not food.is_empty()
 	result.food=food
 	result.restore_amount=int(food.get("health",0))
+	result.restore_energy=int(food.get("energy",0))
+	result.restore_hunger=int(food.get("hunger",0))
+	if crafted:Inscription.apply(id,result,seed,recipe,CONTENT.ITEMS,"" if seed.is_empty() else CROPS.season_text(str(seed.id)))
+	result.context=result.get("usage", "")
 	if result.consumable:
 		var effects := "Recupera %d de vida, %d de energia e %d de saciedade."%[int(food.health),int(food.energy),int(food.hunger)]
 		if int(food.buff_seconds)>0: effects+=" Concede vigor por %d minutos."%int(food.buff_seconds/60)
 		result.usage=effects+" "+str(result.get("usage",""))
 	result.sellable=CONTENT.ITEMS.has(id) and int(result.price)>0 and id not in ["pet_token","old_chip"]
 	result.protected=id in ["pet_token","old_chip"]
+	result.shortcut_use=id in FARM_SUPPLIES.ITEMS or id in [Woodland.Axe,Woodland.Seed]
 	result.tool_slot=1 if result.category=="seed" else TOOL_IDS.find(id)
 	result.upgradable=id in EQUIPMENT_IDS
 	result.tier=clampi(tier,0,3) if result.upgradable else 0
-	result.icon=texture(id,tier)
+	result.icon=texture(id,tier,crafted)
 	return result
 
-static func texture(id: String, tier: int=0) -> Texture2D:
+static func texture(id: String, tier: int=0, crafted:bool=false) -> Texture2D:
+	if crafted and id in CampaignArt.ITEMS:
+		return CampaignArt.get_art(id)
+	if id in ["post_food","linen_food","boats_food","stones_food","broth_food"]:
+		return FestivalArt.texture(id)
 	if id == Woodland.Axe:
 		return Woodland.AXE_ICON
 	if id == Woodland.Seed:

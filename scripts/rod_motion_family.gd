@@ -1,5 +1,8 @@
 class_name RodMotionFamily
 extends RefCounted
+const ToolResidency = preload("res://scripts/tool_sheet_residency.gd")
+var _signatures: Dictionary = {}
+
 ## Production candidate. The eight-view family is selected atomically by a
 ## publication pointer; this reader has no gameplay or review dependency.
 
@@ -49,6 +52,7 @@ func configure(raw: Variant, resolver: Callable) -> bool:
 		if decoded.is_empty():
 			return _fail("rod_profile_view:" + view)
 		_views[view] = decoded
+	_signatures = raw.source_hashes.duplicate()
 	error = ""
 	return true
 
@@ -291,8 +295,18 @@ func scene_bounds(view: String, feet: Vector2, target: Vector2) -> Rect2:
 		bounds = bounds.expand(tip.lerp(target, progress) + Vector2(0, -sin(progress * PI) * 52))
 	return bounds.grow(2)
 
+func archive_diagonal_sheets(cache: Dictionary) -> int:
+	var by_view := {}
+	for view: String in _views:
+		# _decode_pose validates that every gear and body layer of a
+		# view comes from this one sheet. Idle belongs to locomotion.
+		var sheet: String = _views[view].poses.K0.gear.path
+		by_view[view] = {sheet: true}
+	return ToolResidency.archive(_textures, by_view, _signatures, cache)
+
 func texture(path: String) -> Texture2D:
-	return _textures.get(path) as Texture2D
+	return ToolResidency.fetch(_textures, path)
+
 
 func draw_pose(canvas: CanvasItem, pose: Dictionary, tint: Color) -> bool:
 	return pose.get("valid", false) and Renderer.draw_commands(canvas, Renderer.resolve_commands(pose.commands, Callable(self, "texture")), tint)

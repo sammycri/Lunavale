@@ -1,0 +1,520 @@
+{
+  "id": "linen",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 123,
+  "events": 112,
+  "poses": 30,
+  "dialogue_pages": [
+    {
+      "id": "linen",
+      "only_dialogue": false,
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do viveiro",
+        "Pode usar folha mordida?",
+        "Até mais"
+      ],
+      "name": "fala_flora",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Olha essa folha mordida. Um bichinho recortou a borda melhor do que eu faria. Guardei pra mim.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do viveiro",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_flora",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Ela leva o caminho do bicho pro pano. Uma vez achei o caminho inteiro de uma lagarta, da ponta até o talo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela coleta",
+        "Quem fez os pregadores?",
+        "Até mais"
+      ],
+      "name": "fala_ines",
+      "screen": "village_conversation",
+      "words": [
+        "Inês",
+        "Madeira de poda. Pega dois. O vento daqui puxa pela ponta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela coleta",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_ines",
+      "screen": "village_conversation",
+      "words": [
+        "Inês",
+        "Eu. Pus o primeiro no cabelo. Ficou bom demais pra vender.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas colmeias",
+        "Uma abelha pousaria no pano?",
+        "Até mais"
+      ],
+      "name": "fala_caio",
+      "screen": "village_conversation",
+      "words": [
+        "Caio",
+        "Pra fazer amarelo, dá pra usar a flor caída. A de cima… bom, a de cima ainda tem visita.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas colmeias",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_caio",
+      "screen": "village_conversation",
+      "words": [
+        "Caio",
+        "Na flor que eu fiz, uma pousou. Olhou um pouco e foi embora. Eu quase pedi desculpa.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre os insetos",
+        "Qual é o lado certo?",
+        "Até mais"
+      ],
+      "name": "fala_lia",
+      "screen": "village_conversation",
+      "words": [
+        "Lia",
+        "A mariposa passa um tempão de asa fechada. Abrir o pano me dá a mesma vontade de espiar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre os insetos",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_lia",
+      "screen": "village_conversation",
+      "words": [
+        "Lia",
+        "Pra mim, o que parece uma asa. Se eu gostar dos dois, desenho o bicho voando.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cartografia",
+        "E quem mora nessa ilha?",
+        "Até mais"
+      ],
+      "name": "fala_sol",
+      "screen": "village_conversation",
+      "words": [
+        "Sol",
+        "Se a gente virar o pano de lado, a folha vira uma ilha. Falta decidir onde é a praia.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cartografia",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_sol",
+      "screen": "village_conversation",
+      "words": [
+        "Sol",
+        "Quero perguntar à pessoa que fez. Tem lugar que precisa de um dia inteiro antes de ganhar nome.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "observed_minutes": 693,
+      "people": {
+        "caio": 540,
+        "flora": 540,
+        "ines": 540,
+        "lia": 648,
+        "sol": 693
+      },
+      "year": 1
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do viveiro",
+        "Pode usar folha mordida?",
+        "Até mais"
+      ],
+      "name": "obra_flora",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Se alguém perguntar que folha é essa, vou dizer pra olhar devagar. Metade do gosto tá em adivinhar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do viveiro",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_flora",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Ela leva o caminho do bicho pro pano. Uma vez achei o caminho inteiro de uma lagarta, da ponta até o talo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela coleta",
+        "Quem fez os pregadores?",
+        "Até mais"
+      ],
+      "name": "obra_ines",
+      "screen": "village_conversation",
+      "words": [
+        "Inês",
+        "Dobrei a ponta do seu pano sobre a corda. A tinta fica longe da madeira.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela coleta",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_ines",
+      "screen": "village_conversation",
+      "words": [
+        "Inês",
+        "Eu. Pus o primeiro no cabelo. Ficou bom demais pra vender.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas colmeias",
+        "Uma abelha pousaria no pano?",
+        "Até mais"
+      ],
+      "name": "obra_caio",
+      "screen": "village_conversation",
+      "words": [
+        "Caio",
+        "Gostei. Se você pendurar perto das colmeias, eu te conto quem veio olhar primeiro.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas colmeias",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_caio",
+      "screen": "village_conversation",
+      "words": [
+        "Caio",
+        "Na flor que eu fiz, uma pousou. Olhou um pouco e foi embora. Eu quase pedi desculpa.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre os insetos",
+        "Qual é o lado certo?",
+        "Até mais"
+      ],
+      "name": "obra_lia",
+      "screen": "village_conversation",
+      "words": [
+        "Lia",
+        "Agora eu vi. Ali onde as marcas encostam é o corpo da mariposa. Imagina ela fechando as asas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre os insetos",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_lia",
+      "screen": "village_conversation",
+      "words": [
+        "Lia",
+        "Sol diz que a minha mariposa tem praia. Pedi que ela espere eu terminar de contar as pintinhas da asa.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cartografia",
+        "E quem mora nessa ilha?",
+        "Até mais"
+      ],
+      "name": "obra_sol",
+      "screen": "village_conversation",
+      "words": [
+        "Sol",
+        "Juntou as margens bem na dobra. Se tiver ponte nesse mapa, é ali.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cartografia",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_sol",
+      "screen": "village_conversation",
+      "words": [
+        "Sol",
+        "Quero perguntar à pessoa que fez. Tem lugar que precisa de um dia inteiro antes de ganhar nome.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a vila",
+        "Ouvir Flora",
+        "Outra hora"
+      ],
+      "name": "oferta",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Seu linho ficou bonito no varal. Veio uma coisa junto quando tirei. Quer saber?",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Guardar lembrança",
+        "Voltar"
+      ],
+      "name": "resposta",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Tirei seu pano antes do orvalho. A samambaia deixou no meu pulso uma fileirinha de dentes verdes.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar do viveiro",
+        "Pode usar folha mordida?",
+        "Até mais"
+      ],
+      "name": "segundo_ano",
+      "screen": "village_conversation",
+      "words": [
+        "Flora",
+        "Da outra vez você pôs samambaia no pano. Nasceu trevo no pé do varal. Quer misturar?",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_flora.png",
+      "kind": "scene",
+      "minute": 540,
+      "present": [
+        "flora",
+        "ines",
+        "caio"
+      ]
+    },
+    {
+      "file": "grupo_ines.png",
+      "kind": "scene",
+      "minute": 540,
+      "present": [
+        "flora",
+        "ines",
+        "caio"
+      ]
+    },
+    {
+      "file": "grupo_caio.png",
+      "kind": "scene",
+      "minute": 540,
+      "present": [
+        "flora",
+        "ines",
+        "caio"
+      ]
+    },
+    {
+      "file": "grupo_lia.png",
+      "kind": "scene",
+      "minute": 648,
+      "present": [
+        "flora",
+        "ines",
+        "caio",
+        "lia"
+      ]
+    },
+    {
+      "file": "grupo_sol.png",
+      "kind": "scene",
+      "minute": 693,
+      "present": [
+        "flora",
+        "ines",
+        "caio",
+        "lia",
+        "sol"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 693,
+      "present": [
+        "flora",
+        "ines",
+        "caio",
+        "lia",
+        "sol"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        541.0,
+        718.0
+      ],
+      "id": "flora",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.72,
+        0.18,
+        0.23,
+        0.92,
+        0.27,
+        0.26
+      ]
+    },
+    {
+      "foot": [
+        935.0,
+        638.0
+      ],
+      "id": "ines",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        1.98,
+        0.23,
+        0.26,
+        0.58,
+        0.32,
+        0.28
+      ]
+    },
+    {
+      "foot": [
+        710.0,
+        716.0
+      ],
+      "id": "caio",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        3.09,
+        0.25,
+        0.28,
+        1.23,
+        0.39,
+        0.28
+      ]
+    },
+    {
+      "foot": [
+        757.0,
+        716.0
+      ],
+      "id": "lia",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.22,
+        0.15,
+        0.2,
+        0.86,
+        0.22,
+        0.21
+      ]
+    },
+    {
+      "foot": [
+        826.0,
+        714.0
+      ],
+      "id": "sol",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        3.56,
+        0.18,
+        0.27,
+        0.83,
+        0.31,
+        0.19
+      ]
+    }
+  ],
+  "trip_checks": 529,
+  "slots": 108,
+  "disk_reload": 20,
+  "closest": 46.3249397277832,
+  "atlas_sha256": "00f0bb0e98435ebafe892cd98d3f0a529caedeba298870fd7dbac36e89c319e8"
+}

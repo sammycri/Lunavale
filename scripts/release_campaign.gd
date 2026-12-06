@@ -1,6 +1,7 @@
-extends "res://scripts/e3_resident_campaign.gd"
+extends "res://scripts/landscape/rooms/campaign.gd"
 ## Opens the complete campaign directly in distribution builds.
 
+const MobilePresentation := preload("res://scripts/interface/mobile_presentation.gd")
 const CAMPAIGN_DIR := "user://campaign"
 const WebSymbols := preload("res://scripts/e6_web_symbols.gd")
 
@@ -14,9 +15,18 @@ func _ready() -> void:
 		return
 	Game.save_override = save_directory.path_join("state.json")
 	expanded_exteriors = true
+	if OS.get_name() == "Android" or OS.get_name() == "iOS":
+		var presentation := MobilePresentation.new()
+		presentation.handle_android_back = OS.get_name() == "Android"
+		add_child(presentation)
 	if OS.has_feature("web"):
 		WebSymbols.install()
 	super._ready()
 
 func supports_window_preferences() -> bool:
 	return true
+
+
+func uses_crafted_interface()->bool:
+	return true
+

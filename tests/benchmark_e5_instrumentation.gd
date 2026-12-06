@@ -23,8 +23,8 @@ class ProfiledRouter extends "res://scripts/npc_routine.gd":
 class ProfiledArt extends "res://scripts/art_library.gd":
 	var setup: Array[Dictionary] = []
 
-	func prepare_actors(ids: Array) -> void:
+	func prepare_actors(ids: Array, active_sheets: Dictionary = {}) -> void:
 		var started := Time.get_ticks_usec()
-		super.prepare_actors(ids)
+		super.prepare_actors(ids, active_sheets)
 		setup.append({"actor_count": ids.size(), "textures": textures.size(),
 			"ms": (Time.get_ticks_usec() - started) / 1000.0})

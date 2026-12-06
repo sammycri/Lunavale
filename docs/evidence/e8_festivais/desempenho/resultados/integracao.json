@@ -1,0 +1,234 @@
+{
+  "post_integration": true,
+  "equivalent_to_initial_campaign": true,
+  "periods": [
+    {
+      "sha256": "763a3e8382e867d39afa320f9e4833ba988fb790c84c07fd4da6c946975a1b12",
+      "steps": 720,
+      "view": "farm-600"
+    },
+    {
+      "sha256": "4709dcdd18ebe98dd2d10aeaacfc53b804e3a1fb27d2fcc4b9373cf3da60d9ed",
+      "steps": 720,
+      "view": "farm-1260"
+    },
+    {
+      "sha256": "ecf7a3ab8f407a4bd5c03e92f62f466199a20208717d8ba3bbf15355c98569bc",
+      "steps": 720,
+      "view": "town-600"
+    },
+    {
+      "sha256": "dd9deb19349730215cc4bbbc20fbb66576c28838c9616923854ecb84363a5365",
+      "steps": 720,
+      "view": "town-1260"
+    },
+    {
+      "sha256": "6368a94cf23b8b0f8769458eaf44c1a0ddeb172eed84adeebf6a492e29abbcd3",
+      "steps": 720,
+      "view": "lake-600"
+    },
+    {
+      "sha256": "89c18d0f45707b0f70bff93ef48875ab5a8aa363a037395534b5dfc62cbc277f",
+      "steps": 720,
+      "view": "lake-1260"
+    },
+    {
+      "sha256": "92c9c037842c78deeb20d2c2feeb0da28895c76c520623715a841a3a526f76a5",
+      "steps": 720,
+      "view": "forest-600"
+    },
+    {
+      "sha256": "4c2c2187ca77c4b4b2abb7dc018e25e6088f6579dfe529d2b428add9665ecf1b",
+      "steps": 720,
+      "view": "forest-1260"
+    },
+    {
+      "sha256": "e675f35e5b9f65069bcab8d7855078a6bcaa7c6878b0b3e6609a3e0d8d0c1b96",
+      "steps": 720,
+      "view": "stone-600"
+    },
+    {
+      "sha256": "804e605327e2f7163b2e0b8f37e17a37ca4c6af27e54f6c0379b7c137cfd65c9",
+      "steps": 720,
+      "view": "stone-1260"
+    },
+    {
+      "sha256": "e56455148f2e0dd14d302ba1d7d965b3dd4162ca2c506ef59d86c7e20001cba5",
+      "steps": 720,
+      "view": "grove-600"
+    },
+    {
+      "sha256": "67a1b7ee89c7d70f6aa0aa70a595d0c11439d4f45cf625b6175411a39b29e1ff",
+      "steps": 720,
+      "view": "grove-1260"
+    },
+    {
+      "sha256": "cf7fba9067855916f15e9df907cb4c660cce3b74db32d16a4e90eeee658b9dfd",
+      "steps": 720,
+      "view": "marsh-600"
+    },
+    {
+      "sha256": "afba7a12600e129c44dfb3394431e07e3b848d703cef9836688a557711ba55a7",
+      "steps": 720,
+      "view": "marsh-1260"
+    }
+  ],
+  "sources": {
+    "scripts/main.gd": "ef71839575a6e80773a791f37e1c965294f71eba48b83bd354d6f5bfb7ffdb9c",
+    "scripts/world.gd": "4c8bc8a55bc63c4c5da971f611faee7b1f8a430803691681ffcd392cc2d6f2fb",
+    "scripts/vertical_slice_world.gd": "8bc96429b48140d81304d87f36ee046f4a69716439dd36cecee3ef4dfb2e5599",
+    "scripts/npc_routine.gd": "b859a9d36ee4e473d84186bb1f37d5e6a34b1579deac6c63b54d48b5478cf8fa",
+    "scripts/route_clearance.gd": "1a5a1f8e6a7f5b76fede77d37188c4223cf833f87c8fe2f7fc91e225832e6c43"
+  },
+  "group": {
+    "arrive": {
+      "arrivals": {
+        "amelia": 695,
+        "baltazar": 2019,
+        "celia": 1266,
+        "dora": 1552,
+        "nilo": 1575,
+        "teo": 811
+      },
+      "frames": 2020,
+      "p99_us": 406,
+      "peak_us": 4683,
+      "sha256": "7f62e5121eccb0170967365129e8bc3cc080a89d65d1559d84aa4631fb63fa7c"
+    },
+    "return": {
+      "arrivals": {
+        "amelia": 637,
+        "baltazar": 2013,
+        "celia": 1242,
+        "dora": 1486,
+        "nilo": 1540,
+        "teo": 779
+      },
+      "frames": 2014,
+      "p99_us": 408,
+      "peak_us": 11268,
+      "sha256": "e52f6bf9a454739313fdb96a367825a0a1181a070bdc3d2bcf573f12ec2f5fa3"
+    }
+  },
+  "repeat": {
+    "anterior": {
+      "route": {
+        "passes": 1,
+        "real_paths": 530,
+        "traces": 14,
+        "evaluated_steps": 10080,
+        "request_ms": {
+          "p50": 3.768,
+          "p95": 42.393,
+          "p99": 145.755,
+          "p100": 175.328
+        },
+        "largest_ms": 175.328,
+        "first_pass_ms": {
+          "p50": 3.768,
+          "p95": 42.393,
+          "p99": 145.755,
+          "p100": 175.328
+        },
+        "otavio_worst_ms": 175.328
+      },
+      "reach": {
+        "views": 19,
+        "samples": 5979,
+        "worst_p95_ms": 7.054,
+        "at": [
+          "lake",
+          23,
+          1040
+        ]
+      },
+      "gpu": {}
+    },
+    "proposta": {
+      "route": {
+        "passes": 1,
+        "real_paths": 530,
+        "traces": 14,
+        "evaluated_steps": 10080,
+        "request_ms": {
+          "p50": 0.381,
+          "p95": 1.607,
+          "p99": 3.513,
+          "p100": 5.297
+        },
+        "largest_ms": 5.297,
+        "first_pass_ms": {
+          "p50": 0.381,
+          "p95": 1.607,
+          "p99": 3.513,
+          "p100": 5.297
+        },
+        "otavio_worst_ms": 3.983
+      },
+      "reach": {
+        "views": 19,
+        "samples": 5979,
+        "worst_p95_ms": 0.329,
+        "at": [
+          "lake",
+          23,
+          1040
+        ]
+      },
+      "gpu": {}
+    },
+    "coverage": {
+      "days": [
+        1,
+        7,
+        60
+      ],
+      "differences": 0,
+      "examples": [],
+      "free": 188199,
+      "move": 13125,
+      "positions": 446900,
+      "regions": [
+        "town",
+        "celia_house",
+        "bento_workshop",
+        "iara_shop",
+        "lake",
+        "nilo_shop",
+        "lake_sisters_home",
+        "flora_conservatory",
+        "grove",
+        "otavio_station",
+        "stone",
+        "rony_shelter",
+        "marsh",
+        "marsh_house",
+        "ema_home",
+        "dora_kitchen",
+        "mara_workshop",
+        "amelia_archive",
+        "amelia_home",
+        "lia_field_room",
+        "forest",
+        "lake_boat_workshop",
+        "sora_observatory",
+        "lake_tavern",
+        "davi_workshop",
+        "joana_post",
+        "rui_depot",
+        "quarry_boarding_house",
+        "verdelume_apiary",
+        "ines_home",
+        "community_school",
+        "sol_shelter",
+        "lunavale_post",
+        "clovis_workshop",
+        "farm"
+      ],
+      "routes": 1680,
+      "seed": 938762,
+      "solid": 50066,
+      "unknown": 208635
+    }
+  }
+}

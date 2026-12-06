@@ -62,6 +62,9 @@ func _run() -> void:
 	main.set_process(false)
 	driver=Driver.new(main)
 	_check(await _gui_button("Nova história"),"Title starts through touch plus explicit emulated GUI mouse")
+	if main.ui.screen_id=="intro_film":
+		_check(await _gui_button("Pular filme"),"Request intro skip using touch")
+		_check(await _gui_button("Sim, pular"),"Confirm intro skip using touch")
 	_check(await _gui_button("Abrir a porta"),"Prologue closes through touch GUI input")
 	_check(main.started and not main.ui.modal and main.touch_controls.enabled(),"Saved preview preference enables touch in gameplay only")
 	_check_modal_ownership()

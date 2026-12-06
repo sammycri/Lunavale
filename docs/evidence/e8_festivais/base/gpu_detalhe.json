@@ -1,0 +1,2272 @@
+{
+  "day": 1,
+  "display": "Windows",
+  "engine": "4.7.2-stable (official)",
+  "frames": [
+    {
+      "draw_calls": {
+        "max": 422.0,
+        "p50": 420.0,
+        "p95": 422.0,
+        "p99": 422.0
+      },
+      "frame_ms": {
+        "max": 9.596,
+        "p50": 5.612,
+        "p95": 8.151,
+        "p99": 8.757
+      },
+      "hero": [
+        790.0,
+        546.0
+      ],
+      "largest_updates": [],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.8989999294281,
+        "p50": 1.44900000095367,
+        "p95": 2.24000000953674,
+        "p99": 2.54699993133545
+      },
+      "render_gpu_ms": {
+        "max": 1.15900003910065,
+        "p50": 0.287999987602234,
+        "p95": 0.781000018119812,
+        "p99": 0.910000026226044
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 0,
+      "texture_bytes": 366747234,
+      "update_ms": {
+        "max": 3.63,
+        "p50": 1.783,
+        "p95": 2.789,
+        "p99": 3.266
+      },
+      "view": "farm-dia",
+      "woodland_sites": 9
+    },
+    {
+      "draw_calls": {
+        "max": 419.0,
+        "p50": 419.0,
+        "p95": 419.0,
+        "p99": 419.0
+      },
+      "frame_ms": {
+        "max": 306.136,
+        "p50": 5.164,
+        "p95": 8.449,
+        "p99": 29.133
+      },
+      "hero": [
+        790.0,
+        546.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 0.047,
+          "npc_area": "stone",
+          "npc_route_peak": 298.031,
+          "npc_route_total": 299.843,
+          "npc_which": "quarters",
+          "sample": 72,
+          "update_camera": 0.075,
+          "update_enemies": 0.004,
+          "update_ms": 302.274,
+          "update_npcs": 300.481,
+          "update_occlusion": 0.409
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.044,
+          "npc_area": "town",
+          "npc_route_peak": 155.097,
+          "npc_route_total": 157.646,
+          "npc_which": "home",
+          "sample": 104,
+          "update_camera": 0.061,
+          "update_enemies": 0.004,
+          "update_ms": 160.019,
+          "update_npcs": 158.329,
+          "update_occlusion": 0.404
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 0.042,
+          "npc_area": "town",
+          "npc_route_peak": 71.036,
+          "npc_route_total": 73.252,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.063,
+          "update_enemies": 0.004,
+          "update_ms": 75.514,
+          "update_npcs": 73.911,
+          "update_occlusion": 0.38
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 0.047,
+          "npc_area": "lake",
+          "npc_route_peak": 41.139,
+          "npc_route_total": 43.424,
+          "npc_which": "rest",
+          "sample": 96,
+          "update_camera": 0.064,
+          "update_enemies": 0.004,
+          "update_ms": 46.021,
+          "update_npcs": 44.174,
+          "update_occlusion": 0.481
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 0.046,
+          "npc_area": "lake",
+          "npc_route_peak": 40.246,
+          "npc_route_total": 42.318,
+          "npc_which": "rest",
+          "sample": 120,
+          "update_camera": 0.063,
+          "update_enemies": 0.004,
+          "update_ms": 44.424,
+          "update_npcs": 42.892,
+          "update_occlusion": 0.374
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.045,
+          "npc_area": "grove",
+          "npc_route_peak": 26.383,
+          "npc_route_total": 28.546,
+          "npc_which": "home",
+          "sample": 136,
+          "update_camera": 0.059,
+          "update_enemies": 0.003,
+          "update_ms": 30.711,
+          "update_npcs": 29.161,
+          "update_occlusion": 0.4
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 0.055,
+          "npc_area": "lake",
+          "npc_route_peak": 18.503,
+          "npc_route_total": 20.952,
+          "npc_which": "rest",
+          "sample": 48,
+          "update_camera": 0.074,
+          "update_enemies": 0.004,
+          "update_ms": 23.965,
+          "update_npcs": 21.723,
+          "update_occlusion": 0.604
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 0.039,
+          "npc_area": "lake_sisters_home",
+          "npc_route_peak": 17.453,
+          "npc_route_total": 19.185,
+          "npc_which": "rest",
+          "sample": 336,
+          "update_camera": 0.058,
+          "update_enemies": 0.004,
+          "update_ms": 21.192,
+          "update_npcs": 19.773,
+          "update_occlusion": 0.333
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.79800009727478,
+        "p50": 1.37100005149841,
+        "p95": 2.17300009727478,
+        "p99": 2.37899994850159
+      },
+      "render_gpu_ms": {
+        "max": 3.09200000762939,
+        "p50": 0.303000003099442,
+        "p95": 0.818000018596649,
+        "p99": 2.36100006103516
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 12,
+      "texture_bytes": 366747234,
+      "update_ms": {
+        "max": 302.274,
+        "p50": 1.596,
+        "p95": 4.391,
+        "p99": 23.965
+      },
+      "view": "farm-noite",
+      "woodland_sites": 9
+    },
+    {
+      "draw_calls": {
+        "max": 324.0,
+        "p50": 323.0,
+        "p95": 323.0,
+        "p99": 324.0
+      },
+      "frame_ms": {
+        "max": 92.94,
+        "p50": 6.746,
+        "p95": 10.857,
+        "p99": 27.063
+      },
+      "hero": [
+        838.0,
+        605.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 4.25,
+          "npc_area": "town",
+          "npc_route_peak": 81.544,
+          "npc_route_total": 81.88,
+          "npc_which": "work_morning:2",
+          "sample": 89,
+          "update_camera": 0.086,
+          "update_enemies": 0.005,
+          "update_ms": 88.384,
+          "update_npcs": 82.246,
+          "update_occlusion": 0.745
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.344,
+          "npc_area": "marsh",
+          "npc_route_peak": 65.541,
+          "npc_route_total": 67.667,
+          "npc_which": "inspect",
+          "sample": 104,
+          "update_camera": 0.059,
+          "update_enemies": 0.006,
+          "update_ms": 72.227,
+          "update_npcs": 68.427,
+          "update_occlusion": 0.428
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.116,
+          "npc_area": "grove",
+          "npc_route_peak": 0.23,
+          "npc_route_total": 1.235,
+          "npc_which": "seeds",
+          "sample": 16,
+          "update_camera": 0.056,
+          "update_enemies": 0.004,
+          "update_ms": 69.811,
+          "update_npcs": 1.805,
+          "update_occlusion": 0.501
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 1.199,
+          "npc_area": "town",
+          "npc_route_peak": 55.718,
+          "npc_route_total": 55.824,
+          "npc_which": "reading",
+          "sample": 17,
+          "update_camera": 0.066,
+          "update_enemies": 0.004,
+          "update_ms": 58.664,
+          "update_npcs": 56.109,
+          "update_occlusion": 0.466
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.378,
+          "npc_area": "stone",
+          "npc_route_peak": 40.224,
+          "npc_route_total": 42.183,
+          "npc_which": "road",
+          "sample": 216,
+          "update_camera": 0.055,
+          "update_enemies": 0.006,
+          "update_ms": 45.506,
+          "update_npcs": 42.772,
+          "update_occlusion": 0.442
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 1.113,
+          "npc_area": "lake",
+          "npc_route_peak": 36.943,
+          "npc_route_total": 38.073,
+          "npc_which": "hull",
+          "sample": 56,
+          "update_camera": 0.056,
+          "update_enemies": 0.004,
+          "update_ms": 41.077,
+          "update_npcs": 38.653,
+          "update_occlusion": 0.422
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 1.879,
+          "npc_area": "marsh",
+          "npc_route_peak": 17.639,
+          "npc_route_total": 19.168,
+          "npc_which": "boardwalk",
+          "sample": 120,
+          "update_camera": 0.072,
+          "update_enemies": 0.004,
+          "update_ms": 23.091,
+          "update_npcs": 19.735,
+          "update_occlusion": 0.409
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 1.293,
+          "npc_area": "lake",
+          "npc_route_peak": 15.933,
+          "npc_route_total": 17.608,
+          "npc_which": "knots",
+          "sample": 80,
+          "update_camera": 0.096,
+          "update_enemies": 0.004,
+          "update_ms": 21.089,
+          "update_npcs": 18.308,
+          "update_occlusion": 0.509
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.41799998283386,
+        "p50": 1.14999997615814,
+        "p95": 1.79499995708466,
+        "p99": 1.87199997901917
+      },
+      "render_gpu_ms": {
+        "max": 2.20600008964539,
+        "p50": 0.515999972820282,
+        "p95": 0.63400000333786,
+        "p99": 0.667999982833862
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 15,
+      "texture_bytes": 395781270,
+      "update_ms": {
+        "max": 88.384,
+        "p50": 2.812,
+        "p95": 5.779,
+        "p99": 23.091
+      },
+      "view": "town-dia",
+      "woodland_sites": 0
+    },
+    {
+      "draw_calls": {
+        "max": 322.0,
+        "p50": 319.0,
+        "p95": 321.0,
+        "p99": 321.0
+      },
+      "frame_ms": {
+        "max": 259.039,
+        "p50": 8.225,
+        "p95": 12.717,
+        "p99": 36.824
+      },
+      "hero": [
+        838.0,
+        605.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 1.194,
+          "npc_area": "stone",
+          "npc_route_peak": 247.42,
+          "npc_route_total": 249.929,
+          "npc_which": "quarters",
+          "sample": 72,
+          "update_camera": 0.074,
+          "update_enemies": 0.005,
+          "update_ms": 253.584,
+          "update_npcs": 250.794,
+          "update_occlusion": 0.733
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 1.183,
+          "npc_area": "town",
+          "npc_route_peak": 119.747,
+          "npc_route_total": 177.894,
+          "npc_which": "home",
+          "sample": 104,
+          "update_camera": 0.061,
+          "update_enemies": 0.004,
+          "update_ms": 181.155,
+          "update_npcs": 178.719,
+          "update_occlusion": 0.406
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 1.358,
+          "npc_area": "town",
+          "npc_route_peak": 0.109,
+          "npc_route_total": 0.273,
+          "npc_which": "rest",
+          "sample": 103,
+          "update_camera": 0.088,
+          "update_enemies": 0.004,
+          "update_ms": 67.077,
+          "update_npcs": 0.489,
+          "update_occlusion": 0.383
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.789,
+          "npc_area": "town",
+          "npc_route_peak": 0.107,
+          "npc_route_total": 0.22,
+          "npc_which": "rest",
+          "sample": 87,
+          "update_camera": 0.055,
+          "update_enemies": 0.004,
+          "update_ms": 60.463,
+          "update_npcs": 0.413,
+          "update_occlusion": 0.394
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 1.096,
+          "npc_area": "lake",
+          "npc_route_peak": 46.856,
+          "npc_route_total": 49.615,
+          "npc_which": "rest",
+          "sample": 96,
+          "update_camera": 0.07,
+          "update_enemies": 0.004,
+          "update_ms": 53.272,
+          "update_npcs": 50.72,
+          "update_occlusion": 0.444
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.817,
+          "npc_area": "town",
+          "npc_route_peak": 45.289,
+          "npc_route_total": 47.037,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.061,
+          "update_enemies": 0.005,
+          "update_ms": 49.663,
+          "update_npcs": 47.593,
+          "update_occlusion": 0.512
+        },
+        {
+          "_save_periodically": 0.004,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.493,
+          "npc_area": "grove",
+          "npc_route_peak": 27.252,
+          "npc_route_total": 29.398,
+          "npc_which": "home",
+          "sample": 136,
+          "update_camera": 0.095,
+          "update_enemies": 0.004,
+          "update_ms": 32.98,
+          "update_npcs": 30.016,
+          "update_occlusion": 0.421
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.01,
+          "find_nearest": 2.986,
+          "npc_area": "quarry_boarding_house",
+          "npc_route_peak": 7.606,
+          "npc_route_total": 10.907,
+          "npc_which": "quarters",
+          "sample": 256,
+          "update_camera": 0.104,
+          "update_enemies": 0.006,
+          "update_ms": 17.094,
+          "update_npcs": 11.865,
+          "update_occlusion": 0.666
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.5220000743866,
+        "p50": 1.34399998188019,
+        "p95": 1.90400004386902,
+        "p99": 2.05999994277954
+      },
+      "render_gpu_ms": {
+        "max": 2.55800008773804,
+        "p50": 0.702000021934509,
+        "p95": 0.799000024795532,
+        "p99": 1.45299994945526
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 26,
+      "texture_bytes": 404940062,
+      "update_ms": {
+        "max": 253.584,
+        "p50": 3.541,
+        "p95": 7.065,
+        "p99": 32.98
+      },
+      "view": "town-noite",
+      "woodland_sites": 0
+    },
+    {
+      "draw_calls": {
+        "max": 507.0,
+        "p50": 505.0,
+        "p95": 507.0,
+        "p99": 507.0
+      },
+      "frame_ms": {
+        "max": 77.718,
+        "p50": 10.158,
+        "p95": 20.294,
+        "p99": 41.62
+      },
+      "hero": [
+        1062.0,
+        639.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 3.609,
+          "npc_area": "grove",
+          "npc_route_peak": 0.186,
+          "npc_route_total": 1.189,
+          "npc_which": "seeds",
+          "sample": 88,
+          "update_camera": 0.063,
+          "update_enemies": 0.004,
+          "update_ms": 73.291,
+          "update_npcs": 1.668,
+          "update_occlusion": 0.348
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.004,
+          "find_nearest": 1.691,
+          "npc_area": "stone",
+          "npc_route_peak": 0.215,
+          "npc_route_total": 1.296,
+          "npc_which": "survey",
+          "sample": 48,
+          "update_camera": 0.068,
+          "update_enemies": 0.004,
+          "update_ms": 62.38,
+          "update_npcs": 1.833,
+          "update_occlusion": 0.37
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 6.35,
+          "npc_area": "stone",
+          "npc_route_peak": 45.879,
+          "npc_route_total": 47.561,
+          "npc_which": "road",
+          "sample": 216,
+          "update_camera": 0.065,
+          "update_enemies": 0.004,
+          "update_ms": 56.064,
+          "update_npcs": 48.228,
+          "update_occlusion": 0.389
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 3.547,
+          "npc_area": "marsh",
+          "npc_route_peak": 40.969,
+          "npc_route_total": 42.295,
+          "npc_which": "inspect",
+          "sample": 104,
+          "update_camera": 0.057,
+          "update_enemies": 0.004,
+          "update_ms": 47.761,
+          "update_npcs": 42.935,
+          "update_occlusion": 0.366
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 3.924,
+          "npc_area": "town",
+          "npc_route_peak": 41.631,
+          "npc_route_total": 41.839,
+          "npc_which": "work_morning:2",
+          "sample": 98,
+          "update_camera": 0.063,
+          "update_enemies": 0.003,
+          "update_ms": 47.44,
+          "update_npcs": 42.092,
+          "update_occlusion": 0.41
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.06,
+          "npc_area": "town",
+          "npc_route_peak": 39.523,
+          "npc_route_total": 40.491,
+          "npc_which": "reading",
+          "sample": 24,
+          "update_camera": 0.059,
+          "update_enemies": 0.004,
+          "update_ms": 42.064,
+          "update_npcs": 40.997,
+          "update_occlusion": 0.384
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 1.851,
+          "npc_area": "lake",
+          "npc_route_peak": 34.105,
+          "npc_route_total": 34.105,
+          "npc_which": "hull",
+          "sample": 49,
+          "update_camera": 0.076,
+          "update_enemies": 0.004,
+          "update_ms": 37.354,
+          "update_npcs": 34.323,
+          "update_occlusion": 0.387
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 5.332,
+          "npc_area": "lake",
+          "npc_route_peak": 19.382,
+          "npc_route_total": 19.541,
+          "npc_which": "knots",
+          "sample": 89,
+          "update_camera": 0.079,
+          "update_enemies": 0.008,
+          "update_ms": 27.194,
+          "update_npcs": 19.929,
+          "update_occlusion": 0.854
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 3.21300005912781,
+        "p50": 1.67599999904633,
+        "p95": 2.78099989891052,
+        "p99": 2.94899988174438
+      },
+      "render_gpu_ms": {
+        "max": 2.29399991035461,
+        "p50": 0.5,
+        "p95": 0.929000020027161,
+        "p99": 2.11999988555908
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 247,
+      "texture_bytes": 387290230,
+      "update_ms": {
+        "max": 73.291,
+        "p50": 5.655,
+        "p95": 13.567,
+        "p99": 37.354
+      },
+      "view": "lake-dia",
+      "woodland_sites": 8
+    },
+    {
+      "draw_calls": {
+        "max": 530.0,
+        "p50": 529.0,
+        "p95": 530.0,
+        "p99": 530.0
+      },
+      "frame_ms": {
+        "max": 301.233,
+        "p50": 11.882,
+        "p95": 21.891,
+        "p99": 47.53
+      },
+      "hero": [
+        1062.0,
+        639.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.004,
+          "find_nearest": 1.448,
+          "npc_area": "stone",
+          "npc_route_peak": 291.337,
+          "npc_route_total": 292.762,
+          "npc_which": "quarters",
+          "sample": 72,
+          "update_camera": 0.066,
+          "update_enemies": 0.005,
+          "update_ms": 296.101,
+          "update_npcs": 293.311,
+          "update_occlusion": 0.453
+        },
+        {
+          "_save_periodically": 0.004,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 8.51,
+          "npc_area": "town",
+          "npc_route_peak": 142.004,
+          "npc_route_total": 142.379,
+          "npc_which": "home",
+          "sample": 111,
+          "update_camera": 0.084,
+          "update_enemies": 0.004,
+          "update_ms": 153.109,
+          "update_npcs": 142.742,
+          "update_occlusion": 0.502
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.036,
+          "find_nearest": 6.384,
+          "npc_area": "lake",
+          "npc_route_peak": 43.869,
+          "npc_route_total": 44.206,
+          "npc_which": "rest",
+          "sample": 93,
+          "update_camera": 0.075,
+          "update_enemies": 0.005,
+          "update_ms": 125.334,
+          "update_npcs": 44.609,
+          "update_occlusion": 0.483
+        },
+        {
+          "_save_periodically": 0.004,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 5.987,
+          "npc_area": "lake",
+          "npc_route_peak": 0.168,
+          "npc_route_total": 0.293,
+          "npc_which": "rest",
+          "sample": 92,
+          "update_camera": 0.099,
+          "update_enemies": 0.008,
+          "update_ms": 87.339,
+          "update_npcs": 0.554,
+          "update_occlusion": 0.657
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 2.029,
+          "npc_area": "town",
+          "npc_route_peak": 61.356,
+          "npc_route_total": 63.274,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.082,
+          "update_enemies": 0.005,
+          "update_ms": 67.682,
+          "update_npcs": 64.006,
+          "update_occlusion": 0.597
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.011,
+          "find_nearest": 6.169,
+          "npc_area": "lake",
+          "npc_route_peak": 49.572,
+          "npc_route_total": 49.888,
+          "npc_which": "rest",
+          "sample": 94,
+          "update_camera": 0.068,
+          "update_enemies": 0.004,
+          "update_ms": 57.932,
+          "update_npcs": 50.175,
+          "update_occlusion": 0.437
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.022,
+          "find_nearest": 8.027,
+          "npc_area": "grove",
+          "npc_route_peak": 29.68,
+          "npc_route_total": 31.436,
+          "npc_which": "home",
+          "sample": 136,
+          "update_camera": 0.078,
+          "update_enemies": 0.007,
+          "update_ms": 41.959,
+          "update_npcs": 32.087,
+          "update_occlusion": 0.644
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 3.678,
+          "npc_area": "lake_tavern",
+          "npc_route_peak": 22.977,
+          "npc_route_total": 24.918,
+          "npc_which": "rest",
+          "sample": 424,
+          "update_camera": 0.084,
+          "update_enemies": 0.005,
+          "update_ms": 31.379,
+          "update_npcs": 25.747,
+          "update_occlusion": 0.781
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 3.54999995231628,
+        "p50": 1.80400002002716,
+        "p95": 2.88100004196167,
+        "p99": 3.0460000038147
+      },
+      "render_gpu_ms": {
+        "max": 3.61999988555908,
+        "p50": 0.884999990463257,
+        "p95": 0.962999999523163,
+        "p99": 0.971000015735626
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 247,
+      "texture_bytes": 387290230,
+      "update_ms": {
+        "max": 296.101,
+        "p50": 7.027,
+        "p95": 15.13,
+        "p99": 41.959
+      },
+      "view": "lake-noite",
+      "woodland_sites": 8
+    },
+    {
+      "draw_calls": {
+        "max": 541.0,
+        "p50": 540.0,
+        "p95": 541.0,
+        "p99": 541.0
+      },
+      "frame_ms": {
+        "max": 75.36,
+        "p50": 7.025,
+        "p95": 10.661,
+        "p99": 28.611
+      },
+      "hero": [
+        808.0,
+        439.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 0.101,
+          "npc_area": "lake",
+          "npc_route_peak": 64.799,
+          "npc_route_total": 64.799,
+          "npc_which": "hull",
+          "sample": 57,
+          "update_camera": 0.077,
+          "update_enemies": 0.005,
+          "update_ms": 67.266,
+          "update_npcs": 65.085,
+          "update_occlusion": 1.16
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.107,
+          "npc_area": "marsh",
+          "npc_route_peak": 45.572,
+          "npc_route_total": 58.748,
+          "npc_which": "inspect",
+          "sample": 104,
+          "update_camera": 0.086,
+          "update_enemies": 0.006,
+          "update_ms": 61.424,
+          "update_npcs": 59.411,
+          "update_occlusion": 1.065
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.075,
+          "npc_area": "town",
+          "npc_route_peak": 51.061,
+          "npc_route_total": 52.308,
+          "npc_which": "reading",
+          "sample": 24,
+          "update_camera": 0.06,
+          "update_enemies": 0.005,
+          "update_ms": 54.486,
+          "update_npcs": 52.975,
+          "update_occlusion": 0.717
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 0.083,
+          "npc_area": "town",
+          "npc_route_peak": 45.357,
+          "npc_route_total": 45.357,
+          "npc_which": "work_morning:2",
+          "sample": 98,
+          "update_camera": 0.089,
+          "update_enemies": 0.004,
+          "update_ms": 47.206,
+          "update_npcs": 45.557,
+          "update_occlusion": 0.698
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.087,
+          "npc_area": "stone",
+          "npc_route_peak": 39.804,
+          "npc_route_total": 41.761,
+          "npc_which": "road",
+          "sample": 216,
+          "update_camera": 0.073,
+          "update_enemies": 0.004,
+          "update_ms": 43.958,
+          "update_npcs": 42.385,
+          "update_occlusion": 0.709
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 0.098,
+          "npc_area": "marsh",
+          "npc_route_peak": 21.832,
+          "npc_route_total": 24.246,
+          "npc_which": "patrol:0",
+          "sample": 144,
+          "update_camera": 0.073,
+          "update_enemies": 0.005,
+          "update_ms": 26.953,
+          "update_npcs": 24.931,
+          "update_occlusion": 1.159
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.069,
+          "npc_area": "marsh",
+          "npc_route_peak": 18.527,
+          "npc_route_total": 20.224,
+          "npc_which": "boardwalk",
+          "sample": 120,
+          "update_camera": 0.061,
+          "update_enemies": 0.004,
+          "update_ms": 22.291,
+          "update_npcs": 20.848,
+          "update_occlusion": 0.655
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 0.071,
+          "npc_area": "lake",
+          "npc_route_peak": 9.761,
+          "npc_route_total": 11.495,
+          "npc_which": "notes",
+          "sample": 184,
+          "update_camera": 0.062,
+          "update_enemies": 0.005,
+          "update_ms": 13.462,
+          "update_npcs": 12.037,
+          "update_occlusion": 0.696
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 3.76900005340576,
+        "p50": 1.65299999713898,
+        "p95": 2.67400002479553,
+        "p99": 2.76099991798401
+      },
+      "render_gpu_ms": {
+        "max": 2.71300005912781,
+        "p50": 0.759999990463257,
+        "p95": 0.763999998569489,
+        "p99": 0.765999972820282
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 8,
+      "texture_bytes": 389227228,
+      "update_ms": {
+        "max": 67.266,
+        "p50": 1.684,
+        "p95": 3.981,
+        "p99": 22.291
+      },
+      "view": "forest-dia",
+      "woodland_sites": 67
+    },
+    {
+      "draw_calls": {
+        "max": 541.0,
+        "p50": 540.0,
+        "p95": 541.0,
+        "p99": 541.0
+      },
+      "frame_ms": {
+        "max": 253.78,
+        "p50": 8.275,
+        "p95": 12.245,
+        "p99": 33.247
+      },
+      "hero": [
+        808.0,
+        439.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.069,
+          "npc_area": "stone",
+          "npc_route_peak": 245.353,
+          "npc_route_total": 246.741,
+          "npc_which": "quarters",
+          "sample": 72,
+          "update_camera": 0.057,
+          "update_enemies": 0.004,
+          "update_ms": 248.673,
+          "update_npcs": 247.27,
+          "update_occlusion": 0.681
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.109,
+          "npc_area": "town",
+          "npc_route_peak": 111.181,
+          "npc_route_total": 111.181,
+          "npc_which": "home",
+          "sample": 111,
+          "update_camera": 0.074,
+          "update_enemies": 0.005,
+          "update_ms": 112.938,
+          "update_npcs": 111.362,
+          "update_occlusion": 0.72
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.071,
+          "npc_area": "lake",
+          "npc_route_peak": 47.453,
+          "npc_route_total": 49.567,
+          "npc_which": "rest",
+          "sample": 80,
+          "update_camera": 0.068,
+          "update_enemies": 0.005,
+          "update_ms": 51.774,
+          "update_npcs": 50.231,
+          "update_occlusion": 0.709
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.063,
+          "npc_area": "town",
+          "npc_route_peak": 47.265,
+          "npc_route_total": 49.237,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.061,
+          "update_enemies": 0.004,
+          "update_ms": 51.232,
+          "update_npcs": 49.895,
+          "update_occlusion": 0.639
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.072,
+          "npc_area": "lake",
+          "npc_route_peak": 32.285,
+          "npc_route_total": 32.285,
+          "npc_which": "rest",
+          "sample": 97,
+          "update_camera": 0.063,
+          "update_enemies": 0.005,
+          "update_ms": 33.925,
+          "update_npcs": 32.481,
+          "update_occlusion": 0.698
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 0.069,
+          "npc_area": "grove",
+          "npc_route_peak": 26.551,
+          "npc_route_total": 28.41,
+          "npc_which": "home",
+          "sample": 136,
+          "update_camera": 0.069,
+          "update_enemies": 0.005,
+          "update_ms": 30.405,
+          "update_npcs": 28.966,
+          "update_occlusion": 0.657
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.012,
+          "find_nearest": 0.095,
+          "npc_area": "lake_tavern",
+          "npc_route_peak": 16.469,
+          "npc_route_total": 22.336,
+          "npc_which": "rest",
+          "sample": 408,
+          "update_camera": 0.075,
+          "update_enemies": 0.005,
+          "update_ms": 25.36,
+          "update_npcs": 23.138,
+          "update_occlusion": 1.192
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 0.108,
+          "npc_area": "lake_sisters_home",
+          "npc_route_peak": 19.219,
+          "npc_route_total": 21.435,
+          "npc_which": "rest",
+          "sample": 336,
+          "update_camera": 0.077,
+          "update_enemies": 0.006,
+          "update_ms": 24.341,
+          "update_npcs": 22.213,
+          "update_occlusion": 1.126
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 3.51099991798401,
+        "p50": 1.77300000190735,
+        "p95": 2.77900004386902,
+        "p99": 2.97000002861023
+      },
+      "render_gpu_ms": {
+        "max": 2.64199995994568,
+        "p50": 0.792999982833862,
+        "p95": 0.797999978065491,
+        "p99": 0.800999999046326
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 11,
+      "texture_bytes": 389227228,
+      "update_ms": {
+        "max": 248.673,
+        "p50": 2.014,
+        "p95": 4.603,
+        "p99": 25.36
+      },
+      "view": "forest-noite",
+      "woodland_sites": 67
+    },
+    {
+      "draw_calls": {
+        "max": 316.0,
+        "p50": 314.0,
+        "p95": 315.0,
+        "p99": 316.0
+      },
+      "frame_ms": {
+        "max": 89.93,
+        "p50": 9.711,
+        "p95": 14.96,
+        "p99": 29.493
+      },
+      "hero": [
+        828.0,
+        480.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 3.918,
+          "npc_area": "town",
+          "npc_route_peak": 77.1,
+          "npc_route_total": 77.329,
+          "npc_which": "work_morning:2",
+          "sample": 98,
+          "update_camera": 0.093,
+          "update_enemies": 0.004,
+          "update_ms": 83.357,
+          "update_npcs": 77.709,
+          "update_occlusion": 0.675
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 2.98,
+          "npc_area": "marsh",
+          "npc_route_peak": 75.585,
+          "npc_route_total": 77.079,
+          "npc_which": "inspect",
+          "sample": 104,
+          "update_camera": 0.109,
+          "update_enemies": 0.006,
+          "update_ms": 82.671,
+          "update_npcs": 77.872,
+          "update_occlusion": 0.61
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 4.74,
+          "npc_area": "lake",
+          "npc_route_peak": 0.323,
+          "npc_route_total": 1.758,
+          "npc_which": "notes",
+          "sample": 208,
+          "update_camera": 0.074,
+          "update_enemies": 0.004,
+          "update_ms": 80.292,
+          "update_npcs": 2.286,
+          "update_occlusion": 0.448
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.316,
+          "npc_area": "town",
+          "npc_route_peak": 51.404,
+          "npc_route_total": 52.416,
+          "npc_which": "reading",
+          "sample": 24,
+          "update_camera": 0.064,
+          "update_enemies": 0.004,
+          "update_ms": 56.53,
+          "update_npcs": 53.068,
+          "update_occlusion": 0.413
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.213,
+          "npc_area": "lake",
+          "npc_route_peak": 50.788,
+          "npc_route_total": 51.0,
+          "npc_which": "hull",
+          "sample": 57,
+          "update_camera": 0.075,
+          "update_enemies": 0.004,
+          "update_ms": 54.74,
+          "update_npcs": 51.291,
+          "update_occlusion": 0.398
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 4.895,
+          "npc_area": "stone",
+          "npc_route_peak": 43.432,
+          "npc_route_total": 43.799,
+          "npc_which": "road",
+          "sample": 209,
+          "update_camera": 0.063,
+          "update_enemies": 0.005,
+          "update_ms": 50.281,
+          "update_npcs": 44.081,
+          "update_occlusion": 0.428
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.412,
+          "npc_area": "marsh",
+          "npc_route_peak": 18.947,
+          "npc_route_total": 20.339,
+          "npc_which": "boardwalk",
+          "sample": 120,
+          "update_camera": 0.062,
+          "update_enemies": 0.004,
+          "update_ms": 24.559,
+          "update_npcs": 20.979,
+          "update_occlusion": 0.418
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 3.304,
+          "npc_area": "lake",
+          "npc_route_peak": 13.524,
+          "npc_route_total": 14.737,
+          "npc_which": "knots",
+          "sample": 128,
+          "update_camera": 0.066,
+          "update_enemies": 0.005,
+          "update_ms": 19.719,
+          "update_npcs": 15.262,
+          "update_occlusion": 0.456
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.18600010871887,
+        "p50": 1.21099996566772,
+        "p95": 1.86699998378754,
+        "p99": 1.99399995803833
+      },
+      "render_gpu_ms": {
+        "max": 2.36999988555908,
+        "p50": 0.648999989032745,
+        "p95": 0.712000012397766,
+        "p99": 0.72299998998642
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 53,
+      "texture_bytes": 410718444,
+      "update_ms": {
+        "max": 83.357,
+        "p50": 4.839,
+        "p95": 9.047,
+        "p99": 24.559
+      },
+      "view": "stone-dia",
+      "woodland_sites": 0
+    },
+    {
+      "draw_calls": {
+        "max": 315.0,
+        "p50": 313.0,
+        "p95": 315.0,
+        "p99": 315.0
+      },
+      "frame_ms": {
+        "max": 327.693,
+        "p50": 9.849,
+        "p95": 14.719,
+        "p99": 42.931
+      },
+      "hero": [
+        828.0,
+        480.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 4.677,
+          "npc_area": "stone",
+          "npc_route_peak": 314.251,
+          "npc_route_total": 314.453,
+          "npc_which": "quarters",
+          "sample": 69,
+          "update_camera": 0.078,
+          "update_enemies": 0.005,
+          "update_ms": 321.298,
+          "update_npcs": 314.78,
+          "update_occlusion": 0.645
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.905,
+          "npc_area": "town",
+          "npc_route_peak": 136.445,
+          "npc_route_total": 136.719,
+          "npc_which": "home",
+          "sample": 111,
+          "update_camera": 0.069,
+          "update_enemies": 0.007,
+          "update_ms": 140.335,
+          "update_npcs": 136.986,
+          "update_occlusion": 0.471
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 3.903,
+          "npc_area": "stone",
+          "npc_route_peak": 0.174,
+          "npc_route_total": 0.341,
+          "npc_which": "quarters",
+          "sample": 68,
+          "update_camera": 0.138,
+          "update_enemies": 0.006,
+          "update_ms": 85.98,
+          "update_npcs": 0.608,
+          "update_occlusion": 0.692
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 1.747,
+          "npc_area": "town",
+          "npc_route_peak": 68.323,
+          "npc_route_total": 70.147,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.068,
+          "update_enemies": 0.006,
+          "update_ms": 74.024,
+          "update_npcs": 70.821,
+          "update_occlusion": 0.39
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 3.104,
+          "npc_area": "lake",
+          "npc_route_peak": 44.832,
+          "npc_route_total": 45.058,
+          "npc_which": "rest",
+          "sample": 97,
+          "update_camera": 0.083,
+          "update_enemies": 0.005,
+          "update_ms": 50.288,
+          "update_npcs": 45.343,
+          "update_occlusion": 0.668
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 0.877,
+          "npc_area": "lake",
+          "npc_route_peak": 44.432,
+          "npc_route_total": 46.314,
+          "npc_which": "rest",
+          "sample": 56,
+          "update_camera": 0.107,
+          "update_enemies": 0.004,
+          "update_ms": 49.442,
+          "update_npcs": 47.163,
+          "update_occlusion": 0.482
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 2.864,
+          "npc_area": "grove",
+          "npc_route_peak": 31.127,
+          "npc_route_total": 33.4,
+          "npc_which": "home",
+          "sample": 136,
+          "update_camera": 0.071,
+          "update_enemies": 0.005,
+          "update_ms": 38.501,
+          "update_npcs": 34.16,
+          "update_occlusion": 0.466
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 3.054,
+          "npc_area": "lake_sisters_home",
+          "npc_route_peak": 17.925,
+          "npc_route_total": 18.156,
+          "npc_which": "rest",
+          "sample": 465,
+          "update_camera": 0.085,
+          "update_enemies": 0.008,
+          "update_ms": 23.437,
+          "update_npcs": 18.498,
+          "update_occlusion": 0.73
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.89499998092651,
+        "p50": 1.23199999332428,
+        "p95": 1.89999997615814,
+        "p99": 2.08400011062622
+      },
+      "render_gpu_ms": {
+        "max": 2.35199999809265,
+        "p50": 0.690999984741211,
+        "p95": 0.751999974250793,
+        "p99": 0.76800000667572
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 55,
+      "texture_bytes": 413060952,
+      "update_ms": {
+        "max": 321.298,
+        "p50": 4.78,
+        "p95": 8.832,
+        "p99": 38.501
+      },
+      "view": "stone-noite",
+      "woodland_sites": 0
+    },
+    {
+      "draw_calls": {
+        "max": 349.0,
+        "p50": 347.0,
+        "p95": 348.0,
+        "p99": 349.0
+      },
+      "frame_ms": {
+        "max": 60.193,
+        "p50": 8.051,
+        "p95": 12.325,
+        "p99": 26.574
+      },
+      "hero": [
+        803.0,
+        520.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 1.395,
+          "npc_area": "marsh",
+          "npc_route_peak": 51.188,
+          "npc_route_total": 52.053,
+          "npc_which": "inspect",
+          "sample": 104,
+          "update_camera": 0.064,
+          "update_enemies": 0.006,
+          "update_ms": 55.539,
+          "update_npcs": 52.639,
+          "update_occlusion": 0.583
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 2.141,
+          "npc_area": "town",
+          "npc_route_peak": 48.122,
+          "npc_route_total": 48.276,
+          "npc_which": "work_morning:2",
+          "sample": 98,
+          "update_camera": 0.068,
+          "update_enemies": 0.005,
+          "update_ms": 52.378,
+          "update_npcs": 48.536,
+          "update_occlusion": 0.825
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.549,
+          "npc_area": "town",
+          "npc_route_peak": 40.331,
+          "npc_route_total": 40.947,
+          "npc_which": "reading",
+          "sample": 24,
+          "update_camera": 0.061,
+          "update_enemies": 0.004,
+          "update_ms": 44.367,
+          "update_npcs": 41.411,
+          "update_occlusion": 0.546
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.409,
+          "npc_area": "stone",
+          "npc_route_peak": 37.748,
+          "npc_route_total": 38.258,
+          "npc_which": "road",
+          "sample": 223,
+          "update_camera": 0.071,
+          "update_enemies": 0.007,
+          "update_ms": 41.487,
+          "update_npcs": 38.52,
+          "update_occlusion": 0.683
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.423,
+          "npc_area": "lake",
+          "npc_route_peak": 37.632,
+          "npc_route_total": 37.775,
+          "npc_which": "hull",
+          "sample": 57,
+          "update_camera": 0.062,
+          "update_enemies": 0.004,
+          "update_ms": 40.862,
+          "update_npcs": 38.004,
+          "update_occlusion": 0.604
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 1.523,
+          "npc_area": "marsh",
+          "npc_route_peak": 28.036,
+          "npc_route_total": 29.216,
+          "npc_which": "boardwalk",
+          "sample": 120,
+          "update_camera": 0.103,
+          "update_enemies": 0.005,
+          "update_ms": 33.021,
+          "update_npcs": 29.795,
+          "update_occlusion": 0.568
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 2.134,
+          "npc_area": "lake",
+          "npc_route_peak": 15.215,
+          "npc_route_total": 16.927,
+          "npc_which": "knots",
+          "sample": 152,
+          "update_camera": 0.056,
+          "update_enemies": 0.004,
+          "update_ms": 21.638,
+          "update_npcs": 17.551,
+          "update_occlusion": 0.915
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 2.475,
+          "npc_area": "marsh",
+          "npc_route_peak": 12.411,
+          "npc_route_total": 13.565,
+          "npc_which": "patrol:0",
+          "sample": 144,
+          "update_camera": 0.075,
+          "update_enemies": 0.006,
+          "update_ms": 18.211,
+          "update_npcs": 14.267,
+          "update_occlusion": 0.626
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.63299989700317,
+        "p50": 1.23399996757507,
+        "p95": 1.98000001907349,
+        "p99": 2.16300010681152
+      },
+      "render_gpu_ms": {
+        "max": 2.59299993515015,
+        "p50": 0.698000013828278,
+        "p95": 0.754999995231628,
+        "p99": 0.759999990463257
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 10,
+      "texture_bytes": 400451802,
+      "update_ms": {
+        "max": 55.539,
+        "p50": 2.854,
+        "p95": 5.271,
+        "p99": 21.638
+      },
+      "view": "grove-dia",
+      "woodland_sites": 64
+    },
+    {
+      "draw_calls": {
+        "max": 347.0,
+        "p50": 345.0,
+        "p95": 347.0,
+        "p99": 347.0
+      },
+      "frame_ms": {
+        "max": 212.743,
+        "p50": 8.782,
+        "p95": 13.384,
+        "p99": 31.357
+      },
+      "hero": [
+        803.0,
+        520.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.004,
+          "find_nearest": 0.07,
+          "npc_area": "stone",
+          "npc_route_peak": 206.129,
+          "npc_route_total": 206.411,
+          "npc_which": "quarters",
+          "sample": 79,
+          "update_camera": 0.069,
+          "update_enemies": 0.004,
+          "update_ms": 208.088,
+          "update_npcs": 206.698,
+          "update_occlusion": 0.653
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.071,
+          "npc_area": "town",
+          "npc_route_peak": 100.93,
+          "npc_route_total": 101.321,
+          "npc_which": "home",
+          "sample": 111,
+          "update_camera": 0.062,
+          "update_enemies": 0.004,
+          "update_ms": 102.834,
+          "update_npcs": 101.552,
+          "update_occlusion": 0.563
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 0.073,
+          "npc_area": "town",
+          "npc_route_peak": 53.152,
+          "npc_route_total": 54.545,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.064,
+          "update_enemies": 0.005,
+          "update_ms": 56.589,
+          "update_npcs": 55.123,
+          "update_occlusion": 0.556
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.367,
+          "npc_area": "grove",
+          "npc_route_peak": 0.108,
+          "npc_route_total": 0.108,
+          "npc_which": "home",
+          "sample": 134,
+          "update_camera": 0.049,
+          "update_enemies": 0.004,
+          "update_ms": 55.652,
+          "update_npcs": 0.26,
+          "update_occlusion": 0.481
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.064,
+          "npc_area": "lake",
+          "npc_route_peak": 32.947,
+          "npc_route_total": 33.805,
+          "npc_which": "rest",
+          "sample": 32,
+          "update_camera": 0.054,
+          "update_enemies": 0.004,
+          "update_ms": 35.471,
+          "update_npcs": 34.259,
+          "update_occlusion": 0.532
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.065,
+          "npc_area": "lake",
+          "npc_route_peak": 27.868,
+          "npc_route_total": 27.868,
+          "npc_which": "rest",
+          "sample": 97,
+          "update_camera": 0.056,
+          "update_enemies": 0.005,
+          "update_ms": 29.451,
+          "update_npcs": 28.114,
+          "update_occlusion": 0.634
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.422,
+          "npc_area": "grove",
+          "npc_route_peak": 22.978,
+          "npc_route_total": 23.574,
+          "npc_which": "home",
+          "sample": 135,
+          "update_camera": 0.058,
+          "update_enemies": 0.005,
+          "update_ms": 25.449,
+          "update_npcs": 23.809,
+          "update_occlusion": 0.519
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 2.187,
+          "npc_area": "lake_sisters_home",
+          "npc_route_peak": 17.862,
+          "npc_route_total": 18.997,
+          "npc_which": "rest",
+          "sample": 336,
+          "update_camera": 0.079,
+          "update_enemies": 0.008,
+          "update_ms": 23.67,
+          "update_npcs": 19.633,
+          "update_occlusion": 0.643
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 2.50799989700317,
+        "p50": 1.23699998855591,
+        "p95": 1.93700003623962,
+        "p99": 2.10800004005432
+      },
+      "render_gpu_ms": {
+        "max": 2.8199999332428,
+        "p50": 0.368999987840652,
+        "p95": 2.28500008583069,
+        "p99": 2.6800000667572
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 13,
+      "texture_bytes": 412329198,
+      "update_ms": {
+        "max": 208.088,
+        "p50": 3.398,
+        "p95": 6.51,
+        "p99": 25.449
+      },
+      "view": "grove-noite",
+      "woodland_sites": 64
+    },
+    {
+      "draw_calls": {
+        "max": 986.0,
+        "p50": 981.0,
+        "p95": 985.0,
+        "p99": 986.0
+      },
+      "frame_ms": {
+        "max": 80.93,
+        "p50": 12.702,
+        "p95": 19.465,
+        "p99": 49.37
+      },
+      "hero": [
+        1040.0,
+        665.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 3.28,
+          "npc_area": "town",
+          "npc_route_peak": 0.34,
+          "npc_route_total": 1.381,
+          "npc_which": "reading",
+          "sample": 96,
+          "update_camera": 0.087,
+          "update_enemies": 0.005,
+          "update_ms": 72.726,
+          "update_npcs": 2.12,
+          "update_occlusion": 0.631
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.009,
+          "find_nearest": 2.011,
+          "npc_area": "marsh",
+          "npc_route_peak": 62.127,
+          "npc_route_total": 62.417,
+          "npc_which": "inspect",
+          "sample": 97,
+          "update_camera": 0.074,
+          "update_enemies": 0.006,
+          "update_ms": 66.128,
+          "update_npcs": 62.724,
+          "update_occlusion": 0.406
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.647,
+          "npc_area": "town",
+          "npc_route_peak": 0.161,
+          "npc_route_total": 0.79,
+          "npc_which": "reading",
+          "sample": 112,
+          "update_camera": 0.092,
+          "update_enemies": 0.004,
+          "update_ms": 64.885,
+          "update_npcs": 1.408,
+          "update_occlusion": 0.336
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.008,
+          "find_nearest": 0.116,
+          "npc_area": "lake",
+          "npc_route_peak": 48.166,
+          "npc_route_total": 48.166,
+          "npc_which": "hull",
+          "sample": 57,
+          "update_camera": 0.079,
+          "update_enemies": 0.006,
+          "update_ms": 49.887,
+          "update_npcs": 48.398,
+          "update_occlusion": 0.391
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.043,
+          "npc_area": "town",
+          "npc_route_peak": 44.668,
+          "npc_route_total": 44.787,
+          "npc_which": "work_morning:2",
+          "sample": 98,
+          "update_camera": 0.068,
+          "update_enemies": 0.007,
+          "update_ms": 48.808,
+          "update_npcs": 45.06,
+          "update_occlusion": 0.391
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 6.079,
+          "npc_area": "stone",
+          "npc_route_peak": 39.323,
+          "npc_route_total": 40.21,
+          "npc_which": "road",
+          "sample": 223,
+          "update_camera": 0.066,
+          "update_enemies": 0.004,
+          "update_ms": 48.263,
+          "update_npcs": 40.547,
+          "update_occlusion": 0.364
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 0.057,
+          "npc_area": "town",
+          "npc_route_peak": 41.396,
+          "npc_route_total": 42.238,
+          "npc_which": "reading",
+          "sample": 24,
+          "update_camera": 0.06,
+          "update_enemies": 0.004,
+          "update_ms": 44.046,
+          "update_npcs": 42.931,
+          "update_occlusion": 0.332
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 4.226,
+          "npc_area": "marsh",
+          "npc_route_peak": 14.738,
+          "npc_route_total": 15.099,
+          "npc_which": "patrol:0",
+          "sample": 137,
+          "update_camera": 0.068,
+          "update_enemies": 0.003,
+          "update_ms": 20.962,
+          "update_npcs": 15.361,
+          "update_occlusion": 0.364
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 6.45800018310547,
+        "p50": 3.08400011062622,
+        "p95": 4.99599981307983,
+        "p99": 5.35200023651123
+      },
+      "render_gpu_ms": {
+        "max": 6.67799997329712,
+        "p50": 1.19000005722046,
+        "p95": 1.23599994182587,
+        "p99": 4.55299997329712
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 143,
+      "texture_bytes": 411106538,
+      "update_ms": {
+        "max": 72.726,
+        "p50": 6.112,
+        "p95": 11.149,
+        "p99": 44.046
+      },
+      "view": "marsh-dia",
+      "woodland_sites": 8
+    },
+    {
+      "draw_calls": {
+        "max": 990.0,
+        "p50": 987.0,
+        "p95": 990.0,
+        "p99": 990.0
+      },
+      "frame_ms": {
+        "max": 292.971,
+        "p50": 11.687,
+        "p95": 20.862,
+        "p99": 29.273
+      },
+      "hero": [
+        1040.0,
+        665.0
+      ],
+      "largest_updates": [
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 4.219,
+          "npc_area": "stone",
+          "npc_route_peak": 278.12,
+          "npc_route_total": 278.956,
+          "npc_which": "quarters",
+          "sample": 79,
+          "update_camera": 0.081,
+          "update_enemies": 0.006,
+          "update_ms": 285.418,
+          "update_npcs": 279.434,
+          "update_occlusion": 0.513
+        },
+        {
+          "_save_periodically": 0.003,
+          "_update_ground_loot": 0.005,
+          "find_nearest": 5.017,
+          "npc_area": "town",
+          "npc_route_peak": 126.519,
+          "npc_route_total": 127.334,
+          "npc_which": "home",
+          "sample": 111,
+          "update_camera": 0.084,
+          "update_enemies": 0.003,
+          "update_ms": 134.523,
+          "update_npcs": 127.717,
+          "update_occlusion": 0.387
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 2.799,
+          "npc_area": "town",
+          "npc_route_peak": 68.341,
+          "npc_route_total": 69.393,
+          "npc_which": "rest",
+          "sample": 88,
+          "update_camera": 0.065,
+          "update_enemies": 0.004,
+          "update_ms": 74.037,
+          "update_npcs": 69.923,
+          "update_occlusion": 0.355
+        },
+        {
+          "_save_periodically": 0.001,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 5.683,
+          "npc_area": "grove",
+          "npc_route_peak": 36.287,
+          "npc_route_total": 37.113,
+          "npc_which": "home",
+          "sample": 143,
+          "update_camera": 0.059,
+          "update_enemies": 0.003,
+          "update_ms": 44.415,
+          "update_npcs": 37.42,
+          "update_occlusion": 0.354
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 3.262,
+          "npc_area": "lake",
+          "npc_route_peak": 37.632,
+          "npc_route_total": 38.202,
+          "npc_which": "rest",
+          "sample": 97,
+          "update_camera": 0.065,
+          "update_enemies": 0.006,
+          "update_ms": 43.454,
+          "update_npcs": 38.627,
+          "update_occlusion": 0.559
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 2.373,
+          "npc_area": "lake",
+          "npc_route_peak": 37.957,
+          "npc_route_total": 38.772,
+          "npc_which": "rest",
+          "sample": 16,
+          "update_camera": 0.059,
+          "update_enemies": 0.004,
+          "update_ms": 43.003,
+          "update_npcs": 39.312,
+          "update_occlusion": 0.377
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.006,
+          "find_nearest": 4.787,
+          "npc_area": "lake",
+          "npc_route_peak": 14.171,
+          "npc_route_total": 15.045,
+          "npc_which": "rest",
+          "sample": 48,
+          "update_camera": 0.079,
+          "update_enemies": 0.004,
+          "update_ms": 21.855,
+          "update_npcs": 15.569,
+          "update_occlusion": 0.386
+        },
+        {
+          "_save_periodically": 0.002,
+          "_update_ground_loot": 0.007,
+          "find_nearest": 4.017,
+          "npc_area": "lake_tavern",
+          "npc_route_peak": 13.055,
+          "npc_route_total": 13.659,
+          "npc_which": "rest",
+          "sample": 344,
+          "update_camera": 0.069,
+          "update_enemies": 0.004,
+          "update_ms": 19.551,
+          "update_npcs": 14.139,
+          "update_occlusion": 0.36
+        }
+      ],
+      "map": [
+        1600.0,
+        1088.0
+      ],
+      "render_cpu_ms": {
+        "max": 5.38800001144409,
+        "p50": 3.0699999332428,
+        "p95": 5.03399991989136,
+        "p99": 5.18300008773804
+      },
+      "render_gpu_ms": {
+        "max": 6.78000020980835,
+        "p50": 1.21399998664856,
+        "p95": 1.28199994564056,
+        "p99": 1.442999958992
+      },
+      "size": [
+        960,
+        540
+      ],
+      "slow_updates": 146,
+      "texture_bytes": 392117062,
+      "update_ms": {
+        "max": 285.418,
+        "p50": 5.411,
+        "p95": 12.76,
+        "p99": 21.855
+      },
+      "view": "marsh-noite",
+      "woodland_sites": 8
+    }
+  ],
+  "platform": "Windows",
+  "processor": "13th Gen Intel(R) Core(TM) i5-13400F",
+  "renderer": "NVIDIA GeForce RTX 3060 Ti",
+  "samples": 600,
+  "warmup": 120,
+  "weather": "clear"
+}

@@ -1,0 +1,751 @@
+{
+  "referencia": "docs/evidence/e8_festivais/entrega/regressoes/final.json",
+  "referencia_sha256": "261589b61ac795dbaaf9cf01e9f2108654f848f4386a17434c76b08df944dcb1",
+  "executor_sha256": "092b3b91ff7a884cd7eef4cdaeb1917a7a825cad7b00130f0145eaab2e7ff0b7",
+  "versao": "campanha normal",
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "familias": {
+    "e5": 1,
+    "e7": 42,
+    "festival": 16,
+    "landscape": 6
+  },
+  "lotes": [
+    {
+      "nome": "lote-1",
+      "inicio_utc": "2026-12-06T03:02:23.178023+00:00",
+      "engine": "4.7.2.stable.official.ed1daf0bf",
+      "execucoes": 53,
+      "rever": [
+        "test_e7_fig_fork.gd"
+      ],
+      "clareira": [
+        {
+          "day": 1,
+          "entry_ms": 53.388,
+          "season": "primavera",
+          "simulation_p95_ms": 17.1,
+          "simulation_ticks": 1086,
+          "warm_bake_ms": [
+            73.497,
+            7.616,
+            7.022,
+            15.716,
+            9.787
+          ]
+        },
+        {
+          "day": 55,
+          "entry_ms": 80.906,
+          "season": "neve",
+          "simulation_p95_ms": 12.334,
+          "simulation_ticks": 1086,
+          "warm_bake_ms": [
+            28.726,
+            6.437,
+            6.453,
+            5.852,
+            6.032
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "lote-2",
+      "inicio_utc": "2026-12-06T03:23:09.180141+00:00",
+      "engine": "4.7.2.stable.official.ed1daf0bf",
+      "execucoes": 12,
+      "rever": []
+    },
+    {
+      "nome": "repeticao-1",
+      "inicio_utc": "2026-12-06T03:29:18.738213+00:00",
+      "engine": "4.7.2.stable.official.ed1daf0bf",
+      "execucoes": 1,
+      "rever": [],
+      "clareira": [
+        {
+          "day": 1,
+          "entry_ms": 22.337,
+          "season": "primavera",
+          "simulation_p95_ms": 3.995,
+          "simulation_ticks": 1086,
+          "warm_bake_ms": [
+            16.359,
+            5.694,
+            6.002,
+            5.71,
+            6.022
+          ]
+        },
+        {
+          "day": 55,
+          "entry_ms": 34.431,
+          "season": "neve",
+          "simulation_p95_ms": 4.422,
+          "simulation_ticks": 1086,
+          "warm_bake_ms": [
+            21.235,
+            5.705,
+            5.8,
+            5.722,
+            5.765
+          ]
+        }
+      ]
+    }
+  ],
+  "aprovados": 65,
+  "resultados": [
+    {
+      "name": "test_e5_navigation_grid.gd",
+      "sha": "2271f66f7408c6539bbb73720be45296d9957e0a43d01ee0c8ab6a6f43c53ee3",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 28560 points and 72 paths match the scalar scan.",
+      "duration": 5.32,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_abyss_species.gd",
+      "sha": "ec76da3e58e9ac4e90f1206cf5adb21f60f37d481b01318abe00b1ba54e916fc",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 223 verificações de Furaquartzo, Mariposa de Esporos e Save5.",
+      "duration": 13.04,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_aurora_arrival.gd",
+      "sha": "cc70cb8480f1ee075b32fd850cb69b75a578c006fc74448c9bb932572ac6184b",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: BL-079 em 640 × 360. Chegada, marcha, minério, luta, confirmação, recarga e volta.",
+      "duration": 25.23,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_aurora_duel.gd",
+      "sha": "b2da23d4a42f23631d9301ed855203c1add3773263a693f632b419d6c396c57f",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: duelo nativo, cadência, alcance e parede. 2 contatos nativos e 9 amostras.",
+      "duration": 33.03,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_aurora_pool.gd",
+      "sha": "998cfcf880d06463145512121588b67726a6248d87afcc07350e19c8dacad137",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 192 verificações; 0 falhas.",
+      "duration": 98.96,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_aurora_roster.gd",
+      "sha": "7fc5d1bb208e353d6a675bf7f5c9f2bc5357d5fc6df5384636cd250f63fad219",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 295 verificações do elenco da Aurora; 0 falhas.",
+      "duration": 39.61,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_conversation.gd",
+      "sha": "17e32b251e20b1c53b4f0e5777f0b7c5c00bf2760e4517f5d1659b379d8dc211",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: ofertas reais, volta, recusa, aceite, Bento, texto longo e controles em 960 × 540 e 640 × 360.",
+      "duration": 25.38,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_dungeon_navigation.gd",
+      "sha": "adb407303ce2fabd5f537879020be831a4ba62dea6921fdf94b6a43ad7ab7bb3",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 33 verificações de HUD, planta, travessia e retorno.",
+      "duration": 16.17,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_farm_courtyard.gd",
+      "sha": "c14b83a84fe0fd061ca4a94cf3625b60b874749555355ef7ac90a06a624562d7",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: BL-078, 33 verificações em tempo seco e chuva, 0 falhas.",
+      "duration": 26.8,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_farm_feedback.gd",
+      "sha": "280a2a792bf31b466df70924656289812768c154abe980b2d6d448144f8ef6f1",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: BL-073, 47 verificações de cultivo, 0 falhas.",
+      "duration": 19.32,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_farm_meadow.gd",
+      "sha": "e72826309e6c7f5401cff7e62d223a7695d5a30841f516e6fad83f0027a5995f",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: prado, proteção do cultivo, contato no chão, casa e derrubada em três climas. [{ \"climate\": \"clear\", \"day\": 1, \"first_install_ms\": 22.996, \"return_with_input_ms\": 109.7, \"tre",
+      "duration": 19.39,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_farm_raster.gd",
+      "sha": "25d05ca5a287ef95fab4c4981db958c4efac41083ae3437f69cc1ebcdfcc14c8",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: oito rasters idênticos, 428864 B em quatro estações.",
+      "duration": 1.04,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_fig_fork.gd",
+      "sha": "be83968ce349bb8af46209d7e45acd776d4b974b1b3d5af9790492336543dedb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 31 verificações da clareira. [{\"day\":1,\"entry_ms\":22.337,\"season\":\"primavera\",\"simulation_p95_ms\":3.995,\"simulation_ticks\":1086,\"warm_bake_ms\":[16.359,5.694,6.002,5.71,6.022]",
+      "duration": 16.86,
+      "lote": "repeticao-1"
+    },
+    {
+      "name": "test_e7_forest_layout.gd",
+      "sha": "2067da3e0f1dd0f22f5d8a93e1e40941499518f265a00f690e47c47eaad899e8",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: clareiras e trilhas conectadas, grupos de copas, habitat estável e travessia do Bosque.",
+      "duration": 24.83,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_inhabited_houses.gd",
+      "sha": "e7549f05eca0aba20b6d65d9d171aa3d2707796490fe728f13c313a46a5c7a85",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: entrada, circulação pelos postos e quartos, recarga e saída das três casas.",
+      "duration": 34.52,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_lake_pier.gd",
+      "sha": "4dba644bc05ea2f27681f9800c31dcc88bfe5c28f4c92d8b586a757a7e622a5b",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 54 verificações do cais de Lago Sereno, 0 falhas.",
+      "duration": 32.24,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_loot_origin.gd",
+      "sha": "ddba4d3ec0c05018fb0c071d147d3407a1bbbe6a781ac4ea295829aa07e43973",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: veios e inimigos no mesmo piso, duas origens observáveis e coleta conservada.",
+      "duration": 64.34,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_nilo_trade.gd",
+      "sha": "8ae83f54cea77b1d916a2986b8f84e8b376cc80bf69f5fd73937b9d0b244efdc",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 32 verificações do balcão de Nilo, 0 falhas.",
+      "duration": 64.51,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_opening.gd",
+      "sha": "94dadd83fbd75b81c016d6ad4732ee596c3ffb0a4a1bc17fc3851e171ccb8a02",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS abertura: 16 verificações, 0 falhas.",
+      "duration": 231.71,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_playtest_slots-campanha-a-0.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: campanha-a · Nova história · cena de distribuição, progresso e preferências separados.",
+      "duration": 16.33,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-campanha-b-1.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: campanha-b · Nova história · cena de distribuição, progresso e preferências separados.",
+      "duration": 12.31,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-campanha-c-2.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: campanha-c · Nova história · cena de distribuição, progresso e preferências separados.",
+      "duration": 12.43,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-vida-livre-3.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: vida-livre · Nova história · cena de distribuição, progresso e preferências separados.",
+      "duration": 14.05,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-descoberta-4.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: descoberta · Nova história · cena de distribuição, progresso e preferências separados.",
+      "duration": 13.72,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-fatia-5.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: fatia · Nova história · cena de distribuição, progresso e preferências separados.",
+      "duration": 14.37,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-fatia-6.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: fatia · Continuar · cena de distribuição, progresso e preferências separados.",
+      "duration": 11.84,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-descoberta-7.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: descoberta · Continuar · cena de distribuição, progresso e preferências separados.",
+      "duration": 13.47,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-vida-livre-8.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: vida-livre · Continuar · cena de distribuição, progresso e preferências separados.",
+      "duration": 18.09,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-campanha-c-9.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: campanha-c · Continuar · cena de distribuição, progresso e preferências separados.",
+      "duration": 14.98,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-campanha-b-10.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: campanha-b · Continuar · cena de distribuição, progresso e preferências separados.",
+      "duration": 20.92,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_playtest_slots-campanha-a-11.gd",
+      "sha": "e0cab5eced5e0f11b78bb92e8d8355834dde808164b5dd4ec926d27bde79f9bb",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: campanha-a · Continuar · cena de distribuição, progresso e preferências separados.",
+      "duration": 19.6,
+      "lote": "lote-2"
+    },
+    {
+      "name": "test_e7_plaza_signs.gd",
+      "sha": "34aafd83ff09a3414e65f7129abbdde01d5ffcfd9c46e26990b542cb3430ebff",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 50 verificações no circuito das quatro saídas, 0 falhas.",
+      "duration": 77.48,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_regional_signs.gd",
+      "sha": "4999d6640aa9fdf950fd9d95484294896499e2e9adbc1d668803a69af36e4a0b",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 29 verificações da sinalização regional, 0 falhas.",
+      "duration": 43.65,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_remanso.gd",
+      "sha": "7e0190533a8e702cdbb9fcd8d837b1546d3785396857401a0131dbc26dde7e38",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: Remanso · ida e volta, borda sólida, arremesso fora de alcance, fisgada e recebimento em tempo seco e chuva.",
+      "duration": 29.62,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_sweep_cast_commit.gd",
+      "sha": "5eef97c90391c36ffc2956f90b7f8e617d27fd6446c614c8da850d3e76606c94",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "17 verificações; 0 falhas; 150 entradas e 3632 quadros.",
+      "duration": 49.72,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_tilled_soil.gd",
+      "sha": "13e7d9c481e671c9609eca157cd20489d06467c0228c2cfa41847e7d162d2821",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 6210 verificações de contornos, relevo e umidade.",
+      "duration": 1.42,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_title_layout.gd",
+      "sha": "9787b9a069f8b30a89522d89f6cde11f1c3b87fa2ed08979b6b0bd6ec6fdfa7e",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 537 verificações da tela inicial, 0 falhas.",
+      "duration": 1.66,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_tool_pointer_mining.gd",
+      "sha": "51fbdcea2ba9cf83b2d7f15b96912cb0e7cc209922bc261306b2c22828a097f9",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 33 verificações da mira da picareta, 0 falhas.",
+      "duration": 18.59,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_tree_occlusion.gd",
+      "sha": "993abbf44096dcdcdf8aca091b988b42b5b2f418bad4003f97eb24d159f8e5d5",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: copa opaca, canto vazio, saída da profundidade, vento, toco, muda e copa madura.",
+      "duration": 14.23,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_vale_atlas.gd",
+      "sha": "745c7fdd45d219ab0a2fa850586038f1ed5dcaccfefabaaee2e41638f649c9a5",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: BL-076, 16 verificações de layout, teclado, controle e toque.",
+      "duration": 22.2,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_viewport_edges.gd",
+      "sha": "58388fb0e09535b836ade9602da77710bd22ff8aa4e4de910cc8a96dfb2c4729",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 32 bordas automáticas, 32 cantos e 16 interiores/minas.",
+      "duration": 44.25,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_woodland.gd",
+      "sha": "770726f9cb965c5d19ed13077878b8eaef2bb48810001d6c7b1b7c55e4039593",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: machado, queda, drop durável, plantio sem arar, crescimento e fauna.",
+      "duration": 23.85,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_e7_world_presentation.gd",
+      "sha": "6b39d1a3c82fd457106988a0f2cb900db156e639ad8c2740d5ece4707c0316b8",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS: 309 verificações de bordas, vegetação, clima e revelações.",
+      "duration": 9.84,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_album.gd",
+      "sha": "008cd780142245f2876eeafef7f82bd152c224de9d1366f45b7872e2f3200e51",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Álbum · 530 verificações · 0 falhas",
+      "duration": 1.33,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_audio.gd",
+      "sha": "841156188a791dbae0aa513c8250de79e4d0c9356b26206a9309418b075a0977",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "PASS · 542 verificações de som · 0 falhas",
+      "duration": 43.33,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_authorship.gd",
+      "sha": "a67bca5a41c02584fbdaf8cebb1489de5f9a50ae167081b6b50c53321fdd97cf",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "O que foi feito e o que voltou pra casa · 13668 verificações · 0 falhas",
+      "duration": 3.47,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_book.gd",
+      "sha": "d95bb827827d89c8f3d5c21b1a3ed0cc606fdc641079963c00768a74eb20ac58",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Festival book: 370 checks, 0 failures.",
+      "duration": 3.53,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_counter.gd",
+      "sha": "58dff053d99d62cbe6f73ded9e13556c5eef4c02eee13adb3f4be381a0db129c",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Festival booth · 48 layouts · 59 checks · 0 failures",
+      "duration": 1.48,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_inventory.gd",
+      "sha": "66d876ebbcf2997802a3143ab5e811889e0faa85ed769611320b7802e35c0705",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Festival inventory · 40 sheets · 195 sprites · 12753892 bytes RGBA8 · 797 checks · 0 failures",
+      "duration": 5.38,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_journey.gd",
+      "sha": "d58861d9edd4614f76eb58d6f5c585aa7515a00c6a74efe6a6aaafd87c4a3f6d",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Festival journey · 36 checks · 0 failures · 2652 input events · 331.2 simulated s",
+      "duration": 90.55,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_map.gd",
+      "sha": "ea1d56d0465ea39c8563c41f8876ebe251358f12bd506123fd4cea6a08c82026",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Map festival · 36 layouts · 1300 checks · 0 failures",
+      "duration": 27.17,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_pages.gd",
+      "sha": "46a78c3d652c4c0ff566e2d4a906a060570856a6d303fb0ca314c23964bcda6c",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Recordações · [\"post\", \"linen\", \"boats\", \"stones\", \"broth\"] · 5313 verificações · 0 falhas",
+      "duration": 4.13,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_place_audio.gd",
+      "sha": "8e9f8edffee893072017a2fa8c7cbffdbd90e5d50ae693410abf4604c7fa06cd",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Áudio dos lugares · 369 verificações · 0 falhas",
+      "duration": 67.13,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_route.gd",
+      "sha": "5d20784db6e896e488059500726f322c301f9e10259522009f904f7322db1cd7",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Seasonal journey · linen · 69 nights · 51 moments · 174 checks · 0 failures · 12106 inputs · 654.1 simulated s",
+      "duration": 173.11,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_seasons.gd",
+      "sha": "221c8eea552648d166b181857035eaa1521874eb045f6d9267439ec988f81e16",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Festival seasons · 15 editions · 20 sales · 322 rejected results · 1011 checks · 0 failures",
+      "duration": 3.81,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_sites.gd",
+      "sha": "7eadf64232ab7e1721eadde9994b7cc902f2f614a6e32d12e220386f0a1bcd76",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Locais · 3036 verificações · 0 falhas",
+      "duration": 14.64,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_tour.gd",
+      "sha": "5ebb66aaacc9ab47ca96080db6c8aaaedfb2bb6717acd01e297083ba922a96aa",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "[passeio] [\"post\", \"return_fair\", \"linen\", \"boats\", \"light_night\", \"stones\", \"marsh_vigil\", \"broth\", \"root_celebration\"] · 266 verificações, 0 falhas",
+      "duration": 19.87,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_visit.gd",
+      "sha": "81e2f1c71cbddb69a03163d53540eb3044feba04211da6477074d91863834f7c",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Festival visit · 137 checks · 0 failures",
+      "duration": 8.07,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_festival_wares.gd",
+      "sha": "9e01e0215d0f63f26cbf3faba165da6f6e64e155b184a1b908ca05b92fe391f1",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Seasonal stalls · 5 events · 225 layouts · 276 checks · 0 failures",
+      "duration": 1.02,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_landscape_furniture.gd",
+      "sha": "0f3b67e78bb2acbe6857695717272396db7d3857244320570d17e7fd0f6276d6",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "31 plantas · 382 peças desenhadas · 382 peças únicas usadas · 165 posições · 9490 verificações · 0 erros.",
+      "duration": 13.22,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_landscape_light.gd",
+      "sha": "6aade7d07890cbea60dca585593d50007445705f615c8ae67c3c50f8070f6237",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Light · 1762 checks · 0 failures",
+      "duration": 2.17,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_landscape_mines.gd",
+      "sha": "14583ff7a9ae9e9ecab3c2a3fab0f5c8da2ad4f49ad5b655d71d5521f290c6e2",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Mine materials and field 18899 checks, 0 failed",
+      "duration": 0.67,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_landscape_terrain.gd",
+      "sha": "5909a64c7eeb8ae6dac575edcbe30ed65b81e39309d7380ebdc302c0d06a9e9c",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "{\"cases\":1049,\"failures\":0,\"farm/d1\":{\"mismatch\":0,\"now_solid\":0,\"recovery_errors\":0},\"forest/d1\":{\"mismatch\":0,\"now_solid\":0,\"recovery_errors\":0},\"grove/d1\":{\"mismatch\":0,\"now_sol",
+      "duration": 29.26,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_landscape_vaults.gd",
+      "sha": "3df737aeb92895443e0a830f3e253d60943c7472f3f72be480d1721f2e08b45f",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "Landscape shrine regression 2519 checks, 0 errors",
+      "duration": 0.78,
+      "lote": "lote-1"
+    },
+    {
+      "name": "test_landscape_vegetation.gd",
+      "sha": "af79228860b27814794ad31870d7b3985c26deaad24d7ad54767b41d052c347a",
+      "exit": 0,
+      "issues": [],
+      "warnings": [],
+      "output": "100 espécies · 220 imagens · 28 estações locais · 31480 amostras de tronco · 40089 verificações · 0 erros",
+      "duration": 11.97,
+      "lote": "lote-1"
+    }
+  ]
+}

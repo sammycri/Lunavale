@@ -1,0 +1,377 @@
+{
+  "id": "marsh_vigil",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 92,
+  "events": 84,
+  "poses": 12,
+  "dialogue_pages": [
+    {
+      "id": "marsh_vigil",
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "E se eu não vir nada?",
+        "Até mais"
+      ],
+      "name": "montagem_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Se eu puser o pano por baixo, a capa puxa o sereno. O papel fica seco.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Por que tanta pressa?",
+        "Até mais"
+      ],
+      "name": "montagem_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "A lente embaçou. Vou ter que anotar pelo tamanho do barulho.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "arrival": {
+        "ema": true,
+        "rony": true
+      },
+      "mesh": {
+        "ema": {
+          "at": [
+            966.0,
+            704.0
+          ],
+          "conflicts": {},
+          "open": 113,
+          "person": 113,
+          "south": true,
+          "wanted": [
+            966.0,
+            704.0
+          ]
+        },
+        "rony": {
+          "at": [
+            1062.0,
+            745.0
+          ],
+          "conflicts": {},
+          "open": 113,
+          "person": 113,
+          "south": true,
+          "wanted": [
+            1062.0,
+            745.0
+          ]
+        }
+      },
+      "minute": 961
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "E se eu não vir nada?",
+        "Até mais"
+      ],
+      "name": "fala_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Deixei uma página em branco pra cada marca na passarela. A do vaga-lume é pequenina. Um ponto basta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Espera o Rony passar. O casco escuro brilha quando a tábua para de tremer.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Por que tanta pressa?",
+        "Até mais"
+      ],
+      "name": "fala_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Se ouvir a tábua ranger, sou eu procurando o besouro. Pra fazer o registro, espere eu passar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Uma vez fiquei até amanhecer esperando um inseto mexer a pata. Era a letra da página de trás.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "E se eu não vir nada?",
+        "Até mais"
+      ],
+      "name": "obra_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Luz, casco e asas. Fechei o caderno e abri de novo. Tudo que você viu ficou no lugar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Espera o Rony passar. O casco escuro brilha quando a tábua para de tremer.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Por que tanta pressa?",
+        "Até mais"
+      ],
+      "name": "obra_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Eu já ia anunciar uma espécie nova. Virei o seu registro e era o besouro de barriga pra cima.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Uma vez fiquei até amanhecer esperando um inseto mexer a pata. Era a letra da página de trás.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "Molhou?",
+        "Até mais"
+      ],
+      "name": "lembrança_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Fui arejar o caderno. O papel abriu sozinho na página das suas três marcas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Só o fio que prende as folhas. Passei um novo, bem amarelo, pra achar a página quando chegar de noite.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "E o terceiro?",
+        "Até mais"
+      ],
+      "name": "lembrança_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Apliquei a lupa ao seu registro. Apareceram mais três bichos. Dois eram tinta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Voou antes do relatório. Vou precisar de uma página com tampa.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "E se eu não vir nada?",
+        "Até mais"
+      ],
+      "name": "edição_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "Guardei suas três marcas entre as folhas. O papel fechou torto na altura da libélula.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Por que tanta pressa?",
+        "Até mais"
+      ],
+      "name": "edição_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Relatório anterior, três marcas suas e uma espécie nova minha. A minha era uma gota de água.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre o brejo",
+        "E se eu não vir nada?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_ema",
+      "screen": "village_conversation",
+      "words": [
+        "Ema",
+        "A capa já tomou duas chuvas. Por dentro ainda cabe o que você encontrar esta noite.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da investigação",
+        "Por que tanta pressa?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_rony",
+      "screen": "village_conversation",
+      "words": [
+        "Rony",
+        "Com a lupa, a passarela tem o dobro de moradores. Ainda tô tirando da conta os meus dedos.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_postos.png",
+      "kind": "scene",
+      "minute": 961,
+      "present": [
+        "ema",
+        "rony"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 961,
+      "present": [
+        "ema",
+        "rony"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        966.0,
+        704.0
+      ],
+      "id": "ema_vigil",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.88,
+        0.23,
+        0.22,
+        1.03,
+        0.31,
+        0.38
+      ]
+    },
+    {
+      "foot": [
+        1062.0,
+        745.0
+      ],
+      "id": "rony_vigil",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        1.34,
+        0.16,
+        0.18,
+        0.57,
+        0.36,
+        0.36
+      ]
+    }
+  ],
+  "trip_checks": 133,
+  "slots": 18,
+  "disk_reload": 5,
+  "closest": 103.568130493164,
+  "atlas_sha256": "eba04201c203c31bee8239cfd4d51de4ba13d01c89fe1fddf059caa7ef1387a2"
+}

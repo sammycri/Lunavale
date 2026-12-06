@@ -2,29 +2,13 @@
 
 Uma aventura de ação e vida no campo sobre reconstruir um lar e devolver propósito à criação. Feita em **Godot 4.7.2 / GDScript / Compatibility**, em português, baseada na história original em `luna_vale_historia.md`.
 
-## Começar a desenvolver
-
-Clone o repositório e importe `project.godot` pelo Gerenciador de Projetos da **Godot 4.7.2**, edição padrão. O projeto usa GDScript e o renderizador Compatibility. Espere pela primeira importação das artes e pressione **F5** para abrir a campanha atual. No Windows, também é possível usar `./tools/play.ps1 -GodotPath "C:\caminho\Godot.exe"` a partir da raiz.
-
-```sh
-git -c core.longpaths=true clone https://github.com/sammycri/Lunavale.git
-cd Lunavale
-godot --editor --path .
-```
-
-`scenes/release.tscn` abre a campanha. `scripts/` reúne o jogo, `assets/` contém os recursos, `tests/` guarda as regressões e `tools/` reúne os lançadores e as ferramentas de produção. Consulte o [backlog](docs/21_backlog_producao.md) antes de começar uma alteração. Trabalhe em uma branch a partir de `main` e indique no pull request como testar a mudança.
-
-Para uma verificação rápida após a importação, use:
-
-```sh
-godot --headless --path . --quit-after 10
-```
-
-A documentação inclui evidências selecionadas e o filme de abertura. Alguns registros históricos também citam capturas de bancada e arquivos de auditoria mantidos na cópia de produção.
+Quem desenvolve o jogo deve começar pela [direção permanente](docs/27_direcao_permanente.md) e pelo [backlog único](docs/21_backlog_producao.md). A [E9](docs/evidence/e9_interface/README.md) está integrada à campanha atual. O [curta Cinco para a praça](docs/evidence/e9_interface/filme/cinco_para_a_praca.mp4) mostra a interface em movimento. A [galeria local](docs/evidence/e9_interface/levantamento/galeria.html) compara 31 situações com a versão anterior. A [investigação de estabilidade](docs/evidence/e9_interface/estabilidade/README.md) registra a correção do congelamento perto do lago.
 
 O [fechamento da E1](docs/evidence/e1_closure_20261030/critical_path02.md) registra os aceites e a transferência do playtest humano de descoberta da mina para a E7.
 
-**Jogar a campanha atual.** Na pasta principal do projeto, execute `./tools/play.ps1`. No título animado, **Nova história** começa com o filme sobre a volta ao vale. **Rever prólogo** permite assistir novamente quando há uma campanha salva. **Continuar** recupera seu progresso no perfil de distribuição. Se você jogava com `-E3Preview`, use esse mesmo parâmetro para retomar o save da prévia. Para abrir um save da versão histórica da E1, use `./tools/play.ps1 -LegacyE1`. [Partidas e diferenças entre perfis](docs/26_distribuicao.md)
+**Jogar a campanha atual.** Na pasta principal do projeto, execute `./tools/play.ps1` no PowerShell ou `godot --path .` em um terminal com Godot 4.7.2. No editor, abra `project.godot` e pressione **F5** para rodar o projeto. As três opções usam `res://scenes/release.tscn` e o mesmo progresso de campanha nessa instalação. Se jogava a E1 pela abertura direta antiga, use `./tools/play.ps1 -LegacyE1` ou `godot --path . res://scenes/main.tscn` para continuar no perfil histórico. [Prova de abertura e perfis](docs/evidence/e9_interface/inicio/README.md)
+
+**Começar ou continuar.** No título animado, **Nova história** começa com o filme sobre a volta ao vale. **Rever prólogo** permite assistir novamente quando há uma campanha salva. **Continuar** recupera seu progresso no perfil de distribuição. Se você jogava com `-E3Preview`, use esse mesmo parâmetro para retomar o save da prévia. Para abrir um save da versão histórica da E1, use `./tools/play.ps1 -LegacyE1`. [Partidas e diferenças entre perfis](docs/26_distribuicao.md)
 
 **Sessões da E5.** Na pasta principal do projeto, use `./tools/play.ps1 -E5Playtest campanha-a` para abrir a campanha atual em um perfil separado. Escolha **Nova história** na primeira sessão e **Continuar** para retomar. [Perfis e guia do playtest](docs/evidence/e5_bl048_sessions/README.md)
 
@@ -77,6 +61,10 @@ A [nova fonte própria de cobre 2×2](docs/evidence/e1_copper_large_20261029/coo
 A [preparação estática da enxada para oeste](docs/evidence/e1_hoe_w_20261029/coordination_acceptance04.json) recebeu aceite restrito como fonte, com corpo, mãos e ferramenta separados. Rig, contato, ciclo e tiers W continuam pendentes; os 12 pares completos E/S/N são preservados.
 
 ## Jogar
+
+O curta [Um ano de festas](docs/evidence/e8_festivais/entrega/filme/README.md) mostra as cinco festas em 2 min 10 s de jogo, com música e som. O [caderno da E8](docs/evidence/e8_festivais/README.md) reúne as referências, as decisões de arte, as mudanças da paisagem e os testes de percurso.
+
+Para visitar as festas em um progresso separado, abra o [roteiro ilustrado](docs/evidence/e8_festivais/passeios/README.md) com `./tools/play.ps1 -FestivalTour todos` no Windows ou `bash tools/festival.sh todos` no Linux. Escolha a parada e chegue na abertura. Ao voltar, você pode retomar a visita ou criar uma cópia para a edição do ano seguinte.
 
 Na pasta principal do projeto, execute `./tools/play.ps1` e escolha **Nova história** ou **Continuar**. Se o seu progresso está na prévia da expansão, execute `./tools/play.ps1 -E3Preview` para voltar a esse perfil. Os pacotes da RC4 ficam em `builds/e6/rc4/`. [Perfis e pacotes](docs/26_distribuicao.md)
 

@@ -1,0 +1,969 @@
+{
+  "start": "2026-12-06T02:38:09+00:00",
+  "scope": {
+    "scripts/interface/escrita/almanac.gd": "d8f9c28d0e9a97ac0a4c24dd31b2f34fcf41281cba29bcea649b557fc98e51c9",
+    "scripts/interface/escrita/archive.gd": "d3fa3b5be66b64fbb8fa9add5280e96ee083cba8be0f31921054bf33117121da",
+    "scripts/interface/escrita/directory.gd": "3f58ddd8f58f566f66de3480e4dcbb1c361c5074b31a87201bd390828cf7be76",
+    "scripts/interface/escrita/encounter.gd": "fa6b551688ff1ecb01fd1ca6c20ae86a96624f76b7c7171ce5519eee99d2e610",
+    "scripts/interface/escrita/faces.gd": "ad6cd745c5cabc7f546c401253d15b6bb4d18e0115b90f14a7376f73e3f4dbb8",
+    "scripts/interface/escrita/folio.gd": "a7ee1addc36c994ffe39cc8f0697c7f00dbbf461122c5042162b2b7b29bbd59d",
+    "scripts/interface/escrita/ink.gd": "890b49b00453d47024a9f28a40f4be3e947da0d586b63dadc3cba30d79e65946",
+    "scripts/interface/escrita/letter.gd": "1a324736c73dae5f29faa5bfe0f81dfae4fa7f6fb875f948a8acfdb2f5dde065",
+    "scripts/interface/escrita/memory.gd": "f07cb4c157154d8c8d168bc2ebd840ef481020be90c10b2c2a2ebebcc33a4ef4",
+    "scripts/interface/escrita/photograph.gd": "4bd2fc50158d6b8d684e3a0994aadcaac4dc5f1d2222c918f13c66bacc249cd1",
+    "scripts/interface/escrita/requests.gd": "48d1d8ec4525c4844dae6066c2ddc49025b4929befa7e6269b4fba2b60f83105",
+    "docs/evidence/e9_interface/escrita/abrir.gd": "21b338c7f03be622814390ec45de8aece156924f7830528c03e18abcfb6bf6d9",
+    "docs/evidence/e9_interface/escrita/amizade.gd": "facd88d3aaba8d8071f630b4b87131077a27030128c5ba5d08833c7aa23fd673",
+    "docs/evidence/e9_interface/escrita/custo.gd": "88b36e6e2e18614811584e37641593e80db8e126690029710a8aab9f3715985b",
+    "docs/evidence/e9_interface/escrita/encomenda.gd": "c937e6cc53d94321f3401cb75349c1a9a0804b606e2ccd2bdefe457a2dbd633b",
+    "docs/evidence/e9_interface/escrita/gestos.gd": "002b3a811b6d4bcf0c0d8175dfc1610a9f1d18b2848a49346621489428495440",
+    "docs/evidence/e9_interface/escrita/imprimir.gd": "5bc060c6cfe2751d6ebcceed2d64bf0e4218bae80d75ea1cb80facaaa5006c29",
+    "docs/evidence/e9_interface/escrita/pedido.gd": "ebcabd4dd05668deb745f76f0fbf2a0f76538827a20b10d141a722c2a1799fab",
+    "docs/evidence/e9_interface/escrita/reencontro.gd": "3c47ab41b944724bef7eb22994c4be33d40e3fd8ee65164787ec44f7e4f8fea8",
+    "docs/evidence/e9_interface/escrita/retratos.gd": "852d57578cd62c55774d5dc248e9b5e1e8e9c70053e19a33de3ae052e2f60449",
+    "docs/evidence/e9_interface/escrita/sessao.gd": "15bfd7c877bc459678d50d3e8e3ff6f13176f0b78cf2c9585f1cee338ab1b98e",
+    "assets/art/interface/escrita/capitulos.png": "a105a595d4d2d9eb508f5933423fe24c0e1505ccc7e17716272bd4f35a9b965d",
+    "assets/art/interface/escrita/lugares.png": "771ae02f558ace8ba9e4d966854a68852a06eeda43901555427eda7e307307c1",
+    "assets/art/interface/escrita/retratos.png": "d37f8c9890bdf9a7ce40d4f83c0514b6b757492c5af74caaad8d8939a615316c",
+    "assets/art/interface/escrita/selos.png": "5c189d8d1429dcadc2780b1389596736f4e38a27cc8514f764eef3ee928754ee",
+    "scripts/story_orders.gd": "afabfdafb266b60ae3a74e1caba4ec6d084e7753f196aa5eb78f4820e3dbe5c4",
+    "scripts/story_margins.gd": "0a1bd755ecfa2be98990b4be626f8a533182bd141f63b9232bccbc22ad4d176e"
+  },
+  "study": true,
+  "ready": [
+    "leitura",
+    "gestos",
+    "reencontro",
+    "horta",
+    "amizade",
+    "amizade-compacta",
+    "encomenda",
+    "encomenda-compacta",
+    "custo"
+  ],
+  "ran": {
+    "leitura": [
+      "2026-12-06T02:38:09+00:00",
+      "2026-12-06T02:39:31+00:00"
+    ],
+    "gestos": [
+      "2026-12-06T02:39:31+00:00",
+      "2026-12-06T02:40:14+00:00"
+    ],
+    "reencontro": [
+      "2026-12-06T02:40:14+00:00",
+      "2026-12-06T02:40:56+00:00"
+    ],
+    "horta": [
+      "2026-12-06T02:40:56+00:00",
+      "2026-12-06T02:42:25+00:00"
+    ],
+    "amizade": [
+      "2026-12-06T02:42:25+00:00",
+      "2026-12-06T02:43:22+00:00"
+    ],
+    "amizade-compacta": [
+      "2026-12-06T02:43:22+00:00",
+      "2026-12-06T02:43:51+00:00"
+    ],
+    "encomenda": [
+      "2026-12-06T02:43:51+00:00",
+      "2026-12-06T02:44:11+00:00"
+    ],
+    "encomenda-compacta": [
+      "2026-12-06T02:44:11+00:00",
+      "2026-12-06T02:44:30+00:00"
+    ],
+    "custo": [
+      "2026-12-06T02:44:30+00:00",
+      "2026-12-06T02:45:12+00:00"
+    ]
+  },
+  "end": "2026-12-06T02:45:12+00:00",
+  "cost": {
+    "cpu": "13th Gen Intel(R) Core(TM) i5-13400F",
+    "gpu": "NVIDIA GeForce RTX 3060 Ti",
+    "memory": [
+      {
+        "after": -1,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1525,
+        "static": 261242809,
+        "textures": 215807664
+      },
+      {
+        "after": 0,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 266626369,
+        "textures": 416339489
+      },
+      {
+        "after": 10,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 266758533,
+        "textures": 416295799
+      },
+      {
+        "after": 20,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 266892369,
+        "textures": 416295799
+      },
+      {
+        "after": 30,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 267019749,
+        "textures": 416295799
+      },
+      {
+        "after": 40,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 267152569,
+        "textures": 416295799
+      },
+      {
+        "after": 50,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 267288533,
+        "textures": 416295799
+      },
+      {
+        "after": 60,
+        "nodes": 93,
+        "orphan": 34,
+        "resources": 1551,
+        "static": 267415401,
+        "textures": 416295799
+      }
+    ],
+    "earlier": {
+      "first_bust_ms": {
+        "n": 24,
+        "med": 45.918499999999995,
+        "p95": 61.715,
+        "max": 62.936
+      },
+      "calendario": {
+        "open_ms": {
+          "n": 60,
+          "med": 5.5969999999999995,
+          "p95": 12.356,
+          "max": 17.938
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.2025,
+          "p95": 0.291,
+          "max": 0.95
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 13.427499999999998,
+          "p95": 32.734,
+          "max": 64.384
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 307.0,
+          "p95": 307.0,
+          "max": 307.0
+        }
+      },
+      "conversa": {
+        "open_ms": {
+          "n": 60,
+          "med": 2.5685000000000002,
+          "p95": 7.186,
+          "max": 10.426
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.191,
+          "p95": 0.29,
+          "max": 0.337
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 9.9775,
+          "p95": 28.56,
+          "max": 35.088
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 280.0,
+          "p95": 280.0,
+          "max": 280.0
+        }
+      },
+      "correio": {
+        "open_ms": {
+          "n": 60,
+          "med": 3.252,
+          "p95": 7.342,
+          "max": 8.218
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.187,
+          "p95": 0.267,
+          "max": 0.337
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 10.638,
+          "p95": 25.375,
+          "max": 37.811
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 277.0,
+          "p95": 277.0,
+          "max": 277.0
+        }
+      },
+      "diario": {
+        "open_ms": {
+          "n": 60,
+          "med": 4.8004999999999995,
+          "p95": 11.951,
+          "max": 15.236
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.208,
+          "p95": 0.291,
+          "max": 2.74
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 13.033,
+          "p95": 33.16,
+          "max": 173.324
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 289.0,
+          "p95": 289.0,
+          "max": 289.0
+        }
+      },
+      "memorias": {
+        "open_ms": {
+          "n": 60,
+          "med": 5.9485,
+          "p95": 15.677,
+          "max": 18.643
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.2,
+          "p95": 0.306,
+          "max": 0.406
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 14.367999999999999,
+          "p95": 40.498,
+          "max": 44.763
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 287.0,
+          "p95": 287.0,
+          "max": 287.0
+        }
+      },
+      "moradores": {
+        "open_ms": {
+          "n": 60,
+          "med": 9.939,
+          "p95": 24.33,
+          "max": 29.89
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.2895,
+          "p95": 0.41,
+          "max": 2.734
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 19.3275,
+          "p95": 52.758,
+          "max": 68.877
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 321.0,
+          "p95": 321.0,
+          "max": 321.0
+        }
+      },
+      "mural": {
+        "open_ms": {
+          "n": 60,
+          "med": 12.408999999999999,
+          "p95": 32.164,
+          "max": 43.284
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.2115,
+          "p95": 0.469,
+          "max": 2.474
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 23.505499999999998,
+          "p95": 66.454,
+          "max": 79.549
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 286.0,
+          "p95": 286.0,
+          "max": 286.0
+        }
+      },
+      "presente": {
+        "open_ms": {
+          "n": 60,
+          "med": 5.12,
+          "p95": 12.71,
+          "max": 17.592
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.201,
+          "p95": 0.316,
+          "max": 7.138
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 12.896,
+          "p95": 38.013,
+          "max": 44.989
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 305.0,
+          "p95": 305.0,
+          "max": 305.0
+        }
+      }
+    },
+    "crafted": {
+      "first_bust_ms": {
+        "n": 24,
+        "med": 0.0115,
+        "p95": 0.05,
+        "max": 0.051
+      },
+      "calendario": {
+        "open_ms": {
+          "n": 60,
+          "med": 7.8325,
+          "p95": 20.353,
+          "max": 28.075
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.289,
+          "p95": 0.423,
+          "max": 2.945
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 15.2945,
+          "p95": 38.504,
+          "max": 60.935
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 332.0,
+          "p95": 332.0,
+          "max": 332.0
+        }
+      },
+      "conversa": {
+        "open_ms": {
+          "n": 60,
+          "med": 2.4695,
+          "p95": 6.413,
+          "max": 7.9
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.187,
+          "p95": 0.264,
+          "max": 0.364
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 8.996500000000001,
+          "p95": 23.465,
+          "max": 26.166
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 281.0,
+          "p95": 281.0,
+          "max": 281.0
+        }
+      },
+      "correio": {
+        "open_ms": {
+          "n": 60,
+          "med": 4.0685,
+          "p95": 9.716,
+          "max": 13.883
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.2025,
+          "p95": 0.336,
+          "max": 0.778
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 10.875,
+          "p95": 28.952,
+          "max": 43.139
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 289.0,
+          "p95": 289.0,
+          "max": 289.0
+        }
+      },
+      "diario": {
+        "open_ms": {
+          "n": 60,
+          "med": 6.814,
+          "p95": 18.598,
+          "max": 24.649
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.214,
+          "p95": 0.359,
+          "max": 1.16
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 13.844,
+          "p95": 44.065,
+          "max": 68.08
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 299.0,
+          "p95": 299.0,
+          "max": 299.0
+        }
+      },
+      "memorias": {
+        "open_ms": {
+          "n": 60,
+          "med": 5.297,
+          "p95": 15.618,
+          "max": 22.174
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.2235,
+          "p95": 0.311,
+          "max": 0.356
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 12.962,
+          "p95": 48.642,
+          "max": 61.057
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 299.0,
+          "p95": 299.0,
+          "max": 299.0
+        }
+      },
+      "moradores": {
+        "open_ms": {
+          "n": 60,
+          "med": 10.6415,
+          "p95": 29.045,
+          "max": 30.705
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.3865,
+          "p95": 0.61,
+          "max": 2.924
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 20.659,
+          "p95": 50.448,
+          "max": 63.266
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 339.0,
+          "p95": 339.0,
+          "max": 339.0
+        }
+      },
+      "mural": {
+        "open_ms": {
+          "n": 60,
+          "med": 16.6565,
+          "p95": 36.187,
+          "max": 41.963
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.3825,
+          "p95": 0.494,
+          "max": 0.692
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 28.7325,
+          "p95": 67.001,
+          "max": 84.949
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 298.0,
+          "p95": 298.0,
+          "max": 298.0
+        }
+      },
+      "presente": {
+        "open_ms": {
+          "n": 60,
+          "med": 5.5335,
+          "p95": 14.352,
+          "max": 15.876
+        },
+        "close_ms": {
+          "n": 60,
+          "med": 0.266,
+          "p95": 0.34,
+          "max": 0.359
+        },
+        "to_4_frames_ms": {
+          "n": 60,
+          "med": 12.286,
+          "p95": 32.655,
+          "max": 38.71
+        },
+        "draw_calls": {
+          "n": 60,
+          "med": 310.0,
+          "p95": 310.0,
+          "max": 310.0
+        }
+      }
+    }
+  },
+  "art": {
+    "capitulos.png": {
+      "size_px": [
+        600,
+        300
+      ],
+      "pixels": 180000,
+      "bytes": 395194
+    },
+    "lugares.png": {
+      "size_px": [
+        384,
+        384
+      ],
+      "pixels": 147456,
+      "bytes": 351213
+    },
+    "retratos.png": {
+      "size_px": [
+        580,
+        580
+      ],
+      "pixels": 336400,
+      "bytes": 651779
+    },
+    "selos.png": {
+      "size_px": [
+        138,
+        138
+      ],
+      "pixels": 19044,
+      "bytes": 34074
+    }
+  },
+  "inputs": 32943,
+  "sessions": {
+    "leitura": {
+      "checks": 24760,
+      "counts": {},
+      "frames": 6083,
+      "issues": [],
+      "pages": 1211,
+      "presets": {
+        "ampliada": {
+          "bounds": "[P: (24.0, 11.0), S: (1229.0, 697.0)]",
+          "checks_total": 21119,
+          "elapsed_ms": 25980,
+          "panel_total": 1038,
+          "text_scale": true
+        },
+        "compacta": {
+          "bounds": "[P: (0.0, 0.0), S: (640.0, 360.0)]",
+          "checks_total": 7369,
+          "elapsed_ms": 6730,
+          "panel_total": 346,
+          "text_scale": false
+        },
+        "estreita": {
+          "bounds": "[P: (0.0, 0.0), S: (480.0, 280.0)]",
+          "checks_total": 14129,
+          "elapsed_ms": 5756,
+          "panel_total": 692,
+          "text_scale": true
+        },
+        "normal": {
+          "bounds": "[P: (0.0, 0.0), S: (960.0, 540.0)]",
+          "checks_total": 3696,
+          "elapsed_ms": 9906,
+          "panel_total": 173,
+          "text_scale": false
+        },
+        "panorama": {
+          "bounds": "[P: (30.0, 8.0), S: (1320.0, 395.0)]",
+          "checks_total": 24759,
+          "elapsed_ms": 5837,
+          "panel_total": 1211,
+          "text_scale": false
+        },
+        "recorte": {
+          "bounds": "[P: (14.0, 8.0), S: (451.0, 264.0)]",
+          "checks_total": 17423,
+          "elapsed_ms": 3983,
+          "panel_total": 865,
+          "text_scale": false
+        },
+        "segura": {
+          "bounds": "[P: (36.0, 16.0), S: (573.0, 330.0)]",
+          "checks_total": 10802,
+          "elapsed_ms": 7332,
+          "panel_total": 519,
+          "text_scale": true
+        }
+      }
+    },
+    "gestos": {
+      "anchor_changes": 14,
+      "checks": 5293,
+      "counts": {},
+      "distinct_busts": 24,
+      "generated_busts": 168,
+      "gestures": 188,
+      "issues": [],
+      "pages": 370,
+      "per_actor": {
+        "amelia": 2,
+        "baltazar": 3,
+        "bento": 1,
+        "caio": 2,
+        "celia": 2,
+        "clovis": 1,
+        "davi": 2,
+        "dora": 2,
+        "ema": 2,
+        "flora": 1,
+        "gaspar": 2,
+        "iara": 3,
+        "ines": 2,
+        "joana": 2,
+        "lia": 2,
+        "mara": 2,
+        "nara": 2,
+        "nilo": 1,
+        "otavio": 2,
+        "rony": 1,
+        "rui": 3,
+        "sol": 3,
+        "sora": 2,
+        "teo": 2
+      },
+      "sum_frames": 1878
+    },
+    "reencontro": {
+      "checks": [
+        {
+          "case": "celia-960",
+          "exit_fully_visible": true,
+          "focus": "@Button@324",
+          "last_topic_fully_visible": true,
+          "panel": [
+            90.0,
+            12.0,
+            780.0,
+            243.0
+          ],
+          "portrait": [
+            112.0,
+            112.0
+          ],
+          "portrait_source": [
+            112.0,
+            112.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "celia"
+        },
+        {
+          "case": "clique-duplo",
+          "oferta_aberta": true,
+          "pedido_aceito": false,
+          "sementes": 0
+        },
+        {
+          "case": "bento-960",
+          "exit_fully_visible": true,
+          "focus": "@Button@396",
+          "last_topic_fully_visible": true,
+          "panel": [
+            90.0,
+            321.0,
+            780.0,
+            203.0
+          ],
+          "portrait": [
+            112.0,
+            112.0
+          ],
+          "portrait_source": [
+            84.0,
+            92.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "bento"
+        },
+        {
+          "case": "fala-longa-960",
+          "exit_fully_visible": true,
+          "focus": "ConversationReading",
+          "last_topic_fully_visible": true,
+          "panel": [
+            90.0,
+            12.0,
+            780.0,
+            293.0
+          ],
+          "portrait": [
+            112.0,
+            112.0
+          ],
+          "portrait_source": [
+            84.0,
+            92.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "bento"
+        },
+        {
+          "case": "fala-longa-rolada-960",
+          "exit_fully_visible": true,
+          "focus": "ConversationReading",
+          "last_topic_fully_visible": true,
+          "panel": [
+            90.0,
+            12.0,
+            780.0,
+            293.0
+          ],
+          "portrait": [
+            112.0,
+            112.0
+          ],
+          "portrait_source": [
+            84.0,
+            92.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "bento"
+        },
+        {
+          "case": "celia-640",
+          "exit_fully_visible": true,
+          "focus": "@Button@487",
+          "last_topic_fully_visible": false,
+          "panel": [
+            47.0,
+            28.0,
+            551.0,
+            304.0
+          ],
+          "portrait": [
+            92.0,
+            92.0
+          ],
+          "portrait_source": [
+            112.0,
+            112.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "celia"
+        },
+        {
+          "case": "toque-duplo",
+          "oferta_aberta": true,
+          "pedido_aceito": false,
+          "sementes": 0
+        },
+        {
+          "case": "bento-640",
+          "exit_fully_visible": true,
+          "focus": "@Button@559",
+          "last_topic_fully_visible": true,
+          "panel": [
+            47.0,
+            104.0,
+            551.0,
+            224.0
+          ],
+          "portrait": [
+            92.0,
+            92.0
+          ],
+          "portrait_source": [
+            84.0,
+            92.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "bento"
+        },
+        {
+          "case": "fala-longa-640",
+          "exit_fully_visible": true,
+          "focus": "ConversationReading",
+          "last_topic_fully_visible": true,
+          "panel": [
+            47.0,
+            33.0,
+            551.0,
+            295.0
+          ],
+          "portrait": [
+            92.0,
+            92.0
+          ],
+          "portrait_source": [
+            84.0,
+            92.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "bento"
+        },
+        {
+          "case": "fala-longa-rolada-640",
+          "exit_fully_visible": true,
+          "focus": "ConversationReading",
+          "last_topic_fully_visible": true,
+          "panel": [
+            47.0,
+            33.0,
+            551.0,
+            295.0
+          ],
+          "portrait": [
+            92.0,
+            92.0
+          ],
+          "portrait_source": [
+            84.0,
+            92.0
+          ],
+          "primary_fully_visible": true,
+          "speaker": "bento"
+        }
+      ],
+      "failures": [],
+      "inputs": 2353,
+      "ok": true
+    },
+    "horta": {
+      "chapter": 2,
+      "day": 5,
+      "failures": [],
+      "inputs": 13988,
+      "name": "canteiro",
+      "ok": true,
+      "receipts": [
+        "quest:0",
+        "quest:1",
+        "side:s01",
+        "story:e2:celia_field_kit",
+        "story:e2:farm_chest",
+        "story:e2:iara_rod"
+      ],
+      "screen": ""
+    },
+    "amizade": {
+      "chapter": 0,
+      "day": 3,
+      "failures": [],
+      "inputs": 3528,
+      "name": "aniversário",
+      "ok": true,
+      "receipts": [],
+      "screen": "social_directory"
+    },
+    "amizade-compacta": {
+      "chapter": 0,
+      "day": 3,
+      "failures": [],
+      "inputs": 3522,
+      "name": "aniversário",
+      "ok": true,
+      "receipts": [],
+      "screen": "social_directory"
+    },
+    "encomenda": {
+      "chapter": 0,
+      "day": 1,
+      "failures": [],
+      "inputs": 4776,
+      "name": "encomenda",
+      "ok": true,
+      "receipts": [],
+      "screen": "generic"
+    },
+    "encomenda-compacta": {
+      "chapter": 0,
+      "day": 1,
+      "failures": [],
+      "inputs": 4776,
+      "name": "encomenda",
+      "ok": true,
+      "receipts": [],
+      "screen": "generic"
+    }
+  }
+}

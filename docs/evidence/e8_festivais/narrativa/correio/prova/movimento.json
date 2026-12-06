@@ -1,0 +1,140 @@
+{
+  "checks": [
+    "Executar com renderização gráfica",
+    "Chegar à primavera 4",
+    "Escrita indisponível na montagem",
+    "Ativar Lembrar da viagem",
+    "Ativar Pegar papel",
+    "Ativar Convidar",
+    "Há movimento em tinta",
+    "Movimento visível em tinta",
+    "Ativar Enviar",
+    "Ativar Voltar à praça",
+    "Seleção de celia",
+    "E abre conversa com celia",
+    "Ativar Ficar com Célia",
+    "Ativar Continuar",
+    "Há movimento em cafe",
+    "Movimento visível em cafe",
+    "Teclas atingiram os botões esperados"
+  ],
+  "engine": "4.7.2-stable (official)",
+  "errors": [],
+  "failures": [],
+  "input": [
+    {
+      "dt": 0.0166666666666667,
+      "event": "driver_started",
+      "frame": 0,
+      "geometry_inspection": true,
+      "input": "InputEventKey/Mouse -> Input.parse_input_event",
+      "position": [
+        800.0,
+        510.0
+      ],
+      "region": "farm",
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Lembrar da viagem",
+      "position": [
+        141.0,
+        607.0
+      ],
+      "region": "town",
+      "tabs": 0,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Pegar papel",
+      "position": [
+        141.0,
+        607.0
+      ],
+      "region": "town",
+      "tabs": 0,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Convidar para um café",
+      "position": [
+        141.0,
+        607.0
+      ],
+      "region": "town",
+      "tabs": 1,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Enviar para Célia",
+      "position": [
+        141.0,
+        607.0
+      ],
+      "region": "town",
+      "tabs": 0,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Voltar à praça",
+      "position": [
+        141.0,
+        607.0
+      ],
+      "region": "town",
+      "tabs": 0,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Ficar com Célia",
+      "position": [
+        736.0,
+        494.0
+      ],
+      "region": "town",
+      "tabs": 0,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Continuar",
+      "position": [
+        736.0,
+        494.0
+      ],
+      "region": "town",
+      "tabs": 0,
+      "time": 0.0
+    }
+  ],
+  "input_events": 20,
+  "pages": [
+    {
+      "different": 26,
+      "frames": 38,
+      "hz": 18.0,
+      "key": "tinta"
+    },
+    {
+      "different": 46,
+      "frames": 46,
+      "hz": 12.0,
+      "key": "cafe"
+    }
+  ],
+  "scene": "res://scripts/release_campaign.gd",
+  "screen": true
+}

@@ -88,7 +88,7 @@ func _opening_computer(driver: RefCounted, check_pointer: bool = false) -> bool:
 			return false
 		if "--compact-safe-area" in OS.get_cmdline_user_args() and not _compact_hud_clear(driver):
 			return false
-	if not await _take_hoe(driver) or not await driver.walk_to(Vector2(278,536)):
+	if not await _take_hoe(driver) or not await driver.walk_to_marker("computer",Vector2(18,8)):
 		return false
 	await driver.tap_key(KEY_E)
 	if not await driver.activate_button("Ligar o computador") or not await _capture("01_o_computador"):
@@ -208,7 +208,7 @@ func _beginning(driver: RefCounted) -> bool:
 
 func _take_hoe(driver: RefCounted) -> bool:
 	var game := root.get_node("Game")
-	if not await driver.walk_to(Vector2(400,350)):
+	if not await driver.walk_to_marker("storage",Vector2(0,18)):
 		return false
 	await driver.tap_key(KEY_E)
 	if not await _capture("15_enxada_no_bau") or not await driver.activate_button("Pegar a enxada"):

@@ -30,10 +30,27 @@ func _start() -> void:
 	driver.release_all()
 	for error: String in driver.failures:
 		push_error(error)
+	var botanical: bool = "garden" in scene.world
 	var teardown := await Shutdown.shutdown(self, scene)
 	ok = ok and teardown.released
+	if ok and botanical:
+		ok = await _legacy_squirrel(game)
 	print("%s: machado, queda, drop durável, plantio sem arar, crescimento e fauna." % ("PASS" if ok else "FAIL"))
 	quit(0 if ok else 1)
+
+func _legacy_squirrel(game:Node) -> bool:
+	var scene:Node=load("res://tests/fixtures/legacy_woodland.gd").new()
+	scene.save_directory="user://tree_profiles_%d"%OS.get_process_id()
+	root.add_child(scene)
+	scene.set_process(false)
+	var driver:=Driver.new(scene)
+	var ok:=await driver.activate_button("Nova história") and await driver.activate_button("Abrir a porta")
+	if ok:ok=await _squirrel(scene,game,driver,false,true)
+	driver.release_all()
+	for error:String in driver.failures:push_error(error)
+	var teardown:=await Shutdown.shutdown(self,scene)
+	return ok and teardown.released
+
 
 func _exercise(scene: Node, game: Node, driver: RefCounted) -> bool:
 	var legacy: Dictionary = game.pack().duplicate(true)
@@ -105,6 +122,8 @@ func _exercise(scene: Node, game: Node, driver: RefCounted) -> bool:
 		return driver.fail("A queda não liberou o pé do tronco.")
 	if game.visible_ground_rewards().size() != 1 or not scene.ground_loot.visible.is_empty():
 		return driver.fail("O prêmio deve existir no save e aparecer no fim da queda.")
+	if not game.last_save_result.success or not FileAccess.file_exists(game.save_override):
+		return driver.fail("Falha ao registrar a queda. Resultado %s, destino com %d caracteres." % [str(game.last_save_result),ProjectSettings.globalize_path(game.save_override).length()])
 	var checkpoint: Variant = JSON.parse_string(FileAccess.get_file_as_string(game.save_override))
 	if not checkpoint is Dictionary or int(checkpoint.get("woodland_trees", {}).get(site, {}).get("hp", -1)) != 0 \
 			or checkpoint.get("ground_reward_locations", {}).size() != 1:
@@ -148,7 +167,7 @@ func _exercise(scene: Node, game: Node, driver: RefCounted) -> bool:
 	if not _season_matrix(game, driver):
 		return false
 	if not await _squirrel(scene, game, driver, false) or not await _squirrel(scene, game, driver, true) \
-			or not await _squirrel(scene, game, driver, false, true):
+			or (not "garden" in scene.world and not await _squirrel(scene, game, driver, false, true)):
 		return false
 	return await _ground_and_water(scene, game, driver)
 

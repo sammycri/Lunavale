@@ -281,7 +281,7 @@ func _test_cancellation() -> void:
 
 func _test_resize() -> void:
 	case_name="safe area and resize"
-	for logical: Vector2 in [Vector2(960,540),Vector2(1280,720),Vector2(800,450)]:
+	for logical: Vector2 in [Vector2(960,540),Vector2(1280,720),Vector2(800,450),Vector2(1040,450)]:
 		_touch(30,_center("use_tool"),true)
 		controls.size=logical
 		controls.configure({"safe_insets":Vector4(44,24,36,20)})
@@ -289,6 +289,9 @@ func _test_resize() -> void:
 		_check(_all_released(),"Resize/configuration releases old screen-space capture")
 		var data: Dictionary=controls.snapshot()
 		var safe: Rect2=data.safe_rect
+		_check(not (data.controls.run as Rect2).intersects(data.controls.joystick),"Correr does not share the joystick rectangle")
+		if logical==Vector2(1040,450):
+			_check(controls._hit(Vector2(128,225)).is_empty(),"The postal table at the west edge accepts a world touch")
 		_check(safe.position==Vector2(44,24) and safe.end==logical-Vector2(36,20),"Insets remain logical and anchor to every viewport edge")
 		for id: String in data.controls:
 			var rect: Rect2=data.controls[id]

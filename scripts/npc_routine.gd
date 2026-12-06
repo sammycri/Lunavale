@@ -2,6 +2,7 @@ class_name NPCRoutine
 extends RefCounted
 ## Deterministic outdoor routines. Destinations describe where a resident wants
 ## to go; this helper never moves actors, advances time or changes regions.
+const Clearance := preload("res://scripts/route_clearance.gd")
 const STEP := 16
 const MARGIN := 40.0
 const EPSILON := 0.05
@@ -63,6 +64,7 @@ const LABELS := {
 	"ines": ["Coletando na clareira", "Pausa junto à trilha", "Observando as plantas", "Descansando na clareira", "Sob a casa da árvore"],
 }
 
+var _scan: Clearance
 var _world: Node2D
 var _allow_road_approaches := false
 var _graph := AStar2D.new()
@@ -111,12 +113,12 @@ func configure(world: Node2D, allow_interior: bool = false, allow_road_approache
 	# Candidate edges are cardinal. Validate/prune only the edges a requested
 	# route needs, before returning any route; testing every unused edge stalls
 	# entry unnecessarily. Validated edges stay cached for the same geometry.
-	var solid_cells := {} if _world.region == "mine" else _solid_grid_cells(_world.obstacles)
+	var solid_cells: Dictionary = _world.navigation_bases(STEP)
 	for y: int in range(ceil(MARGIN/STEP), floori((_world.bounds.y-MARGIN)/STEP)+1):
 		for x: int in range(ceil(MARGIN/STEP), floori((_world.bounds.x-MARGIN)/STEP)+1):
 			var cell := Vector2i(x,y)
 			var point := Vector2(cell)*STEP
-			if solid_cells.has(cell) or not _world.npc_grid_walkable(point) or not _world.boundary_transition(point).is_empty():
+			if solid_cells.has(cell) or not _world.navigation_floor(point) or not _world.boundary_transition(point).is_empty():
 				continue
 			var id := _graph.get_point_count()
 			_cells[cell] = id
@@ -127,16 +129,6 @@ func configure(world: Node2D, allow_interior: bool = false, allow_road_approache
 				_graph.connect_points(id,neighbor,true)
 	_label_components()
 	_navigation_cache[signature] = {"graph":_graph,"cells":_cells,"components":_components,"checked_edges":_checked_edges}
-
-func _solid_grid_cells(obstacles: Array[Rect2]) -> Dictionary:
-	var blocked := {}
-	for obstacle: Rect2 in obstacles:
-		var base: Rect2 = _world.expanded_body_obstacle(obstacle)
-		# Rect2.has_point includes the left/top edges and excludes the right/bottom.
-		for y: int in range(ceili(base.position.y / STEP), ceili(base.end.y / STEP)):
-			for x: int in range(ceili(base.position.x / STEP), ceili(base.end.x / STEP)):
-				blocked[Vector2i(x, y)] = true
-	return blocked
 
 func _label_components() -> void:
 	# Components prevent a fallback destination from landing across a water bank
@@ -186,6 +178,13 @@ func destination(npc: Dictionary, minutes: float, raining: bool) -> Dictionary:
 	return result
 
 func route(from: Vector2, target: Vector2) -> PackedVector2Array:
+	if _world and _world.has_method("route_clearance"):
+		_scan = _world.route_clearance(from, target)
+	var result := _route(from, target)
+	_scan = null
+	return result
+
+func _route(from: Vector2, target: Vector2) -> PackedVector2Array:
 	# A bad origin is an integration error, not permission to teleport to a node.
 	if _world == null or not _safe(from) or not _safe(target): return PackedVector2Array()
 	if _segment_safe(from,target):
@@ -205,8 +204,8 @@ func route(from: Vector2, target: Vector2) -> PackedVector2Array:
 	while cursor < path.size()-1:
 		var next := path.size()-1
 		while next > cursor+1 and not _segment_safe(path[cursor],path[next]): next -= 1
-		# Even consecutive graph points/endpoint joins are checked explicitly.
-		if not _segment_safe(path[cursor],path[next]): return PackedVector2Array()
+		# The loop already checked longer legs. Also validate consecutive points.
+		if next == cursor + 1 and not _segment_safe(path[cursor],path[next]): return PackedVector2Array()
 		smooth.append(path[next])
 		cursor = next
 	return smooth
@@ -237,18 +236,32 @@ func _validated_path(start_id: int, end_id: int) -> PackedVector2Array:
 			return path
 	return PackedVector2Array()
 
+func _move(at: Vector2, movement: Vector2) -> Vector2:
+	return _world.trace_actor(at, movement, _scan) if _scan else _world.move_actor(at, movement)
+
 func _safe(point: Vector2) -> bool:
 	if not _allow_road_approaches and (point.x < MARGIN or point.y < MARGIN
 			or point.x > _world.bounds.x - MARGIN or point.y > _world.bounds.y - MARGIN):
 		return false
+	if _scan:
+		match _scan.classify(point):
+			Clearance.FREE: return true
+			Clearance.SOLID: return false
 	return _world.walkable(point) and _world.boundary_transition(point).is_empty()
 
 func _segment_safe(from: Vector2, to: Vector2) -> bool:
 	var count := maxi(1,ceili(from.distance_to(to)/4.0))
+	if _scan and count >= 10:
+		# Check a sparse set of actual samples before visiting every point.
+		# This rejects long legs crossing a trunk or wall during smoothing.
+		for index in range(3, count, 4):
+			var point := from.lerp(to, float(index) / count)
+			if _scan.classify(point) == Clearance.SOLID:
+				return false
 	for step: int in range(count+1):
 		if not _safe(from.lerp(to,float(step)/count)): return false
 	# The same axis-separated movement that production uses must reach both ends.
-	return _world.move_actor(from,to-from).distance_to(to) <= EPSILON and _world.move_actor(to,from-to).distance_to(from) <= EPSILON
+	return _move(from,to-from).distance_to(to) <= EPSILON and _move(to,from-to).distance_to(from) <= EPSILON
 
 func _grid_edge_safe(from: Vector2, to: Vector2) -> bool:
 	# Edges are exactly 16px and axis aligned. move_actor already samples them
@@ -256,7 +269,7 @@ func _grid_edge_safe(from: Vector2, to: Vector2) -> bool:
 	# reach the endpoint. Only door membership needs its own intermediate check.
 	for step: int in range(1,4):
 		if not _world.boundary_transition(from.lerp(to,float(step)/4.0)).is_empty(): return false
-	return _world.move_actor(from,to-from).distance_to(to) <= EPSILON
+	return _move(from,to-from).distance_to(to) <= EPSILON
 
 func _nearby(point: Vector2, component: int = -1) -> int:
 	var candidates := _candidates(point,component)

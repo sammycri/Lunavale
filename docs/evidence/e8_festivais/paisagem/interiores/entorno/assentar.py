@@ -1,0 +1,190 @@
+"""The room floor remains an exact cut of the walkable plan. Extend only
+the unsupported south sections with a masonry foundation below the floor.
+Its steps and the road beyond are the same elements seen from the street.
+"""
+import argparse,json,re
+from functools import lru_cache
+from scipy.ndimage import distance_transform_edt
+from pathlib import Path
+import numpy as np
+from PIL import Image,ImageFilter
+
+BASE=Path(__file__).resolve().parent
+PROJECT=BASE.parents[5]
+RUNTIME=PROJECT/'assets/art/landscape/rooms/yard'
+CODE=PROJECT/'scripts/landscape/rooms/yard/plans.gd'
+PLANS=json.loads((BASE.parent/'plantas.json').read_text(encoding='utf8'))
+ROAD=json.loads((BASE.parents[1]/'casario/soleiras/registro/dia.json').read_text(encoding='utf8'))['doors']
+DEFAULT=(21,25,32)
+BOX=Image.Resampling.BOX
+# Local profile, referring to one of the eight courses and to the clear
+# portion of the outer landing. Source crop is in facade screen units.
+STYLES={
+ 'house':(0,75),'forge':(1,67),'celia':(0,51),'seeds':(0,49),'kitchen':(3,45),'archive':(6,63),
+ 'bindery':(3,47),'post':(6,57),'school':(6,48),'shipyard':(2,32),'nets':(2,41),
+ 'tavern':(3,54),'sisters':(2,41),'dome':(1,62),'study':(4,34),'atlas':(4,39),
+ 'station':(1,30),'mara':(7,33),'depot':(2,0),'boarding':(1,37),'repair':(3,35),
+ 'glass':(6,70),'apiary':(2,39),'iris':(4,41),'warden':(5,36),'tides':(5,32),
+ 'gauge':(5,47),'wayside':(5,30),'medic':(5,28),'house_breakfast':(3,75),'house_studio':(7,75)}
+def sprites(src):
+    txt=(PROJECT/'scripts/landscape'/src/'library.gd').read_text(encoding='utf8')
+    return {k:json.loads(v) for k,v in re.findall(r'^\s*"([^"]+)": (\{[^\n]+\}),?$',txt,re.M)}
+FACADES=sprites('settlement')
+ROOMS=sprites('rooms')
+
+def runs(bits):
+    v=np.pad(bits,(1,1)).astype(int)
+    return zip(np.where(np.diff(v)>0)[0],np.where(np.diff(v)<0)[0])
+
+class Tiles:
+    def __init__(self):
+        self.surface=Image.new('RGBA',(512,512))
+        self.x=self.y=self.h=0
+    def add(self,im):
+        w,h=im.size
+        if self.x+w>=512:
+            self.y+=self.h+1
+            self.x=self.h=0
+        assert self.y+h<512
+        at=[self.x,self.y,w,h]
+        self.surface.paste(im,(self.x,self.y))
+        self.x+=w+1
+        self.h=max(self.h,h)
+        return at
+    def save(self):
+        self.surface.crop((0,0,512,self.y+self.h)).save(RUNTIME/'masonry.png')
+
+def courses(atlas):
+    source=Image.open(BASE/'alicerces.png').convert('RGB')
+    ix=np.mean(source,axis=2)<206
+    rows=[]
+    for t,b in runs(ix.mean(axis=1)>.18):
+        if b-t<25:continue
+        left,right=np.where(ix[t:b].mean(axis=0)>.7)[0][[0,-1]]
+        crop=source.crop((left+6,t+3,right-6,b-3)).resize((192,16),BOX)
+        a=np.asarray(crop,dtype=float)
+        # The wall is recessed under the floor's projecting lintel.
+        dark=np.linspace(.53,.75,a.shape[0])
+        dark[:3]=[.41,.46,.50]
+        a=a*dark[:,None,None]+np.array([7,5,9])[None,None,:]
+        rows.append(atlas.add(Image.fromarray(np.clip(a,0,255).astype('uint8'))))
+    assert len(rows)==8,len(rows)
+    return rows
+
+def walls(info):
+    roof=Image.open(PROJECT/info['path'][6:]).convert('RGBA')
+    left,top,w,h=info['rect']
+    mask=np.asarray(roof)[:,:,3]>127
+    after=np.vstack([mask[1:],np.zeros(w,bool)])
+    lines=mask&~after
+    walls=[]
+    for row in np.where(lines.sum(axis=1)>=14)[0]:
+        for a,b in runs(lines[row]):
+            if b-a>=14:walls.append([int(left+a),int(top+row+1),int(b-a)])
+    assert walls
+    return walls
+
+def step(name,atlas):
+    front=FACADES[name]
+    width=STYLES[name][1]
+    if not width: # plank loading ramp
+        front=FACADES['gauge']
+        width=43
+    x,y=front['sill']
+    im=Image.open(PROJECT/front['path'][6:]).convert('RGBA').resize(front['size'],BOX)
+    slab=im.crop((x-width//2,y,x-width//2+width,im.height))
+    w=64 if width<68 else 75
+    h=max(24,min(38,slab.height*4//3))
+    return atlas.add(slab.resize((w,h),BOX))
+
+def generate(folder):
+    atlas=Tiles()
+    strips=courses(atlas)
+    spec={}
+    for c in ROAD:
+        key=c['target']+('_'+str(c['level']) if c['level'] else '')
+        info=ROOMS[key]
+        target=PLANS[key]['targets'][0]
+        center=target[0]+target[2]//2
+        base=target[1]+target[3]
+        S=walls(info)
+        south=[s[1] for s in S if s[0]<=center<s[0]+s[2] and s[1]>=base-1]
+        assert south,(key,S,base)
+        foot=[center,min(south)]
+        x,y=map(float,c['at'].strip('()').split(','))
+        spec[key]={'area':c['area'],'out':[x,y],'foot':foot,
+                   'origin':[info['rect'][0]-252,info['rect'][1]-252],
+                   'spans':S,'stone':strips[STYLES[c['art']][0]],'landing':step(c['art'],atlas)}
+    if folder:
+        for key,data in spec.items():grounds(folder,key,data,atlas)
+    atlas.save()
+    assert len(spec)==31
+    CODE.parent.mkdir(exist_ok=True)
+    values=''.join(f'\t"{k}": '+json.dumps(v,separators=(',',':'))+',\n' for k,v in spec.items())
+    CODE.write_text('extends RefCounted\n## Generated by assentar.py from the exterior door survey.\nconst ROOMS:={\n'+values+'}\n',encoding='utf8',newline='\n')
+
+@lru_cache(4)
+def tray(folder,area,season):
+    src=Image.open(folder/(area+str(season)+'.png')).convert('RGB')
+    assert src.size==(2368,1856),src.size
+    return src
+
+def grounds(folder,key,data,atlas):
+    fixed=np.array(DEFAULT,dtype=float)
+    room=ROOMS[key]
+    frame=Image.open(PROJECT/room['path'][6:]).convert('RGBA')
+    # ~120 pixels to read the yard, followed by a longer fall into shadow.
+    # Use even dimensions for the half-scale sampling plate.
+    w=(frame.width+505)//2
+    h=(frame.height+505)//2
+    x0,y0=data['origin']
+    anchor_x,anchor_y=data['foot']
+    ox,oy=data['out']
+    # Cast an extended penumbra from the actual outline and steps.
+    mask=Image.new('L',(w*2,h*2))
+    mask.paste(frame.getchannel('A'),(252,252))
+    for x,y,L in data['spans']:
+        mask.paste(255,(x-x0,y-y0,x-x0+L,y-y0+16))
+    l,t,sw,sh=data['landing']
+    land=atlas.surface.crop((l,t,l+sw,t+sh))
+    xx,yy=anchor_x-x0,anchor_y-y0
+    mask.paste(255,(xx-sw//2,yy,xx-sw//2+sw,yy+sh),land.getchannel('A'))
+    border=mask.resize((w,h),BOX)
+    shifted=Image.new('L',(w,h))
+    shifted.paste(border,(3,4))
+    dark=np.array(shifted.filter(ImageFilter.GaussianBlur(3.3)),float)*.42/255
+    dark+=np.array(shifted.filter(ImageFilter.GaussianBlur(9)),float)*.29/255
+    d=distance_transform_edt(np.asarray(border)<128)
+    inward=distance_transform_edt(np.asarray(border)>=128)
+    # Hollow unseen interior. This makes the field cheap on disk.
+    inside=inward>8
+    grade=np.clip((104.-d)/86.,0,1)
+    grade=grade*grade*(3.-grade*2.)
+    v,u=np.indices(d.shape)
+    # A slightly brighter walk in front of the threshold.
+    outlet=np.exp(-((u-xx/2)/32.)**2-((v-yy/2-30)/29.)**2)
+    # Source and interior coordinates coincide at the head of the steps.
+    a=round(ox-xx+384)
+    b=round(oy-yy+384)
+    edge_fade=np.clip(np.minimum.reduce([a+u*2,b+v*2,2368-a-u*2,1856-b-v*2])/84,0,1)
+    grade*=edge_fade*edge_fade*(3-2*edge_fade)
+    for i in range(4):
+        plate=tray(folder,data['area'],i)
+        sub=plate.crop((a,b,a+w*2,b+h*2)).resize((w,h),BOX)
+        col=np.asarray(sub,dtype=float)
+        tone=col.mean(axis=2,keepdims=True)
+        tone_ref=[103,116,112,174][i]
+        wash=(tone-tone_ref)*.35+(col-tone)*.27
+        color=np.clip(wash+np.array([49,53,55]),16,101)
+        color+=outlet[:,:,None]*np.array([23,17,7])
+        color=fixed+(color-fixed)*grade[:,:,None]
+        color*=(1.-dark)[:,:,None]
+        color[inside,:]=fixed
+        shade=Image.fromarray(np.round(color).astype(np.uint8))
+        shade.save(RUNTIME/(key+'-'+str(i)+'.webp'),quality=94,method=4)
+if __name__=='__main__':
+    p=argparse.ArgumentParser()
+    p.add_argument('source',type=Path,nargs='?')
+    s=p.parse_args()
+    RUNTIME.mkdir(parents=True,exist_ok=True)
+    generate(s.source)

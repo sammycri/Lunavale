@@ -1,0 +1,169 @@
+{
+  "checks": [
+    "Chegar à primavera 4",
+    "Escrita indisponível na montagem",
+    "Sem nomes flutuantes ao chegar",
+    "Amélia conhece a peça de Téo quando ele chega",
+    "Amélia fala dos biscoitos enquanto Téo está a caminho",
+    "Téo reconhece o carteiro presente",
+    "Carta de Gaspar contextualizada após a entrega",
+    "Téo lembra a aula de desenho",
+    "Mesa tem sua própria seleção",
+    "Mesa é o alvo ao centro",
+    "Nome de baltazar oculto a 41",
+    "Só baltazar tem nome quando selecionado",
+    "Nome com contorno na festa",
+    "Ocultar nome durante conversa com baltazar",
+    "Ativar Até mais",
+    "Gesto com ao menos três quadros de baltazar",
+    "Nome de amelia oculto a 41",
+    "Só amelia tem nome quando selecionado",
+    "Nome com contorno na festa",
+    "Ocultar nome durante conversa com amelia",
+    "Ativar Até mais",
+    "Gesto com ao menos três quadros de amelia",
+    "Nome de teo oculto a 41",
+    "Só teo tem nome quando selecionado",
+    "Nome com contorno na festa",
+    "Ocultar nome durante conversa com teo",
+    "Ativar Até mais",
+    "Gesto com ao menos três quadros de teo",
+    "Amélia conhece a ajuda de Célia no turno da tarde",
+    "Célia lembra a primeira colheita",
+    "Nome de celia oculto a 41",
+    "Só celia tem nome quando selecionado",
+    "Nome com contorno na festa",
+    "Ocultar nome durante conversa com celia",
+    "Ativar Até mais",
+    "Gesto com ao menos três quadros de celia",
+    "Após encerramento vale proximidade usual",
+    "Traço usual após encerramento",
+    "Outra região usa regra usual",
+    "Outro dia usa regra usual",
+    "Teclas atingiram os botões esperados"
+  ],
+  "engine": "4.7.2-stable (official)",
+  "errors": [],
+  "failures": [],
+  "input": [
+    {
+      "dt": 0.0166666666666667,
+      "event": "driver_started",
+      "frame": 0,
+      "geometry_inspection": true,
+      "input": "InputEventKey/Mouse -> Input.parse_input_event",
+      "position": [
+        800.0,
+        510.0
+      ],
+      "region": "farm",
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Até mais",
+      "position": [
+        52.0,
+        531.0
+      ],
+      "region": "town",
+      "tabs": 1,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Até mais",
+      "position": [
+        324.0,
+        544.0
+      ],
+      "region": "town",
+      "tabs": 1,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Até mais",
+      "position": [
+        192.0,
+        523.0
+      ],
+      "region": "town",
+      "tabs": 1,
+      "time": 0.0
+    },
+    {
+      "event": "keyboard_button",
+      "frame": 0,
+      "label": "Até mais",
+      "position": [
+        192.0,
+        523.0
+      ],
+      "region": "town",
+      "tabs": 1,
+      "time": 0.0
+    }
+  ],
+  "input_events": 24,
+  "pages": [
+    {
+      "name": "pessoas",
+      "names": [],
+      "pos": [
+        146.0,
+        566.0
+      ],
+      "target": ""
+    },
+    {
+      "name": "alvo_baltazar",
+      "names": [
+        "baltazar"
+      ],
+      "pos": [
+        52.0,
+        531.0
+      ],
+      "target": "baltazar"
+    },
+    {
+      "name": "alvo_amelia",
+      "names": [
+        "amelia"
+      ],
+      "pos": [
+        324.0,
+        544.0
+      ],
+      "target": "amelia"
+    },
+    {
+      "name": "alvo_teo",
+      "names": [
+        "teo"
+      ],
+      "pos": [
+        192.0,
+        523.0
+      ],
+      "target": "teo"
+    },
+    {
+      "name": "alvo_celia",
+      "names": [
+        "celia"
+      ],
+      "pos": [
+        192.0,
+        523.0
+      ],
+      "target": "celia"
+    }
+  ],
+  "scene": "res://scripts/release_campaign.gd",
+  "screen": true
+}

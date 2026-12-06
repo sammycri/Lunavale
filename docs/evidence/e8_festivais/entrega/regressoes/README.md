@@ -1,0 +1,13 @@
+# Regressões da versão integrada
+
+O [relatório final do Windows](final.json) preserva nome, assinatura do roteiro, duração, resultado e mensagens de cada execução. Foram 65, reunindo as 42 execuções da E7, 16 provas de festas, seis de paisagem e a verificação das malhas de movimento da E5. Doze das 42 exercitam os seis perfis específicos de teste em ordem direta e inversa. Os arquivos pessoais ficaram fora do ensaio. Não houve falha nem aviso de recurso retido. O [registro completo](final.json.gz) contém as mensagens de saída dos processos, identificadas pelo nome. A prova longa do calendário é separada. Os números descrevem a bateria escolhida para as mudanças da E8.
+
+O [relatório Linux](linux.json) cobre dez ensaios gráficos na Godot 4.7.2 com Mesa llvmpipe, em Linux no WSL. Inclui 526 verificações de arquitetura, 3.036 dos lugares das festas, 1.779 da luz e seu inventário, uma visita ao Correio com 2.652 entradas, 225 arranjos das bancas, terreno, mobília, santuários, minas e mata. Todos concluíram. A renderização por software serve à verificação funcional. Os tempos desse ambiente não representam o desempenho de uma GPU física. Veja também a [distribuição em Chrome e Android](../../paisagem/portatil/atual/README.md).
+
+## O que falhou nas primeiras rodadas
+
+Na [rodada inicial](inicial.json), uma retomada durante a queda de uma árvore falhou. A repetição isolada e as rodadas seguintes passaram. Acrescentamos informações de diagnóstico, e a causa da falha isolada permanece incerta. A [saída da falha](inicial.json.gz) foi mantida.
+
+Na [rodada intermediária](intermediaria.json), a medição da bifurcação em Verdelume excedeu o limite de tempo de quadro com outras sessões abertas. O processo da praça ultrapassou o limite de 260 segundos. A estante falhou em sete contatos, porque o roteiro reutilizava o centro da primeira casa na ampliação. A prova foi corrigida para obter a posição da planta ativa. Uma [verificação independente da estante](../../paisagem/interiores/validacao/estante/estante.json) percorreu os 12.678 pixels opacos e acionou o móvel pelas extremidades. As três provas passaram na bateria final, com a partida longa em paralelo. Nenhum limite de desempenho foi relaxado. [Mensagens das falhas](intermediaria.json.gz).
+
+Para reproduzir no Windows, use o [condutor](../campanha.py) com o executável de console da Godot 4.7.2, uma pasta de saída própria e os nomes de testes incluídos em `final.json`. O parâmetro `test_e7_*.gd` já inclui os perfis múltiplos. A pasta de dados é temporária e específica por teste. Para as provas Linux, use um perfil isolado e uma saída gráfica como nas [capturas de referência](../../base/README.md).

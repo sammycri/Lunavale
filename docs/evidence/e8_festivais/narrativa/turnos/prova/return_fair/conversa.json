@@ -1,0 +1,392 @@
+{
+  "id": "return_fair",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 95,
+  "events": 106,
+  "poses": 12,
+  "dialogue_pages": [
+    {
+      "id": "return_fair",
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Por que os amassados?",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "montagem_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Esse morango é pra quem chegar primeiro. Até a feira abrir, a escolha ainda pode mudar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "E se soltar?",
+        "Até mais"
+      ],
+      "name": "montagem_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Esse rebite segura. A prova é encher a cesta e levar até a banca.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "arrival": {
+        "bento": true,
+        "celia": true
+      },
+      "mesh": {
+        "bento": {
+          "at": [
+            642.0,
+            609.0
+          ],
+          "conflicts": {},
+          "open": 113,
+          "person": 113,
+          "south": true,
+          "wanted": [
+            642.0,
+            609.0
+          ]
+        },
+        "celia": {
+          "at": [
+            810.0,
+            580.0
+          ],
+          "conflicts": {},
+          "open": 113,
+          "person": 113,
+          "south": true,
+          "wanted": [
+            810.0,
+            580.0
+          ]
+        }
+      },
+      "minute": 571
+    },
+    {
+      "buttons": [
+        "×",
+        "Por que os amassados?",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "fala_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Segura a cesta por baixo quando trouxer. Tem morango que chega de cabeça pra baixo, todo amassadinho. Esses são meus.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Pela manhã ponho esses no fundo da chaleira com um pingo d’água. O cheiro faz a rua inteira perguntar se tem feira de novo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "E se soltar?",
+        "Até mais"
+      ],
+      "name": "fala_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Se a alça ranger, larga a cesta comigo. O fundo eu já conferi.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Se soltar, eu volto com você até onde soltou. Cesta, verdura, rebite. A gente traz tudo de uma vez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Por que os amassados?",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "obra_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Ficou tudo arrumado tão bonito que uma menina pediu licença pra pegar um morango. Eu dei dois.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Pela manhã ponho esses no fundo da chaleira com um pingo d’água. O cheiro faz a rua inteira perguntar se tem feira de novo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "E se soltar?",
+        "Até mais"
+      ],
+      "name": "obra_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Você trouxe as três. Eu fiquei olhando a alça o caminho inteiro. Agora já posso olhar os morangos.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Se soltar, eu volto com você até onde soltou. Cesta, verdura, rebite. A gente traz tudo de uma vez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Alguém sentiu o cheiro?",
+        "Até mais"
+      ],
+      "name": "lembrança_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Passei a água quente nos morangos da feira. O fundo da chaleira ficou cor-de-rosa. Deixei assim.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Um menino parou no portão com a caneca na mão. Disse que era pra mãe. Lambi a colher enquanto ele tomava.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "Tantos assim?",
+        "Até mais"
+      ],
+      "name": "lembrança_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "A cesta que você trouxe voltou debaixo do meu braço. Na oficina, já tá cheia de prego.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Sobrou um canto pro meu almoço. Ontem só fui lembrar dele quando a última cesta passou.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Por que os amassados?",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "edição_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "As três cestas que você trouxe voltaram vazias. Olha o que veio nelas desta vez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "E se soltar?",
+        "Até mais"
+      ],
+      "name": "edição_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "O peso das suas cestas arredondou a madeira bem aqui. Agora cabe na mão.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Por que os amassados?",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Pode escolher a primeira cesta. Gosto quando as cores mudam de lugar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "E se soltar?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Botei um rebite em cada alça. Pode vir pelo lado da ladeira sem medo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Por que os amassados?",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "frente_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Segura a cesta por baixo quando trouxer. Tem morango que chega de cabeça pra baixo, todo amassadinho. Esses são meus.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_postos.png",
+      "kind": "scene",
+      "minute": 571,
+      "present": [
+        "celia",
+        "bento"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 571,
+      "present": [
+        "celia",
+        "bento"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        810.0,
+        580.0
+      ],
+      "id": "celia_fair",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.55,
+        0.26,
+        0.19,
+        1.09,
+        0.37,
+        0.26
+      ]
+    },
+    {
+      "foot": [
+        642.0,
+        609.0
+      ],
+      "id": "bento_fair",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.87,
+        0.19,
+        0.26,
+        0.63,
+        0.36,
+        0.25
+      ]
+    }
+  ],
+  "trip_checks": 183,
+  "slots": 36,
+  "disk_reload": 6,
+  "closest": 170.484603881836,
+  "atlas_sha256": "eba04201c203c31bee8239cfd4d51de4ba13d01c89fe1fddf059caa7ef1387a2"
+}

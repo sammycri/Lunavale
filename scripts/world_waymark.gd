@@ -29,26 +29,32 @@ static func draw_waymark(canvas: CanvasItem, at: Vector2, mark: Dictionary, opac
 	var varnish := Color(mark.get("varnish", default_color))
 	var grain := Color("b39365") if shore else Color("ac8052")
 	var mark_color := Color("f2d6a2")
-	if not mark.get("mounted", false):
-		canvas.draw_rect(Rect2(at + Vector2(-8, -3), Vector2(17, 5)), Color("382d2852"))
-		canvas.draw_rect(Rect2(at + Vector2(-4, -21), Vector2(8, 21)), Color("413228"))
-		canvas.draw_rect(Rect2(at + Vector2(-3, -20), Vector2(3, 17)), grain.darkened(0.21))
-		canvas.draw_rect(Rect2(at + Vector2(-4, -5), Vector2(8, 3)), Color("777569"))
-	var edge := PackedVector2Array([board.position + Vector2(0, 3), board.position + Vector2(4, 0),
-		Vector2(board.end.x - 4, board.position.y), Vector2(board.end.x, board.position.y + 4),
-		board.end - Vector2(0, 4), board.end - Vector2(4, 0),
-		Vector2(board.position.x + 4, board.end.y), Vector2(board.position.x, board.end.y - 4)])
-	canvas.draw_colored_polygon(edge, Color("3d3129"))
-	canvas.draw_rect(board.grow_individual(-3, -2, -3, -2), grain)
-	canvas.draw_rect(board.grow_individual(-4, -5, -4, -4), varnish)
-	canvas.draw_line(board.position + Vector2(5, 6), Vector2(board.end.x - 6, board.position.y + 6),
-		varnish.lightened(0.22))
-	canvas.draw_line(board.position + Vector2(7, 17), board.end - Vector2(7, 5), varnish.darkened(0.26))
-	canvas.draw_rect(Rect2(board.position + Vector2(6, 2), Vector2(8, 1)), grain.lightened(0.26))
-	canvas.draw_rect(Rect2(board.end - Vector2(14, 3), Vector2(9, 1)), grain.darkened(0.22))
-	for side: float in [board.position.x + 2, board.end.x - 3]:
-		canvas.draw_rect(Rect2(Vector2(side, icon_center.y - 1), Vector2(2, 2)), Color("d8b476"))
-	if mark.has("arrows"):
+	var world: Variant = canvas.get("world")
+	if world is Node2D and world.has_method("use_painted_signs") and world.use_painted_signs():
+		icon_center = world.draw_painted_sign(canvas,at,mark)
+	else:
+		if not mark.get("mounted", false):
+			canvas.draw_rect(Rect2(at + Vector2(-8, -3), Vector2(17, 5)), Color("382d2852"))
+			canvas.draw_rect(Rect2(at + Vector2(-4, -21), Vector2(8, 21)), Color("413228"))
+			canvas.draw_rect(Rect2(at + Vector2(-3, -20), Vector2(3, 17)), grain.darkened(0.21))
+			canvas.draw_rect(Rect2(at + Vector2(-4, -5), Vector2(8, 3)), Color("777569"))
+		var edge := PackedVector2Array([board.position + Vector2(0, 3), board.position + Vector2(4, 0),
+			Vector2(board.end.x - 4, board.position.y), Vector2(board.end.x, board.position.y + 4),
+			board.end - Vector2(0, 4), board.end - Vector2(4, 0),
+			Vector2(board.position.x + 4, board.end.y), Vector2(board.position.x, board.end.y - 4)])
+		canvas.draw_colored_polygon(edge, Color("3d3129"))
+		canvas.draw_rect(board.grow_individual(-3, -2, -3, -2), grain)
+		canvas.draw_rect(board.grow_individual(-4, -5, -4, -4), varnish)
+		canvas.draw_line(board.position + Vector2(5, 6), Vector2(board.end.x - 6, board.position.y + 6),
+			varnish.lightened(0.22))
+		canvas.draw_line(board.position + Vector2(7, 17), board.end - Vector2(7, 5), varnish.darkened(0.26))
+		canvas.draw_rect(Rect2(board.position + Vector2(6, 2), Vector2(8, 1)), grain.lightened(0.26))
+		canvas.draw_rect(Rect2(board.end - Vector2(14, 3), Vector2(9, 1)), grain.darkened(0.22))
+		for side: float in [board.position.x + 2, board.end.x - 3]:
+			canvas.draw_rect(Rect2(Vector2(side, icon_center.y - 1), Vector2(2, 2)), Color("d8b476"))
+	if world is Node2D and world.has_method("draw_local_symbol") and world.draw_local_symbol(canvas,icon_center,mark):
+		pass
+	elif mark.has("arrows"):
 		var arrows: Array[Vector2] = mark.arrows
 		for index: int in arrows.size():
 			var position := icon_center + Vector2((float(index) - (arrows.size() - 1) * 0.5) * 9.0, 0)
@@ -168,6 +174,8 @@ static func draw_route_post(canvas: CanvasItem, at: Vector2, names: Array[String
 	var opacity := waymark_opacity(actor, mark)
 	if opacity > 0.0 and not inscription_visible(canvas, caption_bounds(at, mark, actor)):
 		opacity = 0.0
+	var world:Variant=canvas.get("world")
+	if world is Node2D and world.has_method("stage_route") and world.stage_route(at,mark,opacity):return
 	draw_waymark(canvas, at, mark, opacity, actor)
 
 static func draw_inscription(canvas: CanvasItem, board: Rect2, origin: Vector2, label: String, width: float,

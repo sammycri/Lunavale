@@ -14,6 +14,7 @@ const FarmHen := preload("res://scripts/farm_hen.gd")
 const ValeWeather := preload("res://scripts/vale_weather.gd")
 const FieldExhibits := preload("res://scripts/e4_field_exhibits.gd")
 const HomeDecor := preload("res://scripts/e4_home_decor.gd")
+const FestivalLedger := preload("res://scripts/festivals/ledger.gd")
 const ToolRules = preload("res://scripts/tool_action_rules.gd")
 const Social = preload("res://scripts/social_catalog.gd")
 const DungeonState = preload("res://scripts/dungeon_persistence.gd")
@@ -80,6 +81,7 @@ var equipment_levels: Dictionary = {}
 var inventory_order: Array = []
 var house_level: int = 0
 var home_decor: Dictionary = {}
+var _festival_book := FestivalLedger.new()
 var animal: bool = false
 var animal_fed: bool = false
 var pet: bool = false
@@ -113,17 +115,17 @@ const GEAR_UPGRADES := {
 }
 const PREVIEW_RESIDENT_AREAS := {
 	"celia": ["town", "celia_house"],
-	"bento": ["town", "bento_workshop"],
+	"bento": ["town", "bento_workshop", "stone"],
 	"iara": ["lake", "iara_shop", "lake_sisters_home"],
 	"nilo": ["town", "nilo_shop"],
 	"flora": ["grove", "flora_conservatory"],
 	"otavio": ["stone", "otavio_station", "quarry_boarding_house"],
 	"rony": ["marsh", "rony_shelter", "forest", "town", "stone"],
 	"ema": ["marsh", "marsh_house", "ema_home"],
-	"dora": ["town", "dora_kitchen"],
+	"dora": ["town", "dora_kitchen", "forest", "marsh"],
 	"mara": ["stone", "mara_workshop"],
 	"amelia": ["town", "amelia_archive", "amelia_home"],
-	"lia": ["forest", "lia_field_room"],
+	"lia": ["forest", "lia_field_room", "grove"],
 	"nara": ["lake", "lake_boat_workshop", "lake_sisters_home"],
 	"gaspar": ["lake", "lake_boat_workshop", "lake_tavern"],
 	"sora": ["lake", "sora_observatory"],
@@ -133,9 +135,9 @@ const PREVIEW_RESIDENT_AREAS := {
 	"caio": ["grove", "verdelume_apiary"],
 	"ines": ["grove", "verdelume_apiary", "ines_home"],
 	"teo": ["town", "community_school", "amelia_archive", "dora_kitchen"],
-	"sol": ["forest", "sol_shelter", "town", "lake"],
+	"sol": ["forest", "sol_shelter", "town", "lake", "grove"],
 	"baltazar": ["town", "lunavale_post", "lake"],
-	"clovis": ["clovis_workshop"],
+	"clovis": ["stone", "clovis_workshop"],
 }
 var rng := RandomNumberGenerator.new()
 
@@ -187,6 +189,7 @@ func new_game() -> void:
 	inventory_order = []
 	house_level = 0
 	home_decor = {}
+	_festival_book.install({})
 	animal = false
 	animal_fed = false
 	pet = false
@@ -481,10 +484,15 @@ func buy(item: String, amount: int, price: int) -> bool:
 	changed.emit()
 	return true
 
-func sell(item: String, amount: int = 1) -> bool:
-	if item in ["old_chip", "pet_token"] or amount<1 or amount>count(item): return false
+func sellable_units(item:String) -> int:
+	if item in ["old_chip","pet_token"]: return 0
 	var price := int(Content.ITEMS.get(item, {}).get("price", 0))
-	if price<=0 or amount>1000000000 or money>1000000000-price*amount: return false
+	if price<=0:return 0
+	return clampi(int((MAX_COUNT-money)/price),0,mini(MAX_COUNT,count(item)))
+
+func sell(item: String, amount: int = 1) -> bool:
+	if amount<1 or amount>sellable_units(item):return false
+	var price := int(Content.ITEMS[item].price)
 	# Quantity and money are committed together, so observers never see half a sale.
 	inventory[item] = count(item)-amount
 	money += price*amount
@@ -516,6 +524,41 @@ func craft(recipe: String, amount: Variant = 1) -> bool:
 	_apply_xp(str(definition.xp_skill),int(definition.xp)*batches)
 	changed.emit()
 	return true
+
+# All display/history queries are public. Letter queries are separate so a
+# stage, companion or market never receives the player's private reply.
+func festival_display(id: String, date: int = -1) -> Dictionary:
+	return _festival_book.display(id, day if date < 0 else mini(date, day))
+
+func festival_history(id: String) -> Array[Dictionary]:
+	return _festival_book.history(id)
+
+func festival_letter(edition: int, viewer: String = "player") -> Dictionary:
+	return _festival_book.letter(edition, viewer)
+
+func festival_last_letter(before_day: int, viewer: String = "player") -> Dictionary:
+	return _festival_book.last_letter(before_day, viewer)
+
+func festival_letters(viewer: String = "player") -> Array[Dictionary]:
+	return _festival_book.letters(viewer)
+
+func festival_echo_seen(id: String, edition: int, key: String) -> bool:
+	return _festival_book.echo_seen(id, edition, key)
+
+func festival_purchase_reason(id: String, edition: int, kind: String) -> String:
+	return _festival_book.purchase_reason(self, id, edition, kind)
+
+func festival_buy(id: String, edition: int, kind: String, expected_left: int = -1) -> Dictionary:
+	return _festival_book.buy(self, id, edition, kind, expected_left)
+
+func festival_record(id: String, edition: int, result: Dictionary, exhibit: bool = false) -> Dictionary:
+	return _festival_book.record(self, id, edition, result, exhibit)
+
+func festival_write_letter(edition: int, intent: String) -> Dictionary:
+	return _festival_book.write_letter(self, edition, intent)
+
+func festival_read_echo(id: String, edition: int, key: String) -> Dictionary:
+	return _festival_book.read_echo(self, id, edition, key)
 
 func eat(item: String = "stew") -> bool:
 	var food: Dictionary=Recipes.food(item)
@@ -561,7 +604,10 @@ func inventory_positions() -> Array:
 		else:
 			positions.append(item)
 	var columns := DEFAULT_SHORTCUTS.size()
-	positions.resize(mini(positions.size() + columns - posmod(positions.size(), columns), Content.ITEMS.size() + columns * 2))
+	# The satchel begins with three usable rows under its shortcut strap.
+	# More pockets remain available when the collection outgrows this spread.
+	var rounded:=positions.size()+columns-posmod(positions.size(),columns)
+	positions.resize(clampi(rounded,columns*4,Content.ITEMS.size()+columns*2))
 	for index in range(positions.size()):
 		if positions[index] == null:
 			positions[index] = ""
@@ -603,10 +649,15 @@ func upgrade_gear(piece: String) -> bool:
 	changed.emit()
 	return true
 
+const HOUSE_COST:={"wood":10,"stone":6}
+const HOUSE_FEE:=150
+func can_upgrade_house()->bool:
+	return house_level<2 and money>=HOUSE_FEE and _can_consume(HOUSE_COST)
+
 func upgrade_house() -> bool:
-	if house_level >= 2 or money < 150 or not _can_consume({"wood":10,"stone":6}): return false
-	_consume_unchecked({"wood":10,"stone":6})
-	money -= 150
+	if not can_upgrade_house():return false
+	_consume_unchecked(HOUSE_COST)
+	money -= HOUSE_FEE
 	house_level += 1
 	changed.emit()
 	return true
@@ -873,7 +924,8 @@ func farm_action_result(cell: Vector2i, tool: int, seed_id: String = "") -> Dict
 	result.message="Semente plantada • %d dias regados" % int(planting.growth_days) if tool==1 else "Terra preparada" if tool==0 else "Terra regada"
 	return result
 
-func sleep_day() -> void:
+## Bulk calendar preparation for an unpublished tour saves once at arrival.
+func sleep_day(persist: bool = true) -> void:
 	if day>=MAX_DAY:
 		notice.emit("O calendário chegou ao limite desta jornada.")
 		return
@@ -934,7 +986,7 @@ func sleep_day() -> void:
 		notice.emit("Dia %d • Um novo começo. %s" % [day, forecast[weather_kind()]])
 	if not gifts.is_empty(): _commit_reward("daily:"+str(day),{"source":"daily","items":gifts,"money":0},true)
 	changed.emit()
-	save_game()
+	if persist: save_game()
 
 func is_raining() -> bool:
 	return weather_kind() == "rain"
@@ -1765,6 +1817,9 @@ func pack() -> Dictionary:
 		snapshot["woodland_trees"] = woodland_trees.duplicate(true)
 	if not home_decor.is_empty():
 		snapshot["home_decor"] = home_decor
+	var book := _festival_book.pack()
+	if not book.is_empty():
+		snapshot["festival_book"] = book
 	if not preview_save_regions.is_empty() and not preview_resident_positions.is_empty():
 		snapshot["preview_resident_positions"] = preview_resident_positions
 	return snapshot
@@ -1787,6 +1842,7 @@ func _install_validated_save(data: Dictionary) -> bool:
 	farm_sprinklers = migrated.get("farm_sprinklers", {}).duplicate()
 	woodland_trees = migrated.get("woodland_trees", {}).duplicate(true)
 	home_decor = migrated.get("home_decor", {}).duplicate(true)
+	_festival_book.install(migrated.get("festival_book", {}))
 	_refresh_irrigation()
 	preview_resident_positions = migrated.get("preview_resident_positions",{}).duplicate(true)
 	player_pos = Vector2(float(pos[0]), float(pos[1]))
@@ -1946,6 +2002,8 @@ func _validate_save_data(data: Dictionary) -> bool:
 	if data.has("woodland_trees") and (version < SAVE_VERSION or not _valid_woodland(data.woodland_trees, int(data.day))):
 		return false
 	if data.has("home_decor") and (version < SAVE_VERSION or not _valid_home_decor(data.home_decor, int(data.house_level), bool(data.pet))):
+		return false
+	if data.has("festival_book") and (version < SAVE_VERSION or not FestivalLedger.Records.valid(data.festival_book, int(data.day))):
 		return false
 	for tree in range(Farmstead.ORCHARD_SITES.size()):
 		if not _valid_nonnegative_integer(data.flags.get(Farmstead.orchard_harvest_flag(tree), 0), int(data.day)):

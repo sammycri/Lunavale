@@ -1,5 +1,8 @@
 class_name NetMotionFamily
 extends RefCounted
+const ToolResidency = preload("res://scripts/tool_sheet_residency.gd")
+var _signatures: Dictionary = {}
+
 ## Inactive production support for the signed eight-view net.
 ## Rendering and capture share authored registration. The controller owns input,
 ## the live insect snapshot, energy and the single native transaction.
@@ -62,6 +65,9 @@ func configure(raw: Variant, resolver: Callable) -> bool:
 		if decoded.is_empty(): return _fail("net_view:" + view)
 		_views[view] = decoded
 	if used.size() != SOURCE_COUNT: return _fail("net_unused_sources")
+	_signatures.clear()
+	for path: String in raw.source_authority:
+		_signatures[path] = raw.source_authority[path].sha256
 	error = ""
 	return true
 
@@ -222,8 +228,20 @@ func draw_pose(canvas: CanvasItem, pose: Dictionary, tint: Color = Color.WHITE) 
 	if not is_instance_valid(canvas) or not pose.get("valid", false): return false
 	return Render.draw_commands(canvas, Render.resolve_commands(pose.commands, texture), tint)
 
+func archive_diagonal_sheets(cache: Dictionary) -> int:
+	var by_view := {}
+	for view: String in _views:
+		var sources := {}
+		for sample: Dictionary in _views[view].samples:
+			ToolResidency.add_layers(sources, sample.layers)
+		for gear: Dictionary in _views[view].gears:
+			sources[gear.path] = true
+		by_view[view] = sources
+	return ToolResidency.archive(_textures, by_view, _signatures, cache)
+
 func texture(path: String) -> Texture2D:
-	return _textures.get(path) as Texture2D
+	return ToolResidency.fetch(_textures, path)
+
 
 func opening_center(view: String) -> Vector2:
 	if not _views.has(view): return Vector2.INF

@@ -1,4 +1,6 @@
 extends RefCounted
+const ToolResidency = preload("res://scripts/tool_sheet_residency.gd")
+
 ## Production rigid watering presenter; publication is a separate atomic gate.
 ## No Game, input, occupancy, target fitting or review/runtime ancestor dependency.
 const Motion=preload("res://scripts/semantic_motion.gd")
@@ -174,7 +176,21 @@ func configure(profile: Dictionary,resolver: Callable) -> bool:
 			decoded.append(sample)
 		samples[direction]=decoded
 	raw=candidate.duplicate(true);error="";return true
-func texture(path: String) -> Texture2D:return textures.get(path)
+func archive_diagonal_sheets(cache: Dictionary) -> int:
+	if raw.is_empty(): return 0
+	var by_view := {}
+	for view: String in samples:
+		var sources := {}
+		for sample: Dictionary in samples[view]:
+			ToolResidency.add_layers(sources, sample.layers)
+			for tier: String in TIERS:
+				sources[gears[tier][sample.tool.view_id].path] = true
+		by_view[view] = sources
+	return ToolResidency.archive(textures, by_view, raw.source_hashes, cache)
+
+func texture(path: String) -> Texture2D:
+	return ToolResidency.fetch(textures, path)
+
 func prepare(direction: String,phase: float,feet: Vector2,height: float=47.0,tier: int=0) -> Dictionary:
 	if not samples.has(direction) or tier<0 or tier>=4 or not is_finite(phase) or not feet.is_finite() or not is_finite(height) or height<=0:return {"valid":false,"reason_code":"invalid_source_family_request"}
 	var p: float=clampf(phase,0,1)

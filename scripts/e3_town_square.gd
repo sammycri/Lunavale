@@ -32,11 +32,11 @@ const TABLE_APPROACH := TABLE_FOOT + Vector2(0, 22)
 const WELL_COURT := [Vector2(764, 581), Vector2(913, 581), Vector2(933, 628),
 	Vector2(900, 681), Vector2(782, 681), Vector2(751, 636)]
 const SIGNPOSTS := {
-	"town_west_post": {"foot": Vector2(477, 615), "label": "Fazenda", "direction": Vector2.LEFT,
+	"town_west_post": {"foot": Vector2(426, 594), "label": "Fazenda", "direction": Vector2.LEFT,
 		"width": 73, "stones": [Vector2(477, 567), Vector2(146, 544)]},
-	"town_north_post": {"foot": Vector2(682, 241), "label": "Pedra Clara", "direction": Vector2.UP,
+	"town_north_post": {"foot": Vector2(660, 245), "label": "Pedra Clara", "direction": Vector2.UP,
 		"width": 100, "subline": "Mina da Aurora", "stones": [Vector2(641, 266), Vector2(684, 152)]},
-	"town_east_post": {"foot": Vector2(1124, 608), "label": "Lago Sereno", "direction": Vector2.RIGHT,
+	"town_east_post": {"foot": Vector2(1180, 607), "label": "Lago Sereno", "direction": Vector2.RIGHT,
 		"width": 93, "stones": [Vector2(1132, 540), Vector2(1457, 544)]},
 	"town_south_post": {"foot": Vector2(809, 824), "label": "Bosque", "direction": Vector2.DOWN,
 		"width": 72, "stones": [Vector2(765, 814), Vector2(798, 946)]},

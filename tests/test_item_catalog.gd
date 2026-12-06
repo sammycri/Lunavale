@@ -33,7 +33,9 @@ func _run() -> void:
 		var consumed: bool=game.eat(id)
 		_check(consumed==bool(meta.consumable),"Consumable badge disagrees with actual Game.eat: "+id)
 		if consumed:
-			_check(is_equal_approx(game.hp-10.0,float(meta.restore_amount)) and is_equal_approx(game.energy-10.0,float(meta.restore_amount)) and is_equal_approx(game.hunger-10.0,float(meta.restore_amount)),"Restoration metadata disagrees with actual use: "+id)
+			_check(is_equal_approx(game.hp-10.0,float(meta.restore_amount)) and is_equal_approx(game.energy-10.0,float(meta.restore_energy)) and is_equal_approx(game.hunger-10.0,float(meta.restore_hunger)),"Restoration metadata disagrees with actual use: "+id)
+			if not id.ends_with("_food"):
+				_check(meta.restore_amount==meta.restore_energy and meta.restore_amount==meta.restore_hunger,"Changed the strength of an ordinary food: "+id)
 		game.inventory={id:1}
 		game.money=0
 		var sold: bool=game.sell(id)

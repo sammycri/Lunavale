@@ -1,0 +1,2584 @@
+{
+  "post_world": {
+    "source": "post_world_01",
+    "palette": 96,
+    "cell": [
+      160,
+      144
+    ],
+    "anchor": [
+      80,
+      138
+    ],
+    "columns": 2,
+    "sprites": [
+      {
+        "id": "post_open",
+        "cut": [
+          0,
+          0,
+          853,
+          739
+        ],
+        "width": 136
+      },
+      {
+        "id": "post_market",
+        "cut": [
+          853,
+          0,
+          1448,
+          739
+        ],
+        "width": 85
+      },
+      {
+        "id": "post_sleep",
+        "cut": [
+          0,
+          739,
+          853,
+          1086
+        ],
+        "width": 119
+      },
+      {
+        "id": "post_market_sleep",
+        "cut": [
+          853,
+          739,
+          1448,
+          1086
+        ],
+        "width": 81
+      }
+    ]
+  },
+  "post_play": {
+    "packed_width": 310,
+    "palette": 128,
+    "sprites": [
+      {
+        "id": "post_bag_0",
+        "source": "post_bags_01",
+        "cut": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "size": [
+          98,
+          80
+        ],
+        "floor": 225
+      },
+      {
+        "id": "post_bag_1",
+        "source": "post_bags_01",
+        "cut": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "size": [
+          98,
+          80
+        ],
+        "floor": 225
+      },
+      {
+        "id": "post_bag_2",
+        "source": "post_bags_01",
+        "cut": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "size": [
+          98,
+          80
+        ],
+        "floor": 225
+      },
+      {
+        "id": "post_front_0",
+        "source": "post_bags_01",
+        "cut": [
+          0,
+          0,
+          724,
+          724
+        ],
+        "size": [
+          98,
+          80
+        ],
+        "floor": 225,
+        "lip": [
+          [
+            0,
+            0
+          ],
+          [
+            97,
+            0
+          ],
+          [
+            97,
+            8
+          ],
+          [
+            88,
+            13
+          ],
+          [
+            78,
+            17
+          ],
+          [
+            60,
+            19
+          ],
+          [
+            40,
+            19
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "post_front_1",
+        "source": "post_bags_01",
+        "cut": [
+          724,
+          0,
+          1448,
+          724
+        ],
+        "size": [
+          98,
+          80
+        ],
+        "floor": 225,
+        "lip": [
+          [
+            0,
+            0
+          ],
+          [
+            97,
+            0
+          ],
+          [
+            97,
+            8
+          ],
+          [
+            88,
+            13
+          ],
+          [
+            78,
+            17
+          ],
+          [
+            60,
+            19
+          ],
+          [
+            40,
+            19
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "post_front_2",
+        "source": "post_bags_01",
+        "cut": [
+          1448,
+          0,
+          2172,
+          724
+        ],
+        "size": [
+          98,
+          80
+        ],
+        "floor": 225,
+        "lip": [
+          [
+            0,
+            0
+          ],
+          [
+            97,
+            0
+          ],
+          [
+            97,
+            8
+          ],
+          [
+            88,
+            13
+          ],
+          [
+            78,
+            17
+          ],
+          [
+            60,
+            19
+          ],
+          [
+            40,
+            19
+          ],
+          [
+            23,
+            17
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "id": "post_letter",
+        "source": "post_paper_01",
+        "cut": [
+          0,
+          0,
+          845,
+          463
+        ],
+        "size": [
+          120,
+          64
+        ]
+      },
+      {
+        "id": "post_keepsake",
+        "source": "post_paper_01",
+        "cut": [
+          845,
+          0,
+          1695,
+          470
+        ],
+        "size": [
+          192,
+          108
+        ]
+      },
+      {
+        "id": "post_piece",
+        "source": "post_paper_01",
+        "cut": [
+          0,
+          463,
+          845,
+          928
+        ],
+        "width": 76
+      },
+      {
+        "id": "post_food",
+        "source": "post_paper_01",
+        "cut": [
+          845,
+          470,
+          1695,
+          928
+        ],
+        "width": 60
+      },
+      {
+        "id": "post_mark_0",
+        "source": "post_ink_01",
+        "cut": [
+          0,
+          0,
+          510,
+          508
+        ],
+        "size": [
+          26,
+          26
+        ]
+      },
+      {
+        "id": "post_mark_1",
+        "source": "post_ink_01",
+        "cut": [
+          510,
+          0,
+          1020,
+          508
+        ],
+        "size": [
+          26,
+          26
+        ]
+      },
+      {
+        "id": "post_mark_2",
+        "source": "post_ink_01",
+        "cut": [
+          1020,
+          0,
+          1536,
+          508
+        ],
+        "size": [
+          26,
+          26
+        ]
+      },
+      {
+        "id": "post_return",
+        "source": "post_ink_01",
+        "cut": [
+          0,
+          508,
+          510,
+          1024
+        ],
+        "width": 25
+      },
+      {
+        "id": "post_press",
+        "source": "post_ink_01",
+        "cut": [
+          510,
+          508,
+          1020,
+          1024
+        ],
+        "width": 36
+      },
+      {
+        "id": "post_seal",
+        "source": "post_ink_01",
+        "cut": [
+          1020,
+          508,
+          1536,
+          1024
+        ],
+        "width": 26
+      }
+    ]
+  },
+  "post_desk": {
+    "source": "post_desk_02",
+    "palette": 144,
+    "backdrop": [
+      640,
+      256
+    ]
+  },
+  "memory": {
+    "packed_width": 220,
+    "palette": 92,
+    "sprites": [
+      {
+        "id": "memory_ledge",
+        "source": "memory_objects_01",
+        "cut": [
+          0,
+          0,
+          913,
+          510
+        ],
+        "width": 114
+      },
+      {
+        "id": "memory_invite",
+        "source": "memory_objects_01",
+        "cut": [
+          913,
+          0,
+          1536,
+          517
+        ],
+        "width": 35
+      },
+      {
+        "id": "memory_swallow",
+        "source": "memory_objects_01",
+        "cut": [
+          0,
+          510,
+          784,
+          1024
+        ],
+        "width": 41
+      },
+      {
+        "id": "memory_cover",
+        "source": "memory_objects_01",
+        "cut": [
+          784,
+          517,
+          1536,
+          1024
+        ],
+        "width": 68
+      }
+    ]
+  },
+  "memory_spread": {
+    "source": "memory_spread_01",
+    "palette": 116,
+    "backdrop": [
+      640,
+      320
+    ]
+  },
+  "post_street": {
+    "packed_width": 196,
+    "palette": 96,
+    "sprites": [
+      {
+        "id": "post_writing",
+        "source": "post_writing_01",
+        "cut": [
+          0,
+          0,
+          768,
+          512
+        ],
+        "width": 92
+      },
+      {
+        "id": "post_writing_sleep",
+        "source": "post_writing_01",
+        "cut": [
+          768,
+          0,
+          1536,
+          512
+        ],
+        "width": 92
+      },
+      {
+        "id": "post_pennant",
+        "source": "post_writing_01",
+        "cut": [
+          0,
+          512,
+          768,
+          1024
+        ],
+        "width": 14
+      },
+      {
+        "id": "post_basket",
+        "source": "post_writing_01",
+        "cut": [
+          768,
+          512,
+          1536,
+          1024
+        ],
+        "width": 27
+      }
+    ]
+  },
+  "post_yard": {
+    "packed_width": 196,
+    "palette": 88,
+    "sprites": [
+      {
+        "id": "post_cobbles",
+        "source": "post_path_01",
+        "cut": [
+          0,
+          0,
+          996,
+          534
+        ],
+        "width": 126
+      },
+      {
+        "id": "post_steps",
+        "source": "post_path_01",
+        "cut": [
+          996,
+          0,
+          1536,
+          535
+        ],
+        "width": 45
+      },
+      {
+        "id": "post_border",
+        "source": "post_path_01",
+        "cut": [
+          0,
+          535,
+          924,
+          1024
+        ],
+        "width": 91
+      },
+      {
+        "id": "post_stock",
+        "source": "post_path_01",
+        "cut": [
+          924,
+          535,
+          1536,
+          1024
+        ],
+        "width": 26
+      }
+    ]
+  },
+  "post_cups": {
+    "source": "post_cups_01",
+    "palette": 144,
+    "backdrop": [
+      648,
+      216
+    ]
+  },
+  "post_gazebo": {
+    "packed_width": 176,
+    "palette": 92,
+    "sprites": [
+      {
+        "id": "post_roof",
+        "source": "post_gazebo_01",
+        "cut": [
+          0,
+          0,
+          890,
+          887
+        ],
+        "size": [
+          166,
+          149
+        ]
+      },
+      {
+        "id": "post_platform",
+        "source": "post_gazebo_01",
+        "cut": [
+          890,
+          0,
+          1774,
+          887
+        ],
+        "size": [
+          142,
+          72
+        ]
+      }
+    ]
+  },
+  "memory_tags": {
+    "packed_width": 342,
+    "palette": 84,
+    "sprites": [
+      {
+        "id": "memory_tag",
+        "source": "memory_tags_01",
+        "cut": [
+          0,
+          0,
+          1774,
+          255
+        ],
+        "size": [
+          166,
+          42
+        ]
+      },
+      {
+        "id": "memory_selected",
+        "source": "memory_tags_01",
+        "cut": [
+          0,
+          255,
+          1774,
+          458
+        ],
+        "size": [
+          166,
+          42
+        ]
+      },
+      {
+        "id": "memory_rail",
+        "source": "memory_tags_01",
+        "cut": [
+          0,
+          458,
+          1774,
+          662
+        ],
+        "size": [
+          332,
+          56
+        ]
+      },
+      {
+        "id": "memory_mount",
+        "source": "memory_tags_01",
+        "cut": [
+          0,
+          662,
+          1774,
+          887
+        ],
+        "size": [
+          216,
+          40
+        ]
+      }
+    ]
+  },
+  "linen_world": {
+    "packed_width": 240,
+    "palette": 110,
+    "sprites": [
+      {
+        "id": "linen_open",
+        "source": "linen_world_01",
+        "cut": [
+          0,
+          0,
+          830,
+          558
+        ],
+        "width": 132
+      },
+      {
+        "id": "linen_market",
+        "source": "linen_world_01",
+        "cut": [
+          830,
+          0,
+          1448,
+          558
+        ],
+        "width": 71
+      },
+      {
+        "id": "linen_sleep",
+        "source": "linen_world_01",
+        "cut": [
+          0,
+          558,
+          830,
+          1086
+        ],
+        "width": 132
+      },
+      {
+        "id": "linen_market_sleep",
+        "source": "linen_world_01",
+        "cut": [
+          830,
+          558,
+          1448,
+          1086
+        ],
+        "width": 71
+      }
+    ]
+  },
+  "linen_desk": {
+    "source": "linen_desk_01",
+    "backdrop": [
+      640,
+      256
+    ],
+    "palette": 128
+  },
+  "linen_work": {
+    "packed_width": 340,
+    "palette": 152,
+    "sprites": [
+      {
+        "id": "linen_cloth",
+        "source": "linen_tools_01",
+        "cut": [
+          0,
+          0,
+          1536,
+          628
+        ],
+        "size": [
+          336,
+          168
+        ]
+      },
+      {
+        "id": "linen_press",
+        "source": "linen_tools_01",
+        "cut": [
+          0,
+          628,
+          688,
+          1024
+        ],
+        "size": [
+          76,
+          44
+        ]
+      },
+      {
+        "id": "linen_pin",
+        "source": "linen_tools_01",
+        "cut": [
+          688,
+          628,
+          988,
+          1024
+        ],
+        "size": [
+          11,
+          32
+        ]
+      },
+      {
+        "id": "linen_block",
+        "source": "linen_tools_01",
+        "cut": [
+          988,
+          628,
+          1536,
+          1024
+        ],
+        "width": 41
+      },
+      {
+        "id": "linen_leaf_0",
+        "source": "linen_leaves_01",
+        "cut": [
+          0,
+          0,
+          624,
+          626
+        ],
+        "size": [
+          37,
+          46
+        ]
+      },
+      {
+        "id": "linen_leaf_1",
+        "source": "linen_leaves_01",
+        "cut": [
+          624,
+          0,
+          1254,
+          626
+        ],
+        "size": [
+          43,
+          46
+        ]
+      },
+      {
+        "id": "linen_leaf_2",
+        "source": "linen_leaves_01",
+        "cut": [
+          0,
+          626,
+          624,
+          1254
+        ],
+        "size": [
+          36,
+          46
+        ]
+      },
+      {
+        "id": "linen_leaf_3",
+        "source": "linen_leaves_01",
+        "cut": [
+          624,
+          626,
+          1254,
+          1254
+        ],
+        "size": [
+          47,
+          46
+        ]
+      },
+      {
+        "id": "linen_print_0",
+        "source": "linen_leaves_01",
+        "cut": [
+          0,
+          0,
+          624,
+          626
+        ],
+        "size": [
+          37,
+          46
+        ],
+        "ink": [
+          "284d3c",
+          "498365",
+          "77a775"
+        ]
+      },
+      {
+        "id": "linen_print_1",
+        "source": "linen_leaves_01",
+        "cut": [
+          624,
+          0,
+          1254,
+          626
+        ],
+        "size": [
+          43,
+          46
+        ],
+        "ink": [
+          "9c4d1d",
+          "bd7825",
+          "d19c49"
+        ]
+      },
+      {
+        "id": "linen_print_2",
+        "source": "linen_leaves_01",
+        "cut": [
+          0,
+          626,
+          624,
+          1254
+        ],
+        "size": [
+          36,
+          46
+        ],
+        "ink": [
+          "254664",
+          "45688a",
+          "698eaf"
+        ]
+      },
+      {
+        "id": "linen_print_3",
+        "source": "linen_leaves_01",
+        "cut": [
+          624,
+          626,
+          1254,
+          1254
+        ],
+        "size": [
+          47,
+          46
+        ],
+        "ink": [
+          "843c3a",
+          "b25951",
+          "cb8170"
+        ]
+      }
+    ]
+  },
+  "linen_goods": {
+    "packed_width": 206,
+    "palette": 106,
+    "sprites": [
+      {
+        "id": "linen_keepsake",
+        "source": "linen_goods_01",
+        "cut": [
+          0,
+          0,
+          699,
+          630
+        ],
+        "width": 88
+      },
+      {
+        "id": "linen_piece",
+        "source": "linen_goods_01",
+        "cut": [
+          699,
+          0,
+          1312,
+          588
+        ],
+        "width": 74
+      },
+      {
+        "id": "linen_food",
+        "source": "linen_goods_01",
+        "cut": [
+          0,
+          624,
+          650,
+          1199
+        ],
+        "width": 71
+      },
+      {
+        "id": "linen_dyes",
+        "source": "linen_goods_01",
+        "cut": [
+          650,
+          585,
+          1312,
+          1199
+        ],
+        "width": 64
+      }
+    ]
+  },
+  "linen_line": {
+    "packed_width": 224,
+    "palette": 116,
+    "sprites": [
+      {
+        "id": "linen_pole",
+        "source": "linen_line_01",
+        "cut": [
+          0,
+          0,
+          477,
+          574
+        ],
+        "size": [
+          19,
+          90
+        ]
+      },
+      {
+        "id": "linen_hanging_blue",
+        "source": "linen_line_01",
+        "cut": [
+          477,
+          0,
+          951,
+          574
+        ],
+        "size": [
+          28,
+          47
+        ]
+      },
+      {
+        "id": "linen_hanging_cream",
+        "source": "linen_line_01",
+        "cut": [
+          951,
+          0,
+          1536,
+          574
+        ],
+        "size": [
+          44,
+          29
+        ]
+      },
+      {
+        "id": "linen_pot",
+        "source": "linen_line_01",
+        "cut": [
+          0,
+          574,
+          419,
+          1024
+        ],
+        "width": 31
+      },
+      {
+        "id": "linen_rug",
+        "source": "linen_line_01",
+        "cut": [
+          419,
+          574,
+          1004,
+          1024
+        ],
+        "size": [
+          141,
+          48
+        ]
+      },
+      {
+        "id": "linen_herbs",
+        "source": "linen_line_01",
+        "cut": [
+          1004,
+          574,
+          1536,
+          1024
+        ],
+        "width": 77
+      }
+    ]
+  },
+  "trad_feira_world": {
+    "source": "../../tradicoes/originais/feira_01",
+    "packed_width": 256,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "old_market",
+        "cut": [
+          0,
+          0,
+          627,
+          439
+        ],
+        "width": 119
+      },
+      {
+        "id": "old_stand",
+        "cut": [
+          627,
+          0,
+          1254,
+          439
+        ],
+        "width": 63
+      },
+      {
+        "id": "old_turnips",
+        "cut": [
+          0,
+          439,
+          627,
+          813
+        ],
+        "width": 74
+      },
+      {
+        "id": "old_carrots",
+        "cut": [
+          627,
+          439,
+          1254,
+          813
+        ],
+        "width": 74
+      },
+      {
+        "id": "old_berries",
+        "cut": [
+          0,
+          813,
+          627,
+          1254
+        ],
+        "width": 74
+      },
+      {
+        "id": "old_banner",
+        "cut": [
+          627,
+          813,
+          1254,
+          1254
+        ],
+        "width": 32
+      }
+    ]
+  },
+  "trad_luzes_world": {
+    "source": "../../tradicoes/originais/luzes_01",
+    "packed_width": 256,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "old_lighter",
+        "cut": [
+          0,
+          0,
+          627,
+          427
+        ],
+        "width": 60
+      },
+      {
+        "id": "old_lamp",
+        "cut": [
+          627,
+          0,
+          1254,
+          427
+        ],
+        "width": 29
+      },
+      {
+        "id": "old_wick",
+        "cut": [
+          0,
+          427,
+          627,
+          806
+        ],
+        "width": 24
+      },
+      {
+        "id": "old_float",
+        "cut": [
+          627,
+          427,
+          1254,
+          806
+        ],
+        "width": 12
+      },
+      {
+        "id": "old_fish",
+        "cut": [
+          0,
+          806,
+          627,
+          1254
+        ],
+        "width": 44
+      },
+      {
+        "id": "old_paper",
+        "cut": [
+          627,
+          806,
+          1254,
+          1254
+        ],
+        "width": 67
+      }
+    ]
+  },
+  "trad_vigilia_world": {
+    "source": "../../tradicoes/originais/vigilia_01",
+    "packed_width": 256,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "old_desk",
+        "cut": [
+          0,
+          0,
+          627,
+          440
+        ],
+        "width": 78
+      },
+      {
+        "id": "old_rushes",
+        "cut": [
+          627,
+          0,
+          1254,
+          440
+        ],
+        "width": 40
+      },
+      {
+        "id": "old_firefly",
+        "cut": [
+          0,
+          440,
+          627,
+          787
+        ],
+        "width": 38
+      },
+      {
+        "id": "old_beetle",
+        "cut": [
+          627,
+          440,
+          1254,
+          787
+        ],
+        "width": 46
+      },
+      {
+        "id": "old_dragonfly",
+        "cut": [
+          0,
+          787,
+          627,
+          1254
+        ],
+        "width": 62
+      },
+      {
+        "id": "old_book",
+        "cut": [
+          627,
+          787,
+          1254,
+          1254
+        ],
+        "size": [
+          182,
+          115
+        ]
+      }
+    ]
+  },
+  "trad_raizes_world": {
+    "source": "../../tradicoes/originais/raizes_01",
+    "packed_width": 256,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "old_greenhouse",
+        "cut": [
+          0,
+          0,
+          627,
+          448
+        ],
+        "width": 107
+      },
+      {
+        "id": "old_soil",
+        "cut": [
+          627,
+          0,
+          1254,
+          448
+        ],
+        "width": 126
+      },
+      {
+        "id": "old_jade",
+        "cut": [
+          0,
+          448,
+          627,
+          841
+        ],
+        "width": 38
+      },
+      {
+        "id": "old_russet",
+        "cut": [
+          627,
+          448,
+          1254,
+          841
+        ],
+        "width": 44
+      },
+      {
+        "id": "old_silver",
+        "cut": [
+          0,
+          841,
+          627,
+          1254
+        ],
+        "width": 40
+      },
+      {
+        "id": "old_spade",
+        "cut": [
+          627,
+          841,
+          1254,
+          1254
+        ],
+        "width": 51
+      }
+    ]
+  },
+  "trad_maos_world": {
+    "source": "../../tradicoes/originais/maos_02",
+    "packed_width": 256,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "old_reach",
+        "cut": [
+          0,
+          0,
+          332,
+          1254
+        ],
+        "width": 38
+      },
+      {
+        "id": "old_grip",
+        "cut": [
+          332,
+          0,
+          620,
+          1254
+        ],
+        "width": 35
+      },
+      {
+        "id": "old_pinch",
+        "cut": [
+          620,
+          0,
+          921,
+          1254
+        ],
+        "width": 36
+      },
+      {
+        "id": "old_hold",
+        "cut": [
+          921,
+          0,
+          1254,
+          1254
+        ],
+        "width": 38
+      }
+    ]
+  },
+  "old_backdrops": {
+    "source": "../../tradicoes/originais/fundos_01",
+    "backdrop": [
+      384,
+      576
+    ],
+    "palette": 192
+  },
+  "trad_signs_world": {
+    "source": "../../tradicoes/originais/placas_01",
+    "packed_width": 256,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "old_sign_fair",
+        "cut": [
+          0,
+          0,
+          627,
+          612
+        ],
+        "width": 45
+      },
+      {
+        "id": "old_sign_lights",
+        "cut": [
+          627,
+          0,
+          1254,
+          612
+        ],
+        "width": 45
+      },
+      {
+        "id": "old_sign_vigil",
+        "cut": [
+          0,
+          612,
+          627,
+          1254
+        ],
+        "width": 45
+      },
+      {
+        "id": "old_sign_roots",
+        "cut": [
+          627,
+          612,
+          1254,
+          1254
+        ],
+        "width": 45
+      }
+    ]
+  },
+  "boats_world": {
+    "packed_width": 207,
+    "palette": 118,
+    "sprites": [
+      {
+        "id": "boats_open",
+        "source": "boats_world_01",
+        "cut": [
+          0,
+          0,
+          746,
+          690
+        ],
+        "width": 118
+      },
+      {
+        "id": "boats_market",
+        "source": "boats_world_01",
+        "cut": [
+          746,
+          0,
+          1322,
+          690
+        ],
+        "width": 68
+      },
+      {
+        "id": "boats_sleep",
+        "source": "boats_world_01",
+        "cut": [
+          0,
+          690,
+          746,
+          1190
+        ],
+        "width": 118
+      },
+      {
+        "id": "boats_market_sleep",
+        "source": "boats_world_01",
+        "cut": [
+          746,
+          690,
+          1322,
+          1190
+        ],
+        "width": 68
+      }
+    ]
+  },
+  "boats_channel": {
+    "source": "boats_channel_01",
+    "backdrop": [
+      1152,
+      384
+    ],
+    "palette": 160
+  },
+  "boats_desk": {
+    "source": "boats_desk_01",
+    "backdrop": [
+      640,
+      256
+    ],
+    "palette": 134
+  },
+  "boats_rig": {
+    "packed_width": 190,
+    "palette": 94,
+    "sprites": [
+      {
+        "id": "boats_hull",
+        "source": "boats_rig_01",
+        "cut": [
+          0,
+          0,
+          530,
+          522
+        ],
+        "width": 71
+      },
+      {
+        "id": "boats_sail",
+        "source": "boats_rig_01",
+        "cut": [
+          530,
+          0,
+          1019,
+          522
+        ],
+        "width": 41
+      },
+      {
+        "id": "boats_flag",
+        "source": "boats_rig_01",
+        "cut": [
+          1019,
+          0,
+          1536,
+          522
+        ],
+        "width": 35
+      },
+      {
+        "id": "boats_buoy_0",
+        "source": "boats_rig_01",
+        "cut": [
+          0,
+          522,
+          510,
+          1024
+        ],
+        "width": 23
+      },
+      {
+        "id": "boats_buoy_1",
+        "source": "boats_rig_01",
+        "cut": [
+          510,
+          522,
+          1019,
+          1024
+        ],
+        "width": 23
+      },
+      {
+        "id": "boats_windsock",
+        "source": "boats_rig_01",
+        "cut": [
+          1019,
+          522,
+          1536,
+          1024
+        ],
+        "width": 41
+      }
+    ]
+  },
+  "boats_goods": {
+    "packed_width": 171,
+    "palette": 113,
+    "sprites": [
+      {
+        "id": "boats_keepsake",
+        "source": "boats_goods_01",
+        "cut": [
+          0,
+          0,
+          680,
+          704
+        ],
+        "width": 85
+      },
+      {
+        "id": "boats_piece",
+        "source": "boats_goods_01",
+        "cut": [
+          680,
+          0,
+          1323,
+          704
+        ],
+        "width": 49
+      },
+      {
+        "id": "boats_food",
+        "source": "boats_goods_01",
+        "cut": [
+          0,
+          704,
+          640,
+          1189
+        ],
+        "width": 61
+      },
+      {
+        "id": "boats_cradle",
+        "source": "boats_goods_01",
+        "cut": [
+          640,
+          704,
+          1323,
+          1189
+        ],
+        "width": 79
+      }
+    ]
+  },
+  "boats_landing": {
+    "packed_width": 185,
+    "palette": 125,
+    "sprites": [
+      {
+        "id": "boats_rail",
+        "source": "boats_landing_01",
+        "cut": [
+          0,
+          0,
+          865,
+          504
+        ],
+        "width": 104
+      },
+      {
+        "id": "boats_rush",
+        "source": "boats_landing_01",
+        "cut": [
+          865,
+          0,
+          1536,
+          504
+        ],
+        "width": 69
+      },
+      {
+        "id": "boats_shingle",
+        "source": "boats_landing_01",
+        "cut": [
+          0,
+          504,
+          918,
+          1024
+        ],
+        "width": 99
+      },
+      {
+        "id": "boats_cleat",
+        "source": "boats_landing_01",
+        "cut": [
+          918,
+          504,
+          1536,
+          1024
+        ],
+        "width": 20
+      }
+    ]
+  },
+  "stones_world": {
+    "packed_width": 210,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "stones_open",
+        "source": "stones_world_01",
+        "cut": [
+          0,
+          0,
+          819,
+          540
+        ],
+        "width": 122
+      },
+      {
+        "id": "stones_market",
+        "source": "stones_world_01",
+        "cut": [
+          819,
+          0,
+          1448,
+          540
+        ],
+        "width": 78
+      },
+      {
+        "id": "stones_sleep",
+        "source": "stones_world_01",
+        "cut": [
+          0,
+          540,
+          819,
+          1086
+        ],
+        "width": 116
+      },
+      {
+        "id": "stones_market_sleep",
+        "source": "stones_world_01",
+        "cut": [
+          819,
+          540,
+          1448,
+          1086
+        ],
+        "width": 78
+      }
+    ]
+  },
+  "stones_desk": {
+    "source": "stones_desk_01",
+    "backdrop": [
+      640,
+      256
+    ],
+    "palette": 118
+  },
+  "stones_keys": {
+    "packed_width": 212,
+    "palette": 130,
+    "sprites": [
+      {
+        "id": "stones_slab_1",
+        "source": "stones_keys_01",
+        "cut": [
+          0,
+          40,
+          536,
+          505
+        ],
+        "width": 90,
+        "island": [
+          220,
+          355
+        ]
+      },
+      {
+        "id": "stones_slab_2",
+        "source": "stones_keys_01",
+        "cut": [
+          538,
+          20,
+          970,
+          505
+        ],
+        "width": 66,
+        "island": [
+          768,
+          372
+        ]
+      },
+      {
+        "id": "stones_slab_3",
+        "source": "stones_keys_01",
+        "cut": [
+          976,
+          30,
+          1536,
+          505
+        ],
+        "width": 92,
+        "island": [
+          1310,
+          370
+        ]
+      },
+      {
+        "id": "stones_mallet",
+        "source": "stones_keys_01",
+        "cut": [
+          0,
+          530,
+          482,
+          1000
+        ],
+        "width": 62,
+        "island": [
+          116,
+          684
+        ]
+      },
+      {
+        "id": "stones_pad",
+        "source": "stones_keys_01",
+        "cut": [
+          480,
+          520,
+          999,
+          990
+        ],
+        "width": 101,
+        "island": [
+          730,
+          766
+        ]
+      },
+      {
+        "id": "stones_rest",
+        "source": "stones_keys_01",
+        "cut": [
+          1020,
+          520,
+          1536,
+          990
+        ],
+        "width": 64,
+        "island": [
+          1295,
+          800
+        ]
+      }
+    ]
+  },
+  "stones_goods": {
+    "packed_width": 191,
+    "palette": 108,
+    "sprites": [
+      {
+        "id": "stones_keepsake",
+        "source": "stones_goods_01",
+        "cut": [
+          0,
+          0,
+          721,
+          537
+        ],
+        "width": 125
+      },
+      {
+        "id": "stones_piece",
+        "source": "stones_goods_01",
+        "cut": [
+          721,
+          0,
+          1448,
+          537
+        ],
+        "width": 49
+      },
+      {
+        "id": "stones_food",
+        "source": "stones_goods_01",
+        "cut": [
+          0,
+          537,
+          721,
+          1086
+        ],
+        "width": 65
+      },
+      {
+        "id": "stones_wrap",
+        "source": "stones_goods_01",
+        "cut": [
+          721,
+          537,
+          1448,
+          1086
+        ],
+        "width": 63
+      }
+    ]
+  },
+  "stones_court": {
+    "packed_width": 205,
+    "palette": 111,
+    "sprites": [
+      {
+        "id": "stones_paving",
+        "source": "stones_court_01",
+        "cut": [
+          0,
+          0,
+          721,
+          537
+        ],
+        "width": 143
+      },
+      {
+        "id": "stones_fern",
+        "source": "stones_court_01",
+        "cut": [
+          721,
+          0,
+          1448,
+          537
+        ],
+        "width": 67
+      },
+      {
+        "id": "stones_pillar",
+        "source": "stones_moving_01",
+        "cut": [
+          950,
+          0,
+          1536,
+          518
+        ],
+        "width": 44
+      },
+      {
+        "id": "stones_lamp",
+        "source": "stones_court_01",
+        "cut": [
+          721,
+          537,
+          1448,
+          1086
+        ],
+        "width": 21
+      },
+      {
+        "id": "stones_branch",
+        "source": "stones_moving_01",
+        "cut": [
+          0,
+          0,
+          950,
+          512
+        ],
+        "width": 65
+      },
+      {
+        "id": "stones_hang_0",
+        "source": "stones_moving_01",
+        "cut": [
+          0,
+          522,
+          480,
+          1024
+        ],
+        "width": 10
+      },
+      {
+        "id": "stones_hang_1",
+        "source": "stones_moving_01",
+        "cut": [
+          510,
+          522,
+          1024,
+          1024
+        ],
+        "width": 11
+      },
+      {
+        "id": "stones_hang_2",
+        "source": "stones_moving_01",
+        "cut": [
+          1030,
+          522,
+          1536,
+          1024
+        ],
+        "width": 9
+      }
+    ]
+  },
+  "broth_vessels": {
+    "packed_width": 270,
+    "palette": 150,
+    "sprites": [
+      {
+        "id": "broth_vessel_0",
+        "source": "broth_vessels_01",
+        "cut": [
+          0,
+          0,
+          519,
+          509
+        ],
+        "width": 85
+      },
+      {
+        "id": "broth_vessel_1",
+        "source": "broth_vessels_01",
+        "cut": [
+          519,
+          0,
+          1023,
+          509
+        ],
+        "width": 94
+      },
+      {
+        "id": "broth_vessel_2",
+        "source": "broth_vessels_01",
+        "cut": [
+          1023,
+          0,
+          1536,
+          509
+        ],
+        "width": 82
+      },
+      {
+        "id": "broth_pot",
+        "source": "broth_vessels_01",
+        "cut": [
+          0,
+          509,
+          526,
+          1024
+        ],
+        "width": 129
+      },
+      {
+        "id": "broth_ladle",
+        "source": "broth_vessels_01",
+        "cut": [
+          526,
+          509,
+          1002,
+          1024
+        ],
+        "width": 86
+      },
+      {
+        "id": "broth_pool",
+        "source": "broth_vessels_01",
+        "cut": [
+          1002,
+          509,
+          1536,
+          1024
+        ],
+        "width": 88
+      }
+    ]
+  },
+  "broth_goods": {
+    "packed_width": 218,
+    "palette": 121,
+    "sprites": [
+      {
+        "id": "broth_topping_0",
+        "source": "broth_garnish_01",
+        "cut": [
+          0,
+          0,
+          496,
+          390
+        ],
+        "width": 48
+      },
+      {
+        "id": "broth_topping_1",
+        "source": "broth_garnish_01",
+        "cut": [
+          496,
+          0,
+          1020,
+          390
+        ],
+        "width": 52
+      },
+      {
+        "id": "broth_topping_2",
+        "source": "broth_garnish_01",
+        "cut": [
+          1020,
+          0,
+          1536,
+          390
+        ],
+        "width": 48
+      },
+      {
+        "id": "broth_piece",
+        "source": "broth_garnish_01",
+        "cut": [
+          0,
+          390,
+          496,
+          1024
+        ],
+        "width": 66
+      },
+      {
+        "id": "broth_food",
+        "source": "broth_garnish_01",
+        "cut": [
+          496,
+          390,
+          1020,
+          1024
+        ],
+        "width": 62
+      },
+      {
+        "id": "broth_lamp",
+        "source": "broth_garnish_01",
+        "cut": [
+          1020,
+          390,
+          1536,
+          1024
+        ],
+        "width": 29
+      },
+      {
+        "id": "broth_mat",
+        "source": "broth_garnish_01",
+        "cut": [
+          0,
+          390,
+          496,
+          1024
+        ],
+        "size": [
+          99,
+          58
+        ]
+      },
+      {
+        "id": "broth_keepsake",
+        "source": "broth_vessels_01",
+        "cut": [
+          0,
+          0,
+          519,
+          509
+        ],
+        "width": 85
+      }
+    ]
+  },
+  "broth_desk": {
+    "source": "broth_desk_01",
+    "backdrop": [
+      640,
+      256
+    ],
+    "palette": 128
+  },
+  "broth_world": {
+    "packed_width": 182,
+    "palette": 128,
+    "sprites": [
+      {
+        "id": "broth_open",
+        "source": "broth_world_01",
+        "cut": [
+          0,
+          0,
+          844,
+          552
+        ],
+        "width": 108
+      },
+      {
+        "id": "broth_market",
+        "source": "broth_world_01",
+        "cut": [
+          844,
+          0,
+          1428,
+          552
+        ],
+        "width": 60
+      },
+      {
+        "id": "broth_sleep",
+        "source": "broth_world_01",
+        "cut": [
+          0,
+          552,
+          844,
+          1101
+        ],
+        "width": 108
+      },
+      {
+        "id": "broth_market_sleep",
+        "source": "broth_world_01",
+        "cut": [
+          844,
+          552,
+          1428,
+          1101
+        ],
+        "width": 57
+      }
+    ]
+  },
+  "broth_court": {
+    "packed_width": 214,
+    "palette": 112,
+    "sprites": [
+      {
+        "id": "broth_bench",
+        "source": "broth_yard_01",
+        "cut": [
+          0,
+          0,
+          874,
+          460
+        ],
+        "width": 58
+      },
+      {
+        "id": "broth_reeds",
+        "source": "broth_yard_01",
+        "cut": [
+          874,
+          0,
+          1536,
+          460
+        ],
+        "width": 52
+      },
+      {
+        "id": "broth_hearth",
+        "source": "broth_yard_01",
+        "cut": [
+          0,
+          460,
+          874,
+          1024
+        ],
+        "width": 144
+      },
+      {
+        "id": "broth_logs",
+        "source": "broth_yard_01",
+        "cut": [
+          874,
+          460,
+          1536,
+          1024
+        ],
+        "width": 28
+      },
+      {
+        "id": "broth_hook",
+        "source": "broth_hardware_01",
+        "cut": [
+          0,
+          0,
+          694,
+          560
+        ],
+        "size": [
+          23,
+          72
+        ]
+      },
+      {
+        "id": "broth_lid",
+        "source": "broth_hardware_01",
+        "cut": [
+          702,
+          0,
+          1400,
+          560
+        ],
+        "size": [
+          37,
+          18
+        ]
+      },
+      {
+        "id": "broth_towel",
+        "source": "broth_hardware_01",
+        "cut": [
+          0,
+          560,
+          697,
+          1091
+        ],
+        "width": 17
+      },
+      {
+        "id": "broth_cups",
+        "source": "broth_hardware_01",
+        "cut": [
+          700,
+          560,
+          1400,
+          1091
+        ],
+        "width": 22
+      }
+    ]
+  },
+  "tickets": {
+    "packed_width": 448,
+    "palette": 136,
+    "sprites": [
+      {
+        "id": "linen_invitation",
+        "source": "guest_tickets_01",
+        "cut": [
+          0,
+          0,
+          850,
+          460
+        ],
+        "width": 206
+      },
+      {
+        "id": "boats_invitation",
+        "source": "guest_tickets_01",
+        "cut": [
+          850,
+          0,
+          1703,
+          460
+        ],
+        "width": 206
+      },
+      {
+        "id": "stones_invitation",
+        "source": "guest_tickets_01",
+        "cut": [
+          0,
+          460,
+          850,
+          923
+        ],
+        "width": 206
+      },
+      {
+        "id": "broth_invitation",
+        "source": "guest_tickets_01",
+        "cut": [
+          850,
+          460,
+          1703,
+          923
+        ],
+        "width": 206
+      }
+    ]
+  },
+  "strands": {
+    "packed_width": 96,
+    "palette": 122,
+    "sprites": [
+      {
+        "id": "strand_post",
+        "source": "supports_01",
+        "cut": [
+          180,
+          0,
+          360,
+          1024
+        ],
+        "size": [
+          9,
+          144
+        ]
+      },
+      {
+        "id": "strand_linen",
+        "source": "supports_01",
+        "cut": [
+          430,
+          0,
+          610,
+          1024
+        ],
+        "size": [
+          9,
+          144
+        ]
+      },
+      {
+        "id": "strand_boats",
+        "source": "supports_01",
+        "cut": [
+          680,
+          0,
+          860,
+          1024
+        ],
+        "size": [
+          9,
+          144
+        ]
+      },
+      {
+        "id": "strand_stones",
+        "source": "supports_01",
+        "cut": [
+          930,
+          0,
+          1110,
+          1024
+        ],
+        "size": [
+          9,
+          144
+        ]
+      },
+      {
+        "id": "strand_broth",
+        "source": "supports_01",
+        "cut": [
+          1180,
+          0,
+          1360,
+          1024
+        ],
+        "size": [
+          9,
+          144
+        ]
+      },
+      {
+        "id": "strand_bird",
+        "source": "pennants_01",
+        "cut": [
+          0,
+          0,
+          398,
+          280
+        ],
+        "width": 21
+      },
+      {
+        "id": "strand_envelope",
+        "source": "pennants_01",
+        "cut": [
+          398,
+          0,
+          708,
+          280
+        ],
+        "width": 14
+      },
+      {
+        "id": "strand_tail",
+        "source": "pennants_01",
+        "cut": [
+          708,
+          0,
+          1086,
+          280
+        ],
+        "width": 7
+      },
+      {
+        "id": "strand_bough",
+        "source": "pennants_01",
+        "cut": [
+          0,
+          280,
+          398,
+          582
+        ],
+        "width": 12
+      },
+      {
+        "id": "strand_flower",
+        "source": "pennants_01",
+        "cut": [
+          398,
+          280,
+          708,
+          582
+        ],
+        "width": 15
+      },
+      {
+        "id": "strand_violet",
+        "source": "pennants_01",
+        "cut": [
+          708,
+          280,
+          1086,
+          582
+        ],
+        "width": 13
+      },
+      {
+        "id": "strand_mizzen",
+        "source": "pennants_01",
+        "cut": [
+          0,
+          582,
+          398,
+          832
+        ],
+        "width": 15
+      },
+      {
+        "id": "strand_blue",
+        "source": "pennants_01",
+        "cut": [
+          398,
+          582,
+          708,
+          832
+        ],
+        "width": 16
+      },
+      {
+        "id": "strand_tide",
+        "source": "pennants_01",
+        "cut": [
+          708,
+          582,
+          1086,
+          832
+        ],
+        "width": 12
+      },
+      {
+        "id": "strand_gong",
+        "source": "pennants_01",
+        "cut": [
+          0,
+          832,
+          398,
+          1131
+        ],
+        "width": 17
+      },
+      {
+        "id": "strand_pennon",
+        "source": "pennants_01",
+        "cut": [
+          398,
+          832,
+          708,
+          1131
+        ],
+        "width": 17
+      },
+      {
+        "id": "strand_maple",
+        "source": "pennants_01",
+        "cut": [
+          708,
+          832,
+          1086,
+          1131
+        ],
+        "width": 18
+      },
+      {
+        "id": "strand_teal",
+        "source": "pennants_01",
+        "cut": [
+          0,
+          1131,
+          398,
+          1448
+        ],
+        "width": 16
+      },
+      {
+        "id": "strand_wheat",
+        "source": "pennants_01",
+        "cut": [
+          398,
+          1131,
+          708,
+          1448
+        ],
+        "width": 9
+      },
+      {
+        "id": "strand_light",
+        "source": "pennants_01",
+        "cut": [
+          708,
+          1131,
+          1086,
+          1448
+        ],
+        "width": 13
+      }
+    ]
+  }
+}

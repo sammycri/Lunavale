@@ -1,0 +1,489 @@
+{
+  "id": "stones",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 113,
+  "events": 100,
+  "poses": 30,
+  "dialogue_pages": [
+    {
+      "id": "stones",
+      "only_dialogue": false,
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a lapidação",
+        "Que som foi o primeiro?",
+        "Até mais"
+      ],
+      "name": "fala_mara",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "Peguei uma lasca que sobrou do corte. Ela demora tanto pra se calar que deu tempo de alguém responder.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a lapidação",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_mara",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "Uma lasquinha caiu na soleira da oficina. Fui bater de novo, só pra ver se o som voltava. Vieram três pessoas ouvir.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela estrada",
+        "A carroça sabe tocar?",
+        "Até mais"
+      ],
+      "name": "fala_rui",
+      "screen": "village_conversation",
+      "words": [
+        "Rui",
+        "Trouxe a pedra fina no colo. A carroça ia tocar a música toda antes da hora.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela estrada",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_rui",
+      "screen": "village_conversation",
+      "words": [
+        "Rui",
+        "Roda esquerda chia em ré. A direita… bom, eu tô tentando convencer que a gente tá no mesmo tom.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "Quanto você soltou?",
+        "Até mais"
+      ],
+      "name": "fala_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Apertei demais. Matei a nota. Me dá um instante, vou soltar um quarto de volta.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da ferraria",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_bento",
+      "screen": "village_conversation",
+      "words": [
+        "Bento",
+        "Acabei tirando o parafuso. Agora tá em cima de uma rolha. Vai ficar entre nós, tá?",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar com Clóvis",
+        "O que você ouviu nela?",
+        "Até mais"
+      ],
+      "name": "fala_clovis",
+      "screen": "village_conversation",
+      "words": [
+        "Clóvis",
+        "Pode tocar de novo a parte em que todo mundo espera? Gostei de esperar junto.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar com Clóvis",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_clovis",
+      "screen": "village_conversation",
+      "words": [
+        "Clóvis",
+        "Alguém puxou o ar. Depois, a roda inteira. Tentei fazer igual e o meu peito fez um clique.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas galerias",
+        "Dá para ouvir lá de baixo?",
+        "Até mais"
+      ],
+      "name": "fala_otavio",
+      "screen": "village_conversation",
+      "words": [
+        "Otávio",
+        "Lá embaixo, quando a pedra estala, a gente avisa o resto da turma. É bom ouvir esse som com o céu em cima.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas galerias",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_otavio",
+      "screen": "village_conversation",
+      "words": [
+        "Otávio",
+        "Clóvis fica esperando a pausa. Pode reparar, ele ergue a cabeça quando ela chega. Eu também.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "observed_minutes": 1029,
+      "people": {
+        "bento": 900,
+        "clovis": 942,
+        "mara": 900,
+        "otavio": 1029,
+        "rui": 900
+      },
+      "year": 1
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a lapidação",
+        "Que som foi o primeiro?",
+        "Até mais"
+      ],
+      "name": "obra_mara",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "Você me respondeu até no silêncio. Vou aprender a sua agora.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a lapidação",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_mara",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "Uma lasquinha caiu na soleira da oficina. Fui bater de novo, só pra ver se o som voltava. Vieram três pessoas ouvir.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela estrada",
+        "A carroça sabe tocar?",
+        "Até mais"
+      ],
+      "name": "obra_rui",
+      "screen": "village_conversation",
+      "words": [
+        "Rui",
+        "Sabe a parte em que você esperou? É a que eu consigo tocar com perfeição.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pela estrada",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_rui",
+      "screen": "village_conversation",
+      "words": [
+        "Rui",
+        "Roda esquerda chia em ré. A direita… bom, eu tô tentando convencer que a gente tá no mesmo tom.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas galerias",
+        "Dá para ouvir lá de baixo?",
+        "Até mais"
+      ],
+      "name": "obra_otavio",
+      "screen": "village_conversation",
+      "words": [
+        "Otávio",
+        "Esperei o som acabar antes de bater palma. É bom poder esperar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Perguntar pelas galerias",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_otavio",
+      "screen": "village_conversation",
+      "words": [
+        "Otávio",
+        "Clóvis fica esperando a pausa. Pode reparar, ele ergue a cabeça quando ela chega. Eu também.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar com Clóvis",
+        "O que você ouviu nela?",
+        "Até mais"
+      ],
+      "name": "obra_clovis",
+      "screen": "village_conversation",
+      "words": [
+        "Clóvis",
+        "Na hora em que faltava uma nota, pude esperar junto com todo mundo.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar com Clóvis",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_clovis",
+      "screen": "village_conversation",
+      "words": [
+        "Clóvis",
+        "Alguém puxou o ar. Depois, a roda inteira. Tentei fazer igual e o meu peito fez um clique.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a vila",
+        "Ouvir Mara",
+        "Outra hora"
+      ],
+      "name": "oferta",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "A sua cantiga chegou lá na oficina. Quer saber como?",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Guardar lembrança",
+        "Voltar"
+      ],
+      "name": "resposta",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "Fiquei com aqueles dois toques na cabeça. Minha mão parou antes do terceiro, do jeitinho que você fez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Conversar sobre a lapidação",
+        "Que som foi o primeiro?",
+        "Até mais"
+      ],
+      "name": "segundo_ano",
+      "screen": "village_conversation",
+      "words": [
+        "Mara",
+        "Tinha gente batendo sua frase na porta da oficina. Aprendi a saber quem era pela pausa.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_mara.png",
+      "kind": "scene",
+      "minute": 900,
+      "present": [
+        "mara",
+        "rui",
+        "bento"
+      ]
+    },
+    {
+      "file": "grupo_rui.png",
+      "kind": "scene",
+      "minute": 900,
+      "present": [
+        "mara",
+        "rui",
+        "bento"
+      ]
+    },
+    {
+      "file": "grupo_bento.png",
+      "kind": "scene",
+      "minute": 900,
+      "present": [
+        "mara",
+        "rui",
+        "bento"
+      ]
+    },
+    {
+      "file": "grupo_clovis.png",
+      "kind": "scene",
+      "minute": 942,
+      "present": [
+        "mara",
+        "rui",
+        "bento",
+        "clovis"
+      ]
+    },
+    {
+      "file": "grupo_otavio.png",
+      "kind": "scene",
+      "minute": 1029,
+      "present": [
+        "mara",
+        "rui",
+        "otavio",
+        "clovis"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 1029,
+      "present": [
+        "mara",
+        "rui",
+        "otavio",
+        "clovis"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        800.0,
+        861.0
+      ],
+      "id": "mara",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.7,
+        0.25,
+        0.19,
+        1.01,
+        0.28,
+        0.36
+      ]
+    },
+    {
+      "foot": [
+        1044.0,
+        850.0
+      ],
+      "id": "rui",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.91,
+        0.17,
+        0.18,
+        0.31,
+        0.22,
+        0.51
+      ]
+    },
+    {
+      "foot": [
+        941.988159179688,
+        866.0078125
+      ],
+      "id": "bento",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.13,
+        0.27,
+        0.18,
+        0.29,
+        0.22,
+        0.41
+      ]
+    },
+    {
+      "foot": [
+        1038.865234375,
+        907.914855957031
+      ],
+      "id": "clovis",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        3.24,
+        0.32,
+        0.2,
+        1.68,
+        0.39,
+        0.42
+      ]
+    },
+    {
+      "foot": [
+        946.0,
+        862.0
+      ],
+      "id": "otavio",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.55,
+        0.29,
+        0.3,
+        1.26,
+        0.36,
+        0.26
+      ]
+    }
+  ],
+  "trip_checks": 597,
+  "slots": 108,
+  "disk_reload": 26,
+  "closest": 54.3323097229004,
+  "atlas_sha256": "cef108974758944f74ed8ed8959671254bc16039363c79ffb5adf5d30a97bc21"
+}

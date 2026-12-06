@@ -1,0 +1,1024 @@
+[
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_card_table_conversation",
+    "line": 254,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_rui_tags",
+    "line": 269,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_sol_survey",
+    "line": 283,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_baltazar_mail",
+    "line": 299,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_otavio_survey",
+    "line": 313,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), OtavioStation.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_mara_crystal",
+    "line": 329,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), MaraWorkshop.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_gaspar_net",
+    "line": 338,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), BoatWorkshop.NET_GREETING, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_sora_notes",
+    "line": 348,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), SoraObservatory.GREETINGS[condition], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_davi_joinery",
+    "line": 360,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_ema_linen",
+    "line": 373,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), TidalCottage.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_joana_herbs",
+    "line": 387,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), JoanaPost.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_epilogue_scene",
+    "line": 418,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(\"Créditos · \" + str(_person(id).name), npc_portrait(id), moment.line,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_closing_conversation",
+    "line": 431,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_accept_homecoming",
+    "line": 438,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_lineage_pact",
+    "line": 448,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_accept_lineage_pact",
+    "line": 456,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_amelia_ledger",
+    "line": 466,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), AmeliaArchive.READING_GREETING, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_dora_meal",
+    "line": 481,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_teo_observations",
+    "line": 507,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), School.journal_line(Game), choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_caio_comb",
+    "line": 521,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), Apiary.CAIO_REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_ines_seeds",
+    "line": 530,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), Apiary.INES_SORTING_LINES[Game.flag(Apiary.SEED_FLAG)], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_lia_notebook",
+    "line": 543,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), LiaFieldRoom.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_flora_potting",
+    "line": 557,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), FloraShop.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_nilo_counter",
+    "line": 566,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), NiloShop.COUNTER_GREETING, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_nara_rope",
+    "line": 591,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), BoatWorkshop.REQUEST_LINES[status], choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_resident_topics",
+    "line": 668,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/e3_resident_campaign.gd",
+    "function": "_show_resident_followup",
+    "line": 686,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/festivals/campaign.gd",
+    "function": "_fair_mount",
+    "line": 108,
+    "api": "_begin_panel",
+    "source": "ui._begin_panel(dims)"
+  },
+  {
+    "script": "scripts/festivals/conversations.gd",
+    "function": "_portrait_line",
+    "line": 171,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name,npc_portrait(npc.id),line,choices,"
+  },
+  {
+    "script": "scripts/festivals/tradition_board.gd",
+    "function": "read",
+    "line": 39,
+    "api": "_begin_panel",
+    "source": "ui._begin_panel(PREFERRED)"
+  },
+  {
+    "script": "scripts/household_view.gd",
+    "function": "show_kitchen",
+    "line": 20,
+    "api": "_open_shell",
+    "source": "ui._open_shell(data.get(\"title\", \"Cozinha\"),"
+  },
+  {
+    "script": "scripts/household_view.gd",
+    "function": "show_storage",
+    "line": 103,
+    "api": "_open_shell",
+    "source": "ui._open_shell(\"Baú · \"+str(data.house_name),\"Os itens ficam guardados nesta casa, inclusive depois de salvar e sair.\",Vector2(900,500))"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_title",
+    "line": 347,
+    "api": "show_title_screen",
+    "source": "ui.show_title_screen({\"has_save\":has_saved_progress,\"reduced_motion\":preferences.values.reduced_effects}, {"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "request_new_game",
+    "line": 353,
+    "api": "open",
+    "source": "ui.open(\"Um novo começo\", \"Seu progresso anterior será substituído ao salvar a nova jornada.\",show_title)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "_show_arrival_controls",
+    "line": 379,
+    "api": "show_story_intro",
+    "source": "ui.show_story_intro(func(): ui.close(); ui.hud.show(); ui.toast(opening_direction()), controls_device, preferences.controls)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "_play_intro_film",
+    "line": 387,
+    "api": "show_intro_film",
+    "source": "ui.show_intro_film(finish, preferences.values.reduced_effects, music_volume, effects_volume)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "interact",
+    "line": 1345,
+    "api": "open",
+    "source": "ui.open(\"O canto de Lume\",\"Um companheiro também precisa de um lugar para descansar.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "interact",
+    "line": 1356,
+    "api": "open",
+    "source": "ui.open(\"Uma mesa para todos\", \"Três ensopados para quem mantém os caminhos vivos.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "hurt",
+    "line": 2480,
+    "api": "open",
+    "source": "ui.open(\"De volta à fazenda\", \"Rony encontrou você na mina e trouxe você em segurança.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_milestone",
+    "line": 2493,
+    "api": "open",
+    "source": "ui.open(\"Uma nova página · \"+title,\"Missão concluída • +40 ouros\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_journal",
+    "line": 2503,
+    "api": "open",
+    "source": "ui.open(\"Diário de um recomeço\", \"Capítulo %d de %d\" % [mini(Game.quest_index+1,18),18],on_back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_inventory",
+    "line": 2574,
+    "api": "show_inventory",
+    "source": "ui.show_inventory(snapshot,{"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_pending_rewards",
+    "line": 2583,
+    "api": "open",
+    "source": "ui.open(\"Recompensas guardadas\",\"Seu saque e os agradecimentos dos moradores continuam aqui.\",back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_collection",
+    "line": 2730,
+    "api": "open_field_notes",
+    "source": "ui.open_field_notes(func(): show_inventory(selling,selected_id,from_pause))"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_sides",
+    "line": 2776,
+    "api": "open",
+    "source": "ui.open(\"Pedidos da comunidade\", \"Entregas opcionais aproximam moradores e melhoram suas habilidades.\",on_back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_npc",
+    "line": 2787,
+    "api": "open",
+    "source": "ui.open(npc.name,str(npc.role)+\" • amizade %d/100\" % int(Game.relations.get(npc.id,0)))"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "give_present",
+    "line": 2896,
+    "api": "open",
+    "source": "ui.open(npc.name,\"Presente entregue · amizade +%d\"%int(status.points),back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_social_scene",
+    "line": 2906,
+    "api": "open",
+    "source": "ui.open(str(event.title),(\"Lembrança · \" if replay else \"Uma conversa com \")+str(npc.name),back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_social_scene",
+    "line": 2925,
+    "api": "open",
+    "source": "ui.open(str(event.title),\"Uma lembrança compartilhada\",back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_shop",
+    "line": 2939,
+    "api": "open_trade",
+    "source": "ui.open_trade(title + \" · \" + str(npc.name), \"Saldo: %d ouros\" % Game.money, on_back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "_confirm_shop_purchase",
+    "line": 3003,
+    "api": "open_trade",
+    "source": "ui.open_trade(\"Comprar com \" + str(npc.name), \"Saldo: %d ouros\" % Game.money, back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "_show_counter_sale",
+    "line": 3025,
+    "api": "show_inventory",
+    "source": "ui.show_inventory(snapshot, {"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "_confirm_counter_sale",
+    "line": 3037,
+    "api": "open_trade",
+    "source": "ui.open_trade(\"Vender para \" + str(npc.name), \"Saldo: %d ouros\" % Game.money, back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_house",
+    "line": 3081,
+    "api": "open",
+    "source": "ui.open(\"Planos para a casa\", \"Sua casa • nível %d • espaço para um novo começo\" % Game.house_level)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_home_decor",
+    "line": 3098,
+    "api": "open",
+    "source": "ui.open(\"Organizar móveis\", ValeWorld.NAMES.get(world.region, \"Sua casa\"))"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_home_decor_slot",
+    "line": 3112,
+    "api": "open",
+    "source": "ui.open(slot.name, ValeWorld.NAMES.get(world.region, \"Sua casa\"), show_home_decor)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_bed",
+    "line": 3151,
+    "api": "open",
+    "source": "ui.open(\"Uma noite de descanso\",\"Durma para recuperar as forças e cuidar de um novo dia.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_seeds",
+    "line": 3161,
+    "api": "open",
+    "source": "ui.open(\"Sementes e estações\",Game.season_name()+\" · selecione uma semente da sua mochila.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_computer",
+    "line": 3213,
+    "api": "open",
+    "source": "ui.open(\"O computador antigo\", \"Antes de mudar o mundo, você queria entender uma pequena máquina.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_field_workbench",
+    "line": 3226,
+    "api": "open",
+    "source": "ui.open(\"Bancada do poço\", \"Irrigação e composto\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_carpentry",
+    "line": 3246,
+    "api": "open",
+    "source": "ui.open(\"Oficina de Davi\", \"Escolha uma peça para montar\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_chicken",
+    "line": 3254,
+    "api": "open",
+    "source": "ui.open(\"O pequeno galinheiro\", \"Alimente sua galinha com uma semente. \" + morning)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_pet",
+    "line": 3288,
+    "api": "open",
+    "source": "ui.open(\"Casa das Marés\", greeting, Callable(), Vector2(528, 320))"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_shrine",
+    "line": 3316,
+    "api": "open",
+    "source": "ui.open(names[kind], \"Raízes, água e memória se reconhecem.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "shrine_puzzle",
+    "line": 3328,
+    "api": "open",
+    "source": "ui.open(\"Clóvis · A ordem do cuidado\", \"Conexão %d de 3\" % (step+1))"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_mine_entry",
+    "line": 3341,
+    "api": "open",
+    "source": "ui.open(\"Abismo das Memórias\" if endless else \"Mina da Aurora\", \"Leve comida. A energia regenera; a coragem também precisa de descanso.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_core",
+    "line": 3361,
+    "api": "open",
+    "source": "ui.open(\"O Núcleo Azul\", \"A Raiz-Mãe não é sua inimiga. Ela precisa de quem escute.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_core",
+    "line": 3368,
+    "api": "open",
+    "source": "ui.open(\"A terra respira\", \"O equilíbrio não é uma ordem. É uma relação.\")"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_map",
+    "line": 3612,
+    "api": "open",
+    "source": "ui.open(\"Caminhos de Lunavale\", \"Caminhe até a borda das estradas para mudar de mapa. Viagem rápida abaixo.\",on_back)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_pause",
+    "line": 3624,
+    "api": "show_pause_screen",
+    "source": "ui.show_pause_screen({\"location\":ValeWorld.NAMES.get(world.region,\"Mina da Aurora\"),\"day_label\":\"%s · dia %d · %s\" % [Game.season_name(),Game.day,Game.time_text()],\"money\":Game.money,\"quest_title\":quest.title,\"quest_objective\":objective},{"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_options",
+    "line": 3655,
+    "api": "show_controls_guide",
+    "source": "callbacks.controls = func(): ui.show_controls_guide(func(): show_options(from_title), controls_device,"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_options",
+    "line": 3657,
+    "api": "show_accessibility_options",
+    "source": "callbacks.accessibility = func(): ui.show_accessibility_options(preferences.values, change_preference,"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_options",
+    "line": 3659,
+    "api": "show_settings_screen",
+    "source": "ui.show_settings_screen(data,callbacks)"
+  },
+  {
+    "script": "scripts/main.gd",
+    "function": "show_help",
+    "line": 3735,
+    "api": "show_controls_guide",
+    "source": "ui.show_controls_guide(show_title if from_title else show_pause, controls_device, preferences.controls)"
+  },
+  {
+    "script": "scripts/social_view.gd",
+    "function": "_columns",
+    "line": 15,
+    "api": "_open_shell",
+    "source": "ui._open_shell(title,subtitle,Vector2(890,500))"
+  },
+  {
+    "script": "scripts/social_view.gd",
+    "function": "show_calendar",
+    "line": 152,
+    "api": "_open_shell",
+    "source": "ui._open_shell(\"Calendário do vale\",subtitle,Vector2(890,500))"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_map",
+    "line": 132,
+    "api": "show_dungeon_chart",
+    "source": "ui.show_dungeon_chart({"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_map",
+    "line": 149,
+    "api": "show_vale_map",
+    "source": "ui.show_vale_map({\"region\":world.region,\"floor\":world.floor_index,\"visited\":visited,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_computer",
+    "line": 420,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(\"O computador antigo\",world.interior_renderer.texture(\"computer\"),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_read_computer",
+    "line": 430,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(\"O computador antigo\",world.interior_renderer.texture(\"computer\"),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_storage",
+    "line": 440,
+    "api": "open",
+    "source": "ui.open(\"Baú da família\",\"A enxada ainda está enrolada no pano que seu pai usava para guardar as ferramentas.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "request_map_transition",
+    "line": 642,
+    "api": "show_surface_confirmation",
+    "source": "ui.show_surface_confirmation(_confirm_surface_return.bind(route))"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_abyss_logbook",
+    "line": 679,
+    "api": "open",
+    "source": "ui.open(\"Abismo das Memórias\", \"Caderno de expedições · Pedra Clara\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_abyss_restart",
+    "line": 695,
+    "api": "open",
+    "source": "ui.open(\"Começar outra expedição?\", \"A próxima descida começa no piso 1.\", _show_abyss_logbook)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_abyss_end",
+    "line": 712,
+    "api": "open",
+    "source": "ui.open(\"Marco do fundo\", \"Abismo das Memórias · piso %d\" % AbyssLayout.MAX_FLOOR)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_aurora_lift",
+    "line": 722,
+    "api": "open",
+    "source": "ui.open(\"Elevador da Aurora\", \"Guincho da pedreira · Pedra Clara\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_npc",
+    "line": 950,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_npc",
+    "line": 970,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(\"rony\"), line, choices, village_portrait_frames(\"rony\", \"warning\"), npc.id)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_lineage_lead",
+    "line": 1003,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_lineage_lead",
+    "line": 1010,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_rony_escort_arrival",
+    "line": 1030,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(\"Rony\", npc_portrait(\"rony\"),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_inspect_blue_chamber",
+    "line": 1191,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(\"Câmara Azul\", npc_portrait(\"clovis\"), line, choices)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_core_preparation",
+    "line": 1221,
+    "api": "open",
+    "source": "ui.open(\"Bancada da descida\", \"Um recado de Rony junto à escadaria\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_core",
+    "line": 1233,
+    "api": "open",
+    "source": "ui.open(\"O Núcleo Azul\", \"Raiz-Mãe · Piso 12 da Aurora\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_stabilize_aurora_root",
+    "line": 1285,
+    "api": "open",
+    "source": "ui.open(\"A terra respira\", \"As raízes voltaram a escutar\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_shrine",
+    "line": 1292,
+    "api": "open",
+    "source": "ui.open(Echoes.NAME, \"O arco a sudoeste de Pedra Clara\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_shrine",
+    "line": 1298,
+    "api": "open",
+    "source": "ui.open(Waters.NAME, \"O arco ao norte do píer\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_shrine",
+    "line": 1308,
+    "api": "open",
+    "source": "ui.open(Leaves.NAME, \"O arco no fim da trilha do viveiro\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_leaf_notes",
+    "line": 1321,
+    "api": "open",
+    "source": "ui.open(\"Placa da cisterna\", \"Uma gravação abaixo das marcas de água\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_leaf_altar",
+    "line": 1351,
+    "api": "open",
+    "source": "ui.open(\"Altar das Folhas\", \"As raízes de Verdelume\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_leaf_guide",
+    "line": 1378,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_echo_inscription",
+    "line": 1388,
+    "api": "open",
+    "source": "ui.open(\"Inscrição de escuta\", \"Salão de Pedra Clara\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_echo_archive",
+    "line": 1438,
+    "api": "open",
+    "source": "ui.open(\"Arquivo dos Ecos\", \"A pedra que escuta\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_echo_guide",
+    "line": 1462,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_water_gauge",
+    "line": 1469,
+    "api": "open",
+    "source": "ui.open(\"Régua da água\", \"Recado de Nara, junto às duas marcas de nível\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_water_nursery",
+    "line": 1494,
+    "api": "open",
+    "source": "ui.open(\"Viveiro das Águas\", \"A água que retorna\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_water_guide",
+    "line": 1516,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_lume_bed",
+    "line": 1521,
+    "api": "open",
+    "source": "ui.open(\"O canto de Lume\", \"Casa das Marés\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_clovis_survey_plan",
+    "line": 1584,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_clovis_core_guide",
+    "line": 1621,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_clovis_awakening",
+    "line": 1634,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id),"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_clovis_repair",
+    "line": 1641,
+    "api": "open",
+    "source": "ui.open(\"Bancada de reparo\", \"Oficina de Reparos · Pedra Clara\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_post_ledger",
+    "line": 1670,
+    "api": "open",
+    "source": "ui.open(\"Livro do correio\", \"Baltazar organiza a correspondência da praça.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_lake_postbox",
+    "line": 1691,
+    "api": "open",
+    "source": "ui.open(\"Caixa postal do lago\", \"Uma aba de metal mantém os envelopes secos.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_sol_chart",
+    "line": 1716,
+    "api": "open",
+    "source": "ui.open(\"Carta de Sol\", \"Um retângulo do Bosque ficou em branco na carta.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_sol_stake",
+    "line": 1743,
+    "api": "open",
+    "source": "ui.open(mark.label, \"Uma pedra baixa marcada com um traço verde.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_school_journal",
+    "line": 1766,
+    "api": "open",
+    "source": "ui.open(\"Caderno da praça\", \"Uma tarefa de observação deixada por Téo.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_teo_mark",
+    "line": 1792,
+    "api": "open",
+    "source": "ui.open(mark.label, \"Uma das marcas que Téo desenhou.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_caio_lesson",
+    "line": 1822,
+    "api": "open",
+    "source": "ui.open(\"Caderno de Caio\", \"Um caderno de capa lisa ao lado dos quadros de mel.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_ines_sorting",
+    "line": 1831,
+    "api": "open",
+    "source": "ui.open(\"Triagem de Inês\", \"Duas bandejas vieram da mesma clareira.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_compare_ines_seeds",
+    "line": 1841,
+    "api": "open",
+    "source": "ui.open(\"Triagem de Inês\", \"Inês deixou uma anotação na borda da bandeja.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_rui_dispatch_book",
+    "line": 1856,
+    "api": "open",
+    "source": "ui.open(\"Livro de fretes\", \"Rui anota a origem, o destino e quem leva cada encomenda.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_rui_crate",
+    "line": 1867,
+    "api": "open",
+    "source": "ui.open(\"Encomenda de Nilo\", \"Uma faixa azul identifica o frete para Lunavale.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_nilo_receiving",
+    "line": 1885,
+    "api": "open",
+    "source": "ui.open(\"Recebimento da loja\", \"Nilo deixa um espaço livre no balcão para as entregas.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_joana_stock",
+    "line": 1909,
+    "api": "open",
+    "source": "ui.open(\"Caderno do posto\", \"Joana deixa as anotações perto das ervas.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_community_meal",
+    "line": 1924,
+    "api": "open",
+    "source": "ui.open(\"Uma mesa para todos\", \"Mesa comunitária ao lado do poço\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_community_garden",
+    "line": 1946,
+    "api": "open",
+    "source": "ui.open(\"Horta comunitária\", \"Dois canteiros a leste do poço.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_well_repair",
+    "line": 1975,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_well_bucket",
+    "line": 1987,
+    "api": "open",
+    "source": "ui.open(\"Balde da praça\", \"No lado sul do poço de Lunavale.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_davi_model",
+    "line": 2016,
+    "api": "open",
+    "source": "ui.open(\"Maquete da passarela\", \"Davi deixou uma concha com água e duas peças de teste.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_test_davi_channel",
+    "line": 2026,
+    "api": "open",
+    "source": "ui.open(\"Maquete da passarela\", \"Você despeja a água pela cabeceira.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_davi_survey",
+    "line": 2063,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), line, choices,"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_davi_survey_point",
+    "line": 2081,
+    "api": "open",
+    "source": "ui.open(point.label, \"Ponto de vistoria · Brejo Manso\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_sora_observations",
+    "line": 2125,
+    "api": "open",
+    "source": "ui.open(\"Caderno de Sora\", \"Observe o lago da margem ou pela janela do observatório.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_boat_routes",
+    "line": 2145,
+    "api": "open",
+    "source": "ui.open(\"Quadro de travessias\", \"Nara registra o estado do píer. Gaspar anota o que trouxe para o reparo.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_lia_field_notes",
+    "line": 2154,
+    "api": "open",
+    "source": "ui.open(\"Caderno de campo\", \"Rascunhos de Lia sobre os insetos do Bosque.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_field_exhibits",
+    "line": 2168,
+    "api": "open",
+    "source": "ui.open(\"Vitrine do vale\", \"Arquivo de Amélia\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_amelia_records",
+    "line": 2189,
+    "api": "open",
+    "source": "ui.open(\"Livro de registros\", \"Amélia separou as páginas que qualquer pessoa da vila pode consultar.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_mara_specimens",
+    "line": 2203,
+    "api": "open",
+    "source": "ui.open(\"Mostruário de Mara\", \"Duas peças repousam sobre feltro azul. Uma conserva uma fissura.\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_quarry_ledger",
+    "line": 2212,
+    "api": "open",
+    "source": "ui.open(\"Livro da Aurora\", \"Anotações de viagem de Otávio\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_village_beat",
+    "line": 2239,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), lines[beat], choices, village_portrait_frames(npc.id, cue), npc.id)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_village_reply",
+    "line": 2275,
+    "api": "show_village_line",
+    "source": "ui.show_village_line(npc.name, npc_portrait(npc.id), reply, choices, village_portrait_frames(npc.id, cue), npc.id)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "show_journal",
+    "line": 2338,
+    "api": "show_story_journal",
+    "source": "ui.show_story_journal({"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_lunavale_epilogue",
+    "line": 2354,
+    "api": "open",
+    "source": "ui.open(\"O lugar de ficar\", \"Lunavale continua · campanha concluída\")"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_story_history",
+    "line": 2362,
+    "api": "open",
+    "source": "ui.open(\"Missões concluídas\",\"Capítulos que você já viveu em Lunavale.\",on_back)"
+  },
+  {
+    "script": "scripts/vertical_slice_main.gd",
+    "function": "_show_requests",
+    "line": 2381,
+    "api": "open",
+    "source": "ui.open(title,\"Confira os objetivos e quem recebe cada entrega.\",on_back)"
+  }
+]

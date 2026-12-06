@@ -151,6 +151,7 @@ func show_calendar(ui: CanvasLayer, data: Dictionary, callbacks: Dictionary) -> 
 		subtitle = "Veja a data, o horário e o local dos festivais e aniversários do vale."
 	ui._open_shell("Calendário do vale",subtitle,Vector2(890,500))
 	ui.screen_id="social_calendar"
+	ui._refresh_toast_visibility()
 	ui.screen_back=callbacks.close
 	var heading:=W.horizontal(ui.screen_content,12)
 	heading.add_child(W.action("‹ Estação",func(): callbacks.season.call(posmod(int(data.season)-1,4))))

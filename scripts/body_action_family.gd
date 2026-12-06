@@ -1,4 +1,7 @@
 extends RefCounted
+const ToolResidency = preload("res://scripts/tool_sheet_residency.gd")
+var _signatures: Dictionary = {}
+
 ## Production data-only body/loose-prop presenter; publication is a separate atomic gate.
 ## Owns strong textures; no Game, input, terrain, inventory, gear or target fit.
 const Renderer=preload("res://scripts/semantic_renderer.gd")
@@ -133,10 +136,23 @@ func configure(profile: Dictionary,resolver: Callable) -> bool:
 		if absf(vector(flight.heading).length_squared()-1.0)>.000001:return refuse("flight_heading")
 		accepted[direction]=item.duplicate(true)
 	clips=accepted;textures=loaded;error=""
+	_signatures = hashes.duplicate()
 	return true
 
+func archive_diagonal_sheets(cache: Dictionary) -> int:
+	var by_view := {}
+	for view: String in clips:
+		var sources := {}
+		sources[clips[view].flight.path] = true
+		for frame: Dictionary in clips[view].clip.frames:
+			ToolResidency.add_layers(sources, frame.layers)
+			sources[frame.held_grain_layer.path] = true
+		by_view[view] = sources
+	return ToolResidency.archive(textures, by_view, _signatures, cache)
+
 func texture(path: String) -> Texture2D:
-	return textures.get(path)
+	return ToolResidency.fetch(textures, path)
+
 
 func prepare(direction: String,phase: float,feet: Vector2,height: float=47.0,prop_available: bool=false,landing_target: Vector2=Vector2.INF) -> Dictionary:
 	if not clips.has(direction) or not is_finite(phase) or not feet.is_finite() or not is_finite(height) or height<=0:return {"valid":false,"reason":"invalid_body_request"}

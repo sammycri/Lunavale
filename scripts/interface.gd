@@ -1,8 +1,13 @@
 class_name ValeInterface
 extends CanvasLayer
 signal modal_changed(active: bool)
+const PauseLeaf := preload("res://scripts/interface/pause.gd")
+const Binding := preload("res://scripts/interface/binding.gd")
 const Widgets := preload("res://scripts/ui_components.gd")
+const FieldInstruments := preload("res://scripts/interface/hud/board.gd")
+var field_instruments: FieldInstruments
 const InventoryView := preload("res://scripts/inventory_view.gd")
+const CraftedInventory := preload("res://scripts/interface/mochila/inventario.gd")
 const ValeMap := preload("res://scripts/vertical_slice_map.gd")
 const DungeonChart := preload("res://scripts/dungeon_chart.gd")
 const ControlGuide := preload("res://scripts/vertical_slice_controls.gd")
@@ -13,6 +18,7 @@ const GOLD := Color("dfba74")
 const MUTED := Color("a4bab0")
 var root: Control
 var hud: Control
+var _instruments: Control
 var shade: ColorRect
 var panel: PanelContainer
 var conversation_speaker := ""
@@ -35,6 +41,8 @@ var theme_data: Theme
 var focus_queued: bool = false
 var screen_id: String = ""
 var screen_back: Callable
+var header_actions: HBoxContainer
+var header_emblem: TextureRect
 var screen_content: VBoxContainer
 var screen_footer: Label
 var controls_view: VBoxContainer
@@ -68,10 +76,12 @@ var fishing_focus := false
 var fishing_bite := false
 var fishing_cue_style: StyleBoxFlat
 var large_story_text := false
+var quiet_portraits := false
 var _combat_notice_focus := false
 var _last_pointer_panel: Dictionary = {}
 var _discard_pointer_release: Dictionary = {}
 var slice_theme := false
+var crafted_ui := false
 
 func _input(event: InputEvent) -> void:
 	var source := Vector2i(event.device, -1)
@@ -135,7 +145,14 @@ func _ready() -> void:
 	hud = Control.new()
 	hud.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	hud.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	root.add_child(hud)
+	if crafted_ui:
+		_instruments=Control.new()
+		_instruments.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		_instruments.mouse_filter=Control.MOUSE_FILTER_IGNORE
+		root.add_child(_instruments)
+		_instruments.add_child(hud)
+	else:
+		root.add_child(hud)
 	var loc := make_panel(Rect2(18,16,280,70))
 	_location_panel=loc
 	hud.add_child(loc)
@@ -244,6 +261,9 @@ func _ready() -> void:
 	root.add_child(shade)
 	shade.hide()
 	if ResourceLoader.exists("res://scripts/item_catalog.gd"): set_item_catalog(load("res://scripts/item_catalog.gd"))
+	if crafted_ui:
+		field_instruments = FieldInstruments.new()
+		field_instruments.mount(self)
 	_layout_hud.call_deferred()
 
 func set_safe_insets(insets: Vector4, touch_rects: Dictionary = {}) -> void:
@@ -269,7 +289,7 @@ func safe_ui_rect() -> Rect2:
 
 func keep_actor_visible(body: Rect2, delta: float, reset: bool = false) -> void:
 	_actor_on_screen = body
-	if _pickup_notice_active and toast_label.visible and not modal:
+	if (_pickup_notice_active or field_instruments != null) and toast_label.visible and not modal:
 		_position_pickup_notice()
 	# Preserve each widget's layout and hit targets. Only the one crossing the
 	# character's silhouette becomes translucent at the edge of the map.
@@ -283,6 +303,9 @@ func keep_actor_visible(body: Rect2, delta: float, reset: bool = false) -> void:
 			widget.modulate.a = 1.0 if reset else move_toward(widget.modulate.a, 1.0, maxf(0.0, delta) * 8.0)
 
 func _layout_hud() -> void:
+	if field_instruments != null:
+		field_instruments.layout()
+		return
 	if not is_instance_valid(tools_row) or not is_instance_valid(toast_label): return
 	var area: Vector2=root.size
 	var touch_layout := touch_hints and _touch_rects.has("inventory") and _touch_rects.has("dash")
@@ -341,6 +364,9 @@ func _layout_hud() -> void:
 		_layout_pickup_notice()
 
 func _layout_pickup_notice() -> void:
+	if field_instruments != null:
+		field_instruments.layout()
+		return
 	var font := toast_label.get_theme_font("font")
 	var font_size := toast_label.get_theme_font_size("font_size")
 	var text_width := 0.0
@@ -351,6 +377,9 @@ func _layout_pickup_notice() -> void:
 	_position_pickup_notice()
 
 func _position_pickup_notice() -> void:
+	if field_instruments != null:
+		field_instruments.avoid(_actor_on_screen)
+		return
 	var margin := 8.0
 	var bottom := _notice_bottom
 	if touch_hints and _touch_rects.has("joystick") and _touch_rects.has("dash"):
@@ -387,6 +416,10 @@ func set_fishing_focus(active: bool, bite: bool = false) -> void:
 	fishing_focus=active
 	fishing_bite=bite
 	quest_label.visible=not active
+	if field_instruments != null:
+		_refresh_toast_visibility()
+		field_instruments.layout()
+		return
 	hint_label.add_theme_font_size_override("font_size", 18 if bite else 14 if active else 12)
 	hint_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER if active else VERTICAL_ALIGNMENT_TOP
 	if active:
@@ -414,11 +447,18 @@ func _refresh_toast_visibility() -> void:
 	elif screen_id == "dungeon_chart" and is_instance_valid(screen_footer):
 		screen_footer.text = toast_label.text if show_toast else _footer_text()
 		toast_label.hide()
-	elif screen_id in ["vale_map","field_notes"]:
+	elif crafted_ui and modal and is_instance_valid(screen_footer) and screen_footer.has_meta("page_hint"):
+		var message:String=toast_label.text if show_toast else str(screen_footer.get_meta("page_hint"))
+		if screen_footer.text!=message:screen_footer.text=message
+		toast_label.hide()
+	elif screen_id in ["vale_map","field_notes","social_calendar"] or screen_id.begins_with("festival_"):
 		toast_label.hide()
 	else:
 		toast_label.visible = show_toast
-	hint_label.visible = fishing_focus or not (touch_hints and toast_label.visible)
+	if field_instruments != null:
+		field_instruments.refresh()
+	else:
+		hint_label.visible = fishing_focus or not (touch_hints and toast_label.visible)
 
 func set_touch_hints(active: bool) -> void:
 	if touch_hints==active: return
@@ -437,6 +477,8 @@ func _footer_text() -> String:
 	if screen_id == "village_conversation":
 		return "Deslize para ler   ·   Toque para responder" if touch_hints else "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
 	if screen_id == "dungeon_chart":
+		if crafted_ui:
+			return "Toque para traçar uma rota   ·   ×  Voltar" if touch_hints else "↑ ↓  Escolher passagem   ·   Esc / B  Voltar"
 		return "×  Voltar" if touch_hints else "Esc / B  Voltar"
 	if screen_id == "vale_map":
 		return "Toque para escolher   ·   Deslize na ficha   ·   × Voltar" if touch_hints else "Setas  Navegar   ·   Tab  Ficha e ações   ·   Enter / A  Selecionar   ·   Esc / B  Voltar"
@@ -478,12 +520,19 @@ func add_portrait(texture: Texture2D) -> void:
 	portrait.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	body.add_child(portrait)
 
-func open(title: String, subtitle: String = "", on_cancel: Callable = Callable(), preferred_size := Vector2(640,480)) -> void:
-	_open_shell(title,subtitle,preferred_size)
+func open_page(edition:String, title:String, subtitle:String="", on_cancel:Callable=Callable(), preferred_size:=Vector2(640,480))->void:
+	if crafted_ui:
+		if preferred_size==Vector2(640,480):preferred_size.x=518
+		open(title,subtitle,on_cancel,preferred_size,"folio."+edition)
+		preload("res://scripts/interface/folio.gd").trim(self,body.get_parent(),body,preferred_size)
+	else:open(title,subtitle,on_cancel,preferred_size)
+
+func open(title: String, subtitle: String = "", on_cancel: Callable = Callable(), preferred_size := Vector2(640,480), surface: String = "") -> void:
+	_open_shell(title,subtitle,preferred_size,true,surface if crafted_ui else "")
 	screen_id="generic"
 	screen_back=on_cancel
 	var scroll := Widgets.scroll(screen_content)
-	body=Widgets.vertical(scroll,10)
+	body=Widgets.vertical(scroll,5 if crafted_ui else 10)
 	screen_footer.text=_footer_text()
 
 func add_text(value: String, font_size: int = 16, color: Color = INK) -> Label:
@@ -512,16 +561,27 @@ func button(value: String, callback: Callable, disabled: bool = false) -> Button
 	body.add_child(b)
 	if not disabled and not focus_queued:
 		focus_queued = true
-		_focus_dialog_start.call_deferred(b)
+		_focus_dialog_start.call_deferred(b.get_instance_id())
 	return b
 
-func _focus_dialog_start(first_button: Button) -> void:
+func _focus_dialog_start(choice_id: int) -> void:
 	# A long conversation/help page opens at its first line, even when the first
 	# response sits below the fold. Focusing that response would skip the text.
 	await get_tree().process_frame
 	await get_tree().process_frame
-	if not is_instance_valid(first_button) or screen_id not in ["generic","field_notes","social_scene","social_scene_response","social_reaction"]: return
-	var scroll: ScrollContainer=body.get_parent()
+	if not is_instance_valid(panel) or screen_id not in ["generic","field_notes","social_scene","social_scene_response","social_reaction"]: return
+	if not is_instance_id_valid(choice_id):return
+	var first_button:=instance_from_id(choice_id) as Button
+	if not first_button or not panel.is_ancestor_of(first_button) or not first_button.is_visible_in_tree() or first_button.disabled:return
+	# A page can have several columns or supply its own scroll surface.
+	# Follow the actual control that this request belongs to.
+	var owner_node:=first_button.get_parent()
+	while owner_node and owner_node!=panel and not (owner_node is ScrollContainer):
+		owner_node=owner_node.get_parent()
+	var scroll:=owner_node as ScrollContainer
+	if not scroll:
+		if not get_viewport().gui_get_focus_owner():first_button.grab_focus()
+		return
 	if scroll.get_global_rect().encloses(first_button.get_global_rect()): first_button.grab_focus()
 	else:
 		scroll.focus_neighbor_bottom=scroll.get_path_to(first_button)
@@ -543,7 +603,11 @@ func show_village_line(speaker: String, portrait: Texture2D, line: String, optio
 	shade.modulate.a = 0.14
 	toast_timer = 0.0
 	toast_label.hide()
-	panel.add_theme_stylebox_override("panel", VillageConversation.frame_style())
+	if crafted_ui:
+		Binding.attach(self,"people")
+		shade.modulate.a=0.15
+	else:
+		panel.add_theme_stylebox_override("panel", VillageConversation.frame_style())
 	var frame := Control.new()
 	frame.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	panel.add_child(frame)
@@ -552,9 +616,11 @@ func show_village_line(speaker: String, portrait: Texture2D, line: String, optio
 	for side: String in ["left", "right", "top", "bottom"]:
 		margin.add_theme_constant_override("margin_" + side, VillageConversation.FRAME_MARGIN)
 	frame.add_child(margin)
-	var conversation := VillageConversation.new()
+	var conversation:VillageConversation = preload("res://scripts/interface/escrita/encounter.gd").new() if crafted_ui else VillageConversation.new()
 	margin.add_child(conversation)
-	conversation.configure(speaker, speaker_id, portrait, portrait_frames, line, options,
+	var gesture:Array[Dictionary]=portrait_frames
+	if crafted_ui and quiet_portraits and not gesture.is_empty():gesture=portrait_frames.slice(-1)
+	conversation.configure(speaker, speaker_id, portrait, gesture, line, options,
 		_story_font(19), _story_font(14), cancel_modal)
 	_village_conversation = conversation
 	screen_content = conversation.content
@@ -564,6 +630,8 @@ func show_village_line(speaker: String, portrait: Texture2D, line: String, optio
 	_layout_panel()
 
 func close() -> void:
+	header_emblem=null
+	header_actions=null
 	if is_instance_valid(inventory_view): inventory_state=inventory_view.saved_state()
 	inventory_view=null
 	_journal_notice = null
@@ -585,6 +653,7 @@ func close() -> void:
 	if shade:
 		shade.modulate.a=1.0
 		shade.hide()
+	if _instruments:_instruments.show()
 	if was_modal: modal_changed.emit(false)
 	if is_instance_valid(closing_panel):
 		closing_panel.hide()
@@ -594,6 +663,8 @@ func close() -> void:
 ## settings returns to its origin and inventory can return to the paused screen.
 func cancel_modal() -> bool:
 	if not modal: return false
+	if screen_id=="inventory" and inventory_view is CraftedInventory and inventory_view.cancel_pending():
+		return true
 	if screen_id == "control_guide" and is_instance_valid(controls_view) and controls_view.cancel_change():
 		return true
 	if screen_back.is_valid(): screen_back.call()
@@ -605,15 +676,24 @@ func _begin_panel(preferred: Vector2) -> void:
 	focus_queued=false
 	modal=true
 	modal_changed.emit(true)
+	if _instruments:_instruments.hide()
 	shade.show()
 	_panel_preferred=preferred
 	panel=make_panel(Rect2(Vector2.ZERO,preferred))
 	root.add_child(panel)
 
+func set_header_emblem(texture:Texture2D)->void:
+	if not is_instance_valid(header_emblem):return
+	header_emblem.texture=texture
+	header_emblem.visible=texture!=null
+
 func _open_shell(title: String, subtitle: String, preferred: Vector2, can_close: bool = true, surface: String = "", compact: bool = false) -> void:
 	_begin_panel(preferred)
+	if crafted_ui:
+		Binding.mount(self,title,subtitle,can_close,surface,compact)
+		return
 	var accent := GOLD
-	if slice_theme and not surface.is_empty():
+	if slice_theme and surface in ["title","pause","journal","inventory","atlas","controls"]:
 		accent = _style_surface(surface)
 	# A fixed modal frame prevents an initially narrow wrapped label from feeding
 	# its transient minimum height back into the outer PanelContainer.
@@ -622,15 +702,22 @@ func _open_shell(title: String, subtitle: String, preferred: Vector2, can_close:
 	panel.add_child(frame)
 	var margin := MarginContainer.new()
 	margin.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
-	var inset := 14 if compact else 18
+	var inset := (10 if compact or root.size.y < 420 else 16) if crafted_ui else (14 if compact else 18)
 	for side: String in ["left","right","top","bottom"]: margin.add_theme_constant_override("margin_"+side,inset)
 	frame.add_child(margin)
 	var stack := Widgets.vertical(margin,7 if compact else 10)
 	stack.size_flags_vertical=Control.SIZE_EXPAND_FILL
 	var heading_row := Widgets.horizontal(stack)
+	if crafted_ui:
+		header_emblem=Widgets.icon(null,40)
+		header_emblem.hide()
+		heading_row.add_child(header_emblem)
 	var titles := Widgets.vertical(heading_row,0)
 	titles.add_child(Widgets.label(title,26,accent,true))
 	if not subtitle.is_empty(): titles.add_child(Widgets.label(subtitle,12,MUTED,true))
+	if crafted_ui:
+		header_actions=Widgets.horizontal(heading_row,6)
+		header_actions.size_flags_horizontal=Control.SIZE_SHRINK_END
 	if can_close:
 		var back_size := 40 if slice_theme else 32
 		var back := Widgets.action("×",cancel_modal,Vector2(back_size,back_size))
@@ -698,15 +785,25 @@ func _layout_panel() -> void:
 		return
 	var viewport: Vector2=root.size
 	var width := minf(_panel_preferred.x, viewport.x - 24)
+	if crafted_ui and screen_id=="pause":
+		width=minf(width,maxf(305.0,floorf(viewport.x*0.46)))
 	var height := _panel_preferred.y
 	if is_instance_valid(_village_conversation):
-		height += _village_conversation.extra_subject_height(width)
+		height += _village_conversation.extra_height(width, height)
 	panel.size=Vector2(width,minf(height,viewport.y-24))
 	panel.position=((viewport-panel.size)*0.5).floor()
 	if screen_id=="village_conversation":
 		panel.position.y=maxf(12.0,viewport.y-panel.size.y-16.0)
+		if crafted_ui and _actor_on_screen.has_area():
+			var below:=panel.get_global_rect()
+			var above:=below
+			above.position.y=root.global_position.y+12.0
+			if above.intersection(_actor_on_screen).get_area()<below.intersection(_actor_on_screen).get_area():
+				panel.position.y=12.0
 	elif screen_id=="pause" and slice_theme:
 		panel.position.x=maxf(12.0,viewport.x-panel.size.x-16.0)
+		if crafted_ui and _actor_on_screen.has_area() and _actor_on_screen.get_center().x > viewport.x*0.51:
+			panel.position.x=16
 
 func set_item_catalog(catalog: Variant) -> void:
 	item_catalog=catalog
@@ -731,7 +828,13 @@ func focus_shop_action(action: Button) -> void:
 	Widgets.reveal_focus(body.get_parent(), action)
 
 func item_metadata(id: String, tier: int = 0) -> Dictionary:
-	if item_catalog!=null: return item_catalog.metadata(id,tier).duplicate()
+	if item_catalog!=null:
+		if crafted_ui:
+			var entry:Dictionary=item_catalog.metadata(id,tier,true)
+			if Game.CLOVIS_REPAIR_COST.has(id) and not Game.clovis and Game.clovis_workshop_ready():
+				entry.context+=" Separe %d para o conserto de Clóvis."%Game.CLOVIS_REPAIR_COST[id]
+			return entry
+		return item_catalog.metadata(id,tier).duplicate()
 	return {"id":id,"name":id.capitalize(),"description":"","category":"material","category_name":"Materiais","price":0,"sellable":false,"consumable":false,"tool_slot":-1,"icon":null}
 
 func _refresh_tool_icons(tier: int, access: int = ALL_TOOL_SLOTS, shortcuts: Array = []) -> void:
@@ -755,11 +858,11 @@ func _refresh_tool_icons(tier: int, access: int = ALL_TOOL_SLOTS, shortcuts: Arr
 			var stack: Dictionary = shortcuts[i]
 			button.disabled = false
 			button.tooltip_text = "" if stack.is_empty() else str(item_catalog.metadata(stack.id, stack.tier).name)
-			tool_icons[i].texture = null if stack.is_empty() else item_catalog.texture(stack.id, stack.tier)
+			tool_icons[i].texture = null if stack.is_empty() else item_catalog.texture(stack.id, stack.tier, crafted_ui)
 			continue
 		button.disabled = not available
 		var item: String = Game.selected_seed if i == 1 else InventoryView.TOOL_IDS[i]
-		tool_icons[i].texture = item_catalog.texture(item, Game.gear_tier(item)) if available else null
+		tool_icons[i].texture = item_catalog.texture(item, Game.gear_tier(item), crafted_ui) if available else null
 
 func show_inventory(data: Dictionary, callbacks: Dictionary) -> void:
 	var subtitle := "%d ouros" % int(data.get("money", 0))
@@ -767,17 +870,24 @@ func show_inventory(data: Dictionary, callbacks: Dictionary) -> void:
 		var vendor: String = data.get("sale_vendor", "")
 		subtitle = "Caixa de venda  ·  " + subtitle if vendor.is_empty() else "Venda para %s  ·  %s" % [vendor, subtitle]
 	if not slice_theme: subtitle += "  ·  Itens e ferramentas para a jornada"
-	_open_shell("Mochila",subtitle,Vector2(920,500),true,"inventory")
+	var sale:bool=crafted_ui and bool(data.get("selling",false))
+	var title:="Mochila"
+	if sale:
+		title="Venda para "+str(data.sale_vendor) if data.has("sale_vendor") else "Caixa de venda"
+	if crafted_ui:subtitle=CraftedInventory.M.coins(int(data.get("money",0)))
+	_open_shell(title,subtitle,Vector2(920,500),true,"sale" if sale else "inventory")
 	screen_id="inventory"
 	screen_back=callbacks.get("close",Callable(self,"close"))
-	inventory_view=InventoryView.new()
-	screen_content.add_child(inventory_view)
+	inventory_view=CraftedInventory.new() if crafted_ui else InventoryView.new()
+	if not crafted_ui:screen_content.add_child(inventory_view)
 	inventory_view.configure(self,data,callbacks,inventory_state)
+	if crafted_ui:screen_content.add_child(inventory_view)
 	if data.has("sale_vendor"):
 		_clear_trade_toast()
 	else:
 		_refresh_toast_visibility()
-	screen_footer.text="Toque para selecionar   ·   Deslize para rolar   ·   × para voltar" if touch_hints else "Setas  Navegar   ·   Enter / A  Selecionar   ·   Esc / B  Voltar"
+	if not crafted_ui:
+		screen_footer.text="Toque para selecionar   ·   Deslize para rolar   ·   × para voltar" if touch_hints else "Setas  Navegar   ·   Enter / A  Selecionar   ·   Esc / B  Voltar"
 
 func _open_fullscreen(id: String, screen: Control) -> void:
 	_begin_panel(root.size)
@@ -787,6 +897,7 @@ func _open_fullscreen(id: String, screen: Control) -> void:
 	_layout_panel()
 
 func show_title_screen(data: Dictionary, callbacks: Dictionary) -> void:
+	if crafted_ui:preload("res://scripts/interface/postcard.gd").clear_prints()
 	var title := preload("res://scripts/valley_title_screen.gd").new()
 	_open_fullscreen("title", title)
 	var presentation := data.duplicate()
@@ -804,6 +915,9 @@ func show_intro_film(after: Callable, reduced_motion: bool, music_level: float, 
 	film.configure(reduced_motion, 1.2 if large_story_text else 1.0)
 
 func show_pause_screen(data: Dictionary, callbacks: Dictionary) -> void:
+	if crafted_ui:
+		PauseLeaf.new().present(self,data,callbacks)
+		return
 	var preferred := Vector2(438,460) if slice_theme else Vector2(810,472)
 	_open_shell("Pausa" if slice_theme else "Uma pausa",str(data.get("location","Lunavale"))+"  ·  "+str(data.get("day_label","")),preferred,true,"pause")
 	screen_id="pause"
@@ -836,7 +950,7 @@ func show_pause_screen(data: Dictionary, callbacks: Dictionary) -> void:
 	_layout_panel()
 
 func show_surface_confirmation(confirm: Callable) -> void:
-	_open_shell("Voltar à superfície?","A escadaria leva de volta a Pedra Clara.",Vector2(440,212))
+	_open_shell("Voltar à superfície?","A escadaria leva de volta a Pedra Clara.",Vector2(440,242 if crafted_ui else 212),true,"folio.stairs" if crafted_ui else "")
 	screen_id = "aurora_exit"
 	screen_back = close
 	var callbacks := {"stay":close,"ascend":confirm}
@@ -845,7 +959,11 @@ func show_surface_confirmation(confirm: Callable) -> void:
 
 func show_vale_map(snapshot: Dictionary, back: Callable, travel: Callable) -> void:
 	var origin := screen_id
-	_open_shell("Mapa","Caminhos de Lunavale",Vector2(862,470),true,"atlas",true)
+	var caption:="Estradas e arredores" if crafted_ui else "Caminhos de Lunavale"
+	var occasion:Dictionary=snapshot.get("festival",{})
+	if ValeMap.LABELS.has(occasion.get("region","")):
+		caption="Hoje · %s em %s"%[occasion.name,ValeMap.LABELS[occasion.region]]
+	_open_shell("Carta de Lunavale" if crafted_ui else "Mapa",caption,Vector2(900,486) if crafted_ui else Vector2(862,470),true,"atlas",true)
 	screen_id = "vale_map"
 	if back.is_valid():
 		screen_back = func():
@@ -858,19 +976,30 @@ func show_vale_map(snapshot: Dictionary, back: Callable, travel: Callable) -> vo
 	screen_footer.add_theme_font_size_override("font_size",_story_font(11))
 	screen_footer.text = _footer_text()
 	shade.modulate.a = 0.65
-	var atlas := ValeMap.new()
-	screen_content.add_child(atlas)
-	atlas.configure(snapshot,travel,panel.find_child("CloseScreen",true,false),large_story_text)
+	if crafted_ui:
+		var atlas:=preload("res://scripts/interface/cartografia/regional.gd").new()
+		atlas.open(self,snapshot,travel,panel.find_child("CloseScreen",true,false),large_story_text)
+	else:
+		var atlas:=ValeMap.new()
+		screen_content.add_child(atlas)
+		atlas.configure(snapshot,travel,panel.find_child("CloseScreen",true,false),large_story_text)
 	_refresh_toast_visibility()
 
 func show_dungeon_chart(snapshot: Dictionary, back: Callable) -> void:
 	var reason: String = snapshot.stairs.get("mine_descend", {}).get("reason", "")
-	_open_shell(str(snapshot.title), "Planta do piso" if reason.is_empty() else reason, Vector2(866, 454), true, "atlas")
+	_open_shell(str(snapshot.title), "Planta do piso" if reason.is_empty() else ("Descida fechada · " + reason if crafted_ui else reason), Vector2(866, 454), true, "atlas")
 	screen_id = "dungeon_chart"
 	screen_back = back
 	screen_footer.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	screen_footer.text = _footer_text()
 	shade.modulate.a = 0.65
+	if crafted_ui:
+		var folio:=preload("res://scripts/interface/cartografia/folio.gd").new()
+		screen_content.add_child(folio)
+		folio.underground(snapshot,large_story_text,panel.find_child("CloseScreen",true,false))
+		folio.focus_marker.call_deferred()
+		_refresh_toast_visibility()
+		return
 	var row := Widgets.horizontal(screen_content, 12)
 	row.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	var chart := DungeonChart.new()
@@ -900,19 +1029,21 @@ func show_dungeon_chart(snapshot: Dictionary, back: Callable) -> void:
 	_refresh_toast_visibility()
 
 func show_story_intro(proceed: Callable, device: int = -1, bindings: Dictionary = {}) -> void:
-	_open_shell("Antes de abrir a porta", "Controles", Vector2(600, 462), false, "controls")
+	_open_shell("Antes de abrir a porta", "Controles", Vector2(600, 508 if crafted_ui else 462), false, "folio.arrival" if crafted_ui else "controls",crafted_ui)
 	screen_id = "opening_prologue"
 	screen_back = proceed
 	var controls := ControlGuide.new()
+	controls.crafted_ui=crafted_ui
 	screen_content.add_child(controls)
 	controls.configure(_help_device() if device < 0 else device, bindings)
 	_menu_action(screen_content, "Abrir a porta para o amanhã", {"start": proceed}, "start")
 
 func show_controls_guide(back: Callable, device: int = -1, bindings: Dictionary = {}, commit: Callable = Callable()) -> void:
-	_open_shell("Controles","",Vector2(556,436),true,"controls")
+	_open_shell("Controles","",Vector2(556,476 if crafted_ui else 436),true,"controls")
 	screen_id = "control_guide"
 	screen_back = back
 	controls_view = ControlGuide.new()
+	controls_view.crafted_ui=crafted_ui
 	screen_content.add_child(controls_view)
 	controls_view.configure(_help_device() if device < 0 else device, bindings, commit, back)
 	if not commit.is_valid():
@@ -930,6 +1061,9 @@ func _help_device() -> int:
 	return 1 if not Input.get_connected_joypads().is_empty() else 0
 
 func show_story_journal(data: Dictionary, callbacks: Dictionary, back: Callable) -> void:
+	if crafted_ui:
+		preload("res://scripts/interface/escrita/folio.gd").present(self,data,callbacks,back)
+		return
 	_open_shell("Diário de um recomeço",str(data.chapter),Vector2(804,452),true,"journal")
 	screen_id = "story_journal"
 	screen_back = back
@@ -956,9 +1090,14 @@ func show_story_journal(data: Dictionary, callbacks: Dictionary, back: Callable)
 	var index := Widgets.vertical(columns,8)
 	for entry: Array in [["Meus pedidos","requests"],["Missões concluídas","history"],["Moradores e aniversários","people"],["Mapa e caminhos","map"]]:
 		_menu_action(index,entry[0],callbacks,entry[1])
+	if _callback_valid(callbacks,"mail"):
+		_menu_action(index,"Meu correio",callbacks,"mail")
 	_menu_action(index,"Voltar" if back.is_valid() else "Voltar ao mundo",{"back":cancel_modal},"back")
 
 func show_settings_screen(data: Dictionary, callbacks: Dictionary) -> void:
+	if crafted_ui:
+		preload("res://scripts/interface/settings.gd").present(self,data,callbacks)
+		return
 	_open_shell("Opções","Som, exibição e entrada" if slice_theme else "Ajuste o som e a exibição da sua jornada.",Vector2(740,482),true,"controls")
 	screen_id="settings"
 	screen_back=callbacks.get("back",Callable(self,"close"))
@@ -968,39 +1107,7 @@ func show_settings_screen(data: Dictionary, callbacks: Dictionary) -> void:
 	controls.custom_minimum_size.x=330
 	_setting_slider(controls,"Música","music",float(data.get("music",0.7)),callbacks)
 	_setting_slider(controls,"Efeitos","sfx",float(data.get("sfx",0.8)),callbacks)
-	if _callback_valid(callbacks,"fullscreen"):
-		var display_row := Widgets.vertical(controls,4)
-		var fullscreen := CheckButton.new()
-		fullscreen.name = "Fullscreen"
-		if OS.has_feature("web"):
-			# Request fullscreen while the browser input gesture is still active.
-			fullscreen.action_mode = BaseButton.ACTION_MODE_BUTTON_PRESS
-		fullscreen.text = "Tela cheia"
-		fullscreen.tooltip_text = "Usa a resolução do monitor"
-		fullscreen.button_pressed = bool(data.get("fullscreen",false))
-		display_row.add_child(fullscreen)
-		if _callback_valid(callbacks,"window_size"):
-			display_row.add_child(Widgets.label("Tamanho da janela",13,INK))
-			var resolution := OptionButton.new()
-			resolution.name = "WindowResolution"
-			var sizes: Array[Vector2i] = data.window_sizes
-			for size in sizes:
-				resolution.add_item("Automático" if size == Vector2i.ZERO else "%d × %d" % [size.x,size.y])
-			resolution.select(maxi(0,sizes.find(data.window_size)))
-			resolution.disabled = fullscreen.button_pressed or sizes.size() < 2
-			resolution.item_selected.connect(func(index: int): callbacks.window_size.call(sizes[index]))
-			display_row.add_child(resolution)
-			fullscreen.toggled.connect(func(enabled: bool): resolution.disabled = enabled or sizes.size() < 2)
-		fullscreen.toggled.connect(callbacks.fullscreen)
-	if _callback_valid(callbacks,"touch_controls"):
-		var touch_row := Widgets.vertical(controls,4)
-		touch_row.add_child(Widgets.label("Controles de toque",13,INK))
-		var touch := OptionButton.new()
-		touch.name="TouchControlsMode"
-		for caption: String in ["Automático","Sempre visíveis","Ocultos"]: touch.add_item(caption)
-		touch.select(maxi(0,["auto","on","off"].find(str(data.get("touch_controls","auto")))))
-		touch.item_selected.connect(func(index: int): callbacks.touch_controls.call(["auto","on","off"][index]))
-		touch_row.add_child(touch)
+	_display_rows(controls,data,callbacks)
 	_menu_action(controls,"Voltar",callbacks,"back")
 	var help := Widgets.card(columns,Color("192e2b"),14)
 	if _callback_valid(callbacks,"controls"):
@@ -1018,9 +1125,47 @@ func show_settings_screen(data: Dictionary, callbacks: Dictionary) -> void:
 	movement_note.name="MovementNote"
 	help.add_child(movement_note)
 
+func _display_rows(controls:VBoxContainer,data:Dictionary,callbacks:Dictionary)->void:
+	if _callback_valid(callbacks,"fullscreen"):
+		var display_row := Widgets.vertical(controls,2 if crafted_ui else 4)
+		var fullscreen := CheckButton.new()
+		fullscreen.name = "Fullscreen"
+		if OS.has_feature("web"):
+			# Request fullscreen while the browser input gesture is still active.
+			fullscreen.action_mode = BaseButton.ACTION_MODE_BUTTON_PRESS
+		fullscreen.text = "Tela cheia"
+		fullscreen.tooltip_text = "Usa a resolução do monitor"
+		fullscreen.button_pressed = bool(data.get("fullscreen",false))
+		display_row.add_child(fullscreen)
+		if _callback_valid(callbacks,"window_size"):
+			display_row.add_child(Widgets.label("Tamanho da janela",13,INK))
+			var resolution := OptionButton.new()
+			resolution.accessibility_name="Tamanho da janela"
+			resolution.name = "WindowResolution"
+			var sizes: Array[Vector2i] = data.window_sizes
+			for size in sizes:
+				resolution.add_item("Automático" if size == Vector2i.ZERO else "%d × %d" % [size.x,size.y])
+			resolution.select(maxi(0,sizes.find(data.window_size)))
+			resolution.disabled = fullscreen.button_pressed or sizes.size() < 2
+			resolution.item_selected.connect(func(index: int): callbacks.window_size.call(sizes[index]))
+			display_row.add_child(resolution)
+			fullscreen.toggled.connect(func(enabled: bool): resolution.disabled = enabled or sizes.size() < 2)
+		fullscreen.toggled.connect(callbacks.fullscreen)
+	if _callback_valid(callbacks,"touch_controls"):
+		var touch_row := Widgets.vertical(controls,2 if crafted_ui else 4)
+		touch_row.add_child(Widgets.label("Controles de toque",13,INK))
+		var touch := OptionButton.new()
+		touch.accessibility_name="Controles de toque"
+		touch.name="TouchControlsMode"
+		for caption: String in ["Automático","Sempre visíveis","Ocultos"]: touch.add_item(caption)
+		touch.select(maxi(0,["auto","on","off"].find(str(data.get("touch_controls","auto")))))
+		touch.item_selected.connect(func(index: int): callbacks.touch_controls.call(["auto","on","off"][index]))
+		touch_row.add_child(touch)
+
 func show_accessibility_options(data: Dictionary, changed: Callable, back: Callable) -> void:
-	_open_shell("Acessibilidade", "", Vector2(580,482), true, "controls")
+	_open_shell("Acessibilidade", "", Vector2(580,431 if crafted_ui else 482), true, "controls")
 	screen_id = "accessibility"
+	if crafted_ui:set_header_emblem(preload("res://scripts/interface/atelier.gd").emblem(&"loupe"))
 	screen_back = back
 	var settings_scroll := Widgets.scroll(screen_content)
 	var settings := Widgets.vertical(settings_scroll, 12)
@@ -1031,15 +1176,18 @@ func show_accessibility_options(data: Dictionary, changed: Callable, back: Calla
 	]:
 		var key: String = entry[0]
 		var card := Widgets.card(settings, Color("203b35"), 8)
+		if crafted_ui:
+			card.get_parent().add_theme_stylebox_override("panel",preload("res://scripts/interface/atelier.gd").frame(&"paper",9))
 		var toggle := CheckButton.new()
 		toggle.name = "Accessibility_" + key
 		toggle.text = entry[1]
+		toggle.accessibility_description=entry[2]
 		toggle.button_pressed = bool(data[key])
 		toggle.custom_minimum_size.y = 38
 		card.add_child(toggle)
 		toggle.toggled.connect(func(enabled: bool): changed.call(key, enabled))
 		Widgets.keep_focus_visible(settings_scroll, toggle)
-		card.add_child(Widgets.label(entry[2], 14, MUTED, true))
+		card.add_child(Widgets.label(entry[2], _story_font(14), Color("3c2f25") if crafted_ui else MUTED, true))
 	_menu_action(screen_content, "Voltar", {"back":back}, "back")
 
 func _setting_slider(parent: VBoxContainer, title: String, key: String, value: float, callbacks: Dictionary) -> void:
@@ -1052,7 +1200,8 @@ func _setting_slider(parent: VBoxContainer, title: String, key: String, value: f
 	row.add_child(amount_label)
 	var slider := HSlider.new()
 	slider.name="Volume_"+key
-	slider.custom_minimum_size=Vector2(280,24)
+	slider.custom_minimum_size=Vector2(80,30) if crafted_ui else Vector2(280,24)
+	slider.accessibility_name=title
 	slider.min_value=0
 	slider.max_value=1
 	slider.step=0.05
@@ -1096,6 +1245,10 @@ func toast(message: String, ground_pickup: bool = false) -> void:
 	_refresh_toast_visibility()
 
 func update_hud(world: ValeWorld, tool: int, hint: String, quest_override: String = "", tools_access: int = ALL_TOOL_SLOTS, shortcuts: Array = [], hotbar_position: int = -1) -> void:
+	if field_instruments != null:
+		_refresh_tool_icons(Game.equipment,tools_access,shortcuts)
+		field_instruments.report(world,tool,hint,quest_override,tools_access,shortcuts,hotbar_position)
+		return
 	location_label.text = (world.abyss_caption() if world.endless else "Mina da Aurora • %d" % world.floor_index) if world.region=="mine" else ValeWorld.NAMES.get(world.region,"Lunavale")
 	var location_size := 18 if world.is_abyss_expedition() else 20
 	if _compact_hud:
@@ -1139,7 +1292,7 @@ func _process(delta: float) -> void:
 		toast_timer = maxf(0, toast_timer - delta)
 	if _pickup_notice_active and not modal:
 		_position_pickup_notice()
-	else:
+	elif field_instruments == null:
 		toast_label.position.y = (root.size.y-10 if modal else _notice_bottom)-toast_label.size.y
 	if toast_timer > 0.0:
 		root.move_child(toast_label, -1)

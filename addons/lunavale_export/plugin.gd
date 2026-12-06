@@ -27,13 +27,15 @@ class SignedSourceExport extends EditorExportPlugin:
 		_assets = Inventory.collect()
 		print("Lunavale export: %d runtime assets." % _assets.size())
 		for path: String in _assets:
-			if path.ends_with(".json"):
+			if path in Inventory.FONT_LICENSES.values():
+				add_file(path, FileAccess.get_file_as_bytes(path), false)
+			elif path.ends_with(".json"):
 				add_file(path, _runtime_json(path), false)
 			elif path.ends_with(".png") and SOURCE_ROOTS.any(func(folder: String) -> bool: return path.begins_with(folder)):
 				_add_signed_source(path)
 
 	func _export_file(path: String, _type: String, _features: PackedStringArray) -> void:
-		if _release and path.begins_with("res://assets/") and (path.ends_with(".json") or not _assets.has(path)):
+		if _release and path.begins_with("res://assets/") and (path.ends_with(".json") or path in Inventory.FONT_LICENSES.values() or not _assets.has(path)):
 			skip()
 
 	func _export_end() -> void:

@@ -104,7 +104,7 @@ func draw_floor(owner: CanvasItem, data: Dictionary) -> void:
 func draw_prop(owner: CanvasItem, prop: Dictionary, art: Variant = null) -> void:
 	var world := owner.get("world") as Node2D
 	var data: Dictionary = world.interior_data if world != null else {}
-	if not data.has("lamp_pools"):
+	if not data.has("lamp_pools") or data.has("room_shell"):
 		super.draw_prop(owner, prop, art)
 		return
 	var step := _room_darkness(owner)

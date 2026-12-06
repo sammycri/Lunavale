@@ -1,0 +1,68 @@
+--- a/scripts/main.gd
++++ b/scripts/main.gd
+@@ -1009,9 +1009,14 @@
+ 	if save and Game.save_game():
+ 		autosave = 0.0
+ 
++func prepare_base_resident_art(_id: String) -> bool:
++	return true
++
+ func _prepare_region_actors() -> void:
+ 	var actor_ids: Array = []
+-	for npc in available_npcs(): actor_ids.append(str(npc.id))
++	for npc in available_npcs():
++		if prepare_base_resident_art(str(npc.id)):
++			actor_ids.append(str(npc.id))
+ 	for enemy in enemies:
+ 		var id: String = "crystal_crab" if enemy.kind=="machine" else str(enemy.kind)
+ 		if id not in actor_ids: actor_ids.append(id)
+--- a/scripts/e3_resident_campaign.gd
++++ b/scripts/e3_resident_campaign.gd
+@@ -907,6 +907,13 @@
+ 			forge_frame = index
+ 			return
+ 
++## The enhanced resident controller loads its own sheet on arrival. The
++## alternate catalog remains available on demand for exceptional poses.
++func prepare_base_resident_art(id: String) -> bool:
++	if not expanded_exteriors or id not in _managed_ids:
++		return true
++	return not (ResidentStride.OPTIONAL_ART.has(id) or resident_stride.actors.has(id) or id in ["celia", "bento"])
++
+ func draw_character(id: String, at: Vector2, direction: Vector2, state: String, phase: float,
+ 		height: float = 47.0, tint: Color = Color.WHITE, equipment_kind: String = "",
+ 		tier: int = 0, action_target: Vector2 = Vector2.INF) -> void:
+@@ -922,7 +929,9 @@
+ 				IaraFishing.draw(self, rig, progress, tint)
+ 			_draw_registered(resident_work.texture_for(id), work, at, height * 48.0 / resident_work.native_height, tint)
+ 			return
+-	if state in ["walk", "idle"] and not ui.modal:
++	# Keep the planted step under a pause overlay. A conversation speaker
++	# already switched to an idle pose facing the player above.
++	if state == "walk" or (state == "idle" and not ui.modal):
+ 		var repaired := resident_stride.pose(id)
+ 		if not repaired.is_empty():
+ 			_draw_resident_stride(id, repaired, at, height, tint)
+@@ -930,7 +939,7 @@
+ 	if state == "idle":
+ 		var standing := resident_stride.idle_pose(id, actor_direction(direction))
+ 		if not standing.is_empty():
+-			_draw_resident_stride(id, standing, at, height, tint)
++			_draw_resident_stride(id, standing, at, height, tint, not ui.modal)
+ 			return
+ 	if id == "bento":
+ 		var heading := actor_direction(direction)
+@@ -958,11 +967,11 @@
+ 	if active and not pose.behind:
+ 		_traditions.carry(self,pose.position)
+ 
+-func _draw_resident_stride(id: String, cell: Dictionary, at: Vector2, height: float, tint: Color) -> void:
++func _draw_resident_stride(id: String, cell: Dictionary, at: Vector2, height: float, tint: Color, use_visual: bool = true) -> void:
+ 	var scale := height / resident_stride.native_height
+ 	var margin := Vector2(Footing.MARGIN)
+ 	var origin := (at - (Vector2(32, 60) + margin) * scale).round()
+-	var visual: Dictionary = resident_stride.active.get(id, {}).get("visual", {}) if not ui.modal else {}
++	var visual: Dictionary = resident_stride.active.get(id, {}).get("visual", {}) if use_visual else {}
+ 	if not visual.is_empty():
+ 		var destination := Rect2(origin, (Vector2(Footing.SIZE) * scale).round())
+ 		draw_texture_rect(visual.texture, destination, false, tint)

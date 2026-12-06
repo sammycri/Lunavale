@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-05",
+  "source": "The only visual inputs were Lunavale’s existing residents. Rendered refs with narrativa/turnos/referencias.gd, front and quarter views at the same scale.",
+  "tool": "Built-in imagegen",
+  "template": "Create a NEW animation sprite sheet for the specific existing original indie game character in the attached reference sheet. ${ep} Preserve identity, palette, exact three-quarter body proportions, skin shade, clothing, shoes, head-to-body ratio and facial features of the input. Match its highly polished hand pixel-art sprite style, clear naturalistic lighting, dark crisp outline. Each frame will be reduced to an in-game sprite just 56 pixels in height; the gesture should read by its silhouette. This is a game asset on truly transparent background; no environment, ground, shadows, glow, strokes between panels, solid background, numbers, text, separators. STRICT sheet layout: landscape, exactly SIX complete full-body sprites arranged evenly in THREE EQUAL COLUMNS and TWO EQUAL ROWS. Reading order row major. A margin of clear pixels all around each figure, identical scale and baseline, fixed feet and steady body; no cropping. These are six consecutive keyframes of one seamless loop of ONE character doing ONE named action. Same face/costume/body in all 6. Front three-quarter pose facing slightly toward the viewer's LEFT, face always visible. Keep each item of clothing and equipment on its respective hip or shoulder on the same side as the input sprite. Close to front view. ${action} All six figures clearly separated and every prop physically in contact with the same hand. No duplicated hands or objects. Only the arms, prop and gaze move. Silhouette of boots & torso remains registered. No exaggerated animation. Pixel art.",
+  "derivation": "atelier/moradores.py",
+  "actors": {
+    "ines": {
+      "origin": "ref_ines.png",
+      "identity": "Inês is a silver-haired older woman with two gray braids, two conical herb baskets high on her back, dark green and ivory fringed cloak, cream scarf, mulberry skirt and brown boots. Preserve the baskets and braids. The reference shows THREE identical copies of her but render 6 active poses.",
+      "action": "At a festival where cloth is hung on a line, she checks a freshly cut clothespin. Her two hands hold one folded strip of ivory linen with a red embroidered edge, about the width of her body. A large ochre wooden peg pinches the edge. First at her hip, second rising; third higher and unfolding, fourth stretched across her chest with the long peg gripped in the nearer hand to examine it, fifth lowering gently, sixth near her belt. Cloth hangs in a natural narrow vertical strip, not a rigid book. As she holds it up at the fourth pose, tilt head very slightly to see the edge. Do not cover the face. Hands clear and distinct.",
+      "description_kind": "prompt excerpt",
+      "source": "ines_01.png"
+    },
+    "caio": {
+      "origin": "ref_caio.png",
+      "identity": "Caio is a shy young-adult beekeeper with fair skin, blond hair, dark brown eyes, white bee suit and large folded cowl, a pair of yellow gauntlets hanging on his image-right hip, and green boots.",
+      "action": "Caio is offering one fallen nasturtium flower for a printing workshop. His arm extends gently to viewer's left with its palm facing upward and cradling a single bright vermilion-orange bloom and a round flat dark-green leaf. Its bloom is large, about the diameter of his hand. Other arm rests at the side. First held close against the belly; second elbow opening forward; third arm further out forward; fourth both leaf and blossom offered on fully extended palm to viewer's LEFT at shoulder height, a shy smile. Fifth draws them back at chest height; sixth almost at rest. Keep flower visible outside silhouette at peak. Keep the other hand empty, yellow gloves on his belt.",
+      "description_kind": "prompt excerpt",
+      "source": "caio_01.png"
+    },
+    "lia": {
+      "origin": "ref_lia.png",
+      "identity": "Lia is the woman entomologist with warm brown skin, short honey-blond hair, a broad olive hat with a yellow feather, orange vest and green shorts, a field net slung over her shoulder and brown boots. Retain adorable face and large hat.",
+      "action": "She discovers a printed pattern that resembles a moth's wings. Show her holding the two ends of a very small folded swatch of blue cloth in front of her chest. Never a real insect. The cloth bears a pair of golden, mirrored leaf-shaped prints. Frame 1 the swatch folded like a closed book in front of her waist. Frame 2 a little open. Frame 3 both hands slowly pull apart, cloth like partly open wings. Frame 4 she spreads the small cloth fully horizontal across her chest, both hands holding it loosely, its two yellow leafy marks resembling butterfly wings. Frame 5 she lets the sides droop together naturally again; frame 6 lower and almost folded. Keep width at peak roughly shoulder span, enough to read. Never cover the face or the net on her back.",
+      "description_kind": "prompt excerpt",
+      "source": "lia_01.png"
+    },
+    "sol": {
+      "origin": "ref_sol.png",
+      "identity": "Sol is a young adult woman cartographer with short auburn hair, brown eyes, terracotta-red scarf, blue shirt, cream shorts and dark tights, gloves, brown boots and a roll of parchment behind her image-right shoulder. Match her short haircut closely.",
+      "action": "She sees an island in a mirrored imprint on another person's cloth, and tilts a sketch map to compare. Both hands hold opposite lower corners of a single ivory paper map at belly height. On it is a single olive-green island with a wide blue lagoon. No text. Frame 1 she holds it close, near-horizontal and oblique, studying it. Frame 2 raises it. Frame 3 starts tilting one corner up. Frame 4 holds the whole sheet at a playful diagonal extending to viewer's LEFT, high beside the face, looking toward viewer's left. Frame 5 rotates the map upright again; frame 6 lowers it toward her waist. Keep the rolled document on her back. Her distinct gesture is tilting, not unfolding or writing.",
+      "description_kind": "prompt excerpt",
+      "source": "sol_01.png"
+    },
+    "nara": {
+      "origin": "ref_nara.png",
+      "identity": "Nara is an adult dark brown skinned female boatwright with close curly black hair, a navy bandanna with blue bow, orange life jacket over striped blue top, ivory capri pants, small rope at her side and navy shoes. Keep distinctive strong arms and legs.",
+      "action": "She is testing the tiny wooden sailing boat she built for the lake festival, passing it lightly between her hands as if floating on waves. Single wooden toy boat with a chestnut brown hull and distinctive white triangular sail, about shoulder width. Frame one, at her belly cradled with both hands. Second, extends hull in viewer-left hand and opens other hand underneath for support. Third slightly tilts the hull toward left as if surfing. Fourth holds it furthest left near shoulder height, white sail clear outside body, tilts head toward it with pride. Fifth brings other hand under the keel and draws boat back, sixth lowering toward waist. Boat elevated and visible but not covering face, mast upright, touches the supporting hand at all times.",
+      "description_kind": "prompt excerpt",
+      "source": "nara_01.png"
+    },
+    "iara": {
+      "origin": "ref_iara.png",
+      "identity": "Iara is a lively, warm brown-skinned adult fisherwoman with one very long dark braided ponytail, a wide-brimmed blue teal hat with orange feather, a teal cape, white blouse, dark blue shorts and vivid yellow rubber boots. Keep her proportions, distinct outfit and broad hat.",
+      "action": "She tests the wind with a SMALL red-orange forked pennant for a model sailing boat. One short pin with a fluttering two-pointed scarlet cloth streamer to viewer's right. Lift it from the chest and inspect the split tips moving in the air. Frame 1 loosely raised by the waist, pennant down. Frame 2 the hand tilts it upward, the cloth catches a light breeze. Frame 3 the arm raises further up by her cheek, cloth tilts horizontal. Frame 4 the pin is held at arm's length, flag streaming to the outer right, both pointed tips clear. Frame 5 gust subsides, arm lowers, cloth starts to droop. Frame 6 returns lower. Free hand rests on her own hip throughout. The flag should be around half her shoulders' width. No boat or other item.",
+      "description_kind": "prompt excerpt",
+      "source": "iara_01.png"
+    },
+    "gaspar": {
+      "origin": "ref_gaspar.png",
+      "identity": "Gaspar is a stout retired sailor with a white captain's cloth cap with black peak, huge tufted white beard, dark green shirt, leather suspenders, brown trousers, a net pouch on his belt and dark boots. Big rosy nose and eyebrows. Reference identity.",
+      "action": "He explains how huge the first miniature boat regatta once seemed. Both bare hands start close together at chest height, measuring the width of a tiny fish or boat with empty palms facing each other. In each subsequent pose, hands spread farther apart to exaggerate the size. Fourth frame, hands spread out to twice shoulder width, elbows naturally bent a bit, face taking the story seriously. Fifth arms moving back, sixth thumbs near suspender straps and an amused smile. No object depicted, fingers relaxed, not clenched. This is a friendly storytelling gesture in which the width between the hands visibly changes. Do not cover beard or remove suspenders.",
+      "description_kind": "prompt excerpt",
+      "source": "gaspar_01.png"
+    },
+    "sora": {
+      "origin": "ref_sora.png",
+      "identity": "Sora is an adult woman with short indigo hair, gold star hairpin, lavender scarf, indigo long coat with fine starry borders, dark trousers, brown boots and a compact brass spyglass hanging at her side. Preserve her androgynous elegant silhouette.",
+      "action": "She measures a gust at the lake: holds a short brass ring with a hanging narrow pale golden-yellow ribbon in her extended viewer-left hand. Ribbon attached to the ring at all times. First frame hand low, cloth hangs straight down. Frame two arm rises out to viewer's LEFT; frame three holds cord at shoulder level, and ribbon rises trailing left beyond her body as a gust catches it. Fourth hand steady at shoulder height while ribbon floats almost horizontal to left, tip curls up. Fifth ribbon drops softly on a downward slanted curve with arm still extended; sixth elbow lowers and ribbon hangs. Keep ribbon visible 1/4 of body height at most, golden not red. Free hand on her brass spyglass.",
+      "description_kind": "prompt excerpt",
+      "source": "sora_01.png"
+    },
+    "mara": {
+      "origin": "ref_mara.png",
+      "identity": "Mara is a petite adult lapidary with a lavender-white pixie haircut shaved on one side, one brass jeweler's monocle, purple mantle with gold trim and gemstone brooch, deep blue trousers, tool pouch and dark boots.",
+      "action": "She listens to a musical stone shard. Carry a little rounded amethyst-purple stone with one light band, about the size of an apple. Frame 1 she cups it in one palm at her waist. Frame 2 her other hand lightly taps its top with the tips of two fingers, frame 3 brings the stone close to her exposed ear, frame 4 rests it there and inclines her head with eyes lowered to listen. Frame 5 moves the same stone away from her ear, frame 6 lowers it nearly to waist. No glow or motion marks. Preserve exposed ear and monocle. Only one stone; let it catch one clear lavender glint.",
+      "description_kind": "prompt excerpt",
+      "source": "mara_01.png"
+    },
+    "rui": {
+      "origin": "ref_rui.png",
+      "identity": "Rui is a broad stocky adult porter, rosy skin, huge orange moustache, dark knitted beanie, white rolled sleeves, a burgundy striped vest and patched brown trousers. Keep his silhouette and moustache.",
+      "action": "Rui listens to a little brass workshop bell he's carrying on a short wooden handle in one hand. Round, dome-shaped golden bell slightly wider than his fist. Hand grips its top short handle, bell opening points down. First near the hip, second rises to chest, third leans outward, fourth arm extended toward viewer-left ringing bell tilted slightly so dark round mouth is visible, fifth rocking back to the right, sixth settling beside his hip. Other hand rests at his belt. No sound marks, no second bell. His face is calmly amused. Match body proportions of original.",
+      "description_kind": "prompt excerpt",
+      "source": "rui_01.png"
+    },
+    "bento": {
+      "origin": "ref_bento.png",
+      "identity": "Bento is a powerful stocky older black man with dark brown skin, bald head and a very full black beard. He wears a rust-orange shirt with rolled sleeves, a brown leather bib apron with brass strap studs and wide belt, charcoal green trousers, work gloves and heavy brown boots.",
+      "action": "At a music festival the big craftsman joins in quietly by clapping, keeping a modest beat for his neighbours. Empty hands, brown leather gloves. First pose hands at waist and apart, second raising both hands with a clear gap between, third bent elbows moving toward each other, fourth his palms touch once, lightly, in front of the upper chest and off to one side, fifth separate and sixth return near waist. Head and torso move very subtly to accent the beat. Clearly show hand contact ONLY at the fourth frame and space between them in others. No object held, no tools, no effects.",
+      "description_kind": "prompt excerpt",
+      "source": "bento_01.png"
+    },
+    "otavio": {
+      "origin": "ref_otavio.png",
+      "identity": "Otávio is a stout dark-skinned older miner with thick white beard, indigo work helmet and round amber headlamp, blue work overalls, brown suspenders, a metal shoulder pad and protective gloves and boots.",
+      "action": "Otávio hears a sweet ringing stone and cups an ear. One broad gloved palm comes up to the outside of his visible ear below the helmet rim, elbow bent well away from body. Frame 1 arms down, 2 elbow rises halfway, 3 hand close to ear, 4 palm open behind ear and head inclines to listen under the open sky, eyes warm and half-closed. 5 arm lowering, 6 returns to rest with slight smile. Other hand rests on his belt. No object in his hands, no light rays. Keep white beard, no change of helmet lighting. The helmet remains properly seated throughout.",
+      "description_kind": "prompt excerpt",
+      "source": "otavio_01.png"
+    },
+    "clovis": {
+      "origin": "ref_clovis.png",
+      "identity": "Clóvis is a human-sized old round brass automaton with a horizontal dark visor and two cyan eyes, ivory enamel plates edged in bronze, a cyan crystal on the chest, and moss and two little white flowers on one shoulder. Friendly, no mouth, masculine broad but short and rounded proportions as in the reference.",
+      "action": "At a music festival the robot learns to listen to the pause. Lift one open articulated brass palm at chest height, then higher to his side; tilt his helmeted head gently, waiting for everyone to breathe, before folding the hand over the blue chest crystal. First arms at ease. Second arm coming up right outside body. Third higher open hand, palm up, elbow bent. Fourth a quiet pause with palm at shoulder level and two cyan eyes visible, curious head tilt. Fifth hand over crystal, sixth hand lowering. Keep the mossy shoulder and chest crystal. Fine short mechanical fingers, friendly natural gesture; no extra object or effect.",
+      "description_kind": "prompt excerpt",
+      "source": "clovis_01.png"
+    },
+    "dora": {
+      "origin": "ref_dora.png",
+      "identity": "Dora is a sturdy warm brown skinned adult cook with auburn hair in a high bun, dark eyes, gold earrings, an orange blouse, a deep green skirt, brown boots, white apron embroidered with a carrot and a wooden spoon at her hip.",
+      "action": "Dora tastes a spoonful of winter broth. Her viewer-left hand has a long oak ladle with a broad copper-gold cup. First holds it low across her waist, filled with a little golden soup. Second bends elbow slowly toward face. Third sips by blowing over the ladle near her lips; fourth tastes it, eyes closed and eyebrows raised with approval; fifth draws back with a smile, sixth lowers toward her waist. Keep the ladle identifiable and hold the same part of the handle in the same hand each time. Other hand on her waist. No bowl or other item. No steam or motion rays. Consistent body size.",
+      "description_kind": "prompt excerpt",
+      "source": "dora_01.png"
+    },
+    "ema": {
+      "origin": "ref_ema.png",
+      "identity": "Ema is a petite female villager, chestnut wavy hair, pink knitted bobble hat, deep rose embroidered poncho and red skirt, dark tights and brown boots, a small patchwork shoulder bag across her side.",
+      "action": "She is weaving a round straw trivet. Hold a circular braided golden-tan wicker mat, visible enough to read its spiralling thread. One hand holds the mat at chest height at an angle to viewer, the other pulls a braided end up to tighten the outer loop. Pose one tucks the strand into edge, pose two reaches further out, pose three pinches strand, pose four pulls the strand taught with her fingertips raised diagonally up to cheek level, pose five lowers tightened strand, pose six returns hands to the edge. No food or other objects. Vary the distance between hands clearly. Both hands in contact with mat or its strand.",
+      "description_kind": "prompt excerpt",
+      "source": "ema_01.png"
+    },
+    "joana": {
+      "origin": "ref_joana.png",
+      "identity": "Joana is an older Black woman, dark brown skin and warm knowing eyes, gray coiled hair in a wreath, large gold hoop earrings and pendant, a long ivory coat embroidered with olive leafy sprigs over an ochre dress with an olive sash. Preserve exact skin shade.",
+      "action": "Before her own turn to eat, Joana prepares bowls for neighbours at a community soup supper. She carefully dries a single brick-red pottery bowl with a folded cream cloth. First the bowl and cloth tucked against her waist, second turning the open mouth toward viewer's left, third wipe the rim with cloth held in other hand, fourth offers the clean empty bowl lightly toward a neighbour at viewer's left, then returns it to waist. Object has solid broad rim and pale ochre interior. Clearly visible leftward extension. Keep the same pottery bowl in each frame. Other hand wiping with cloth. No stool in these standing poses.",
+      "description_kind": "prompt excerpt",
+      "source": "joana_01.png"
+    },
+    "davi": {
+      "origin": "ref_davi.png",
+      "identity": "Davi is a strong adult craftsman with brown skin, swept-up dreadlocks tied in a high ponytail, dark short beard and moustache, mustard-yellow sleeveless work shirt, olive patched trousers, belt with small wooden measuring rule and dark leather boots. Strong broad arms.",
+      "action": "Davi checks the straightness of a freshly cut wooden slat he will use to level a wobbly bench. He holds an ochre piece of wood about his shoulder width, slightly shorter and thicker than a ruler. Both big hands grip the short ends. Pose one the slat across his belly. Pose two raises one end; pose three brings it nearly to eye height. Pose four sights along the slat with one eye squinted, the other end projecting toward viewer's left, head tilted. Pose five lowers it and pose six back near belt. No other props or tools. The single slat has an obvious wood grain and no markings. Vary angle and silhouette naturally.",
+      "description_kind": "prompt excerpt",
+      "source": "davi_01.png"
+    },
+    "rony": {
+      "origin": "ref_rony.png",
+      "identity": "Rony is a short, friendly anthropomorphic bright green frog with big golden eyes, cream jaw, blue tunic with golden trim, red scarf, brown belt, silver shoulder accents, webbed bare green feet. Keep head very prominent relative to body, matching original silhouette.",
+      "action": "At a winter supper Rony is about to make a little speech but the fragrant soup interrupts. He has a burgundy cup of golden soup in one webbed hand and an EMPTY other hand raised with index finger up. First poses: holding mug and raising free hand grandly to begin a speech. Third lowers raised hand to cradle the mug. Fourth nose close to cup, eyes closed, smiling in bliss. Fifth opens eyes, cup still in both hands, sixth begins raising finger again. Keep mug clearly visible, no smoke, no steam rays. Friendly humorous repeated gesture. No other object carried or on his back.",
+      "description_kind": "prompt excerpt",
+      "source": "rony_01.png"
+    },
+    "celia_fair": {
+      "origin": "ref_celia.png",
+      "identity": "Célia is an older rural woman, rich warm brown skin, silver hair in round bun, soft dark eyes, ruby shawl over cream cotton dress with little green leaves and red berries along the hem, one round copper pendant, practical brown low leather shoes.",
+      "action": "She holds a wicker bowl filled with three bright red strawberries with one hand near waist. With the other hand she picks a single red strawberry, offering it forward warmly and returns it to the bowl. The whole sequence flows through six frames: both hands on bowl / pinch berry / lift / offer berry outward / return halfway / touch bowl again. The bowl replaces the basket in the reference, never leaves her other hand.",
+      "description_kind": "prompt excerpt",
+      "source": "celia_fair_01.png"
+    },
+    "bento_fair": {
+      "origin": "ref_bento.png",
+      "identity": "Bento is a powerful stocky older black man with dark brown skin, bald head and a very full black beard. He wears a rust-orange shirt with rolled sleeves, a brown leather bib apron with brass strap studs and wide belt, charcoal green trousers, work gloves and heavy brown boots.",
+      "action": "He tests a wicker basket repaired with a brass loop and a large curved handle. Both hands support the basket at his waist, raises it gently by the handle with one hand, inspects visible brass rivet and lowers the basket back onto his other open palm. Six frames: at waist / fingers grab handle / lift slightly / holds up at chest by handle / lowering / at waist. Realistic weight, shoulders sink and rise naturally.",
+      "description_kind": "prompt excerpt",
+      "source": "bento_fair_01.png"
+    },
+    "iara_lights": {
+      "origin": "ref_iara.png",
+      "identity": "Iara is a lively, warm brown-skinned adult fisherwoman with one very long dark braided ponytail, a wide-brimmed blue teal hat with orange feather, a teal cape, white blouse, dark blue shorts and vivid yellow rubber boots. Keep her proportions, distinct outfit and broad hat.",
+      "action": "In one palm she holds a tiny red-and-cream painted fishing float with cork base, a little line trailing beneath. She lifts the float to eye level to line it up with the water, gently rolls it to inspect the white face, and lowers it. At rest / arm half lifted / elbow up / fully extended at eye level / lowering / almost at rest. Make the float clearly visible, not an oversized ball, just thumb length.",
+      "description_kind": "prompt excerpt",
+      "source": "iara_lights_01.png"
+    },
+    "nara_lights": {
+      "origin": "ref_nara.png",
+      "identity": "Nara is an adult dark brown skinned female boatwright with close curly black hair, a navy bandanna with blue bow, orange life jacket over striped blue top, ivory capri pants, small rope at her side and navy shoes. Keep distinctive strong arms and legs.",
+      "action": "She carries one small traditional brass lantern with a candle visible behind glass, amber bright center and no extraneous glow. Standing in the night breeze she holds the lantern by its top handle. Raises it near chest while sheltering its flame with the free palm and lowers it back. At hip / lifting / just below chest / holding up at chest with open free palm sheltering flame / lowering / almost back to hip. Amber highlights on her face only.",
+      "description_kind": "prompt excerpt",
+      "source": "nara_lights_01.png"
+    },
+    "ema_vigil": {
+      "origin": "ref_ema.png",
+      "identity": "Ema is a petite female villager, chestnut wavy hair, pink knitted bobble hat, deep rose embroidered poncho and red skirt, dark tights and brown boots, a small patchwork shoulder bag across her side.",
+      "action": "She holds a hand-bound dark teal field book with cream pages. Slowly opens it so both pages face the observer, points with her index finger to a gold insect illustration already drawn on the right page, then gently closes the book. Closed at chest / tilting out / half open / fully open with her finger raised / closing / almost closed. Different silhouette for each, preserve coat.",
+      "description_kind": "prompt excerpt",
+      "source": "ema_vigil_01.png"
+    },
+    "rony_vigil": {
+      "origin": "ref_rony.png",
+      "identity": "Rony is a short, friendly anthropomorphic bright green frog with big golden eyes, cream jaw, blue tunic with golden trim, red scarf, brown belt, silver shoulder accents, webbed bare green feet. Keep head very prominent relative to body, matching original silhouette.",
+      "action": "He is trying to get a better look at a tiny insect in front of him. Slowly raises one handheld magnifying glass with a circular silver rim to his big frog eye. In the raised pose one golden eye looks enlarged inside the lens, with cheeky delight. Low at belly / half raised / near cheek / up to right eye / slightly lowered / hand back down. One glass in the same hand, cover only one eye.",
+      "description_kind": "prompt excerpt",
+      "source": "rony_vigil_01.png"
+    },
+    "celia_roots": {
+      "origin": "ref_celia.png",
+      "identity": "Célia is an older rural woman, rich warm brown skin, silver hair in round bun, soft dark eyes, ruby shawl over cream cotton dress with little green leaves and red berries along the hem, one round copper pendant, practical brown low leather shoes.",
+      "action": "She cradles a small terracotta seedling pot with two green broad leaves on a thin upright stem. She lifts the pot, supports a leaf from beneath with one hand, shows it to someone just left of the frame, and draws it back against her shawl. Six frames: at belly / lifting / at chest / extended forward with both hands / drawing back / near belly. The pot replaces the basket from the reference. Leaves remain green throughout.",
+      "description_kind": "prompt excerpt",
+      "source": "celia_roots_01.png"
+    },
+    "dora_roots": {
+      "origin": "ref_dora.png",
+      "identity": "Dora is a sturdy warm brown skinned adult cook with auburn hair in a high bun, dark eyes, gold earrings, an orange blouse, a deep green skirt, brown boots, white apron embroidered with a carrot and a wooden spoon at her hip.",
+      "action": "She is writing a little garden label for a kitchen window box. She grips a flat narrow wood tag in one hand and a stubby graphite pencil in the other hand. Writes briefly then raises the label toward the light to read it, with the other hand resting beside her apron. Six frames: label and pencil at waist / writing / lifting / raise label to eye height / turning it / lower toward waist. No actual lettering.",
+      "description_kind": "prompt excerpt",
+      "source": "dora_roots_01.png"
+    },
+    "flora": {
+      "origin": "assets/art/e3_flora/directions_source.png",
+      "identity": "Young gardener in the original gardener costume. Preserve plum-brown skin, braided brown hair and flowers, lilac shirt, green work apron and boots.",
+      "action": "Lift a fern frond toward the light to inspect the negative spaces before pressing it on linen.",
+      "description_kind": "summary",
+      "source": "flora_01.png"
+    },
+    "joana_sentada": {
+      "origin": "ref_joana.png",
+      "identity": "Joana is an older Black woman, dark brown skin and warm knowing eyes, gray coiled hair in a wreath, large gold hoop earrings and pendant, a long ivory coat embroidered with olive leafy sprigs over an ochre dress with an olive sash. Preserve exact skin shade.",
+      "action": "Seated on a small stool, cradle a bowl and lift it for a sip, briefly closing eyes.",
+      "description_kind": "summary",
+      "source": "joana_sentada_01.png",
+      "variant": {
+        "file": "joana_sentada_02.png",
+        "edit": "Only the legs of the stool are removed so that the seated pose rests on the physical log bench in the scene."
+      }
+    }
+  },
+  "sha256": {
+    "bento_01.png": "30aef7c7f3f309b72cd86f7b57d18106aa95344e0756f010f64a0a39df617870",
+    "bento_fair_01.png": "a40509eb9721296b506837b059cf37547bd8d592dd4128d1b1b99e705e4e15ea",
+    "caio_01.png": "293321f63386eeb4694a8b68fae4b74bb5086b6ae0f87d5e0b24e3d680768b4c",
+    "celia_fair_01.png": "7f3847995fabf0e9555d35997a98d40c9aea2127dc4eae5d6230cc0c8a5f01fa",
+    "celia_roots_01.png": "d65f293953a131e40c95d1542b2e8de21b74e4025a414d8e56fc5011238ff497",
+    "clovis_01.png": "23b70875566d923a44a6c233b820cd6f6c3f326507f53a3e552f317e253225ca",
+    "davi_01.png": "cb029057f66f0a1ac2273d81e81202e6ce5b823a56ccbcd5478331d5f16413f2",
+    "dora_01.png": "5bee9f597ff314c91bd9f7539e5fe1518eecc4b682b8870db5af8bda548752a0",
+    "dora_roots_01.png": "460275c9ea7f924cdc8b300a1c65276166ad9b8b528105d46330e0322e56bfad",
+    "ema_01.png": "60008e981807688d67b0aa5269371505c6b7e2d3f0971cada0db8233cd21f121",
+    "ema_vigil_01.png": "eb0f8e8894926bf7a53a48b426ae8b4ad5decbe4b32e6294d726e65d01d46e3d",
+    "flora_01.png": "5ef2179be11e48886f2f871b35f8361aae53006a9cbf0cb101a1a9f886474614",
+    "gaspar_01.png": "5dc251f4dc240e83ec430079636e4bbb003065404f7208c8bd9f02a66a867c5c",
+    "iara_01.png": "60b3c1b2defe6c1794644fa9ff3531e96e645db1656172fad30005f86a1b1749",
+    "iara_lights_01.png": "4f44411a7de709d74f2ab4a76035279392e80e635f79400c9a7726a5cee8ffde",
+    "ines_01.png": "69833f873d3eb489b76deb16547b32c3acff1daa4271c3ef6d389af7a881f7d1",
+    "joana_01.png": "b73bee231d28fefc7e53fc6ef899d7c40aceaa8c7b323ea22cda1c3e784f23fa",
+    "joana_sentada_01.png": "b9092a5180f468d9a602a938386d3654862a2c52723fd254fd15ce9c0b28fe82",
+    "joana_sentada_02.png": "15f03f4368e378a0c6fc7cffc8476794267a2e7d04431c9d4d60e268e5dd0103",
+    "lia_01.png": "c117a1086d5467a60e6e1a4e3f7e145d5dc6a616ab3f668992f730e45ddd5892",
+    "mara_01.png": "6edc963931b3ce8352973dd5d88f9e5ca8aefe59671c20191e781e6e09343379",
+    "nara_01.png": "2730d4f2e281c77426d23255692d84b11341d0277427a60be652a4cac896052f",
+    "nara_lights_01.png": "82530c2a6c8244ac3db305fe418aeea80dd3b9d370a72410b8e427cd20dc8f9a",
+    "otavio_01.png": "2ecb909fcf62b33d7b38f21ee6af2f71117a37665f69c56c898a6e1137a7083f",
+    "rony_01.png": "0d18b747775eaf7f76c27c07412e5c297cc6b15ac088f64b5f43bdae9036f6bf",
+    "rony_vigil_01.png": "8e54f9b744fddb8cbc229b52c41eb4f778b661d9fc077ba7e205cd3530ae1470",
+    "rui_01.png": "7cb3b5dff7287015ae50eda6c56d0201d4c5a2d337062f4d0275f40d895777ba",
+    "sol_01.png": "1d462307254b2cbcaaf5ab0d2d29885ffa954cbaf027d22d17ed5569817d30a8",
+    "sora_01.png": "c5d881cd9dc6edc896918b1386eecedbe374f64400aa7744f39c5b6045c3648a"
+  },
+  "source_sha256": {
+    "ref_ines.png": "b8ee99bc04e362a61936863a3eb7e55397ead0edc335e01eede28894f52d382b",
+    "ref_caio.png": "591153f160567b937e0c8507d3e2cac1444d69a556218412862fed43d8ddaf45",
+    "ref_lia.png": "cd77b5e062e9030fda41c2f5ed4de7997329b55aa70462d803ad1318cbb77b54",
+    "ref_sol.png": "c8612047209037a6c59ada9e7d2af7e36b5c0a10dc461b970938597ca42b5dae",
+    "ref_nara.png": "53280cc82068d669d3eae37cb405ec856206cfacc2442608100637affa36d771",
+    "ref_iara.png": "5c37e044b1bbc2d9389088488a8b98840548807e6f7ba6eadbdb41a13ecb0943",
+    "ref_gaspar.png": "336e8b367b717b57d66c9118e13553a3af9c575ca63bd7ccede612b9f354046d",
+    "ref_sora.png": "1756d2742c6b4e7a117da8ad1b72ea11dda89ba35e7e45295d63437611231674",
+    "ref_mara.png": "df712d46614b8419db90f542d8a62534aca3c08fbdd6530ecc35f087f4510de4",
+    "ref_rui.png": "3a03da40f480e33f0b849679a6d6367ffb684ff347ecf3e835e775f6d3270fb3",
+    "ref_bento.png": "78178872575b34c25b39af3eddcdce858902161ad9485e7a7e090a55f6e1bbfa",
+    "ref_otavio.png": "d9ebc32906de3a7dcc41f9882d00a2736a1ef79950c8ad5fed3ebac4892e7c4a",
+    "ref_clovis.png": "a212ea33ab5772ad98fed4f8f10587a1f41649bf23ce3b648011dfa297478f0e",
+    "ref_dora.png": "eb4a89e725379ae6f48a87c8b67d93b2b33a340313046377b1b074db63de1861",
+    "ref_ema.png": "3221192fbcf69399776c43f9cd1456fd2633bf1e8b1c5b0cb466bc19d32b14a9",
+    "ref_joana.png": "8dfef6bab898ba431a0ab7aaca11df94150f82a4cb9de7ff4cd7ad0be6b36bf7",
+    "ref_davi.png": "0e168acb42ee42da899bcd5899e75569ec4a20102c82409112ceaedd31d557f9",
+    "ref_rony.png": "1c075770c8e646605fe7c3b2db8586fe79a5113b584d128cf1aa39b63a952199",
+    "ref_celia.png": "aee06e0adb3ee24f2cab1baefbc73bf87e8ee0bb62964540b8d951ed515455ad",
+    "assets/art/e3_flora/directions_source.png": "fb38693cb94bb45eb67fa7835788f7f2d6cb15bf6540866c2d14b0d54b2d168c"
+  }
+}

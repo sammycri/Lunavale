@@ -12,6 +12,9 @@ const IaraFishing := preload("res://scripts/e3_iara_fishing.gd")
 const IaraWork := preload("res://scripts/e3_iara_shop.gd")
 const FloraShop := preload("res://scripts/e3_flora_conservatory.gd")
 const DoraKitchen := preload("res://scripts/e3_dora_kitchen.gd")
+const TraditionStreet = preload("res://scripts/festivals/tradition_street.gd")
+const TraditionBoard = preload("res://scripts/festivals/tradition_board.gd")
+var _traditions := TraditionStreet.new()
 const FestivalCalendar := preload("res://scripts/e3_festival_calendar.gd")
 const ReturnFair := preload("res://scripts/e3_return_fair.gd")
 const SeasonalFestivals := preload("res://scripts/e3_seasonal_festivals.gd")
@@ -24,6 +27,14 @@ const REQUEST_DIALOGUE := {
 	JoanaPost.REQUEST_ID: JoanaPost.REQUEST_LINES,
 	LiaFieldRoom.REQUEST_ID: LiaFieldRoom.REQUEST_LINES,
 	FloraShop.REQUEST_ID: FloraShop.REQUEST_LINES,
+}
+## An atlas may contain gestures for several people. Restrict a resident's
+## lookup to their own strip. A missing cue resolves to their own still bust.
+const SHARED_PORTRAIT_CUES := {
+	"dora":"ladle", "teo":"observation", "caio":"comb", "ines":"sorting",
+	"joana":"herbs", "amelia":"records", "gaspar":"knots", "sora":"waves",
+	"davi":"joinery", "ema":"linen", "rui":"freight", "sol":"chart",
+	"baltazar":"seal", "otavio":"survey", "mara":"facet",
 }
 const PORTRAIT_FOLDERS := {
 	"amelia": "e3_joana_amelia",
@@ -96,7 +107,11 @@ func _ready() -> void:
 		var folder := "res://assets/art/%s/" % PORTRAIT_FOLDERS[id]
 		if not portrait_packs.has(folder):
 			portrait_packs[folder] = DialoguePortrait.load_atlas(folder + "dialogue.json", folder + "dialogue.png")
-		_portrait_clips[id] = portrait_packs[folder]
+		if ui.crafted_ui and SHARED_PORTRAIT_CUES.has(id):
+			var cue: String = SHARED_PORTRAIT_CUES[id]
+			_portrait_clips[id] = {cue: portrait_packs[folder][cue]}
+		else:
+			_portrait_clips[id] = portrait_packs[folder]
 	var plan: Variant = JSON.parse_string(FileAccess.get_file_as_string(BentoArt + "bento.json"))
 	var atlas := load(BentoArt + "poses.png") as Texture2D
 	var supports := load(BentoArt + "apoios.png") as Texture2D
@@ -694,14 +709,26 @@ func _local_festival() -> Dictionary:
 	var event := _festival()
 	return event if world != null and event.get("region") == world.region else {}
 
-func _draw() -> void:
+func _prepare_seasonal_scenery(ordered: Array) -> void:
 	if started and world != null:
-		var event := _local_festival()
-		if event.get("id") == ReturnFair.ID:
-			ReturnFair.draw_site(self, ThemeDB.fallback_font, Game, hero)
-		elif not event.is_empty():
-			SeasonalFestivals.draw_site(self, ThemeDB.fallback_font, Game, event, _festival_observation, elapsed)
-	super._draw()
+		_traditions.prepare(self, _local_festival(), ordered)
+
+func interact_at_pointer(point: Vector2) -> bool:
+	if started and point.is_finite() and not ui.modal and dash_timer<=0 and tool_action_timer<=0 and not sword_active and net_timer<=0 and fishing==null:
+		var event:=_local_festival()
+		if not event.is_empty():
+			var hit:=ReturnFair.target(Game,world,hero) if event.id==ReturnFair.ID else SeasonalFestivals.target(Game,world,hero,event.id)
+			if _traditions.pointer(event,hit,point):
+				if event.id==ReturnFair.ID:_use_fair_station(hit.index)
+				else:_use_seasonal_station(event.id,hit.index)
+				return true
+	return super.interact_at_pointer(point)
+
+func draw_visual_prop(object: Dictionary) -> void:
+	if object.has("tradition"):
+		_traditions.draw(self,object)
+		return
+	super.draw_visual_prop(object)
 
 func find_nearest() -> void:
 	super.find_nearest()
@@ -734,6 +761,10 @@ func interact() -> void:
 			return
 	super.interact()
 
+func play_tradition_gesture(_kind: String) -> void:
+	sfx("action")
+
+
 func _use_fair_station(index: int) -> void:
 	if index < 0:
 		_show_fair_board()
@@ -746,50 +777,29 @@ func _use_fair_station(index: int) -> void:
 	else:
 		var result := ReturnFair.place(Game, index)
 		if result.success:
-			sfx("action")
+			_traditions.gesture(self, "place", index)
+			play_tradition_gesture("fair_place")
 			_save_story_update(result.message)
 		else:
 			ui.toast(result.message)
 
 func _show_fair_board() -> void:
-	ui.open("Feira do Retorno", "Mesa de distribuição · Praça de Lunavale")
-	if ReturnFair.completed(Game):
-		ui.add_text("Nabos, cenouras e morangos já estão expostos. A praça agradece a ajuda.")
-	else:
-		var basket := ReturnFair.carried(Game)
-		if basket >= 0:
-			ui.add_text("Você está com a cesta de %s. Procure o tecido com o mesmo nome na praça." %
-				str(ReturnFair.GOODS[basket].name).to_lower())
-		else:
-			ui.add_text("Separe as três colheitas para a banca. Leve uma cesta de cada vez ao tecido com o nome dela.")
-			for slot in ReturnFair.GOODS.size():
-				if ReturnFair.displayed(Game) & (1 << slot):
-					continue
-				ui.button("Levar cesta de " + str(ReturnFair.GOODS[slot].name).to_lower(), _take_fair_basket.bind(slot))
-	ui.button("Voltar à praça", ui.close)
+	TraditionBoard.new().read(self, _local_festival())
 
 func _take_fair_basket(slot: int) -> void:
 	if _local_festival().get("id") != ReturnFair.ID or hero.distance_to(ReturnFair.BOARD) >= 29.0:
 		return
 	if ReturnFair.pick_up(Game, slot):
+		_traditions.gesture(self, "pick", slot)
 		ui.close()
-		sfx("action")
+		play_tradition_gesture("fair_pick")
 		_save_story_update("O nome no tecido indica onde deixar a cesta de %s." % str(ReturnFair.GOODS[slot].name).to_lower())
 
 func _use_seasonal_station(id: String, index: int) -> void:
 	var event := _local_festival()
 	var site: Dictionary = SeasonalFestivals.SITES[id]
 	if index < 0:
-		ui.open(event.name, event.location)
-		if SeasonalFestivals.complete(Game, id):
-			ui.add_text(site.done)
-		else:
-			ui.add_text(site.intro)
-			if id == SeasonalFestivals.LIGHTS and not has_tool_slot(5):
-				ui.add_text("Converse com Iara para receber a vara antes de lançar a linha.")
-			if not SeasonalFestivals.enrolled(Game, id):
-				ui.button(site.start, _join_seasonal_activity.bind(id))
-		ui.button("Voltar ao festival", ui.close)
+		TraditionBoard.new().read(self,event)
 		return
 	if not SeasonalFestivals.enrolled(Game, id):
 		ui.toast("Passe primeiro pelo ponto de encontro do festival.")
@@ -807,8 +817,13 @@ func _join_seasonal_activity(id: String) -> void:
 	if _local_festival().get("id") != id or hero.distance_to(site.board) >= 28.0 or SeasonalFestivals.enrolled(Game, id):
 		return
 	SeasonalFestivals.join(Game, id)
+	if id == SeasonalFestivals.LIGHTS: _traditions.gesture(self, "light", -1)
+	if id == SeasonalFestivals.ROOTS: _traditions.gesture(self, "receive", -1)
 	ui.close()
-	sfx("action")
+	match id:
+		SeasonalFestivals.LIGHTS: play_tradition_gesture("lights_light")
+		SeasonalFestivals.VIGIL: play_tradition_gesture("vigil_book")
+		SeasonalFestivals.ROOTS: play_tradition_gesture("roots_receive")
 	var cue: String = {
 		SeasonalFestivals.LIGHTS: "As luzes refletem além do fim do píer.",
 		SeasonalFestivals.VIGIL: "Procure as três marcas na passarela.",
@@ -819,7 +834,12 @@ func _join_seasonal_activity(id: String) -> void:
 func _record_seasonal_activity(id: String, index: int) -> void:
 	var result := SeasonalFestivals.record(Game, id, index)
 	if result.success:
-		sfx("action")
+		if id == SeasonalFestivals.ROOTS:
+			_traditions.gesture(self, "plant", index)
+			play_tradition_gesture("roots_plant")
+		elif id == SeasonalFestivals.VIGIL:
+			play_tradition_gesture("vigil_record")
+		# The qualifying light-night catch is already voiced by finish_fishing.
 		_save_story_update(result.message)
 	else:
 		ui.toast(result.message)
@@ -899,6 +919,13 @@ func _process(delta: float) -> void:
 			forge_frame = index
 			return
 
+## The enhanced resident controller loads its own sheet on arrival. The
+## alternate catalog remains available on demand for exceptional poses.
+func prepare_base_resident_art(id: String) -> bool:
+	if not expanded_exteriors or id not in _managed_ids:
+		return true
+	return not (ResidentStride.OPTIONAL_ART.has(id) or resident_stride.actors.has(id) or id in ["celia", "bento"])
+
 func draw_character(id: String, at: Vector2, direction: Vector2, state: String, phase: float,
 		height: float = 47.0, tint: Color = Color.WHITE, equipment_kind: String = "",
 		tier: int = 0, action_target: Vector2 = Vector2.INF) -> void:
@@ -914,7 +941,9 @@ func draw_character(id: String, at: Vector2, direction: Vector2, state: String, 
 				IaraFishing.draw(self, rig, progress, tint)
 			_draw_registered(resident_work.texture_for(id), work, at, height * 48.0 / resident_work.native_height, tint)
 			return
-	if state in ["walk", "idle"] and not ui.modal:
+	# Keep the planted step under a pause overlay. A conversation speaker
+	# already switched to an idle pose facing the player above.
+	if state == "walk" or (state == "idle" and not ui.modal):
 		var repaired := resident_stride.pose(id)
 		if not repaired.is_empty():
 			_draw_resident_stride(id, repaired, at, height, tint)
@@ -922,7 +951,7 @@ func draw_character(id: String, at: Vector2, direction: Vector2, state: String, 
 	if state == "idle":
 		var standing := resident_stride.idle_pose(id, actor_direction(direction))
 		if not standing.is_empty():
-			_draw_resident_stride(id, standing, at, height, tint)
+			_draw_resident_stride(id, standing, at, height, tint, not ui.modal)
 			return
 	if id == "bento":
 		var heading := actor_direction(direction)
@@ -942,21 +971,19 @@ func draw_character(id: String, at: Vector2, direction: Vector2, state: String, 
 		if not cell.is_empty():
 			_draw_registered(_bento_atlas, cell, at, height, tint)
 			return
-	var basket := -1
-	if id == "hero" and state in ["walk","run","idle"] and world.region == "town" and ReturnFair.carried(Game) >= 0 and _local_festival().get("id") == ReturnFair.ID:
-		basket = ReturnFair.carried(Game)
-	var hand := at + Vector2(-8 if direction.x < 0 else 8,-10)
-	if basket >= 0 and direction.y < -0.5:
-		ReturnFair.draw_basket(self,hand,basket,0.72)
+	var active:=id=="hero" and state in ["idle","run","walk"] and _traditions.has_object(self)
+	var pose:=held_hand_pose(at,{"state":state,"direction":actor_direction(direction),"vector":direction,"phase":phase}) if active else {}
+	if active and pose.behind:
+		_traditions.carry(self,pose.position)
 	super.draw_character(id, at, direction, state, phase, height, tint, equipment_kind, tier, action_target)
-	if basket >= 0 and direction.y >= -0.5:
-		ReturnFair.draw_basket(self,hand,basket,0.72)
+	if active and not pose.behind:
+		_traditions.carry(self,pose.position)
 
-func _draw_resident_stride(id: String, cell: Dictionary, at: Vector2, height: float, tint: Color) -> void:
+func _draw_resident_stride(id: String, cell: Dictionary, at: Vector2, height: float, tint: Color, use_visual: bool = true) -> void:
 	var scale := height / resident_stride.native_height
 	var margin := Vector2(Footing.MARGIN)
 	var origin := (at - (Vector2(32, 60) + margin) * scale).round()
-	var visual: Dictionary = resident_stride.active.get(id, {}).get("visual", {}) if not ui.modal else {}
+	var visual: Dictionary = resident_stride.active.get(id, {}).get("visual", {}) if use_visual else {}
 	if not visual.is_empty():
 		var destination := Rect2(origin, (Vector2(Footing.SIZE) * scale).round())
 		draw_texture_rect(visual.texture, destination, false, tint)
@@ -1063,11 +1090,14 @@ func draw_interior_prop(object: Dictionary) -> void:
 			var pixel := (ANVIL_CONTACT + direction * fraction).round()
 			draw_rect(Rect2(pixel, Vector2(2, 2)), Color(1.0, 0.64, 0.24, 1.0 - fraction))
 
-func _draw_rony_log() -> void:
+func _draw_rony_page() -> void:
 	var corner := RonyShelter.LOG_PAGE - Vector2(4, 2)
 	draw_rect(Rect2(corner, Vector2(8, 5)), Color("8d663d"))
 	draw_rect(Rect2(corner, Vector2(7, 4)), Color("ddc59b"))
 	draw_line(corner + Vector2(1, 2), corner + Vector2(5, 2), Color("8e7354"))
+
+func _draw_rony_log() -> void:
+	_draw_rony_page()
 	var work := resident_work.pose("rony")
 	if not work.is_empty() and not ui.modal:
 		if resident_work.frames.rony == 2:

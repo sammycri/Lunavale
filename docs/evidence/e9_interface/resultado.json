@@ -1,0 +1,180 @@
+{
+  "started": "2026-12-06T03:44:19.124600+00:00",
+  "study": false,
+  "engine": "4.7.2.stable.official.ed1daf0bf",
+  "sources": {
+    "project.godot": "91ef6e9cc9a2095576fca271ef6e0240ae95936ac9e337fa67758ce7809a33fc",
+    "scripts/main.gd": "37e548a2ade9e74733005622ba349c19396d62763bdd2c90d3c9160d5b4e8310",
+    "scripts/game_state.gd": "39939ce5887664b7f9b90b2a6b5dee8efb520dd81c84b44902e938e9f223aa51",
+    "scripts/release_campaign.gd": "3ead7c69c3815165b5dd21f0ff63911f420fe15bbb34d3a87e36376ca0a6848b",
+    "scripts/vertical_slice_main.gd": "ecb9371d69222bad2156041c4bd490a1afb29b41f4efe430537c979d64ca8604",
+    "scripts/interface.gd": "abb119a34d8d0feb6c63ee592429d4619ed2953220f96954b194669cb2350de7",
+    "scripts/vertical_slice_controls.gd": "6bf0cd2c224959150aad352205f89c27474a207ffd116cb2136df8fbae3961c8",
+    "scenes/release.tscn": "6e5e55b14b05d9155f352533e7b8c90a8203b9ec3cd0c89102a1870fed992f8e",
+    "scripts/interface/atelier.gd": "8206288cc2cfdbbf7b24d8c8c0ca9f794eb9646816c698f46557d4c73c3992be",
+    "scripts/interface/binding.gd": "beca9113ca2ebba18324651c6393d32d0c82530e569170eb4219af8e50e588c1",
+    "scripts/interface/cartografia/annotations.gd": "b83f4b57a6ccf56a0b90bcee8c3dda0213ee6332daccf40c311b9283d51e137a",
+    "scripts/interface/cartografia/floor.gd": "07def191cd1d0eaabdd7d06c5d7730ffdf2ac88180fb16ea345c837c1567ab45",
+    "scripts/interface/cartografia/folio.gd": "b8b4dc902e782ff952bd299cb0e20548b755bab229af7425559dcaba60859bbd",
+    "scripts/interface/cartografia/kit.gd": "79f47afc60bb526b6a33f594f471b7e1e0ba00b41cd053e8700ba7db3a930d35",
+    "scripts/interface/cartografia/local.gd": "e1ee6876e0e1ccbf6053008d85075aa593054de6af0c3e1db68f2e13940d6c2d",
+    "scripts/interface/cartografia/regional.gd": "f8b0bfb02f775c31d412d0e9df03eda58fd8044d1d29beb28e4537cf7bbb6e70",
+    "scripts/interface/cartografia/roads.gd": "9defc765af16347e010abe4771cfb65812a54a56c649a261e620263a6122f61c",
+    "scripts/interface/cartografia/survey.gd": "2de541a93d418a5cbc02a458bfc9fc6e294250585c377235a8936dffdf980f66",
+    "scripts/interface/cartografia/trail.gd": "5b4f9a6a838eea666fc7a0058407f65843981d79cd26af3c98861b2521340891",
+    "scripts/interface/escrita/almanac.gd": "d8f9c28d0e9a97ac0a4c24dd31b2f34fcf41281cba29bcea649b557fc98e51c9",
+    "scripts/interface/escrita/archive.gd": "d3fa3b5be66b64fbb8fa9add5280e96ee083cba8be0f31921054bf33117121da",
+    "scripts/interface/escrita/directory.gd": "3f58ddd8f58f566f66de3480e4dcbb1c361c5074b31a87201bd390828cf7be76",
+    "scripts/interface/escrita/encounter.gd": "fa6b551688ff1ecb01fd1ca6c20ae86a96624f76b7c7171ce5519eee99d2e610",
+    "scripts/interface/escrita/faces.gd": "ad6cd745c5cabc7f546c401253d15b6bb4d18e0115b90f14a7376f73e3f4dbb8",
+    "scripts/interface/escrita/folio.gd": "a7ee1addc36c994ffe39cc8f0697c7f00dbbf461122c5042162b2b7b29bbd59d",
+    "scripts/interface/escrita/ink.gd": "890b49b00453d47024a9f28a40f4be3e947da0d586b63dadc3cba30d79e65946",
+    "scripts/interface/escrita/letter.gd": "1a324736c73dae5f29faa5bfe0f81dfae4fa7f6fb875f948a8acfdb2f5dde065",
+    "scripts/interface/escrita/memory.gd": "f07cb4c157154d8c8d168bc2ebd840ef481020be90c10b2c2a2ebebcc33a4ef4",
+    "scripts/interface/escrita/photograph.gd": "4bd2fc50158d6b8d684e3a0994aadcaac4dc5f1d2222c918f13c66bacc249cd1",
+    "scripts/interface/escrita/requests.gd": "b08f34f08d9b24126e669d3aed148fd2b5cdcd67a4a7322d99531457610c4f50",
+    "scripts/interface/folio.gd": "e3c2b3e2acc833b174e7eec8bc00cb6af7793940fe3489e3598ed38392b0c6ac",
+    "scripts/interface/house_plans.gd": "e53560298de651f0f99c11b9d19b30d09c94ad38b2e4e582d166d7fc95365166",
+    "scripts/interface/hud/band.gd": "6512fc0f8b0d36f54867172b920ba0096e2c795747f30641935db2c7d4bfd77c",
+    "scripts/interface/hud/belt.gd": "77414d2a6d787da45327a7fdc372c01015a4049e6d77bbf474070481c350f1b6",
+    "scripts/interface/hud/board.gd": "eeb71921177fd69322abf488f4b0b7fcdb9297c32927a87348222b05323f6bdc",
+    "scripts/interface/hud/dial.gd": "9c0107eb93df16585775a0a62f6da499e5e1b60928967af8a34ee1fa94178c57",
+    "scripts/interface/hud/messages.gd": "51762a99dcb9deee076de6a5edae49ed7a24a9c6196f156297898721478e0917",
+    "scripts/interface/hud/note.gd": "e8ad17ac8a2fe5ae9c0710aad2a4bfba1b5922ed2c73b6783f9f9e331173f96b",
+    "scripts/interface/hud/parts.gd": "e97c554d9caf87db8b5b41a098f950d08c890eb8fd40c9591b4eb75bdd904086",
+    "scripts/interface/hud/place.gd": "3fa82c4ec7f7a0cda5e86f8c280e4aa0788022829bc8a36dafc1e6f46a462fd5",
+    "scripts/interface/hud/touch_face.gd": "f1189a3fccb776d9004abbc4401d655719c479836655d6a6a9f73c16509b8033",
+    "scripts/interface/hud/vitals.gd": "acda84d3430902f1b954c5a9f42f48aab9e0e710537cd9c3c0f6aa462e6bcbc1",
+    "scripts/interface/mobile_presentation.gd": "e1e0f9020c646f9cacfa5251d0978defc142e8f551158a64d926cd541de923d4",
+    "scripts/interface/mochila/apoio.gd": "875190f145fd5453484c4f5978013212b12abb29d4ec0f502cb80f426575c89f",
+    "scripts/interface/mochila/balcao.gd": "823edf8048205fa36e528d527648d99ef7eaf25a35c2bbebdddf116950e1d25a",
+    "scripts/interface/mochila/bolso.gd": "29921d3cf1fb18795ab2d2a255318a6fb7fa477210276c6a2094909e24c5cb35",
+    "scripts/interface/mochila/caderno.gd": "536e5bf20bf64d8989e45abf1693d78ce4281f92b7b0af6ef2321fb6184980ec",
+    "scripts/interface/mochila/casa.gd": "8db10d6ed0514286ec1ab62a92da8ecef069baca22c050dc30fd15eb017edbb8",
+    "scripts/interface/mochila/distintivo.gd": "349cf959790789b4fcce762ce779d4ff823cc26f56112160bfc96822ed7cb465",
+    "scripts/interface/mochila/efeitos.gd": "34fc20d5499f51f5adcd01ed5c666c78497a67089b5147edf72a35a7ee0c8273",
+    "scripts/interface/mochila/especime.gd": "4a84380ad3275ef98bb1c33d70d2d2fb16e0a313639a7aaab0057b2fb8332195",
+    "scripts/interface/mochila/ficha.gd": "47565bec1412bd93d37b0052121200b7d9b470fd6f181774c3f47619ebd45e3a",
+    "scripts/interface/mochila/guardados.gd": "718be40a3fe62c254e56f9e2bd181ba85f698528de600ace76a640161074487a",
+    "scripts/interface/mochila/inscricoes.gd": "c9aef89e65af77b00a3d235a264c8b9625a290c89d7c22db1ece05ff7090f07f",
+    "scripts/interface/mochila/inventario.gd": "c250fde84bdd28cd8f8ec9a2a05440d2631f71406bc460926c2d9331e1b4fdd5",
+    "scripts/interface/mochila/leitura.gd": "b6838a14163d514204fc1fffbf15ed453149de534eee23d0837ab6555ccc4b38",
+    "scripts/interface/mochila/materiais.gd": "bdd8ce3655671ded5cb07b7f9e457b19a27ebbed5c57b9306e6718b949fa568a",
+    "scripts/interface/mochila/oferta.gd": "6a5a5e52a24f9266d80cc93ef218e0a4eff901791a28b5bbb907a5b32348d92a",
+    "scripts/interface/mochila/oficios.gd": "885f4002ff4950de469a2a7219c6d0be67174caf76081bb207f48b2d5cd5056e",
+    "scripts/interface/mochila/pranchas.gd": "3df4ec8aec820b20aa321e090cb0e42600c58d33a9117553da727916d12ca7f6",
+    "scripts/interface/mochila/quantidade.gd": "3ebb2c43c6c814d38c9eec3ef08c34977fdfba1c2b5321fa2f25432dfab865e9",
+    "scripts/interface/pause.gd": "ddd616648080bf07acce7d4e8d6542ca0155a9287f83ebf5558257b7b9be8d43",
+    "scripts/interface/postcard.gd": "e5189d0896ff54a95a083f7a3faa86fe775d988fb97ae3041f5aeabe2d13ab8d",
+    "scripts/interface/recipe_shelf.gd": "e1e71c54108a0832fb5f843d2b9f6fe4bcc8d3ba8093f6d3b44c461c5e6cc0a0",
+    "scripts/interface/regions.gd": "588d47fd5a065afd96d132ea11b7441c17b49b6063e8b190704da90fdcb115bb",
+    "scripts/interface/room_plan.gd": "2e45ad6c3496732fdc677d899ae619bbcfa9731367ab6a58ffbf761093ebe450",
+    "scripts/interface/seed_calendar.gd": "c603e1f3298907b6aa4be4cd35b7893b70dcb9ec1f6a8543bf2afd486295b592",
+    "scripts/interface/settings.gd": "18908ff76e348edb45b43e08feb0768752967041d3d15bc68896e1559d4646d9"
+  },
+  "runs": [
+    {
+      "name": "tipos",
+      "passed": true,
+      "seconds": 0.687,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "Missing 0 { \"título\": { \"name\": \"Fraunces\", \"missing\": \"\", \"spans\": { 13: \"(95.0, 17.0)\", 16: \"(117.0, 21.0)\", 20: \"(146.0, 26.0)\", 24: \"(175.0, 31.0)\" }, \"glyphs\": 100 }, \"texto\": { \"name\": \"Atkinson Hyperlegible Next\", \"missing\": \"\", \"spans\": { 13: \"(92.0, 18.0)\", 16: \"(113.0, 22.0)\", 20: \"(142.0, 27.0)\", 24: \"(169.0, 32.0)\" }, \"glyphs\": 100 }, \"comando\": { \"name\": \"Atkinson Hyperlegible Next\", \"missing\": \"\", \"spans\": { 13: \"(95.0, 18.0)\", 16: \"(117.0, 22.0)\", 20: \"(146.0, 27.0)\", 24: \"(175.0, 32.0)\" }, \"glyphs\": 100 } }"
+      ]
+    },
+    {
+      "name": "postais",
+      "passed": true,
+      "seconds": 23.063,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "1176 cases 26346 tests {  }"
+      ]
+    },
+    {
+      "name": "controles",
+      "passed": true,
+      "seconds": 26.234,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "PASS: BL-050 remapeamento, conflitos, foco, rollback, mochila, leitura, efeitos e pesca nas três entradas."
+      ]
+    },
+    {
+      "name": "tela",
+      "passed": true,
+      "seconds": 16.765,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "PASS: E2 window coverage, mouse and touch mapping, settings and saved display preferences."
+      ]
+    },
+    {
+      "name": "casa",
+      "passed": true,
+      "seconds": 19.344,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "House 60 265 []"
+      ]
+    },
+    {
+      "name": "casa-menor",
+      "passed": true,
+      "seconds": 20.453,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "House 60 265 []"
+      ]
+    },
+    {
+      "name": "trocas",
+      "passed": true,
+      "seconds": 26.688,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "480 menus, 16 rounds."
+      ]
+    },
+    {
+      "name": "vista",
+      "passed": true,
+      "seconds": 22.515,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "31 telas, (960, 540)"
+      ]
+    },
+    {
+      "name": "vista-compacto",
+      "passed": true,
+      "seconds": 21.422,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "31 telas, (640, 360)"
+      ]
+    },
+    {
+      "name": "vista-letra",
+      "passed": true,
+      "seconds": 24.953,
+      "issues": [],
+      "exit": 0,
+      "output": [
+        "31 telas, (640, 360)"
+      ]
+    }
+  ],
+  "changed": [],
+  "finished": "2026-12-06T03:47:41.511706+00:00",
+  "success": true
+}

@@ -1,0 +1,99 @@
+{
+  "engine": {
+    "version": "4.7.2.stable.official.ed1daf0bf",
+    "platform": "Windows x86_64",
+    "driver": "OpenGL 3.3, NVIDIA 616.92, RTX 3060 Ti",
+    "sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424"
+  },
+  "assets": {
+    "assets/art/landscape/light/embers.res": "502194bcefc55a190ee711eca259083fb59a52c70b04ab5b6992c66f429c478f",
+    "assets/art/landscape/settlement/table.png": "59ceba0857eb2948e52178c86fa0f5131191f6d77df69a718287e00dd22d79c2"
+  },
+  "native_frames_relative_to_module": [
+    {
+      "source": "campanha",
+      "waits": {
+        "main": [
+          "0x3a63b6c",
+          "0x4c3b7d8",
+          "0x4c3473b",
+          "0x4e2031c",
+          "0x4954367",
+          "0x579aeef",
+          "0x653db6"
+        ],
+        "main_system": "RtlEnterCriticalSection",
+        "loader": [
+          "0x4e1d5ab",
+          "0x2daf641",
+          "0x3a9254a",
+          "0x3e56f03",
+          "0x3e574c4",
+          "0x3928abd",
+          "0x4cf4b1a"
+        ],
+        "loader_system": "RtlAcquireSRWLockExclusive"
+      }
+    },
+    {
+      "source": "dupla de imagens",
+      "waits": {
+        "main": [
+          "0x3a63b6c",
+          "0x4c3b7d8",
+          "0x4c3473b",
+          "0x4e2031c",
+          "0x4954367",
+          "0x579aeef",
+          "0x653db6"
+        ],
+        "main_system": "RtlEnterCriticalSection",
+        "loader": [
+          "0x4e1d5ab",
+          "0x2daf641",
+          "0x3a9254a",
+          "0x3e56f03",
+          "0x3e574c4",
+          "0x3928abd",
+          "0x4cf4b1a"
+        ],
+        "loader_system": "RtlAcquireSRWLockExclusive"
+      }
+    },
+    {
+      "source": "dupla de imagens",
+      "waits": {
+        "main": [
+          "0x3a63b6c",
+          "0x4c3b7d8",
+          "0x4c3473b",
+          "0x4e2031c",
+          "0x4954367",
+          "0x579aeef",
+          "0x653db6"
+        ],
+        "main_system": "RtlEnterCriticalSection",
+        "loader": [
+          "0x4e1d5ab",
+          "0x2daf641",
+          "0x3a9254a",
+          "0x3e56f03",
+          "0x3e574c4",
+          "0x3928abd",
+          "0x4cf4b1a"
+        ],
+        "loader_system": "RtlAcquireSRWLockExclusive"
+      }
+    }
+  ],
+  "live_probe": {
+    "script": "scripts/landscape/terrain/painting.gd",
+    "method": "tick",
+    "call": "ShaderMaterial.set_shader_parameter",
+    "argument": "seconds",
+    "main_reference": "embers.res::Image_6sgh3",
+    "loader_reference": "table.png",
+    "cache_lock_held_by_waiting_loader": true,
+    "renderer_lock_address_equals_lock_held_by_main": true
+  }
+}

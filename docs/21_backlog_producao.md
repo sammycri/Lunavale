@@ -1,8 +1,12 @@
 # Backlog de produção de Lunavale
 
-Atualizado em **30/11/2026**. E0, E1 e entrega técnica da E2 encerradas. A E1 tem 28 de 28 cartões concluídos. Por decisão de Sammy, os aceites pendentes de E1 e E2 ficam na E7. Responsável pela coordenação: agente principal, com Sammy como responsável pelo produto e pela avaliação da experiência pretendida.
+Atualizado em **05/12/2026**. E0, E1 e entrega técnica da E2 encerradas. A E1 tem 28 de 28 cartões concluídos. Por decisão de Sammy, os aceites pendentes de E1 e E2 ficam na E7. Responsável pela coordenação: agente principal, com Sammy como responsável pelo produto e pela avaliação da experiência pretendida.
 
 ## Situação atual e objetivo
+
+**E9 concluída.** A [interface está ativa na campanha normal](evidence/e9_interface/README.md), inclusive ao iniciar pelo comando padrão do Godot. A análise do congelamento identificou a espera circular na preparação de paisagens, reproduziu o defeito e validou a correção. As provas de imagem, gesto e persistência abrangem a HUD, mochila, lojas, casa, moradores, diário, cartografia e opções. A aprovação técnica se baseia na experiência observada em jogo e nos resultados reproduzidos. Os aceites humanos e os aparelhos físicos já adiados permanecem na E7. [Direção permanente](27_direcao_permanente.md) · [Critérios e dependências](#e9--interface-e-estabilidade) · [Comparar imagens](evidence/e9_interface/levantamento/galeria.html) · [Assistir ao percurso](evidence/e9_interface/filme/cinco_para_a_praca.mp4).
+
+**E8 concluída em 05/12/2026.** Os cartões BL-105 a BL-113 e seus desdobramentos entregaram a pesquisa jogada, as cinco festas novas e a revisão de paisagem para a câmera superior. Tudo está disponível na campanha que abre com `.\tools\play.ps1`. A [jornada final](evidence/e8_festivais/longevidade/README.md) chegou à manhã 112 após 18 visitas. Os aceites humanos e físicos da E7 conservam sua situação. [Guia de jogo e resultados](evidence/e8_festivais/entrega/README.md) · [Curta de 2 min 10 s](evidence/e8_festivais/entrega/filme/um-ano-de-festas.mp4) · [Critérios](#e8--festas-e-paisagem-de-lunavale)
 
 **E4 concluída com 15 de 15 cartões.** A prévia da expansão reúne campanha, Aurora, Abismo, santuários e os sistemas de vida livre. Os dois percursos regressivos partiram de Nova história e chegaram ao Abismo após os 18 capítulos. Os playtests específicos do Abismo e da economia estão na E7. [Fechamento da alpha](#bl-047-encerrar-a-alpha-de-conteúdo-e-sistemas)
 
@@ -2933,6 +2937,8 @@ Entrega: instalar o APK identificado em aparelho Android de referência e execut
 
 Concluído quando: a sessão registra o pacote e o aparelho, demonstra o percurso por toque em paisagem e confirma a recuperação do progresso após as interrupções. Falhas críticas são corrigidas e retestadas antes do aceite de distribuição. [Roteiro](26_distribuicao.md#testes-nativos-da-e7)
 
+Na revisão física após a E9, confirmar letras e margens em resolução nativa, o Voltar do sistema em compra pendente e a retomada depois de encerrar o aplicativo. Medir o primeiro acesso ao balcão e as travessias em dispositivo dedicado, com e sem recursos já carregados. Os [tempos e imagens de referência](evidence/e9_interface/portatil/README.md) distinguem o dispositivo emulado dos pacotes de desktop e navegador.
+
 ### BL-055.02 Compilar e validar em iPhone
 
 Etapa: E7 | Prioridade: P1 | Estado: Planejado | Responsável: Plataforma, UX e QA
@@ -3134,3 +3140,276 @@ Gerar com IA não dispensa direção: composição espacial, escolha de variante
 
 
 Registro de passagem 20/10/2026: todos os cartões E0 e suas parcelas concluídos; ver [evidência do gate](evidence/2026-10-20_e0_gate.json). Diagnóstico não encerra defeitos de experiência. E1 começou por BL-007 e BL-010, com BL-008/013/011/012/014 aguardando suas dependências.
+
+## E8 · Festas e paisagem de Lunavale
+
+Início em 05/12/2026 às 01h28 de Brasília. A meta reserva pelo menos dez horas efetivas às três fases. A medição considera o tempo de trabalho da equipe no projeto, contando uma única vez as frentes simultâneas. A coordenação registra as atividades e os resultados no [diário da E8](evidence/e8_festivais/README.md). As partidas usam perfis próprios. Os critérios de integração passam pela campanha de distribuição da Godot. Sammy avaliará depois da entrega. Os aceites de E7 seguem na etapa correspondente.
+
+### BL-105 Estudar a participação em festas jogáveis
+
+Etapa E8.1 | Prioridade P0 | Estado Concluído | Coordenação e pesquisa. Depende de BL-031.
+
+- **BL-105.01 · Stardew Valley · Concluído.** Entrar em duas festas distintas, participar das atividades, conversar com moradores, examinar mercadorias e preços, observar a entrega dos prêmios e a volta à rotina. Anotar preparação do save, controles, tentativas, horários, resultados e o que cada decisão pode ensinar. [Diário](evidence/e8_festivais/stardew/README.md)
+- **BL-105.02 · Feira do Milênio · Concluído.** Percorrer os espaços da praça, identificar cada interlocutor e suas variações antes e depois do encontro com Marle. Registrar três partidas completas por minijogo, incluindo as modalidades da tenda, e acompanhar as consequências narrativas. Manter uma matriz de interlocutores e uma de tentativas com evidência do resultado. [Diário](evidence/e8_festivais/chrono/README.md)
+- **BL-105.03 · Voz dos jogadores · Concluído.** Relacionar elogios e dificuldades concretas às escolhas de ritmo, recompensas, repetição e narrativa de ambos os jogos. Documentar a procedência e os limites de cada relato. Cruzar com os personagens e capítulos de Lunavale. [Caderno do escritor](evidence/e8_festivais/narrativa/README.md)
+- **BL-105.04 · Campanha atual · Concluído.** Registrar o que o jogador encontra nas quatro festas existentes, seus acessos, silhuetas, interações, itens, calendário, saves e desempenho. Fechar a síntese com uma decisão verificável para cada observação adotada. Os [percursos, calendário e capturas](evidence/e8_festivais/base/README.md), as [conversas](evidence/e8_festivais/narrativa/encontros.md), o [estudo dos locais](evidence/e8_festivais/base/largos.md) e as [medições de GPU](evidence/e8_festivais/base/medicoes.md) já estão registrados. Os quatro estudos foram concluídos em 05/12/2026. A coordenação verificou 148 estados e 57 conversas de Stardew e reproduziu o percurso de Chrono Trigger com 181 quadros idênticos. A [síntese](evidence/e8_festivais/sintese.md) libera o design definitivo.
+
+### BL-106 Conceber cinco novas festas
+
+Etapa E8.2 | Prioridade P0 | Estado Concluído | Design e narrativa. Depende de BL-105.
+
+[Calendário e peças de coleção](evidence/e8_festivais/design/README.md) · [Regras e gestos](evidence/e8_festivais/design/brincadeiras.md) · [Roteiro dos moradores](evidence/e8_festivais/design/roteiro.md) · [Contrato de integração](evidence/e8_festivais/design/integracao.md). Depois de afastar as bancas da ferraria, as [1.512 aproximações ao Correio](evidence/e8_festivais/design/largos_revistos.json) ficaram livres nos terrenos estudados. Após a montagem será preciso repetir com os atores e objetos.
+
+Definir para cada festa data, local, convite, anfitriões, gesto principal, desafio, prêmio e uma razão para retornar em outro ano. Escolher datas compatíveis com as quatro festas existentes e as estações de 14 dias. Dar a pelo menos uma festa uma consequência legível na história, respeitando o capítulo conhecido pelo jogador. Revisar cada proposta à luz das partidas e dos depoimentos.
+
+### BL-107 Integrar a primeira festa à campanha
+
+Etapa E8.2 | Prioridade P0 | Estado Concluído | Programação, arte e narrativa. Depende de BL-106.
+
+[Percurso na campanha](evidence/e8_festivais/integracao/jornada_principal.json) validado em 05/12. Da tela de título até a conversa de Célia, a jornada cobriu 2.652 entradas simuladas e 61 verificações, incluindo a restauração da partida. [Regras da partida](evidence/e8_festivais/jogos/correio/README.md), [diálogo e mercado](evidence/e8_festivais/integracao/README.md), [praça e álbum](evidence/e8_festivais/atelier/ensaios/post/README.md), [trilha e gestos](evidence/e8_festivais/som/piloto.md).
+
+Percorrer aviso, chegada, conversa voluntária, instrução, partida, resultado, prêmio, loja e saída pelo jogo normal. Validar a primeira festa com teclado, controle e toque simulado, tamanhos de janela distintos e movimento reduzido. Conferir save anterior, mochila cheia, preço, saldo, cancelamento, reentrada e ano seguinte. Usar o piloto para decidir como as próximas quatro festas compartilham calendário e persistência.
+
+**BL-107.01 · Preservar a fluidez nas chegadas · Concluído.** A [validação após integração](evidence/e8_festivais/desempenho/README.md) encontrou os mesmos 530 percursos e 5.979 alvos. No ensaio de seis pessoas indo à praça, o pico de cálculo caiu de 174 para 4,7 ms. A verificação com bancas montadas faz parte de BL-107. Verificar a navegação com os mesmos pontos de passagem e a seleção de moradores com os mesmos alvos, reduzindo o custo dos cálculos. Exercitar a chegada de um grupo para a festa e o retorno de Otávio à pensão. [Medições anteriores](evidence/e8_festivais/base/medicoes.md)
+
+**BL-107.02 · Evitar pausa na apresentação dos moradores · Concluído.** [Medidas após integração](evidence/e8_festivais/atelier/ensaios/post/tempos_apos.json) e [ensaio das passadas](evidence/e8_festivais/desempenho/passadas/README.md). A [medição do Correio](evidence/e8_festivais/atelier/ensaios/post/README.md) identificou um pico mediano de 109,13 ms quando chegaram três pessoas. Antecipamos a integração de BL-109.06 para antes do aceite do piloto. Comparar a mesma visita com a mesma população, confirmar a procedência do custo, verificar as imagens finais de todas as direções, a memória e a inclusão no pacote. Usar o mesmo relógio e testar a rota desde a porta da fazenda.
+
+### BL-108 Completar as cinco festas e o mercado
+
+Etapa E8.2 | Prioridade P1 | Estado Concluído | Programação, arte e narrativa. Depende de BL-107.
+
+Cada uma das cinco festas novas precisa de cenário e movimento próprios, atividade com regras e decisões diferentes, moradores com falas específicas, uma recompensa exclusiva de participação e resultado claro. Integrar mercadorias exclusivas com utilidade identificável, preço visível e aquisição persistente. Revisar a ambientação sonora e as reações dos personagens. Registrar uma sequência jogada de cada festa, incluindo repetição e saída antecipada.
+
+**BL-108.01 · Integrar melhor as quatro festas anteriores · Concluído.** A [visita pelas quatro tradições](evidence/e8_festivais/tradicoes/README.md) passou nos cenários novos. A [revisão de elenco](evidence/e8_festivais/narrativa/turnos/README.md) integrou as chegadas, a prioridade das conversas, os gestos e o retorno no ano seguinte. As 113 aproximações na área de conversa de Célia selecionaram a própria moradora. As datas e os prêmios dos saves antigos permanecem. Corrigir a disputa entre Célia e a mesa comunitária. Ocultar referências ao pacto antes da descoberta. Revisar a participação de Rony quando está comprometido com a escolta. Escrever conversas de festa que mudem depois da atividade e no retorno anual. Revisar postos e sinalização com a mesma linguagem de arte das cinco festas novas, preservando as regras e os recibos anteriores. Percorrer a rota dos dois lados de cada posto, verificar que E alcança a pessoa esperada e confirmar que a campanha segue acessível. Esta revisão integra o aceite de BL-108. [Diagnóstico](evidence/e8_festivais/base/README.md)
+
+**Aceite do conjunto em BL-108.** As [quatro brincadeiras seguintes](evidence/e8_festivais/jogos/README.md) passaram por 4.423 verificações e foram registradas em movimento. As [quatro jornadas de dois anos](evidence/e8_festivais/integracao/temporadas/README.md) partiram do título, só dormindo na cama para avançar. O [teste de moradia e horários](evidence/e8_festivais/narrativa/turnos/README.md) identificou e corrigiu uma recusa ao gravar na presença de visitantes de outras regiões. As peças da estante reproduzem a escolha de cada edição. O calendário da campanha recebeu as quatro datas restantes em 05/12 às 07h48 UTC, após a [avaliação da arte em movimento](evidence/e8_festivais/atelier/ensaios/conjunto/README.md) e as [gravações de som](evidence/e8_festivais/som/filmes). As cinco festas ficaram acessíveis junto às quatro anteriores. O ensaio passou 42.231 verificações de circulação, 13.697 de autoria, 5.368 das páginas, 301 dos convites e das bancas. O som misturado preservou 68 dos 68 contatos. A comprovação com calendário comum e 18 datas é objeto do BL-109.
+
+### BL-109 Percorrer o calendário por dois anos
+
+Etapa E8.2 | Prioridade P0 | Estado Concluído | QA e coordenação. Depende de BL-108.
+
+**BL-109.06 · Medir o movimento dos moradores nas cinco festas · Concluído.** O [teste alternado](evidence/e8_festivais/desempenho/cinco/README.md) reduziu a entrada da região em todos os pares, mediana de 194–292 ms para 73–113 ms conforme o lugar. Ao abrir um menu, 192 de 192 poses de caminhada agora persistem. Os 20.788 quadros dos percursos mantiveram as trajetórias. As pausas de entrada de região seguem em BL-113. Integração antecipada ao BL-107.02. Confirmar no conjunto de festas e nos casos de troca de região. O [estudo das passadas](evidence/e8_festivais/desempenho/passadas/README.md) identificou picos de 61,58 ms ao carregar uma animação. O protótipo preservou as 7.385 composições e limitou o pior quadro a 12,14 ms na mesma máquina. Verificar pixels, memória, tamanho distribuído, dependências e tempos sob a população de cada lugar.
+
+**BL-109.07 · Facilitar visitas futuras sem tocar no progresso pessoal · Concluído.** Os [passeios](evidence/e8_festivais/passeios/README.md) passaram no calendário publicado com cópia independente por edição. Foram 266 verificações em cada sistema, Windows e Linux. Acrescentar uma opção de passeio isolado ao lançador ou oferecer comando equivalente. Poder começar perto da abertura de qualquer festa, distinguir o perfil de ensaio do perfil de campanha e regressar à execução normal. Testar a separação em disco e documentar datas, acesso, compra e visita do ano seguinte.
+
+**Percurso de dois anos concluído.** [Diário de 112 dias](evidence/e8_festivais/calendario/README.md) desde o título. As 111 noites e os 18 encontros aconteceram no mesmo progresso, com 85.143 entradas e 1.813 verificações. A [revisão gráfica do calendário publicado](evidence/e8_festivais/atelier/ensaios/conjunto/README.md) produziu 91 registros idênticos aos do ensaio.
+
+**BL-109.08 · Investigar a preparação do áudio inicial · Concluído.** A [preparação de 36 faixas](evidence/e8_festivais/carregamento_audio/README.md) preserva todos os dados e metadados. Em Nova história, a mediana de cinco execuções por versão passou de 412 para 41 ms. O pacote de ensaio ganhou cerca de 1,1 MB. Reprodução verificada em Windows, Web e Android emulado. [Regressões de calendário e campanha](evidence/e8_festivais/calendario/regressao.json). O perfil da campanha indicou custo de síntese repetida. Medir se a preparação dos sons invariáveis antes da distribuição melhora a abertura. Comparar os resultados na saída final, memória, carregamento e impacto em Web e aparelhos pequenos antes de decidir pela integração.
+
+**BL-109.09 · Unir a pista da fazenda e o destino da festa no mapa · Concluído.** A [visita ao mapa](evidence/e8_festivais/mapa/README.md) confirma sinalização, local e horário. O aviso de venda que cobria a agenda foi corrigido. Verificar que a região adquira o selo da festa atual e mostre o local, a janela de participação e condições de viagem. Preservar as descobertas vinculadas à história, a leitura em tela compacta e a descrição acessível. Remover a indicação depois do encontro.
+
+Conferir acesso pelo mapa, descoberta pela agenda e no mundo, horários de abertura e encerramento, recorrência, progresso e compras após recarregar. Testar falha, sucesso, desistência, mudança de região e retomada. Comparar os quatro eventos anteriores e os cinco novos. Inspecionar texto grande, controles, custo de quadro e arte em movimento. Este percurso libera a revisão do mundo.
+
+**BL-109.01 · Carregar os movimentos de moradores sem interrupção · Concluído em BL-107.02.** O [ensaio de distribuição](evidence/e8_festivais/desempenho/passadas/correio/README.md) documenta as imagens e os tempos. O teste de população em todos os bairros permanece em BL-109.06. Revisar a abertura dos conjuntos de caminhada quando uma pessoa entra na área. Comparar os pixels, quadros, direções, duração e tempo de carregamento. Manter a compatibilidade do inventário de distribuição.
+
+### BL-110 Definir a linguagem da paisagem
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Direção de arte. Depende de BL-109.
+
+O [percurso real da forja](evidence/e8_festivais/paisagem/casario/piloto/percurso.json) passou nas três horas previstas com 1.098 atualizações de movimento e 28 verificações de trajeto, oclusão e retorno. O desenho mantém a perspectiva superior e a profundidade ao atravessar a rua. Terreno, vegetação, casas e luz foram testados em conjunto. Ver os vídeos da [manhã](evidence/e8_festivais/paisagem/casario/piloto/amanhecer.mp4), da [tarde](evidence/e8_festivais/paisagem/casario/piloto/tarde.mp4) e da [noite](evidence/e8_festivais/paisagem/casario/piloto/noite.mp4).
+
+As [referências e os sete estudos originais](evidence/e8_festivais/paisagem/README.md) definem telhados, materiais, vegetação, pátios e circulação. A praça é o piloto jogável. A [revisão da câmera e das fachadas](evidence/e8_festivais/paisagem/casario/README.md) fixa a projeção superior de Lunavale. Observar cumeeiras, copas, aberturas de chaminés e poços, degraus e pés do personagem. Para aceitar, caminhar diante e atrás das construções, validar contato no alicerce, visibilidade através de coberturas e entrada pela soleira. Cada frente produz suas camadas e precisa validá-las juntas, com retorno pela rua da forja, em horários distintos, antes de expandir.
+
+A [auditoria da arte em execução](evidence/e8_festivais/base/procedencia.json) identificou pedidos de arbustos emprestados nas sete regiões, postes e cercas na praça, cercas no lago e cultivos em Verdelume. Repetir a auditoria depois da substituição. Estudar cenários de Core Keeper, Children of Morta, Stardew Valley e Chrono Trigger. Revisar em cada região silhuetas, profundidade, escala, vegetação, transições, materiais, orientação e focos de luz. Escolher uma rota-piloto e comparar enquadramentos equivalentes ao amanhecer, ao entardecer e à noite.
+
+### BL-111 Compor vegetação e marcos regionais
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e mundo. Depende de BL-110.
+
+Organizar bosques, clareiras, bordas e caminhos por região. Produzir vegetação e objetos coerentes com o ângulo, escala e paleta do vale. Revisar todos os exteriores e transições com interiores e minas. Validar as rotas de NPCs, árvores cortáveis e plantadas, oclusão pelo tronco, portas, pesca e solo cultivável em saves anteriores. Comparar as mesmas posições antes e depois.
+
+O [casario](evidence/e8_festivais/paisagem/casario/README.md), a [vegetação](evidence/e8_festivais/paisagem/vegetacao/README.md) e o [terreno](evidence/e8_festivais/paisagem/terreno/README.md) estão ativos em `scenes/release.tscn`. Na versão principal, 39 construções e marcos, 31 trajetos de ida e volta, 217.600 amostras de acesso e 42.231 verificações de alcance das cinco festas. A cena também passou pelo Linux com 31 trajetos completos, feira, banca, missão e inventário. A continuidade da paisagem nos interiores e nos pisos subterrâneos tem critérios próprios abaixo.
+
+### BL-112 Recriar luminárias e iluminar o vale
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e renderização. Depende de BL-110.
+
+As [medições e os percursos da luz](evidence/e8_festivais/paisagem/luz/README.md) cobrem as sete áreas com 155 vistas, 803 quadros de movimento e 1.762 verificações. Reflexos, chaminés, brasas, vidros, sombras e leitura do rosto acompanham as fontes e o relógio. O acréscimo mediano da luz foi 0,54 ms no processamento gráfico e 1,08 ms no quadro completo, na RTX 3060 Ti. A integração e o desempenho nos demais dispositivos são verificados no BL-113.
+
+Substituir as luminárias com brilho pintado. Distinguir estrutura, fonte emissiva e luz no entorno. Fazer a sombra de contato assentar no chão, respeitar obstáculos e preservar a leitura do personagem. Inspecionar transições horárias e climáticas e a mesma rota de dia e de noite. Medir tempo de quadro, chamadas de desenho e memória nas mesmas condições da linha de base.
+
+Na [Noite dos Caldos](evidence/e8_festivais/paisagem/luz/caldos.webp), cinco lanternas e a fornalha iluminam o rosto dos participantes e a neve. A prova de 196 verificações compara 28 imagens, incluindo mudança de hora e de data com a cena aberta, modo reduzido e repetição no segundo ano. Fora do evento as imagens continuam iguais.
+
+### BL-111.01 Dar continuidade às casas ao atravessar a porta
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arquitetura e mobília. Depende do piloto BL-110 e da integração exterior BL-111.
+
+A câmera superior deve manter coesão entre a fachada e a casa habitada. O [levantamento das plantas](evidence/e8_festivais/paisagem/interiores/plantas.json) cobre 29 ambientes residenciais ou de trabalho e as duas ampliações da casa da fazenda. Projetar paredes, janelas, pisos, móveis e objetos coerentes com cada ocupante. Respeitar soleiras, corredores entre anexos, progressão, itens na casa e alcance de cada interação. Produzir os pilotos de Célia e da forja e comparar depois cada cenário com a vista anterior. Validar a ida e a volta, a circulação dos moradores e as condições de acesso antes de habilitar a nova arte.
+
+As [31 plantas habitadas](evidence/e8_festivais/paisagem/interiores/README.md) estão na campanha. Os moradores têm locais de trabalho ajustados à mobília. A equipe testou a estante nas três plantas da fazenda, o resgate das lembranças, a luz, a progressão dos objetos e o alcance depois de restaurar uma partida.
+
+### BL-111.02 Levar a linguagem da paisagem ao subsolo e aos santuários
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte de ambientes. Depende de BL-111.
+
+Confrontar o campo de visão na entrada e na primeira sala e prolongar o material do paredão pelo percurso subterrâneo. Rever profundidade e legibilidade em pisos da Aurora, plantas do Abismo e nos três santuários. Preservar identificação de saídas, minérios, criaturas e pistas narrativas. Aceitar após comparar capturas em movimento e testar travessias, mineração, combate, quebra-cabeças e geração dos pisos.
+
+Os [três santuários](evidence/e8_festivais/paisagem/profundezas/README.md) e os [36 andares](evidence/e8_festivais/paisagem/profundezas/minas/README.md) entraram na campanha. Paredes em planos distintos e portais com escadarias projetadas para a câmera superior preservaram as 599.040 posições de colisão das minas. Há filmes de combate e retorno. A revisão do carregamento dos 265 inimigos preservou 108 quadros completos. O custo de gerar um andar ainda pode superar um quadro.
+
+### BL-112.01 Iluminar os interiores a partir dos vãos reais
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e renderização. Depende de BL-112 e das plantas do BL-111.01.
+
+Projetar a luz diurna a partir das vidraças desenhadas para cada casa. À noite, usar fontes que existam no cenário. Manter as sombras presas à base, conferir o contato e a leitura de móveis e personagens ao passar sob os efeitos. Validar as mesmas salas em horários distintos e o custo em quadros na câmera normal e no modo reduzido.
+
+A [iluminação dos interiores](evidence/e8_festivais/paisagem/interiores/luz/README.md) foi revista em 620 vistas e 597 quadros da câmera. As 1.180 verificações cobrem 67 suportes, 52 vidros e 314 projeções de móveis. O acréscimo mediano nas salas foi de 0,10 ms por quadro e 0,17 ms de GPU. O alcance e o desenho foram revistos nas plantas mobiliadas.
+
+### BL-112.02 Dar volume à neve sobre o casario
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e renderização. Depende de BL-111 e BL-112.
+
+A cobertura deve acompanhar os planos expostos ao céu na câmera superior. Mostrar acumulação nas águas dos telhados, preservando bordas, chaminés em uso, vidraças e portas. Diferenciar telhas, palha, vidro e construções com fornalha acesa. Verificar legibilidade das portas e transparência atrás de casas nas sete regiões, de dia e à noite. Medir tempo de carregamento e memória em relação ao clima seco.
+
+As [40 coberturas de inverno](evidence/e8_festivais/paisagem/casario/inverno/README.md) estão na campanha. O registro inclui dia, noite, degelo e passagem atrás da casa. A composição foi repetida após corrigir a continuidade entre datas e passou 2.824 verificações. A prancha usa 3,53 MiB RGBA.
+
+### BL-111.03 Abrir a porta durante a travessia
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e movimento. Depende do BL-111 e das plantas do BL-111.01.
+
+Usar os vãos de todas as fachadas e seu respectivo piso interno. Projetar o giro da folha da porta para a câmera superior, coordenar a abertura com a aproximação e o fechamento com o retorno. Respeitar travas narrativas antes de revelar o interior. Validar com caminhada, corrida e passagem horizontal. Preservar área física da soleira, tempo da travessia automática e ordem de desenho do personagem.
+
+A [prova das soleiras](evidence/e8_festivais/paisagem/casario/soleiras/README.md) passou 442 verificações em cada horário, com 124 travessias a pé e em corrida. A câmera mostra o piso da sala enquanto a folha gira. Há um filme com oito casas e pranchas das passagens à noite.
+
+### BL-111.04 Assentar as casas no terreno visto da rua
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e arquitetura. Depende de BL-111.01 e BL-111.03.
+
+A câmera superior mostra a espessura do piso na parede sul. Apoiar cada planta sobre seu material estrutural e conservar a escadaria externa no retorno. Trocar o fundo chapado por uma vista discreta do quintal que corresponda à estação e à região, na posição real da soleira. Conferir o contorno dos anexos, o contraste do interior, o custo em memória, as dimensões da planta e os acessos nas 31 entradas.
+
+Os [quintais por estação](evidence/e8_festivais/paisagem/interiores/entorno/README.md) entraram na campanha. Passaram 2.776 checagens em 248 vistas, com 40.417.360 pixels dos cômodos preservados. A maior das plantas usa 1,77 MiB de texturas adicionais para a alvenaria e a vista exterior.
+
+### BL-112.03 Fazer a neve e as poças reagirem à passada
+
+Etapa E8.3 | Prioridade P2 | Estado Concluído | Arte de movimento. Depende de BL-111 e BL-112.
+
+Vincular as marcas à mesma fase do passo que orienta a animação e o som. Alternar pés, ajustar o espaçamento na corrida e projetar a sola no plano do chão. Restringir pegadas à neve e pequenos respingos às poças, conservando o piso seco. Diferenciar botas, patas e pés de Rony. Verificar a chegada em outro mapa, troca de estação, pausa, redução de movimento, passagem de moradores e limite de custo. Sem mudanças de regras ou de salvamento.
+
+As [marcas das passadas](evidence/e8_festivais/paisagem/terreno/passadas/README.md) estão na campanha normal. Foram 214 checagens jogadas e mais 84 na prova de materiais, com filmes em três climas. O piso seco e a água aberta ficaram intactos. As marcas têm limite de 96 e acompanham a fase dos passos do protagonista.
+
+### BL-111.05 Tornar os destinos visíveis entre copas e fachadas
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Arte e circulação. Depende de BL-111.
+
+As [placas dos caminhos](evidence/e8_festivais/paisagem/casario/placas/README.md) têm pictogramas próprios, posição junto à via e profundidade medida ao pé do poste. Conferir placas e legendas nas rotas reais, preservar os vãos e acessos, verificar as quatro estações. As 204 medições de área visível passaram sem encobrimento. Após mover a placa oeste da praça, passaram as 50 verificações de percurso nos dois horários.
+
+### BL-113.01 Reduzir as pausas nas travessias
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Engenharia e desempenho. Depende de BL-111 e BL-112.
+
+Medir o tempo de preparar a região e desenhar o primeiro quadro de festas, mapas vazios e casas. Identificar os trabalhos repetidos, limitar retenção de texturas e coletar memória em um retorno prolongado. Repetir o mesmo percurso após cada correção. Preservar a disposição de recursos coletáveis, o estado dos NPCs e os pixels da imagem.
+
+Na [prova de travessia](evidence/e8_festivais/paisagem/travessias/README.md), o tempo mediano do quadro de entrada caiu de 60,19 a 22,44 ms. O percurso foi repetido em modo sequencial, incluindo as cinco festas. Foram 128 travessias e 788.592 comparações de terreno e recursos. A memória de texturas no título caiu de 344 a 218 MiB. Na repetição final, com as casas mobiliadas e outra partida em execução, as medianas foram de 118,21 para 48,40 ms na chegada a uma região e de 26,34 para 20,39 ms na entrada nas casas. O retorno à rua teve variação pequena nos dois sentidos. O [primeiro cálculo de rotas](evidence/e8_festivais/paisagem/travessias/inicio/README.md) foi reduzido depois de 3.089.280 comparações sem diferença. Os picos de entrada ainda excedem o tempo de um quadro.
+
+### BL-113.02 Verificar a memória das animações nos dispositivos
+
+Etapa E8.3 | Prioridade P1 | Estado Concluído | Engenharia e dispositivos. Depende do BL-113.01.
+
+A [primeira prova portátil](evidence/e8_festivais/paisagem/portatil/README.md) confirmou no Chrome e no Android emulado os recursos, a iluminação, o minijogo de cartas e o salvamento. A vara e as ferramentas ainda retêm grandes áreas transparentes. Ensaiar compactação preservando todos os pixels e a origem de cada movimento. Abandonar qualquer proposta que prejudique a aparência ou cause pausa perceptível no primeiro uso. Documentar as variantes avaliadas e repetir os percursos nos dois ambientes.
+
+A [política de memória das ferramentas](evidence/e8_festivais/paisagem/portatil/ferramentas/README.md) conservou os quadros e a origem de cada ação e liberou 35,59 MiB de memória gráfica estimada. A [prova das cinco festas](evidence/e8_festivais/paisagem/portatil/festas/README.md) corrigiu uma sobreposição do botão de correr. Na [versão integrada](evidence/e8_festivais/paisagem/portatil/atual/README.md), passaram 171 verificações em cada ambiente com 3.087 recursos e 40 capturas. O desempenho em aparelhos físicos continua na etapa de avaliação por dispositivo.
+
+### BL-113 Validar a experiência integrada
+
+Etapa E8.3 | Prioridade P0 | Estado Concluído | QA e coordenação. Depende de BL-111, BL-112, BL-111.01, BL-111.02, BL-111.03, BL-111.04, BL-111.05, BL-112.01, BL-112.02, BL-112.03, BL-113.01 e BL-113.02.
+
+Jogar as rotas comuns e as cinco festas com a nova paisagem, revisar capturas e animações, comparar desempenho, corrigir regressões e repetir os casos afetados. Registrar o tempo efetivo, as limitações das medições e as decisões de arte. Encerrar após concluir os critérios de todas as fases e a duração solicitada.
+
+**Encerramento em 05/12/2026, às 20h30 de Brasília.** O [guia da E8](evidence/e8_festivais/entrega/README.md) reúne os percursos, comandos, imagens e limites. A série final de [dois anos completos](evidence/e8_festivais/longevidade/README.md) passou em 1.813 verificações após 111 noites e 18 festas, com os mesmos resultados das três séries de controle. A conferência de 17.949 arquivos confirmou que a versão jogada corresponde à do projeto. Passaram as [65 execuções Windows e dez Linux](evidence/e8_festivais/entrega/regressoes/README.md), as [28 provas da campanha](evidence/e8_festivais/paisagem/campanha/README.md) e as [342 verificações portáteis](evidence/e8_festivais/paisagem/portatil/atual/README.md). O [diário](evidence/e8_festivais/README.md) registra mais de 10 h 15 min incluindo as partidas de validação, excluindo a pausa e contando os trabalhos simultâneos uma vez. Permanecem os aceites humanos e em aparelhos físicos já previstos na E7. O custo inicial das rotas, os picos de travessia e a cadência do navegador continuam documentados para a revisão de desempenho por dispositivo.
+
+## E9 · Interface e estabilidade
+
+Início em 05/12/2026 às 22h10 de Brasília. O [diário](evidence/e9_interface/README.md) e a [direção permanente](27_direcao_permanente.md) orientam a etapa. As frentes de estabilidade, HUD, itens e menus avançam em paralelo. A investigação do processo aberto preserva os dados do jogador. Os pilotos de interface entram na campanha após comparação com a versão da E8. As validações desta etapa são independentes dos testes humanos adiados.
+
+### BL-114 Eliminar o congelamento na antecipação de recursos
+
+Etapa E9 | Prioridade P0 | Estado Concluído | Independente. A correção pode entrar assim que validada.
+
+Preservar a sessão aberta e o progresso. Registrar a cadeia de espera a partir do processo, reproduzir em isolamento e verificar a causa no percurso do lago. Comparar correções sem alterar arte, movimento ou salvamento. Repetir sob mudanças de ritmo, cancelamento de antecipação e retorno ao título, com tempo limite externo e teste de progresso contínuo. Guardar somente evidência sanitizada.
+
+[Relatório de diagnóstico e correção](evidence/e9_interface/estabilidade/README.md) e [prova de duração](evidence/e9_interface/estabilidade/registro/resistencia.json). Impasse reproduzido duas vezes. Mudança na campanha normal validada em 64 mil pares adversos, 14 travessias em perfis isolados dos dois salvamentos, 100 voltas e 400 chegadas no percurso. Imagens equivalentes e originais preservados.
+
+### BL-115 Fixar os critérios de produção e levantar a interface
+
+Etapa E9 | Prioridade P0 | Estado Concluído | Depende da direção de arte aprovada na E8.
+
+Documentar as referências, o método de autoria, a câmera, a escrita, a experiência, os limites técnicos e a prova de conclusão. Vincular a direção aos pontos de entrada do projeto. Inventariar as telas pela campanha, registrar quem as abre, o que precisa ser lido e como se volta. Capturar estados normais e compactos antes de alterar.
+
+[Direção permanente](27_direcao_permanente.md) vinculada às instruções de desenvolvimento. [Levantamento inicial](evidence/e9_interface/levantamento/README.md) com 93 capturas da campanha, medidas e pontos de abertura.
+
+### BL-116 Definir materiais, tipos e componentes compartilhados
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende do levantamento inicial do BL-115.
+
+Produzir piloto de uma página com a paisagem real atrás. Definir escala, materiais por uso, letras com acentos e símbolos, contraste, estados de foco, pressão e inatividade. Manter o texto fora das imagens e largura variável. Registrar procedência, custo e comparação em escala nativa. Provar a separação entre HUD, luz do mundo e modal.
+
+[Materiais, letras e estampas](evidence/e9_interface/atelier/README.md). 84 regiões de desenho e 68 faixas de ilustração, verificações de contraste, glifos e composição. Comparação de custo de 320 aberturas e reserva limitada de vistas.
+
+### BL-117 Recompor os instrumentos da HUD
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende de BL-115 e do piloto do BL-116 para integrar.
+
+Conferir localização, hora, clima, recursos, tarefa, atalhos, avisos, pesca, combate e controles táteis. Preservar visibilidade do personagem e da pista de interação. Testar amanhecer, chuva, noite, mina, poucos recursos, slots vazios, troca de dispositivo e área segura. Verificar custo de atualização em movimento.
+
+[Relatório e filme](evidence/e9_interface/hud/README.md). 2.640 configurações, 191 gestos, nove percursos. A ativação conjunta e nova prova na campanha integram o BL-123.
+
+No modo normal, 191 verificações de entrada, 2.640 composições e 11 percursos de compatibilidade passaram. A HUD ocupa medianas de 12,05% no teclado e 22,03% no toque. A pescaria manteve a boia visível. [Registros](evidence/e9_interface/hud/registro/normal.json).
+
+### BL-118 Construir o estojo de viagem e as telas de itens
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende de BL-115 e do piloto do BL-116 para integrar.
+
+Manter uma mochila com sete atalhos livres, organização por arrasto, teclado, controle e toque, inspeção de item, equipamento e venda. Corrigir recortes no baú e na cozinha. Incluir coleção e reserva. Testar cancelamento, quantidade, falta de espaço, saldo, mudança de tamanho e restauração de foco e itens após salvar.
+
+[Resultados da mochila e do comércio](evidence/e9_interface/mochila/RESULTADOS.md). 265 verificações de interação, 261 estados, nove configurações. A revisão continuada de transferências e persistência será na campanha normal do BL-123.
+
+No [ensaio do jogo normal](evidence/e9_interface/mochila/RESULTADOS.md) passaram 219 verificações de mochila e casa, 55 de comércio e 24.165 de geometria em 261 estados. As três fileiras dos bolsos e os sete atalhos podem ser organizados. A última posição foi recuperada após salvar.
+
+### BL-119 Rever a pausa, as opções e os controles
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende de BL-116.
+
+Diferenciar continuar, levar algo, consultar e ajustar. Dar à pausa uma vista do lugar atual. Verificar o caminho de ida e volta em todas as ações, remapeamento, conflito, saída e confirmação, legibilidade na largura compacta e manutenção das preferências. Conferir a passagem do prólogo aos controles.
+
+[Pausa, opções e comandos](evidence/e9_interface/opcoes/README.md). 1.176 formas de pausa, 26.346 verificações. Percursos gráficos de remapeamento e tela. Retorno de foco e atalho direcional ao mapa preservados.
+
+A rodada da [campanha normal](evidence/e9_interface/resultado.json) passou nos dez roteiros e manteve as fontes estáveis durante a coleta. [Galeria](evidence/e9_interface/levantamento/galeria.html).
+
+### BL-120 Encadernar o diário e dar voz aos encontros
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende de BL-116 e das regras narrativas do BL-115.
+
+Cobrir missão ativa, pedidos voluntários, histórico, correio, pessoas, aniversários e conversas com retrato. A página deve responder quem pediu, o que fazer e o que mudou. Conferir variações por capítulo, textos extensos, três opções, leitura ampliada, foco, recusa e retomada sem antecipar revelações.
+
+[Cadernos e conversas](evidence/e9_interface/escrita/README.md). 18 gravuras, 24 moradores, gestos por pessoa e correspondência com privacidade. Série de nove sessões e 1.211 estados. Repetição na campanha normal no BL-123.
+
+O [lote de escrita](evidence/e9_interface/escrita/publica/resumo.json) foi repetido na campanha normal. Célia apresenta o pedido, recebe a entrega e a consequência aparece na horta. As opções de conversa e diário preservam o contexto e as vozes dos moradores.
+
+### BL-121 Desenhar o atlas do vale e a carta da mina
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende de BL-116 e das plantas da E8.
+
+Conferir a posição do jogador, as ligações reais, os pontos e a legenda da região e do piso. Diferenciar localização atual e seleção. Verificar áreas ainda desconhecidas, portas e travessia na direção indicada, escala compacta, texto ampliado e navegação por quatro dispositivos.
+
+A carta geográfica e os arredores passaram por 12 entradas de superfície, 103 destinos, 24.347 posições intermediárias e 36 pisos em três expedições do Abismo. As rotas respeitam as quinas das galerias. [Provas](evidence/e9_interface/cartografia/).
+
+No jogo normal, 3.371 verificações de cartografia, 136 vistas, traçado local sobre a malha caminhável e percurso completo de ida e volta à mina. [Relatório e limites](evidence/e9_interface/cartografia/README.md).
+
+### BL-122 Harmonizar comércio, casa e páginas especiais
+
+Etapa E9 | Prioridade P1 | Estado Concluído | Depende de BL-116. Coordenação com BL-118 e BL-120.
+
+Inventariar as chamadas de painel genérico, atribuir material e hierarquia conforme a função. Priorizar comércio, criação, descanso, confirmações e leitura de histórias. Preservar a direção própria do título, do filme e dos jogos de festa. Verificar preço, saldo, ação desabilitada, recibo, cancelamento, listas longas e ofertas por região.
+
+[Casa, plantio e oficina](evidence/e9_interface/casa/README.md) e [comércio](evidence/e9_interface/mochila/README.md). Plantas clicáveis e estoque nas receitas, confirmação de compra em todos os balcões. O conjunto será repetido na campanha normal.
+
+Rodadas públicas aprovadas para [casa e mobília](evidence/e9_interface/casa/README.md), [sementes, cozinha e comércio](evidence/e9_interface/mochila/RESULTADOS.md) e páginas especiais na [galeria pareada](evidence/e9_interface/levantamento/galeria.html). A confirmação da compra foi estendida às mercadorias dos balcões.
+
+### BL-123 Integrar e provar a experiência completa
+
+Etapa E9 | Prioridade P0 | Estado Concluído | Depende de BL-114 a BL-122.
+
+Repetir o percurso do congelamento, a bateria de menus, o calendário e uma campanha com progresso separado na versão de distribuição. Inspecionar as imagens em 1×, os retornos, a área segura e a acessibilidade. Comparar desempenho, memória e liberação de recursos em uso prolongado. Verificar os arquivos em desktop, navegador e emulação disponível. Registrar a fidelidade visual, os resultados, os limites de cada prova e o estado dos aceites humanos adiados. A conclusão depende dos resultados na partida.
+
+Em 06/12 às 03h02 UTC, ativamos as páginas na campanha normal depois de corrigir um erro de foco que surgiu em 480 trocas rápidas. Começou a rodada de verificação pública. [Diário](evidence/e9_interface/README.md).
+
+[Prova final da campanha](evidence/e9_interface/longevidade/RESULTADOS.md) com 112 dias e 18 eventos em cada versão. Os cinco sistemas de consulta e suas páginas internas preservaram consequências e progresso. [65 percursos de regressão](evidence/e9_interface/regressoes/README.md) e [781 verificações nos pacotes](evidence/e9_interface/portatil/README.md). A validação final detectou e resolveu a seleção de cena histórica no editor, a redução das letras no Android e o encerramento pelo botão Voltar. [Filme](evidence/e9_interface/filme/README.md), [galeria comparativa](evidence/e9_interface/levantamento/galeria.html) e [conferência](evidence/e9_interface/conferencia.json). Permanecem os aceites humanos e físicos da E7.

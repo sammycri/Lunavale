@@ -1,0 +1,379 @@
+{
+  "id": "root_celebration",
+  "release": "normal campaign",
+  "scene": "res://scripts/release_campaign.gd",
+  "engine": "4.7.2-stable (official)",
+  "checks": 92,
+  "events": 84,
+  "poses": 12,
+  "dialogue_pages": [
+    {
+      "id": "root_celebration",
+      "reach": "normal campaign"
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Como escolhe a casa?",
+        "Até mais"
+      ],
+      "name": "montagem_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Separei as mudas pelo tamanho da folha. A menor vai perto de quem passa devagar.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Ela vai gostar da cozinha?",
+        "Até mais"
+      ],
+      "name": "montagem_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Fiz a etiqueta da cozinha dos dois lados. Quero enxergar o nome lá de dentro.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "arrival": {
+        "celia": true,
+        "dora": true
+      },
+      "mesh": {
+        "celia": {
+          "at": [
+            787.0,
+            568.0
+          ],
+          "conflicts": {},
+          "open": 113,
+          "person": 113,
+          "south": true,
+          "wanted": [
+            787.0,
+            568.0
+          ]
+        },
+        "dora": {
+          "at": [
+            893.0,
+            672.0
+          ],
+          "conflicts": {
+            "interact": 1
+          },
+          "open": 113,
+          "person": 112,
+          "south": true,
+          "wanted": [
+            893.0,
+            672.0
+          ]
+        }
+      },
+      "minute": 541
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Como escolhe a casa?",
+        "Até mais"
+      ],
+      "name": "fala_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Tem três casas esperando as mudas do poço. Quando for plantar, deixe o nome da rua virado pra fora.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Pergunte a quem abre a janela primeiro. A Dora abriu a dela antes do forno hoje.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Ela vai gostar da cozinha?",
+        "Até mais"
+      ],
+      "name": "fala_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Se for plantar, guarde a muda do caminho pra minha janela. É a que pega sol na hora do almoço.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Até mais"
+      ],
+      "name": "fala_detalhe_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "O vidro fica embaçado quando tem sopa. Vou limpar uma rodinha bem na altura da folha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Como escolhe a casa?",
+        "Até mais"
+      ],
+      "name": "obra_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Você deixou as três na terra. A da entrada já dobrou a folha pra luz.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Pergunte a quem abre a janela primeiro. A Dora abriu a dela antes do forno hoje.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Ela vai gostar da cozinha?",
+        "Até mais"
+      ],
+      "name": "obra_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Já vi a minha na terra. Amanhã cedo vou buscar antes de pôr a água pra ferver.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Até mais"
+      ],
+      "name": "obra_detalhe_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "O vidro fica embaçado quando tem sopa. Vou limpar uma rodinha bem na altura da folha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Quem mora lá?",
+        "Até mais"
+      ],
+      "name": "lembrança_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "A muda que você plantou na entrada foi pra janela de uma casa fechada havia tempo. Hoje abriram as duas folhas.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "Ainda vou bater. Hoje passei devagar pra dar tempo de regarem em paz.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "E a etiqueta?",
+        "Até mais"
+      ],
+      "name": "lembrança_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Levei sua muda pra janela. Toda vez que levanto a tampa, ela recebe uma nuvenzinha.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Até mais"
+      ],
+      "name": "lembrança_detalhe_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Pus virada pra dentro. Assim, quando estiver cozinhando, lembro que tenho mais uma boca pra dar água.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Como escolhe a casa?",
+        "Até mais"
+      ],
+      "name": "edição_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "A menor das que você plantou deu uma folha do tamanho da minha mão. Trouxe a filha dela.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Ela vai gostar da cozinha?",
+        "Até mais"
+      ],
+      "name": "edição_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "A muda que você deixou aguentou o vapor da minha panela. Trouxe uma etiqueta maior.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar sobre a fazenda",
+        "Como escolhe a casa?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_celia",
+      "screen": "village_conversation",
+      "words": [
+        "Célia",
+        "O papel das etiquetas amolece com o frio. Segura pelo caixote e chega tudo junto.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    },
+    {
+      "buttons": [
+        "×",
+        "Falar da cozinha",
+        "Ela vai gostar da cozinha?",
+        "Até mais"
+      ],
+      "name": "primeira_tardia_dora",
+      "screen": "village_conversation",
+      "words": [
+        "Dora",
+        "Escrevi ‘cozinha’ grande o bastante pra alguém acertar a janela desta vez.",
+        "↑ ↓ Ler   ·   Tab Próxima ação   ·   Enter / A Escolher   ·   Esc / B Voltar"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "file": "grupo_postos.png",
+      "kind": "scene",
+      "minute": 541,
+      "present": [
+        "celia",
+        "dora"
+      ]
+    },
+    {
+      "file": "grupo_obra.png",
+      "kind": "scene",
+      "minute": 541,
+      "present": [
+        "celia",
+        "dora"
+      ]
+    }
+  ],
+  "motion": [
+    {
+      "foot": [
+        787.0,
+        568.0
+      ],
+      "id": "celia_roots",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        2.71,
+        0.31,
+        0.29,
+        1.11,
+        0.49,
+        0.29
+      ]
+    },
+    {
+      "foot": [
+        893.0,
+        672.0
+      ],
+      "id": "dora_roots",
+      "kind": "motion",
+      "poses": 6,
+      "timing": [
+        1.79,
+        0.23,
+        0.19,
+        0.83,
+        0.32,
+        0.27
+      ]
+    }
+  ],
+  "trip_checks": 122,
+  "slots": 18,
+  "disk_reload": 4,
+  "closest": 148.499160766602,
+  "atlas_sha256": "eba04201c203c31bee8239cfd4d51de4ba13d01c89fe1fddf059caa7ef1387a2"
+}

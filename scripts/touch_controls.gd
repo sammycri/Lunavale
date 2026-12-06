@@ -6,6 +6,8 @@ extends Control
 signal action_emitted(action: String, pressed: bool, strength: float)
 signal ownership_changed(index: int, owned: bool)
 
+const TouchFace := preload("res://scripts/interface/hud/touch_face.gd")
+var field_face: TouchFace
 const MOVEMENT: Array[String]=["move_left","move_right","move_up","move_down"]
 const BUTTONS: Array[String]=["run","use_tool","interact","dash","pause","inventory","journal"]
 const LABELS := {"run":"Correr","use_tool":"Usar","interact":"Interagir","dash":"Esquiva","pause":"Pausa","inventory":"Mochila","journal":"Diário"}
@@ -161,6 +163,7 @@ func _hit(point: Vector2) -> String:
 		if blocked.has_point(point): return ""
 	for id: String in _rects:
 		var rect: Rect2=_rects[id]
+		if field_face and not field_face.available(id): continue
 		if not rect.has_point(point): continue
 		if id in ["joystick","run","use_tool","interact","dash"] and point.distance_to(rect.get_center())>rect.size.x/2: continue
 		return id
@@ -302,14 +305,17 @@ func _layout() -> void:
 	var end:=_safe.end
 	_joystick_radius=74*s
 	_circle("joystick",Vector2(origin.x+106*s,end.y-100*s),_joystick_radius)
-	_circle("run",Vector2(origin.x+106*s,end.y-230*s),32*s)
+	# Keep the upper button against the safe margin instead of on
+	# the line through the hero and the first interactable tiles
+	# when the camera meets the western edge (e.g. the postal fair).
+	_circle("run",Vector2(origin.x+44*s,end.y-210*s),32*s)
 	_circle("use_tool",Vector2(end.x-86*s,end.y-100*s),40*s)
 	_circle("interact",Vector2(end.x-170*s,end.y-174*s),36*s)
 	_circle("dash",Vector2(end.x-170*s,end.y-64*s),32*s)
 	var center:=_safe.get_center().x
 	for index: int in range(3):
 		var id: String=["inventory","journal","pause"][index]
-		_rects[id]=Rect2(Vector2(center+(index-1)*82*s-37*s,origin.y+18*s),Vector2(74,46)*s)
+		_rects[id]=TouchFace.menu_rect(index,_safe) if field_face else Rect2(Vector2(center+(index-1)*82*s-37*s,origin.y+18*s),Vector2(74,46)*s)
 	queue_redraw()
 
 func _circle(id: String, center: Vector2, radius: float) -> void:
@@ -360,8 +366,21 @@ static func safe_insets_for_rect(display_rect: Rect2, local_to_screen: Transform
 	if not clipped.has_area(): return Vector4(local_size.x,local_size.y,0,0)
 	return Vector4(clipped.position.x,clipped.position.y,local_size.x-clipped.end.x,local_size.y-clipped.end.y)
 
+func enable_field_instruments() -> void:
+	field_face = TouchFace.new()
+	texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
+	queue_redraw()
+
+func reflect_hud(icon:Texture2D, body:Rect2, fishing:bool, large:bool)->void:
+	if field_face == null or not enabled():return
+	if field_face.update(_rects,icon,body,fishing,large):
+		queue_redraw()
+
 func _draw() -> void:
 	if not enabled() or _rects.is_empty(): return
+	if field_face != null:
+		field_face.paint(self,_rects,LABELS,_strengths,_stick,_stick_touch>=0,_layout_scale)
+		return
 	var ink:=Color("f1ead5")
 	var border:=Color(0.82,0.88,0.79,0.75)
 	var background:=Color(0.045,0.12,0.12,0.70)

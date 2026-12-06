@@ -2,6 +2,9 @@ extends VBoxContainer
 
 const UI := preload("res://scripts/ui_components.gd")
 const Bindings := preload("res://scripts/control_bindings.gd")
+const Art := preload("res://scripts/interface/atelier.gd")
+var crafted_ui:=false
+
 const DEVICES := ["Teclado e mouse", "Controle", "Toque"]
 
 var _tabs := ButtonGroup.new()
@@ -33,9 +36,19 @@ func configure(device: int, bindings: Dictionary = {}, commit: Callable = Callab
 		tab.toggle_mode = true
 		tab.button_group = _tabs
 		tab.button_pressed = index == device
+		if crafted_ui:
+			tab.icon=Art.emblem([&"keyboard",&"gamepad",&"phone"][index],true)
+			tab.add_theme_constant_override("icon_max_width",20)
 		tabs.add_child(tab)
 	_scroll = UI.scroll(self)
-	_rows = UI.vertical(_scroll, 4)
+	if crafted_ui:
+		var backing:=PanelContainer.new()
+		backing.size_flags_horizontal=SIZE_EXPAND_FILL
+		backing.add_theme_stylebox_override("panel",Art.frame(&"paper",9))
+		_scroll.add_child(backing)
+		_rows=UI.vertical(backing,2)
+	else:
+		_rows = UI.vertical(_scroll, 4)
 	if _commit.is_valid():
 		_status = UI.label("", 14, UI.INK, true)
 		_status.name = "ControlsStatus"
@@ -76,11 +89,12 @@ func _build_rows() -> void:
 			continue
 		var row := UI.horizontal(_rows, 9)
 		var label: String = "Mover" if action == "move_up" and _device != Bindings.KEYBOARD else Bindings.LABELS[action]
-		var name_label := UI.label(label, 13, UI.MUTED, true)
+		var name_label := UI.label(label, 15 if crafted_ui else 13, Art.CHARCOAL if crafted_ui else UI.MUTED, true)
+		name_label.vertical_alignment=VERTICAL_ALIGNMENT_CENTER
 		name_label.custom_minimum_size.x = 114
 		row.add_child(name_label)
 		if _device == Bindings.TOUCH or (_device == Bindings.CONTROLLER and Bindings.STICK.has(action)):
-			var label_node := UI.label(Bindings.prompt(_bindings, action, _device), 14, UI.INK, true)
+			var label_node := UI.label(Bindings.prompt(_bindings, action, _device), 15 if crafted_ui else 14, Art.CHARCOAL if crafted_ui else UI.INK, true)
 			if action == "move_up":
 				label_node.name = "ControlBinding0"
 			row.add_child(label_node)
@@ -93,11 +107,13 @@ func _build_rows() -> void:
 			entry.name = "Binding_%s_%d" % [action, slot]
 			entry.size_flags_horizontal = SIZE_EXPAND_FILL
 			entry.tooltip_text = "Alterar %s" % label
+			entry.accessibility_name="%s, comando %d, %s"%[label,slot+1,caption]
+			if crafted_ui:entry.custom_minimum_size.x=64
 			entry.pressed.connect(_capture.bind(entry, action, slot))
 			row.add_child(entry)
 			UI.keep_focus_visible(_scroll, entry)
 		if _device == Bindings.KEYBOARD and Bindings.MOUSE_LABELS.has(action):
-			row.add_child(UI.label(Bindings.MOUSE_LABELS[action], 13, UI.MUTED, true))
+			row.add_child(UI.label(Bindings.MOUSE_LABELS[action], 13, Art.CHARCOAL if crafted_ui else UI.MUTED, true))
 
 func _build_summary() -> void:
 	var open := _prompt("next_tool")
@@ -117,10 +133,20 @@ func _build_summary() -> void:
 		["Mapa / pausa", "%s / %s" % [_prompt("map"), _prompt("pause")]],
 	]:
 		var row := UI.horizontal(_rows, 9)
-		var label := UI.label(entry[0], 13, UI.MUTED, true)
+		var label := UI.label(entry[0], 15 if crafted_ui else 13, Art.CHARCOAL if crafted_ui else UI.MUTED, true)
+		label.vertical_alignment=VERTICAL_ALIGNMENT_CENTER
+		if crafted_ui:Art.emphasis(label)
 		label.custom_minimum_size.x = 112
 		row.add_child(label)
-		var caption := UI.label(entry[1], 14, UI.INK, true)
+		var caption := UI.label(entry[1], 15 if crafted_ui else 14, Art.CHARCOAL if crafted_ui else UI.INK, true)
+		if crafted_ui:
+			row.custom_minimum_size.y=25
+			caption.vertical_alignment=VERTICAL_ALIGNMENT_CENTER
+			var rule:=ColorRect.new()
+			rule.color=Color(Art.OXIDE,0.23)
+			rule.custom_minimum_size.y=1
+			rule.mouse_filter=Control.MOUSE_FILTER_IGNORE
+			_rows.add_child(rule)
 		if entry[0] == "Mover":
 			caption.name = "ControlBinding0"
 		row.add_child(caption)

@@ -222,7 +222,7 @@ func _stroke(driver: RefCounted, slot: int) -> void:
 	await driver.advance(0.75)
 
 func _sleep(driver: RefCounted) -> bool:
-	if not await driver.travel("farm_house") or not await driver.walk_to(Vector2(275, 420)):
+	if not await driver.travel("farm_house") or not await driver.walk_to_marker("bed",Vector2(3,20)):
 		return false
 	await driver.tap_key(KEY_E)
 	if not await driver.activate_button("Descansar até amanhã"):

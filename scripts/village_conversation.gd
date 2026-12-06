@@ -8,6 +8,8 @@ const FRAME_MARGIN := 13
 const PORTRAIT_WIDTH := 102
 const PORTRAIT_PADDING := 6
 const COLUMN_GAP := 16
+# Header, primary actions, footer, spacing and frame in a compact conversation.
+const COMPACT_FRAME_HEIGHT := 150.0
 const SUBJECT_GAP := 6
 const SPEAKER_TONES := {
 	"celia": Color("f3cf9d"),
@@ -18,6 +20,7 @@ const SPEAKER_TONES := {
 
 var content: VBoxContainer
 var footer: Label
+var _reading: Label
 var _subject_widths := PackedFloat32Array()
 var _subject_height := 0.0
 
@@ -53,6 +56,7 @@ func configure(speaker: String, speaker_id: String, source: Texture2D, frames: A
 	reading.custom_minimum_size.y = 49
 	var paragraphs := Widgets.vertical(reading, 7)
 	var text := Widgets.label(line, line_size, LINE_COLOR, true)
+	_reading = text
 	text.name = "NarrativeText"
 	text.add_theme_constant_override("line_spacing", 2)
 	paragraphs.add_child(text)
@@ -101,10 +105,19 @@ func configure(speaker: String, speaker_id: String, source: Texture2D, frames: A
 		pinned[1].focus_neighbor_left = pinned[1].get_path_to(pinned[0])
 	_initial_focus(reading, text, pinned[0] if not pinned.is_empty() else close)
 
-func extra_subject_height(panel_width: float) -> float:
-	if panel_width < 700.0 or _subject_widths.is_empty():
-		return 0.0
+func extra_height(panel_width: float, preferred_height: float) -> float:
 	var span := panel_width - 2 * FRAME_MARGIN - PORTRAIT_WIDTH - 2 * PORTRAIT_PADDING - COLUMN_GAP - 12.0
+	if _subject_widths.is_empty():
+		# Fit three complete lines in a compact conversation, accounting for the
+		# scroll track during initial layout. Longer speeches keep their scrolling.
+		var font := _reading.get_theme_font("font")
+		var point := _reading.get_theme_font_size("font_size")
+		var flags := TextServer.BREAK_MANDATORY | TextServer.BREAK_WORD_BOUND | TextServer.BREAK_ADAPTIVE
+		var text_size := font.get_multiline_string_size(_reading.text, HORIZONTAL_ALIGNMENT_LEFT, maxf(1, span), point, 3, flags)
+		var reserved := preferred_height - COMPACT_FRAME_HEIGHT
+		return maxf(0.0, text_size.y + 2 * _reading.get_theme_constant("line_spacing") - reserved)
+	if panel_width < 700.0:
+		return 0.0
 	var rows := 1
 	var used := 0.0
 	for width: float in _subject_widths:

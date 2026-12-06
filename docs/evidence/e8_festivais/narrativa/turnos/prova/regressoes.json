@@ -1,0 +1,124 @@
+{
+  "engine": "Godot 4.7.2",
+  "date": "2026-12-05",
+  "regression": {
+    "festival-calendar": {
+      "summary": "PASS: Calendário dos quatro festivais, 0 quadros simulados e 216 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--festival-calendar"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    },
+    "final-campaign": {
+      "summary": "PASS: Do mutirão ao reencontro com Célia, 13409 quadros simulados e 13044 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--final-campaign"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    },
+    "light-night": {
+      "summary": "PASS: Noite das Luzes no Lago Sereno, 3195 quadros simulados e 3121 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--light-night"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    },
+    "marsh-vigil": {
+      "summary": "PASS: Vigília na passarela do Brejo, 3112 quadros simulados e 3372 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--marsh-vigil"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    },
+    "release-opening": {
+      "summary": "PASS: Release opening guides the player from the farm to the computer, handles keyboard, mouse and touch, and preserves the memory on reload.",
+      "script": "res://tests/test_e2_opening_story.gd",
+      "args": [
+        "--release-opening"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E2_TEST_APPDATA"
+    },
+    "resident-simulation": {
+      "summary": "PASS: Simulação e recarga dos moradores da E3, 3548 quadros simulados e 2472 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--resident-simulation"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    },
+    "return-fair": {
+      "summary": "PASS: Feira do Retorno na praça, 1623 quadros simulados e 2110 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--return-fair"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    },
+    "root-celebration": {
+      "summary": "PASS: Celebração das Raízes na praça, 1516 quadros simulados e 1882 eventos de entrada.",
+      "script": "res://tests/test_e3_exteriors.gd",
+      "args": [
+        "--e3-preview",
+        "--root-celebration"
+      ],
+      "headless": true,
+      "env_profile": "LUNAVALE_E3_TEST_APPDATA"
+    }
+  },
+  "post": {
+    "molduras": {
+      "checks": 11,
+      "script": "res://docs/evidence/e8_festivais/narrativa/correio/molduras.gd",
+      "gpu": true
+    },
+    "movimento": {
+      "checks": 17,
+      "script": "res://docs/evidence/e8_festivais/narrativa/correio/movimento.gd",
+      "gpu": true
+    },
+    "percurso": {
+      "checks": 197,
+      "script": "res://docs/evidence/e8_festivais/narrativa/correio/percurso.gd",
+      "gpu": true
+    },
+    "pessoas": {
+      "checks": 41,
+      "script": "res://docs/evidence/e8_festivais/narrativa/correio/pessoas.gd",
+      "gpu": true
+    },
+    "variacoes": {
+      "checks": 150,
+      "script": "res://docs/evidence/e8_festivais/narrativa/correio/variacoes.gd",
+      "gpu": true
+    }
+  },
+  "source_sha256": {
+    "scripts/festivals/roles/boats.gd": "ffbe3516f69831e78dba453e2820ffc9f6b09c760a62aa7aaa254534910238c4",
+    "scripts/festivals/roles/broth.gd": "8f01ba0553f129d3b9654c7bdf9e1cf5154f592a570976752ed04327d11f21e3",
+    "scripts/festivals/roles/gestures.gd": "9d984cffad2b60da6d1b1b534c841b1989f391807377ebed6a4fe7cdaa2671a5",
+    "scripts/festivals/roles/guests.gd": "9abac2096437a80d365f7cbd09947877037849a97f40590bd7ab5b2ad8b2ce1b",
+    "scripts/festivals/roles/linen.gd": "e2653fe4246c1cc85e10b26f28e658fe5a591d65a88aefacf85a25b26c5e3166",
+    "scripts/festivals/roles/shifts.gd": "1cacdd376e790c6bd49877abf1a7382a3d15a7b9d642f17ca0e704326862a132",
+    "scripts/festivals/roles/stones.gd": "a915e1ae1b26eaed086accbd88ebf9c04929b90c696993cd1eaa0cdb47c56aa8",
+    "scripts/festivals/roles/traditions.gd": "0b2ca6aae930024c9d1487b124a297a6bd4e710c6521d06e046c08dc5a216a20",
+    "scripts/festivals/conversations.gd": "9fbe6f9bed891ce55e7f30c477dd3a76660ac6d2eb792e5758efa6a7b44ef8a5",
+    "scripts/festivals/residents.gd": "81eee08eb9251e78e54a0748f1b01f8bcba4002cceee2971bbf622aa0819959a"
+  }
+}

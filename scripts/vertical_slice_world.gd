@@ -17,6 +17,7 @@ const QUARRY_SAMPLES := [
 
 var _facade_doors: Dictionary = {}
 var forage_icons: Dictionary = {}
+const RouteClearance := preload("res://scripts/route_clearance.gd")
 var navigation_only := false
 
 func _init() -> void:
@@ -28,11 +29,11 @@ func configure(next_region: String, next_floor: int = 1, is_endless: bool = fals
 	super.configure(next_region, next_floor, is_endless)
 	if not navigation_only and _has_raster_terrain():
 		var expansion := _uses_expansion_terrain()
-		if not SliceTerrain.install(self, expansion, Game.season_index() if expansion else 0):
+		if not _install_raster_terrain(expansion, Game.season_index() if expansion else 0):
 			push_error("Fatia E2: não foi possível instalar o terreno de %s." % region)
 	if region == "mine" and not endless and configuration_error.is_empty() \
 			and (floor_index == 1 or _uses_expansion_terrain()):
-		if not MineTerrain.install(self):
+		if not _install_aurora_terrain():
 			push_error("Mina da Aurora: terreno indisponível no piso %d." % floor_index)
 	if region in ["farm", "town"]:
 		_connect_facade_doors()
@@ -40,6 +41,9 @@ func configure(next_region: String, next_floor: int = 1, is_endless: bool = fals
 		RegionalBuildings.apply_marsh_door(portals)
 	elif region == "stone" and not RouteLandmarks.install_mine_facades(self):
 		push_error("Fatia E2: não foi possível instalar as fachadas das minas.")
+
+func _install_aurora_terrain() -> bool:
+	return MineTerrain.install(self)
 
 func _uses_expansion_terrain() -> bool:
 	return false
@@ -49,6 +53,9 @@ func draw_regional_signs(owner: Node2D) -> void:
 		DungeonLandmarks.draw_sign(owner, Vector2(850, 476), "Brejo Manso →")
 	elif region == "marsh":
 		DungeonLandmarks.draw_sign(owner, Vector2(560, 478), "Patrulha de Rony ↗")
+
+func _install_raster_terrain(expansion: bool, season: int) -> bool:
+	return SliceTerrain.install(self, expansion, season)
 
 func _has_raster_terrain() -> bool:
 	return region in SliceTerrain.REGIONS or (_uses_expansion_terrain() and region in SliceTerrain.EXPANSION_REGIONS)
@@ -168,3 +175,13 @@ func _connect_facade_doors() -> void:
 		var interior := TownInteriors.plan(id, facade.arrival)
 		portals.append({"id": "enter_" + id, "target": id, "trigger": facade.threshold,
 			"arrival": interior.spawn, "label": "Entrar em " + NAMES[id]})
+
+## Only the independent worlds used by resident routines opt into the scan.
+## Custom floors or movement implementations must opt out here.
+func route_clearance(from: Vector2, target: Vector2) -> RouteClearance:
+	if not navigation_only or not from.is_finite() or not target.is_finite():
+		return null
+	if from.distance_squared_to(target) < 48.0 * 48.0:
+		return null
+	var scan := RouteClearance.new()
+	return scan if scan.capture(self, Game, from, target) else null

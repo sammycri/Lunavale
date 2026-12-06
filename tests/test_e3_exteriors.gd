@@ -92,7 +92,7 @@ func _start() -> void:
 		quit(1)
 		return
 	scene.set_process(false)
-	var driver := Driver.new(scene)
+	var driver := _route_driver(scene) as Driver
 	var args := OS.get_cmdline_user_args()
 	var name := "Verdelume"
 	var walk := _walk_verdelume
@@ -448,7 +448,7 @@ func _expansion_test_save() -> String:
 
 func _uses_expansion_save(driver: Driver) -> bool:
 	var game := root.get_node("Game")
-	return driver.main.world.get_script().resource_path == "res://scripts/world_expansion.gd" \
+	return is_instance_of(driver.main.world, load("res://scripts/world_expansion.gd")) \
 		and game.save_override == _expansion_test_save()
 
 func _open_story(driver: Driver) -> bool:
@@ -459,6 +459,12 @@ func _open_story(driver: Driver) -> bool:
 	if not capture_dir.is_empty():
 		await create_timer(5.0).timeout
 	return true
+
+func _festival_for_date(scene: Node, season: int, day: int) -> Dictionary:
+	for event: Dictionary in scene.social_calendar_festivals(season):
+		if event.day == day:
+			return event
+	return {}
 
 func _walk_festival_calendar(driver: Driver) -> bool:
 	var scene := driver.main
@@ -486,12 +492,12 @@ func _walk_festival_calendar(driver: Driver) -> bool:
 	for year in [0, 1, 5]:
 		for season in range(4):
 			game.day = year * 56 + season * 14 + 7 + 2 * season
-			var festival: Dictionary = scene.social_calendar_festivals(season)[0]
-			if not _check(not game.is_raining() and festival.name == names[season], "A data anual preserva o evento a céu aberto."):
+			var festival: Dictionary = _festival_for_date(scene, season, 7 + 2 * season)
+			if not _check(not game.is_raining() and festival.get("name") == names[season], "A data anual preserva o evento a céu aberto."):
 				return false
 			for minute: int in [festival.opens - 1, festival.opens, festival.closes - 1, festival.closes]:
 				game.minutes = float(minute)
-				festival = scene.social_calendar_festivals(season)[0]
+				festival = _festival_for_date(scene, season, 7 + 2 * season)
 				var active: bool = minute >= festival.opens and minute < festival.closes
 				if not _check(("Em andamento" in festival.status) == active, "A abertura e o encerramento seguem o horário local."):
 					return false
@@ -857,6 +863,7 @@ func _open_abyss_chest(driver: Driver) -> bool:
 func _fight_abyss_guardian(driver: Driver, provisions := false) -> bool:
 	var scene := driver.main
 	var game := root.get_node("Game")
+	var previous:bool=game.flag("boss4")
 	for enemy: Dictionary in scene.enemies:
 		if enemy.kind != "guardian":
 			continue
@@ -864,7 +871,7 @@ func _fight_abyss_guardian(driver: Driver, provisions := false) -> bool:
 			return false
 		if not await _duel_with_inputs(driver, enemy, scene.world.floor_index, provisions):
 			return false
-		return _check(not game.flag("boss4"), "A vitória no Abismo preserva os marcos da Aurora.")
+		return _check(game.flag("boss4")==previous, "A vitória no Abismo preserva os marcos da Aurora.")
 	return driver.fail("O piso quatro não trouxe o guardião procedural.")
 
 func _walk_abyss_end(driver: Driver) -> bool:
@@ -898,6 +905,12 @@ func _walk_abyss_complete_descent(driver: Driver) -> bool:
 	game.inventory["stew"] = 18
 	if not await driver.travel("stone") or not await driver.cross_portal(_portal_named(world, "enter_endless")):
 		return false
+	return await _descend_all_floors(driver)
+
+func _descend_all_floors(driver:Driver)->bool:
+	var scene:=driver.main
+	var game:=root.get_node("Game")
+	var world:Node=scene.world
 	for floor in range(1, AbyssLayout.MAX_FLOOR + 1):
 		await driver.advance(0.38)
 		if not _check(world.is_abyss_expedition() and world.floor_index == floor, "A descida alcançou o piso %d." % floor):
@@ -1302,7 +1315,7 @@ func _campaign_repair_clovis(driver: Driver, postpone_intro := false) -> bool:
 	var world: Node = scene.world
 	var game := root.get_node("Game")
 	if game.count("old_chip") == 0:
-		if not await driver.travel("farm_house") or not await driver.walk_to(Vector2(278, 536)):
+		if not await driver.travel("farm_house") or not await driver.walk_to_marker("computer",Vector2(18,8)):
 			return false
 		await driver.tap_key(KEY_E)
 		if not await driver.activate_button("Reaproveitar o circuito para Clóvis") or not await driver.travel("farm"):
@@ -1377,6 +1390,11 @@ func _campaign_town_resident(driver: Driver, id: String, areas: Array) -> bool:
 		if area in areas:
 			if area != "town" and not await driver.cross_portal(_portal_named(world, "enter_" + area)):
 				return false
+			# A resident can finish a shift while we walk from the square to the door.
+			if area != "town" and scene.npc_states.get(id, {}).get("area", "") != area:
+				if not await driver.cross_portal(_portal_named(world, "exit_" + area)):
+					return false
+				continue
 			return await _speak_to_resident(driver, id)
 		if attempt == 0:
 			if not await _sleep(driver) or not await driver.travel("town"):
@@ -2433,7 +2451,7 @@ func _walk_home_decor(driver: Driver) -> bool:
 			and scene.world.props.any(func(prop: Dictionary) -> bool: return prop.get("id") == "decor_study"),
 			"O banco bloqueia apenas a base e a luminária ocupa o escritório."):
 		return false
-	if not await driver.activate_button("Voltar ao cômodo") or not await driver.walk_to(Vector2(262, 534)):
+	if not await driver.activate_button("Voltar ao cômodo") or not await driver.walk_to_marker("computer",Vector2(0,8)):
 		return false
 	await driver.tap_key(KEY_E)
 	if not await driver.activate_button("Ligar o computador") or not await driver.activate_button("Guardar a lembrança"):
@@ -8490,6 +8508,15 @@ func _walk_resident_simulation(driver: Driver) -> bool:
 	return _check(scene.npc_states.davi.pos.distance_to(DaviWorkshop.INSPECTION) < 1.0,
 		"Davi termina o itinerário real entre a oficina e o Remanso.") and await _capture("03_davi_no_remanso")
 
+func _market_activity() -> String:
+	return "Arrumando os pães na feira"
+
+func _enter_common_talk(_driver:Driver,_id:String)->bool:
+	return true
+
+func _market_greeting(person: String) -> String:
+	return "O pão menor é o de canela" if person=="celia" else "Pode largar a dobradiça aqui"
+
 func _walk_resident_market(driver: Driver) -> bool:
 	var scene := driver.main
 	var game := root.get_node("Game")
@@ -8525,7 +8552,7 @@ func _walk_resident_market(driver: Driver) -> bool:
 	await driver.advance(17.0)
 	if not _check(scene.npc_states.celia.pos.distance_to(goal_celia.target) < 1.0
 			and scene.npc_states.bento.pos.distance_to(goal_bento.target) < 1.0
-			and scene.npc_presence(celia).activity == "Arrumando os pães na feira",
+			and scene.npc_presence(celia).activity == _market_activity(),
 			"Os moradores chegam às estações a pé e a atividade aparece no diretório."):
 		return false
 	if not await _capture("01_moradores_na_feira"):
@@ -8533,7 +8560,7 @@ func _walk_resident_market(driver: Driver) -> bool:
 	await driver.tap_key(KEY_J)
 	if not await driver.activate_button("Moradores e aniversários"):
 		return false
-	if not _check(_panel_contains(scene, "Arrumando os pães na feira"), "O diário mostra a atividade de Célia."):
+	if not _check(_panel_contains(scene, _market_activity()), "O diário mostra a atividade de Célia."):
 		return false
 	if not await _capture("02_diretorio_no_dia_da_feira"):
 		return false
@@ -8750,8 +8777,8 @@ func _walk_resident_dialogue(driver: Driver) -> bool:
 	game.set_flag("talk_celia")
 	game.set_flag("talk_bento")
 	var outings := [
-		[572.0, "celia", "O pão menor é o de canela", "01_celia_na_feira"],
-		[595.0, "bento", "Pode largar a dobradiça aqui", "02_bento_na_feira"],
+		[572.0, "celia", _market_greeting("celia"), "01_celia_na_feira"],
+		[595.0, "bento", _market_greeting("bento"), "02_bento_na_feira"],
 		[733.0, "celia", "Esse banco ficou no sol de manhã", "03_celia_na_pausa"],
 		[773.0, "bento", "Meu almoço esfriou", "04_bento_na_pausa"],
 		[1081.0, "celia", "Sobrou pão do almoço", "05_celia_ao_entardecer"],
@@ -8770,6 +8797,8 @@ func _walk_resident_dialogue(driver: Driver) -> bool:
 				"A conversa de %s reconhece a atividade que está acontecendo." % outing[1]):
 			return false
 		if not await _capture(outing[3]):
+			return false
+		if index<2 and not await _enter_common_talk(driver,outing[1]):
 			return false
 		if not await driver.activate_button("Continuar") or not await driver.activate_button("Responder"):
 			return false
@@ -9529,7 +9558,7 @@ func _walk_blue_chamber(driver: Driver) -> bool:
 	if not await driver.activate_button("Continuar a jornada"):
 		return false
 	if not await driver.cross_portal(_portal_named(world, "exit_" + ClovisWorkshop.AREA)) \
-			or not await driver.travel("farm_house") or not await driver.walk_to(Vector2(278, 536)):
+			or not await driver.travel("farm_house") or not await driver.walk_to_marker("computer",Vector2(18,8)):
 		return false
 	await driver.tap_key(KEY_E)
 	if not await _capture("07_circuito_disponivel") or not await driver.activate_button("Reaproveitar o circuito para Clóvis"):
@@ -11769,7 +11798,8 @@ func _speak_to_resident(driver: Driver, id: String) -> bool:
 
 func _resume_from_map(driver: Driver) -> bool:
 	await driver.tap_key(KEY_ESCAPE)
-	await driver.tap_key(KEY_ESCAPE)
+	if not driver.main.ui.modal:
+		await driver.tap_key(KEY_ESCAPE)
 	if not await driver.activate_button("Salvar") or not await driver.activate_button("Menu principal"):
 		return false
 	return await driver.activate_button("Continuar")

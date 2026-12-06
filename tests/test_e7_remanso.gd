@@ -49,7 +49,7 @@ func _walk_and_fish(driver: Driver, day: int) -> bool:
 		return driver.fail("Only the deck should support movement on the water.")
 	await driver.tap_key(KEY_6)
 	await driver.tap_key(KEY_SPACE)
-	if scene.fishing != null or "Aproxime-se da margem" not in scene.ui.toast_label.text:
+	if scene.fishing != null or ("margem" not in scene.ui.toast_label.text or "vara" not in scene.ui.toast_label.text):
 		return driver.fail("A cast inland should explain the shore requirement.")
 	await driver.advance(0.8)
 	scene.ui.toast_timer = 0.0

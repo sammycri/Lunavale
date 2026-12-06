@@ -1,0 +1,1089 @@
+{
+  "versao": "normal",
+  "arquivos": {
+    "arredores_farm.res": "739bba50a6d10d7d24131e6528dca0bad0994ef9a7d786e10b6d331f68097997",
+    "arredores_forest.res": "77c36a786f2bd59336de1d81880f377eec00bfcd2decc3191a64af2d4069a7c3",
+    "arredores_grove.res": "7a5a84bfc19a4acfa06a8ecf46d1866ffe06103de9339fb6a8f66ee9f7166be8",
+    "arredores_lake.res": "3b5c01cc20271b17dde2005ae1b2cbd14176e34b9c648afe0e0c065e0129037b",
+    "arredores_marsh.res": "67bafa717873644e27b4b63be57b1a71d8ac358bab8159cf7f242c4245eeffbf",
+    "arredores_stone.res": "9b91f31cb0010dcb5763496749c520055ca69e7310b0d87d703d47d3769f0ac3",
+    "arredores_town.res": "c812df16d94c2f44865a907f1585e4a1f8e73186348cca3f8c8e1087f1e680d4",
+    "geologia.res": "31d6ab0f79f2a2f32de3dcc2c1cbcf08136bc35f2111cd00e98395080795614c",
+    "marcos.res": "bfa3150894595310d357f7db4f1ba63cf5c0655cfabdf8a9007aee12de1dfef0",
+    "territorio.res": "ae3db4858e2e6dbddf7c2e31fe4480c72630e0e793f821111ea155cf59392669"
+  },
+  "implementacao": {
+    "annotations.gd": "b83f4b57a6ccf56a0b90bcee8c3dda0213ee6332daccf40c311b9283d51e137a",
+    "floor.gd": "07def191cd1d0eaabdd7d06c5d7730ffdf2ac88180fb16ea345c837c1567ab45",
+    "folio.gd": "b8b4dc902e782ff952bd299cb0e20548b755bab229af7425559dcaba60859bbd",
+    "kit.gd": "79f47afc60bb526b6a33f594f471b7e1e0ba00b41cd053e8700ba7db3a930d35",
+    "local.gd": "e1ee6876e0e1ccbf6053008d85075aa593054de6af0c3e1db68f2e13940d6c2d",
+    "regional.gd": "f8b0bfb02f775c31d412d0e9df03eda58fd8044d1d29beb28e4537cf7bbb6e70",
+    "roads.gd": "9defc765af16347e010abe4771cfb65812a54a56c649a261e620263a6122f61c",
+    "survey.gd": "2de541a93d418a5cbc02a458bfc9fc6e294250585c377235a8936dffdf980f66",
+    "trail.gd": "5b4f9a6a838eea666fc7a0058407f65843981d79cd26af3c98861b2521340891"
+  },
+  "testes": {
+    "abismo.gd": "6d968501daac472e8b7b586ef3d1520b232b9bc9eaef085ccb08edb09a9fd4fa",
+    "arredores.gd": "228ffdc78fce50f6164ea6f4a936b95fcba451f4d5d1ba30f8cc3ffd18fc7b9c",
+    "escala.gd": "df567bc3353c43e61d77d9ed4ea6042832daf5380b276f0cc17459f1e882384f",
+    "jornada.gd": "7fca30d3e27cbfd1db37bc781043f0d9293c1953741317dfd3863217838dc0ef",
+    "levantamento.gd": "ed7ac809d48b5f29bddd2dd40718ad49ecb15046058f0f896cd37b6c774c067f",
+    "pouso.gd": "5a07d0e40387d399c13c9b1b4197f247e2034aa76ca44c45fedb7aa4e1ed6bca",
+    "trilhas.gd": "fcd70cf8d441cb6383b8bca21ebcc44775eb9565458eb0f0e65008744333fb65",
+    "validar.gd": "086d343d108c24ed4d826d5dee82f4a4f3e8827c602b3bd72826eb6bf8435840",
+    "vistas.gd": "f10e1aa763769d0f02dab1b436eeb6031283725695617097b112ca9014bd8dbc"
+  },
+  "matrizes": {
+    "compilar.gd": "0fc114de9d1bb59451c65f6967eae3a3ba373c7d4c784af48e258080b1c63353",
+    "geologia.png": "117076add663afa8138d3f6cb826269272234fca4d20bf057c4408f1094be224",
+    "geologia.txt": "d6d3c8fae7139d732fbe1e662435f0eaab0d301741d69ea3d5f6a06e4cd04473",
+    "marcas.png": "9069c30874890781ee96e377fd446521aa764f3c60b0b6109a4657f778832314",
+    "marcas.txt": "bc75ea1365582bfbf9f16789a3977d1dc571ff58c4fb6cabdbb5898c348a7e58",
+    "territorio.png": "086208726d817349c434813762106cd9b1b1f03948ff5e88d28998340450f440",
+    "territorio.txt": "d2713cf592ab3b01148fe6c430b02502fe13c8b5763e6cc747bf7a3a6cc8e708"
+  },
+  "pares": {
+    "abismo-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "1656dc4a66275ff62624ed31267d3f3547e074ca27a32867d919601eb8b3f15c",
+      "agora": "bd1edc691f223a34e4d2657d3faffd2308de5748b61c0aa36d1d8cd54f294a80"
+    },
+    "abismo-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "827870f1af6f04a8243f324ef970ff2d0d6464ba7e1b893791e4603e0fa3bc6b",
+      "agora": "c1eb8852f7d569b429afa931da8ece0f68d311a4fab3586f40bbbed5950cd97f"
+    },
+    "abismo-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "4af20f6bfae3934b6b79fdaecaf468e240189cae43072f1e3cfcb681d8d560d4",
+      "agora": "fc18c7115a8b4545a6e0198d007d2942085e775c126d33cfe052cf441491dd85"
+    },
+    "abismo-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "34f64e1db28cdc107e3a53b62795b6fbb0d7fde9a956172230c7ec194d0d988b",
+      "agora": "dc3e5111b393b20fcdcbce772f65cdbd445acb9afeda7ec9c3802ce221574fee"
+    },
+    "abismo-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "fc783254b2278d3f3f5e709f4d69db689d489454b09a34f50caa6694d42ad03d",
+      "agora": "86414525aff8f9d19cf9793a15069fed85b355ff3f3088424ddfbded12490c1a"
+    },
+    "abismo-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "a18555cbc6d033d93e33287248d3c3b0ba0c82cf3700605efc084beb806e12cb",
+      "agora": "8a4154f407a07b306c6e9d2bd28cfde17697ec875ec4ee1ca30cb272f6a2eedc"
+    },
+    "abismo-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "1716623c3c02c7312195424841778b82f553bb1d94f27f8eea21b6dcd69ae56f",
+      "agora": "7a42837b92bddea238631af3216554b92cd615eed7963d01a56dd1248b6b793e"
+    },
+    "abismo-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "8c6aea6291b3b5cfc1c99878d2cb1fc36d00588b9b1bcb31c1e530947593b434",
+      "agora": "6c6abfd76c91417c974e02cc998d2b55058abe5590ca5168fdd41f827a60115a"
+    },
+    "aurora-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "13812c295791233c962028d74673df3b4149655a94b7e2f1ce8879aaaed07974",
+      "agora": "76b992026bec851bc6450301fa1135bcdd30e7dd2177108c01fc6ac9e541a93d"
+    },
+    "aurora-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "360df360885d320412bae5ac4484574451f4dc2ba3eb1411b4c301416213d77d",
+      "agora": "b4e70644c59bd5ead37b7c751efa793fccbe882769682f61e3b1fb6e6b6a167c"
+    },
+    "aurora-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "5ad2875df8b96a5d86c1e845e09979c42d58eefeadf2d4d0114ac60d05c9224e",
+      "agora": "27e52216885e76add781e39e189d8cbacf1b17c21898190f6e2f65c630016eb9"
+    },
+    "aurora-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "5500a386299b66ceeb3007c5aa3b53f5804394d8edfc3db403412604ba7a3563",
+      "agora": "f33e6bd4a2f8dbfdb8edaec189e3421f907e3b04ee13be5cf5c3bc713feea0fc"
+    },
+    "aurora-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "b7dc5bbbd196bbdf92e038c02eda65cc18278c63f51dcf761a982585a985f118",
+      "agora": "b2b45d50c462588dc38ae9fc6b6791daf460e105cbdd9600bacd41da9e3ca3ac"
+    },
+    "aurora-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "c9837ab088e71f684fb3671c6677bacb6f634156bb3a4571a46418ad6b40e3e9",
+      "agora": "032adace2b37dcb34e10d543e1b5f007032d976d671771e13ced99bc02393e26"
+    },
+    "aurora-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "bd6c50f4ab876ba146bb74ca2d0f9d4344a2acc53f63030abcbfde47efd4382e",
+      "agora": "14e390122444dbb2ecdf7cfc7d6fa0eb4e27b1345c245cafa7741fa4440fb630"
+    },
+    "aurora-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "d7826af465e47c68afe6edbf7353aa298923a221d4c2d7d66422335c8f487cea",
+      "agora": "9ce4efb1211e9de8181a63848cb59fd5b45d4e9d768817ef8a3ea72216329d9b"
+    },
+    "estradas-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "36e01ea32b3aada38e32d3e93522cc92ca07a28685be2029d70618854b4a6a57",
+      "agora": "ec11fa75610ed580e60bdcd96c2e0509aadba2fbc64339ceb7119326de8547ae"
+    },
+    "estradas-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "060e4d8f7f5fea6769a67fee49b256f0582c83ed34361161981e9cbf1845d502",
+      "agora": "3921f7ba93d8cca216490c8817b1b35b3653d8cc9d8fb5225b799337e1ca830b"
+    },
+    "estradas-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "a142b11d5f7f374c3a4e27711d530391cec3139931b9907c0a2c1316e4255522",
+      "agora": "cb8bcb7b14383f47058c80b08a9fa252c09f92db088adcd9f359280bbd9638ae"
+    },
+    "estradas-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "129a947f472f97048cd8f7f7395ac95b4bf2876bca86e3dd9803e410490a26f4",
+      "agora": "2c7abd8abb789ebe7e47632a47b81069e6a64e0f78f43f13df61d6261e024b40"
+    },
+    "estradas-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "33e48148bd69781065fb8ae1382bef45b0af2774303af67534f5b6b1c3171195",
+      "agora": "8ea7ce27765c2222436f0590d3ad43904dc11a83b79354eaad066e60aa639956"
+    },
+    "estradas-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "579055833bcda44c61c007f187eb0aea99288c682a9edd160be1a499011bd059",
+      "agora": "2a330f9496e3ce615e83ec0ea73f39ff096bda744379de0fe938c667c55d92bd"
+    },
+    "estradas-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "e081f360fb34cbe159a71a77468f6e63de6c535179d4ca4d554191c6e8ee211e",
+      "agora": "785abe91a46ef9235667dba475e32b6bd9db6383ce56e544e69926af23e46627"
+    },
+    "estradas-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "cd4865efc5a89d33d4490a4031ba090f46cb4590138bad714a6a046cba6f3e17",
+      "agora": "0fe1d775be5182b482db1fcd1cb1dcfcec6d0182b9fecaff813323a1ee44455f"
+    },
+    "feira-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "d1dde320312a863cb398b4f275f831a8f13b743cb6deb95e5b8e104bd919b52d",
+      "agora": "6d105d19c48f324373f64f14eb7025ba031dbf3acc890041e10b0351ec1f4d0c"
+    },
+    "feira-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "99264f1285df87712bfd788ba62f45ae831a79aea546c885138fdee58a25e9c6",
+      "agora": "319265d35b4d99b01690b61ebf24db1c176492c5114fd86cf2ccac6b6348fe2f"
+    },
+    "feira-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "e330e69b6825f1bbedacc004de533c84aaa055a423d17be18ba8ec46d72cec48",
+      "agora": "d599b6b754a42c059e898f6ec27515e99039c0cd0ba0dc87a5270a537e6f24be"
+    },
+    "feira-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "80f8f22417d144306d10d3bb0a3f703f7141014c795094998f80252b31e6c158",
+      "agora": "7b4c3902ca20e586c2b74544ad6cc8c4a325c5954825a8772301fd9a3995757f"
+    },
+    "feira-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "9519490dd968c39d5f817314bbcac594e67e8d4422b7c0edefed146ff1276a25",
+      "agora": "50768a9c113514b202c64ea6c6239f943a6fa6ca7ea7e7ded825f0c444b2eb8d"
+    },
+    "feira-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "3c9632ae9d603f037801bd4eca839712978c29eb0c8fe9e6878a85e14c305a71",
+      "agora": "3b85a3dc7c55a446556ec30d7f9a66464910db4ee20e35f6ffb0e3a75466941f"
+    },
+    "feira-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "f84328b211cbfd02bf4fa3dc093f21377ea1fd85b8a47e411d46824c58f20d3e",
+      "agora": "6aa4a1f9750a94fa4b67aa923c2b116a27d6f37efd7a7c72cb88e6d7c41f52b9"
+    },
+    "feira-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "01106ff8af7ba8b98c0ec2db7bb6cd7a1ba5251059c4c5b3f4383d50db4f79a4",
+      "agora": "76c644aeb564b3f5a5f48405c702a8126ff4bfa43736b47525e7277128b8eee9"
+    },
+    "guardiao-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "a5f9ea770ad30ac947d5a05e27b16c221015432da380ffbbc98a67f7b525d111",
+      "agora": "7114246465983d2ffc19b930400a2b01dcdb7f9406305845f60cb9eb3ea0c484"
+    },
+    "guardiao-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "ef56eba55ce0c6cd5846f014bc5557e57a77a435a2fa6633318d52f434237f32",
+      "agora": "3f89c969e63231b8e1bb6d1aa2d04533fb0cb8adae0441fa2c4555ab287973a7"
+    },
+    "guardiao-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "3b9f4b665850aaca49ce1b6e45d6cedf5f1f6f4295cca95dee01db97822f0af0",
+      "agora": "a672d0884098f77507882fc051ba0d3e900334d01effcb1dd83275c2b4c50da1"
+    },
+    "guardiao-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "aae10c07cd33736568511fce97059869c8a5fd2389cb196e82307927d82a4536",
+      "agora": "e4e350cd80e098d78b6a3c2b9e5c499fc8a8f5980bc9d136273a8b4398b0f320"
+    },
+    "guardiao-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "3ef5f541e4c88c78bc00a03c804001231ba4538a6377fdc949d5869d7e9f2a42",
+      "agora": "042b8c75a01e6061abd9d81e274ccb1cf5df5c40243dc00b101e4a537a03a614"
+    },
+    "guardiao-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "0d8da35973e41eef7a41ba697ed008d2b73d8d44d90434de4d59e5effe33c6f3",
+      "agora": "2386c420dbc058e3501f67f8102b7bb67e5c9e6b23a833105ec7152efe803988"
+    },
+    "guardiao-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "6630469827c0af0899aa76a700bd70ee1cd2a383f4d324de9028039a9361b2c4",
+      "agora": "393516c25092078be5aec92f4b91753722cdd83959076583ba6a28e9c1c08757"
+    },
+    "guardiao-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "6ad0d333ef7813f0753d064716300d1170540fab730844dcee687000affefd0b",
+      "agora": "3e781e4d7e10179e7827423ecfc0a0dc81b6ed2a33a1a4dee771a85e6358a229"
+    },
+    "inicio-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "e65f26e3fd14a5469620da07713698db847450e5fccf995effde556e76240861",
+      "agora": "4cba118e7c5b1b290afd68b77788471028099f85d943f98af09cb3d18dedc5e9"
+    },
+    "inicio-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "1e299e464fd7ce6fed4a74f6aa5278bca61b5c5ba3cf7e40d0f9b7b7c66d2c7f",
+      "agora": "ee45161813eb23895b6998bbc526f3a2d789461587b71876286f518e9afd7f69"
+    },
+    "inicio-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "5574d4f80bb597dc8551c9a5134b2336d5a9ac6ae8a0fbe0cf0d866167d7aebb",
+      "agora": "2e1d8ba80f63116c36c356d73c3cb48a8301daebbd02d75c84829bc0347c5252"
+    },
+    "inicio-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "9fcf2db95b51eb64e264541f455b05b882e3eaa99b5acd2ad1a0540d38468df0",
+      "agora": "367b04cbe58cb935aa81f5213de9745628ff81937026829db57ccd75071a11b4"
+    },
+    "inicio-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "88b7f3661383d3e2b7fad68bc39e21bfbe8663dc56b8d219a31053599e8a8705",
+      "agora": "0e7e6c84fbe4f890b2cbffeb92b53b5bbc061bf222df6cacbd4b34ae1b0c690a"
+    },
+    "inicio-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "0d406ba94661124c0942f2159d19e97f89d7f9857d6de921e4b48b3ec2f3951a",
+      "agora": "77c44538fc3cb10e31be15b5bdfc3a550b06981a181193056a738e86273d9fa0"
+    },
+    "inicio-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "5e7c60d7dc548650ea70ec9141e5214c1b41c0e0779067536903d98f29e5d37d",
+      "agora": "119a0498fc791ceeab430904b80014d3136a08076387ef3835f95a16a551acb2"
+    },
+    "inicio-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "99ec311a7dc84fc36e3a52c2bb9a5338e46e78bcd9a749824f2dd23eb3e15a77",
+      "agora": "2f25fd87b28c46baae1bec855ac65ca4b9cb4960d9d4b3f0abe2d12075d8a7cf"
+    },
+    "pedreira-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "6675e32001d0940512158de3607b17b1cd40f40cbca404898a88680ef52aaeae",
+      "agora": "549c1391c2c9f28804d6678d8cf6f687e9dfc5103da4b439a34f769acb770083"
+    },
+    "pedreira-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "b9fe1edd402e656d67ffd25c782665255c5f17de26ef527559d5c4ddb1f51a0e",
+      "agora": "8ea0147a0b74fbb935e09f35268cfa16154d5cd9680fd10f67d2668121b93c21"
+    },
+    "pedreira-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "13de3e3d0371cbf9b3346200da9e942f8df66746e291584830726cd5a84e17a8",
+      "agora": "5305484580ae7de89e65303d0587c771dfa52afa7525869f91f29e80379d4cb9"
+    },
+    "pedreira-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "5e3d93b6a1081313c8c04635bf1cd5cb49329705ac2356f308dd8d79260d4a76",
+      "agora": "067589c21952c6d2ccb6aa01d9b028e6330c1aaad54007827b671dd6a87eccce"
+    },
+    "pedreira-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "337e678d5abffa3d437a65e96cb8af2cdbaa30a402ef57a699a73c7683650fff",
+      "agora": "301dfb0760c58867130733ec5a5eb1be1bb5851adfa7f6edb648f4ded15637ef"
+    },
+    "pedreira-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "1ed73e7bbad7b68a08ede202c7cf8ca0b3981e1be6c89377f3a977829d82d165",
+      "agora": "b61a00b6b08f250ecf58efe8ffde8d7e40e64586c00a30bc065ec3d3be15c258"
+    },
+    "pedreira-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "57f23a2e069fd560a68ffe025845d1ba347e7383441ceb601d342a5de2973eb7",
+      "agora": "7d912f0aee9281f750bfa18b5974609f913328c4e48428ea7f453ed29d25975c"
+    },
+    "pedreira-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "294fbc04163b66b7207c4032912926d601e17d2c03aac59eff0d2dc22a8a8341",
+      "agora": "0602d5c6b059fc486a22a61edc42e17f98f1bd01c6d20d3238fe78db81f07823"
+    },
+    "poço-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "663b10533821d1a382eebf295c5299886b990cbb0d104073193aa280f8470416",
+      "agora": "6033dcd8e470fe1acd5ca57c29f8a42a45d25cf406a324d02468d07486e7d006"
+    },
+    "poço-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "12ff200a439994140974267fa2b4b0a49b9bb91b0338ae93610d1a8d7fc1a834",
+      "agora": "f4328d8d9bf17829d737e763d3138833c759f864d290fb919277fd034bd51c5f"
+    },
+    "poço-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "465b0b851c2b790160e1cc36bf5e169749529332434741b6bd5d9dae654904f3",
+      "agora": "e0d42253977372a5f56d99237fa3ab27c117f7b4599f67ad780656ccb0ce0c26"
+    },
+    "poço-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "a5d1643ceeed53a08d4d18f1e4b314720444e9b5dc07d11a5b9f0358f4323c9d",
+      "agora": "91176d4ad249ed32b4f57e03395d0d74f8b8e8f7f66f42bb56ec6db6576b88be"
+    },
+    "poço-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "302fa1506bd3ce1fc537790d4228afa758dc6ebdbfd3f92067cba121538fc27b",
+      "agora": "17f2d35fe141904a6d29907e1e2558959483ab7cc93e7e31e3a5092c1029bfaa"
+    },
+    "poço-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "f2b9171f59959b652421cc9bd9924942208f6af5ff8a05d86601510d0d0bdd4d",
+      "agora": "06c80eb57f22f7fa9b5de51f00124e5c0a73f1322949305ec55306007662188d"
+    },
+    "poço-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "c0d7ec119c85735790a5c6e6e52b4119af050066a639e5f005171bf5977e5289",
+      "agora": "755b106e847de59f54e260cc0e9c6ffcbcaada8043cedf1bdc7ab361ec55df33"
+    },
+    "poço-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "45c3af4ea6ed14baed29a87e11ccd099a42376882eb90311e45fc5595fcc78c7",
+      "agora": "19cb2b1a67f1c6cbaedec4bb0aba7719e380e2e22935ce94593b8e752e316a09"
+    },
+    "visita-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "antes": "38058249af0445f86c0669aff346143fb8dafbf6ba34eb83a7e0fc71a5512734",
+      "agora": "b65eacab534624a63a827966cbbb61f356a46e9c4b51fe9fdedbfc3b0323c93d"
+    },
+    "visita-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "antes": "1dd8a42da92f051a6c96e3248cd9753e6af25195cca45d955aeef3fd3e6a3e1c",
+      "agora": "e3879f6a06cea35cb68fea1c1dc3dbf6c177660b261f73b5e001ca6178dac13d"
+    },
+    "visita-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "antes": "4906df73f5a80a2fb66018476614867220c2b3daf86e57eb4a6168871514928a",
+      "agora": "4cfab39c3dbf6c603fb69960b47ee7181200df8d041965006309c6be6c1971e5"
+    },
+    "visita-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "antes": "7f88f21bd7c783d1e56e01a7ec4337ff2d2a93eb8afd7d59a715824154c7a35b",
+      "agora": "0bc93890943f62eacef8b09741b587604081a28e1181421b9b5376f356e002b7"
+    },
+    "visita-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "71d3cd4e75ac49186b4a8315f89aeaf85d767a5a98450bd7dcc1f3ced3c9bb7c",
+      "agora": "5a80659a2561e3e83e703a741bce8f0b37138d6f793d6213daa30ef1daa016ed"
+    },
+    "visita-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "antes": "9d34d34c1d6803e226eaf25bd361a8920095246be80e6d985e6946aa9ddfb5ac",
+      "agora": "f5ca6b3cc0cd7d91df10d1dc7c8e90afaba7b4f49db0af39855da9c00d199c78"
+    },
+    "visita-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "9782c2e80767f0118b73aebd0a292acbe7a9ecbe449644287aaceb39bc257c9f",
+      "agora": "a24df3e6bb1746b321c23f7b44a796b9ea37d78c485b2e9ea2e5ae95b86b402c"
+    },
+    "visita-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "antes": "d7aace4b53d6a561730a0745fe9f168289ebe5810fa74e6cc2e4be5d0936b33b",
+      "agora": "5ae0a94ccf59fa74f310af4646301464dd8079025105c00ac0edea109d80e7db"
+    }
+  },
+  "folhas_locais": {
+    "farm-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "d0787e287d7a98c2b03a8d3891c55c80e72ecd92eb910fcf51ba205b9787e86e"
+    },
+    "farm-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "a4ae62c0bb6ca1b81a218e6fba7bd03fe0f2024deb4a05db6f1639e59db63c90"
+    },
+    "farm-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "e1f22593c35d5046064536d58d19eea61ab544f80baf541bba7ba5b827957a19"
+    },
+    "farm-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "62a48cd21367afdbfb9ec39e92395e5829c84ca0e36d8ececa223d4173e11d21"
+    },
+    "farm-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "4b9c72bce94c43c405b1f41f1e64710d2ce5605c7f91447c2096ea81b806a846"
+    },
+    "farm-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "3dc0105ed48b1f5a063250214655a110d7d7a67ac04aa1725d44d5ff60ef3fb5"
+    },
+    "farm-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "e656979af83ca2110066e918280b1714a518dafe4cfc0e67c0ffe80735937cc1"
+    },
+    "farm-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "330b75ce26f0c7ad47453424dd5a37683518dc208ca80bc0450fe319382767ba"
+    },
+    "feira-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "72967e8524b0326576d3409e583813c608fb947b1746053b4e4f6e919f2bae44"
+    },
+    "feira-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "1d0d05cc0c5ef0cdec9636ac6c785cd4522cac9175950c113fd5a127f084a9e6"
+    },
+    "feira-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "b6c58fa34feff59b282664ac8dc3a2bb170ac167c3c2ec8086cdff5ab3ee3afc"
+    },
+    "feira-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "01c56b1ed8b3a464919ce97714a47c7bfb9c71cbb6a00bf290eb87728f3dc040"
+    },
+    "feira-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "c61409d2572148aa6c2defcdb81c219b511b5fee99895d3dabd244920a9256ec"
+    },
+    "feira-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "6189f2e4eef8b7b8d5785f4d5e78cf9def70b76b7bd97c2911a6f6bd7148ad54"
+    },
+    "feira-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "9418f0365949b58d699d7b2b1d374d0b94ce0da60a720e3624958384707d8ba1"
+    },
+    "feira-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "9f5078188757add126c852585731189aaa63e1117d1d7973acc33c1d94a10d51"
+    },
+    "forest-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "b72ad14938de5c4a8b3a9022a926087442cb6fe1f4f78bfb906221af2f9e0355"
+    },
+    "forest-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "79bfafc65308b21d12b419b52f20ce4242db32c47fb3a856ad679e12049cfea3"
+    },
+    "forest-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "d48df7568b5a8dd7bacfe47784d4dfdfad712e84573749ef432abf92b851ae56"
+    },
+    "forest-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "e2e6fefe2ef1f7e61d47699a56b6c666023cda065556c05532b16e9b2d7a174e"
+    },
+    "forest-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "c0858715466ad104b8a327178325cb584261febb6b05af3cef793abd59707437"
+    },
+    "forest-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "5daf9f082691f149c46e5da66ed7b18f5fdc93fa3840bbe40c90b294d7823c23"
+    },
+    "forest-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "30066f9796cdfa91b39f102336034a4a24bcdc9c342f4cc32f64c53ab8bf336e"
+    },
+    "forest-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "ab46af78e36cb41e6f756f6813d1c62bad6b389f5f5f16cce81e291a9db7ddb1"
+    },
+    "grove-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "58ea93bd1515f733f1aa3e75d3bd9cdae393519d70f3306271b3170fb02cda1c"
+    },
+    "grove-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "a759518e73f0b38110efe5fa145b00c554e6d8c49736141c7827135a2928b0d9"
+    },
+    "grove-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "1c3fe894b1a1c8ac9bbef0c27c4c22d1c0369aaaf3dfbf4d3644cf33b6abb455"
+    },
+    "grove-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "1f4792189226728c2fc94ef9d6c6cb0c9a0d7bf8751d23a479f1310ec77827a9"
+    },
+    "grove-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "ecfcf38c2bde51f615b29c8a126156c8660f56138c26c73085dd249d28aab8c7"
+    },
+    "grove-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "8229bec742946d1f855ce37a433c48f9c56e0bec45816483c5ba1a5487635d0d"
+    },
+    "grove-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "8045f5559da325513a6ffb6a4426ffa67534aeb45dcafbba9e6fcb1fb1ef798f"
+    },
+    "grove-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "d11e820b26c3a50cd0d9f154788b6ff44bba9b2eb46874c4bdd4e2415d61a4d2"
+    },
+    "lake-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "f361f994042ae6f09a5c247093f51006a10c52527b5439fc0efc435d3670527c"
+    },
+    "lake-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "502d5329e151ebc83bc5429a02ac0356ae686938d29cf0c03b6d141583a70296"
+    },
+    "lake-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "ec224a621c5f3beecb7cc6a1d0ea7d05fb58e21fa7d8848d89581bb5c023f7ed"
+    },
+    "lake-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "e3a9bf1360afa27ea01183d29600d313b0151223e037cb3abd1bdd09c166ba80"
+    },
+    "lake-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "98e51fd8d69a2d48bc319ee207c0d767cb6b8522587d95cbe3a8cc82f237d3ea"
+    },
+    "lake-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "bdd3b6959681081ad0dc32d76d8b912380126e41dab7578b8eff06e82c84ae7a"
+    },
+    "lake-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "76cb7e47c0af128fcfbac8130979f826b80dcbae3abbf06d21d611727df3ada2"
+    },
+    "lake-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "84d20f2fd11f16480234b1c9027190f1b7372cc300470e56309057b8983386e7"
+    },
+    "marsh-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "e42c6374fb1948a285c3c65ac47edbdcb172b58f008e724eac9940ee48bcef36"
+    },
+    "marsh-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "3bbb435fc11954d8dc356196e981f80db3dc6f8668991b77d7ab5d9da7e7d680"
+    },
+    "marsh-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "859f86d119048612539f43c316e43d2b0297668cdaefada818321bb7500dd8c9"
+    },
+    "marsh-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "91dde24b1a4bfb9d5d14bc6b9f625a452635162cc51ec69246ae5516b5d15350"
+    },
+    "marsh-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "ac61f472e02fb9613b8d095f9818170665e666531e925289d2a2d63b77ed07b5"
+    },
+    "marsh-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "962e7291a09bc5537d530e1812ed567181ff6277810d445b654ea81db6baf906"
+    },
+    "marsh-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "2ca714c383635b1c366bd909ea082cd2ee0fbc41e43e0efe4ab4ce01a6c725ae"
+    },
+    "marsh-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "245764d4a890293dadfe0302348fbd2a02f22ec79eb0d0f49ba8d70a4f9a871b"
+    },
+    "stone-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "195cbae004f0963fb8383aa1c5fe9253707af80703bc96e44a661384f3450fa0"
+    },
+    "stone-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "73de7c5a6f1014ad0a8e8802610f23ea461b68d672565f9c3852b21381cdd32e"
+    },
+    "stone-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "7cbd14d7fc0333c9f26a7d10b9a82cbd17cae6128709219d26487935fa60027e"
+    },
+    "stone-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "9c2f8e0edbff6d4e1471be3fb27158bbf1d3e860442104a2a90ba8741c9d5110"
+    },
+    "stone-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "e71ae4b7dc6803695048280af9c50bc7eab0e5eadd88ee3a8ea8830b7d84e3cc"
+    },
+    "stone-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "ea6c1919e78bef8d9f2fd62bb40456afed2df0ece1af53dd481b2cdccc3c4369"
+    },
+    "stone-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "e233c5685ff8609e1f4a61b143fa528e7190f90e6e41c35fe1ecb54e157d0b0b"
+    },
+    "stone-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "1dc527434de4753a4821be99cb199d5e46258fa13db8f9077b3d4873809cba39"
+    },
+    "town-1040-normal": {
+      "px": [
+        1040,
+        420
+      ],
+      "sha256": "39a4baba5b865b081d5697b949cf26c8c1668d06deed3e071e68cf26c80a8103"
+    },
+    "town-1280-normal": {
+      "px": [
+        1280,
+        720
+      ],
+      "sha256": "b3616682e5d7ab4bcf73216e475ebf40742620a20f76056e5f1eb501277013a5"
+    },
+    "town-480-normal": {
+      "px": [
+        480,
+        280
+      ],
+      "sha256": "a01b3039389ea6009b7bf2fcb1e8ce39421725bd560f8987dd6fdd6a83c9a545"
+    },
+    "town-540-normal": {
+      "px": [
+        540,
+        320
+      ],
+      "sha256": "6b10bd385aa9b14e67954cc19208be9976a3a77f415907405701bcb2e25b61a8"
+    },
+    "town-640-amplo": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "fecf6a055db4f9d1d388fad5bb81bd21b57f6123183f9903c25059e51199a056"
+    },
+    "town-640-normal": {
+      "px": [
+        640,
+        360
+      ],
+      "sha256": "230ce797f29c3e8dbb8c167083cd176224cca3f4e6cafa7171d4b18d73e22b15"
+    },
+    "town-960-amplo": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "eb72e442acf72cc8a459634ef3a5e9d90c1580e44d43b57d42457b78ef7eaa58"
+    },
+    "town-960-normal": {
+      "px": [
+        960,
+        540
+      ],
+      "sha256": "2e4367e5333f44c561ee8f941e12e3739a287ff6e5835b5cd532878db36c5637"
+    }
+  },
+  "piloto": {
+    "tomadas": 136,
+    "identicas": 135,
+    "diferencas": {
+      "vistas/poço-480-normal.png": {
+        "pixels": 5,
+        "area": [
+          48,
+          12,
+          53,
+          13
+        ]
+      }
+    }
+  }
+}
