@@ -130,6 +130,7 @@ var effects_volume: float = 0.7
 var fishing: ValeFishingSession
 var fishing_species: Dictionary = {}
 var _landed_fish: Texture2D
+var _fishing_float_pending := false
 var _landing_water := Vector2.ZERO
 var _landing_started := -INF
 var fishing_session_id: String = ""
@@ -432,6 +433,12 @@ func start_audio() -> void:
 func sfx(kind: String) -> void:
 	if music: music.play_sfx(kind)
 
+func gameplay_cue(kind: String, legacy: String = "") -> void:
+	if music and music.has_method("uses_gameplay_cues") and music.uses_gameplay_cues():
+		sfx(kind)
+	elif not legacy.is_empty():
+		sfx(legacy)
+
 func begin_dash(direction: Vector2 = Vector2.ZERO) -> bool:
 	if not started or ui.modal or fishing != null or tool_action_timer>0 or sword_active or attack_timer>0 or dash_cooldown>0:
 		return false
@@ -448,7 +455,7 @@ func begin_dash(direction: Vector2 = Vector2.ZERO) -> bool:
 	dash_cooldown = DASH_COOLDOWN
 	hurt_timer = maxf(hurt_timer,DASH_DURATION)
 	trail_clock = 0.0
-	sfx("action")
+	gameplay_cue("dash_slide", "action")
 	return true
 
 func motion_snapshot() -> Dictionary:
@@ -1144,9 +1151,13 @@ func check_map_transition() -> bool:
 	return true
 
 func request_map_transition(route: Dictionary) -> void:
+	var room_before := not world.interior_data.is_empty()
 	before_map_transition(route)
 	set_region(str(route.target),route.arrival,true,int(route.get("floor",1)),bool(route.get("endless",false)))
-	sfx("action")
+	if room_before or not world.interior_data.is_empty():
+		gameplay_cue("door_wood", "action")
+	else:
+		sfx("action")
 
 func before_map_transition(_route: Dictionary) -> void:
 	pass
@@ -1348,8 +1359,8 @@ func interact() -> void:
 		return
 	match str(nearest.kind):
 		"npc": show_npc(nearest.data)
-		"orchard": finish_field_supply(Game.harvest_orchard(nearest.tree))
-		"woodland": finish_field_supply(Game.gather_woodland_branches(nearest.tree))
+		"orchard": finish_field_supply(Game.harvest_orchard(nearest.tree), "field_harvest")
+		"woodland": finish_field_supply(Game.gather_woodland_branches(nearest.tree), "pick_item")
 		"travel":
 			var route: Dictionary=nearest.data
 			set_region(route.target,route.arrival)
@@ -1377,7 +1388,7 @@ func interact() -> void:
 					ui.add_text("Depois de ouvir Clóvis sobre os zeladores, prepare 3 ensopados na cozinha de casa. Esta é uma responsabilidade compartilhada.")
 					ui.button("Compartilhar 3 ensopados",func(): feedback(Game.donate_meals(),"A comunidade está pronta para ajudar."); ui.close(),Game.flag("community"))
 				"chicken": show_chicken()
-				"hen_eggs": finish_field_supply(Game.collect_nest_eggs())
+				"hen_eggs": finish_field_supply(Game.collect_nest_eggs(), "pick_item")
 				"fishing": _start_fishing_from_bank(true)
 				"pet": show_pet()
 				"mine": show_mine_entry(false)
@@ -1795,13 +1806,13 @@ func use_tool() -> void:
 			elif item == Woodland.Seed and world.has_method("plant_woodland_at"):
 				var cell := farm_target_cell()
 				if world.can_plant_woodland(cell) and world.has_line_of_sight(hero, WorldGridScript.center(cell)):
-					finish_field_supply(world.plant_woodland_at(cell))
+					finish_field_supply(world.plant_woodland_at(cell), "field_seed")
 				else:
 					ui.toast("Escolha solo livre e sem arar na fazenda.")
 			elif item in FarmSupplies.ITEMS:
 				use_field_supply(item)
 			elif not item.is_empty() and Game.eat(item):
-				sfx("harvest")
+				gameplay_cue("eat", "harvest")
 				Game.save_game()
 		return
 	if tool==4:
@@ -1822,9 +1833,9 @@ func use_field_supply(item: String) -> void:
 		return
 	finish_field_supply(Game.apply_farm_supply(cell, item))
 
-func finish_field_supply(result: Dictionary) -> void:
+func finish_field_supply(result: Dictionary, cue: String = "field_supply") -> void:
 	if result.success:
-		sfx("action")
+		gameplay_cue(cue, "action")
 		if not Game.save_game():
 			return
 	ui.toast(result.message)
@@ -2199,7 +2210,7 @@ func _resolve_woodland_hit(intent: Dictionary) -> void:
 		if not result.message.is_empty(): ui.toast(result.message)
 		return
 	world.animate_woodland_hit(tree, result.receipt, intent.heading, elapsed)
-	sfx("wood_chop")
+	gameplay_cue("wood_strike", "wood_chop")
 	if result.depleted:
 		Game.save_game()
 
@@ -2230,7 +2241,7 @@ func _update_ground_loot(delta: float) -> void:
 			var age := elapsed - float(hit.start)
 			if not hit.receipt.is_empty() and age >= Woodland.FALL_SECONDS and not hit.get("landed", false):
 				hit.landed = true
-				sfx("tree_land")
+				gameplay_cue("wood_fall", "tree_land")
 			if age >= Woodland.FALL_SECONDS + Woodland.BREAK_SECONDS:
 				world.woodland_falls.erase(id)
 			elif not hit.receipt.is_empty() and age < Woodland.FALL_SECONDS:
@@ -2244,7 +2255,9 @@ func _update_ground_loot(delta: float) -> void:
 	if not notice.is_empty():
 		ui.toast(notice, true)
 	if pickups.any(func(result: Dictionary) -> bool: return result.success):
-		sfx("coin")
+		var is_item := pickups.any(func(result: Dictionary) -> bool:
+			return result.success and not result.get("items", {}).is_empty())
+		gameplay_cue("pick_item" if is_item else "pick_coins", "coin")
 
 func resolve_resource_hit(resource: Dictionary, strength: int = -1, energy_cost: float = 4.0, impact_point: Vector2 = Vector2.INF) -> bool:
 	var force := strength if strength>=0 else Game.mining_force()
@@ -2266,13 +2279,13 @@ func resolve_resource_hit(resource: Dictionary, strength: int = -1, energy_cost:
 	if resource.has("hp"):
 		resource.hp=int(result.remaining_hp)
 		if not bool(result.depleted):
-			sfx(mineral_cue(resource,false))
+			play_resource_contact(resource, false)
 			return true
 	if ResourceGeometry.supports(kind): world.refresh_resource_navigation()
 	if result.get("ground",false):
 		if physical_chest:
 			ui.toast(str(result.message))
-		sfx(mineral_cue(resource,true))
+		play_resource_contact(resource, true)
 		return true
 	if kind=="chest":
 		ui.toast(str(result.message))
@@ -2284,8 +2297,16 @@ func resolve_resource_hit(resource: Dictionary, strength: int = -1, energy_cost:
 			var safe := ui.safe_ui_rect().intersection(get_viewport_rect())
 			_mining_feedback.stamp_notice(particles.back(),str(resource.id),resource.pos,hero,
 				_mining_notice_actor_bounds(motion),get_global_transform_with_canvas(),safe)
-		sfx("action")
+		gameplay_cue("pick_item", "action")
 	return true
+
+func play_resource_contact(resource: Dictionary, breaking: bool) -> void:
+	var kind := str(resource.kind)
+	if ResourceGeometry.supports(kind):
+		var prefix := "mine_break_" if breaking else "mine_strike_"
+		gameplay_cue(prefix + kind, mineral_cue(resource, breaking))
+	else:
+		gameplay_cue("storage" if kind == "chest" else "pick_item", mineral_cue(resource, breaking))
 
 func configure_sword_action() -> void:
 	var selected: Dictionary = SwordFamily.load_production(Callable(art,"motion_texture"))
@@ -2324,6 +2345,7 @@ func attack() -> void:
 	sword_facing = facing
 	sword_active = true
 	sword_pending = true
+	gameplay_cue("blade_air")
 	if _sword_selected:
 		_sword_action = {
 			"profile":profile,"damage":action_damage,"region":world.region,
@@ -2356,7 +2378,7 @@ func resolve_sword_hit() -> void:
 			admitted=offset.length()<75 and (offset.length()<30 or sword_facing.dot(offset.normalized())>0.05) and world.has_line_of_sight(hero,enemy.pos)
 		if admitted:
 			if enemy_blocks_sword(enemy):
-				sfx("stone_tap")
+				gameplay_cue("blade_block", "stone_tap")
 				float_text(enemy.pos, "Bloqueio", Color("b9d6d4"))
 				continue
 			hit_any=true
@@ -2369,7 +2391,7 @@ func resolve_sword_hit() -> void:
 				var particle: Dictionary = particles.back()
 				particle["sword_feedback_enemy"] = str(enemy.id)
 				particle["sword_feedback_start"] = particle.pos
-	if hit_any: sfx("hit")
+	if hit_any: gameplay_cue("blade_hit", "hit")
 	for enemy in enemies:
 		if float(enemy.hp)<=0:
 			var guardian: bool=enemy.kind=="guardian"
@@ -2397,6 +2419,7 @@ func resolve_sword_hit() -> void:
 				ui.toast(str(result.message))
 				continue
 			on_enemy_defeated(enemy)
+			gameplay_cue("foe_fall")
 			var reserved: bool=result.get("pending",false) and not result.get("ground",false)
 			if reserved:
 				ui.toast("Recompensa guardada. Libere espaço e recolha pela mochila.")
@@ -2635,7 +2658,7 @@ func show_pending_rewards(selling: bool = false, selected_id: String = "", from_
 
 func inventory_eat(item: String, selling: bool = false, from_pause: bool = false) -> void:
 	if Game.eat(item):
-		sfx("harvest")
+		gameplay_cue("eat", "harvest")
 		Game.save_game()
 	show_inventory(selling,item,from_pause)
 
@@ -2649,7 +2672,7 @@ func inventory_sell(item: String, amount: int, selling: bool, from_pause: bool =
 func _sell_inventory_stack(item: String, amount: int) -> String:
 	if not Game.sell(item, amount):
 		return "Essa quantidade não pode ser vendida."
-	sfx("coin")
+	gameplay_cue("trade_sell", "coin")
 	if not Game.save_game():
 		return str(Game.last_save_result.message)
 	return "Venda concluída · %d × %s." % [amount, Game.item_name(item)]
@@ -2748,6 +2771,7 @@ func move_inventory_stack(source: int, destination: int) -> Array:
 	if hotbar_position == source or hotbar_position == destination:
 		select_hotbar_position(hotbar_position)
 	Game.save_game()
+	gameplay_cue("item_set")
 	return Game.inventory_positions().map(inventory_stack)
 
 func select_tool_slot(index: int) -> bool:
@@ -3107,7 +3131,7 @@ func _buy_shop_offer(npc: Dictionary, on_back: Callable, offer: Array) -> void:
 	var item: String = offer[0]
 	var receipt: String
 	if Game.buy(item, offer[1], offer[2]):
-		sfx("coin")
+		gameplay_cue("trade_buy", "coin")
 		receipt = "Compra guardada na mochila." if Game.save_game() else str(Game.last_save_result.message)
 	else:
 		receipt = Game.purchase_block_reason(item, offer[1], offer[2])
@@ -3185,9 +3209,14 @@ func add_gear_offer(piece: String, label: String, acquired: bool, npc: Dictionar
 		if piece=="protection":info.icon=CraftedCounter.M.insignia_oficio("protection",32)
 		counter.as_service(purchase,piece,info,offer.money,_shortfall(offer.items,int(offer.money)))
 
-func feedback(success: bool, message: String) -> void:
+func feedback(success: bool, message: String, cue: String = "") -> void:
 	ui.toast(message if success else "Ainda faltam recursos ou um passo da história. Consulte o diário.")
-	if success: sfx("coin"); Game.save_game()
+	if success:
+		if cue.is_empty():
+			sfx("coin")
+		else:
+			gameplay_cue(cue, "coin")
+		Game.save_game()
 
 func save_manually() -> void:
 	# Game emits the exact failure notice. Do not overwrite it with a success or
@@ -3310,7 +3339,7 @@ func enter_house(id: String) -> void:
 	var house: Dictionary=ValeWorld.Interiors.build(id,Game.house_level)
 	ui.close()
 	set_region(id,house.spawn)
-	sfx("action")
+	gameplay_cue("door_wood", "action")
 
 func show_bed() -> void:
 	ui.open_page("sleep","Uma noite de descanso","Durma para recuperar as forças e cuidar de um novo dia.")
@@ -3378,7 +3407,7 @@ func show_storage(selected_id: String = "", deposit: bool = true) -> void:
 		if int(Game.storage[house][id])>0: stored.append({"id":id,"quantity":Game.storage[house][id]})
 	household_view=CraftedHousehold.new() if ui.crafted_ui else HouseholdView.new()
 	household_view.show_storage(ui,{"limit":Game.MAX_COUNT,"house_name":ValeWorld.NAMES[house],"inventory":bag,"stored":stored,"selected_id":selected_id,"deposit":deposit},{"transfer":func(id: String,amount: int,from_bag: bool):
-		feedback(Game.transfer_storage(house,id,amount,from_bag),"Itens guardados." if from_bag else "Itens retirados.")
+		feedback(Game.transfer_storage(house,id,amount,from_bag),"Itens guardados." if from_bag else "Itens retirados.", "storage")
 		show_storage(id,from_bag),"close":ui.close})
 
 func show_computer() -> void:
@@ -3590,6 +3619,7 @@ func _start_fishing_from_bank(marked_spot: bool) -> void:
 	bobber = target
 	var session := FishingScript.new()
 	fishing = session
+	_fishing_float_pending = true
 	# A session must not own a closure that strongly captures itself.
 	var session_ref: WeakRef = weakref(session)
 	session.finished.connect(func(success: bool, reason: String):
@@ -3605,12 +3635,16 @@ func _start_fishing_from_bank(marked_spot: bool) -> void:
 	# Interacting with the shore marker casts without holding the tool button.
 	if not Input.is_action_pressed("use_tool") and not Input.is_mouse_button_pressed(MOUSE_BUTTON_LEFT):
 		session.set_reel_pressed(false)
-	sfx("fishing_cast")
+	gameplay_cue("fishing_line", "fishing_cast")
 
 func play_fishing_phase(state: String) -> void:
 	match state:
-		"nibbling": sfx("fishing_nibble")
-		"bite": sfx("fishing_bite")
+		"waiting":
+			if _fishing_float_pending:
+				_fishing_float_pending = false
+				gameplay_cue("fishing_float")
+		"nibbling": gameplay_cue("fishing_small", "fishing_nibble")
+		"bite": gameplay_cue("fishing_hook", "fishing_bite")
 
 func fishing_target(marked_spot: bool = false) -> Vector2:
 	# Rendering, movement and fishing share the actual shoreline. A rectangular
@@ -3643,6 +3677,7 @@ func fishing_target(marked_spot: bool = false) -> Vector2:
 func finish_fishing(session: ValeFishingSession, success: bool, reason: String) -> void:
 	if fishing != session: return
 	fishing = null
+	_fishing_float_pending = false
 	attack_timer = 0.35
 	if success:
 		var result: Dictionary=Game.fishing_result(str(fishing_species.id),fishing_session_id)
@@ -3653,11 +3688,18 @@ func finish_fishing(session: ValeFishingSession, success: bool, reason: String) 
 			if _landed_fish == null:
 				float_text(bobber,str(fishing_species.name),Color("f5dfa0"))
 			ui.toast(str(fishing_species.name)+("! Peixes guardados nas recompensas da mochila." if bool(result.get("pending",false)) else "! Dois peixes na mochila; espécie registrada."))
-			sfx("fish")
-		else: ui.toast(str(result.message))
-	elif reason == "early": ui.toast("Cedo demais! Espere a boia afundar por completo.")
-	elif reason == "late": ui.toast("O peixe escapou. Recolha assim que a boia afundar.")
-	else: ui.toast("Linha recolhida.")
+			gameplay_cue("fishing_success", "fish")
+		else:
+			gameplay_cue("fishing_reel")
+			ui.toast(str(result.message))
+	elif reason == "early":
+		gameplay_cue("fishing_reel")
+		ui.toast("Cedo demais! Espere a boia afundar por completo.")
+	elif reason == "late":
+		gameplay_cue("fishing_escape")
+		ui.toast("O peixe escapou. Recolha assim que a boia afundar.")
+	else:
+		ui.toast("Linha recolhida.")
 	if _rod_presentation != null:
 		var caught := success and reason == "caught" and Game.reward_receipts.has("fishing:" + fishing_session_id)
 		_rod_presentation.finish_cast(fishing_session_id, session.elapsed, caught, elapsed)
@@ -3684,7 +3726,7 @@ func swing_net() -> bool:
 		_net_context = {"view": actor_direction(net_facing), "facing": net_facing, "origin": hero,
 			"region": net_region, "level": action_equipment_tier, "consumed": false}
 	attack_timer = Actions.lock_duration("net")
-	sfx("action")
+	gameplay_cue("net_swing", "action")
 	return true
 
 func resolve_net_contact() -> bool:
@@ -3716,7 +3758,7 @@ func resolve_net_contact() -> bool:
 		ui.toast(str(result.message))
 		return false
 	ui.toast("Caderno de campo · %s" % str(species.name) if uses_slice_interface() else str(result.message))
-	sfx("fish")
+	gameplay_cue("net_catch", "fish")
 	return true
 
 func _net_context_valid() -> bool:

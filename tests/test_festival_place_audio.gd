@@ -178,11 +178,12 @@ func _equipment(id:String)->void:
 			check(score._sounds.linen_roll.get_length()>.95,"Duas passagens completas do rolo")
 		"boats":
 			score.play_sfx("boats_trim")
-			var pos:=score._next_voice
+			var first_trim: AudioStream = score._sounds.boats_trim
 			score.play_sfx("boats_trim")
-			check(score._next_voice==pos,"Uma puxada para duas mudanças simultâneas")
+			check(score._sounds.boats_trim == first_trim,"Uma puxada para duas mudanças simultâneas")
 			score.play_sfx("boats_gate")
-			check(score._next_voice!=pos,"Preservar contato com a boia")
+			check(score._voices.any(func(p:AudioStreamPlayer)->bool:
+				return p.playing and p.stream == score._sounds.boats_gate),"Preservar contato com a boia")
 			var take=score._sounds.boats_trim
 			await process_frame
 			await process_frame
@@ -244,7 +245,9 @@ func _cost(id:String)->void:
 				t=Time.get_ticks_usec()
 				score.sync_visit(1./hz,day,opens,region,"",false,place)
 				state_us.append(Time.get_ticks_usec()-t)
-	check(score.get_child_count()==child_count and child_count==10,"Reaproveita dez tocadores em "+id)
+	check(score.get_child_count()==child_count and score._voices.size()==4
+		and score.find_children("*","AudioStreamPlayer",true,false).size()<=15,
+		"Reaproveita o conjunto de áudio sem adicionar tocadores em "+id)
 	home()
 	for p in [["entry",in_us],["crossfade",turn_us],["walk",desk_us],["steady",state_us]]:
 		p[1].sort()

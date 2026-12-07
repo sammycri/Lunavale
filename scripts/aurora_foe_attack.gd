@@ -128,7 +128,10 @@ static func step(owner: Node, enemy: Dictionary, delta: float) -> bool:
 			if action.left <= 0.0:
 				action.phase = "attack"
 				action.left = profile.active
-				owner.sfx(profile.sound)
+				match str(profile.sound):
+					"stone_break": owner.gameplay_cue("foe_dig", "stone_break")
+					"stone_tap": owner.gameplay_cue("foe_spit", "stone_tap")
+					_: owner.sfx(profile.sound)
 				if profile.has("shot_speed"):
 					owner.aurora_shards.append({"position": action.from, "end": action.end,
 						"heading": action.heading, "speed": profile.shot_speed, "radius": profile.width,

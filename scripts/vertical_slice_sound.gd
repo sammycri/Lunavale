@@ -42,7 +42,7 @@ func start() -> void:
 		_sounds[key] = _cue(key)
 	for count in range(1, 4):
 		_sounds["echo_pulse_%d" % count] = _echo_effect(count)
-	for key: String in SCENE_GAIN:
+	for key: String in _environment_layers():
 		var layer := AudioStreamPlayer.new()
 		layer.name = SCENE_PLAYER[key]
 		add_child(layer)
@@ -51,6 +51,9 @@ func start() -> void:
 		layer.play()
 		_layers[key] = layer
 	_apply_mix(false)
+
+func _environment_layers() -> Array:
+	return SCENE_GAIN.keys()
 
 func set_cave(value: bool) -> void:
 	if _cave == value:

@@ -224,10 +224,14 @@ func _process(delta: float) -> void:
 	var before := posmod(floori((gait_before + 0.38) * 2.0),2)
 	var after := posmod(floori((gait_phase + 0.38) * 2.0),2)
 	if before != after:
-		sfx("step_" + _step_material(indoors))
+		var surface := _step_material(indoors)
+		gameplay_cue("foot_" + surface, "step_wood" if indoors else "step_" + surface)
 
 func _step_material(indoors: bool) -> String:
 	if indoors:
+		# The painted flagstones in Bento's workshop and the tea nook are hard.
+		if world.region == "bento_workshop" or (world.region == "celia_house" and Rect2(532, 226, 199, 93).has_point(hero)):
+			return "stone"
 		return "wood"
 	if world.region == "mine":
 		return "stone"
@@ -254,8 +258,11 @@ func farm_action_cue(result: Dictionary) -> void:
 	if not result.success:
 		sfx("reject")
 		return
-	var kind: String = {"harvest":"harvest","till":"soil","untill":"soil","plant":"seed","water":"water"}.get(str(result.operation),"action")
-	sfx(kind)
+	var operation := str(result.operation)
+	var legacy: String = {"harvest":"harvest","till":"soil","untill":"soil","plant":"seed","water":"water"}.get(operation,"action")
+	var material: String = {"harvest":"field_harvest","till":"field_till","untill":"field_untill",
+		"plant":"field_seed","water":"field_water"}.get(operation,"field_supply")
+	gameplay_cue(material, legacy)
 
 func draw_contact_marks(plane: String) -> void:
 	super.draw_contact_marks(plane)
@@ -539,17 +546,17 @@ func update_custom_enemy_attack(enemy: Dictionary, delta: float) -> bool:
 		var prior: String = enemy.get("attack_phase", "")
 		var acted := Slime.step(self, enemy, delta)
 		if prior != "windup" and enemy.get("attack_phase") == "windup":
-			sfx("threat")
+			gameplay_cue("foe_ready", "threat")
 		return acted
 	var starting := not enemy.has("aurora_attack")
 	var acted := AuroraFoe.step(self, enemy, delta)
 	if starting and enemy.has("aurora_attack"):
-		sfx("threat")
+		gameplay_cue("guardian_ready" if enemy.kind == "guardian" else "foe_ready", "threat")
 	return acted
 
 func hurt(amount: float) -> void:
 	if hurt_timer <= 0.0:
-		sfx("ouch")
+		gameplay_cue("hero_hurt", "ouch")
 	super.hurt(amount)
 
 func enemy_blocks_sword(enemy: Dictionary) -> bool:
@@ -802,8 +809,11 @@ func update_enemies(delta: float) -> void:
 	var event := AuroraHazard.step(world.aurora_hazard, hero, elapsed)
 	if event.is_empty():
 		return
-	sfx(event.sound)
-	if event.has("warning"):
+	var warning := event.has("warning")
+	var band := int(world.aurora_hazard.get("band", 0))
+	var material: String = ["slate", "spark", "root"][clampi(band, 0, 2)]
+	gameplay_cue("hazard_" + material + ("_warn" if warning else "_burst"), str(event.sound))
+	if warning:
 		ui.toast(event.warning + " · saia da área marcada.")
 	elif event.hit and hurt_timer <= 0.0:
 		if float(event.health) > 0.0:

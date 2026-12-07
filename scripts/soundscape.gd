@@ -60,6 +60,14 @@ func play_sfx(kind: String) -> void:
 		start()
 	if not _sounds.has(kind):
 		return
+	var voice := _choose_effect_voice(kind)
+	if not voice:
+		return
+	voice.stop()
+	voice.stream = _sounds[kind]
+	voice.play()
+
+func _choose_effect_voice(_kind: String) -> AudioStreamPlayer:
 	# Prefer a free voice. When all four are busy, replace the oldest assignment.
 	var voice: AudioStreamPlayer = _voices[_next_voice]
 	for candidate in _voices:
@@ -67,9 +75,7 @@ func play_sfx(kind: String) -> void:
 			voice = candidate
 			break
 	_next_voice = (_voices.find(voice) + 1) % MAX_VOICES
-	voice.stop()
-	voice.stream = _sounds[kind]
-	voice.play()
+	return voice
 
 
 func set_volume(value: float) -> void:

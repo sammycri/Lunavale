@@ -1,0 +1,70 @@
+{
+  "engine": "Godot 4.7.2-stable official",
+  "audio_driver": "Dummy",
+  "scene": "res://scenes/release.tscn",
+  "saves": "isolados",
+  "materials": {
+    "families": 55,
+    "distinct_takes": 161,
+    "format": "source PCM signed 16-bit mono 44100 Hz",
+    "hashes_verified": 161,
+    "final_sample_zero": 161
+  },
+  "suite": {
+    "script": "tests/test_e10_material_audio.gd",
+    "checks": 230,
+    "failures": 0,
+    "mode": "headless",
+    "inputs": [
+      "ponteiro",
+      "toque simulado",
+      "controle simulado",
+      "teclado"
+    ],
+    "fixtures": [
+      "rocha de cobre em dois impactos",
+      "oponente resistente em posição transitável"
+    ],
+    "scope": [
+      "preparo",
+      "plantio",
+      "rega",
+      "colheita",
+      "desfazer canteiro",
+      "lançamento",
+      "entrada da boia",
+      "belisco",
+      "mordida",
+      "captura",
+      "lascagem",
+      "quebra",
+      "arqueamento no ar",
+      "contato com inimigo",
+      "dano ao jogador"
+    ]
+  },
+  "regressions": [
+    {
+      "script": "tests/test_e2_slice_audio.gd",
+      "pass": true,
+      "venue": "cena histórica",
+      "peak_upper_bound": 0.756
+    },
+    {
+      "script": "tests/test_e7_aurora_duel.gd",
+      "pass": true,
+      "native_contacts": 2,
+      "visual_samples": 9
+    },
+    {
+      "script": "tests/test_e7_woodland.gd",
+      "pass": true,
+      "venue": "campanha normal"
+    }
+  ],
+  "limits": [
+    "sem avaliação humana em aparelho físico",
+    "a montagem dos efeitos isolados não é gravação da campanha",
+    "a prova de som do duelo diferencia vazio e contato sem derrotar o oponente preparado"
+  ]
+}

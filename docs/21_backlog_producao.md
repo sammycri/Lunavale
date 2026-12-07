@@ -1,8 +1,10 @@
 # Backlog de produção de Lunavale
 
-Atualizado em **05/12/2026**. E0, E1 e entrega técnica da E2 encerradas. A E1 tem 28 de 28 cartões concluídos. Por decisão de Sammy, os aceites pendentes de E1 e E2 ficam na E7. Responsável pela coordenação: agente principal, com Sammy como responsável pelo produto e pela avaliação da experiência pretendida.
+Atualizado em **06/12/2026**. E0, E1 e entrega técnica da E2 encerradas. A E1 tem 28 de 28 cartões concluídos. Por decisão de Sammy, os aceites pendentes de E1 e E2 ficam na E7. Responsável pela coordenação: agente principal, com Sammy como responsável pelo produto e pela avaliação da experiência pretendida.
 
 ## Situação atual e objetivo
+
+**E10 concluída.** A campanha normal usa [nove trilhas originais, 55 efeitos e 29 gravações de ambiente e fauna](evidence/e10_sonorizacao/producao.md). A mixagem acompanha local, horário, clima e interações. O retorno ao título encerra o áudio da partida. O resultado inclui gravações comparáveis e verificação dos pacotes Windows e Web, com passagem pelo navegador.
 
 **E9 concluída.** A [interface está ativa na campanha normal](evidence/e9_interface/README.md), inclusive ao iniciar pelo comando padrão do Godot. A análise do congelamento identificou a espera circular na preparação de paisagens, reproduziu o defeito e validou a correção. As provas de imagem, gesto e persistência abrangem a HUD, mochila, lojas, casa, moradores, diário, cartografia e opções. A aprovação técnica se baseia na experiência observada em jogo e nos resultados reproduzidos. Os aceites humanos e os aparelhos físicos já adiados permanecem na E7. [Direção permanente](27_direcao_permanente.md) · [Critérios e dependências](#e9--interface-e-estabilidade) · [Comparar imagens](evidence/e9_interface/levantamento/galeria.html) · [Assistir ao percurso](evidence/e9_interface/filme/cinco_para_a_praca.mp4).
 
@@ -3413,3 +3415,53 @@ Repetir o percurso do congelamento, a bateria de menus, o calendário e uma camp
 Em 06/12 às 03h02 UTC, ativamos as páginas na campanha normal depois de corrigir um erro de foco que surgiu em 480 trocas rápidas. Começou a rodada de verificação pública. [Diário](evidence/e9_interface/README.md).
 
 [Prova final da campanha](evidence/e9_interface/longevidade/RESULTADOS.md) com 112 dias e 18 eventos em cada versão. Os cinco sistemas de consulta e suas páginas internas preservaram consequências e progresso. [65 percursos de regressão](evidence/e9_interface/regressoes/README.md) e [781 verificações nos pacotes](evidence/e9_interface/portatil/README.md). A validação final detectou e resolveu a seleção de cena histórica no editor, a redução das letras no Android e o encerramento pelo botão Voltar. [Filme](evidence/e9_interface/filme/README.md), [galeria comparativa](evidence/e9_interface/levantamento/galeria.html) e [conferência](evidence/e9_interface/conferencia.json). Permanecem os aceites humanos e físicos da E7.
+
+## E10 · Trilhas e sonorização da campanha
+
+[Levantamento, prioridades e critérios de escuta](evidence/e10_sonorizacao/README.md). A direção parte das cinco composições e do som material das festas. A rotina da fazenda, a vida social e o perigo subterrâneo pedem repertório próprio e espaço para os sons das ações.
+
+### BL-124 Inventariar o áudio da campanha atual
+
+Etapa E10 | Prioridade P0 | Estado Concluído | Referência BL-107 e E9 publicada.
+
+Localizar trilhas, variação, silêncios, ambientes, efeitos e estados da mistura na campanha normal. Registrar o uso compartilhado de sons, o que falta e as prioridades por situação. [Mapa e sonda](evidence/e10_sonorizacao/README.md).
+
+### BL-125 Corrigir transições e proteger sinais de interação
+
+Etapa E10 | Prioridade P0 | Estado Concluído | Depende de BL-124.
+
+Abertura fria e retorno ao título seguem a mesma regra. Prólogo, festa e exploração entregam o áudio à cena seguinte. Visitas rápidas preservam continuidade. Mordida, perigo e dano mantêm legibilidade quando há efeitos simultâneos. Provar volume independente, foco, pausa, retomada e carregamento em perfil privado.
+
+Concluído na campanha normal. O título e o prólogo separam a sessão de jogo. A música e o ambiente preservam controles independentes. A fisgada e o aviso têm prioridade sobre sons incidentais.
+
+### BL-126 Compor a primeira manhã e sonorizar a rotina
+
+Etapa E10 | Prioridade P0 | Estado Concluído | Composição depende de BL-124. Integração depende de BL-125.
+
+Compor temas de Casa do Recomeço/fazenda e praça. Desenhar passos, solo, água, colheita e madeira com tomadas variadas. Gravar ida e volta pelo caminho, incluindo abrigo, diário, tempo claro e chuva. Validar composição, costura, transição, créditos e sincronismo pela comparação com a rotina atual e com a referência das festas.
+
+Concluído na campanha normal. Fazenda, praça e casa têm composições próprias. Passos por material, cultivo e madeira usam tomadas variadas. [Registro de efeitos](evidence/e10_sonorizacao/efeitos/resultado.json).
+
+### BL-127 Compor Aurora e distinguir os efeitos de mineração, combate e pesca
+
+Etapa E10 | Prioridade P0 | Estado Concluído | Depende de BL-125. Integrar com o padrão de gravação e aprovação do BL-126.
+
+Criar tema próprio para a Aurora, distinguindo exploração e ameaça. Atribuir timbres a minério, impacto, ruptura, queda, saque, aviso, golpe, dano e derrota. Concluir linha, boia, mordida, recolhimento, escape e rede. Validar pelo percurso completo com sons concorrentes e por uma passagem que termine sem captura.
+
+Concluído na campanha normal. A Aurora tem faixa própria. A prova de ações passa por lançamento, mordida, recompensa, lascagem e quebra do cobre, espada no ar e com contato e dano recebido.
+
+### BL-128 Dar paisagem sonora ao restante do vale
+
+Etapa E10 | Prioridade P1 | Estado Concluído | Depende de BL-126 e BL-127.
+
+Estender repertório a Lago/Brejo, Bosque/Verdelume, Pedra Clara e Abismo. Criar variações por contexto, interiores, dia/noite, clima, fauna, margem e fontes de ofício. Dar sons próprios a baú, mochila, comércio, portas, cozinha e marcos narrativos. Cada faixa, efeito e silêncio precisa fazer sentido no lugar e na história. Verificar aproximação, afastamento e reentrada em cada família.
+
+Concluído na campanha normal. Nove arranjos ao todo e 29 gravações de ambiente e fauna. [Casas, clima, fontes e biomas](evidence/e10_audio/ambientes/README.md).
+
+### BL-129 Validar e integrar a sonorização no jogo normal
+
+Etapa E10 | Prioridade P0 | Estado Concluído | Depende de BL-125 a BL-128.
+
+Comparar gravações com ganho pareado e as mesmas ações. Conferir sinais reconhecíveis, preservação das festas, níveis independentes, falhas de reprodução, arquivos exigidos e custo de memória e carregamento. Validar a campanha empacotada e atualizar créditos e backlog.
+
+[Resultados e provas](evidence/e10_sonorizacao/producao.md). Os dois pacotes passaram 204 recursos. O Chrome reproduziu o filme, a fazenda e a retomada e ficou em silêncio ao voltar ao título. Os próximos playtests podem avaliar o equilíbrio dos timbres e a legibilidade em fones, mono e aparelhos físicos.

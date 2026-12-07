@@ -52,6 +52,12 @@ Na revisão de um dispositivo, compare a captura interna do jogo com a imagem qu
 
 Quando houver múltiplas cenas de início, confirme a identidade da cena pelos arquivos efetivamente carregados. Uma capa pode ser comum a duas versões com progressos separados. Exercite o comando padrão do projeto, o lançador de uso comum e o pacote final. A [prova de início da E9](evidence/e9_interface/inicio/README.md) encontrou essa diferença entre a configuração do editor e a campanha distribuída. Preserve o caminho de retomada dos perfis anteriores.
 
+## Compor para a ação e o lugar
+
+Guarde as melodias de Lunavale como partituras reproduzíveis. Relacione um tema a um lugar, momento ou decisão. Varie frase, instrumentação e densidade de acordo com a cena. Dê espaço aos sons da atividade e depois à pausa. Uma trilha da mina precisa abrir espaço para o risco. Uma trilha de casa pode recuperar a frase da fazenda em outra dinâmica. Guarde a origem e a licença das amostras de instrumento.
+
+Defina o quadro de contato e a consequência de cada efeito. Som de compra acompanha uma transação concluída. Som de mordida acompanha a janela em que se pode fisgar. Variações de passo seguem a superfície e os animais soam quando estão presentes. Proteja as pistas de ação no misturador e preserve as pistas visuais. Em camadas longas, escute a emenda, verifique a opção de repetição nos arquivos importados e prove que as fontes cessam ao sair para o título. Música e efeitos continuam com controles independentes. A [E10](evidence/e10_sonorizacao/producao.md) mostra como comparar a mistura, sons isolados e os resultados no jogo.
+
 ## Coordenação e conclusão
 
 Divida as frentes por responsabilidade e combine quem altera cada componente compartilhado. A direção de arte verifica a cena, a escrita confere voz e contexto, o desenvolvimento confere regras e resposta, e a coordenação verifica a experiência completa. Um defeito crítico pode ser corrigido e validado antes da conclusão dos estudos visuais. Preserve os arquivos e o progresso do usuário. Faça sessões independentes em perfis descartáveis, sem tomar a área de trabalho. Ao investigar dados privados, registre no projeto somente o mínimo necessário para explicar o defeito e reproduzi-lo com dados de teste.
